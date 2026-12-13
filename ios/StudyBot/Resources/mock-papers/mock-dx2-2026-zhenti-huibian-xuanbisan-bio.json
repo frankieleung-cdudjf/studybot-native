@@ -1,0 +1,442 @@
+{
+ "answerNote": "原汇编附参考答案，逐题独立求解与原答案一致后录入；图意转述入题干。原编号两个第4题，理综题按答案序记为第5题；第10题小问编号（3）后跳（5）照录。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 190,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：CO2维持培养液pH；癌细胞无接触抑制；引物须带与插入位点匹配的酶切位点且方向正确，①/③与④组合；启动子甲基化抑制S转录，削弱其抑制耐药作用而促进耐药。",
+   "answer": "（1）pH；不会；胰蛋白酶处理时间过长会过度分解细胞表面蛋白质，损伤细胞。（2）①或③和④；将不含P基因的空质粒导入乳腺癌细胞。（3）抑制；促进。",
+   "checkpointTags": [
+    "动物细胞培养",
+    "PCR 技术",
+    "基因表达载体的构建",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"225\" viewBox=\"0 0 760 225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">P基因：5'-CCGTGT…ATGCCT-3' / 3'-GG CACA…TACGGA-5'，转录方向向左</text><text x=\"20\" y=\"95\" font-size=\"12\" fill=\"black\" stroke=\"none\">质粒插入位点序列：5'-ACAGATCT CGGATCC CACTAGT CAAGCTTAACG-3'（BglII、BamHI、SpeI、HindIII）</text><text x=\"20\" y=\"145\" font-size=\"12\" fill=\"black\" stroke=\"none\">引物：①5'-GGATCC AGGCAT-3' ②5'-AGATCT TCCGTA-3' ③5'-AGATCT AGGCAT-3'</text><text x=\"20\" y=\"190\" font-size=\"12\" fill=\"black\" stroke=\"none\">④5'-ACTAGT CCGTGT-3' ⑤5'-ACTAGT GGCACA-3' ⑥5'-AAGCTT CCGTGT-3'</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"225\" viewBox=\"0 0 760 225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">P基因：5'-CCGTGT…ATGCCT-3' / 3'-GG CACA…TACGGA-5'，转录方向向左</text><text x=\"20\" y=\"95\" font-size=\"12\" fill=\"black\" stroke=\"none\">质粒插入位点序列：5'-ACAGATCT CGGATCC CACTAGT CAAGCTTAACG-3'（BglII、BamHI、SpeI、HindIII）</text><text x=\"20\" y=\"145\" font-size=\"12\" fill=\"black\" stroke=\"none\">引物：①5'-GGATCC AGGCAT-3' ②5'-AGATCT TCCGTA-3' ③5'-AGATCT AGGCAT-3'</text><text x=\"20\" y=\"190\" font-size=\"12\" fill=\"black\" stroke=\"none\">④5'-ACTAGT CCGTGT-3' ⑤5'-ACTAGT GGCACA-3' ⑥5'-AAGCTT CCGTGT-3'</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26安徽）肿瘤化疗通过诱导肿瘤细胞的DNA损伤，引发肿瘤细胞死亡。肿瘤细胞会激活DNA损伤修复途径，导致肿瘤对化疗药物耐药。为探究P基因在乳腺癌中的作用机制，科研人员进行了相关研究。回答下列问题。（1）培养细胞时，若恒温培养箱内CO2不足，会导致培养液____异常；乳腺癌细胞培养时____（填“会”或“不会”）出现接触抑制现象；细胞传代培养时需要用胰蛋白酶处理，使贴壁细胞分散成单个细胞，操作时需要控制处理时间，原因是____。（2）P基因及转录方向、质粒图谱及目的基因插入位点的相关信息如图1所示（实线方框内横线处表示限制酶的识别序列，箭头处表示酶切位点；P基因序列5'-CCGTGT…ATGCCT-3'，转录方向向左；质粒目的基因插入位点序列5'-ACAGATCTCGGATCCCACTAGTCAAGCTTAACG-3'，含BglII、BamHI、SpeI、HindIII位点，质粒另有启动子、终止子、卡那霉素抗性基因、复制原点、BamHI与HindIII位点）。为构建重组质粒，扩增P基因时，应选择的一对引物为____（填图2中序号；图2引物：①5'-…GGATCC AGGCAT-3'，②5'-…AGATCT TCCGTA-3'，③5'-…AGATCT AGGCAT-3'，④5'-…ACTAGT CCGTGT-3'，⑤5'-…ACTAGT GGCACA-3'，⑥5'-…AAGCTT CCGTGT-3'）。为探究P基因对乳腺癌细胞增殖的影响，将重组质粒导入乳腺癌细胞的处理组作为实验组，对照组的处理是____。（3）S基因主要通过抑制DNA损伤修复途径来抑制肿瘤增殖，引发肿瘤细胞死亡。研究发现，P蛋白能诱导S基因的启动子甲基化。这表明P基因____S基因的转录，____（填“促进”或“抑制”）肿瘤耐药。",
+   "subject": "生物",
+   "tags": [
+    "动物细胞培养",
+    "引物设计",
+    "甲基化"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：CaCl2制备感受态细胞；EcoRI与HindIII在载体上合计4个切点，环状质粒酶切得4条带；T-DNA内ZeoR筛选重组酵母；图2示产量高、周期短。",
+   "answer": "（1）感受态细胞；EcoRI和HindIII。（2）超净工作台；平板划线法（或稀释涂布平板法）；单菌落；腐草霉素。（3）甘油产量高、发酵周期短；T-DNA插入导致甘油合成相关基因被破坏。",
+   "checkpointTags": [
+    "将目的基因导入受体细胞",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析",
+    "微生物的纯培养（平板划线法与稀释涂布平板法）",
+    "无菌技术"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"135\" viewBox=\"0 0 760 135\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">图1表达载体：T-DNA内含Gpd基因、ZeoR，HindIII位点2处、BamHI、EcoRI位点，KanR在T-DNA外</text><text x=\"20\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">图2：重组菌株发酵液甘油含量高于野生型且更早达到峰值</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"135\" viewBox=\"0 0 760 135\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">图1表达载体：T-DNA内含Gpd基因、ZeoR，HindIII位点2处、BamHI、EcoRI位点，KanR在T-DNA外</text><text x=\"20\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">图2：重组菌株发酵液甘油含量高于野生型且更早达到峰值</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26浙江1）农杆菌能侵染真菌，介导真菌细胞的转基因。3-磷酸甘油脱氢酶是假丝酵母中甘油合成代谢途径的关键酶，将3-磷酸甘油脱氢酶基因（Gpd）构建到表达载体上，如图1所示（T-DNA内含Gpd基因和腐草霉素抗性基因ZeoR，载体上有HindIII位点2处、BamHI、EcoRI位点各1处，卡那霉素抗性基因KanR在T-DNA外）。通过农杆菌介导法，转化假丝酵母野生型菌株，获得转Gpd的重组菌株。野生型菌株与某重组菌株分别进行发酵实验，生产甘油的结果如图2所示（重组菌株甘油含量高于野生型且更早达到峰值）。注：ZeoR是腐草霉素抗性基因，KanR是卡那霉素抗性基因。回答下列问题：（1）表达载体导入农杆菌细胞：用CaCl2溶液处理农杆菌，制备____，再用电击法将表达载体导入农杆菌细胞，经筛选获得阳性克隆。为验证阳性克隆是否为转化成功的农杆菌，从繁殖后的菌株细胞中提取质粒，经____限制酶酶切后电泳，若出现4条DNA条带，则表明转化成功。（2）假丝酵母重组菌株的获得：在____中的酒精灯火焰旁，取野生型假丝酵母菌种，采用____方法接种在固体培养基上培养，适时挑选____再接种到液体培养基进行培养。取适量的假丝酵母与农杆菌进行共培养一段时间后，杀灭农杆菌，然后在含有____的选择培养基中筛选，最终获得重组菌株。（3）重组菌株生产甘油能力的分析：根据图2可知，与野生型菌株相比，该重组菌株用于发酵生产甘油的2个优点是____。若某生长正常的重组菌株发酵液中甘油的含量显著低于野生型菌株，从引起变异的因素分析，可能的原因有：在培养过程中重组菌株发生了突变，或____，导致甘油合成代谢受阻。",
+   "subject": "生物",
+   "tags": [
+    "农杆菌转化",
+    "感受态细胞"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：①逆转录、②PCR扩增；核移植用MⅡ期卵母细胞、融合后激活；乳汁中蛋白用抗原-抗体杂交检测。",
+   "answer": "(1)逆转录酶、DNA聚合酶。(2)PCR（或DNA分子杂交）。(3)减数分裂Ⅱ中期。(4)电融合法（或PEG融合法）；激活。(5)取母牛的乳汁，进行抗原-抗体杂交实验（检测蛋白B）。",
+   "checkpointTags": [
+    "目的基因的筛选与获取",
+    "PCR 技术",
+    "目的基因的检测与鉴定",
+    "动物体细胞核移植技术",
+    "胚胎工程的综合流程分析",
+    "基因工程在动物方面的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"120\" viewBox=\"0 0 760 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"10\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"18\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">蛋白B的mRNA</text><line x1=\"80\" y1=\"61\" x2=\"104\" y2=\"61\"/><path d=\"M104 61 l-8 -4 M104 61 l-8 4\"/><rect x=\"106\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"114\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">①与mRNA互补DNA</text><line x1=\"176\" y1=\"61\" x2=\"200\" y2=\"61\"/><path d=\"M200 61 l-8 -4 M200 61 l-8 4\"/><rect x=\"202\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"210\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">②扩增B基因</text><line x1=\"272\" y1=\"61\" x2=\"296\" y2=\"61\"/><path d=\"M296 61 l-8 -4 M296 61 l-8 4\"/><rect x=\"298\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"306\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">表达载体导入成纤维细胞</text><line x1=\"368\" y1=\"61\" x2=\"392\" y2=\"61\"/><path d=\"M392 61 l-8 -4 M392 61 l-8 4\"/><rect x=\"394\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"402\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">整合B基因细胞</text><line x1=\"464\" y1=\"61\" x2=\"488\" y2=\"61\"/><path d=\"M488 61 l-8 -4 M488 61 l-8 4\"/><rect x=\"490\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"498\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">③融合去核卵母细胞</text><line x1=\"560\" y1=\"61\" x2=\"584\" y2=\"61\"/><path d=\"M584 61 l-8 -4 M584 61 l-8 4\"/><rect x=\"586\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"594\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">重构胚④胚胎移植</text><line x1=\"656\" y1=\"61\" x2=\"680\" y2=\"61\"/><path d=\"M680 61 l-8 -4 M680 61 l-8 4\"/><rect x=\"682\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"690\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">转基因母牛</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"120\" viewBox=\"0 0 760 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"10\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"18\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">蛋白B的mRNA</text><line x1=\"80\" y1=\"61\" x2=\"104\" y2=\"61\"/><path d=\"M104 61 l-8 -4 M104 61 l-8 4\"/><rect x=\"106\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"114\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">①与mRNA互补DNA</text><line x1=\"176\" y1=\"61\" x2=\"200\" y2=\"61\"/><path d=\"M200 61 l-8 -4 M200 61 l-8 4\"/><rect x=\"202\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"210\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">②扩增B基因</text><line x1=\"272\" y1=\"61\" x2=\"296\" y2=\"61\"/><path d=\"M296 61 l-8 -4 M296 61 l-8 4\"/><rect x=\"298\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"306\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">表达载体导入成纤维细胞</text><line x1=\"368\" y1=\"61\" x2=\"392\" y2=\"61\"/><path d=\"M392 61 l-8 -4 M392 61 l-8 4\"/><rect x=\"394\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"402\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">整合B基因细胞</text><line x1=\"464\" y1=\"61\" x2=\"488\" y2=\"61\"/><path d=\"M488 61 l-8 -4 M488 61 l-8 4\"/><rect x=\"490\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"498\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">③融合去核卵母细胞</text><line x1=\"560\" y1=\"61\" x2=\"584\" y2=\"61\"/><path d=\"M584 61 l-8 -4 M584 61 l-8 4\"/><rect x=\"586\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"594\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">重构胚④胚胎移植</text><line x1=\"656\" y1=\"61\" x2=\"680\" y2=\"61\"/><path d=\"M680 61 l-8 -4 M680 61 l-8 4\"/><rect x=\"682\" y=\"35\" width=\"68\" height=\"52\"/><text x=\"690\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">转基因母牛</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26理综）研究人员利用基因工程和动物细胞工程技术对某品种奶牛进行改良，以使奶牛的乳腺表达并分泌蛋白B。技术路线如图所示（编码蛋白B的mRNA经①得与mRNA互补的DNA，②扩增得B基因，构建表达载体导入牛胚胎成纤维细胞，筛选整合了B基因的细胞；牛卵母细胞去核后与该细胞③融合得重构胚，④胚胎移植至代孕母牛，出生转基因母牛）。回答下列问题。(1)在获取目的基因的过程中，步骤①和步骤②所用的酶分别是____。(2)完成基因导入后，需要鉴定牛胚胎成纤维细胞染色体DNA上是否成功插入B基因，可使用的检测技术有____（答出1点即可）等。(3)牛卵母细胞去核时，所使用的卵母细胞应处于____（填“减数分裂I中期”“减数分裂Ⅱ中期”或“有丝分裂中期”）。(4)步骤③将2种细胞融合常用的方法有____（答出1点即可）等。步骤④胚胎移植前，需要对重构胚进行____处理，以使重构胚完成细胞分裂和发育进程。(5)设计实验，鉴定成年转基因母牛的乳腺是否分泌了蛋白B，简要写出实验思路。",
+   "subject": "生物",
+   "tags": [
+    "乳腺生物反应器",
+    "核移植"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：由表3无u能生长说明R表达、有u和F不能生长说明R表达产生毒物；M甲基化后R正常表达、未甲基化抑制，L不影响；M片段整合到酶a、b启动子上游并甲基化后高表达。",
+   "answer": "（1）灼烧灭菌法；抽样检测法（或稀释涂布平板法）；a~b段的酵母菌代谢旺盛、种群数量增长快，能快速适应培养环境。（2）转入dCas9-Q的M-R重组菌株、转入Q的M-R重组菌株；能生长。（3）甲基化前，M片段抑制R基因表达；甲基化后，R基因正常表达。L片段甲基化前后R基因均可正常表达。（4）酶a基因、酶b基因的启动子；靶向酶a基因启动子的gRNA、靶向酶b基因启动子的gRNA和dCas9-Q的表达载体。",
+   "checkpointTags": [
+    "微生物的纯培养（平板划线法与稀释涂布平板法）",
+    "微生物的数量测定",
+    "微生物培养实验的综合分析",
+    "基因工程操作程序的综合分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"170\" viewBox=\"0 0 760 170\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"12\" fill=\"black\" stroke=\"none\">表3（有u/无u/有u和F）：M-R dCas9-Q+gRNA(M)：+/+/-；gRNA(M)：+/-/+；空白：+/-/+</text><text x=\"20\" y=\"90\" font-size=\"12\" fill=\"black\" stroke=\"none\">L-R dCas9-Q+gRNA(L)：+/+/-；gRNA(L)：+/+/-；空白：+/+/-</text><text x=\"20\" y=\"135\" font-size=\"12\" fill=\"black\" stroke=\"none\">合成路径：前体物质—酶a→中间代谢物丙—酶b→异丁醇；前体物质—酶x→中间代谢物乙—酶w→代谢物甲</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"170\" viewBox=\"0 0 760 170\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"12\" fill=\"black\" stroke=\"none\">表3（有u/无u/有u和F）：M-R dCas9-Q+gRNA(M)：+/+/-；gRNA(M)：+/-/+；空白：+/-/+</text><text x=\"20\" y=\"90\" font-size=\"12\" fill=\"black\" stroke=\"none\">L-R dCas9-Q+gRNA(L)：+/+/-；gRNA(L)：+/+/-；空白：+/+/-</text><text x=\"20\" y=\"135\" font-size=\"12\" fill=\"black\" stroke=\"none\">合成路径：前体物质—酶a→中间代谢物丙—酶b→异丁醇；前体物质—酶x→中间代谢物乙—酶w→代谢物甲</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26广西）物质u是酵母生长的必需物质，可由R基因表达的酶催化合成，也可外源添加，且该酶还可催化无毒物质F形成有毒物质，使酵母不能生长。研究人员将具有特殊启动子功能且均无甲基化的M、L片段，分别整合到无DNA甲基化的酵母R菌株的R基因上游，得到M-R、L-R重组菌株，如图1所示。回答下列问题：（1）在酵母菌株扩大培养的过程中，图2中①的操作是____（图2示接种环灼烧后接种，28℃、230r/min培养，种群密度曲线a-b段快速上升，再涂布选择培养基）。为了检测酵母在培养液中的种群密度，可用的方法是____，选用a~b段菌液接种的原因是____。（2）dCas9无切割活性，能与向导RNA（gRNA）结合。Q可对DNA进行甲基化修饰，但不能与gRNA结合。dCas9和Q融合成dCas9-Q后，通过相应的gRNA引导dCas9-Q对相应的M、L片段进行甲基化修饰。表3是研究M、L片段甲基化前后对R基因表达影响的实验结果（选择培养基有u/无u/有u和F时生长情况：M-R菌株转入dCas9-Q+gRNA(M)为+/+/-，转入gRNA(M)为+/-/+，空白对照为+/-/+；L-R菌株三组均为+/+/-）。为研究M片段甲基化后的功能，除表3中的对照组外，还可增设的对照组有____（写出2组），预测在选择培养基中同时存在u和F的情况下，这两组M-R重组菌株的生长状况均是____。（3）从实验结果分析，分别概述M、L片段甲基化前后对R基因表达的影响：____。（4）异丁醇是化工、能源等领域的重要原料，其在酿酒酵母中的合成较少，相关合成路径如图所示（前体物质经酶a生成中间代谢物丙，再经酶b生成异丁醇；前体物质经酶x生成中间代谢物乙，再经酶w生成代谢物甲）。科研人员利用无甲基化的M片段、dCas9-Q和gRNA，构建高产异丁醇工程菌株，思路是：将无甲基化的M片段分别整合到____上游构建重组菌株，设计靶向酶x基因启动子区的gRNA（X），将gRNA（X）、____共同转入该重组菌株中，使酶a基因和酶b基因高表达，酶x基因由于启动子甲基化而低表达。",
+   "subject": "生物",
+   "tags": [
+    "甲基化调控",
+    "酵母培养"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：黏性末端TCGAG对应XhoI、GGTAC对应NcoI；目的基因1512bp小于载体3617bp，电泳迁移更远为条带b。",
+   "answer": "（1）复制原点；终止子；终止目的基因的转录。（2）XhoⅠ；NcoⅠ。（3）b；重组表达载体总长度为5129bp，双酶切后得到3617bp的载体片段和1512bp的目的基因片段，DNA分子越小电泳迁移速率越快，目的基因更小，迁移更远，因此条带b对应目的基因。（4）工程菌适应环境后进入快速增殖阶段，菌体数量大量增加，合成的4αGT总量升高。",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "限制酶切割与黏性末端的连接",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"180\" viewBox=\"0 0 760 180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">目的基因黏性末端：3'-C…GGTAC-5' / 5'-TCGAG…C-3'；表达载体3617bp，重组表达载体5129bp</text><text x=\"20\" y=\"95\" font-size=\"13\" fill=\"black\" stroke=\"none\">XhoI 5'-CTCGAG-3'；SalI 5'-GTCGAC-3'；PstI 5'-CTGCAG-3'；NcoI 5'-CCATGG-3'</text><text x=\"20\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">图2电泳：样品条带a在上、条带b在下；图3阶段2（24-48h）4αGT含量迅速升高</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"180\" viewBox=\"0 0 760 180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">目的基因黏性末端：3'-C…GGTAC-5' / 5'-TCGAG…C-3'；表达载体3617bp，重组表达载体5129bp</text><text x=\"20\" y=\"95\" font-size=\"13\" fill=\"black\" stroke=\"none\">XhoI 5'-CTCGAG-3'；SalI 5'-GTCGAC-3'；PstI 5'-CTGCAG-3'；NcoI 5'-CCATGG-3'</text><text x=\"20\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">图2电泳：样品条带a在上、条带b在下；图3阶段2（24-48h）4αGT含量迅速升高</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26河南）4-α糖基转移酶（4αGT）在工业生产中发挥重要作用。为实现产业化生产，研究人员利用双酶切法，从重组克隆载体（仅用于目的基因的复制和保存）中获取目的基因，连入表达载体，构建了高效表达4αGT的工程菌，流程如图1所示（目的基因一端黏性末端为TCGAG、另一端为GGTAC；表达载体酶切后3617bp，重组表达载体5129bp；限制酶识别序列：XhoI 5'-CTCGAG-3'，SalI 5'-GTCGAC-3'，PstI 5'-CTGCAG-3'，NcoI 5'-CCATGG-3'，箭头为切割位点）。回答下列问题：（1）为确保目的基因正常复制，重组克隆载体和重组表达载体均应含有的元件为____。为确保目的基因正常表达，相较于重组克隆载体，重组表达载体目的基因两端的元件除启动子外，还有____，作用为____。（2）根据限制酶识别序列和切割位点，以及目的基因片段的黏性末端（图1），判断所使用的限制酶1是____，限制酶2是____。（3）琼脂糖凝胶电泳中，DNA分子大小与迁移速率成反比。为检验重组表达载体是否构建成功，用限制酶1和限制酶2切割后，进行电泳鉴定。构建成功的重组表达载体酶切产物的电泳结果如图2所示（样品两条带，条带a在上、条带b在下），条带____（填“a”或“b”）对应目的基因片段，理由是____。（4）将重组表达载体导入受体细胞，获得的工程菌接入液体培养基中培养。定时检测培养液中4αGT的含量，结果如图3所示（阶段2为24-48h，含量迅速升高）。阶段2中4αGT含量迅速升高的原因可能是____（答出一点即可）。",
+   "subject": "生物",
+   "tags": [
+    "双酶切",
+    "电泳鉴定"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：双酶切防自环与反向连接；质粒不复制与花粉失活均防基因污染；庆大霉素筛选第一次交换菌株，蔗糖使含蔗糖致死基因菌株死亡，剩余UW4-2与恢复野生型结构②的菌株，PCR后测序区分。",
+   "answer": "（1）延伸。（2）防止目的基因自身环化、防止质粒自身环化、防止目的基因与质粒反向连接（答出2点）。（3）防止工程菌（或重组质粒）扩散到环境中，造成基因污染。（4）庆大霉素；质粒含庆大霉素抗性基因，导入质粒的菌株能在含庆大霉素培养基上生长；蔗糖；②；测序。",
+   "checkpointTags": [
+    "PCR 技术",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定",
+    "基因工程操作程序的综合分析"
+   ],
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26云南）（12分）UW4菌株可表达ACC脱氨酶减少植物乙烯合成，促进植物生长，但定殖植物根部能力较弱。现欲将增强定殖能力的五肽整合到UW4中ACC趋化受体（ACCR）的羧基端。回答下列问题：第一步：构建pEX质粒（图a，pEX质粒含ori、庆大霉素抗性基因、蔗糖致死基因，前端-五肽-后端序列两端为KpnI、EcoRI酶切位点），复制原点（ori）不能在UW4菌株中启动复制（质粒不复制策略）。（1）PCR每次循环一般可以分为变性、复性和____三步。（2）构建pEX质粒时，用2种限制酶的目的是____（答出2点）。第二步：将pEX质粒导入UW4菌株中，利用DNA同源区段可发生交换的原理，改造得到工程菌UW4-2（图b，第一次同源交换得UW4-1，第二次同源交换后经筛选得UW4-2和另一种菌株；图c四种拟核DNA结构：①含ori及前端-五肽-后端，②前端-后端，③前端-五肽-后端，④含ori及前端-后端）。（3）我国科学家将来自玉米的α-淀粉酶基因与目的基因一起转入植物中，使花粉失活，防止转基因花粉传播；在UW4-2菌株构建中使用了质粒不复制策略。此类设计的主要目的是____。（4）要获得UW4-2菌株，需筛选三次。第一次在培养基中添加____，即可筛选出UW4-1菌株，筛选的原理是____；在第二次筛选培养基中添加____。筛选后，培养基中仍同时存在两种菌株，第一种菌株是UW4-2，另一种菌株的拟核DNA结构是____（填图c中序号）；可以通过设计特异性引物进行PCR扩增相应序列并____。",
+   "subject": "生物",
+   "tags": [
+    "同源重组",
+    "基因污染防控"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：转基因属基因重组；吸血后高表达为诱导型启动子；基因驱动靠同源修复复制MM-CP；风险为抗性进化/基因扩散。原题小问编号由（3）跳至（5），照录。",
+   "answer": "（1）基因重组；反密码子。（2）诱导型启动子；避免抗菌肽基因在吸血前高表达产生不利影响，有利于抗菌肽基因的传递；设计/改造减少对按蚊毒性但不降低对疟原虫抑制作用的抗菌肽结构，再改造MM-CP基因。（3）以MM-CP为模板进行复制（修复野生型染色体为携带MM-CP的染色体）。（5）疟原虫产生对抗菌肽的抗性（或MM-CP基因扩散到近缘物种、种群遗传多样性下降等）。",
+   "checkpointTags": [
+    "基因工程操作程序的综合分析",
+    "蛋白质工程的概念与基本原理",
+    "基因重组的概念与类型"
+   ],
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26广东）疟疾是由疟原虫引起、经按蚊传播的传染病，对人类健康构成严重威胁。雌蚊成虫吸血后产卵，雄蚊不吸血。研究人员成功培育出一种转抗菌肽基因（MM-CP）按蚊。该抗菌肽仅在雌蚊吸血后高表达，可有效抑制按蚊肠道内疟原虫的发育，为疟疾防控提供了新思路。回答下列问题：（1）构建该转基因按蚊涉及的可遗传变异类型属于____。MM-CP转录形成的mRNA在翻译过程中，tRNA上的____与mRNA上的密码子互补配对，将氨基酸转运至核糖体参与抗菌肽合成。（2）研究发现，抗菌肽影响按蚊自身存活。转基因雌蚊吸血后存活率显著降低，但多数个体能在死亡前完成繁殖。推测转基因按蚊中调控MM-CP表达的启动子类型为____。从基因传递的角度分析，选用该类启动子的原因是____。为降低抗菌肽对按蚊的不利影响，运用蛋白质工程原理提出一种改造MM-CP的设计思路。（3）基于CRISPR/Cas9系统的基因驱动技术，可使特定基因从亲代到子代的遗传概率显著高于50%，从而在种群中快速扩散。研究人员培育了驱动型和非驱动型转基因按蚊（其中驱动型配子形成时Cas9切割野生型染色体）。与非驱动型相比，驱动型后代中携带MM-CP的个体比例显著增加，其原因是：形成配子时，Cas9切割野生型染色体，然后____，使更多配子携带MM-CP。（5）若将该驱动型转基因按蚊大范围释放，可能引发一些潜在风险。试从生物进化角度提出一种潜在风险。",
+   "subject": "生物",
+   "tags": [
+    "基因驱动",
+    "诱导型启动子"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：序列重新设计用人工合成；平末端连接用T4连接酶；正确连接重组质粒6.8kb，BamHI/EcoRI或HindIII/EcoRI酶切片段组合A、D符合方向；引物与模板链两端互补且方向相向为B。",
+   "answer": "（1）人工合成法；T4；未导入目的基因的空质粒；A和D；染色体DNA；B。（2）工程菌的引诱能力更强，蚊子访问次数更多、停留时间更长，附着的孢子量更多，孢子附着量决定蚊子死亡速度，因此致死速度更快，LT50显著缩短且第7天死亡率更高。（3）安全性。",
+   "checkpointTags": [
+    "目的基因的筛选与获取",
+    "DNA 连接酶",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析",
+    "PCR 技术"
+   ],
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 11,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26黑吉辽蒙）(11分)平沙绿僵菌是一种昆虫病原真菌，通过分生孢子侵染蚊子，对蚊子致死率高，但引诱能力弱。利用松树长叶烯合酶基因（Tps）改造平沙绿僵菌，增强其引诱能力，据此研发“诱杀一体”的灭蚊剂。回答下列问题。（1）为提高Tps基因在平沙绿僵菌中的表达效率，重新设计了长叶烯合酶编码序列，该序列与天然基因序列存在较大差异，但编码的氨基酸序列不变，获取该目的基因的方法是____。实验如上图（pPK2质粒5.0kb，T-DNA内启动子与终止子之间依次有BamHI、EcoRV、HindIII位点，质粒含卡那霉素抗性基因；Tps基因转录方向向右，EcoRI位点距左端0.7kb、距右端1.1kb，基因全长1.8kb；EcoRV识别5'-GATATC-3'产生平末端），用限制酶EcoRV切割pPK2质粒，然后与Tps基因连接，用____（填“E.coli”或“T4”）DNA连接酶可获得更高的连接效率。经卡那霉素筛选得到的农杆菌中，除含有目的基因的重组质粒外，还可能存在____。为鉴定重组质粒是否正确连接，利用限制酶切割并电泳检测，下列限制酶组合和片段大小，属于正确连接的是____和____。A.BamHI/EcoRI、0.7kb+6.1kb B.BamHI/EcoRI、1.1kb+5.7kb C.HindIII/EcoRI、0.7kb+6.1kb D.HindIII/EcoRI、1.1kb+5.7kb。注：质粒中限制酶切割位点间碱基对长度可忽略不计。农杆菌转化后，重组质粒上的T-DNA会转移并整合到平沙绿僵菌的____上。为筛选工程化平沙绿僵菌，用PCR技术进行鉴定。Tps基因的转录模板链部分序列为：5'-ATGCTCGTTCC……ATTGGCTCC-3'，下列引物对可用于扩增该片段的是____。A.5'-ATGTC……-3'、5'-CCTCG……-3' B.5'-ATGTC……-3'、5'-GGAGC……-3' C.5'-TACAG……-3'、5'-CCTCG……-3' D.5'-TACAG……-3'、5'-GGAGC……-3'。（2）研究人员比较了等量平沙绿僵菌和工程菌培养物对蚊子的诱杀效果，如下表（访问次数次/小叶、停留时间分钟/小时、2小时感染率%、LT50天、第7天死亡率%：平沙绿僵菌0.9、1.1、100、5.84、62.4；工程菌2.4、5.9、100、4.04、84.3）。已知孢子附着量决定蚊子死亡速度，结合表中数据解释工程菌培养物使蚊子的LT50显著缩短且第7天死亡率更高的原因是____。（3）该工程菌剂在推广前，需经过严格的____评价，符合标准后方可推广。",
+   "subject": "生物",
+   "tags": [
+    "人工合成基因",
+    "T4连接酶",
+    "电泳鉴定"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：密码子简并性改序列；测序比对确认；啃食诱导启动子；信号肽引导分泌；插入位点须保持阅读框，EcoRI与KpnI/SalI组合符合。",
+   "answer": "（1）简并；③。（2）诱导；RNA聚合；引导S-J*融合蛋白分泌到棉花细胞外，避免在细胞核内积累导致棉花不育。（3）EcoRI和KpnI；EcoRI和SalI；从EcoRI位点插入才能保证翻译正常进行，其余位点均会抑制翻译（即发生移码突变）。（4）增加培养液中的溶解氧，振荡使大肠杆菌与营养物质充分接触；农杆菌转化；抑制。",
+   "checkpointTags": [
+    "基因工程在植物方面的应用",
+    "基因表达载体的构建",
+    "基因表达载体构建图的分析",
+    "目的基因的检测与鉴定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"220\" viewBox=\"0 0 760 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"380\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >载体（示意）</text><rect x=\"40\" y=\"80\" width=\"90\" height=\"44\" fill=\"#e8e8e8\"/><text x=\"85\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子 P</text><rect x=\"140\" y=\"80\" width=\"110\" height=\"44\" fill=\"#e8e8e8\"/><text x=\"195\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >信号肽 S</text><text x=\"195\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >53 nt，ATG 起始</text><rect x=\"260\" y=\"80\" width=\"360\" height=\"44\" /><text x=\"440\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >基因插入区域</text><text x=\"440\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >XhoI · XmaI/SmaI · EcoRI · SalI · KpnI</text><rect x=\"630\" y=\"80\" width=\"90\" height=\"44\" fill=\"#e8e8e8\"/><text x=\"675\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >终止子 T</text><line x1=\"40\" y1=\"160\" x2=\"720\" y2=\"160\" /><path d=\"M720,160 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"380\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >转录方向 →  融合基因 S-J*</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"220\" viewBox=\"0 0 760 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"380\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >载体（示意）</text><rect x=\"40\" y=\"80\" width=\"90\" height=\"44\" fill=\"#e8e8e8\"/><text x=\"85\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子 P</text><rect x=\"140\" y=\"80\" width=\"110\" height=\"44\" fill=\"#e8e8e8\"/><text x=\"195\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >信号肽 S</text><text x=\"195\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >53 nt，ATG 起始</text><rect x=\"260\" y=\"80\" width=\"360\" height=\"44\" /><text x=\"440\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >基因插入区域</text><text x=\"440\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >XhoI · XmaI/SmaI · EcoRI · SalI · KpnI</text><rect x=\"630\" y=\"80\" width=\"90\" height=\"44\" fill=\"#e8e8e8\"/><text x=\"675\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >终止子 T</text><line x1=\"40\" y1=\"160\" x2=\"720\" y2=\"160\" /><path d=\"M720,160 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"380\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >转录方向 →  融合基因 S-J*</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26陕晋青宁）研究人员筛选天然抗虫蛋白时发现，棉铃虫取食过表达J蛋白的棉花植株后会死亡，然而棉花细胞核中积累过量的J蛋白会导致棉花不育。我国科学家运用基因工程技术，构建了一种新型抗虫棉。回答下列问题。（1）当转入的外源J基因与棉花内源J基因序列相同时，可能会抑制J基因在细胞内的表达。为避免该问题，基于密码子的____性，可设计与内源J基因序列不同但编码氨基酸序列相同的外源J基因(J*)。确定获得的J*基因是否与设计相符的方法____（选填序号：①PCR；②琼脂糖凝胶电泳；③测序并序列比对）。（2）为解决过表达J蛋白导致的棉花不育问题，按照蛋白质工程的设计思路，利用下图所示载体，构建仅在棉铃虫啃食后才表达J*蛋白的抗虫棉（载体含启动子P、信号肽编码序列S、终止子T；信号肽编码序列53个核苷酸，ATG为起始密码子，其后基因插入区域序列含XhoI、XmaI/SmaI、EcoRI、SalI、KpnI位点）。在该载体中，启动子P属于____型启动子。棉铃虫啃食后，棉花细胞中的____酶与启动子P结合，启动融合基因S-J*表达，之后检测到J*蛋白在细胞外积累，则S-J*融合蛋白中信号肽S的作用是____。（3）已合成的J*基因两端仅含有对应的限制酶识别序列，无额外碱基序列。为使J*基因插入载体并正确表达S-J*融合蛋白，需使用两种限制酶对载体进行酶切，限制酶识别序列如图，可选择的限制酶组合是____或____两种组合，原因是____。（4）为获得足够的重组质粒，需对转化成功的大肠杆菌振荡培养，振荡培养的原因是____。可利用____法将融合基因导入棉花茎尖细胞，进而获得植株。棉铃虫在啃食抗虫棉后，J*蛋白会进入肠道细胞核中，____（填“促进”或“抑制”）组蛋白去乙酰化酶的活性，组蛋白乙酰化水平升高，诱导肠细胞凋亡，棉铃虫死亡。",
+   "subject": "生物",
+   "tags": [
+    "抗虫棉",
+    "信号肽",
+    "阅读框"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：BclI与XbaI双酶切避免同末端错误连接；产物最短250bp迁移最快，由产物长度差推算V基因约2500bp；亚硫酸氢盐测序图谱推断甲基化位点。图丙条带细节已按原图转述，答案依原答案核对。",
+   "answer": "（1）BclI和XbaI。（2）3+6；2500。（3）X；4；3和9（原答案作“3和9”，指第3、9位胞嘧啶甲基化）。",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "PCR 技术",
+    "目的基因的检测与鉴定",
+    "基因工程在植物方面的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"300\" viewBox=\"0 0 760 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"20\" y=\"30\" width=\"230\" height=\"240\" /><text x=\"135\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图甲 质粒</text><text x=\"135\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子 Ubi</text><text x=\"135\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >终止子 N</text><text x=\"135\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >酶切位点：</text><text x=\"135\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >BclI、BamHI</text><text x=\"135\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >XbaI、BstI</text><rect x=\"265\" y=\"30\" width=\"230\" height=\"240\" /><text x=\"380\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图乙 引物 PCR 产物</text><text x=\"380\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >1+4：2000 bp</text><text x=\"380\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >1+5：2800 bp</text><text x=\"380\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >1+6：4750 bp</text><text x=\"380\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >2+6：1550 bp</text><text x=\"380\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >3+6：250 bp</text><rect x=\"510\" y=\"30\" width=\"230\" height=\"240\" /><text x=\"625\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图丙 化学试剂识别</text><text x=\"625\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >W 识别 G</text><text x=\"625\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >X 识别 G、A</text><text x=\"625\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >Y 识别 C、T</text><text x=\"625\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >Z 识别 C</text><text x=\"625\" y=\"220\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >泳道①②③④，a、b 为两条带</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"300\" viewBox=\"0 0 760 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"20\" y=\"30\" width=\"230\" height=\"240\" /><text x=\"135\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图甲 质粒</text><text x=\"135\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子 Ubi</text><text x=\"135\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >终止子 N</text><text x=\"135\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >酶切位点：</text><text x=\"135\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >BclI、BamHI</text><text x=\"135\" y=\"214\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >XbaI、BstI</text><rect x=\"265\" y=\"30\" width=\"230\" height=\"240\" /><text x=\"380\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图乙 引物 PCR 产物</text><text x=\"380\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >1+4：2000 bp</text><text x=\"380\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >1+5：2800 bp</text><text x=\"380\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >1+6：4750 bp</text><text x=\"380\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >2+6：1550 bp</text><text x=\"380\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >3+6：250 bp</text><rect x=\"510\" y=\"30\" width=\"230\" height=\"240\" /><text x=\"625\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图丙 化学试剂识别</text><text x=\"625\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >W 识别 G</text><text x=\"625\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >X 识别 G、A</text><text x=\"625\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >Y 识别 C、T</text><text x=\"625\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >Z 识别 C</text><text x=\"625\" y=\"220\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >泳道①②③④，a、b 为两条带</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 10,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26贵州）（10分）高粱是酿酒的优质原料，虫害严重影响高粱产量和品质。将外源抗虫基因导入高粱植株，可培育具有抗虫性状的新品种。回答下列问题：（1）科研人员拟将抗虫基因V连接到图甲中的质粒上，为避免错误连接，应选用图甲中的____对质粒进行酶切（图甲质粒含启动子Ubi、终止子N，酶切位点BclI、BamHI、XbaI、BstI；BamHI识别5'-GGATCC-3'，BstI识别5'-GGATCC-3'类序列，BclI识别5'-TGATCA-3'，XbaI识别5'-TCTAGA-3'）。（2）将重组质粒导入受体细胞并获得高粱植株，为检测目的基因是否正确导入，以叶片基因组DNA为模板，设计如图乙所示的引物进行PCR及电泳鉴定（引物组合扩增产物长度bp：1+4为2000，1+5为2800，1+6为4750，2+6为1550，3+6为250）。其中引物组合为____的扩增产物电泳迁移速率最快；抗虫基因V的长度约为____bp。（3）科研人员发现转基因高粱中V基因的表达量未达到预期，推测与启动子部分序列5'-ATCGCGAACG-3'的胞嘧啶甲基化有关。用亚硫酸氢盐（能使未甲基化的碱基C转变为U）处理高粱DNA，将处理后的样品进行PCR扩增等操作获得上述片段的互补链。将所得互补链的5'末端用32P标记，再分别用四种化学试剂处理，使识别的核苷酸的3'端磷酸二酯键断裂，并通过控制反应时间使断裂反应不充分进行，然后对四组反应产物进行电泳并检测放射性，化学试剂对碱基的识别情况及检测结果如图丙（只显示含有32P的条带；W试剂识别G，X试剂识别G、A，Y试剂识别C、T，Z试剂识别C；①②③④四泳道条带位置不同，a、b为其中两条带）。③中加入的是____试剂；a和b两片段长度相差____个核苷酸；启动子的该序列从5'端到3'端第____位核苷酸发生了甲基化。",
+   "subject": "生物",
+   "tags": [
+    "PCR鉴定",
+    "甲基化测序"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：分离纯化用固体培养基；A、C反向互补折叠成双链RNA，引物5'端加酶切位点，C处位点为SacI；图2生物量相近、酶活力G1更高。",
+   "answer": "(1)固体。(2)碱基互补配对；5'；SacI。(3)标记；选择。(4)①抑制CreA基因的表达对黑曲霉的生长（生物量）无显著影响；②抑制CreA基因的表达可显著提高黑曲霉的淀粉酶活力。(5)①省去高温糊化、液化步骤，节约能源，简化工艺流程，降低生产成本；②酶促反应条件温和，副产物少，产物纯度更高。",
+   "checkpointTags": [
+    "微生物的纯培养（平板划线法与稀释涂布平板法）",
+    "PCR 技术",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"320\" viewBox=\"0 0 760 320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"200\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图1 载体</text><rect x=\"30\" y=\"60\" width=\"340\" height=\"46\" /><text x=\"70\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子</text><text x=\"135\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >A</text><text x=\"200\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >B</text><text x=\"265\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >C</text><text x=\"330\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >终止子</text><line x1=\"105\" y1=\"60\" x2=\"105\" y2=\"106\" /><line x1=\"170\" y1=\"60\" x2=\"170\" y2=\"106\" /><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"106\" /><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"106\" /><text x=\"135\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >KpnI、SpeI</text><text x=\"265\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >NcoI、SacI</text><path d=\"M135,145 C135,190 265,190 265,145\" stroke-dasharray=\"5 3\"/><text x=\"200\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >A 与 C 反向互补折叠成双链</text><text x=\"570\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图2 检测结果（定性）</text><line x1=\"450\" y1=\"150\" x2=\"545\" y2=\"150\" /><path d=\"M545,150 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"450\" y1=\"150\" x2=\"450\" y2=\"60\" /><path d=\"M450,60 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M455,145 C485,80 520,68 540,66\" /><path d=\"M455,148 C488,86 520,74 540,72\" stroke-dasharray=\"5 3\"/><text x=\"497\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >生物量 G≈G1</text><line x1=\"600\" y1=\"150\" x2=\"720\" y2=\"150\" /><path d=\"M720,150 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"600\" y1=\"150\" x2=\"600\" y2=\"60\" /><path d=\"M600,60 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M605,145 C640,95 690,70 715,64\" stroke-width=\"2.2\"/><path d=\"M605,148 C645,125 690,118 715,116\" stroke-dasharray=\"5 3\"/><text x=\"660\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >淀粉酶活力 G1＞G</text><text x=\"570\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >实线 G1，虚线 G</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"320\" viewBox=\"0 0 760 320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"200\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图1 载体</text><rect x=\"30\" y=\"60\" width=\"340\" height=\"46\" /><text x=\"70\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子</text><text x=\"135\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >A</text><text x=\"200\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >B</text><text x=\"265\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >C</text><text x=\"330\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >终止子</text><line x1=\"105\" y1=\"60\" x2=\"105\" y2=\"106\" /><line x1=\"170\" y1=\"60\" x2=\"170\" y2=\"106\" /><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"106\" /><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"106\" /><text x=\"135\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >KpnI、SpeI</text><text x=\"265\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >NcoI、SacI</text><path d=\"M135,145 C135,190 265,190 265,145\" stroke-dasharray=\"5 3\"/><text x=\"200\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >A 与 C 反向互补折叠成双链</text><text x=\"570\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图2 检测结果（定性）</text><line x1=\"450\" y1=\"150\" x2=\"545\" y2=\"150\" /><path d=\"M545,150 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"450\" y1=\"150\" x2=\"450\" y2=\"60\" /><path d=\"M450,60 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M455,145 C485,80 520,68 540,66\" /><path d=\"M455,148 C488,86 520,74 540,72\" stroke-dasharray=\"5 3\"/><text x=\"497\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >生物量 G≈G1</text><line x1=\"600\" y1=\"150\" x2=\"720\" y2=\"150\" /><path d=\"M720,150 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"600\" y1=\"150\" x2=\"600\" y2=\"60\" /><path d=\"M600,60 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M605,145 C640,95 690,70 715,64\" stroke-width=\"2.2\"/><path d=\"M605,148 C645,125 690,118 715,116\" stroke-dasharray=\"5 3\"/><text x=\"660\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >淀粉酶活力 G1＞G</text><text x=\"570\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >实线 G1，虚线 G</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 13,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26河北）(13分)黑曲霉中的淀粉酶R能直接将不经高温处理的淀粉降解为葡萄糖。R基因的表达受CreA蛋白抑制。研究者利用基因工程手段，抑制了黑曲霉CreA基因的表达，并进行了相关检测。回答下列问题：(1)黑曲霉菌种的分离纯化应选用____（填“固体”或“液体”）培养基。(2)细胞中具有特定结构的双链RNA可被相关酶识别并降解为小片段。RNA小片段可识别与自身序列互补的mRNA，引导该mRNA发生降解。如图1所示，为使含片段A和C的转录产物能按照____原则自身折叠形成双链，扩增CreA基因D片段时，可在两个引物的____端分别添加两个限制酶识别序列。一部分PCR产物用限制酶KpnI和SpeI酶切连接到载体中A所在的位置，另一部分再用限制酶①和②构建到载体中C所在的位置。因此可判断，限制酶①应该是____（图1载体：启动子—A—B—C—终止子，A上方有KpnI、SpeI位点，C上方有NcoI、SacI位点；D片段引物I带限制酶①与KpnI位点，引物II带SpeI与限制酶②位点）。(3)构建的基因表达载体除含有启动子、终止子和目的基因外，还需具有____基因，以使表达载体转入受体细胞后可利用____培养基筛选出转基因成功的菌株。(4)构建的表达载体转入菌株C获得G1，将G和G1在相同且适宜的条件下培养，对其生长状况和菌液的淀粉酶活力进行检测，实验结果（图2，G与G1生物量曲线接近，G1淀粉酶活力明显高于G）表明____。（答出两点）(5)传统工艺中需对淀粉进行高温糊化、淀粉酶液化和糖化酶糖化等处理，才可获得葡萄糖。相较于传统工艺，对淀粉酶R的研发利用所体现的优势是____（答出两点）。",
+   "subject": "生物",
+   "tags": [
+    "RNA干扰",
+    "淀粉酶"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：连接酶形成磷酸二酯键；图2联合用药肿瘤最小；图3 FP消耗ATP；图4组1有His标签为工程菌，富集肿瘤低氧区表达FP耗ATP杀伤肿瘤。",
+   "answer": "（1）磷酸二酯；His标签可被抗体识别，便于重组质粒的筛选（及FP蛋白的分离纯化与检测）。（2）FP蛋白、PD-1抗体单独使用时均具有抗肿瘤的效果，两者联合使用时疗效更显著。（3）ATP。（4）E.coli-fp；大肠杆菌为兼性厌氧生物，能适应肿瘤内部的低氧环境而存活，在缺氧条件下能通过无氧呼吸获取能量，还可利用肿瘤区域丰富的代谢产物进行增殖；基因工程改造的E.coli-fp可特异性富集在肿瘤低氧区域，并大量表达FP蛋白，FP蛋白能结合并消耗肿瘤细胞的ATP，切断肿瘤细胞的能量供给，最终使肿瘤细胞因能量匮乏而凋亡，实现靶向抗肿瘤效果。",
+   "checkpointTags": [
+    "DNA 连接酶",
+    "目的基因的检测与鉴定",
+    "基因工程在医药健康领域的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"340\" viewBox=\"0 0 760 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"185\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图1 构建工程菌</text><rect x=\"30\" y=\"50\" width=\"310\" height=\"40\" /><text x=\"185\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子—fp基因—His标签—终止子</text><line x1=\"185\" y1=\"90\" x2=\"185\" y2=\"115\" /><path d=\"M185,115 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"185\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >E.coli-fp → FP 蛋白</text><text x=\"575\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图2 肿瘤体积（定性）</text><line x1=\"430\" y1=\"160\" x2=\"730\" y2=\"160\" /><path d=\"M730,160 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"430\" y1=\"160\" x2=\"430\" y2=\"50\" /><path d=\"M430,50 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M435,155 C530,90 650,60 720,52\" stroke-width=\"2.2\"/><text x=\"700\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >对照</text><path d=\"M435,156 C540,115 650,100 720,95\" /><text x=\"685\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >PD-1 / FP</text><path d=\"M435,157 C550,140 660,132 720,128\" stroke-dasharray=\"5 3\"/><text x=\"660\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >联合</text><text x=\"185\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图3 色谱（定性）</text><line x1=\"40\" y1=\"300\" x2=\"330\" y2=\"300\" /><path d=\"M330,300 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"40\" y1=\"300\" x2=\"40\" y2=\"215\" /><path d=\"M40,215 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M60,295 L150,295 L175,235 L200,295 L320,295\" stroke-dasharray=\"5 3\"/><text x=\"185\" y=\"225\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >GTP+FP 峰不变</text><line x1=\"60\" y1=\"292\" x2=\"320\" y2=\"292\" /><text x=\"185\" y=\"320\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >ATP+FP 峰消失/改变</text><text x=\"575\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图4 组1 分布（定性）</text><rect x=\"455\" y=\"240\" width=\"55\" height=\"65\" fill=\"#999\"/><rect x=\"545\" y=\"285\" width=\"55\" height=\"20\" fill=\"#ccc\"/><rect x=\"635\" y=\"285\" width=\"55\" height=\"20\" fill=\"#ccc\"/><line x1=\"430\" y1=\"305\" x2=\"730\" y2=\"305\" /><text x=\"482\" y=\"325\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >肿瘤（高）</text><text x=\"572\" y=\"325\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >肾脏（低）</text><text x=\"662\" y=\"325\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >脾脏（低）</text><text x=\"575\" y=\"225\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >His 标签抗体杂交阳性</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"340\" viewBox=\"0 0 760 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"185\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图1 构建工程菌</text><rect x=\"30\" y=\"50\" width=\"310\" height=\"40\" /><text x=\"185\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >启动子—fp基因—His标签—终止子</text><line x1=\"185\" y1=\"90\" x2=\"185\" y2=\"115\" /><path d=\"M185,115 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"185\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >E.coli-fp → FP 蛋白</text><text x=\"575\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图2 肿瘤体积（定性）</text><line x1=\"430\" y1=\"160\" x2=\"730\" y2=\"160\" /><path d=\"M730,160 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"430\" y1=\"160\" x2=\"430\" y2=\"50\" /><path d=\"M430,50 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M435,155 C530,90 650,60 720,52\" stroke-width=\"2.2\"/><text x=\"700\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >对照</text><path d=\"M435,156 C540,115 650,100 720,95\" /><text x=\"685\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >PD-1 / FP</text><path d=\"M435,157 C550,140 660,132 720,128\" stroke-dasharray=\"5 3\"/><text x=\"660\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >联合</text><text x=\"185\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图3 色谱（定性）</text><line x1=\"40\" y1=\"300\" x2=\"330\" y2=\"300\" /><path d=\"M330,300 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"40\" y1=\"300\" x2=\"40\" y2=\"215\" /><path d=\"M40,215 l-7,-3 l2,7 z\" fill=\"black\"/><path d=\"M60,295 L150,295 L175,235 L200,295 L320,295\" stroke-dasharray=\"5 3\"/><text x=\"185\" y=\"225\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >GTP+FP 峰不变</text><line x1=\"60\" y1=\"292\" x2=\"320\" y2=\"292\" /><text x=\"185\" y=\"320\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >ATP+FP 峰消失/改变</text><text x=\"575\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图4 组1 分布（定性）</text><rect x=\"455\" y=\"240\" width=\"55\" height=\"65\" fill=\"#999\"/><rect x=\"545\" y=\"285\" width=\"55\" height=\"20\" fill=\"#ccc\"/><rect x=\"635\" y=\"285\" width=\"55\" height=\"20\" fill=\"#ccc\"/><line x1=\"430\" y1=\"305\" x2=\"730\" y2=\"305\" /><text x=\"482\" y=\"325\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >肿瘤（高）</text><text x=\"572\" y=\"325\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >肾脏（低）</text><text x=\"662\" y=\"325\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >脾脏（低）</text><text x=\"575\" y=\"225\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >His 标签抗体杂交阳性</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26四川）肿瘤的快速增殖使其内部缺氧，有人将普拉梭菌fp基因转入兼性厌氧大肠杆菌（E.coli），构建工程菌E.coli-fp并评估其抗肿瘤效果，部分操作如图1（重组质粒含启动子、fp基因、His标签序列、终止子，分离纯化带His标签的FP蛋白，处理肿瘤小鼠模型测肿瘤体积）。回答下列问题。（1）DNA连接酶可催化fp基因与载体之间生成____键，连接形成重组质粒。工程菌E.coli-fp表达的产物中His标签可被抗体识别。将His标签置于fp基因后并融合表达，目的是____。（2）PD-1抗体是一种抗癌药物。为分析FP蛋白对肿瘤的疗效，有人开展了相关实验，结果如图2（对照组肿瘤体积增长最快，PD-1抗体组、FP蛋白组增长较慢，PD-1抗体+FP蛋白组增长最慢），请评价FP蛋白和PD-1抗体对肿瘤的治疗效果____。（3）色谱分析可区分不同的小分子，同一分子会在固定时间出现峰值。向ATP或GTP溶液中加入FP蛋白，反应后的色谱分析结果如图3（ATP+FP蛋白峰消失/改变，GTP+FP蛋白峰不变）。FP蛋白的反应底物是____。（4）有人将E.coli或含厌氧启动子的工程菌E.coli-fp注射到小鼠尾静脉，证明E.coli-fp具有抗肿瘤作用。据图4分析（组1用His标签抗体杂交检测阳性，肿瘤中大肠杆菌数量高，肾脏、脾脏中低），用His标签抗体杂交，检测到的组1是____（填“E.coli”或“E.coli-fp”）；兼性厌氧大肠杆菌主要在肿瘤中存活并增殖，原因可能是____。综合分析，E.coli-fp能有效治疗肿瘤的作用机制是____。",
+   "subject": "生物",
+   "tags": [
+    "工程菌",
+    "抗肿瘤"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：启动子驱动转录；尿酸与cH竞争结合R；sU编码分泌型U酶降解血液尿酸；减少cH数目提高sU表达；血糖系统关键是葡萄糖响应蛋白。",
+   "answer": "（1）启动子。（2）竞争。（3）可分泌到细胞外。（4）减少串联cH序列的数目。（5）能够可逆性地与葡萄糖进行特异性结合、且能够可逆性地与特定DNA调控序列结合的葡萄糖浓度响应蛋白。",
+   "checkpointTags": [
+    "基因表达载体的构建",
+    "基因工程在医药健康领域的应用",
+    "蛋白质工程的概念与基本原理"
+   ],
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26北京）（12分）学习以下材料，回答问题：合成生物学助力尿酸代谢平衡。尿酸是细胞中嘌呤分解代谢的产物。大多数哺乳动物可以依靠细胞内的U酶分解尿酸，但人类缺少U酶，导致血液中的尿酸浓度比大多数哺乳动物高几十倍。尿酸有多种生物学功能，如可以作为还原剂减少细胞中的自由基。若尿酸代谢异常，浓度超过0.43mmol·L-1时，尿酸可能沉积于关节囊中，引发痛风。为探索痛风的新疗法，研究者利用合成生物学的方法建立了一个尿酸响应体系。他们首先构建了两种表达载体（如下所述），右侧是报告基因SEAP表达载体，启动子和SEAP之间插入了cH序列；左侧是R表达载体，R是来自细菌的一种蛋白，既能与尿酸可逆结合，也能与cH可逆结合。当尿酸浓度较低时，与cH结合的R多，从而减少SEAP的转录；当尿酸浓度较高时，更多的R与尿酸结合，导致结合于cH的R减少，SEAP的转录增加。将两种载体同时导入体外培养的细胞，发现SEAP的表达随培养液中尿酸浓度的变化而变化；在相同尿酸浓度下，SEAP的表达量随插入cH数目的增加而减少。随后，研究者将U酶基因改造为sU基因，用sU基因替换上述载体中的SEAP构建sU表达载体，其中串联的cH数目为8个。将R表达载体和sU表达载体导入细胞，再将细胞植入U酶缺失的小鼠体内，7天后小鼠血液中尿酸水平由1.37mmol·L-1降为0.48mmol·L-1，与饲喂痛风常用药的效果相似。可见上述研究为痛风的治疗提供了新思路。（1）表达载体中____的功能是驱动目的基因的转录。（2）由文中信息可知尿酸与cH序列之间的关系：二者____结合R蛋白。（3）为降解血液中而不是胞内的尿酸，研究者将U酶基因改造为sU基因，sU基因应编码____的U酶。（4）对文中的表达载体稍加改造，可进一步降低U酶缺失小鼠的血液尿酸浓度。为此，利用文中现有的DNA序列，可以在sU表达载体中进行的改造是____。（5）利用合成生物学构建类似的稳态调控系统，也有希望用于其他代谢相关疾病的治疗。如果采用文中设计思路助力血糖稳态的维持，关键是寻找____。",
+   "subject": "生物",
+   "tags": [
+    "合成生物学",
+    "尿酸代谢"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：巨噬细胞源于造血干细胞；H蛋白仅乳腺癌细胞高表达，靶向性最好；M基因两端黏性末端对应HindIII与BclI（GATC兼容）；膜包裹靶向并降低毒性，不能吞噬。",
+   "answer": "（1）造血干细胞。（2）H蛋白。（3）BclI和HindIII；DNA连接酶。（4）更换后的启动子可以被巨噬细胞内的RNA聚合酶识别并结合，启动M基因的转录，进而翻译产生M蛋白。（5）BC。",
+   "checkpointTags": [
+    "动物细胞培养",
+    "限制性内切核酸酶",
+    "DNA 连接酶",
+    "基因表达载体的构建",
+    "基因表达载体构建图的分析",
+    "基因工程在医药健康领域的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"300\" viewBox=\"0 0 760 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"380\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图甲 实验设计</text><rect x=\"25\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"81\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >股骨骨髓</text><rect x=\"147\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"203\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >①巨噬细胞</text><rect x=\"269\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"325\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >转入M基因载体</text><rect x=\"391\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"447\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >表达M蛋白</text><rect x=\"513\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"569\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >膜包裹药物</text><rect x=\"635\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"691\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >尾静脉注射</text><line x1=\"137\" y1=\"79\" x2=\"147\" y2=\"79\" /><path d=\"M147,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"259\" y1=\"79\" x2=\"269\" y2=\"79\" /><path d=\"M269,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"381\" y1=\"79\" x2=\"391\" y2=\"79\" /><path d=\"M391,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"503\" y1=\"79\" x2=\"513\" y2=\"79\" /><path d=\"M513,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"625\" y1=\"79\" x2=\"635\" y2=\"79\" /><path d=\"M635,79 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"380\" y=\"135\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M 蛋白识别乳腺癌细胞膜蛋白 → 到达乳腺组织</text><text x=\"380\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图乙 M 基因与载体酶切位点</text><rect x=\"60\" y=\"195\" width=\"640\" height=\"34\" /><text x=\"380\" y=\"217\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M基因模板链 5'-AGCTTCCA……GCGA-3'</text><rect x=\"60\" y=\"235\" width=\"640\" height=\"34\" /><text x=\"380\" y=\"257\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >非模板链 3'-AGGT……CGCTCTAG-5'</text><text x=\"380\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >载体启动子与终止子之间：BclI、EcoRI、HindIII、BamHI 位点</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"300\" viewBox=\"0 0 760 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"380\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图甲 实验设计</text><rect x=\"25\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"81\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >股骨骨髓</text><rect x=\"147\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"203\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >①巨噬细胞</text><rect x=\"269\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"325\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >转入M基因载体</text><rect x=\"391\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"447\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >表达M蛋白</text><rect x=\"513\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"569\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >膜包裹药物</text><rect x=\"635\" y=\"55\" width=\"112\" height=\"48\" fill=\"#f2f2f2\"/><text x=\"691\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >尾静脉注射</text><line x1=\"137\" y1=\"79\" x2=\"147\" y2=\"79\" /><path d=\"M147,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"259\" y1=\"79\" x2=\"269\" y2=\"79\" /><path d=\"M269,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"381\" y1=\"79\" x2=\"391\" y2=\"79\" /><path d=\"M391,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"503\" y1=\"79\" x2=\"513\" y2=\"79\" /><path d=\"M513,79 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"625\" y1=\"79\" x2=\"635\" y2=\"79\" /><path d=\"M635,79 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"380\" y=\"135\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M 蛋白识别乳腺癌细胞膜蛋白 → 到达乳腺组织</text><text x=\"380\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图乙 M 基因与载体酶切位点</text><rect x=\"60\" y=\"195\" width=\"640\" height=\"34\" /><text x=\"380\" y=\"217\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M基因模板链 5'-AGCTTCCA……GCGA-3'</text><rect x=\"60\" y=\"235\" width=\"640\" height=\"34\" /><text x=\"380\" y=\"257\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >非模板链 3'-AGGT……CGCTCTAG-5'</text><text x=\"380\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >载体启动子与终止子之间：BclI、EcoRI、HindIII、BamHI 位点</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26重庆）研究者用改造过的巨噬细胞膜包裹药物治疗患乳腺癌的小鼠，实验设计如图甲所示（小鼠股骨分离骨髓诱导分化①得巨噬细胞，转入携带M基因的载体表达M蛋白，分离细胞膜包裹药物，尾静脉注射到达乳腺组织，M蛋白识别乳腺癌细胞膜蛋白）。（1）过程①获得的巨噬细胞来源于小鼠骨髓中的____。（2）据下表所示，最适合被M蛋白识别的膜蛋白是____（乳腺癌细胞高表达H蛋白、T蛋白；上皮细胞高表达R蛋白、E蛋白；成纤维细胞高表达F蛋白、T蛋白）。（3）图乙是限制酶酶切后的M基因序列、载体部分结构及酶切位点（不考虑未标明序列；酶切后M基因模板链5'-AGCTTCCA……GCGA-3'，非模板链3'-AGGT……CGCTCTAG-5'；载体启动子与终止子之间有BclI、EcoRI、HindIII、BamHI位点及相应序列）。要构建正确的重组载体，用于切割载体的限制酶应是____。载体与M基因片段连接时需使用的酶是____。（4）研究者将上述重组载体转入巨噬细胞后，能检测到M基因但没有M蛋白。因此研究者更换了载体的启动子，成功获得了表达M蛋白的巨噬细胞。更换启动子可使M基因表达的原因是____。（5）研究者用含有M蛋白的巨噬细胞膜包裹药物治疗乳腺癌小鼠，结果显示：同样的药物，用含M蛋白的巨噬细胞膜包裹的治疗效果优于未改造的巨噬细胞膜包裹的治疗效果，前者的优点是____（多选）。A.保护药物不被降解 B.可靶向乳腺癌细胞 C.降低药物对健康细胞的毒性 D.可吞噬乳腺癌细胞。",
+   "subject": "生物",
+   "tags": [
+    "巨噬细胞膜",
+    "靶向治疗"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：还原糖作碳源/能源；蒸煮为消毒；28℃最适生长，密封促酒精发酵；EcoRI在基因内不能用，MfeI黏性末端与EcoRI兼容且载体有MfeI位点，引物2引入MfeI。",
+   "answer": "（1）碳源（或碳源和能源物质）。（2）消毒；酒曲中的微生物失活。（3）28℃是酵母菌的最适生长温度，有利于酵母菌快速增殖，扩大菌种数量；无氧呼吸（酒精发酵）；升高。（4）①MfeI。②不可以；α-淀粉酶基因的序列内部存在EcoRI的酶切位点，用EcoRI酶切后目的基因会断裂。",
+   "checkpointTags": [
+    "发酵与传统发酵技术",
+    "无菌技术",
+    "PCR 技术",
+    "基因表达载体的构建",
+    "基因表达载体构建图的分析"
+   ],
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26甘肃）甜醅是西北地区的传统小吃，可由燕麦发酵而成。燕麦经清洗、浸泡、蒸煮、摊凉后，加入酒曲（含酵母菌等微生物）发酵，即可制成甜醅。回答下列问题。（1）燕麦中的淀粉被淀粉酶水解成还原糖，为酵母菌提供____。（2）甜醅制作时，蒸煮原料的操作属于无菌技术中的____；加入酒曲前摊凉是为了避免原料温度过高导致____。（3）发酵初期，需要将温度控制在28℃左右是因为____；发酵后期，密封发酵容器可促进酵母菌的____，使乙醇含量____。（4）为了推动甜醅的工业化生产，研发人员利用基因工程技术从甜醅中克隆了α-淀粉酶基因，构建了表达载体。实验所用载体结构、引物设计图和限制酶识别序列及酶切位点如下（载体含卡那霉素抗性基因、启动子、MfeI、BamHI、HindIII、EcoRI位点、终止子；α-淀粉酶基因转录方向向右，基因内有EcoRI位点，引物1位于基因左端、引物2位于基因右端；EcoRI识别5'-GAATTC-3'，HindIII识别5'-AAGCTT-3'，BamHI识别5'-GGATCC-3'，MfeI识别5'-CAATTG-3'）。①在设计α-淀粉酶引物序列时，为了将目的基因正确插入表达载体，引物1的5'端引入了BamHI识别序列，引物2的5'端需引入____酶的识别序列。②构建成功的重组质粒，用BamHI和EcoRI双酶切____（填“可以”或“不可以”）切割出完整的α-淀粉酶基因。理由是____。",
+   "subject": "生物",
+   "tags": [
+    "传统发酵",
+    "引物设计"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：预冷乙醇沉淀DNA，液氮抑制DNA酶；混合样本消除单株遗传背景差异；特异条带说明多一对引物结合位点；TA克隆载体3'端加T；长引物与高退火温度提高特异性。",
+   "answer": "(1)沉淀DNA；降低DNA酶的活性。(2)遗传背景（单株存在个体差异）；无菌水；B。(3)A；重组DNA。(4)DNA marker（DNA相对分子质量标准物）；引物长度（变长）。",
+   "checkpointTags": [
+    "目的基因的筛选与获取",
+    "PCR 技术",
+    "目的基因的检测与鉴定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"290\" viewBox=\"0 0 680 290\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"155\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图1 随机引物 PCR</text><rect x=\"60\" y=\"50\" width=\"190\" height=\"190\" /><text x=\"95\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >有籽组</text><rect x=\"77\" y=\"95\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"77\" y=\"140\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"77\" y=\"190\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><text x=\"160\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >无籽组</text><rect x=\"142\" y=\"95\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"142\" y=\"140\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"142\" y=\"165\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"142\" y=\"190\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><line x1=\"300\" y1=\"168\" x2=\"255\" y2=\"168\" /><path d=\"M255,168 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"310\" y=\"172\" font-size=\"13\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >特异性条带</text><text x=\"495\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图2 PCR 重扩增</text><rect x=\"400\" y=\"50\" width=\"190\" height=\"190\" /><text x=\"435\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M</text><rect x=\"417\" y=\"85\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"115\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"145\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"175\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"205\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><text x=\"500\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >无籽组</text><rect x=\"482\" y=\"145\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><text x=\"565\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >有籽组</text><text x=\"340\" y=\"275\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M 为标准 DNA（DNA marker）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"290\" viewBox=\"0 0 680 290\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"155\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图1 随机引物 PCR</text><rect x=\"60\" y=\"50\" width=\"190\" height=\"190\" /><text x=\"95\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >有籽组</text><rect x=\"77\" y=\"95\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"77\" y=\"140\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"77\" y=\"190\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><text x=\"160\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >无籽组</text><rect x=\"142\" y=\"95\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"142\" y=\"140\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"142\" y=\"165\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"142\" y=\"190\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><line x1=\"300\" y1=\"168\" x2=\"255\" y2=\"168\" /><path d=\"M255,168 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"310\" y=\"172\" font-size=\"13\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >特异性条带</text><text x=\"495\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图2 PCR 重扩增</text><rect x=\"400\" y=\"50\" width=\"190\" height=\"190\" /><text x=\"435\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M</text><rect x=\"417\" y=\"85\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"115\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"145\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"175\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><rect x=\"417\" y=\"205\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><text x=\"500\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >无籽组</text><rect x=\"482\" y=\"145\" width=\"36\" height=\"7\" fill=\"black\" stroke=\"none\"/><text x=\"565\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >有籽组</text><text x=\"340\" y=\"275\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >M 为标准 DNA（DNA marker）</text></g></svg>",
+   "id": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx2-2026-zhenti-huibian-xuanbisan-bio",
+   "province": "全国",
+   "score": 12,
+   "source": "2026真题汇编大题版（选择性必修三）（生物）",
+   "stem": "（26浙江6）科研人员取无籽和有籽葡萄植株若干，分别提取单株基因组DNA，取等量混合后，分别构建无籽组和有籽组样本库。利用A、T、G、C随机组合且长度为10个碱基的随机引物，对无籽组和有籽组进行PCR扩增，获得与无籽性状相关的特异性DNA条带，以便于无籽葡萄的快速筛选。已知随机引物在葡萄基因组DNA上有若干结合位点。回答下列问题：（图1电泳：无籽组比有籽组多一条特异性条带，箭头所指；图2重扩增：无籽组有条带、有籽组无，M为标准DNA）(1)基因组DNA的提取：葡萄叶片用液氮速冻后研磨成粉末状，添加提取液后离心，最后在上清液中加入预冷的乙醇溶液，用于____。在提取中，液氮速冻叶片的作用是使组织脆化以便于研磨，及____以保证DNA的完整性。(2)PCR扩增：为更准确获得与无籽基因相关的DNA条带，实验中需对无籽组和有籽组的样本库而非单株进行分析，原因是为了消除____的干扰。制备50μL PCR反应体系时，若试剂总量不足50μL，需添加____补足。用某一种随机引物进行PCR，电泳结果如图1所示，下列叙述正确的是____。A.与有籽葡萄相比，无籽葡萄的基因组DNA所含有的碱基对数量更多 B.与有籽葡萄相比，无籽葡萄的基因组DNA上可能多2个该引物的结合位点 C.若在该引物的5'端增加3个碱基，则扩增出的DNA条带会增加3个碱基对 D.若在该引物的3'端增加3个碱基，则扩增出的DNA条带会增加6个碱基对。(3)特异性条带DNA的测序：已知Taq DNA聚合酶会在合成的DNA链3'端非特异性多加1个A。为使PCR扩增出的DNA能与克隆载体连接，克隆载体经限制酶切割产生平末端后，需要____（A.在3'端加1个T B.在5'端加1个T C.在3'端加1个A D.在5'端加1个A）。回收图1箭头所指特异性条带DNA，连接到克隆载体形成____，经克隆后测序。(4)PCR重扩增：根据测定的DNA两端序列再设计长度为24个碱基的1对引物，对无籽组和有籽组进行PCR重扩增，电泳结果如图2所示。通过与____比对，可推测扩增出的DNA大小。与用随机引物扩增相比，PCR重扩增的特异性显著增强，其原因是提高了退火温度以及____。",
+   "subject": "生物",
+   "tags": [
+    "随机引物PCR",
+    "DNA提取"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  }
+ ]
+}

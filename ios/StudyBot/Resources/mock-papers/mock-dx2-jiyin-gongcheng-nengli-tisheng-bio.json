@@ -1,0 +1,641 @@
+{
+ "answerNote": "原卷无参考答案，全部自解录入（自解答案）；图题已转述图意并重绘figureSvg。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 94,
+  "year": 2021
+ },
+ "questions": [
+  {
+   "analysis": "自解（原卷无答案）：胃蛋白酶最适pH约1.5，测最适温度须在酸性条件下进行；其余实验不需酸性条件。",
+   "answer": "C",
+   "checkpointTags": [
+    "目的基因的筛选与获取"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-1",
+   "no": "1",
+   "options": [
+    "A. DNA粗提取实验中利用冷酒精使鸡血细胞中的DNA析出",
+    "B. 鉴定花生子叶中的脂肪时用盐酸洗去多余染液",
+    "C. 测定胃蛋白酶催化蛋白质水解的最适温度",
+    "D. 用酒精提取菠菜叶片中的光合色素"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "为达到实验目的，必须在酸性条件下进行的实验是(　　)",
+   "subject": "生物",
+   "tags": [
+    "酶",
+    "实验条件"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：BamHI与BglII切割后黏性末端均为GATC，片段两端可互补连接成环，故不能同时用；其余组合两端末端不同。",
+   "answer": "D",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "限制酶切割与黏性末端的连接",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"140\" viewBox=\"0 0 680 140\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"15\" fill=\"black\" stroke=\"none\">BamHI ↓GGATCC；EcoRI ↓GAATTC；HindIII ↓AAGCTT；BglII ↓AGATCT</text><text x=\"20\" y=\"100\" font-size=\"15\" fill=\"black\" stroke=\"none\">目的基因左侧：EcoRI、BamHI位点；右侧：BglII、HindIII位点</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"140\" viewBox=\"0 0 680 140\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"15\" fill=\"black\" stroke=\"none\">BamHI ↓GGATCC；EcoRI ↓GAATTC；HindIII ↓AAGCTT；BglII ↓AGATCT</text><text x=\"20\" y=\"100\" font-size=\"15\" fill=\"black\" stroke=\"none\">目的基因左侧：EcoRI、BamHI位点；右侧：BglII、HindIII位点</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-3",
+   "no": "3",
+   "options": [
+    "A. EcoRⅠ和HindⅢ",
+    "B. EcoRⅠ和BglⅡ",
+    "C. BamHⅠ和HindⅢ",
+    "D. BamHⅠ和BglⅡ"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "限制酶可辨识并切割DNA分子上特定的核苷酸碱基序列。下图依次为四种限制酶BamHⅠ、EcoRⅠ、HindⅢ以及BglⅡ的切割位点和辨识序列（BamHI：G↓GATCC，EcoRI：G↓AATTC，HindIII：A↓AGCTT，BglII：A↓GATCT；目的基因左侧有EcoRI、BamHI位点，右侧有BglII、HindIII位点）。为防止酶切后含目的基因的DNA片段自身连接成环状，下列不能同时切割目的基因的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "黏性末端",
+    "双酶切"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：过程Ⅰ为逆转录，需逆转录酶而非耐高温DNA聚合酶，C错；GC含量高结合牢固需更高复性温度；n次循环引物B用量为1+2+…+2^(n-1)=2^n-1（题面2n-1为上标排版）。",
+   "answer": "C",
+   "checkpointTags": [
+    "目的基因的筛选与获取",
+    "PCR 技术"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-5",
+   "no": "5",
+   "options": [
+    "A. 设计扩增目的基因的引物时需考虑表达载体的序列",
+    "B. GC含量高的引物在与模板链结合时，需要更高的温度",
+    "C. 过程Ⅰ需要加入缓冲液、原料、耐高温的DNA聚合酶和引物A等",
+    "D. 过程Ⅱ拟对单链cDNA进行n次循环的扩增，理论上需要2n－1个引物B"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "RT-PCR是将RNA逆转录(RT)和cDNA的聚合酶链式扩增反应相结合的技术，可利用此技术获取目的基因，具体过程如下（过程Ⅰ以mRNA为模板、引物A合成cDNA；过程Ⅱ以单链cDNA为模板、引物B等进行PCR扩增），以下说法错误的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "RT-PCR",
+    "引物"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：需同时转入psy与crtI，A对；构建重组质粒不需核酸酶，B错；植物常用农杆菌转化法/基因枪法，显微注射用于动物受精卵，C错；PCR检测基因存在，不能检测表达，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "基因工程在植物方面的应用",
+    "将目的基因导入受体细胞",
+    "目的基因的检测与鉴定"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-6",
+   "no": "6",
+   "options": [
+    "A. 重组质粒中的目的基因含有psy基因和crtI基因",
+    "B. 构建重组质粒需要限制酶、DNA连接酶和核酸酶",
+    "C. 可通过显微注射法将目的基因导入水稻受体细胞",
+    "D. PCR既可扩增特定基因也可检测目的基因表达"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "缺乏维生素A就容易导致出现夜盲症，营养不良，甚至有一些能够威胁到生命。而β-胡萝卜素可以在人体内转化成维生素A。科学家尝试通过转基因技术生产富含胡萝卜素的大米。八氢番茄红素合酶(其基因用psy表示)和胡萝卜素脱饱和酶(其基因用crtI表示)参与β-胡萝卜素的合成。根据以上信息分析正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "转基因水稻",
+    "目的基因导入"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：表达载体应导入受精卵发育成转基因动物，导入乳腺细胞不能获得生物反应器，B错。",
+   "answer": "B",
+   "checkpointTags": [
+    "基因工程在动物方面的应用",
+    "将目的基因导入受体细胞"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-7",
+   "no": "7",
+   "options": [
+    "A. 将蜘蛛丝蛋白基因与乳腺蛋白基因的启动子等结合在一起构建成表达载体",
+    "B. 将含有丝蛋白基因的表达载体导入动物乳腺细胞中即可获得乳腺生物反应器",
+    "C. 与乳腺生物反应器相比，膀胱生物反应器不受性别等限制，受体来源更广泛",
+    "D. 转基因动物产生的生殖细胞可能含有药用蛋白基因"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "蜘蛛丝(丝蛋白)被称为“生物钢”，有着超强的抗张强度，可制成防弹背心、降落伞绳等。蜘蛛丝还可被制成人造韧带和人造肌腱。科学家研究出集中生产蜘蛛丝的方法——培育转基因羊作为乳腺生物反应器。下列有关乳腺生物反应器的说法，错误的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "乳腺生物反应器"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：蛋白质工程需通过基因工程改造基因实现，未摆脱基因工程，C错。",
+   "answer": "C",
+   "checkpointTags": [
+    "蛋白质工程的概念与基本原理",
+    "蛋白质工程的基本流程",
+    "蛋白质工程与基因工程的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"120\" viewBox=\"0 0 720 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"10\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"18\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">预期功能</text><line x1=\"105\" y1=\"61\" x2=\"129\" y2=\"61\"/><path d=\"M129 61 l-8 -4 M129 61 l-8 4\"/><rect x=\"131\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"139\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">蛋白质三维结构</text><line x1=\"226\" y1=\"61\" x2=\"250\" y2=\"61\"/><path d=\"M250 61 l-8 -4 M250 61 l-8 4\"/><rect x=\"252\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"260\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">氨基酸序列设计</text><line x1=\"347\" y1=\"61\" x2=\"371\" y2=\"61\"/><path d=\"M371 61 l-8 -4 M371 61 l-8 4\"/><rect x=\"373\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"381\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">基因DNA</text><line x1=\"468\" y1=\"61\" x2=\"492\" y2=\"61\"/><path d=\"M492 61 l-8 -4 M492 61 l-8 4\"/><rect x=\"494\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"502\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">mRNA</text><line x1=\"589\" y1=\"61\" x2=\"613\" y2=\"61\"/><path d=\"M613 61 l-8 -4 M613 61 l-8 4\"/><rect x=\"615\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"623\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">多肽链折叠</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"120\" viewBox=\"0 0 720 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"10\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"18\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">预期功能</text><line x1=\"105\" y1=\"61\" x2=\"129\" y2=\"61\"/><path d=\"M129 61 l-8 -4 M129 61 l-8 4\"/><rect x=\"131\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"139\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">蛋白质三维结构</text><line x1=\"226\" y1=\"61\" x2=\"250\" y2=\"61\"/><path d=\"M250 61 l-8 -4 M250 61 l-8 4\"/><rect x=\"252\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"260\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">氨基酸序列设计</text><line x1=\"347\" y1=\"61\" x2=\"371\" y2=\"61\"/><path d=\"M371 61 l-8 -4 M371 61 l-8 4\"/><rect x=\"373\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"381\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">基因DNA</text><line x1=\"468\" y1=\"61\" x2=\"492\" y2=\"61\"/><path d=\"M492 61 l-8 -4 M492 61 l-8 4\"/><rect x=\"494\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"502\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">mRNA</text><line x1=\"589\" y1=\"61\" x2=\"613\" y2=\"61\"/><path d=\"M613 61 l-8 -4 M613 61 l-8 4\"/><rect x=\"615\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"623\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">多肽链折叠</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-9",
+   "no": "9",
+   "options": [
+    "A. a、b过程分别是转录、翻译",
+    "B. 蛋白质工程中对蛋白质分子结构的了解是非常关键的工作",
+    "C. 蛋白质工程是完全摆脱基因工程技术的一项全新的生物工程技术",
+    "D. 蛋白质工程中可能构建出一种全新的基因"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "下图表示蛋白质工程的操作过程（预期功能→蛋白质三维结构→分子设计氨基酸序列→DNA合成基因→转录mRNA→翻译多肽链→折叠），相关说法不正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "蛋白质工程"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：蛋白质工程先依据预期功能设计蛋白质结构/模拟肽，再合成基因。",
+   "answer": "C",
+   "checkpointTags": [
+    "蛋白质工程的概念与基本原理",
+    "蛋白质工程的基本流程"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-10",
+   "no": "10",
+   "options": [
+    "A. 合成编码目的肽的DNA片段",
+    "B. 构建含目的肽DNA片段的表达载体",
+    "C. 依据P1氨基酸序列设计多条模拟肽",
+    "D. 筛选出具有优良活性的模拟肽作为目的肽"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "从某海洋动物中获得一基因，其表达产物为一种抗菌体和溶血性均较强的多肽P1。目前在P1的基础上研发抗菌性强但溶血性弱的多肽药物，首先要做的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "蛋白质工程设计"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：逆转录原料为四种脱氧核苷酸，A错；重组需限制酶与DNA连接酶，B对；农杆菌转化法用于植物，C错；翻译涉及mRNA、tRNA含A、U、G、C，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "基因工程操作程序的综合分析",
+    "目的基因的筛选与获取",
+    "基因表达载体的构建"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-11",
+   "no": "11",
+   "options": [
+    "A. ①过程需要的酶是逆转录酶，原料是A、U、G、C",
+    "B. ②要用限制酶切断质粒DNA，再用DNA连接酶将目的基因与质粒连接在一起",
+    "C. 如果受体细胞是动物细胞，③过程可以用农杆菌转化法",
+    "D. 参与④过程的物质不含有A、U、G、C"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "人们试图利用基因工程的方法，用乙种生物生产甲种生物的一种蛋白质。生产流程如下：甲生物的蛋白质→mRNA—①→目的基因—②→与质粒DNA重组—③→导入乙细胞—④→获得甲生物的蛋白质。下列说法正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "基因工程流程"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：D中E切点在0.3、4.5处得0.3、4.2、1.7 kb；H在1.0处得1.0、5.2 kb；P在3.6、5.0处得3.6、1.4、1.2 kb，与电泳结果一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"175\" viewBox=\"0 0 700 175\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"15\" fill=\"black\" stroke=\"none\">电泳片段(kb)：E 4.2/1.7/0.3；H 5.2/1.0；P 3.6/1.4/1.2</text><text x=\"20\" y=\"95\" font-size=\"14\" fill=\"black\" stroke=\"none\">选项切点位置（片段长）：A H-E-P-E-P；B E-H-P-E-H；C E-H-P-H-P；D E-H-P-E-P</text><text x=\"20\" y=\"140\" font-size=\"14\" fill=\"black\" stroke=\"none\">各选项相邻切点距离依次为0.3、0.7、2.6、0.9、0.5、1.2 kb</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"175\" viewBox=\"0 0 700 175\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"15\" fill=\"black\" stroke=\"none\">电泳片段(kb)：E 4.2/1.7/0.3；H 5.2/1.0；P 3.6/1.4/1.2</text><text x=\"20\" y=\"95\" font-size=\"14\" fill=\"black\" stroke=\"none\">选项切点位置（片段长）：A H-E-P-E-P；B E-H-P-E-H；C E-H-P-H-P；D E-H-P-E-P</text><text x=\"20\" y=\"140\" font-size=\"14\" fill=\"black\" stroke=\"none\">各选项相邻切点距离依次为0.3、0.7、2.6、0.9、0.5、1.2 kb</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-12",
+   "no": "12",
+   "options": [
+    "A. H、E、P、E、P",
+    "B. E、H、P、E、H",
+    "C. E、H、P、H、P",
+    "D. E、H、P、E、P"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "限制酶能识别特定的DNA序列并进行剪切，不同的限制酶可以对不同的核酸序列进行剪切。现用E、H、P三种不同的限制酶对一段大小为6.2 kb的线状DNA进行剪切后，用凝胶电泳分离各核酸片段，实验结果如图所示（E切得4.2、1.7、0.3 kb；H切得5.2、1.0 kb；P切得3.6、1.4、1.2 kb；E+H切得3.5、1.7、0.7、0.3 kb；E+P切得3.3、1.2、0.9、0.5、0.3 kb；H+P切得2.6、1.4、1.2、1.0 kb），这3种不同的限制酶在此DNA片段上相应切点的位置是(　　)（各选项切点自左端起相邻距离依次为0.3、0.7、2.6、0.9、0.5、1.2 kb）",
+   "subject": "生物",
+   "tags": [
+    "酶切图谱",
+    "电泳"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：Cas9切割DNA磷酸二酯键，C对；sgRNA起引导作用非翻译模板，A错；sgRNA仅部分序列与靶序列互补，B错；编辑后基因仍可转录表达，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "基因工程操作程序的综合分析",
+    "限制性内切核酸酶"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-13",
+   "no": "13",
+   "options": [
+    "A. sgRNA是合成Cas9酶的模板",
+    "B. sgRNA的碱基序列与靶基因碱基序列能够全部互补",
+    "C. Cas9酶可在特定切割位点断裂核苷酸之间的磷酸二酯键",
+    "D. B基因被编辑后因不能转录而无法表达相关蛋白质"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "基因编辑是指将外源DNA片段导入到细胞染色体特定位点或删除基因内部的片段，定点改造基因，获得预期的生物体基因序列发生遗传改变的技术。对某生物B基因进行编辑的过程如下（Cas9酶在sgRNA1、sgRNA2指引下切除B基因Ⅱ片段，Ⅰ与Ⅲ连接），该过程中用sgRNA可指引Cas9酶(一种能切割DNA的酶)结合到特定的切割位点。下列叙述正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "CRISPR",
+    "基因编辑"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：突变酶由蛋白质工程定向改造基因获得，非自然基因突变，A错；Tm是半数变性温度非最适温度，B错；二硫键增多改变空间结构提高热稳定性，C对；关键是形成二硫键而非仅改变位置，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "蛋白质工程的概念与基本原理",
+    "蛋白质工程的基本流程"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-14",
+   "no": "14",
+   "options": [
+    "A. 突变酶的出现是基因突变的结果",
+    "B. 突变酶F的最适温度为65.5℃",
+    "C. 溶菌酶热稳定性的提高可能与其空间结构的改变有关",
+    "D. 溶菌酶热稳定性的提高，是通过改变半胱氨酸的位置实现的"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "在研究溶菌酶时，科研人员通过蛋白质工程来设计改变酶的构象，得到了多种突变酶，并测得50%的酶发生变性时的温度(Tm)，部分结果见下表。野生型T4溶菌酶：Cys51、Cys97，无二硫键，Tm 41.9℃；突变酶C：Cys21、Cys143，1个二硫键，Tm 52.9℃；突变酶F：Cys3、Cys9、Cys21、Cys142、Cys164，3个二硫键，Tm 65.5℃。注：Cys上角的数字表示半胱氨酸在肽链的位置。下列有关叙述正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "蛋白质工程",
+    "二硫键"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：胚胎移植供受体需同种或近缘，家畜不能为熊猫代孕，B错。",
+   "answer": "B",
+   "checkpointTags": [
+    "胚胎移植",
+    "基因工程在医药健康领域的应用",
+    "蛋白质工程的概念与基本原理"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-15",
+   "no": "15",
+   "options": [
+    "A. 植物组织培养技术可用于转基因植物的培育",
+    "B. 胚胎移植技术可用于家畜为熊猫等濒危动物代孕",
+    "C. 单克隆抗体技术可用于制备治疗癌症的“生物导弹”",
+    "D. 蛋白质工程可用于改造自然界现有的蛋白质"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "现代生物技术应用的叙述，不正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "胚胎移植",
+    "生物技术应用"
+   ],
+   "type": "单选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：基本工具酶为限制酶与DNA连接酶，A对；连接需末端互补/平末端，B错；载体须有标记基因，C对；自身DNA被甲基化保护不被切割，D错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "DNA 连接酶",
+    "基因进入受体细胞的载体"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-16",
+   "no": "16",
+   "options": [
+    "A. 基因工程中的工具酶有限制性内切核酸酶和DNA连接酶",
+    "B. DNA连接酶可将任意的DNA片段通过形成磷酸二酯键而连接起来",
+    "C. 质粒上必须有标记基因才可作为载体",
+    "D. 限制性内切核酸酶一般不仅仅能切割外源DNA，也能切割自身的DNA分子"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "下列关于基因工程中的基本工具的说法中，正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "基因工程工具"
+   ],
+   "type": "多选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：T-DNA内标记为潮霉素抗性基因，筛选水稻细胞应加潮霉素；卡那霉素抗性基因在T-DNA外，用于筛选农杆菌，C不正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "基因工程在植物方面的应用",
+    "将目的基因导入受体细胞",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"120\" viewBox=\"0 0 720 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"10\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"18\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">B-Luc融合基因+启动子*</text><line x1=\"105\" y1=\"61\" x2=\"129\" y2=\"61\"/><path d=\"M129 61 l-8 -4 M129 61 l-8 4\"/><rect x=\"131\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"139\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">表达载体(T-DNA)</text><line x1=\"226\" y1=\"61\" x2=\"250\" y2=\"61\"/><path d=\"M250 61 l-8 -4 M250 61 l-8 4\"/><rect x=\"252\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"260\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">农杆菌</text><line x1=\"347\" y1=\"61\" x2=\"371\" y2=\"61\"/><path d=\"M371 61 l-8 -4 M371 61 l-8 4\"/><rect x=\"373\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"381\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">水稻愈伤组织</text><line x1=\"468\" y1=\"61\" x2=\"492\" y2=\"61\"/><path d=\"M492 61 l-8 -4 M492 61 l-8 4\"/><rect x=\"494\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"502\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">水稻幼苗</text><line x1=\"589\" y1=\"61\" x2=\"613\" y2=\"61\"/><path d=\"M613 61 l-8 -4 M613 61 l-8 4\"/><rect x=\"615\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"623\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">转基因植物</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"120\" viewBox=\"0 0 720 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"10\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"18\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">B-Luc融合基因+启动子*</text><line x1=\"105\" y1=\"61\" x2=\"129\" y2=\"61\"/><path d=\"M129 61 l-8 -4 M129 61 l-8 4\"/><rect x=\"131\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"139\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">表达载体(T-DNA)</text><line x1=\"226\" y1=\"61\" x2=\"250\" y2=\"61\"/><path d=\"M250 61 l-8 -4 M250 61 l-8 4\"/><rect x=\"252\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"260\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">农杆菌</text><line x1=\"347\" y1=\"61\" x2=\"371\" y2=\"61\"/><path d=\"M371 61 l-8 -4 M371 61 l-8 4\"/><rect x=\"373\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"381\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">水稻愈伤组织</text><line x1=\"468\" y1=\"61\" x2=\"492\" y2=\"61\"/><path d=\"M492 61 l-8 -4 M492 61 l-8 4\"/><rect x=\"494\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"502\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">水稻幼苗</text><line x1=\"589\" y1=\"61\" x2=\"613\" y2=\"61\"/><path d=\"M613 61 l-8 -4 M613 61 l-8 4\"/><rect x=\"615\" y=\"35\" width=\"93\" height=\"52\"/><text x=\"623\" y=\"67\" font-size=\"13\" fill=\"black\" stroke=\"none\">转基因植物</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-17",
+   "no": "17",
+   "options": [
+    "A. B基因在水稻卵细胞中不转录，可能是B基因的启动子在卵细胞中无法启动转录",
+    "B. 可从水稻体细胞和精子中提取RNA构建的cDNA文库中获得B基因中编码蛋白的序列",
+    "C. 过程②在培养基中应加入卡那霉素以检测T-DNA是否整合到水稻细胞染色体DNA上",
+    "D. 在鉴定和筛选转基因植株时，可以检测加入荧光素的该植株卵细胞中是否发出荧光"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "B基因存在于水稻基因组中，仅在体细胞和精子中正常表达，在卵细胞中不转录。为研究B基因表达对卵细胞的影响，设计了如下实验来获取能够在卵细胞中表达B基因的转基因植株（B基因编码序列与Luc基因构成B-Luc融合基因，置于可在卵细胞启动转录的启动子*下游，表达载体T-DNA区含潮霉素抗性基因，T-DNA外有卡那霉素抗性基因，经农杆菌转化水稻愈伤组织，鉴定筛选得转基因植物；Luc基因表达的荧光素酶能催化荧光素产生荧光）。下列关于该实验的叙述，不正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "农杆菌转化",
+    "标记基因"
+   ],
+   "type": "多选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：酶A切质粒2处，每处产生2个游离磷酸基团，共4个，A对；酶A切破坏氨苄抗性且质粒被切成多段，B错；酶B、C插入破坏四环素抗性，不能在四环素培养基生长，C错；双酶切两端不同可防自环，D对。",
+   "answer": "AD",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"270\" viewBox=\"0 0 720 270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"170\" cy=\"130\" r=\"90\"/><circle cx=\"170\" cy=\"130\" r=\"60\"/><text x=\"125\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\">pBR322</text><text x=\"30\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">氨苄青霉素抗性基因（酶A）</text><text x=\"235\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">四环素抗性基因</text><text x=\"250\" y=\"135\" font-size=\"13\" fill=\"black\" stroke=\"none\">酶B、酶A、酶C</text><text x=\"60\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\">启动子</text><text x=\"360\" y=\"90\" font-size=\"13\" fill=\"black\" stroke=\"none\">目的基因：酶B—[目的基因]—酶C，酶A位点在基因左侧外</text><rect x=\"420\" y=\"105\" width=\"180\" height=\"28\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"270\" viewBox=\"0 0 720 270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"170\" cy=\"130\" r=\"90\"/><circle cx=\"170\" cy=\"130\" r=\"60\"/><text x=\"125\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\">pBR322</text><text x=\"30\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">氨苄青霉素抗性基因（酶A）</text><text x=\"235\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">四环素抗性基因</text><text x=\"250\" y=\"135\" font-size=\"13\" fill=\"black\" stroke=\"none\">酶B、酶A、酶C</text><text x=\"60\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\">启动子</text><text x=\"360\" y=\"90\" font-size=\"13\" fill=\"black\" stroke=\"none\">目的基因：酶B—[目的基因]—酶C，酶A位点在基因左侧外</text><rect x=\"420\" y=\"105\" width=\"180\" height=\"28\"/></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-18",
+   "no": "18",
+   "options": [
+    "A. 图中的质粒用酶A切割后，会产生4个游离的磷酸基团",
+    "B. 在构建重组质粒时，可用酶A和酶C切割质粒和目的基因",
+    "C. 成功导入目的基因的大肠杆菌可在含四环素的培养基中生长",
+    "D. 若用酶B和酶C切割，可以避免质粒的自身环化"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "某实验小组利用下图所示质粒和目的基因来构建基因表达载体，将目的基因导入大肠杆菌细胞并表达（质粒pBR322的氨苄青霉素抗性基因内有酶A位点，四环素抗性基因内依次有酶B、酶A、酶C位点；目的基因左侧依次有酶B、酶A位点，右侧有酶C位点）。下列叙述正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "双酶切",
+    "抗性筛选"
+   ],
+   "type": "多选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：完全酶切4个片段总长7.0 kb，环状DNA有4个切点，A对；延长时间或增加酶浓度使酶切更充分，更不易得不充分酶切的图乙，B、D错；限制酶主要来自原核生物、本质蛋白质，C对。故错误的是BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "目的基因的检测与鉴定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"150\" viewBox=\"0 0 700 150\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"30\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\">甲（完全酶切）：4.0、1.5、1.0、0.5 kb</text><text x=\"30\" y=\"110\" font-size=\"14\" fill=\"black\" stroke=\"none\">乙（不充分酶切）：7.0、6.0、4.5、4.0、3.0、2.5、2.0、1.5、1.0、0.5 kb</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"150\" viewBox=\"0 0 700 150\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"30\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\">甲（完全酶切）：4.0、1.5、1.0、0.5 kb</text><text x=\"30\" y=\"110\" font-size=\"14\" fill=\"black\" stroke=\"none\">乙（不充分酶切）：7.0、6.0、4.5、4.0、3.0、2.5、2.0、1.5、1.0、0.5 kb</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-19",
+   "no": "19",
+   "options": [
+    "A. 该DNA分子全长至少为7 kb，该DNA分子中至少含有4个EcoRⅠ酶切位点",
+    "B. 反应时间越长，得到图乙结果的可能性越大",
+    "C. 限制性内切核酸酶主要来自原核生物，化学本质都是蛋白质",
+    "D. 适当增加EcoRⅠ浓度，更可能得到图乙的结果"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "图甲表示某环型DNA分子经限制性内切核酸酶(EcoRⅠ)完全酶切后的片段电泳结果（4.0、1.5、1.0、0.5 kb）。若改变条件使其酶切不充分就有可能获得如图乙所示的电泳结果（7.0、6.0、4.5、4.0、3.0、2.5、2.0、1.5、1.0、0.5 kb，kb即千个碱基对）。下列叙述错误的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "酶切电泳"
+   ],
+   "type": "多选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：两引物结合两条模板链并作为延伸起点，A对；复性温度低于Tm利于结合，B对；引物2的Tm高，GC含量较高，C对；缩短引物降低Tm，D对。",
+   "answer": "ABCD",
+   "checkpointTags": [
+    "PCR 技术"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"280\" viewBox=\"0 0 640 280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"80\" y1=\"230\" x2=\"600\" y2=\"230\"/><line x1=\"80\" y1=\"230\" x2=\"80\" y2=\"30\"/><text x=\"560\" y=\"255\" font-size=\"16\" fill=\"black\" stroke=\"none\">温度/℃</text><text x=\"20\" y=\"60\" font-size=\"13\" fill=\"black\" stroke=\"none\">变性DNA/总DNA</text><path d=\"M180 230 Q260 225 285 115 Q300 45 380 40\"/><path d=\"M360 230 Q440 225 465 115 Q480 45 560 40\"/><text x=\"200\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\">引物1</text><text x=\"470\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\">引物2</text><text x=\"265\" y=\"255\" font-size=\"16\" fill=\"black\" stroke=\"none\">72</text><text x=\"445\" y=\"255\" font-size=\"16\" fill=\"black\" stroke=\"none\">80</text><line x1=\"80\" y1=\"125\" x2=\"465\" y2=\"125\" stroke-dasharray=\"5 4\"/><text x=\"35\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\">0.5</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"280\" viewBox=\"0 0 640 280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"80\" y1=\"230\" x2=\"600\" y2=\"230\"/><line x1=\"80\" y1=\"230\" x2=\"80\" y2=\"30\"/><text x=\"560\" y=\"255\" font-size=\"16\" fill=\"black\" stroke=\"none\">温度/℃</text><text x=\"20\" y=\"60\" font-size=\"13\" fill=\"black\" stroke=\"none\">变性DNA/总DNA</text><path d=\"M180 230 Q260 225 285 115 Q300 45 380 40\"/><path d=\"M360 230 Q440 225 465 115 Q480 45 560 40\"/><text x=\"200\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\">引物1</text><text x=\"470\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\">引物2</text><text x=\"265\" y=\"255\" font-size=\"16\" fill=\"black\" stroke=\"none\">72</text><text x=\"445\" y=\"255\" font-size=\"16\" fill=\"black\" stroke=\"none\">80</text><line x1=\"80\" y1=\"125\" x2=\"465\" y2=\"125\" stroke-dasharray=\"5 4\"/><text x=\"35\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\">0.5</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-20",
+   "no": "20",
+   "options": [
+    "A. 两引物分别与DNA的两条互补单链结合，是子链延伸的起点",
+    "B. PCR过程中，复性温度应低于引物的Tm值以提高PCR效率",
+    "C. 若两引物的脱氧核苷酸数相同，推测引物2的(G＋C)含量较高",
+    "D. 适当减少引物2的脱氧核苷酸数，可使其Tm值接近引物1"
+   ],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "根据某基因上游和下游的碱基序列，设计合成了用于该基因PCR的两段引物(单链DNA)。引物与该基因变性DNA(单链DNA)结合为双链DNA的过程称为复性。下图是两引物的Tm(引物熔解温度，即50%的引物与其互补序列形成双链DNA分子时的温度)测定结果（引物1的Tm为72℃，引物2的Tm为80℃），以下分析正确的是(　　)",
+   "subject": "生物",
+   "tags": [
+    "引物Tm",
+    "PCR复性"
+   ],
+   "type": "多选题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：EcoRV产生平末端；Taq产物带A尾，载体加T尾互补连接；P3的tetr被破坏、ampr完整，故B类（氨苄＋、四环素－）为重组菌；甲丙跨目的基因鉴定正确插入，反向插入时甲乙相向扩增400 bp。",
+   "answer": "(1)平。(2)胸腺嘧啶（T）；DNA连接。(3)B；A类导入了未重组的质粒P0（空载体），C类未导入质粒。(4)甲和丙；该菌落质粒中目的基因反向插入，使另外一对引物（甲和乙）相向且相距400 bp而扩增出400 bp片段。",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "DNA 连接酶",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"185\" viewBox=\"0 0 720 185\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"14\" fill=\"black\" stroke=\"none\">P0（tetr、ampr）—EcoRV切开→P1—酶处理→P2；P2+目的基因片段→P3</text><text x=\"20\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">图2引物：甲（载体区，指向目的基因）、乙（目的基因内）、丙（载体区，与甲相向跨目的基因）</text><text x=\"20\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙与丙相距300 bp，丙所在区段50 bp，甲与乙相距100 bp</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"185\" viewBox=\"0 0 720 185\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"14\" fill=\"black\" stroke=\"none\">P0（tetr、ampr）—EcoRV切开→P1—酶处理→P2；P2+目的基因片段→P3</text><text x=\"20\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">图2引物：甲（载体区，指向目的基因）、乙（目的基因内）、丙（载体区，与甲相向跨目的基因）</text><text x=\"20\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙与丙相距300 bp，丙所在区段50 bp，甲与乙相距100 bp</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 11,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "图1是某基因工程中构建重组质粒的过程示意图，载体质粒P0具有四环素抗性基因(tetr)和氨苄青霉素抗性基因(ampr)（EcoRV位点位于tetr内，P0经EcoRV切开得P1，酶处理得P2，与目的基因片段连接得重组质粒P3）。请回答下列问题：(1)EcoRV酶切位点为…GAT↓ATC…/…CTA↑TAG…，EcoRV酶切出来的线性载体P1为____末端。(2)用Taq DNA聚合酶进行PCR扩增获得的目的基因片段，其两端各自带有一个腺嘌呤脱氧核苷酸。载体P1用酶处理，在两端各添加了一个碱基为____的脱氧核苷酸，形成P2；P2和目的基因片段在____酶作用下，形成重组质粒P3。(3)为筛选出含有重组质粒P3的菌落，采用含有不同抗生素的平板进行筛选，得到A、B、C三类菌落，其生长情况如表(“＋”代表生长，“－”代表不生长；无抗生素：A＋B＋C＋；氨苄青霉素：A＋B＋C－；四环素：A＋B－C－；氨苄青霉素＋四环素：A＋B－C－)。根据表中结果判断，应选择的菌落是____(填表中字母)类，另外两类菌落质粒导入情况分别是____、____。(4)为鉴定筛选出的菌落中是否含有正确插入目的基因的重组质粒，拟设计引物进行PCR鉴定。图2所示为甲、乙、丙3条引物在正确重组质粒中的相应位置（甲位于载体区指向目的基因，乙位于目的基因内，丙位于载体区与甲相向；乙与丙相距300 bp，甲与乙相距100 bp），PCR鉴定时应选择的一对引物是____。某学生尝试用图中另外一对引物从某一菌落的质粒中扩增出了400 bp片段，原因是____。",
+   "subject": "生物",
+   "tags": [
+    "TA克隆",
+    "抗性筛选",
+    "PCR鉴定"
+   ],
+   "type": "非选择题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：双酶切两端不同防自环；核移植用MⅡ期去核卵母细胞并激活重构胚；胚胎分割均等分割内细胞团，移植前同期发情处理。",
+   "answer": "(1)不相同。(2)减数分裂Ⅱ中（MⅡ中）；电激活（或化学激活，如钙离子载体、乙醇、蛋白酶合成抑制剂等）；细胞质遗传物质来自受体卵母细胞、发育环境不同、基因突变或表观遗传差异等（答出两点）。(3)内细胞团；同期发情。",
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "胚胎移植",
+    "胚胎分割",
+    "胚胎工程的综合流程分析",
+    "基因表达载体的构建"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 11,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "由牛结核分枝杆菌引起的结核病是一种人畜共患病。西北农科大成功培育出了抗结核病的转基因牛。研究中使用的sp110基因来自小鼠，该基因的表达产物能够抑制牛结核分枝杆菌的增殖。经设计，sp110基因只在转基因奶牛的巨噬细胞中表达，其牛奶中不含转基因成分。(1)为防止酶切产物自身环化，构建表达载体时可选用2种限制酶，酶切后，sp110基因形成的两个黏性末端序列____(填“相同”或“不相同”)。(2)该转基因克隆牛在核移植过程中选取的卵母细胞需要培养到____期。将转基因的细胞注入去核卵母细胞后，需要用____方法激活受体细胞，使其完成细胞分裂和发育进程。克隆出的牛犊与供体奶牛遗传物质相同，但也不是100%的复制，原因可能是____(至少答出两点)。(3)培育过程中为提高胚胎的利用率，可采用胚胎分割移植技术对囊胚的____进行均等分割，为了使胚胎移植能成功，需要对代孕奶牛进行____处理，使之与供体的生理状况保持相同。",
+   "subject": "生物",
+   "tags": [
+    "核移植",
+    "胚胎分割",
+    "胚胎移植"
+   ],
+   "type": "非选择题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：PCR第3轮起得到两端均为引物序列的目的基因片段；5轮引物A用量1+2+4+8+16=31个；含内含子的真核基因不能在大肠杆菌正确表达。",
+   "answer": "(1)从基因文库中获取（或人工合成法）。(2)四种脱氧核苷酸、耐高温的DNA聚合酶（Taq酶）等。(3)3；31；引物应与模板链互补、长度适宜、GC含量适宜、避免引物二聚体和发夹结构、两引物Tm接近等（答出2点）。(4)DNA分子的大小（及构象）。(5)不能；该目的基因含有内含子，大肠杆菌无剪接内含子的机制，不能形成成熟mRNA（且需合适的启动子等）。",
+   "checkpointTags": [
+    "目的基因的筛选与获取",
+    "PCR 技术",
+    "目的基因的检测与鉴定"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-23",
+   "no": "23",
+   "options": [],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 11,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "人类胰岛素基因位于第11号染色体上，长度8416 bp，包含3个外显子和2个内含子，人类胰岛素的氨基酸序列已知。回答相关问题：(1)利用PCR技术获取人胰岛素基因的方法如下（以11号染色体DNA为模板、引物A和B进行PCR），除了此方法外，还可以利用的方法是____。(2)利用PCR技术获取人胰岛素基因，在缓冲液中除了要添加模板和引物外，还需要添加的物质有____。(3)经过____轮循环可以得到所需的目的基因，一个DNA分子经过5轮循环，需要引物A____个，从PCR的过程和DNA分子的特点，试着写出设计引物需要注意的问题____(答出2点即可)。(4)利用琼脂糖凝胶电泳分离不同DNA分子，迁移速率取决于____。(5)利用上述方法获取的目的基因，直接构建基因表达载体后导入大肠杆菌，能不能表达出人胰岛素，判断并说明理由____。",
+   "subject": "生物",
+   "tags": [
+    "PCR",
+    "目的基因获取"
+   ],
+   "type": "非选择题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：EcoR在基因内、切质粒破坏氨苄抗性，均不能用；BclI与BamHI黏性末端均为GATC可连接，插入破坏lacZ，白色且抗氨苄为目标菌；限制酶水解磷酸二酯键、特异性识别序列；连接两处接口共形成4个磷酸二酯键，游离磷酸基团减少4个。",
+   "answer": "(1)BamHI和HindIII；BclI和HindIII。(2)氨苄青霉素和X-gal；白色。(3)C。(4)DNA连接酶；4。(5)基因工程疫苗更安全；其不含完整的病原微生物，无感染致病风险。",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "DNA 连接酶",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定",
+    "基因表达载体构建图的分析",
+    "基因工程在医药健康领域的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"185\" viewBox=\"0 0 760 185\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">质粒DUC18：氨苄青霉素抗性基因（EcoR位点）、启动子（BclI位点）、lacZ基因（BamHI、HindIII位点）</text><text x=\"20\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙肝表面抗原基因：左侧BclI、EcoR位点，基因内EcoR位点，右侧HindIII位点</text><text x=\"20\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">限制酶：EcoR G↓AATTC；BclI T↓GATCA；BamHI G↓GATCC；HindIII A↓AGCTT</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"185\" viewBox=\"0 0 760 185\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><text x=\"20\" y=\"45\" font-size=\"13\" fill=\"black\" stroke=\"none\">质粒DUC18：氨苄青霉素抗性基因（EcoR位点）、启动子（BclI位点）、lacZ基因（BamHI、HindIII位点）</text><text x=\"20\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙肝表面抗原基因：左侧BclI、EcoR位点，基因内EcoR位点，右侧HindIII位点</text><text x=\"20\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">限制酶：EcoR G↓AATTC；BclI T↓GATCA；BamHI G↓GATCC；HindIII A↓AGCTT</text></g></svg>",
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 11,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "100多年前，“疫苗之父”巴斯德开创了第一次疫苗革命，其特点是接种灭活或减毒的病原微生物。20世纪70年代开始，现代生物技术的迅猛发展开创了第二次疫苗革命，使疫苗的研制进入分子水平，图1是1986年通过基因工程制备乙型肝炎表面抗原(HBsAg)从而获得乙肝疫苗的过程（步骤①获取乙肝表面抗原基因，②③获取并切割质粒，④连接构建重组质粒，⑤导入大肠杆菌，⑥⑦筛选表达）。在如图1步骤①和③的过程中，需要用合适的限制酶切割乙肝表面抗原基因和质粒。现将乙肝表面抗原基因及质粒的部分限制酶的识别序列及位置表示为图2（质粒DUC18：氨苄青霉素抗性基因内有EcoR位点，启动子附近有BclI位点，lacZ基因内有BamHI、HindIII位点；乙肝表面抗原基因左侧有BclI、EcoR位点，基因内有EcoR位点，右侧有HindIII位点）。质粒中的启动子是质粒中基因得以正常表达所必需的部分。lacZ基因合成某种酶，该酶能将无色染料X-gal变成蓝色，最终能在无色染料X-gal的培养基上将含该基因的菌落染成蓝色。限制酶识别序列及切割位点：EcoR G↓AATTC；BclI T↓GATCA；BamHI G↓GATCC；HindIII A↓AGCTT。(1)为了避免自身环化及便于筛选，则切割质粒选用的限制酶是____，切割乙肝表面抗原基因选用的限制酶是____。(2)为筛选含有乙肝表面抗原的大肠杆菌细胞，需要将导入操作之后的大肠杆菌接种到含____的固体牛肉膏蛋白胨培养基上，挑选____的菌落纯化培养。(3)下列有关限制酶的叙述中，正确的是____。A.限制酶催化的反应类型是氧化分解反应 B.限制酶破坏的是氢键 C.一种限制酶只能识别双链DNA中某种特定的脱氧核苷酸序列 D.EcoR酶与HindIII酶相比较，EcoR酶切割后DNA片段较容易分离。(4)在图1步骤④中，使用基因工程工具酶是____。一个乙肝表面抗原基因与一个质粒重组的过程中(图1步骤④)，游离的磷酸基团数目减少____个。(5)通过基因工程生产的疫苗与灭活或减毒的病原微生物的疫苗，在安全性方面的比较结果及理由是____。",
+   "subject": "生物",
+   "tags": [
+    "乙肝疫苗",
+    "蓝白斑筛选"
+   ],
+   "type": "非选择题",
+   "year": 2021
+  },
+  {
+   "analysis": "自解（原卷无答案）：同酶切黏性末端互补；目的基因还可从基因文库获取；载体还有噬菌体/病毒；蛋白质工程依据预期功能设计；转化需感受态细胞；加工修饰形成活性结构。",
+   "answer": "(1)载体与目的基因经同一限制酶切割后产生相同的黏性末端，可通过碱基互补配对连接。(2)从基因文库中获取。(3)λ噬菌体（或动植物病毒）。(4)预期功能（及天然胰岛素的高级结构）。(5)大肠杆菌细胞壁阻碍质粒进入，需用CaCl2处理制成感受态细胞。(6)使胰岛素形成正确的空间结构（如二硫键等），才具有生物活性。",
+   "checkpointTags": [
+    "蛋白质工程的概念与基本原理",
+    "蛋白质工程的基本流程",
+    "目的基因的筛选与获取",
+    "基因进入受体细胞的载体",
+    "将目的基因导入受体细胞"
+   ],
+   "id": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-dx2-jiyin-gongcheng-nengli-tisheng-bio",
+   "province": "全国",
+   "score": 11,
+   "source": "第3章 基因工程 能力提升卷（生物）",
+   "stem": "胰岛素是治疗胰岛素依赖糖尿病的特效药物，但是天然胰岛素在人体内的寿命只有几个小时，通过蛋白质工程改变胰岛素的空间结构，以延长胰岛素的半衰期，可以得到长效胰岛素。用蛋白质工程设计长效胰岛素的生产过程如下（胰岛素结晶经X射线晶体衍射得高级结构，计算机设计新的胰岛素模型，人工合成DNA得新的胰岛素基因，在大肠杆菌或其他细胞中表达得新的胰岛素，经加工、修饰后结晶检测）。(1)基因工程中限制酶切割后的载体与目的基因能再次拼接的理由是____。(2)在基因工程中获取目的基因的方法除上述方法，还有利用PCR技术扩增和____。(3)上述基因工程中除质粒外，____也可作为载体。(4)构建新的蛋白质模型是蛋白质工程的关键，构建新的胰岛素模型的主要依据是____。(5)若用重组质粒转化大肠杆菌，一般情况下，不能直接用未处理的大肠杆菌作为受体细胞，原因是____。(6)新的胰岛素为什么还要加工、修饰？____。",
+   "subject": "生物",
+   "tags": [
+    "蛋白质工程",
+    "长效胰岛素"
+   ],
+   "type": "非选择题",
+   "year": 2021
+  }
+ ]
+}

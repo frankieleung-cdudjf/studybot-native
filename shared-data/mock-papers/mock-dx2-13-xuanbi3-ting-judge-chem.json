@@ -1,0 +1,451 @@
+{
+ "answerNote": "原卷为判断练习且无参考答案，全部逐题独立求解并复核（双验）；判断题转判断型，options为对/错，answer明确；无省份/分值信息，省份填全国、每题2分与时长75分钟为推定明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-13-xuanbi3-ting-judge-chem",
+  "province": "全国",
+  "subject": "化学",
+  "totalScore": 34,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解：错：78 g 苯为 1 mol，苯环内有 6 个 C—C σ 键，另有 6 个 C—H σ 键，共 12N_A；6N_A 只数了环内 σ 键。",
+   "answer": "B",
+   "checkpointTags": [
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "苯的结构与性质深化（取代、加成、侧链氧化对照）",
+    "物质的量与阿伏加德罗常数"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-1",
+   "no": "1",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "78 g 苯中 σ 键总数为 6N_A。",
+   "subject": "化学",
+   "tags": [
+    "苯",
+    "σ键"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：乙烯与 Br₂ 加成，碳元素化合价由 −2 升至 −1，乙烯被氧化；被还原的是 Br₂。",
+   "answer": "B",
+   "checkpointTags": [
+    "乙烯的加成反应（溴、H₂、HCl、H₂O）",
+    "氧化剂、还原剂、氧化产物、还原产物",
+    "烯烃的结构与性质深化（加成规律、加聚、氧化、顺反异构 *）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-2",
+   "no": "2",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "乙烯使溴水褪色，该反应中乙烯被还原。",
+   "subject": "化学",
+   "tags": [
+    "乙烯",
+    "加成",
+    "氧化还原"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：褪色只能说明分解产物中含有烯烃等不饱和烃，不能确定一定是乙烯，其他烯烃也能与 Br₂ 加成。",
+   "answer": "B",
+   "checkpointTags": [
+    "烃的检验与鉴别（溴水、酸性 KMnO₄）",
+    "烷烃的结构与性质深化（取代、裂化、燃烧）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-3",
+   "no": "3",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "在催化剂存在的条件下，石蜡油加强热生成的气体通入溴的四氯化碳溶液中，溶液褪色，说明石蜡油的分解产物中一定含有乙烯。",
+   "subject": "化学",
+   "tags": [
+    "石蜡油分解",
+    "烯烃检验"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：电石制得的乙炔中混有 H₂S、PH₃ 等还原性杂质，也能使溴水褪色；须先除杂（如通过硫酸铜溶液）再通入溴水。",
+   "answer": "B",
+   "checkpointTags": [
+    "炔烃与乙炔（实验室制法、加成、氧化）",
+    "烃的检验与鉴别（溴水、酸性 KMnO₄）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-4",
+   "no": "4",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "用电石和饱和食盐水反应，将生成的气体通入到溴水中，可以证明乙炔可以使溴水褪色。",
+   "subject": "化学",
+   "tags": [
+    "乙炔",
+    "除杂"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：C₃H₆ 可以是环丙烷，C₄H₈ 可以是丁烯，结构不相似；同系物须结构相似、分子组成相差若干个 CH₂，仅通式相同不够。",
+   "answer": "B",
+   "checkpointTags": [
+    "烷烃的习惯命名与同系物 *",
+    "构造异构的类型（碳链异构、位置异构、官能团异构）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-5",
+   "no": "5",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "C₃H₆ 和 C₄H₈ 一定互为同系物。",
+   "subject": "化学",
+   "tags": [
+    "同系物"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：设乙烯、丙烯物质的量分别为 x、y，则 28x+42y=28，共价单键（C—H 与 C—C 单键）数为 4x+7y，随组成变化（如全为丙烯时为 $\\frac{14}{3}N_A$），不恒为 4N_A。",
+   "answer": "B",
+   "checkpointTags": [
+    "阿伏加德罗常数判断题（NA 题型：状态、微粒种类、电子数）",
+    "烯烃的结构与性质深化（加成规律、加聚、氧化、顺反异构 *）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-6",
+   "no": "6",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "273 K、101 kPa 下，28 g 乙烯和丙烯混合物中含有共价单键的数目为 4N_A。",
+   "subject": "化学",
+   "tags": [
+    "阿伏加德罗常数",
+    "混合物"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：对：酒精与溴水互溶不分层；苯酚生成白色沉淀；己烯使溴水褪色；甲苯萃取 Br₂ 后上层呈橙红色，现象各异，可以鉴别。",
+   "answer": "A",
+   "checkpointTags": [
+    "酚的结构与性质（弱酸性、与溴水取代、与 FeCl₃ 显色）",
+    "烃的检验与鉴别（溴水、酸性 KMnO₄）",
+    "相似相溶原理与溶解性比较"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-7",
+   "no": "7",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "用饱和溴水鉴别酒精、苯酚、己烯、甲苯。",
+   "subject": "化学",
+   "tags": [
+    "溴水鉴别"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：苯萃取了溴水中的 Br₂，使水层颜色变浅，属于萃取（物理过程）；苯与液溴在 FeBr₃ 催化下才发生取代反应。",
+   "answer": "B",
+   "checkpointTags": [
+    "苯的结构与性质深化（取代、加成、侧链氧化对照）",
+    "相似相溶原理与溶解性比较"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-8",
+   "no": "8",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "向溴水中加入苯，振荡后静置，水层颜色变浅，说明溴与苯发生了取代反应。",
+   "subject": "化学",
+   "tags": [
+    "苯",
+    "萃取"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：使石蕊试纸变红的是取代反应生成的 HCl，氯代甲烷本身没有酸性。",
+   "answer": "B",
+   "checkpointTags": [
+    "甲烷的取代反应（条件、产物特点）",
+    "烷烃的结构与性质深化（取代、裂化、燃烧）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-9",
+   "no": "9",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "将甲烷与氯气按照体积比为 1∶4 混合于试管中，光照。反应后的气体可以使湿润的石蕊试纸变红，说明生成的氯代甲烷有酸性。",
+   "subject": "化学",
+   "tags": [
+    "甲烷",
+    "取代反应"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：活化方向说反了。甲苯中苯环使侧链甲基活化，甲基被酸性 KMnO₄ 氧化为羧基而褪色；苯环本身不被氧化。",
+   "answer": "B",
+   "checkpointTags": [
+    "苯的同系物（甲苯与 KMnO₄、二硝基苯的制备）*",
+    "苯的结构与性质深化（取代、加成、侧链氧化对照）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-10",
+   "no": "10",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "向苯、甲苯中分别滴加酸性高锰酸钾溶液，前者不褪色，后者褪色，说明甲基活化了苯环。",
+   "subject": "化学",
+   "tags": [
+    "甲苯",
+    "侧链氧化"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：乙炔本身也能被酸性 KMnO₄ 氧化，主体会被消耗；除 H₂S 应通过硫酸铜溶液洗气。",
+   "answer": "B",
+   "checkpointTags": [
+    "炔烃与乙炔（实验室制法、加成、氧化）",
+    "烃的检验与鉴别（溴水、酸性 KMnO₄）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-11",
+   "no": "11",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "除去乙炔中的少量硫化氢，将其一起通入到酸性高锰酸钾溶液中。",
+   "subject": "化学",
+   "tags": [
+    "乙炔除杂"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：对：硫酸铜溶液可吸收 H₂S、PH₃ 等杂质（生成 CuS 等沉淀），不与乙炔反应，是电石法乙炔的常用净化方法。",
+   "answer": "A",
+   "checkpointTags": [
+    "炔烃与乙炔（实验室制法、加成、氧化）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-12",
+   "no": "12",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "除去电石与水反应生成的乙炔气体中的杂质：通过硫酸铜溶液，洗气。",
+   "subject": "化学",
+   "tags": [
+    "乙炔净化"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：对：乙烯、丙烯最简式均为 CH₂，28 g 混合物含 $\\frac{28}{14}=2$ mol CH₂ 单元，故碳原子数为 2N_A。",
+   "answer": "A",
+   "checkpointTags": [
+    "阿伏加德罗常数判断题（NA 题型：状态、微粒种类、电子数）",
+    "n、m、N 三者的换算"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-13",
+   "no": "13",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "28 g 乙烯和丙烯的混合物中碳原子的数目为 2N_A。",
+   "subject": "化学",
+   "tags": [
+    "阿伏加德罗常数"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：对：甲基 —CH₃ 中碳原子 6 个电子、3 个氢原子共 3 个电子，合计 9 个电子，1 mol 甲基含 9N_A 个电子。",
+   "answer": "A",
+   "checkpointTags": [
+    "阿伏加德罗常数判断题（NA 题型：状态、微粒种类、电子数）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-14",
+   "no": "14",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "1 mol 甲基含有的电子数为 9N_A。",
+   "subject": "化学",
+   "tags": [
+    "甲基",
+    "电子数"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：由碳守恒四种产物共 1 mol，按比例分别为 0.2、0.3、0.3、0.2 mol，生成的 HCl 为 0.2+0.6+0.9+0.8=2.5 mol，不是 1.5 mol。",
+   "answer": "B",
+   "checkpointTags": [
+    "甲烷的取代反应（条件、产物特点）",
+    "物质的量应用于化学方程式计算"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-15",
+   "no": "15",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "1 mol 甲烷与氯气在光照条件下发生取代反应，生成的一氯甲烷、二氯甲烷、三氯甲烷、四氯化碳的物质的量之比为 2∶3∶3∶2，反应同时生成的 HCl 的物质的量为 1.5 mol。",
+   "subject": "化学",
+   "tags": [
+    "甲烷氯代",
+    "计算"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：120 ℃ 时水为气态，压强不变要求烃的平均氢原子数为 4；C₃H₆ 与 CH₄ 混合平均氢原子数大于 4，燃烧后气体物质的量增大、压强增大。",
+   "answer": "B",
+   "checkpointTags": [
+    "烃的燃烧规律与耗氧量计算",
+    "阿伏加德罗定律（四同定律）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-16",
+   "no": "16",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "120 ℃ 时某气态烃混合物在密闭容器中与足量的氧气混合，完全燃烧后恢复到原状态，测得燃烧前后容器内的压强保持不变，则该混合烃可能是 C₃H₆ 和 CH₄。",
+   "subject": "化学",
+   "tags": [
+    "烃燃烧",
+    "压强"
+   ],
+   "type": "判断题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：错：正十一烷是烷烃，分子中只有单键，属于饱和烃。",
+   "answer": "B",
+   "checkpointTags": [
+    "烷烃的结构特点与通式 CₙH₂ₙ₊₂",
+    "按碳骨架分类（链状、环状、芳香化合物）"
+   ],
+   "id": "mock-dx2-13-xuanbi3-ting-judge-chem-17",
+   "no": "17",
+   "options": [
+    "A. 对",
+    "B. 错"
+   ],
+   "paperId": "mock-dx2-13-xuanbi3-ting-judge-chem",
+   "province": "全国",
+   "score": 2,
+   "source": "选必三第二章烃综合小练习（判断题）",
+   "stem": "“祝融号”火星车利用正十一烷储能，正十一烷属于不饱和烃。",
+   "subject": "化学",
+   "tags": [
+    "烷烃"
+   ],
+   "type": "判断题",
+   "year": 2026
+  }
+ ]
+}

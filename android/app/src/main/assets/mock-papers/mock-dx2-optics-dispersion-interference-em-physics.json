@@ -1,0 +1,563 @@
+{
+ "answerNote": "原文件为考点版汇编、未附答案；逐题独立求解双验（几何/公式复核），图依赖且无法忠实重绘、选项根号等OCR不完整或题意依赖原图者跳过，见skipped。分数均用\\frac横杠排版，checkpointTags逐字取自review-catalog.json的points name。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-optics-dispersion-interference-em-physics",
+  "province": "广东省",
+  "subject": "物理",
+  "totalScore": 80,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解：同一出射角下 $n_{\\mathrm{I}}\\sin45^\\circ=n_{\\mathrm{II}}\\sin30^\\circ$，得 $n_{\\mathrm{II}}:n_{\\mathrm{I}}=\\sqrt{2}:1$，B错；速度与折射率成反比，$v_{\\mathrm{II}}:v_{\\mathrm{I}}=1:\\sqrt{2}$，C对；路程相同，时间比为 $\\sqrt{2}:1$，A错；临界角由反正弦决定，不成该比例，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "折射率与光速、波长的关系",
+    "折射光路作图与角度计算",
+    "临界角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><path d=\"M90 40 A95 95 0 0 1 90 200 Z\"/><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"200\"/><line x1=\"20\" y1=\"75\" x2=\"150\" y2=\"120\"/><line x1=\"20\" y1=\"175\" x2=\"150\" y2=\"120\"/><line x1=\"150\" y1=\"120\" x2=\"320\" y2=\"120\"/><text x=\"155\" y=\"110\" fill=\"black\" stroke=\"none\">O</text><text x=\"325\" y=\"125\" fill=\"black\" stroke=\"none\">c</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><path d=\"M90 40 A95 95 0 0 1 90 200 Z\"/><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"200\"/><line x1=\"20\" y1=\"75\" x2=\"150\" y2=\"120\"/><line x1=\"20\" y1=\"175\" x2=\"150\" y2=\"120\"/><line x1=\"150\" y1=\"120\" x2=\"320\" y2=\"120\"/><text x=\"155\" y=\"110\" fill=\"black\" stroke=\"none\">O</text><text x=\"325\" y=\"125\" fill=\"black\" stroke=\"none\">c</text></g></svg>",
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-1",
+   "no": "1",
+   "options": [
+    "A. Ⅱ光与Ⅰ光在玻璃砖中的传播时间之比为 $1:\\sqrt{2}$",
+    "B. Ⅱ光与Ⅰ光在玻璃砖中的折射率之比为 $1:\\sqrt{2}$",
+    "C. Ⅱ光与Ⅰ光在玻璃砖中传播速度大小的比为 $1:\\sqrt{2}$",
+    "D. Ⅱ光与Ⅰ光由该玻璃砖射向真空发生全反射时的临界角之比为 $1:\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "某同学利用半圆形玻璃砖进行实验，两单色光Ⅰ和Ⅱ分别沿半径方向由空气射入半圆形玻璃砖，出射光合成一束复色光 $c$，已知两光在圆心 $O$ 点与法线间的夹角分别为 $45^\\circ$ 和 $30^\\circ$，其出射光都是由圆心 $O$ 点沿 $OC$ 方向射出，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "色散",
+    "折射率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：紫光折射率大、临界角小，先全反射，A错；红光折射率小，速度 $v=\\frac{c}{n}$ 大，B对；频率不变，C错；红光波长大，条纹间距大，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "折射率与光速、波长的关系",
+    "双缝干涉的图样"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><polygon points=\"150,35 250,35 300,190 100,190\"/><line x1=\"35\" y1=\"80\" x2=\"150\" y2=\"80\"/><line x1=\"150\" y1=\"80\" x2=\"255\" y2=\"125\"/><line x1=\"150\" y1=\"80\" x2=\"255\" y2=\"145\"/><text x=\"260\" y=\"125\" fill=\"black\" stroke=\"none\">红光</text><text x=\"260\" y=\"150\" fill=\"black\" stroke=\"none\">紫光</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><polygon points=\"150,35 250,35 300,190 100,190\"/><line x1=\"35\" y1=\"80\" x2=\"150\" y2=\"80\"/><line x1=\"150\" y1=\"80\" x2=\"255\" y2=\"125\"/><line x1=\"150\" y1=\"80\" x2=\"255\" y2=\"145\"/><text x=\"260\" y=\"125\" fill=\"black\" stroke=\"none\">红光</text><text x=\"260\" y=\"150\" fill=\"black\" stroke=\"none\">紫光</text></g></svg>",
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-2",
+   "no": "2",
+   "options": [
+    "A. 逐渐增大太阳光的入射角，红色光首先发生全反射",
+    "B. 在六棱柱玻璃中，红色光的速度比紫色光的速度大",
+    "C. 红色光和紫色光从玻璃射入空气后，频率都变大",
+    "D. 用同一装置做双缝干涉实验，红色光的条纹间距比紫色光的条纹间距小"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "一束太阳光从空气射到六棱柱玻璃横截面时折射出红色光和紫色光。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "色散"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：上表面刚好无光射出由折射率较小的红光临界决定。设红光侧面折射角为 $r$，$\\sin\\theta=n\\sin r$；上表面入射角 $90^\\circ-r$ 等于临界角，$\\sin(90^\\circ-r)=\\cos r=\\frac{1}{n}$。联立得 $n^2=1+\\sin^2\\theta$，C对。红光临界角大于蓝光，B错；增大 $\\theta$ 时红光先从上表面射出，D错；$b$ 为蓝光，A错。",
+   "answer": "C",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "全反射的判断与综合计算",
+    "临界角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"110\" y=\"45\" width=\"180\" height=\"140\"/><line x1=\"35\" y1=\"80\" x2=\"110\" y2=\"105\"/><line x1=\"110\" y1=\"105\" x2=\"190\" y2=\"55\"/><line x1=\"110\" y1=\"105\" x2=\"215\" y2=\"55\"/><text x=\"120\" y=\"40\" fill=\"black\" stroke=\"none\">上表面</text><text x=\"35\" y=\"75\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"110\" y=\"45\" width=\"180\" height=\"140\"/><line x1=\"35\" y1=\"80\" x2=\"110\" y2=\"105\"/><line x1=\"110\" y1=\"105\" x2=\"190\" y2=\"55\"/><line x1=\"110\" y1=\"105\" x2=\"215\" y2=\"55\"/><text x=\"120\" y=\"40\" fill=\"black\" stroke=\"none\">上表面</text><text x=\"35\" y=\"75\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-3",
+   "no": "3",
+   "options": [
+    "A. $b$ 为红色光束",
+    "B. 全反射临界角 $C_{红}<C_{蓝}$",
+    "C. 玻璃对红光的折射率 $n=\\sqrt{1+\\sin^2\\theta}$",
+    "D. 若缓慢增大 $\theta$，蓝光先从上表面射出"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "一束由红、蓝色光组成的复合光，以入射角 $\\theta$ 从侧面射入均匀透明的长方体玻璃砖，在玻璃内色散成 $a$、$b$ 两束，在玻璃砖上表面刚好没有光线射出。已知红光的折射率小于蓝光的折射率，则（　）",
+   "subject": "物理",
+   "tags": [
+    "色散",
+    "全反射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：彩色条纹为白光薄膜干涉，A错；上疏下密说明厚度梯度向下增大而非均匀增大，B错；观察反射干涉光，观察者与光源同侧，C对；重力使厚度仍沿竖直方向分布，条纹保持水平，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉现象与相干条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"70\" y=\"35\" width=\"240\" height=\"150\"/><line x1=\"50\" y1=\"60\" x2=\"330\" y2=\"60\"/><line x1=\"50\" y1=\"95\" x2=\"330\" y2=\"95\"/><line x1=\"50\" y1=\"120\" x2=\"330\" y2=\"120\"/><line x1=\"50\" y1=\"140\" x2=\"330\" y2=\"140\"/><line x1=\"50\" y1=\"155\" x2=\"330\" y2=\"155\"/><text x=\"150\" y=\"210\" fill=\"black\" stroke=\"none\">上疏下密水平条纹</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"70\" y=\"35\" width=\"240\" height=\"150\"/><line x1=\"50\" y1=\"60\" x2=\"330\" y2=\"60\"/><line x1=\"50\" y1=\"95\" x2=\"330\" y2=\"95\"/><line x1=\"50\" y1=\"120\" x2=\"330\" y2=\"120\"/><line x1=\"50\" y1=\"140\" x2=\"330\" y2=\"140\"/><line x1=\"50\" y1=\"155\" x2=\"330\" y2=\"155\"/><text x=\"150\" y=\"210\" fill=\"black\" stroke=\"none\">上疏下密水平条纹</text></g></svg>",
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-4",
+   "no": "4",
+   "options": [
+    "A. 光源为单色光源",
+    "B. 肥皂膜从上向下厚度均匀增大",
+    "C. 观察者与光源在肥皂膜的同侧",
+    "D. 将铁丝圈在其竖直面内缓慢旋转 $90^\\circ$，条纹也将旋转 $90^\\circ$ 变成竖直条纹"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "将一个铁丝圈蘸了肥皂液后形成的肥皂膜竖直放在某光源附近，看到肥皂膜上上疏下密的水平彩色条纹，则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "薄膜干涉"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：两束相干反射光叠加，光强随光程差变化，属于干涉现象，A对。",
+   "answer": "A",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "光的干涉的应用"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-5",
+   "no": "5",
+   "options": [
+    "A. 干涉现象",
+    "B. 衍射现象",
+    "C. 偏振现象",
+    "D. 色散现象"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "断层成像是重要的医学成像方法。光源发出的光被分光器分成甲、乙两束光，甲经过参考臂反射，乙经过样品某一深度反射，两束反射光在分光器下表面发生叠加后射入探测器，测出其光强变化，即可构建断层图像。两束反射光叠加发生的是（　）",
+   "subject": "物理",
+   "tags": [
+    "干涉"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：电磁波是横波，A对；真空中各类电磁波速度均为 $c$，B错；叠加信号为调制，C错；接收电路固有频率应与载波频率相近，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "电磁波的性质",
+    "电磁波谱的排列",
+    "各波段电磁波的特性与应用"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-7",
+   "no": "7",
+   "options": [
+    "A. 太赫兹电磁波属于横波",
+    "B. 太赫兹电磁波在真空中的传播速度比无线电波快",
+    "C. 将太赫兹电磁波与神经信号叠加并发射出去的过程属于调谐",
+    "D. 体外接收电路若要接收此信号，其固有频率应调至与神经信号频率相近"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "我国科研团队正研发可超高速无线传输数据的植入式脑机接口技术，其内置芯片采用了频率为 $1.0\\times10^{12}\\mathrm{Hz}$ 的太赫兹电磁波作为载波，人体神经信号的频率范围约为 $1\\sim1000\\mathrm{Hz}$。关于该通信过程，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电磁波"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：飞机发动机等发热部位辐射红外线，导弹靠红外制导追踪，C对。",
+   "answer": "C",
+   "checkpointTags": [
+    "各波段电磁波的特性与应用",
+    "电磁波谱各波段的特性与应用综合"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-8",
+   "no": "8",
+   "options": [
+    "A. X射线",
+    "B. 紫外线",
+    "C. 红外线",
+    "D. 无线电波"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "某种导弹本身并不发射电磁波，但即使在漆黑的夜晚它也能自动追踪敌方的飞机，并将其击落。该导弹的这种本领靠的是电磁波谱中的（　）",
+   "subject": "物理",
+   "tags": [
+    "电磁波谱"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：近红外光波长大于可见光，B对；该技术利用反射强度差异而非衍射，A错；反射不改变频率，C错；静脉反射更弱，纹路更暗，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "各波段电磁波的特性与应用",
+    "可见光与紫外线"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-9",
+   "no": "9",
+   "options": [
+    "A. 掌静脉识别技术利用了光的衍射",
+    "B. 该光源的波长比可见光的波长长",
+    "C. 入射光经手掌反射后频率会变低",
+    "D. 图案中静脉血管形成的纹路比其他组织亮"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "刷掌支付的原理是静脉识别：支付终端发射近红外光对手掌进行扫描，手掌皮下的静脉血管中的血红蛋白会吸收部分特定波长的近红外光，导致静脉血管反射的光线相比其他组织反射的光线更弱，传感器根据反射光强度差异提取静脉图案。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "红外线"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：血液靠近探头时反射超声频率变大，A对；主动降噪利用声波干涉，B错；偏振说明光是横波，C错；3D电影利用偏振，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "多普勒效应的应用",
+    "接收频率变化的判断",
+    "光的偏振现象",
+    "偏振的应用"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-10",
+   "no": "10",
+   "options": [
+    "A. “彩超”仪探头接收的超声波频率变大说明血液靠近探头",
+    "B. 主动降噪技术是应用声波的多普勒效应",
+    "C. 光的偏振现象说明光是一种纵波",
+    "D. 3D电影技术利用光的干涉原理"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "下列关于多普勒效应、光的干涉和偏振现象，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "多普勒效应",
+    "偏振"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：频率由声源决定不变，海水中声速变大，由 $\\lambda=\\frac{v}{f}$ 知波长变长，B对、A、D错；男女声频率不同，不能形成稳定干涉，C错。",
+   "answer": "B",
+   "checkpointTags": [
+    "波长、频率与波速",
+    "反射、折射中频率波速波长的变化"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-11",
+   "no": "11",
+   "options": [
+    "A. 声波波速变大，频率升高",
+    "B. 声波的波长变长",
+    "C. 男生和女生同时发出的声音会产生干涉现象",
+    "D. 声音在海水中传播速度小于 $340\\mathrm{m/s}$"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "关于声音从空气传入海水中，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "声波",
+    "波长"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：偏振说明光是横波，A错；油膜彩纹为薄膜干涉，B错；检查平整度利用薄膜干涉，C对；紫外线波长短，衍射更不明显，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "光的干涉的应用",
+    "薄膜干涉",
+    "光的偏振现象",
+    "光的衍射现象"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-12",
+   "no": "12",
+   "options": [
+    "A. 光的偏振现象说明光是纵波",
+    "B. 雨后路面上的油膜形成彩色的条纹，是光的衍射现象",
+    "C. 用标准平面来检查光学面的平整程度是利用了光的干涉现象",
+    "D. 验钞机发出的紫外线比电视机遥控器发出的红外线更容易绕过障碍物"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "下列关于光学知识的说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "干涉",
+    "偏振"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：偏振说明光是横波，A错；频率越高折射率越大、偏折越大，B对；光电子最大初动能由频率决定，C错；光纤内芯折射率大于包层，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "光导纤维",
+    "光的偏振现象"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-13",
+   "no": "13",
+   "options": [
+    "A. 光的偏振现象说明光是纵波，能证明光具有粒子性",
+    "B. 光通过三棱镜发生色散，频率越高的光，偏折程度越大",
+    "C. 发生光电效应时，入射光强度越大，光电子的最大初动能越大",
+    "D. 光纤通信是利用了光的全反射原理，光导纤维的内芯比包层折射率小"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "下列关于光的描述正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "色散",
+    "光纤"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：自然光不是偏振光，A错；偏振现象说明光是横波，B对；增透膜对特定波长效果最佳，C错；星芒由刻痕衍射形成，D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "偏振的应用",
+    "光的偏振现象",
+    "薄膜干涉",
+    "光的衍射现象"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-14",
+   "no": "14",
+   "options": [
+    "A. 自然光是一种偏振光",
+    "B. 光是一种横波",
+    "C. 增透膜利用了薄膜干涉原理，对所有颜色的透射光增强效果都相同",
+    "D. 星光镜上规则间隔的交叉刻痕使光发生衍射，产生星芒效果"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "摄影中可以在镜片前加装偏振镜消除水面和玻璃反光，也可以通过给相机镜片镀上增透膜增加透射光的强度，还可以加装星光镜使点状光源拍出耀眼的星芒效果，下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "偏振",
+    "干涉",
+    "衍射"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：频率和光子能量不变，A错；液体中速度变小，传播时间变长，B错；波长变短、衍射减弱而分辨率提高，C错、D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "折射率与光速、波长的关系",
+    "光的衍射现象"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-15",
+   "no": "15",
+   "options": [
+    "A. 紫外线进入液体后光子能量增加",
+    "B. 传播相等的距离，在液体中所需的时间变短",
+    "C. 紫外线在液体中比在空气中更容易发生衍射，能提高分辨率",
+    "D. 紫外线在液体中波长比真空中小"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "光刻机利用光源发出的紫外线将精细图投影在硅片上。为提高投影精细图的能力，在光刻胶和投影物镜之间填充液体，提高分辨率。则加上液体后（　）",
+   "subject": "物理",
+   "tags": [
+    "折射率",
+    "波长"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：衍射说明波动性而非横波或粒子性，A、B错；由弹簧衍射图样类比推断DNA螺旋结构，C对；激光波长大、频率小，光子能量小于X射线，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "光的衍射现象",
+    "光子的能量与动量"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-16",
+   "no": "16",
+   "options": [
+    "A. 激光的衍射现象说明光是一种横波",
+    "B. X射线的衍射现象说明光具有粒子性",
+    "C. DNA螺旋结构的得出运用了类比思想",
+    "D. 该激光光子能量大于X射线光子能量"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "将一束激光射向螺旋弹簧，得到衍射图样；将一束X射线射向DNA提取物，观测到衍射图样，经过深度分析后得出了DNA螺旋结构模型。已知该激光的波长远大于X射线的波长。下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "衍射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：单摆周期与质量无关，A错；声波进入水中波速变大、波长变长，B错；声波可在固体、液体中传播，C错；光进入水中频率不变、波速和波长变小，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "波长、频率与波速",
+    "反射、折射中频率波速波长的变化"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-17",
+   "no": "17",
+   "options": [
+    "A. 单摆的振动周期与其质量有关",
+    "B. 声波从空气进入水中，波长不变，波速变快",
+    "C. 声波只能在空气中传播",
+    "D. 光波从空气进入水中，频率不变，波长变短"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "波长",
+    "频率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：检测平整度利用薄膜干涉，A对；尾灯明亮利用全反射，B错；双缝条纹为干涉，C错；单缝图样为衍射，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "光的干涉的应用",
+    "薄膜干涉",
+    "双缝干涉的图样",
+    "单缝衍射图样"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-18",
+   "no": "18",
+   "options": [
+    "A. 用单色光检测工作表面平整度是利用了光的薄膜干涉原理",
+    "B. 夜间行驶时，自行车塑料尾灯有时会变得十分明亮，是利用了光的干涉原理",
+    "C. 单色光通过双缝在屏幕上形成明暗相间条纹是双缝衍射现象",
+    "D. 光屏上得到的图样是激光经过单缝时发生的干涉现象"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "下列有关光学现象及原理描述正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "干涉",
+    "衍射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：条纹间距与介质中波长成正比。$a$ 光波长 $\\frac{c}{f_1}$，$b$ 光在水中波长 $\\frac{c}{n_2f_2}$，间距相等得 $\\frac{c}{f_1}=\\frac{c}{n_2f_2}$，即 $n_2=\\frac{f_1}{f_2}$，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "双缝干涉的图样",
+    "数据处理与波长计算",
+    "折射率与光速、波长的关系"
+   ],
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-19",
+   "no": "19",
+   "options": [
+    "A. $f_1<f_2$",
+    "B. $f_1=f_2$",
+    "C. $\\frac{n_1}{n_2}=\\frac{f_2}{f_1}$",
+    "D. $n_2=\\frac{f_1}{f_2}$"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "频率为 $f_1$ 的单色光 $a$ 在真空环境下通过一双缝干涉装置，得到宽度为 $\\Delta x$ 的干涉条纹；频率为 $f_2$ 的单色光 $b$ 在水下通过同一双缝干涉装置，得到宽度仍为 $\\Delta x$ 的干涉条纹，水对两种光的折射率分别为 $n_1$、$n_2$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：双缝条纹间距 $\\Delta x=\\frac{L}{d}\\lambda$，$d$ 减小或 $L$ 增大时间距都增大，A、C错；单缝越宽衍射越不明显，亮条纹宽度减小，B对；路程差为半波长偶数倍即波长整数倍，$P$ 点为亮条纹，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "双缝干涉的图样",
+    "单缝衍射图样",
+    "衍射图样与干涉图样的区别"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"140\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图乙 双缝干涉</text><rect x=\"50\" y=\"55\" width=\"180\" height=\"190\" /><rect x=\"64.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"98.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"132.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#222\" stroke=\"none\"/><rect x=\"166.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"200.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><text x=\"140\" y=\"272\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >亮条纹等宽、等间距</text><text x=\"410\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图丙 单缝衍射</text><rect x=\"320\" y=\"55\" width=\"180\" height=\"190\" /><rect x=\"336.0\" y=\"60\" width=\"10\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"360.0\" y=\"60\" width=\"14\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"388.0\" y=\"60\" width=\"44\" height=\"180\" fill=\"#222\" stroke=\"none\"/><rect x=\"446.0\" y=\"60\" width=\"14\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"474.0\" y=\"60\" width=\"10\" height=\"180\" fill=\"#666\" stroke=\"none\"/><text x=\"410\" y=\"272\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >中央亮条纹最宽最亮</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><text x=\"140\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图乙 双缝干涉</text><rect x=\"50\" y=\"55\" width=\"180\" height=\"190\" /><rect x=\"64.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"98.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"132.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#222\" stroke=\"none\"/><rect x=\"166.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"200.0\" y=\"60\" width=\"16\" height=\"180\" fill=\"#666\" stroke=\"none\"/><text x=\"140\" y=\"272\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >亮条纹等宽、等间距</text><text x=\"410\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >图丙 单缝衍射</text><rect x=\"320\" y=\"55\" width=\"180\" height=\"190\" /><rect x=\"336.0\" y=\"60\" width=\"10\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"360.0\" y=\"60\" width=\"14\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"388.0\" y=\"60\" width=\"44\" height=\"180\" fill=\"#222\" stroke=\"none\"/><rect x=\"446.0\" y=\"60\" width=\"14\" height=\"180\" fill=\"#666\" stroke=\"none\"/><rect x=\"474.0\" y=\"60\" width=\"10\" height=\"180\" fill=\"#666\" stroke=\"none\"/><text x=\"410\" y=\"272\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >中央亮条纹最宽最亮</text></g></svg>",
+   "id": "mock-dx2-optics-dispersion-interference-em-physics-20",
+   "no": "20",
+   "options": [
+    "A. 图乙是光的双缝干涉图样，当 $S_1$ 和 $S_2$ 的距离 $d$ 减小时，条纹间距变小",
+    "B. 遮住一条狭缝，另一狭缝宽度增大，其他条件不变，图丙中亮条纹宽度减小",
+    "C. 照射两条狭缝时，增加 $L$，其他条件不变，图乙中相邻暗条纹的中心间距减小",
+    "D. 照射两条狭缝时，若光从狭缝 $S_1$、$S_2$ 到屏上 $P$ 点的路程差为半波长的偶数倍，则 $P$ 点处一定是暗条纹"
+   ],
+   "paperId": "mock-dx2-optics-dispersion-interference-em-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·色散、干涉、衍射、偏振与电磁波（物理）",
+   "stem": "用实验装置研究光的干涉与衍射现象，狭缝 $S_1$、$S_2$ 的宽度可调，狭缝到屏的距离为 $L$。用同一单色光垂直照射狭缝，实验中分别在屏上得到了双缝干涉图样（图乙）和单缝衍射图样（图丙）。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "干涉",
+    "衍射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "answerNote": "原卷附参考答案，逐题独立求解双验一致。无省份/分值信息，省份填全国、分值分配为推定明示；图依赖题已按原图重绘 figureSvg。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 36,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：图（a）为单缝衍射图样（中央亮纹宽而亮）；图（b）肥皂泡薄膜干涉条纹不等间距，B 正确；图（c）中心为暗斑，是牛顿环图样；图（d）虽中心有亮斑但为圆孔衍射图样而非泊松亮斑（泊松亮斑为圆盘衍射）。",
+   "answer": "B",
+   "checkpointTags": [
+    "单缝衍射图样",
+    "薄膜干涉",
+    "圆孔衍射与泊松亮斑",
+    "衍射图样与干涉图样的区别"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"150\" viewBox=\"0 0 620 150\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"20,25 110,25 110,110 20,110\" fill=\"black\"/><polygon points=\"38,25 48,25 48,110 38,110\" fill=\"white\"/><polygon points=\"72,25 88,25 88,110 72,110\" fill=\"white\"/><text x=\"65\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(a)</text><circle cx=\"185\" cy=\"70\" r=\"38\" fill=\"none\"/><circle cx=\"225\" cy=\"55\" r=\"26\" fill=\"none\"/><circle cx=\"215\" cy=\"95\" r=\"20\" fill=\"none\"/><text x=\"205\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(b) 肥皂泡</text><circle cx=\"340\" cy=\"65\" r=\"10\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"20\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"30\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"40\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"7\" fill=\"black\"/><text x=\"340\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(c)</text><polygon points=\"450,25 550,25 550,110 450,110\" fill=\"black\"/><circle cx=\"500\" cy=\"67\" r=\"12\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"22\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"32\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"42\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"6\" fill=\"white\"/><text x=\"500\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(d)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"150\" viewBox=\"0 0 620 150\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"20,25 110,25 110,110 20,110\" fill=\"black\"/><polygon points=\"38,25 48,25 48,110 38,110\" fill=\"white\"/><polygon points=\"72,25 88,25 88,110 72,110\" fill=\"white\"/><text x=\"65\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(a)</text><circle cx=\"185\" cy=\"70\" r=\"38\" fill=\"none\"/><circle cx=\"225\" cy=\"55\" r=\"26\" fill=\"none\"/><circle cx=\"215\" cy=\"95\" r=\"20\" fill=\"none\"/><text x=\"205\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(b) 肥皂泡</text><circle cx=\"340\" cy=\"65\" r=\"10\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"20\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"30\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"40\" fill=\"none\"/><circle cx=\"340\" cy=\"65\" r=\"7\" fill=\"black\"/><text x=\"340\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(c)</text><polygon points=\"450,25 550,25 550,110 450,110\" fill=\"black\"/><circle cx=\"500\" cy=\"67\" r=\"12\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"22\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"32\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"42\" fill=\"none\"/><circle cx=\"500\" cy=\"67\" r=\"6\" fill=\"white\"/><text x=\"500\" y=\"135\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图(d)</text></g></svg>",
+   "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics-3",
+   "no": "3",
+   "options": [
+    "A. 图（a）是双缝干涉图样",
+    "B. 图（b）肥皂泡呈现的彩色条纹是不等间距的",
+    "C. 图（c）是圆孔衍射的图样",
+    "D. 图（d）是泊松亮斑的图样"
+   ],
+   "paperId": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "stem": "下列关于干涉、衍射现象的说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "干涉衍射图样",
+    "薄膜干涉"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：变压器 $\\frac{U_1}{U_2}=\\frac{n_1}{n_2}$，A 错误；图 2 线圈位置电动势正在减小，B 错误；图 3 电容器正在充电，电场能增大，C 正确；调谐频率 $f=\\frac{1}{2\\pi\\sqrt{LC}}$，增大 $C$ 频率减小，D 错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "电压比与电流比",
+    "振荡过程的能量转化",
+    "无线电波的接收与电谐振"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"155\" viewBox=\"0 0 620 155\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"35,35 125,35 125,115 35,115\" fill=\"none\"/><path d=\"M58 50 q16 7.0 0 14\" fill=\"none\"/><path d=\"M58 64 q16 7.0 0 14\" fill=\"none\"/><path d=\"M58 78 q16 7.0 0 14\" fill=\"none\"/><path d=\"M58 92 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 50 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 64 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 78 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 92 q16 7.0 0 14\" fill=\"none\"/><text x=\"58\" y=\"30\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">n₁</text><text x=\"102\" y=\"30\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">n₂</text><text x=\"80\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图1 变压器</text><polygon points=\"190,45 250,70 250,120 190,95\" fill=\"none\"/><line x1=\"170\" y1=\"75\" x2=\"275\" y2=\"75\"/><polygon points=\"275,75 267.79642318117857,78.47972427288984 267.79642318117857,71.52027572711016\" fill=\"black\"/><text x=\"278\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"220\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图2 转动线圈</text><path d=\"M330 35 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 49 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 63 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 77 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 91 q20 7.0 0 14\" fill=\"none\"/><line x1=\"330\" y1=\"35\" x2=\"420\" y2=\"35\"/><line x1=\"330\" y1=\"105\" x2=\"420\" y2=\"105\"/><line x1=\"404\" y1=\"62\" x2=\"436\" y2=\"62\"/><line x1=\"404\" y1=\"69\" x2=\"436\" y2=\"69\"/><line x1=\"420\" y1=\"35\" x2=\"420\" y2=\"62\"/><line x1=\"420\" y1=\"69\" x2=\"420\" y2=\"105\"/><text x=\"375\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图3 LC电路</text><line x1=\"484\" y1=\"62\" x2=\"516\" y2=\"62\"/><line x1=\"484\" y1=\"69\" x2=\"516\" y2=\"69\"/><line x1=\"500\" y1=\"35\" x2=\"500\" y2=\"62\"/><line x1=\"500\" y1=\"69\" x2=\"500\" y2=\"105\"/><path d=\"M560 35 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 49 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 63 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 77 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 91 q20 7.0 0 14\" fill=\"none\"/><line x1=\"500\" y1=\"35\" x2=\"560\" y2=\"35\"/><line x1=\"500\" y1=\"105\" x2=\"560\" y2=\"105\"/><text x=\"485\" y=\"55\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"592\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">L</text><text x=\"530\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图4 调谐电路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"155\" viewBox=\"0 0 620 155\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"35,35 125,35 125,115 35,115\" fill=\"none\"/><path d=\"M58 50 q16 7.0 0 14\" fill=\"none\"/><path d=\"M58 64 q16 7.0 0 14\" fill=\"none\"/><path d=\"M58 78 q16 7.0 0 14\" fill=\"none\"/><path d=\"M58 92 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 50 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 64 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 78 q16 7.0 0 14\" fill=\"none\"/><path d=\"M102 92 q16 7.0 0 14\" fill=\"none\"/><text x=\"58\" y=\"30\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">n₁</text><text x=\"102\" y=\"30\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">n₂</text><text x=\"80\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图1 变压器</text><polygon points=\"190,45 250,70 250,120 190,95\" fill=\"none\"/><line x1=\"170\" y1=\"75\" x2=\"275\" y2=\"75\"/><polygon points=\"275,75 267.79642318117857,78.47972427288984 267.79642318117857,71.52027572711016\" fill=\"black\"/><text x=\"278\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"220\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图2 转动线圈</text><path d=\"M330 35 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 49 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 63 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 77 q20 7.0 0 14\" fill=\"none\"/><path d=\"M330 91 q20 7.0 0 14\" fill=\"none\"/><line x1=\"330\" y1=\"35\" x2=\"420\" y2=\"35\"/><line x1=\"330\" y1=\"105\" x2=\"420\" y2=\"105\"/><line x1=\"404\" y1=\"62\" x2=\"436\" y2=\"62\"/><line x1=\"404\" y1=\"69\" x2=\"436\" y2=\"69\"/><line x1=\"420\" y1=\"35\" x2=\"420\" y2=\"62\"/><line x1=\"420\" y1=\"69\" x2=\"420\" y2=\"105\"/><text x=\"375\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图3 LC电路</text><line x1=\"484\" y1=\"62\" x2=\"516\" y2=\"62\"/><line x1=\"484\" y1=\"69\" x2=\"516\" y2=\"69\"/><line x1=\"500\" y1=\"35\" x2=\"500\" y2=\"62\"/><line x1=\"500\" y1=\"69\" x2=\"500\" y2=\"105\"/><path d=\"M560 35 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 49 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 63 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 77 q20 7.0 0 14\" fill=\"none\"/><path d=\"M560 91 q20 7.0 0 14\" fill=\"none\"/><line x1=\"500\" y1=\"35\" x2=\"560\" y2=\"35\"/><line x1=\"500\" y1=\"105\" x2=\"560\" y2=\"105\"/><text x=\"485\" y=\"55\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"592\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">L</text><text x=\"530\" y=\"140\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">图4 调谐电路</text></g></svg>",
+   "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics-6",
+   "no": "6",
+   "options": [
+    "A. 图 1 中，$U_1:U_2=n_2:n_1$",
+    "B. 图 2 中，匀速转动的线圈电动势正在增大",
+    "C. 图 3 中，电容器中电场的能量正在增大",
+    "D. 图 4 中，增大电容 $C$，调谐频率增大"
+   ],
+   "paperId": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "stem": "有关下列四幅图的描述，正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "变压器",
+    "交流电",
+    "LC振荡",
+    "调谐"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：干涉光为 $T_1$ 下表面与 $T_2$ 上表面的反射光，A 错误；$D=D_0$ 时空气膜等厚、条纹为等间距直条纹，不会出现图乙弯曲，B 错误；轻压右端使楔角增大则 $\\Delta L$ 减小，说明原 $T_1$ 向右下倾斜，即 $D<D_0$，C 正确；条纹弯曲对应空气膜厚度异常处而非 $T_2$ 上表面凸起，D 错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"210\" viewBox=\"0 0 540 210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"40,55 330,55 330,80 40,80\" fill=\"none\"/><polygon points=\"40,140 330,140 330,165 40,165\" fill=\"none\"/><text x=\"185\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">T₁</text><text x=\"185\" y=\"157\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">T₂</text><circle cx=\"85\" cy=\"110\" r=\"24\" fill=\"#cccccc\"/><circle cx=\"285\" cy=\"110\" r=\"24\" fill=\"#cccccc\"/><text x=\"48\" y=\"116\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">A₀</text><text x=\"318\" y=\"116\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">A</text><line x1=\"70\" y1=\"18\" x2=\"70\" y2=\"48\"/><polygon points=\"70,48 66.52027572711016,40.79642318117858 73.47972427288984,40.79642318117858\" fill=\"black\"/><line x1=\"112\" y1=\"18\" x2=\"112\" y2=\"48\"/><polygon points=\"112,48 108.52027572711016,40.79642318117858 115.47972427288984,40.79642318117858\" fill=\"black\"/><line x1=\"154\" y1=\"18\" x2=\"154\" y2=\"48\"/><polygon points=\"154,48 150.52027572711015,40.79642318117858 157.47972427288985,40.79642318117858\" fill=\"black\"/><line x1=\"196\" y1=\"18\" x2=\"196\" y2=\"48\"/><polygon points=\"196,48 192.52027572711015,40.79642318117858 199.47972427288985,40.79642318117858\" fill=\"black\"/><line x1=\"238\" y1=\"18\" x2=\"238\" y2=\"48\"/><polygon points=\"238,48 234.52027572711015,40.79642318117858 241.47972427288985,40.79642318117858\" fill=\"black\"/><line x1=\"280\" y1=\"18\" x2=\"280\" y2=\"48\"/><polygon points=\"280,48 276.5202757271102,40.79642318117858 283.4797242728898,40.79642318117858\" fill=\"black\"/><text x=\"185\" y=\"195\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">甲</text><circle cx=\"445\" cy=\"100\" r=\"72\" fill=\"none\"/><path d=\"M400 35 Q400 100 400 165\" fill=\"none\"/><path d=\"M425 35 Q413 100 425 165\" fill=\"none\"/><path d=\"M455 35 Q455 100 455 165\" fill=\"none\"/><path d=\"M485 35 Q485 100 485 165\" fill=\"none\"/><text x=\"445\" y=\"195\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">乙（条纹弯曲）</text><text x=\"440\" y=\"22\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">ΔL</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"210\" viewBox=\"0 0 540 210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"40,55 330,55 330,80 40,80\" fill=\"none\"/><polygon points=\"40,140 330,140 330,165 40,165\" fill=\"none\"/><text x=\"185\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">T₁</text><text x=\"185\" y=\"157\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">T₂</text><circle cx=\"85\" cy=\"110\" r=\"24\" fill=\"#cccccc\"/><circle cx=\"285\" cy=\"110\" r=\"24\" fill=\"#cccccc\"/><text x=\"48\" y=\"116\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">A₀</text><text x=\"318\" y=\"116\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">A</text><line x1=\"70\" y1=\"18\" x2=\"70\" y2=\"48\"/><polygon points=\"70,48 66.52027572711016,40.79642318117858 73.47972427288984,40.79642318117858\" fill=\"black\"/><line x1=\"112\" y1=\"18\" x2=\"112\" y2=\"48\"/><polygon points=\"112,48 108.52027572711016,40.79642318117858 115.47972427288984,40.79642318117858\" fill=\"black\"/><line x1=\"154\" y1=\"18\" x2=\"154\" y2=\"48\"/><polygon points=\"154,48 150.52027572711015,40.79642318117858 157.47972427288985,40.79642318117858\" fill=\"black\"/><line x1=\"196\" y1=\"18\" x2=\"196\" y2=\"48\"/><polygon points=\"196,48 192.52027572711015,40.79642318117858 199.47972427288985,40.79642318117858\" fill=\"black\"/><line x1=\"238\" y1=\"18\" x2=\"238\" y2=\"48\"/><polygon points=\"238,48 234.52027572711015,40.79642318117858 241.47972427288985,40.79642318117858\" fill=\"black\"/><line x1=\"280\" y1=\"18\" x2=\"280\" y2=\"48\"/><polygon points=\"280,48 276.5202757271102,40.79642318117858 283.4797242728898,40.79642318117858\" fill=\"black\"/><text x=\"185\" y=\"195\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">甲</text><circle cx=\"445\" cy=\"100\" r=\"72\" fill=\"none\"/><path d=\"M400 35 Q400 100 400 165\" fill=\"none\"/><path d=\"M425 35 Q413 100 425 165\" fill=\"none\"/><path d=\"M455 35 Q455 100 455 165\" fill=\"none\"/><path d=\"M485 35 Q485 100 485 165\" fill=\"none\"/><text x=\"445\" y=\"195\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">乙（条纹弯曲）</text><text x=\"440\" y=\"22\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">ΔL</text></g></svg>",
+   "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics-7",
+   "no": "7",
+   "options": [
+    "A. 发生干涉的两束光是 $T_1$ 上表面的反射光和 $T_2$ 上表面的反射光",
+    "B. 若 $D=D_0$，可能产生图乙中的干涉条纹",
+    "C. 轻压 $T_1$ 右端，若 $\\Delta L$ 减小，则有 $D<D_0$",
+    "D. 若 $D>D_0$，图乙中条纹弯曲处对应着 $T_2$ 上表面凸起"
+   ],
+   "paperId": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "stem": "某实验小组利用光在空气薄膜中的干涉测量待测圆柱形金属丝与标准圆柱形金属丝的直径差（约为微米量级）。装置如图甲所示，$T_1$ 和 $T_2$ 是玻璃平晶，$A_0$ 为标准金属丝，直径为 $D_0$；$A$ 为待测金属丝，直径为 $D$；两者中心间距为 $L$。用波长为 $\\lambda$ 的单色光垂直照射平晶表面，俯视观察到的干涉条纹如图乙所示，测得未发生弯曲的相邻条纹的间距为 $\\Delta L$。以下说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "薄膜干涉",
+    "空气劈尖"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：甲光偏折较小、折射率较小，故波长较长、频率较低、在棱镜中速度较大，A、C 正确，B 错误；甲光在 $ab$ 边折射角较大，到达 $bc$ 边时入射角较大，D 正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"410\" height=\"165\" viewBox=\"0 0 410 165\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"190,35 55,140 330,140\" fill=\"none\"/><text x=\"190\" y=\"28\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">a</text><text x=\"42\" y=\"148\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">b</text><text x=\"342\" y=\"148\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">c</text><line x1=\"15\" y1=\"128\" x2=\"58\" y2=\"128\"/><polygon points=\"58,128 50.79642318117858,131.47972427288985 50.79642318117858,124.52027572711016\" fill=\"black\"/><path d=\"M70 128 L250 128 L318 92\" fill=\"none\"/><line x1=\"318\" y1=\"92\" x2=\"355\" y2=\"92\"/><polygon points=\"355,92 347.79642318117857,95.47972427288984 347.79642318117857,88.52027572711016\" fill=\"black\"/><text x=\"368\" y=\"96\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">乙</text><path d=\"M70 128 L265 128 L330 112\" fill=\"none\"/><line x1=\"330\" y1=\"112\" x2=\"368\" y2=\"112\"/><polygon points=\"368,112 360.79642318117857,115.47972427288984 360.79642318117857,108.52027572711016\" fill=\"black\"/><text x=\"380\" y=\"116\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">甲</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"410\" height=\"165\" viewBox=\"0 0 410 165\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><polygon points=\"190,35 55,140 330,140\" fill=\"none\"/><text x=\"190\" y=\"28\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">a</text><text x=\"42\" y=\"148\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">b</text><text x=\"342\" y=\"148\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">c</text><line x1=\"15\" y1=\"128\" x2=\"58\" y2=\"128\"/><polygon points=\"58,128 50.79642318117858,131.47972427288985 50.79642318117858,124.52027572711016\" fill=\"black\"/><path d=\"M70 128 L250 128 L318 92\" fill=\"none\"/><line x1=\"318\" y1=\"92\" x2=\"355\" y2=\"92\"/><polygon points=\"355,92 347.79642318117857,95.47972427288984 347.79642318117857,88.52027572711016\" fill=\"black\"/><text x=\"368\" y=\"96\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">乙</text><path d=\"M70 128 L265 128 L330 112\" fill=\"none\"/><line x1=\"330\" y1=\"112\" x2=\"368\" y2=\"112\"/><polygon points=\"368,112 360.79642318117857,115.47972427288984 360.79642318117857,108.52027572711016\" fill=\"black\"/><text x=\"380\" y=\"116\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">甲</text></g></svg>",
+   "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics-8",
+   "no": "8",
+   "options": [
+    "A. 甲光的波长比乙光的长",
+    "B. 甲光的频率比乙光的高",
+    "C. 在棱镜中的传播速度，甲光比乙光的大",
+    "D. 在棱镜内 $bc$ 边反射时的入射角，甲光比乙光的大"
+   ],
+   "paperId": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "stem": "等腰三角形 $\\triangle abc$ 为一棱镜的横截面，$ab=ac$；一平行于 $bc$ 边的细光束从 $ab$ 边射入棱镜，在 $bc$ 边反射后从 $ac$ 边射出，出射光分成了不同颜色的两束，甲光的出射点在乙光的下方，如图所示。不考虑多次反射。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "棱镜色散",
+    "折射率与波长"
+   ],
+   "type": "多选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：由 $q-t$ 图像周期为 $4\\times10^{-6}\\ \\mathrm{s}$，A 错误；$1\\times10^{-6}\\ \\mathrm{s}$ 时 $q=0$、电流最大，磁场能最大，B 正确；$2\\times10^{-6}\\sim3\\times10^{-6}\\ \\mathrm{s}$ 内 $|q|$ 减小，电容器放电，C 正确；增大 $C$ 频率 $f=\\frac{1}{2\\pi\\sqrt{LC}}$ 减小，D 错误。",
+   "answer": "BC",
+   "checkpointTags": [
+    "LC回路的图像问题",
+    "振荡过程中的电荷与电流变化",
+    "振荡过程的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"580\" height=\"160\" viewBox=\"0 0 580 160\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><path d=\"M70 40 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 54 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 68 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 82 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 96 q20 7.0 0 14\" fill=\"none\"/><line x1=\"70\" y1=\"40\" x2=\"155\" y2=\"40\"/><line x1=\"70\" y1=\"110\" x2=\"155\" y2=\"110\"/><line x1=\"139\" y1=\"67\" x2=\"171\" y2=\"67\"/><line x1=\"139\" y1=\"74\" x2=\"171\" y2=\"74\"/><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"67\"/><line x1=\"155\" y1=\"74\" x2=\"155\" y2=\"110\"/><text x=\"112\" y=\"140\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">(a)</text><line x1=\"230\" y1=\"95\" x2=\"530\" y2=\"95\"/><polygon points=\"530,95 522.7964231811786,98.47972427288984 522.7964231811786,91.52027572711016\" fill=\"black\"/><line x1=\"230\" y1=\"95\" x2=\"230\" y2=\"20\"/><polygon points=\"230,20 233.47972427288985,27.203576818821414 226.52027572711015,27.203576818821414\" fill=\"black\"/><text x=\"534\" y=\"111\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">t/(×10⁻⁶s)</text><text x=\"224\" y=\"16\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">q/C</text><polyline points=\"230,37 232,37 235,38 237,39 240,40 242,41 244,43 247,46 249,48 252,51 254,54 256,57 259,61 261,65 264,69 266,73 268,77 271,81 273,86 276,90 278,95 280,100 283,104 285,109 288,113 290,117 292,121 295,125 297,129 300,133 302,136 304,139 307,142 309,144 312,147 314,149 316,150 319,151 321,152 324,153 326,153 328,153 331,152 333,151 336,150 338,149 340,147 343,144 345,142 348,139 350,136 352,133 355,129 357,125 360,121 362,117 364,113 367,109 369,104 372,100 374,95 376,90 379,86 381,81 384,77 386,73 388,69 391,65 393,61 396,57 398,54 400,51 403,48 405,46 408,43 410,41 412,40 415,39 417,38 420,37 422,37 424,37 427,38 429,39 432,40 434,41 436,43 439,46 441,48 444,51 446,54 448,57 451,61 453,65 456,69 458,73 460,77 463,81 465,86 468,90 470,95 472,100 475,104 477,109 480,113 482,117 484,121 487,125 489,129 492,133 494,136 496,139 499,142 501,144 504,147 506,149 508,150 511,151 513,152 516,153 518,153\" fill=\"none\"/><line x1=\"230\" y1=\"95\" x2=\"230\" y2=\"102\"/><text x=\"230\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"278\" y1=\"95\" x2=\"278\" y2=\"102\"/><text x=\"278\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">1</text><line x1=\"326\" y1=\"95\" x2=\"326\" y2=\"102\"/><text x=\"326\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"374\" y1=\"95\" x2=\"374\" y2=\"102\"/><text x=\"374\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">3</text><line x1=\"422\" y1=\"95\" x2=\"422\" y2=\"102\"/><text x=\"422\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"470\" y1=\"95\" x2=\"470\" y2=\"102\"/><text x=\"470\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">5</text><line x1=\"518\" y1=\"95\" x2=\"518\" y2=\"102\"/><text x=\"518\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">6</text><text x=\"380\" y=\"145\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"580\" height=\"160\" viewBox=\"0 0 580 160\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><path d=\"M70 40 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 54 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 68 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 82 q20 7.0 0 14\" fill=\"none\"/><path d=\"M70 96 q20 7.0 0 14\" fill=\"none\"/><line x1=\"70\" y1=\"40\" x2=\"155\" y2=\"40\"/><line x1=\"70\" y1=\"110\" x2=\"155\" y2=\"110\"/><line x1=\"139\" y1=\"67\" x2=\"171\" y2=\"67\"/><line x1=\"139\" y1=\"74\" x2=\"171\" y2=\"74\"/><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"67\"/><line x1=\"155\" y1=\"74\" x2=\"155\" y2=\"110\"/><text x=\"112\" y=\"140\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">(a)</text><line x1=\"230\" y1=\"95\" x2=\"530\" y2=\"95\"/><polygon points=\"530,95 522.7964231811786,98.47972427288984 522.7964231811786,91.52027572711016\" fill=\"black\"/><line x1=\"230\" y1=\"95\" x2=\"230\" y2=\"20\"/><polygon points=\"230,20 233.47972427288985,27.203576818821414 226.52027572711015,27.203576818821414\" fill=\"black\"/><text x=\"534\" y=\"111\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">t/(×10⁻⁶s)</text><text x=\"224\" y=\"16\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">q/C</text><polyline points=\"230,37 232,37 235,38 237,39 240,40 242,41 244,43 247,46 249,48 252,51 254,54 256,57 259,61 261,65 264,69 266,73 268,77 271,81 273,86 276,90 278,95 280,100 283,104 285,109 288,113 290,117 292,121 295,125 297,129 300,133 302,136 304,139 307,142 309,144 312,147 314,149 316,150 319,151 321,152 324,153 326,153 328,153 331,152 333,151 336,150 338,149 340,147 343,144 345,142 348,139 350,136 352,133 355,129 357,125 360,121 362,117 364,113 367,109 369,104 372,100 374,95 376,90 379,86 381,81 384,77 386,73 388,69 391,65 393,61 396,57 398,54 400,51 403,48 405,46 408,43 410,41 412,40 415,39 417,38 420,37 422,37 424,37 427,38 429,39 432,40 434,41 436,43 439,46 441,48 444,51 446,54 448,57 451,61 453,65 456,69 458,73 460,77 463,81 465,86 468,90 470,95 472,100 475,104 477,109 480,113 482,117 484,121 487,125 489,129 492,133 494,136 496,139 499,142 501,144 504,147 506,149 508,150 511,151 513,152 516,153 518,153\" fill=\"none\"/><line x1=\"230\" y1=\"95\" x2=\"230\" y2=\"102\"/><text x=\"230\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"278\" y1=\"95\" x2=\"278\" y2=\"102\"/><text x=\"278\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">1</text><line x1=\"326\" y1=\"95\" x2=\"326\" y2=\"102\"/><text x=\"326\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"374\" y1=\"95\" x2=\"374\" y2=\"102\"/><text x=\"374\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">3</text><line x1=\"422\" y1=\"95\" x2=\"422\" y2=\"102\"/><text x=\"422\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"470\" y1=\"95\" x2=\"470\" y2=\"102\"/><text x=\"470\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">5</text><line x1=\"518\" y1=\"95\" x2=\"518\" y2=\"102\"/><text x=\"518\" y=\"118\" font-size=\"12\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">6</text><text x=\"380\" y=\"145\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">(b)</text></g></svg>",
+   "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics-9",
+   "no": "9",
+   "options": [
+    "A. LC 回路的周期为 $0.04\\ \\mathrm{s}$",
+    "B. 在 $1\\times10^{-6}\\ \\mathrm{s}$ 时，电路中的磁场能达到最大值",
+    "C. $2\\times10^{-6}\\sim3\\times10^{-6}\\ \\mathrm{s}$ 电容器处于放电过程",
+    "D. 增大电容器的电容 $C$，振荡频率会增大"
+   ],
+   "paperId": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "stem": "无线耳机的信号发射模块需通过 LC 振荡电路产生高频电磁振荡信号（用于与接收端建立通信），该电路由固定自感系数的线圈与电容器构成。某工作状态下，电容器极板的电荷量 $q$ 随时间 $t$ 的变化规律如图所示，关于该 LC 振荡电路，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "LC振荡图像",
+    "q-t图像"
+   ],
+   "type": "多选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：(1) 折射光线垂直 $EG$ 射出，由几何关系折射角 $\\alpha=\\angle FEG=30^\\circ$，由 $n=\\frac{\\sin\\theta}{\\sin\\alpha}$ 得 $\\sin\\theta=1.5\\times\\frac{1}{2}=0.75$。(2) 临界角满足 $\\sin C=\\frac{1}{n}$；恰好全反射时入射点 $P$ 到 $FG$ 的距离 $l=R\\sin C$，$x_{PE}=\\frac{R-l}{\\cos30^\\circ}=\\frac{2\\sqrt{3}}{9}R$，故 $0<x\\leq\\frac{2\\sqrt{3}}{9}R$。",
+   "answer": "(1) $\\sin\\theta=0.75$；(2) $0<x\\leq\\frac{2\\sqrt{3}}{9}R$。",
+   "checkpointTags": [
+    "折射光路作图与角度计算",
+    "全反射的判断与综合计算",
+    "临界角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"410\" height=\"340\" viewBox=\"0 0 410 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><path d=\"M70 150 L370 150 A150 150 0 0 1 70 150\" fill=\"none\"/><text x=\"58\" y=\"146\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"382\" y=\"146\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"220\" y=\"322\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">M</text><text x=\"220\" y=\"142\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">O</text><polygon points=\"70,130 220,130 220,45\" fill=\"none\"/><text x=\"58\" y=\"126\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">E</text><text x=\"232\" y=\"48\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"232\" y=\"134\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">G</text><line x1=\"120\" y1=\"25\" x2=\"140\" y2=\"78\"/><polygon points=\"140,78 134.20108894945756,72.4888630367322 140.71236097183828,70.03177925470173\" fill=\"black\"/><line x1=\"105\" y1=\"35\" x2=\"160\" y2=\"105\" stroke-dasharray=\"4 3\"/><text x=\"112\" y=\"55\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">θ</text><path d=\"M140 78 L140 255\" fill=\"none\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"410\" height=\"340\" viewBox=\"0 0 410 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><path d=\"M70 150 L370 150 A150 150 0 0 1 70 150\" fill=\"none\"/><text x=\"58\" y=\"146\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"382\" y=\"146\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"220\" y=\"322\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">M</text><text x=\"220\" y=\"142\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">O</text><polygon points=\"70,130 220,130 220,45\" fill=\"none\"/><text x=\"58\" y=\"126\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">E</text><text x=\"232\" y=\"48\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"232\" y=\"134\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">G</text><line x1=\"120\" y1=\"25\" x2=\"140\" y2=\"78\"/><polygon points=\"140,78 134.20108894945756,72.4888630367322 140.71236097183828,70.03177925470173\" fill=\"black\"/><line x1=\"105\" y1=\"35\" x2=\"160\" y2=\"105\" stroke-dasharray=\"4 3\"/><text x=\"112\" y=\"55\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">θ</text><path d=\"M140 78 L140 255\" fill=\"none\"/></g></svg>",
+   "id": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx2-2027-yilun-danyuan14-guangxue-dianzhen-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "stem": "某光学组件横截面如图所示，半圆形玻璃砖圆心为 $O$ 点，半径为 $R$；直角三棱镜 $FG$ 边的延长线过 $O$ 点，$EG$ 边平行于 $AB$ 边且长度等于 $R$，$\\angle FEG=30^\\circ$。横截面所在平面内，单色光线以 $\\theta$ 角入射到 $EF$ 边发生折射，折射光线垂直 $EG$ 边射出。已知玻璃砖和三棱镜对该单色光的折射率均为 $1.5$。\n(1) 求 $\\sin\\theta$；\n(2) 以 $\\theta$ 角入射的单色光线，若第一次到达半圆弧 $AMB$ 可以发生全反射，求光线在 $EF$ 上入射点 $D$（图中未标出）到 $E$ 点距离的范围。",
+   "subject": "物理",
+   "tags": [
+    "三棱镜折射",
+    "全反射范围"
+   ],
+   "type": "解答题",
+   "year": 2027
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-rexue-zhuanxiang-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 26,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：$r_0$ 处引力与斥力大小相等、合力为零而非均为零；石蜡熔化呈圆形说明各向同性，可能为非晶体（或多晶体）；表面层分子表现为引力即表面张力；压下活塞是外界做功使内能增加。",
+   "answer": "B",
+   "checkpointTags": [
+    "平衡位置 r₀ 与分子力的表现",
+    "单晶体、多晶体与各向异性",
+    "液体的表面张力",
+    "做功改变内能"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">r</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">F</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><path d=\"M90 45 Q115 200 190 200 Q300 150 410 198\"/><text x=\"180\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₀</text><text x=\"120\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\">甲</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">r</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">F</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><path d=\"M90 45 Q115 200 190 200 Q300 150 410 198\"/><text x=\"180\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₀</text><text x=\"120\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\">甲</text></g></svg>",
+   "id": "mock-dx2-rexue-zhuanxiang-physics-2",
+   "no": "2",
+   "options": [
+    "A. 甲图中，由两分子间作用力随距离变化的关系图线可知，当两个相邻的分子间距离为 $r_0$ 时，它们间相互作用的引力和斥力均为零",
+    "B. 乙图中，在固体薄片上涂上石蜡，用灼热的针接触其下表面，从石蜡熔化情况知固体薄片可能为非晶体",
+    "C. 丙图中，液体表面层分子间相互作用表现为斥力，正是因为斥力才使得水黾可以停在水面上",
+    "D. 丁图中，迅速压下活塞，可观察到硝化棉燃烧起来，这表明气体从外界吸热，内能增加"
+   ],
+   "paperId": "mock-dx2-rexue-zhuanxiang-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理-热学专项训练",
+   "stem": "关于下图中所涉及物理知识的论述中，正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "晶体非晶体",
+    "表面张力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：管内水银面低于管外 20cm，由连通器等压面关系 $p=76+20=96\\mathrm{cmHg}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"280\" viewBox=\"0 0 460 280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"110\" y=\"190\" width=\"240\" height=\"60\" /><line x1=\"110\" y1=\"190\" x2=\"95\" y2=\"165\" /><line x1=\"350\" y1=\"190\" x2=\"365\" y2=\"165\" /><rect x=\"110\" y=\"205\" width=\"240\" height=\"45\" fill=\"#bbb\" stroke=\"none\"/><line x1=\"110\" y1=\"205\" x2=\"350\" y2=\"205\" /><rect x=\"205\" y=\"55\" width=\"50\" height=\"170\" /><line x1=\"205\" y1=\"55\" x2=\"255\" y2=\"55\" /><rect x=\"207\" y=\"225\" width=\"46\" height=\"25\" fill=\"#bbb\" stroke=\"none\"/><line x1=\"205\" y1=\"225\" x2=\"255\" y2=\"225\" /><text x=\"230\" y=\"110\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >管内气体</text><text x=\"230\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >玻璃管（上端封闭）</text><line x1=\"330\" y1=\"150\" x2=\"330\" y2=\"200\" /><path d=\"M330,200 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"345\" y=\"145\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >p₀</text><line x1=\"275\" y1=\"205\" x2=\"300\" y2=\"205\" stroke-dasharray=\"4 3\"/><line x1=\"275\" y1=\"225\" x2=\"300\" y2=\"225\" stroke-dasharray=\"4 3\"/><line x1=\"292\" y1=\"205\" x2=\"292\" y2=\"225\" /><text x=\"300\" y=\"220\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >20 cm</text><text x=\"230\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >水银</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"280\" viewBox=\"0 0 460 280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"110\" y=\"190\" width=\"240\" height=\"60\" /><line x1=\"110\" y1=\"190\" x2=\"95\" y2=\"165\" /><line x1=\"350\" y1=\"190\" x2=\"365\" y2=\"165\" /><rect x=\"110\" y=\"205\" width=\"240\" height=\"45\" fill=\"#bbb\" stroke=\"none\"/><line x1=\"110\" y1=\"205\" x2=\"350\" y2=\"205\" /><rect x=\"205\" y=\"55\" width=\"50\" height=\"170\" /><line x1=\"205\" y1=\"55\" x2=\"255\" y2=\"55\" /><rect x=\"207\" y=\"225\" width=\"46\" height=\"25\" fill=\"#bbb\" stroke=\"none\"/><line x1=\"205\" y1=\"225\" x2=\"255\" y2=\"225\" /><text x=\"230\" y=\"110\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >管内气体</text><text x=\"230\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >玻璃管（上端封闭）</text><line x1=\"330\" y1=\"150\" x2=\"330\" y2=\"200\" /><path d=\"M330,200 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"345\" y=\"145\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >p₀</text><line x1=\"275\" y1=\"205\" x2=\"300\" y2=\"205\" stroke-dasharray=\"4 3\"/><line x1=\"275\" y1=\"225\" x2=\"300\" y2=\"225\" stroke-dasharray=\"4 3\"/><line x1=\"292\" y1=\"205\" x2=\"292\" y2=\"225\" /><text x=\"300\" y=\"220\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >20 cm</text><text x=\"230\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >水银</text></g></svg>",
+   "id": "mock-dx2-rexue-zhuanxiang-physics-3",
+   "no": "3",
+   "options": [
+    "A. 56cmHg",
+    "B. 76cmHg",
+    "C. 86cmHg",
+    "D. 96cmHg"
+   ],
+   "paperId": "mock-dx2-rexue-zhuanxiang-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理-热学专项训练",
+   "stem": "如图，把一粗细均匀的玻璃管开口端插入到水银中，如果当时大气压强为一个标准大气压（标准大气压强为 76cmHg），管内外水银面高度差为 20cm，则管内气体的压强为（　）",
+   "subject": "物理",
+   "tags": [
+    "液柱压强"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：扩散在固、液、气中都能发生；混合体积减小说明分子间有间隙；举高增大重力势能而非内能；温度升高是分子平均动能增大。",
+   "answer": "AB",
+   "checkpointTags": [
+    "扩散现象",
+    "分子动理论的基本内容",
+    "内能与温度、机械能的区别"
+   ],
+   "id": "mock-dx2-rexue-zhuanxiang-physics-4",
+   "no": "4",
+   "options": [
+    "A. 扩散现象在气体、液体和固体中都能发生",
+    "B. 酒精和水混合后总体积减小，说明分子间有间隙",
+    "C. 当我们把一个物体举高，将会使该物体的内能增大",
+    "D. 当物体的温度升高后，组成该物体的每个分子的动能都增大"
+   ],
+   "paperId": "mock-dx2-rexue-zhuanxiang-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "高中物理-热学专项训练",
+   "stem": "下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "扩散",
+    "分子间隙",
+    "内能"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：（1）打开后 A 压强为大气压 $75\\mathrm{cmHg}$，液面相平时 A 气柱长 $20\\mathrm{cm}$，等温 $p_A\\times15=75\\times20$ 得 $p_A=100\\mathrm{cmHg}$。（2）打开前 B 压强 $p_B=p_A-10=90\\mathrm{cmHg}$；若 B 气体不逸出，压强变为 $75\\mathrm{cmHg}$ 时气柱长 $x=\\frac{90\\times25}{75}=30\\mathrm{cm}$，实际长 $20\\mathrm{cm}$，逸出质量占比 $\\frac{30-20}{30}=\\frac13$。",
+   "answer": "（1）$100\\mathrm{cmHg}$（2）$\\frac13$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "关联气体问题：液柱与活塞分隔",
+    "变质量问题：打气与抽气"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><path d=\"M170 40 V180 H300 V40\"/><rect x=\"170\" y=\"120\" width=\"18\" height=\"60\" fill=\"#999\"/><rect x=\"282\" y=\"100\" width=\"18\" height=\"80\" fill=\"#999\"/><path d=\"M188 180 H282\" stroke-width=\"8\" stroke=\"#999\"/><text x=\"150\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\">B K</text><text x=\"215\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\">水银</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><path d=\"M170 40 V180 H300 V40\"/><rect x=\"170\" y=\"120\" width=\"18\" height=\"60\" fill=\"#999\"/><rect x=\"282\" y=\"100\" width=\"18\" height=\"80\" fill=\"#999\"/><path d=\"M188 180 H282\" stroke-width=\"8\" stroke=\"#999\"/><text x=\"150\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\">B K</text><text x=\"215\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\">水银</text></g></svg>",
+   "id": "mock-dx2-rexue-zhuanxiang-physics-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx2-rexue-zhuanxiang-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "高中物理-热学专项训练",
+   "stem": "如图所示，两管口均封闭的 U 形玻璃管（粗细均匀）竖直放置，管中的一段水银将 U 形玻璃管中封闭的理想气体分成 A、B 两部分，左管中气柱 A 长为 15cm，右管中气柱 B 长为 25cm，左右两管中水银液面高度差为 10cm。现打开右管口的阀门 K，水银稳定时，两管中水银液面恰好相平，已知大气压强恒为 75cmHg，环境温度和气体温度始终不变。求：（1）打开阀门 K 前，气柱 A 中气体的压强（用 cmHg 为单位）；（2）打开阀门 K 后，从气柱 B 中逸出气体的质量与打开阀门 K 前气柱 B 中气体的质量的比值。",
+   "subject": "物理",
+   "tags": [
+    "液柱问题",
+    "玻意耳定律"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

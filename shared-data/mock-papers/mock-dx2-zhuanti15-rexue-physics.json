@@ -1,0 +1,1001 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-zhuanti15-rexue-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 256,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：单分子油膜厚度即分子直径，$d=\\frac{V}{S}$。",
+   "answer": "$\\frac{V}{S}$",
+   "checkpointTags": [
+    "实验原理：单分子油膜与 d=V/S",
+    "数格法测面积与分子直径的计算"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·北京卷·15)用油膜法估测油酸分子直径是一种通过测量宏观量来测量微观量的方法，已知1滴油酸酒精溶液中纯油酸的体积为V，在水面上形成的单分子油膜面积为S，则油酸分子的直径d＝________。",
+   "subject": "物理",
+   "tags": [
+    "油膜法"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：$r_0$ 处分子势能最小，偏离 $r_0$ 无论增大或减小分子力均做负功，势能增大，故 $E_p>0$。",
+   "answer": "C",
+   "checkpointTags": [
+    "分子势能及其变化",
+    "平衡位置 r₀ 与分子力的表现"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">r</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">F</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><path d=\"M90 45 Q115 200 190 200 Q300 150 410 198\"/><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><text x=\"180\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₀</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">r</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">F</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><path d=\"M90 45 Q115 200 190 200 Q300 150 410 198\"/><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><text x=\"180\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₀</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-4",
+   "no": "4",
+   "options": [
+    "A. 只有r大于r0时，Ep为正",
+    "B. 只有r小于r0时，Ep为正",
+    "C. 当r不等于r0时，Ep为正",
+    "D. 当r不等于r0时，Ep为负"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·山东卷·2)分子间作用力F与分子间距离r的关系如图所示，若规定两个分子间距离r等于r0时分子势能Ep为零，则( )",
+   "subject": "物理",
+   "tags": [
+    "分子势能"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：$r_2\\to r_1$ 分子力先做正功后做负功，动能先增大后减小；引力斥力均随距离减小而增大，合力先增大后减小再增大。",
+   "answer": "D",
+   "checkpointTags": [
+    "分子力随距离的变化 F-r 图像",
+    "分子势能及其变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">r</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">F</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><path d=\"M90 45 Q115 200 190 200 Q300 150 410 198\"/><text x=\"105\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₁</text><text x=\"180\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₀</text><text x=\"330\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">r</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">F</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><path d=\"M90 45 Q115 200 190 200 Q300 150 410 198\"/><text x=\"105\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₁</text><text x=\"180\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₀</text><text x=\"330\" y=\"222\" font-size=\"16\" fill=\"black\" stroke=\"none\">r₂</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-6",
+   "no": "6",
+   "options": [
+    "A. 从r＝r2到r＝r0分子间引力、斥力都在减小",
+    "B. 从r＝r2到r＝r1分子力的大小先减小后增大",
+    "C. 从r＝r2到r＝r0分子势能先减小后增大",
+    "D. 从r＝r2到r＝r1分子动能先增大后减小"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2020·北京卷·10)分子力F随分子间距离r的变化如图所示．将两分子从相距r＝r2处释放，仅考虑这两个分子间的作用力，下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "分子力"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：玻璃是非晶体，无固定熔点、各向同性，无规则几何形状，分子排列无周期性。",
+   "answer": "AC",
+   "checkpointTags": [
+    "晶体与非晶体的区别",
+    "单晶体、多晶体与各向异性"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-9",
+   "no": "9",
+   "options": [
+    "A. 没有固定的熔点",
+    "B. 天然具有规则的几何形状",
+    "C. 沿不同方向的导热性能相同",
+    "D. 分子在空间上周期性排列"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2020·江苏卷·第13题 A(1))玻璃的出现和使用在人类生活里已有四千多年的历史，它是一种非晶体．下列关于玻璃的说法正确的是________．",
+   "subject": "物理",
+   "tags": [
+    "晶体非晶体"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等温过程 $p_1L_1S=p_2L_2S$ 得 $L_2=\\frac{p_1L_1}{p_2}$，体积增大对外做正功。",
+   "answer": "$L_2=\\frac{p_1L_1}{p_2}$；做正功",
+   "checkpointTags": [
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·福建卷·9)洗衣机水箱的导管内存在一竖直空气柱，根据此空气柱的长度可知洗衣机内水量的多少。当空气柱压强为p1时，空气柱长度为L1，水位下降后，空气柱温度不变，空气柱内压强为p2，则空气柱长度L2＝ ，该过程中内部气体对外界 (填“做正功”“做负功”或“不做功”)。",
+   "subject": "物理",
+   "tags": [
+    "玻意耳定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：饱和汽压随温度升高而增大，$t_a$ 最低故 a 最小，c、d 温度相等饱和汽压相等；a、b 内外液面差相同故管内气体压强相等；d 内液面更高，管内压强更大。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "气体压强的微观解释",
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-12",
+   "no": "12",
+   "options": [
+    "A. a中水的饱和汽压最小",
+    "B. a、b中水的饱和汽压相等",
+    "C. c、d中水的饱和汽压相等",
+    "D. a、b中试管内气体的压强相等",
+    "E. d中试管内气体的压强比c中的大"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2024·全国甲卷·33)(1)(多选)四个相同的绝热试管分别倒立在盛水的烧杯a、b、c、d中，平衡后烧杯a、b、c中的试管内外水面的高度差相同，烧杯d中试管内水面高于试管外水面。已知四个烧杯中水的温度分别为ta、tb、tc、td，且ta<tb<tc＝td。水的密度随温度的变化忽略不计。下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "饱和汽压"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：饱和汽是动态平衡，仍有分子飞出；温度升高饱和汽密度增大。",
+   "answer": "有；增大",
+   "checkpointTags": [
+    "扩散现象",
+    "热运动与温度"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2020·江苏卷·第13题 A(2))一瓶酒精用了一些后，把瓶盖拧紧，不久瓶内液面上方形成了酒精的饱和汽，此时________(选填“有”或“没有”)酒精分子从液面飞出．当温度升高时，瓶中酒精饱和汽的密度________(选填“增大”“减小”或“不变”)．",
+   "subject": "物理",
+   "tags": [
+    "饱和汽"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：$S_1h_1=S_2h_2$ 得 $h_2=0.05\\mathrm{m}$，$p_1=p_0+\\rho g(h_1+H+h_2)=1.2\\times10^5\\mathrm{Pa}$；密封铸型室气体等温压缩与液柱压强联立得 $p_2=1.35\\times10^5\\mathrm{Pa}$。",
+   "answer": "(1)$0.05\\mathrm{m}$，$1.2\\times10^5\\mathrm{Pa}$ (2)$1.35\\times10^5\\mathrm{Pa}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞",
+    "关联气体问题：液柱与活塞分隔"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"320\" viewBox=\"0 0 680 320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"70\" y=\"190\" width=\"280\" height=\"90\" /><rect x=\"72\" y=\"235\" width=\"276\" height=\"43\" fill=\"#bbb\" stroke=\"none\"/><line x1=\"70\" y1=\"235\" x2=\"350\" y2=\"235\" /><text x=\"210\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >气室（注气）</text><text x=\"210\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >金属液</text><text x=\"210\" y=\"305\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >底面积 S₂＝0.8 m²</text><line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"185\" /><path d=\"M120,185 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"120\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >注入空气</text><path d=\"M350,255 L430,255 L430,215\" /><path d=\"M350,275 L455,275 L455,215\" /><text x=\"405\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >升液管</text><rect x=\"430\" y=\"70\" width=\"110\" height=\"145\" /><text x=\"485\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >铸型室</text><text x=\"485\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >S₁＝0.2 m²</text><text x=\"485\" y=\"182\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >h₁＝0.2 m</text><line x1=\"485\" y1=\"70\" x2=\"485\" y2=\"40\" /><text x=\"505\" y=\"45\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >排气孔（通大气 p₀）</text><line x1=\"380\" y1=\"215\" x2=\"560\" y2=\"215\" stroke-dasharray=\"4 3\"/><line x1=\"120\" y1=\"235\" x2=\"560\" y2=\"235\" stroke-dasharray=\"4 3\"/><line x1=\"565\" y1=\"215\" x2=\"565\" y2=\"235\" /><text x=\"572\" y=\"230\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >H＝0.15 m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"320\" viewBox=\"0 0 680 320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"70\" y=\"190\" width=\"280\" height=\"90\" /><rect x=\"72\" y=\"235\" width=\"276\" height=\"43\" fill=\"#bbb\" stroke=\"none\"/><line x1=\"70\" y1=\"235\" x2=\"350\" y2=\"235\" /><text x=\"210\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >气室（注气）</text><text x=\"210\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >金属液</text><text x=\"210\" y=\"305\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >底面积 S₂＝0.8 m²</text><line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"185\" /><path d=\"M120,185 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"120\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >注入空气</text><path d=\"M350,255 L430,255 L430,215\" /><path d=\"M350,275 L455,275 L455,215\" /><text x=\"405\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >升液管</text><rect x=\"430\" y=\"70\" width=\"110\" height=\"145\" /><text x=\"485\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >铸型室</text><text x=\"485\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >S₁＝0.2 m²</text><text x=\"485\" y=\"182\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >h₁＝0.2 m</text><line x1=\"485\" y1=\"70\" x2=\"485\" y2=\"40\" /><text x=\"505\" y=\"45\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >排气孔（通大气 p₀）</text><line x1=\"380\" y1=\"215\" x2=\"560\" y2=\"215\" stroke-dasharray=\"4 3\"/><line x1=\"120\" y1=\"235\" x2=\"560\" y2=\"235\" stroke-dasharray=\"4 3\"/><line x1=\"565\" y1=\"215\" x2=\"565\" y2=\"235\" /><text x=\"572\" y=\"230\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >H＝0.15 m</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·广东卷·13)如图是某铸造原理示意图，往气室注入空气增加压强，使金属液沿升液管进入已预热的铸型室，待铸型室内金属液冷却凝固后获得铸件。柱状铸型室通过排气孔与大气相通，大气压强p0＝1.0×10⁵ Pa，铸型室底面积S1＝0.2 m2，高度h1＝0.2 m，底面与注气前气室内金属液面高度差H＝0.15 m，柱状气室底面积S2＝0.8 m2，注气前气室内气体压强为p0，金属液的密度ρ＝5.0×10³ kg/m3，重力加速度取g＝10 m/s2，空气可视为理想气体，不计升液管的体积。 (1)求金属液刚好充满铸型室时，气室内金属液面下降的高度h2和气室内气体压强p1。 (2)若在注气前关闭排气孔使铸型室密封，且注气过程中铸型室内温度不变，求注气后铸型室内的金属液高度为h3＝0.04 m时，气室内气体压强p2。",
+   "subject": "物理",
+   "tags": [
+    "液柱压强"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容 $\\frac{p_1}{T_1}=\\frac{p_2}{T_2}$ 得 $p_2=8\\times10^4\\mathrm{Pa}$；$F=p_2S=4.8\\times10^3\\mathrm{N}$。",
+   "answer": "(1)$8\\times10^4\\mathrm{Pa}$ (2)$4.8\\times10^3\\mathrm{N}$",
+   "checkpointTags": [
+    "查理定律"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2024·江苏卷·13)某科研实验站有一个密闭容器，容器内有温度为300K、压强为10⁵Pa的理想气体，容器内有一个面积0.06m2的观测台，现将这个容器移动到月球上，容器内的温度变成240K，整个过程可认为气体的体积不变，月球表面为真空状态。求： (1)在月球上容器内气体的压强； (2)观测台所受的压力大小。",
+   "subject": "物理",
+   "tags": [
+    "查理定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等温下体积变小则外界压强更大，即客舱压强小于地面；温度相同分子平均动能不变。",
+   "answer": "小于；不变",
+   "checkpointTags": [
+    "玻意耳定律",
+    "温度的微观意义：分子平均动能"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-23",
+   "no": "23",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2021·广东卷·第15题(1))在高空飞行的客机上某乘客喝完一瓶矿泉水后，把瓶盖拧紧．下飞机后发现矿泉水瓶变瘪了，机场地面温度与高空客舱内温度相同．由此可判断，高空客舱内的气体压强________(选填“大于”、“小于”或“等于”)机场地面大气压强；从高空客舱到机场地面，矿泉水瓶内气体的分子平均动能________(选填“变大”、“变小”或“不变”)．",
+   "subject": "物理",
+   "tags": [
+    "玻意耳定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：瓶内气体 $0.4\\mathrm{cm^3}$，注入 $0.12\\mathrm{cm^3}$，等温 $p_0(0.4+0.12)=p_1\\times0.4$ 得 $1.3\\times10^5\\mathrm{Pa}$。",
+   "answer": "$1.3\\times10^5\\mathrm{Pa}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "变质量问题：打气与抽气"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2021·广东卷·第15题(2))为方便抽取密封药瓶里的药液，护士一般先用注射器注入少量气体到药瓶里后再抽取药液。某种药瓶的容积为0.9 mL，内装有0.5 mL的药液，瓶内气体压强为1.0×10⁵ Pa，护士把注射器内横截面积为0.3 cm2、长度为0.4 cm、压强为1.0×10⁵ Pa的气体注入药瓶，若瓶内外温度相同且保持不变，气体视为理想气体，求此时药瓶内气体的压强．",
+   "subject": "物理",
+   "tags": [
+    "充气问题"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：示数 $600\\mathrm{g}$ 时绳拉力与活塞重力平衡，缸内压强等于大气压；示数 $400\\mathrm{g}$ 时压强减小 $\\frac{0.2g}{S}$，等容由压强比得 $297\\mathrm{K}$；示数为零时压强最大，得最高温度 $309\\mathrm{K}$。",
+   "answer": "①$297\\mathrm{K}$ ②$309\\mathrm{K}$",
+   "checkpointTags": [
+    "查理定律",
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"320\" viewBox=\"0 0 700 320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"70\" y=\"190\" width=\"110\" height=\"95\" /><rect x=\"70\" y=\"215\" width=\"110\" height=\"18\" fill=\"#ddd\"/><text x=\"125\" y=\"228\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞 m₁</text><text x=\"125\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >理想气体</text><text x=\"125\" y=\"305\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >导热汽缸（固定）</text><text x=\"125\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >S＝20 cm²</text><line x1=\"125\" y1=\"215\" x2=\"125\" y2=\"95\" stroke-dasharray=\"5 3\"/><line x1=\"125\" y1=\"95\" x2=\"575\" y2=\"95\" /><path d=\"M350,95 L325,140 L375,140 Z\" /><text x=\"350\" y=\"162\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >固定支点 A</text><line x1=\"575\" y1=\"95\" x2=\"575\" y2=\"190\" stroke-dasharray=\"5 3\"/><rect x=\"530\" y=\"190\" width=\"90\" height=\"42\" fill=\"#ddd\"/><text x=\"575\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >铁块 m₂</text><rect x=\"505\" y=\"232\" width=\"140\" height=\"30\" /><text x=\"575\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >电子天平</text><line x1=\"470\" y1=\"262\" x2=\"680\" y2=\"262\" /><text x=\"575\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >桌面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"320\" viewBox=\"0 0 700 320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"70\" y=\"190\" width=\"110\" height=\"95\" /><rect x=\"70\" y=\"215\" width=\"110\" height=\"18\" fill=\"#ddd\"/><text x=\"125\" y=\"228\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞 m₁</text><text x=\"125\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >理想气体</text><text x=\"125\" y=\"305\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >导热汽缸（固定）</text><text x=\"125\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >S＝20 cm²</text><line x1=\"125\" y1=\"215\" x2=\"125\" y2=\"95\" stroke-dasharray=\"5 3\"/><line x1=\"125\" y1=\"95\" x2=\"575\" y2=\"95\" /><path d=\"M350,95 L325,140 L375,140 Z\" /><text x=\"350\" y=\"162\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >固定支点 A</text><line x1=\"575\" y1=\"95\" x2=\"575\" y2=\"190\" stroke-dasharray=\"5 3\"/><rect x=\"530\" y=\"190\" width=\"90\" height=\"42\" fill=\"#ddd\"/><text x=\"575\" y=\"216\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >铁块 m₂</text><rect x=\"505\" y=\"232\" width=\"140\" height=\"30\" /><text x=\"575\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >电子天平</text><line x1=\"470\" y1=\"262\" x2=\"680\" y2=\"262\" /><text x=\"575\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >桌面</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2021·湖南卷·第15题(2))小赞同学设计了一个用电子天平测量环境温度的实验装置，如图所示．导热汽缸开口向上并固定在桌面上，用质量m1＝600 g、截面积S＝20 cm2的活塞封闭一定质量的理想气体，活塞与汽缸壁间无摩擦．一轻质直杆中心置于固定支点A上，左端用不可伸长的细绳竖直悬挂活塞，右端用相同细绳竖直悬挂一个质量m2＝1 200 g的铁块，并将铁块放置到电子天平上．当电子天平示数为600.0 g时，测得环境温度T1＝300 K．设外界大气压强p0＝1.0×10⁵ Pa，重力加速度g＝10 m/s2. ①当电子天平示数为400.0 g时，环境温度T2为多少？ ②该装置可测量的最高环境温度Tmax为多少？",
+   "subject": "物理",
+   "tags": [
+    "查理定律"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容 $\\frac{p}{300}=\\frac{p'}{310}$ 得 $p'=1.085\\times10^5\\mathrm{Pa}$；等温压缩到该压强，体积比为 $\\frac{p}{p'}\\approx0.97$。",
+   "answer": "(1)$1.085\\times10^5\\mathrm{Pa}$ (2)$0.97$ 倍",
+   "checkpointTags": [
+    "查理定律",
+    "玻意耳定律"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-27",
+   "no": "27",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·海南卷·16)某饮料瓶内密封一定质量理想气体，t＝27 ℃时，压强p＝1.050×10⁵ Pa， (1)t′＝37 ℃时，气压是多大？ (2)保持温度不变，挤压气体，使其压强与(1)时相同时，气体体积为原来的多少倍？",
+   "subject": "物理",
+   "tags": [
+    "气体实验定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：气体体积由 $300\\mathrm{mL}$ 变为 $150\\mathrm{mL}$，等温得 $p=2p_0=2.0\\times10^5\\mathrm{Pa}$；$p=p_0+\\rho gh$ 得 $h=10\\mathrm{m}$。",
+   "answer": "$2.0\\times10^5\\mathrm{Pa}$；$10\\mathrm{m}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-29",
+   "no": "29",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·广东卷·第15题(2))玻璃瓶可作为测量水深的简易装置．潜水员在水面上将80 mL水装入容积为380 mL的玻璃瓶中，拧紧瓶盖后带入水底，倒置瓶身，打开瓶盖，让水进入瓶中，稳定后测得瓶内水的体积为230 mL.将瓶内气体视为理想气体，全程气体不泄漏且温度不变．大气压强p0取1.0×10⁵ Pa，重力加速度g取10 m/s2，水的密度ρ取1.0×10³ kg/m3.求水底的压强p和水的深度h.",
+   "subject": "物理",
+   "tags": [
+    "玻意耳定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：竖直时压强 $76+19=95\\mathrm{cmHg}$，等温 $76\\times25=95L$ 得 $L=20\\mathrm{cm}$，外界做功且内能不变故放热；升温到 $360\\mathrm{K}$ 等压，长度按温度比变为 $24\\mathrm{cm}$。",
+   "answer": "①放热 ②$20\\mathrm{cm}$ ③$24\\mathrm{cm}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "盖-吕萨克定律",
+    "热力学第一定律与符号规则"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-30",
+   "no": "30",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·海南卷·15)足够长的玻璃管水平放置，用长19cm的水银封闭一段长为25cm的空气柱，大气压强为76cmHg，环境温度为300K，将玻璃管缓慢顺时针旋转到竖直，则： ①空气柱是吸热还是放热 ②空气柱长度变为多少 ③当气体温度变为360K时，空气柱长度又是多少？",
+   "subject": "物理",
+   "tags": [
+    "液柱问题"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：温度升高内能增加；体积减小外界对气体做正功；由状态方程压强增幅大于温度增幅，末压强大于初态 2 倍，外力 F 增大。",
+   "answer": "B",
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "内能的概念",
+    "做功改变内能"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-32",
+   "no": "32",
+   "options": [
+    "A. 外力F保持不变",
+    "B. 密封气体内能增加",
+    "C. 密封气体对外做正功",
+    "D. 密封气体的末态压强是初态的2倍"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·湖北卷·3)内壁光滑的汽缸内用活塞密封一定量理想气体，汽缸和活塞均绝热。用电热丝对密封气体加热，并在活塞上施加一外力F，使气体的热力学温度缓慢增大到初态的2倍，同时其体积缓慢减小。关于此过程，下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "活塞气体"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：上部体积减半等温得压强 $2p_0$，下部体积变为 $\\frac32$ 倍得 $\\frac23p_0$；连杆活塞平衡 $(2p_0-\\frac23p_0)S=mg$ 得质量。",
+   "answer": "(ⅰ)上部$2p_0$、下部$\\frac23p_0$ (ⅱ)$\\frac{4p_0S}{3g}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "关联气体问题：液柱与活塞分隔"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"260\" viewBox=\"0 0 680 260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"60\" y=\"80\" width=\"560\" height=\"110\" /><rect x=\"332\" y=\"80\" width=\"16\" height=\"110\" fill=\"#999\"/><text x=\"340\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >固定隔板</text><rect x=\"200\" y=\"80\" width=\"18\" height=\"110\" fill=\"#ddd\"/><rect x=\"462\" y=\"80\" width=\"18\" height=\"110\" fill=\"#ddd\"/><line x1=\"218\" y1=\"135\" x2=\"462\" y2=\"135\" stroke-width=\"4\"/><text x=\"340\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >“H”型连杆活塞（连杆穿过隔板圆孔）</text><text x=\"275\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >气体 SL₀</text><text x=\"405\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >气体 SL₀</text><text x=\"130\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p₀</text><text x=\"550\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p₀</text><text x=\"209\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞</text><text x=\"471\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞</text><text x=\"340\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >水平放置截面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"260\" viewBox=\"0 0 680 260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"60\" y=\"80\" width=\"560\" height=\"110\" /><rect x=\"332\" y=\"80\" width=\"16\" height=\"110\" fill=\"#999\"/><text x=\"340\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >固定隔板</text><rect x=\"200\" y=\"80\" width=\"18\" height=\"110\" fill=\"#ddd\"/><rect x=\"462\" y=\"80\" width=\"18\" height=\"110\" fill=\"#ddd\"/><line x1=\"218\" y1=\"135\" x2=\"462\" y2=\"135\" stroke-width=\"4\"/><text x=\"340\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >“H”型连杆活塞（连杆穿过隔板圆孔）</text><text x=\"275\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >气体 SL₀</text><text x=\"405\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >气体 SL₀</text><text x=\"130\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p₀</text><text x=\"550\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p₀</text><text x=\"209\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞</text><text x=\"471\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞</text><text x=\"340\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >水平放置截面</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-34",
+   "no": "34",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·河北卷·第15题(2))水平放置的气体阻尼器模型截面如图所示，汽缸中间有一固定隔板，将汽缸内一定质量的某种理想气体分为两部分，“H”型连杆活塞的刚性连杆从隔板中央圆孔穿过，连杆与隔板之间密封良好．设汽缸内、外压强均为大气压强p0.活塞面积为S，隔板两侧气体体积均为SL0，各接触面光滑．连杆的截面积忽略不计．现将整个装置缓慢旋转至竖直方向，稳定后，上部气体的体积为原来的$\\frac{1}{2}$，设整个过程温度保持不变，求： (ⅰ)此时上、下部分气体的压强； (ⅱ)“H”型连杆活塞的质量(重力加速度大小为g)．",
+   "subject": "物理",
+   "tags": [
+    "关联气体"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：A→B 等压，体积比 $33:30$ 得 $T_B=330\\mathrm{K}$；B→C 等容得 $p_C=p_B\\times\\frac{363}{330}=1.1\\times10^5\\mathrm{Pa}$；A→B 对外做功约 $30\\mathrm{J}$，$Q=\\Delta U+W_{\\text{对外}}=158+30=188\\mathrm{J}$。",
+   "answer": "(1)$330\\mathrm{K}$ (2)$1.1\\times10^5\\mathrm{Pa}$ (3)$188\\mathrm{J}$",
+   "checkpointTags": [
+    "盖-吕萨克定律",
+    "查理定律",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-35",
+   "no": "35",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·浙江1月选考·19)某探究小组设计了一个报警装置，其原理如下。在竖直放置的圆柱形容器内用面积S=100cm2、质量m=1kg的活塞密封一定质量的理想气体，活塞能无摩擦滑动。开始时气体处于温度TA=300K、活塞与容器底的距离h0=30cm的状态A。环境温度升高时容器内气体被加热，活塞缓慢上升d=3cm恰好到达容器内的卡口处，此时气体达到状态B。活塞保持不动，气体被继续加热至温度Tc=363K的状态C时触动报警器。从状态A到状态C的过程中气体内能增加了ΔU=158J。取大气压p0=0.99×10⁵Pa，求气体。 (1)在状态B的温度； (2)在状态C的压强； (3)由状态A到状态C过程中从外界吸收热量Q。",
+   "subject": "物理",
+   "tags": [
+    "气体实验定律"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容升温时 $\\Delta p=\\frac{p}{T}\\Delta T$，左侧温度低压强增量大，P 右移；等温压缩相同距离时左侧体积小压强增量大，P 右移。",
+   "answer": "AC",
+   "checkpointTags": [
+    "查理定律",
+    "玻意耳定律",
+    "关联气体问题：液柱与活塞分隔"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-41",
+   "no": "41",
+   "options": [
+    "A. 固定M、N，若两侧气体同时缓慢升高相同温度，P将右移",
+    "B. 固定M、N，若两侧气体同时缓慢升高相同温度，P将左移",
+    "C. 保持T1、T2不变，若M、N同时缓慢向中间移动相同距离，P将右移",
+    "D. 保持T1、T2不变，若M、N同时缓慢向中间移动相同距离，P将左移"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·河南卷·10)一圆柱形汽缸水平固定，其内部被活塞M、P、N密封成两部分，活塞P与汽缸壁均绝热且两者间无摩擦。平衡时，P左、右两侧理想气体的温度分别为T1和T2，体积分别为V1和V2，T1<T2，V1<V2。则( )",
+   "subject": "物理",
+   "tags": [
+    "关联气体"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等温 $p_0V+5p_0\\times60=900\\times5V$（压强以 mmHg 计）解得 $V=60\\mathrm{cm^3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "玻意耳定律",
+    "变质量问题：打气与抽气"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-44",
+   "no": "44",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2021·山东卷·4)血压仪由加压气囊、臂带，压强计等构成。加压气囊可将外界空气充入臂带，压强计示数为臂带内气体的压强高于大气压强的数值，充气前臂带内气体压强为大气压强，体积为V；每次挤压气囊都能将60cm3的外界空气充入臂带中，经5次充气后，臂带内气体体积变为5V，压强计示数为150mmHg。已知大气压强等于750mmHg，气体温度不变。忽略细管和压强计内的气体体积。则V等于( ) A．30cm3B．40cm3C．50cm3D．60cm3",
+   "subject": "物理",
+   "tags": [
+    "充气问题"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容升温压强变为 $3.0\\times10^3\\times\\frac{310}{300}=3.1\\times10^3\\mathrm{Pa}$；裂隙后压强变为大气压，同温同体积质量与压强成正比，增加质量与原有之比为 $\\frac{100-3}{3}=\\frac{97}{3}$。",
+   "answer": "①$3.1\\times10^3\\mathrm{Pa}$ ②$\\frac{97}{3}$",
+   "checkpointTags": [
+    "查理定律",
+    "气体密度与状态方程"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-45",
+   "no": "45",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2021河北卷·第15题(2))某双层玻璃保温杯夹层中有少量空气，温度为27 ℃时，压强为3.0×10³ Pa. ①当夹层中空气的温度升至37 ℃，求此时夹层中空气的压强； ②当保温杯外层出现裂隙，静置足够长时间，求夹层中增加的空气质量与原有空气质量的比值，设环境温度为27 ℃，大气压强为1.0×10⁵ Pa.",
+   "subject": "物理",
+   "tags": [
+    "变质量问题"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：A→B 等压膨胀温度升高，B→C 等容降压温度降低，且 $p_AV_A=p_CV_C$ 故 $T_A=T_C<T_B$。",
+   "answer": "C",
+   "checkpointTags": [
+    "V-T 图像与 p-T 图像",
+    "三种等值过程图像辨析",
+    "气体图像问题与循环过程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">V</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">p</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><line x1=\"110\" y1=\"80\" x2=\"300\" y2=\"80\"/><line x1=\"300\" y1=\"80\" x2=\"300\" y2=\"160\"/><text x=\"95\" y=\"70\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"305\" y=\"70\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text><text x=\"305\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">V</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">p</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><line x1=\"110\" y1=\"80\" x2=\"300\" y2=\"80\"/><line x1=\"300\" y1=\"80\" x2=\"300\" y2=\"160\"/><text x=\"95\" y=\"70\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"305\" y=\"70\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text><text x=\"305\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-48",
+   "no": "48",
+   "options": [
+    "A. TA＝TB，TB＝TC",
+    "B. TA<TB，TB<TC",
+    "C. TA＝TC，TB>TC",
+    "D. TA＝TC，TB<TC"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2020·北京卷·4)如图所示，一定量的理想气体从状态A开始，经历两个过程，先后到达状态B和C。有关A、B和C三个状态温度TA、TB和TC的关系，正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "气体图像"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：a→b 等容降压温度降低、内能减小、不做功故放热；b→c 等压膨胀温度升高、对外做功，吸热大于对外做功。",
+   "answer": "D",
+   "checkpointTags": [
+    "气体图像问题与循环过程",
+    "气体等值过程与第一定律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">V</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">p</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><line x1=\"130\" y1=\"60\" x2=\"130\" y2=\"140\"/><line x1=\"130\" y1=\"140\" x2=\"330\" y2=\"140\"/><text x=\"110\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">a</text><text x=\"110\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">b</text><text x=\"335\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">c</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">V</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">p</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><line x1=\"130\" y1=\"60\" x2=\"130\" y2=\"140\"/><line x1=\"130\" y1=\"140\" x2=\"330\" y2=\"140\"/><text x=\"110\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">a</text><text x=\"110\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">b</text><text x=\"335\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">c</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-50",
+   "no": "50",
+   "options": [
+    "A. 从a到b，气体温度保持不变",
+    "B. 从a到b，气体对外界做功",
+    "C. 从b到c，气体内能减小",
+    "D. 从b到c，气体从外界吸热"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·北京卷·3)如图所示，一定质量的理想气体从状态a开始，沿图示路径先后到达状态b和c。下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "气体图像"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：p-T 图线为过原点的等容线，A→B 温度升高、体积不变，数密度不变，平均动能增大，压强增大故单位面积作用力与碰撞次数均增大。",
+   "answer": "B",
+   "checkpointTags": [
+    "V-T 图像与 p-T 图像",
+    "气体压强的微观解释",
+    "压强微观量的定性分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">T</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">p</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><line x1=\"60\" y1=\"200\" x2=\"340\" y2=\"50\"/><text x=\"150\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"240\" viewBox=\"0 0 460 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"60\" y1=\"200\" x2=\"420\" y2=\"200\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><text x=\"400\" y=\"225\" font-size=\"17\" fill=\"black\" stroke=\"none\">T</text><text x=\"25\" y=\"45\" font-size=\"17\" fill=\"black\" stroke=\"none\">p</text><text x=\"42\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><line x1=\"60\" y1=\"200\" x2=\"340\" y2=\"50\"/><text x=\"150\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-54",
+   "no": "54",
+   "options": [
+    "A. 气体分子的数密度增大",
+    "B. 气体分子的平均动能增大",
+    "C. 单位时间内气体分子对单位面积器壁的作用力减小",
+    "D. 单位时间内与单位面积器壁碰撞的气体分子数减小"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·江苏卷·3)如图所示，密闭容器内一定质量的理想气体由状态A变化到状态B。该过程中( )",
+   "subject": "物理",
+   "tags": [
+    "p-T图像"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：瓶塞跳出气体迅速膨胀对外做功，近似绝热，内能减小、温度降低、压强减小。",
+   "answer": "D",
+   "checkpointTags": [
+    "做功改变内能",
+    "热力学第一定律与符号规则"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-56",
+   "no": "56",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·江苏卷·6)取装有少量水的烧瓶，用装有导管的橡胶塞塞紧瓶口，并向瓶内打气。当橡胶塞跳出时，瓶内出现白雾。橡胶塞跳出后，瓶内气体( ) A.内能迅速增大B.温度迅速升高 C.压强迅速增大D.体积迅速膨胀",
+   "subject": "物理",
+   "tags": [
+    "绝热膨胀"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：猛推推杆近似绝热压缩，外界做功，内能增加，分子平均动能增大，压强增大。",
+   "answer": "D",
+   "checkpointTags": [
+    "做功改变内能",
+    "温度的微观意义：分子平均动能"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-57",
+   "no": "57",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·北京卷·1)我国古代发明的一种点火器：推杆插入套筒封闭空气，推杆前端粘着易燃艾绒。猛推推杆压缩筒内气体，艾绒即可点燃。在压缩过程中，筒内气体( ) A.压强变小B.对外界不做功 C.内能保持不变D.分子平均动能增大",
+   "subject": "物理",
+   "tags": [
+    "绝热压缩"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：热量自发地从低温传到高温不可能，空调靠电能做功实现，放出热量等于吸收热量与电功之和，大于吸收热量。",
+   "answer": "不是；大于",
+   "checkpointTags": [
+    "热力学第二定律的克劳修斯表述",
+    "热机与制冷机的工作原理"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-60",
+   "no": "60",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·广东卷·第15题(1))利用空调将热量从温度较低的室内传递到温度较高的室外环境，这个过程____________(选填“是”或“不是”)自发过程．该过程空调消耗了电能，空调排放到室外环境的热量__________(选填“大于”“等于”或“小于”)从室内吸收的热量．",
+   "subject": "物理",
+   "tags": [
+    "热力学第二定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：缓慢压缩等温，内能不变且外界做功，故气体放热（B 错）；剧烈颠簸近似绝热压缩，外界做功，温度升高。",
+   "answer": "AC",
+   "checkpointTags": [
+    "做功改变内能",
+    "热力学第一定律与符号规则"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-61",
+   "no": "61",
+   "options": [
+    "A. 上下乘客时，气体的内能不变",
+    "B. 上下乘客时，气体从外界吸热",
+    "C. 剧烈颠簸时，外界对气体做功",
+    "D. 剧烈颠簸时，气体的温度不变"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2021·天津卷·6)列车运行的平稳性与车厢的振动密切相关，车厢底部安装的空气弹簧可以有效减振，空气弹簧主要由活塞、气缸及内封的一定质量的气体构成．上下乘客及剧烈颠簸均能引起车厢振动，上下乘客时气缸内气体的体积变化缓慢，气体与外界有充分的热交换；剧烈颠簸时气缸内气体的体积变化较快，气体与外界来不及热交换．若气缸内气体视为理想气体，在气体压缩的过程中( )",
+   "subject": "物理",
+   "tags": [
+    "空气弹簧"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：中心低速气体从 A 端流出为冷端，边缘高速气体从 B 端流出为热端；内能还与分子数有关不能断定 A 端内能大；过程靠高压气体做功，不违背热力学第二定律。",
+   "answer": "ABE",
+   "checkpointTags": [
+    "速率分布规律：中间多、两头少",
+    "能量守恒定律与第一类永动机",
+    "热力学第二定律的微观意义"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-63",
+   "no": "63",
+   "options": [
+    "A. A端为冷端，B端为热端",
+    "B. A端流出的气体分子热运动平均速率一定小于B端流出的",
+    "C. A端流出的气体内能一定大于B端流出的",
+    "D. 该装置气体进出的过程满足能量守恒定律，但违背了热力学第二定律",
+    "E. 该装置气体进出的过程既满足能量守恒定律，也满足热力学第二定律"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·湖南卷·第15题(1))利用“涡流效应”可实现冷热气体的分离．一冷热气体分离装置由喷嘴、涡流室、环形管、分离挡板和冷热两端管等构成．高压氮气由喷嘴切向流入涡流室中，然后以螺旋方式在环形管中向右旋转前进，分子热运动速率较小的气体分子将聚集到环形管中心部位，而分子热运动速率较大的气体分子将聚集到环形管边缘部位．气流到达分离挡板处时，中心部位气流与分离挡板碰撞后反向，从A端流出，边缘部位气流从B端流出．下列说法正确的是________．",
+   "subject": "物理",
+   "tags": [
+    "涡流效应"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：热量不能自发从低温传到高温；表面张力与液面相切；物理规律在各惯性系形式相同；波源与观察者接近时观测频率变大。",
+   "answer": "BD",
+   "checkpointTags": [
+    "热力学第二定律的克劳修斯表述",
+    "液体的表面张力"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-65",
+   "no": "65",
+   "options": [
+    "A. 热量能自发地从低温物体传到高温物体",
+    "B. 液体的表面张力方向总是跟液面相切",
+    "C. 在不同的惯性参考系中，物理规律的形式是不同的",
+    "D. 当波源与观察者相互接近时，观察者观测到波的频率大于波源振动的频率"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·浙江6月选考·14)下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "综合判断"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：2→3 等温，平均速率不变，膨胀使压强减小、碰撞次数减小；状态 1 压强 $p_0+\\rho gh$，由状态方程得 $V_3=1.0201\\times10^3\\mathrm{cm^3}$；1→2 对外做功 $1.01\\mathrm{J}$，加 2→3 的 $1.02\\mathrm{J}$，$\\Delta U=Q-W_{\\text{对外}}=2.53\\mathrm{J}$。",
+   "answer": "(1)不变；减小 (2)$1.0201\\times10^3\\mathrm{cm^3}$ (3)$2.53\\mathrm{J}$",
+   "checkpointTags": [
+    "状态方程的综合计算",
+    "ΔU、W、Q 的综合计算",
+    "气体压强的微观解释"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-66",
+   "no": "66",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "（2025·浙江1月选考·15）导热良好带有吸管的瓶子，通过瓶塞密闭T1=300 K，体积V1=1×10³ cm3处于状态1的理想气体，管内水面高于瓶内水面，高度差h=10 cm，将瓶子放进T2=303 K的恒温水中，瓶塞无摩擦地缓慢上升恰好停在瓶口，液面差h不变，瓶内气体处于状态2，此时锁定瓶塞，并缓慢吸出吸管内的水，使管内与瓶内液面等高，气体处于状态3。已知从状态2到状态3气体对外做功W=1.02 J，从状态1到状态3气体吸收热量Q=4.56 J，大气压强p0=1.0×10⁵ Pa，水的密度ρ=1×10³ kg/m3，g取10 m/s2，忽略液体表面张力和水蒸气对压强的影响。 (1)从状态2到状态3，理想气体热运动的平均速率 (填“增大”“不变”或“减小”)，单位时间撞击单位面积瓶壁的分子数 (填“增大”“不变”或“减小”)； (2)求状态3理想气体的体积V3； (3)求从状态1到状态3理想气体内能的改变量ΔU。",
+   "subject": "物理",
+   "tags": [
+    "热力学综合"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容升温内能增大、压强增大、数密度不变，平均动能增大而非每个分子。",
+   "answer": "B",
+   "checkpointTags": [
+    "查理定律",
+    "温度的微观意义：分子平均动能"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-69",
+   "no": "69",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·黑吉辽蒙·2)某同学冬季乘火车旅行，在寒冷的站台上从气密性良好的糖果瓶中取出糖果后拧紧瓶盖，将糖果瓶带入温暖的车厢内一段时间后，与刚进入车厢时相比，瓶内气体( ) A.内能变小B.压强变大 C.分子的数密度变大D.每个分子动能都变大",
+   "subject": "物理",
+   "tags": [
+    "查理定律"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：由状态方程 $p_2=p_1\\frac{T_2V_1}{T_1V_2}=3.3\\times10^5\\mathrm{Pa}$；p-V 图线下面积为对外做功 $\\frac{p_1+p_2}{2}(V_2-V_1)\\approx1.008\\times10^4\\mathrm{J}$，$\\Delta U=Q-W_{\\text{对外}}=6.6\\times10^4\\mathrm{J}$。",
+   "answer": "(1)$3.3\\times10^5\\mathrm{Pa}$ (2)$6.6\\times10^4\\mathrm{J}$",
+   "checkpointTags": [
+    "状态方程的综合计算",
+    "p-V 图像中功的计算",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"340\" viewBox=\"0 0 520 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><line x1=\"80\" y1=\"290\" x2=\"470\" y2=\"290\" /><path d=\"M470,290 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"80\" y1=\"290\" x2=\"80\" y2=\"40\" /><path d=\"M80,40 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"475\" y=\"305\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >V/m³</text><text x=\"55\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p/Pa</text><line x1=\"170\" y1=\"290\" x2=\"170\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"80\" y1=\"190\" x2=\"170\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"360\" y1=\"290\" x2=\"360\" y2=\"110\" stroke-dasharray=\"4 3\"/><line x1=\"80\" y1=\"110\" x2=\"360\" y2=\"110\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"190\" x2=\"360\" y2=\"110\" stroke-width=\"2.2\"/><circle cx=\"170\" cy=\"190\" r=\"4\" fill=\"black\"/><circle cx=\"360\" cy=\"110\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >V₁＝0.528</text><text x=\"360\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >V₂＝0.560</text><text x=\"72\" y=\"195\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >p₁＝3.0×10⁵</text><text x=\"72\" y=\"115\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >p₂</text><text x=\"265\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p 随 V 线性变化</text><text x=\"170\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >(T₁＝300 K)</text><text x=\"360\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >(T₂＝350 K)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"340\" viewBox=\"0 0 520 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><line x1=\"80\" y1=\"290\" x2=\"470\" y2=\"290\" /><path d=\"M470,290 l-7,-3 l2,7 z\" fill=\"black\"/><line x1=\"80\" y1=\"290\" x2=\"80\" y2=\"40\" /><path d=\"M80,40 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"475\" y=\"305\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >V/m³</text><text x=\"55\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p/Pa</text><line x1=\"170\" y1=\"290\" x2=\"170\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"80\" y1=\"190\" x2=\"170\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"360\" y1=\"290\" x2=\"360\" y2=\"110\" stroke-dasharray=\"4 3\"/><line x1=\"80\" y1=\"110\" x2=\"360\" y2=\"110\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"190\" x2=\"360\" y2=\"110\" stroke-width=\"2.2\"/><circle cx=\"170\" cy=\"190\" r=\"4\" fill=\"black\"/><circle cx=\"360\" cy=\"110\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >V₁＝0.528</text><text x=\"360\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >V₂＝0.560</text><text x=\"72\" y=\"195\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >p₁＝3.0×10⁵</text><text x=\"72\" y=\"115\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >p₂</text><text x=\"265\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >p 随 V 线性变化</text><text x=\"170\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >(T₁＝300 K)</text><text x=\"360\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >(T₂＝350 K)</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-70",
+   "no": "70",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2025·陕晋青宁·13)某种卡车轮胎的标准胎压范围为2.8×10⁵~3.5×10⁵ Pa。卡车行驶过程中，一般胎内气体的温度会升高，体积及压强也会增大。若某一行驶过程中胎内气体压强p随体积V线性变化如图所示，温度T1为300 K时，体积V1和压强p1分别为0.528 m3、3.0×10⁵ Pa；当胎内气体温度升高到T2为350 K时，体积增大到V2为0.560 m3，气体可视为理想气体。 (1)求此时胎内气体的压强p2； (2)若该过程中胎内气体吸收的热量Q为7.608×10⁴ J，求胎内气体的内能增加量ΔU。",
+   "subject": "物理",
+   "tags": [
+    "热力学综合"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等温膨胀压强减小、对外做功、内能不变，由第一定律从外界吸热。",
+   "answer": "D",
+   "checkpointTags": [
+    "玻意耳定律",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-74",
+   "no": "74",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2024·重庆卷·3)某救生手环主要由高压气罐密闭。气囊内视为理想气体。密闭气囊与人一起上浮的过程中。若气囊内气体温度不变，体积增大，则( ) A．外界对气囊内气体做正功B．气囊内气体压强增大 C．气囊内气体内能增大D．气囊内气体从外界吸热",
+   "subject": "物理",
+   "tags": [
+    "等温膨胀"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等温上浮压强减小、体积增大、对外做功、内能不变，故从水中吸热。",
+   "answer": "D",
+   "checkpointTags": [
+    "玻意耳定律",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-75",
+   "no": "75",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2024·北京卷·3)一个气泡从恒温水槽的底部缓慢上浮，将气泡内的气体视为理想气体，且气体分子个数不变，外界大气压不变。在上浮过程中气泡内气体( ) A.内能变大B.压强变大 C.体积不变D.从水中吸热",
+   "subject": "物理",
+   "tags": [
+    "等温膨胀"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：活塞由 a 到 b 体积变为 $\\frac{10}{11}$，等温得压强 $1.1\\times10^5\\mathrm{Pa}$，外力 $200\\mathrm{N}$ 时卡销支持力为 $100\\mathrm{N}$；加热至活塞刚离开 b 时压强由外力决定，等容升温得 $327\\mathrm{K}$。",
+   "answer": "(1)$100\\mathrm{N}$ (2)$327\\mathrm{K}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "查理定律",
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"340\" viewBox=\"0 0 460 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"170\" y=\"60\" width=\"130\" height=\"240\" /><rect x=\"170\" y=\"105\" width=\"130\" height=\"16\" fill=\"#ddd\"/><text x=\"235\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >轻质活塞</text><text x=\"235\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >密封气体</text><text x=\"235\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >c（汽缸底）</text><line x1=\"155\" y1=\"105\" x2=\"315\" y2=\"105\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"110\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >卡销 a</text><line x1=\"155\" y1=\"145\" x2=\"315\" y2=\"145\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"150\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >卡销 b</text><line x1=\"330\" y1=\"105\" x2=\"330\" y2=\"145\" /><text x=\"338\" y=\"130\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >ab</text><line x1=\"330\" y1=\"145\" x2=\"330\" y2=\"300\" /><text x=\"338\" y=\"225\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >bc＝10ab</text><line x1=\"235\" y1=\"25\" x2=\"235\" y2=\"58\" /><path d=\"M235,58 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"248\" y=\"40\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >外力 F</text><text x=\"235\" y=\"330\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞初始在 a 处</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"340\" viewBox=\"0 0 460 340\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\" font-size=\"15\"><rect x=\"170\" y=\"60\" width=\"130\" height=\"240\" /><rect x=\"170\" y=\"105\" width=\"130\" height=\"16\" fill=\"#ddd\"/><text x=\"235\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >轻质活塞</text><text x=\"235\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >密封气体</text><text x=\"235\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >c（汽缸底）</text><line x1=\"155\" y1=\"105\" x2=\"315\" y2=\"105\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"110\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >卡销 a</text><line x1=\"155\" y1=\"145\" x2=\"315\" y2=\"145\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"150\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" stroke=\"none\" >卡销 b</text><line x1=\"330\" y1=\"105\" x2=\"330\" y2=\"145\" /><text x=\"338\" y=\"130\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >ab</text><line x1=\"330\" y1=\"145\" x2=\"330\" y2=\"300\" /><text x=\"338\" y=\"225\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >bc＝10ab</text><line x1=\"235\" y1=\"25\" x2=\"235\" y2=\"58\" /><path d=\"M235,58 l-7,-3 l2,7 z\" fill=\"black\"/><text x=\"248\" y=\"40\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" stroke=\"none\" >外力 F</text><text x=\"235\" y=\"330\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\" >活塞初始在 a 处</text></g></svg>",
+   "id": "mock-dx2-zhuanti15-rexue-physics-78",
+   "no": "78",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2024·全国甲卷·33)(2)如图，一竖直放置的汽缸内密封有一定量的气体，一不计厚度的轻质活塞可在汽缸内无摩擦滑动，移动范围被限制在卡销a、b之间，b与汽缸底部的距离bc＝10ab，活塞的面积为1.0×10－2 m2。初始时，活塞在卡销a处，汽缸内气体的压强、温度与活塞外大气的压强、温度相同，分别为1.0×10⁵ Pa和300 K。在活塞上施加竖直向下的外力，逐渐增大外力使活塞缓慢到达卡销b处(过程中气体温度视为不变)，外力增加到200 N并保持不变。 (1)求外力增加到200 N时，卡销b对活塞支持力的大小； (2)再将汽缸内气体加热使气体温度缓慢升高，求当活塞刚好能离开卡销b时气体的温度。",
+   "subject": "物理",
+   "tags": [
+    "卡销活塞"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：内能由温度决定。等温过程温度不变；等容减压降温后再等压膨胀可回到原温；等容增压升温后再等压压缩可回到原温；等压膨胀升温后再等温压缩温度仍高于初态。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "内能的概念",
+    "理想气体与状态方程"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-79",
+   "no": "79",
+   "options": [
+    "A. 等温增压后再等温膨胀",
+    "B. 等压膨胀后再等温压缩",
+    "C. 等容减压后再等压膨胀",
+    "D. 等容增压后再等压压缩",
+    "E. 等容增压后再等温膨胀"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·全国乙卷·33(1))对于一定量的理想气体，经过下列过程，其初始状态的内能与末状态的内能可能相等的是________。",
+   "subject": "物理",
+   "tags": [
+    "内能"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容降温不做功、压强减小、内能减小，由第一定律气体放热。",
+   "answer": "C",
+   "checkpointTags": [
+    "查理定律",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-80",
+   "no": "80",
+   "options": [
+    "A. 吸收热量",
+    "B. 压强增大",
+    "C. 内能减小",
+    "D. 对外做负功"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·重庆卷·第15题(1))2022年5月15日，我国自主研发的“极目一号”Ⅲ型浮空艇创造了海拔9 032米的大气科学观测世界纪录。若在浮空艇某段上升过程中，艇内气体温度降低，体积和质量视为不变，则艇内气体(视为理想气体)________；",
+   "subject": "物理",
+   "tags": [
+    "查理定律"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：等容升温吸热、等容降温放热、等温膨胀吸热必有热交换；等压升温密度与热力学温度成反比，$\\rho=1.46\\times\\frac{290}{300}\\approx1.41\\mathrm{kg/m^3}$；等温降压密度与压强成正比，得约 $1.18\\mathrm{kg/m^3}$。",
+   "answer": "(1)ABD (2)(ⅰ)$1.41\\mathrm{kg/m^3}$ (ⅱ)$1.18\\mathrm{kg/m^3}$",
+   "checkpointTags": [
+    "ΔU、W、Q 的综合计算",
+    "气体密度与状态方程"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-85",
+   "no": "85",
+   "options": [
+    "A. 气体的体积不变，温度升高",
+    "B. 气体的体积减小，温度降低",
+    "C. 气体的体积减小，温度升高",
+    "D. 气体的体积增大，温度不变",
+    "E. 气体的体积增大，温度降低 (2)一高压舱内气体的压强为1.2个大气压，温度为17 ℃，密度为1.46 kg/m3。 (ⅰ)升高气体温度并释放出舱内部分气体以保持压强不变，求气体温度升至27 ℃时舱内气体的密度； (ⅱ)保持温度27 ℃不变，再释放出舱内部分气体使舱内压强降至1.0个大气压，求舱内气体的密度。"
+   ],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2023·全国甲卷·33)(1)在一汽缸中用活塞封闭着一定量的理想气体，发生下列缓慢变化过程，气体一定与外界有热量交换的过程是________。",
+   "subject": "物理",
+   "tags": [
+    "热力学综合"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "独立求解与原答案一致：气球漏气相当于气体绝热膨胀后被压缩回原容积，外界做功使温度升高，由状态方程压强增大。",
+   "answer": "增大；升高",
+   "checkpointTags": [
+    "做功改变内能",
+    "理想气体与状态方程"
+   ],
+   "id": "mock-dx2-zhuanti15-rexue-physics-88",
+   "no": "88",
+   "options": [],
+   "paperId": "mock-dx2-zhuanti15-rexue-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "专题十五 热学（高考真题汇编）",
+   "stem": "(2022·河北卷·第15题(1))绝热密闭容器中装有一定质量的某种理想气体和一个充有同种气体的气球．容器内温度处处相同．气球内部压强大于外部压强．气球慢慢漏气后，容器中气球外部气体的压强将____________(填“增大”“减小”或“不变”)；温度将____________(填“升高”“降低”或“不变”)．",
+   "subject": "物理",
+   "tags": [
+    "绝热容器"
+   ],
+   "type": "填空题",
+   "year": 2025
+  }
+ ]
+}

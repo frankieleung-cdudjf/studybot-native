@@ -1,0 +1,641 @@
+{
+ "answerNote": "原文件为考点版汇编、未附答案；逐题独立求解双验（几何/公式复核），图依赖且无法忠实重绘、选项根号等OCR不完整或题意依赖原图者跳过，见skipped。分数均用\\frac横杠排版，checkpointTags逐字取自review-catalog.json的points name。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx2-optics-refraction-total-reflection-physics",
+  "province": "广东省",
+  "subject": "物理",
+  "totalScore": 94,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解：$\\alpha=41^\\circ$ 对应入射角 $49^\\circ$ 恰为临界角，故 $n=\\frac{1}{\\sin49^\\circ}$，A错；视深小于 $h$，B错；$\\alpha=60^\\circ$ 时入射角 $30^\\circ$ 小于临界角，能射出，折射角大于 $30^\\circ$，与水面夹角小于 $60^\\circ$，C错、D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"90\" x2=\"350\" y2=\"90\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"190\" y1=\"90\" x2=\"285\" y2=\"35\"/><text x=\"95\" y=\"195\" fill=\"black\" stroke=\"none\">激光器</text><text x=\"300\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"250\" y=\"30\" fill=\"black\" stroke=\"none\">救援人员</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"90\" x2=\"350\" y2=\"90\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"190\" y1=\"90\" x2=\"285\" y2=\"35\"/><text x=\"95\" y=\"195\" fill=\"black\" stroke=\"none\">激光器</text><text x=\"300\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"250\" y=\"30\" fill=\"black\" stroke=\"none\">救援人员</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-1",
+   "no": "1",
+   "options": [
+    "A. 水的折射率为 $\\frac{1}{\\sin41^\\circ}$",
+    "B. 救援人员感觉到的激光器处于水面以下的位置大于 $h$",
+    "C. 当他以 $\\alpha=60^\\circ$ 向水面发射激光时，岸上救援人员接收不到激光光束",
+    "D. 当他以 $\\alpha=60^\\circ$ 向水面发射激光时，岸上救援人员接收激光光束的方向与水面夹角小于 $60^\\circ$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "一位潜水爱好者在水下活动时，利用激光器向岸上救援人员发射激光信号，设激光光束与水面的夹角为 $\\alpha$，激光器离水面的竖直距离为 $h$。他发现只有当 $\\alpha$ 大于 $41^\\circ$ 时，岸上救援人员才能收到他发出的激光光束，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：折射光线与内壁相切，由几何关系 $\\sin r=\\frac{R}{2R}=\\frac{1}{2}$，$r=30^\\circ$，$n=\\frac{\\sin60^\\circ}{\\sin30^\\circ}=\\sqrt{3}$。玻璃中路程为与内圆相切的弦长 $2\\sqrt{(2R)^2-R^2}=2\\sqrt{3}R$，速度 $v=\\frac{c}{\\sqrt{3}}$，故 $t=\\frac{2\\sqrt{3}R}{v}=\\frac{6R}{c}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射率与光速、波长的关系",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"90\"/><circle cx=\"190\" cy=\"115\" r=\"45\"/><line x1=\"112\" y1=\"62\" x2=\"268\" y2=\"168\"/><circle cx=\"112\" cy=\"62\" r=\"4\" fill=\"black\"/><text x=\"95\" y=\"55\" fill=\"black\" stroke=\"none\">M</text><text x=\"195\" y=\"110\" fill=\"black\" stroke=\"none\">O</text><text x=\"275\" y=\"185\" fill=\"black\" stroke=\"none\">内径R，外径2R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"90\"/><circle cx=\"190\" cy=\"115\" r=\"45\"/><line x1=\"112\" y1=\"62\" x2=\"268\" y2=\"168\"/><circle cx=\"112\" cy=\"62\" r=\"4\" fill=\"black\"/><text x=\"95\" y=\"55\" fill=\"black\" stroke=\"none\">M</text><text x=\"195\" y=\"110\" fill=\"black\" stroke=\"none\">O</text><text x=\"275\" y=\"185\" fill=\"black\" stroke=\"none\">内径R，外径2R</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-2",
+   "no": "2",
+   "options": [
+    "A. $\\frac{6R}{c}$",
+    "B. $\\frac{6R}{2c}$",
+    "C. $\\frac{3\\sqrt{2}R}{c}$",
+    "D. $\\frac{2\\sqrt{3}R}{c}$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "有一根透明玻璃管，内径为 $R$，外径为 $2R$，截面如图所示。在截面上一束光线以 $60^\\circ$ 入射角从 $M$ 点射向玻璃管，折射后恰好与玻璃管内壁相切，光在真空中的速度为 $c$。光从 $M$ 点射入到第一次到达玻璃管外壁所经历的时间 $t$ 是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律",
+    "光速"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：内部恰好全反射，入射角为临界角 $C$，$\\sin C=\\frac{1}{n}$；端面折射满足 $\\sin\\theta=n\\sin(90^\\circ-C)=\\sqrt{n^2-1}$，A对。内芯为光密介质，B错；速度为 $\\frac{c}{n}$，C错；内部路程 $\\frac{L}{\\sin C}=nL$，时间 $\\frac{nL}{c/n}=\\frac{n^2L}{c}$，D对。",
+   "answer": "AD",
+   "checkpointTags": [
+    "光导纤维",
+    "全反射的判断与综合计算",
+    "临界角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"50\" y=\"85\" width=\"280\" height=\"60\"/><line x1=\"50\" y1=\"115\" x2=\"120\" y2=\"85\"/><line x1=\"120\" y1=\"85\" x2=\"200\" y2=\"145\"/><line x1=\"200\" y1=\"145\" x2=\"280\" y2=\"85\"/><line x1=\"280\" y1=\"85\" x2=\"330\" y2=\"115\"/><text x=\"55\" y=\"75\" fill=\"black\" stroke=\"none\">AB</text><text x=\"300\" y=\"75\" fill=\"black\" stroke=\"none\">CD</text><text x=\"150\" y=\"180\" fill=\"black\" stroke=\"none\">内芯（长L）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"50\" y=\"85\" width=\"280\" height=\"60\"/><line x1=\"50\" y1=\"115\" x2=\"120\" y2=\"85\"/><line x1=\"120\" y1=\"85\" x2=\"200\" y2=\"145\"/><line x1=\"200\" y1=\"145\" x2=\"280\" y2=\"85\"/><line x1=\"280\" y1=\"85\" x2=\"330\" y2=\"115\"/><text x=\"55\" y=\"75\" fill=\"black\" stroke=\"none\">AB</text><text x=\"300\" y=\"75\" fill=\"black\" stroke=\"none\">CD</text><text x=\"150\" y=\"180\" fill=\"black\" stroke=\"none\">内芯（长L）</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-3",
+   "no": "3",
+   "options": [
+    "A. $\\sin\\theta=\\sqrt{n^2-1}$",
+    "B. 内芯相对于外套是光疏介质",
+    "C. 光在玻璃丝中传播的速度为 $c\\sin\\theta$",
+    "D. 光在玻璃丝中从 $AB$ 端面传播到 $CD$ 端面所用的时间为 $\\frac{n^2L}{c}$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "光纤通信有传输容量大、衰减小、抗干扰性及保密性强等优点。光纤内芯简化为长直玻璃丝，外套简化为真空，玻璃丝长 $AC=L$，折射率为 $n$，$AB$、$CD$ 代表端面，光从 $AB$ 端面以某一入射角 $\\theta$ 进入玻璃丝，在玻璃丝内部恰好发生全反射，已知光在真空中的传播速度为 $c$，下列选项正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "光纤",
+    "全反射"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：激光在肥皂膜内传播并在膜与空气界面多次全反射形成亮环，D对；频率不变，波长与亮环周长无关，也不是衍射。",
+   "answer": "D",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "光密介质与光疏介质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"80\"/><circle cx=\"190\" cy=\"115\" r=\"55\"/><text x=\"165\" y=\"120\" fill=\"black\" stroke=\"none\">亮环</text><text x=\"250\" y=\"45\" fill=\"black\" stroke=\"none\">肥皂膜</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"80\"/><circle cx=\"190\" cy=\"115\" r=\"55\"/><text x=\"165\" y=\"120\" fill=\"black\" stroke=\"none\">亮环</text><text x=\"250\" y=\"45\" fill=\"black\" stroke=\"none\">肥皂膜</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-4",
+   "no": "4",
+   "options": [
+    "A. 波长等于亮环的周长",
+    "B. 频率比在真空中的大",
+    "C. 在肥皂膜与空气的界面上发生衍射",
+    "D. 在肥皂膜与空气的界面上发生全反射"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "一束激光射入肥皂泡后，肥皂膜内出现一亮环。肥皂膜内的激光（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：由 $\\alpha+\\beta=105^\\circ$、$\\beta:\\alpha=4:3$ 得 $\\alpha=45^\\circ$、$\\beta=60^\\circ$。入射角 $90^\\circ-\\alpha=45^\\circ$，折射角 $90^\\circ-\\beta=30^\\circ$，$n=\\frac{\\sin45^\\circ}{\\sin30^\\circ}=\\sqrt{2}$，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"110\" x2=\"350\" y2=\"110\"/><line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"35\" x2=\"190\" y2=\"110\"/><line x1=\"190\" y1=\"110\" x2=\"270\" y2=\"35\"/><line x1=\"190\" y1=\"110\" x2=\"235\" y2=\"185\"/><text x=\"195\" y=\"105\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"100\" fill=\"black\" stroke=\"none\">液面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"110\" x2=\"350\" y2=\"110\"/><line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"35\" x2=\"190\" y2=\"110\"/><line x1=\"190\" y1=\"110\" x2=\"270\" y2=\"35\"/><line x1=\"190\" y1=\"110\" x2=\"235\" y2=\"185\"/><text x=\"195\" y=\"105\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"100\" fill=\"black\" stroke=\"none\">液面</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-5",
+   "no": "5",
+   "options": [
+    "A. 光在 $A$ 点的折射角为 $\beta$",
+    "B. 光在 $A$ 点的入射角为 $30^\\circ$",
+    "C. 光在 $A$ 点入射角为 $60^\\circ$",
+    "D. 此液体的折射率为 $\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "某种单色光从空气中经过 $A$ 点进入某种液体中，反射光与液面间的夹角为 $\\alpha$，折射光与液面间的夹角为 $\\beta$，已知 $\\beta$ 与 $\\alpha$ 之和为 $105^\\circ$，之比为 $4:3$，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：频率由真空波长决定 $f=\\frac{c}{\\lambda_0}$，A错；$n=\\frac{\\lambda_0}{\\lambda_1}=2$，B错；临界角 $30^\\circ$，每边允许射出的角宽 $60^\\circ$，三边共 $180^\\circ$，占全部方向一半，D对；$AB$ 边可射出长度为边长的三分之一，C错。",
+   "answer": "D",
+   "checkpointTags": [
+    "临界角",
+    "折射率与光速、波长的关系",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><polygon points=\"190,30 60,190 320,190\"/><circle cx=\"190\" cy=\"137\" r=\"14\"/><line x1=\"190\" y1=\"137\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"185\" y=\"25\" fill=\"black\" stroke=\"none\">C</text><text x=\"45\" y=\"205\" fill=\"black\" stroke=\"none\">A</text><text x=\"320\" y=\"205\" fill=\"black\" stroke=\"none\">B</text><text x=\"198\" y=\"140\" fill=\"black\" stroke=\"none\">O</text><text x=\"198\" y=\"180\" fill=\"black\" stroke=\"none\">H</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><polygon points=\"190,30 60,190 320,190\"/><circle cx=\"190\" cy=\"137\" r=\"14\"/><line x1=\"190\" y1=\"137\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"185\" y=\"25\" fill=\"black\" stroke=\"none\">C</text><text x=\"45\" y=\"205\" fill=\"black\" stroke=\"none\">A</text><text x=\"320\" y=\"205\" fill=\"black\" stroke=\"none\">B</text><text x=\"198\" y=\"140\" fill=\"black\" stroke=\"none\">O</text><text x=\"198\" y=\"180\" fill=\"black\" stroke=\"none\">H</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-6",
+   "no": "6",
+   "options": [
+    "A. 蓝光在玻璃薄板中传播时的频率为 $\\frac{c}{\\lambda_1}$",
+    "B. 正三角形 $ABC$ 玻璃薄板对蓝光的折射率为 $0.5$",
+    "C. 能直接从 $AB$ 边射出光子的长度为 $AB$ 边长度的一半",
+    "D. 有一半光子能直接从正三角形 $ABC$ 玻璃板中射出"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "正三角形 $ABC$ 为玻璃薄板，以正三角形 $ABC$ 的几何中心 $O$ 点为圆心挖出一圆孔（可视为真空），现将一点光源放置在 $O$ 点处，只考虑光源在薄板平面内发光，该光源向各方向均匀发光且发射波长为 $\\lambda_0=500\\mathrm{nm}$ 的蓝光，$CH$ 为 $AB$ 边的中垂线。已知光在真空中的传播速度为 $c$，蓝光在玻璃薄板中传播的波长为 $\\lambda_1=250\\mathrm{nm}$（不考虑多次反射），则（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "折射率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：光沿半径到 $O$，在直径面 $AB$ 上的入射角为 $90^\\circ-60^\\circ=30^\\circ$，恰好消失说明发生全反射且临界角为 $30^\\circ$，$n=\\frac{1}{\\sin30^\\circ}=2$，B、D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "其他测折射率的方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><path d=\"M70 170 A120 120 0 0 1 310 170 Z\"/><line x1=\"70\" y1=\"170\" x2=\"310\" y2=\"170\"/><line x1=\"120\" y1=\"66\" x2=\"190\" y2=\"170\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"215\" stroke-dasharray=\"5 4\"/><text x=\"55\" y=\"190\" fill=\"black\" stroke=\"none\">A</text><text x=\"315\" y=\"190\" fill=\"black\" stroke=\"none\">B</text><text x=\"195\" y=\"190\" fill=\"black\" stroke=\"none\">O</text><text x=\"105\" y=\"60\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><path d=\"M70 170 A120 120 0 0 1 310 170 Z\"/><line x1=\"70\" y1=\"170\" x2=\"310\" y2=\"170\"/><line x1=\"120\" y1=\"66\" x2=\"190\" y2=\"170\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"215\" stroke-dasharray=\"5 4\"/><text x=\"55\" y=\"190\" fill=\"black\" stroke=\"none\">A</text><text x=\"315\" y=\"190\" fill=\"black\" stroke=\"none\">B</text><text x=\"195\" y=\"190\" fill=\"black\" stroke=\"none\">O</text><text x=\"105\" y=\"60\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-7",
+   "no": "7",
+   "options": [
+    "A. 激光在 $AB$ 下方消失是发生了衍射现象",
+    "B. 激光在 $AB$ 下方消失是发生了全反射现象",
+    "C. 透明砖的折射率为 $\\frac{2\\sqrt{3}}{3}$",
+    "D. 透明砖的折射率为 $2$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "将某种材料制成的半圆形透明砖放在白纸上，将激光束平行纸面且始终沿着半径方向从圆弧面射向圆心 $O$，当激光入射点为 $C$ 时，从透明砖射出的激光在 $AB$ 下方恰好消失。已知 $\\angle BOC=60^\\circ$，则（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：临界角为 $90^\\circ-41^\\circ=49^\\circ$，$n=\\frac{1}{\\sin49^\\circ}$，A错、B对；红光折射率更小、临界角更大，$\\alpha>41^\\circ$ 时更能射出，C对；$\\alpha=60^\\circ$ 时折射光与水面夹角小于 $60^\\circ$，D对。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "临界角",
+    "全反射的判断与综合计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"90\" x2=\"350\" y2=\"90\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"190\" y1=\"90\" x2=\"285\" y2=\"35\"/><text x=\"95\" y=\"195\" fill=\"black\" stroke=\"none\">激光器</text><text x=\"300\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"250\" y=\"30\" fill=\"black\" stroke=\"none\">救援人员</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"90\" x2=\"350\" y2=\"90\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"190\" y1=\"90\" x2=\"285\" y2=\"35\"/><text x=\"95\" y=\"195\" fill=\"black\" stroke=\"none\">激光器</text><text x=\"300\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"250\" y=\"30\" fill=\"black\" stroke=\"none\">救援人员</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-8",
+   "no": "8",
+   "options": [
+    "A. 蓝色激光在水中的折射率为 $\\frac{1}{\\sin41^\\circ}$",
+    "B. 蓝色激光在水中的折射率为 $\\frac{1}{\\sin49^\\circ}$",
+    "C. 若激光器发出红色激光，当 $\\alpha$ 大于 $41^\\circ$ 时，岸上救援人员能接收到该红色激光",
+    "D. 当他以 $\\alpha=60^\\circ$ 向水面发射激光时，岸上救援人员接收激光光束的方向与水面夹角小于 $60^\\circ$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "一位潜水爱好者在水下活动时，利用激光器向岸上救援人员发射蓝色激光信号，设激光光束与水面的夹角为 $\\alpha$。他发现只有当 $\\alpha$ 大于 $41^\\circ$ 时，岸上救援人员才能收到他发出的激光光束，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "色散"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：水到玻璃折射率增大，折射光线靠近法线，A对；全反射发生在玻璃到试管内空气的界面而非水到玻璃，B错；频率不变、速度随介质改变，C对、D错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "光密介质与光疏介质",
+    "折射率与光速、波长的关系",
+    "反射、折射中频率波速波长的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"60\" y=\"60\" width=\"260\" height=\"130\"/><line x1=\"60\" y1=\"85\" x2=\"320\" y2=\"85\"/><path d=\"M165 45 L165 150 A25 25 0 0 0 215 150 L215 45\"/><text x=\"230\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"150\" y=\"40\" fill=\"black\" stroke=\"none\">试管</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><rect x=\"60\" y=\"60\" width=\"260\" height=\"130\"/><line x1=\"60\" y1=\"85\" x2=\"320\" y2=\"85\"/><path d=\"M165 45 L165 150 A25 25 0 0 0 215 150 L215 45\"/><text x=\"230\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"150\" y=\"40\" fill=\"black\" stroke=\"none\">试管</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-9",
+   "no": "9",
+   "options": [
+    "A. 光从水射向试管玻璃壁，折射光线往法线方向偏折",
+    "B. 侧壁更亮一些是因为光从水射向玻璃侧壁时发生全反射",
+    "C. 光从水射向试管玻璃壁再射入试管内的空气，频率始终不变",
+    "D. 光从水射向试管玻璃壁再射入试管内的空气，传播速度始终不变"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "将一个空玻璃试管放在盛满水的透明水槽中，从水槽外侧可以观察到试管浸入水中的玻璃侧壁更亮一些。已知水的折射率约为 $1.33$，玻璃的折射率约为 $1.5$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射",
+    "全反射"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：最大内部入射角满足 $\\tan i=\\frac{L/2}{d}=\\frac{0.3}{0.4}$，$\\sin i=0.6$；折射 $\\sin r=n\\sin i=\\frac{4}{3}\\times0.6=0.8$，$r=53^\\circ$，$\\theta=2r=106^\\circ$，D对。防窥靠屏障吸收，A错；增大 $n$ 使 $r$ 增大、增大 $d$ 使 $i$ 减小，B、C错。",
+   "answer": "D",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"180\"/><line x1=\"110\" y1=\"180\" x2=\"110\" y2=\"90\"/><line x1=\"190\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"270\" y1=\"180\" x2=\"270\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"110\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"190\" y2=\"90\"/><circle cx=\"150\" cy=\"180\" r=\"4\" fill=\"black\"/><text x=\"135\" y=\"205\" fill=\"black\" stroke=\"none\">像素</text><text x=\"195\" y=\"130\" fill=\"black\" stroke=\"none\">屏障</text><text x=\"280\" y=\"205\" fill=\"black\" stroke=\"none\">屏幕</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"180\"/><line x1=\"110\" y1=\"180\" x2=\"110\" y2=\"90\"/><line x1=\"190\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"270\" y1=\"180\" x2=\"270\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"110\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"190\" y2=\"90\"/><circle cx=\"150\" cy=\"180\" r=\"4\" fill=\"black\"/><text x=\"135\" y=\"205\" fill=\"black\" stroke=\"none\">像素</text><text x=\"195\" y=\"130\" fill=\"black\" stroke=\"none\">屏障</text><text x=\"280\" y=\"205\" fill=\"black\" stroke=\"none\">屏幕</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-10",
+   "no": "10",
+   "options": [
+    "A. 防窥屏实现防窥效果是因为光发生了全反射",
+    "B. 若增大透明介质的折射率，则可增强防窥效果",
+    "C. 若增大屏障高度 $d$，则可视角度 $\\theta$ 增大",
+    "D. 此防窥屏的可视角度 $\\theta=106^\\circ$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "手机防窥屏由透明介质和对光完全吸收的屏障构成，屏障垂直于屏幕且等间距平行排列，可视角度 $\\theta$ 定义为某像素单元发出的光在所示平面内折射到空气后最大折射角的 $2$ 倍。已知透明介质的折射率 $n=\\frac{4}{3}$，屏障高度 $d=0.4\\mathrm{mm}$，屏障间隙 $L=0.6\\mathrm{mm}$，发光像素单元紧贴屏下并位于相邻屏障正中央，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：边缘光线在冰内入射角满足 $\\sin i=\\frac{R}{\\sqrt{R^2+d_1^2}}$；出射后横向位移由 $R$ 增至 $2R$，$\\tan r=\\frac{R}{d_2}$，$\\sin r=\\frac{R}{\\sqrt{R^2+d_2^2}}$。故 $n=\\frac{\\sin r}{\\sin i}=\\frac{\\sqrt{R^2+d_1^2}}{\\sqrt{R^2+d_2^2}}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "其他测折射率的方法",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"205\"/><line x1=\"150\" y1=\"65\" x2=\"150\" y2=\"165\"/><rect x=\"150\" y=\"65\" width=\"8\" height=\"100\" fill=\"black\"/><line x1=\"60\" y1=\"115\" x2=\"150\" y2=\"65\"/><line x1=\"158\" y1=\"65\" x2=\"300\" y2=\"45\"/><line x1=\"60\" y1=\"115\" x2=\"150\" y2=\"165\"/><line x1=\"158\" y1=\"165\" x2=\"300\" y2=\"185\"/><line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"205\"/><text x=\"35\" y=\"120\" fill=\"black\" stroke=\"none\">S</text><text x=\"155\" y=\"60\" fill=\"black\" stroke=\"none\">遮光片</text><text x=\"305\" y=\"45\" fill=\"black\" stroke=\"none\">屏</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"205\"/><line x1=\"150\" y1=\"65\" x2=\"150\" y2=\"165\"/><rect x=\"150\" y=\"65\" width=\"8\" height=\"100\" fill=\"black\"/><line x1=\"60\" y1=\"115\" x2=\"150\" y2=\"65\"/><line x1=\"158\" y1=\"65\" x2=\"300\" y2=\"45\"/><line x1=\"60\" y1=\"115\" x2=\"150\" y2=\"165\"/><line x1=\"158\" y1=\"165\" x2=\"300\" y2=\"185\"/><line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"205\"/><text x=\"35\" y=\"120\" fill=\"black\" stroke=\"none\">S</text><text x=\"155\" y=\"60\" fill=\"black\" stroke=\"none\">遮光片</text><text x=\"305\" y=\"45\" fill=\"black\" stroke=\"none\">屏</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-11",
+   "no": "11",
+   "options": [
+    "A. $\\frac{\\sqrt{R^2+d_1^2}}{\\sqrt{R^2+d_2^2}}$",
+    "B. $\\frac{\\sqrt{R^2+d_2^2}}{\\sqrt{R^2+d_1^2}}$",
+    "C. $\\frac{\\sqrt{R^2+d_1^2}}{\\sqrt{4R^2+d_2^2}}$",
+    "D. $\\frac{\\sqrt{4R^2+d_2^2}}{\\sqrt{R^2+d_1^2}}$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "冰雕展上，右侧面竖直的冰墙内装有 $LED$ 光源 $S$ 可视为点光源。光源 $S$ 到冰墙右侧面的距离为 $d_1$，将半径为 $R$ 的圆形遮光片贴在右侧墙面上，圆心 $O_1$ 正对光源 $S$，发现在距右侧墙面距离为 $d_2$ 处的屏上黑影半径为 $2R$。则冰的折射率 $n$ 为（　）",
+   "subject": "物理",
+   "tags": [
+    "测折射率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：顶点处法线竖直，入射角 $45^\\circ$，由 $\\sin r=\\frac{\\sin45^\\circ}{\\sqrt{2}}=\\frac{1}{2}$ 得 $r=30^\\circ$，入射时偏折 $15^\\circ$；出射时由对称性再偏折 $15^\\circ$，总夹角 $30^\\circ$。",
+   "answer": "C",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"85\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"200\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"10\" x2=\"190\" y2=\"30\"/><line x1=\"190\" y1=\"30\" x2=\"235\" y2=\"180\"/><line x1=\"235\" y1=\"180\" x2=\"320\" y2=\"215\"/><text x=\"185\" y=\"25\" fill=\"black\" stroke=\"none\">入射点</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"85\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"200\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"10\" x2=\"190\" y2=\"30\"/><line x1=\"190\" y1=\"30\" x2=\"235\" y2=\"180\"/><line x1=\"235\" y1=\"180\" x2=\"320\" y2=\"215\"/><text x=\"185\" y=\"25\" fill=\"black\" stroke=\"none\">入射点</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-12",
+   "no": "12",
+   "options": [
+    "A. $0^\\circ$",
+    "B. $15^\\circ$",
+    "C. $30^\\circ$",
+    "D. $45^\\circ$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "折射率为 $\\sqrt{2}$ 的玻璃圆柱轴线水平，平行于其横截面的一束光线从顶点入射，光线与竖直方向的夹角为 $45^\\circ$。不考虑光线在圆柱内的反射，则出射光线与入射光线的夹角为（　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：出射点处内部入射角 $30^\\circ$、折射角 $60^\\circ$，$n=\\frac{\\sin60^\\circ}{\\sin30^\\circ}=\\sqrt{3}$，A错误；球内路程 $d\\cos30^\\circ=\\frac{\\sqrt{3}}{2}d$，速度 $\\frac{c}{\\sqrt{3}}$，时间 $\\frac{3d}{2c}$，B正确；波长更长则 $n$ 更小、速度更大、时间更短，C错误；出射面入射角等于入射面折射角，恒小于临界角，不会全反射，D错误。故选错误项 A、C、D。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"85\"/><line x1=\"105\" y1=\"115\" x2=\"275\" y2=\"115\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"55\" x2=\"145\" y2=\"55\"/><line x1=\"145\" y1=\"55\" x2=\"255\" y2=\"160\"/><line x1=\"255\" y1=\"160\" x2=\"335\" y2=\"160\"/><text x=\"95\" y=\"110\" fill=\"black\" stroke=\"none\">P</text><text x=\"278\" y=\"110\" fill=\"black\" stroke=\"none\">Q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"85\"/><line x1=\"105\" y1=\"115\" x2=\"275\" y2=\"115\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"55\" x2=\"145\" y2=\"55\"/><line x1=\"145\" y1=\"55\" x2=\"255\" y2=\"160\"/><line x1=\"255\" y1=\"160\" x2=\"335\" y2=\"160\"/><text x=\"95\" y=\"110\" fill=\"black\" stroke=\"none\">P</text><text x=\"278\" y=\"110\" fill=\"black\" stroke=\"none\">Q</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-13",
+   "no": "13",
+   "options": [
+    "A. 水晶球的折射率为 $2$",
+    "B. 光在水晶球中的传播时间为 $\\frac{3d}{2c}$",
+    "C. 仅换用波长更长的单色光，光在水晶球中传播的时间变长",
+    "D. 若逐渐增大射向水晶球表面光的入射角，光可能因发生全反射而无法射出水晶球"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 6,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "某同学买了一个透明“水晶球”，其内部材料折射率相同，他测出球的直径为 $d$。现有一束单色光从球上 $P$ 点射向球内，折射光线与水平直径 $PQ$ 夹角 $\\theta=30^\\circ$，出射光线恰好与 $PQ$ 平行。已知光在真空中的传播速度为 $c$，下列说法错误的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射",
+    "全反射"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：入射角与折射角的正弦分别与 $PC$、$PB$ 成正比（公共斜边因子相消），$n=\\frac{PB}{PC}=\\frac{1.60}{0.90}\\approx1.78$。",
+   "answer": "A",
+   "checkpointTags": [
+    "其他测折射率的方法",
+    "折射现象与折射定律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><path d=\"M70 170 A120 120 0 0 1 310 170 Z\"/><line x1=\"70\" y1=\"170\" x2=\"310\" y2=\"170\"/><line x1=\"120\" y1=\"66\" x2=\"190\" y2=\"170\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"215\" stroke-dasharray=\"5 4\"/><text x=\"55\" y=\"190\" fill=\"black\" stroke=\"none\">A</text><text x=\"315\" y=\"190\" fill=\"black\" stroke=\"none\">B</text><text x=\"195\" y=\"190\" fill=\"black\" stroke=\"none\">O</text><text x=\"105\" y=\"60\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><path d=\"M70 170 A120 120 0 0 1 310 170 Z\"/><line x1=\"70\" y1=\"170\" x2=\"310\" y2=\"170\"/><line x1=\"120\" y1=\"66\" x2=\"190\" y2=\"170\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"215\" stroke-dasharray=\"5 4\"/><text x=\"55\" y=\"190\" fill=\"black\" stroke=\"none\">A</text><text x=\"315\" y=\"190\" fill=\"black\" stroke=\"none\">B</text><text x=\"195\" y=\"190\" fill=\"black\" stroke=\"none\">O</text><text x=\"105\" y=\"60\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-14",
+   "no": "14",
+   "options": [
+    "A. 1.78",
+    "B. 1.33",
+    "C. 1.44",
+    "D. 2.00"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "某兴趣小组设计了一种测量半圆形玻璃砖折射率的方法：将激光笔紧贴玻璃砖的圆弧面朝圆心 $O$ 处大头针方向射出激光束，将激光笔出光口在白纸上的投影记为 $A$ 点；拔去大头针，使光束穿过玻璃砖后在卡纸上留下光点，该光点在白纸上的投影记为 $B$ 点；撤去玻璃砖和卡纸，在白纸上连接 $AO$、$BO$，延长 $AO$ 交卡纸所在直线于 $C$ 点，$P$ 为 $O$ 在该直线上的投影。若测得 $OP$、$PC$ 和 $PB$ 的长度分别为 $1.20\\mathrm{cm}$、$0.90\\mathrm{cm}$ 和 $1.60\\mathrm{cm}$，则测得该玻璃砖的折射率约为（　）",
+   "subject": "物理",
+   "tags": [
+    "测折射率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：斜边入射角 $45^\\circ$，临界角满足 $\\sin C=\\frac{1}{\\sqrt{2}}$，$C=45^\\circ$，恰好全反射，A错、B对；棱镜中速度 $\\frac{c}{\\sqrt{2}}$，路程 $\\frac{ct}{\\sqrt{2}}$，C错；$n=1.4$ 时临界角大于 $45^\\circ$，不再全反射，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "全反射棱镜",
+    "临界角",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><polygon points=\"110,180 190,45 270,180\"/><line x1=\"45\" y1=\"105\" x2=\"145\" y2=\"105\"/><line x1=\"145\" y1=\"105\" x2=\"235\" y2=\"105\"/><line x1=\"235\" y1=\"105\" x2=\"320\" y2=\"145\"/><text x=\"150\" y=\"195\" fill=\"black\" stroke=\"none\">等腰直角棱镜</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><polygon points=\"110,180 190,45 270,180\"/><line x1=\"45\" y1=\"105\" x2=\"145\" y2=\"105\"/><line x1=\"145\" y1=\"105\" x2=\"235\" y2=\"105\"/><line x1=\"235\" y1=\"105\" x2=\"320\" y2=\"145\"/><text x=\"150\" y=\"195\" fill=\"black\" stroke=\"none\">等腰直角棱镜</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-15",
+   "no": "15",
+   "options": [
+    "A. 光在第一块棱镜斜边的入射角为 $30^\\circ$",
+    "B. 光在斜边恰好发生了全反射",
+    "C. 该光线在两块棱镜中传播的路程为 $ct$",
+    "D. 若棱镜折射率减小为 $1.4$，保持入射方向不变，仍能在棱镜中发生全反射"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "潜水艇中的潜望镜采用两块等腰直角三棱镜，棱镜材料的折射率为 $\\sqrt{2}$，入射光沿水平方向垂直射入第一块棱镜的直角边，经斜边反射后沿竖直方向射入第二块棱镜，最后垂直第二块棱镜右侧直角边射出。已知该光线在真空中的光速为 $c$，在两块棱镜中传播的总时间为 $t$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射棱镜"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：频率不变，A错；光疏到光密不发生全反射，B错；$v=\\frac{c}{n_2}<c$，C对、D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "折射率与光速、波长的关系",
+    "光密介质与光疏介质"
+   ],
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-16",
+   "no": "16",
+   "options": [
+    "A. 光从空气射向薄膜时，光的频率将增大",
+    "B. 光从空气射向薄膜时，可能发生全反射",
+    "C. 光在薄膜中的传播速度比在空气中慢",
+    "D. 光在薄膜中的传播速度和空气中相等"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "生活中常用的“防雾眼镜”，其镜片表面涂有一层透明防雾薄膜。已知空气的折射率 $n_1=1$，防雾薄膜的折射率 $n_2>1$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射率",
+    "光速"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：硬币反射光以大入射角射到玻璃杯壁与空气界面时发生全反射，不能进入杯壁外观察者眼睛，故“消失”，B对。",
+   "answer": "B",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "全反射的判断与综合计算"
+   ],
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-17",
+   "no": "17",
+   "options": [
+    "A. 光的直线传播路径被玻璃杯阻断",
+    "B. 硬币反射的光在杯壁处发生全反射",
+    "C. 硬币反射的光在杯底部发生全反射",
+    "D. 硬币反射的光在杯壁处发生干涉"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "在“消失的硬币”实验中，将盛满水的玻璃杯压在硬币上，从杯壁外往内看硬币“消失”，从杯口向下俯视却能看到硬币，已知玻璃杯的折射率大于水的折射率，造成杯壁视角下硬币“消失”的主要原因是（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：水中到烟雾折射角大于入射角，A错；能在烟雾中看到光路说明未全反射，$\\theta$ 小于临界角，$\\sin\\theta<\\frac{1}{n}$，即 $n<\\frac{1}{\\sin\\theta}$，B对；烟雾到水是光疏到光密，不全反射，C错；反射光强随入射角增大而增强，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "临界角",
+    "光密介质与光疏介质",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"90\" x2=\"350\" y2=\"90\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"190\" y1=\"90\" x2=\"285\" y2=\"35\"/><text x=\"95\" y=\"195\" fill=\"black\" stroke=\"none\">激光器</text><text x=\"300\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"250\" y=\"30\" fill=\"black\" stroke=\"none\">救援人员</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"90\" x2=\"350\" y2=\"90\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"180\" x2=\"190\" y2=\"90\"/><line x1=\"190\" y1=\"90\" x2=\"285\" y2=\"35\"/><text x=\"95\" y=\"195\" fill=\"black\" stroke=\"none\">激光器</text><text x=\"300\" y=\"80\" fill=\"black\" stroke=\"none\">水面</text><text x=\"250\" y=\"30\" fill=\"black\" stroke=\"none\">救援人员</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-18",
+   "no": "18",
+   "options": [
+    "A. 光从水中射入烟雾内，折射角小于 $\\theta$",
+    "B. 水的折射率 $n<\\frac{1}{\\sin\\theta}$",
+    "C. 若将激光从烟雾射向水中时，可能会发生全反射",
+    "D. 光从水中射入烟雾，反射光的强度随入射角增大而减小"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "用一个长方形的玻璃缸，装约 $\\frac{4}{5}$ 的清水，在清水中加几滴牛奶方便观察，然后用烟雾发生器使玻璃缸剩余空间内充满烟雾，盖上一块平板玻璃避免烟雾散去，再用一支激光笔使光从水中以入射角 $\\theta$ 射向水与烟雾的界面，此时在烟雾中看到了光路。已知水面上方烟雾部分的折射率可认为等于 $1$，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：由圆的几何关系，$M$ 点内部入射角为 $\\alpha$，出射光平行于 $SA$ 时折射角为 $2\\alpha$，故 $n=\\frac{\\sin2\\alpha}{\\sin\\alpha}=2\\cos\\alpha$。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"85\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"200\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"10\" x2=\"190\" y2=\"30\"/><line x1=\"190\" y1=\"30\" x2=\"235\" y2=\"180\"/><line x1=\"235\" y1=\"180\" x2=\"320\" y2=\"215\"/><text x=\"185\" y=\"25\" fill=\"black\" stroke=\"none\">入射点</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><circle cx=\"190\" cy=\"115\" r=\"85\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"200\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"10\" x2=\"190\" y2=\"30\"/><line x1=\"190\" y1=\"30\" x2=\"235\" y2=\"180\"/><line x1=\"235\" y1=\"180\" x2=\"320\" y2=\"215\"/><text x=\"185\" y=\"25\" fill=\"black\" stroke=\"none\">入射点</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-19",
+   "no": "19",
+   "options": [
+    "A. $2\\cos\\alpha$",
+    "B. $\\cos2\\alpha$",
+    "C. $\\tan\\alpha$",
+    "D. $\\frac{1}{\\tan\\alpha}$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "某单色光由竖直圆柱体侧面上的 $S$ 点发出（传播光路在某水平面内），后经侧面上的 $M$ 点射出，出射光线为 $MN$，其中 $SA$ 为截面圆的直径，且出射光线 $MN$ 平行于 $SA$。已知 $\\angle MSA=\\alpha$，则圆柱体对该单色光的折射率为（　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：频率不变、进入玻璃速度变小，A、B错；玻璃到空气为光密到光疏，入射角足够大可全反射，C对；折射率由介质和光的频率决定，与入射角无关，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "折射率的定义与物理意义",
+    "全反射现象与条件",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"110\" x2=\"350\" y2=\"110\"/><line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"35\" x2=\"190\" y2=\"110\"/><line x1=\"190\" y1=\"110\" x2=\"270\" y2=\"35\"/><line x1=\"190\" y1=\"110\" x2=\"235\" y2=\"185\"/><text x=\"195\" y=\"105\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"100\" fill=\"black\" stroke=\"none\">液面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"110\" x2=\"350\" y2=\"110\"/><line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"35\" x2=\"190\" y2=\"110\"/><line x1=\"190\" y1=\"110\" x2=\"270\" y2=\"35\"/><line x1=\"190\" y1=\"110\" x2=\"235\" y2=\"185\"/><text x=\"195\" y=\"105\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"100\" fill=\"black\" stroke=\"none\">液面</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-20",
+   "no": "20",
+   "options": [
+    "A. 该光由介质Ⅰ射入介质Ⅱ时，频率变大",
+    "B. 该光由介质Ⅰ射入介质Ⅱ时，传播速度变大",
+    "C. 若该光由介质Ⅱ射入介质Ⅰ，调整入射角后有可能会发生全反射",
+    "D. 若增大入射角 $i$，该光在介质Ⅱ中的折射率将变大"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "一束红光由空气介质Ⅰ射入玻璃介质Ⅱ，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射",
+    "全反射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解：临界角满足 $\\sin C=\\frac{1}{n}=0.8$，$C=53^\\circ$，最大半径 $R=1200\\tan53^\\circ=1200\\times\\frac{4}{3}=1600\\mathrm{m}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"55\" x2=\"350\" y2=\"55\"/><line x1=\"190\" y1=\"190\" x2=\"190\" y2=\"55\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"190\" x2=\"110\" y2=\"55\"/><line x1=\"190\" y1=\"190\" x2=\"270\" y2=\"55\"/><circle cx=\"190\" cy=\"195\" r=\"5\" fill=\"black\"/><text x=\"200\" y=\"200\" fill=\"black\" stroke=\"none\">潜艇（深1200m）</text><text x=\"285\" y=\"45\" fill=\"black\" stroke=\"none\">海面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.7\" fill=\"none\" font-family=\"serif\" font-size=\"16\"><line x1=\"30\" y1=\"55\" x2=\"350\" y2=\"55\"/><line x1=\"190\" y1=\"190\" x2=\"190\" y2=\"55\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"190\" x2=\"110\" y2=\"55\"/><line x1=\"190\" y1=\"190\" x2=\"270\" y2=\"55\"/><circle cx=\"190\" cy=\"195\" r=\"5\" fill=\"black\"/><text x=\"200\" y=\"200\" fill=\"black\" stroke=\"none\">潜艇（深1200m）</text><text x=\"285\" y=\"45\" fill=\"black\" stroke=\"none\">海面</text></g></svg>",
+   "id": "mock-dx2-optics-refraction-total-reflection-physics-21",
+   "no": "21",
+   "options": [
+    "A. $2000\\mathrm{m}$",
+    "B. $1600\\mathrm{m}$",
+    "C. $1200\\mathrm{m}$",
+    "D. $800\\mathrm{m}$"
+   ],
+   "paperId": "mock-dx2-optics-refraction-total-reflection-physics",
+   "province": "广东省",
+   "score": 4,
+   "source": "光学和电磁波考点版（2026）·光的折射与全反射（物理）",
+   "stem": "海面下 $1200\\mathrm{m}$ 深处的核潜艇通过红外光探测海面上的敌船，已知海水的折射率为 $\\frac{5}{4}$，$\\sin53^\\circ=0.8$，$\\cos53^\\circ=0.6$，则海面上能被探测到的圆形的最大半径为（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}
