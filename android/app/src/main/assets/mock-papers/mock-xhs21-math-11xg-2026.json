@@ -1,0 +1,345 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs21-math-11xg-2026",
+  "province": "11X-G",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "共轭复数实部相同、虚部互为相反数，故$\\bar z=2-\\mathrm{i}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-1",
+   "no": "1",
+   "options": [
+    "A. $2+\\mathrm{i}$",
+    "B. $-2-\\mathrm{i}$",
+    "C. $-2+\\mathrm{i}$",
+    "D. $2-\\mathrm{i}$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第1题",
+   "stem": "已知复数$z=2+\\mathrm{i}$，则$\\bar z=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "共轭"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$2\\in A$得$2>a$，即$a\\in(-\\infty,2)$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "元素与集合的属于关系及求参问题",
+    "集合的表示方法（列举法与描述法）"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-2",
+   "no": "2",
+   "options": [
+    "A. $(2,+\\infty)$",
+    "B. $(-2,+\\infty)$",
+    "C. $(-\\infty,2)$",
+    "D. $(-\\infty,-2)$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第2题",
+   "stem": "设集合$A=\\{x\\mid x>a\\}$，若$2\\in A$，则实数$a$的取值范围是（　）。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "元素"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设高为$h$，由$\\dfrac13\\pi\\cdot4^{2}h=16\\pi$得$h=3$，母线长$l=\\sqrt{4^{2}+3^{2}}=5$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-3",
+   "no": "3",
+   "options": [
+    "A. $2\\sqrt5$",
+    "B. $5$",
+    "C. $2\\sqrt7$",
+    "D. $4\\sqrt2$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第3题",
+   "stem": "已知某圆锥的底面半径为$4$，体积为$16\\pi$，则该圆锥的母线长为（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "体积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}$得$\\sin C=\\dfrac{\\sqrt2}{2}$；又$b>c$，故$B>C$，$C=\\dfrac{\\pi}{4}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac{\\pi}{4}$或$\\dfrac{3\\pi}{4}$",
+    "B. $\\dfrac{3\\pi}{4}$",
+    "C. $\\dfrac{\\pi}{6}$",
+    "D. $\\dfrac{\\pi}{4}$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第4题",
+   "stem": "已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，若$B=\\dfrac{\\pi}{3}$，$b=\\sqrt3$，$c=\\sqrt2$，则$C$的值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "解三角形"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{AD}=(3,1,2)$，距离$d=\\dfrac{|\\boldsymbol m\\cdot\\overrightarrow{AD}|}{|\\boldsymbol m|}=\\dfrac{|6-2-2|}{3}=\\dfrac23$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "点到平面的距离",
+    "方向向量与法向量",
+    "空间向量的数量积"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-5",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac23$",
+    "B. $\\dfrac43$",
+    "C. $2$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第5题",
+   "stem": "已知$A(0,-1,0)$，$D(3,0,2)$，平面$ABC$的一个法向量$\\boldsymbol m=(2,-2,-1)$，则点$D$到平面$ABC$的距离为（　）。",
+   "subject": "数学",
+   "tags": [
+    "法向量",
+    "点面距离"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由面积$\\dfrac12 AC\\cdot BC\\sin\\dfrac{\\pi}{3}=\\dfrac{3\\sqrt3}{8}$得$AC\\cdot BC=\\dfrac32$；由余弦定理$\\dfrac74=AC^{2}+BC^{2}-AC\\cdot BC$得$AC^{2}+BC^{2}=\\dfrac{13}{4}$，解得$\\{AC,BC\\}=\\{\\dfrac32,1\\}$。由$S_{\\triangle ABC}=S_{\\triangle ACD}+S_{\\triangle BCD}$，即$\\dfrac{3\\sqrt3}{8}=\\dfrac12(AC+BC)CD\\sin\\dfrac{\\pi}{6}=\\dfrac58CD$，得$CD=\\dfrac{3\\sqrt3}{5}\\ \\mathrm{km}$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "三角形面积公式体系",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{3\\sqrt3}{5}\\ \\mathrm{km}$",
+    "B. $\\dfrac{2\\sqrt6}{5}\\ \\mathrm{km}$",
+    "C. $\\dfrac{2\\sqrt3}{5}\\ \\mathrm{km}$",
+    "D. $\\dfrac45\\ \\mathrm{km}$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第7题",
+   "stem": "某景区有$A,B,C$三个景点，且$\\angle ACB=\\dfrac{\\pi}{3}$，$AB=\\dfrac{\\sqrt7}{2}\\ \\mathrm{km}$，$\\triangle ABC$的面积为$\\dfrac{3\\sqrt3}{8}\\ \\mathrm{km}^{2}$，景区计划在线段$AB$上建一个休息点$D$，使得$CD$平分$\\angle ACB$，并在景点$C,D$间安装直线型木栈道，则木栈道的长度为（　）。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=\\sin2x+\\sqrt3\\cos2x=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$，故$g(x)=2\\sin\\left(2\\omega x+\\dfrac{\\pi}{3}\\right)$。对称轴条件给出$\\dfrac{2\\omega\\pi}{3}+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}+k\\pi$，即$\\omega=\\dfrac14+\\dfrac32k$（$k\\in\\mathbf Z$）。当$x\\in\\left[-\\dfrac{\\pi}{3},0\\right]$时相位属于$\\left[-\\dfrac{2\\omega\\pi}{3}+\\dfrac{\\pi}{3},\\dfrac{\\pi}{3}\\right]$，最小值$-2$要求$-\\dfrac{2\\omega\\pi}{3}+\\dfrac{\\pi}{3}\\le-\\dfrac{\\pi}{2}$，即$\\omega\\ge\\dfrac54$，故$\\omega$最小为$\\dfrac74$，周期$T=\\dfrac{\\pi}{\\omega}$最大为$\\dfrac{4\\pi}{7}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-8",
+   "no": "8",
+   "options": [
+    "A. $4\\pi$",
+    "B. $\\dfrac{8\\pi}{7}$",
+    "C. $\\dfrac{4\\pi}{7}$",
+    "D. $\\dfrac{4\\pi}{13}$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第8题",
+   "stem": "将函数$f(x)=2\\sin x\\cos x+2\\sqrt3\\cos^{2}x-\\sqrt3$图象上所有点的横坐标变为原来的$\\dfrac1\\omega$（$\\omega>0$），纵坐标不变，得到函数$g(x)$的图象，若$g(x)$的图象关于直线$x=\\dfrac{\\pi}{3}$对称，且$g(x)$在$\\left[-\\dfrac{\\pi}{3},0\\right]$上的最小值为$-2$，则$g(x)$的最小正周期的最大值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "图象变换"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A正确；$z_{1}+z_{2}=5-\\mathrm{i}$，虚部为$-1$，B错误；$P(1,1),Q(4,-2)$，$PQ=\\sqrt{3^{2}+3^{2}}=3\\sqrt2$，C正确；$\\dfrac{4-2\\mathrm{i}}{1+\\mathrm{i}}=\\dfrac{(4-2\\mathrm{i})(1-\\mathrm{i})}{2}=1-3\\mathrm{i}$，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "复数的加、减法运算",
+    "复数的乘、除法运算",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-9",
+   "no": "9",
+   "options": [
+    "A. $z_{2}$的实部为$4$",
+    "B. $z_{1}+z_{2}$的虚部为$-\\mathrm{i}$",
+    "C. 线段$PQ$的长度为$3\\sqrt2$",
+    "D. $\\dfrac{z_{2}}{z_{1}}=1-3\\mathrm{i}$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 6,
+   "source": "小红书21批高三数学11X-G第9题",
+   "stem": "已知复数$z_{1}=1+\\mathrm{i}$，$z_{2}=4-2\\mathrm{i}$，$z_{1},z_{2}$在复平面内的对应点分别为$P,Q$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数运算",
+    "复平面"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{A_{1}E}=\\overrightarrow{AB}+\\overrightarrow{AD}-\\dfrac12\\overrightarrow{AA_{1}}$，A错误。由$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=0$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AA_{1}}=\\overrightarrow{AD}\\cdot\\overrightarrow{AA_{1}}=1$，得$|\\overrightarrow{A_{1}E}|^{2}=2+2+\\dfrac12-1-1=\\dfrac52$，$A_{1}E=\\dfrac{\\sqrt{10}}{2}$，B正确。设$AC,BD$交于$O$，则$OA=OB=OD=1$；$\\triangle A_{1}AB,\\triangle A_{1}AD$为等边三角形，$A_{1}B=A_{1}D=\\sqrt2$，故$A_{1}O\\perp BD$且$OA_{1}=1$，$O$为外接球球心、半径为$1$，表面积$4\\pi$，C正确。以$O$为原点，$OA,OB,OA_{1}$为$x,y,z$轴建系，得$D(0,-1,0),A_{1}(0,0,1),C(-1,0,0),D_{1}(-1,-1,1),E\\left(-\\dfrac32,0,\\dfrac12\\right)$。设$\\overrightarrow{DF}=\\overrightarrow{DD_{1}}+\\lambda\\overrightarrow{D_{1}C}=(-1,\\lambda,1-\\lambda)$，$\\lambda\\in[0,1]$，平面$A_{1}DF$的法向量由数量积方程组可取$\\boldsymbol m=(2\\lambda-1,1,-1)$。由$\\sin\\theta=\\dfrac{|-3\\lambda+2|}{\\sqrt{4\\lambda^{2}-4\\lambda+3}\\cdot\\dfrac{\\sqrt{10}}{2}}=\\dfrac{\\sqrt{10}}{6}$解得$\\lambda=\\dfrac14$或$\\lambda=\\dfrac{69}{56}$（舍），故存在点$F$，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "外接球与内切球问题",
+    "直线与平面所成的角",
+    "法向量的求法"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-11",
+   "no": "11",
+   "options": [
+    "A. $\\overrightarrow{A_{1}E}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\dfrac12\\overrightarrow{AA_{1}}$",
+    "B. $A_{1}E$的长度是$\\dfrac{\\sqrt{10}}{2}$",
+    "C. 四面体$ABDA_{1}$的外接球的表面积为$4\\pi$",
+    "D. 不存在点$F$，使得直线$A_{1}E$与平面$A_{1}DF$所成角的正弦值为$\\dfrac{\\sqrt{10}}{6}$"
+   ],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 6,
+   "source": "小红书21批高三数学11X-G第11题",
+   "stem": "在平行六面体$ABCD-A_{1}B_{1}C_{1}D_{1}$中，底面$ABCD$是正方形，$\\angle A_{1}AB=\\angle A_{1}AD=\\dfrac{\\pi}{3}$，$A_{1}A=AB=\\sqrt2$，$E$是$CC_{1}$的中点，$F$是线段$CD_{1}$上的动点，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "外接球",
+    "线面角"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z$对应点在以$(0,3)$为圆心、$3$为半径的圆上，$|z+3|$为该点到$(-3,0)$的距离，两圆心距为$3\\sqrt2$，故范围为$[3\\sqrt2-3,3\\sqrt2+3]$。",
+   "answer": "$[3\\sqrt2-3,3\\sqrt2+3]$",
+   "checkpointTags": [
+    "复数的模",
+    "模的几何意义与轨迹问题"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 5,
+   "source": "小红书21批高三数学11X-G第13题",
+   "stem": "若复数$z$满足$|z-3\\mathrm{i}|=3$，则$|z+3|$的取值范围是______。",
+   "subject": "数学",
+   "tags": [
+    "复数模",
+    "轨迹"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)对称轴$x=\\dfrac m2=4$，得$m=8$，$f(x)=x^{2}-8x+15=(x-3)(x-5)$，$f(x)<0$的解集为$(3,5)$。(2)不等式化为$(3^{x})^{2}-8\\cdot3^{x}+15>a\\cdot3^{x}$，即$a+8<3^{x}+\\dfrac{15}{3^{x}}$恒成立。令$t=3^{x}>0$，$t+\\dfrac{15}{t}\\ge2\\sqrt{15}$，等号在$t=\\sqrt{15}$时成立，故$a+8<2\\sqrt{15}$，$a\\in(-\\infty,2\\sqrt{15}-8)$。",
+   "answer": "(1)$(3,5)$；(2)$(-\\infty,2\\sqrt{15}-8)$",
+   "checkpointTags": [
+    "二次函数的图像与性质（一元二次型）",
+    "一元二次不等式的标准解法",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 13,
+   "source": "小红书21批高三数学11X-G第15题",
+   "stem": "已知函数$f(x)=x^{2}-mx+15$（$m\\in\\mathbf R$）的单调递增区间为$[4,+\\infty)$。(1)解不等式$f(x)<0$；(2)若$\\forall x\\in\\mathbf R$，$f(3^{x})>a\\cdot3^{x}$，求实数$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "二次函数",
+    "基本不等式",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)(i)$\\cos A=\\dfrac{b^{2}+c^{2}-a^{2}}{2bc}=\\dfrac12$，$A\\in(0,\\pi)$，故$A=\\dfrac{\\pi}{3}$。(ii)$\\overrightarrow{DE}=\\overrightarrow{DC}+\\overrightarrow{CE}=\\dfrac13\\overrightarrow{BC}-\\dfrac12\\overrightarrow{AC}=-\\dfrac13\\overrightarrow{AB}-\\dfrac16\\overrightarrow{AC}$，故$DE^{2}=\\dfrac19c^{2}+\\dfrac1{36}b^{2}+\\dfrac19bc\\cos A=\\dfrac{25}{9}+1+\\dfrac{30}{18}=\\dfrac{49}{9}$，$DE=\\dfrac73$。(2)由$\\sin\\angle DEC=\\cos C=\\sin\\left(\\dfrac{\\pi}{2}-C\\right)$及$\\angle DEC$为锐角、$C\\in(0,\\pi)$，结合$\\angle DEC+C<\\pi$可得$\\angle DEC+C=\\dfrac{\\pi}{2}$，故$\\angle EDC=\\dfrac{\\pi}{2}$。$\\dfrac{1}{\\tan A}+\\dfrac{1}{\\tan C}=\\dfrac{\\sin B}{\\sin A\\sin C}=\\dfrac{b}{a\\sin C}$。由$a=3CD$，$b=2CE$及$\\cos C=\\dfrac{CD}{CE}$，得该式$=\\dfrac{2CE}{3CD\\sin C}=\\dfrac{4}{3\\sin2C}$。由$\\angle EDC=\\dfrac{\\pi}{2}$知$C\\in\\left(0,\\dfrac{\\pi}{2}\\right)$，$\\sin2C\\in(0,1]$，故取值范围为$\\left[\\dfrac43,+\\infty\\right)$。",
+   "answer": "(1)(i)$\\dfrac{\\pi}{3}$；(ii)$\\dfrac73$；(2)$\\left[\\dfrac43,+\\infty\\right)$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "向量的数量积的概念与几何意义",
+    "解三角形中的范围与最值问题",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-xhs21-math-11xg-2026-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs21-math-11xg-2026",
+   "province": "11X-G",
+   "score": 17,
+   "source": "小红书21批高三数学11X-G第18题",
+   "stem": "在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，点$D,E$分别在边$BC,AC$上，且$BD=2CD$，$CE=AE$。(1)已知$b^{2}+c^{2}=a^{2}+bc$。(i)求$A$；(ii)若$b=6$，$c=5$，求$DE$；(2)若$\\angle DEC$为锐角，$\\sin\\angle DEC=\\cos C$，求$\\dfrac{1}{\\tan A}+\\dfrac{1}{\\tan C}$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "向量",
+    "范围"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

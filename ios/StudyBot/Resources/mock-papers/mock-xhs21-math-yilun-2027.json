@@ -1,0 +1,501 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs21-math-yilun-2027",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "$\\dfrac{10}{x}>3\\iff\\dfrac{10-3x}{x}>0\\iff0<x<\\dfrac{10}{3}$，故$B=\\left(0,\\dfrac{10}{3}\\right)$，$A\\cap B=(0,1)$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-1",
+   "no": "1",
+   "options": [
+    "A. $(0,1)$",
+    "B. $[0,1)$",
+    "C. $[0,2)$",
+    "D. $(0,2)$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第1题",
+   "stem": "若集合$A=\\{x\\mid -1\\le x<1\\}$，$B=\\left\\{x\\mid\\dfrac{10}{x}>3\\right\\}$，则$A\\cap B=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "分式不等式"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "由$z+1=\\mathrm{i}(z-1)$得$z(1-\\mathrm{i})=-1-\\mathrm{i}$，故$z=\\dfrac{-1-\\mathrm{i}}{1-\\mathrm{i}}=\\dfrac{(-1-\\mathrm{i})(1+\\mathrm{i})}{2}=-\\mathrm{i}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-2",
+   "no": "2",
+   "options": [
+    "A. $\\mathrm{i}$",
+    "B. $-\\mathrm{i}$",
+    "C. $1+\\mathrm{i}$",
+    "D. $1-\\mathrm{i}$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第2题",
+   "stem": "若$\\dfrac{z+1}{z-1}=\\mathrm{i}$（$\\mathrm{i}$为虚数单位），则$z=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数运算"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$|\\vec a+3\\vec b|^{2}=|\\vec a|^{2}+6\\vec a\\cdot\\vec b+9|\\vec b|^{2}=9+6\\cdot3\\cdot1\\cdot\\cos120^{\\circ}+9=9$，故$|\\vec a+3\\vec b|=3$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-3",
+   "no": "3",
+   "options": [
+    "A. $3$",
+    "B. $2\\sqrt{3}$",
+    "C. $6$",
+    "D. $9$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第3题",
+   "stem": "已知平面向量$\\vec a$，$\\vec b$的夹角为$120^{\\circ}$，$|\\vec a|=3$，$|\\vec b|=1$，则$|\\vec a+3\\vec b|=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "数量积",
+    "向量模"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\sin2\\theta=\\cos\\left(\\dfrac{\\pi}{2}-2\\theta\\right)=\\cos2\\left(\\dfrac{\\pi}{4}-\\theta\\right)=2\\cos^{2}\\left(\\dfrac{\\pi}{4}-\\theta\\right)-1=2\\cdot\\dfrac{9}{25}-1=-\\dfrac{7}{25}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "给值求值（角的配凑）"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac{7}{25}$",
+    "B. $-\\dfrac{7}{25}$",
+    "C. $\\dfrac{24}{25}$",
+    "D. $-\\dfrac{24}{25}$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第4题",
+   "stem": "已知$\\cos\\left(\\dfrac{\\pi}{4}-\\theta\\right)=\\dfrac{3}{5}$，则$\\sin2\\theta=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "二倍角",
+    "诱导公式"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "上、下底面边长分别为$2$，$12$。取两底面中心及一侧棱中点作直角三角形，斜边为侧面梯形的高$13$，水平直角边为$\\dfrac{12-2}{2}=5$，故棱台的高$h=\\sqrt{13^{2}-5^{2}}=12$。体积$V=\\dfrac{1}{3}(4+144+\\sqrt{4\\cdot144})\\cdot12=688$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><polygon points=\"60,190 220,190 265,140 105,140\"/><polygon points=\"120,80 185,80 205,55 140,55\"/><line x1=\"60\" y1=\"190\" x2=\"120\" y2=\"80\"/><line x1=\"220\" y1=\"190\" x2=\"185\" y2=\"80\"/><line x1=\"265\" y1=\"140\" x2=\"205\" y2=\"55\"/><line x1=\"105\" y1=\"140\" x2=\"140\" y2=\"55\" class=\"dash\"/><line x1=\"185\" y1=\"80\" x2=\"205\" y2=\"55\"/><line x1=\"140\" y1=\"55\" x2=\"120\" y2=\"80\"/><text x=\"48\" y=\"205\">A</text><text x=\"222\" y=\"205\">B</text><text x=\"268\" y=\"140\">C</text><text x=\"88\" y=\"140\">D</text><text x=\"105\" y=\"78\">A₁</text><text x=\"188\" y=\"78\">B₁</text><text x=\"208\" y=\"52\">C₁</text><text x=\"122\" y=\"52\">D₁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><polygon points=\"60,190 220,190 265,140 105,140\"/><polygon points=\"120,80 185,80 205,55 140,55\"/><line x1=\"60\" y1=\"190\" x2=\"120\" y2=\"80\"/><line x1=\"220\" y1=\"190\" x2=\"185\" y2=\"80\"/><line x1=\"265\" y1=\"140\" x2=\"205\" y2=\"55\"/><line x1=\"105\" y1=\"140\" x2=\"140\" y2=\"55\" class=\"dash\"/><line x1=\"185\" y1=\"80\" x2=\"205\" y2=\"55\"/><line x1=\"140\" y1=\"55\" x2=\"120\" y2=\"80\"/><text x=\"48\" y=\"205\">A</text><text x=\"222\" y=\"205\">B</text><text x=\"268\" y=\"140\">C</text><text x=\"88\" y=\"140\">D</text><text x=\"105\" y=\"78\">A₁</text><text x=\"188\" y=\"78\">B₁</text><text x=\"208\" y=\"52\">C₁</text><text x=\"122\" y=\"52\">D₁</text></svg>",
+   "id": "mock-xhs21-math-yilun-2027-5",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac{860}{3}$",
+    "B. $688$",
+    "C. $\\dfrac{2236}{3}$",
+    "D. $888$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第5题",
+   "stem": "已知正四棱台$ABCD-A_{1}B_{1}C_{1}D_{1}$上、下底面的面积分别为$4$和$144$，侧面等腰梯形的高为$13$，则该四棱台的体积为（　）。（图中$ABCD$为下底面，$A_{1}B_{1}C_{1}D_{1}$为上底面）",
+   "subject": "数学",
+   "tags": [
+    "棱台体积"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "左段抛物线开口向下，在$(-\\infty,1]$上不可能单调递减，故$f(x)$在$\\mathbf{R}$上单调递增。于是对称轴$2a\\ge1$，$3a-1>0$，且分界处$-1+4a-3\\le(3a-1)+1$，解得$\\dfrac{1}{2}\\le a\\le4$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "分段函数的单调性与值域",
+    "单调性含参问题",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-6",
+   "no": "6",
+   "options": [
+    "A. $\\left[\\dfrac{1}{2},+\\infty\\right)$",
+    "B. $\\left(\\dfrac{1}{2},+\\infty\\right)$",
+    "C. $\\left[\\dfrac{1}{2},4\\right)$",
+    "D. $\\left[\\dfrac{1}{2},4\\right]$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第6题",
+   "stem": "若函数$f(x)=\\begin{cases}-x^{2}+4ax-3,&x\\le1\\\\(3a-1)x+1,&x>1\\end{cases}$是$\\mathbf{R}$上的单调函数，则$a$的取值范围是（　）。",
+   "subject": "数学",
+   "tags": [
+    "分段函数单调性",
+    "含参"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$S_{2}$，$S_{4}-S_{2}$，$S_{6}-S_{4}$成等比数列，故$(4-S_{2})^{2}=S_{2}(13S_{2}-4)$，化简得$3S_{2}^{2}+S_{2}-4=0$，$S_{2}=1$或$S_{2}=-\\dfrac{4}{3}$。由$S_{4}=S_{2}(1+q^{2})>0$知$S_{2}>0$，故$S_{2}=1$，$S_{6}=13S_{2}=13$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-7",
+   "no": "7",
+   "options": [
+    "A. $1$",
+    "B. $3$",
+    "C. $9$",
+    "D. $13$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第7题",
+   "stem": "记$S_{n}$为等比数列$\\{a_{n}\\}$的前$n$项和，若$S_{4}=4$，$S_{6}=13S_{2}$，则$S_{6}$的值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "等比数列性质"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$x=0$时$2f(0)=0$不合要求。$x\\ne0$时令$F(x)=\\dfrac{f(x)}{x}$，由$f$为奇函数知$F$为偶函数；$F'(x)=\\dfrac{xf'(x)-f(x)}{x^{2}}>0$（$x>0$），故$F$在$(0,+\\infty)$上单调递增，且$F(1)=\\dfrac{3}{2}$。$x>0$时$2f(x)>3x\\iff F(x)>\\dfrac{3}{2}=F(1)\\iff x>1$；$x<0$时$2f(x)>3x\\iff F(x)<\\dfrac{3}{2}=F(-1)$，由$F$在$(-\\infty,0)$上单调递减得$-1<x<0$。解集为$(-1,0)\\cup(1,+\\infty)$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "构造函数证明不等式",
+    "奇偶性的判断与证明",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-8",
+   "no": "8",
+   "options": [
+    "A. $(-1,1)$",
+    "B. $(-1,0)\\cup(0,1)$",
+    "C. $(-1,0)\\cup(1,+\\infty)$",
+    "D. $(-\\infty,-1)\\cup(1,+\\infty)$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第8题",
+   "stem": "定义在$\\mathbf{R}$上的奇函数$f(x)$可导，其导函数为$f'(x)$，且满足$x\\in(0,+\\infty)$时$f(x)-xf'(x)<0$，$f(1)=\\dfrac{3}{2}$，则不等式$2f(x)>3x$的解集为（　）。",
+   "subject": "数学",
+   "tags": [
+    "构造函数",
+    "奇偶性",
+    "单调性"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$n=1$时$a_{1}=9$；$n\\ge2$时与前一项式相减得$3^{\\,n-1}a_{n}=n\\cdot3^{\\,n+1}-(n-1)\\cdot3^{\\,n}=3^{\\,n}(2n+1)$，故$a_{n}=6n+3$（$n=1$也成立），A、B正确。$\\{a_{n}\\}$是首项$9$、公差$6$的等差数列，前$n$项和为$\\dfrac{n(9+6n+3)}{2}=3n^{2}+6n$，C正确。$|a_{n}-30|=|6n-27|$，前$10$项和为$(21+15+9+3)+(3+9+15+21+27+33)=156\\ne216$，D错误。故选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "由递推关系求通项（构造等差、等比）",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-10",
+   "no": "10",
+   "options": [
+    "A. $a_{2}=15$",
+    "B. $a_{n}=6n+3$",
+    "C. $\\{a_{n}\\}$的前$n$项和为$3n^{2}+6n$",
+    "D. $\\{|a_{n}-30|\\}$的前$10$项和为$216$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 6,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第10题",
+   "stem": "已知数列$\\{a_{n}\\}$满足$a_{1}+3a_{2}+\\cdots+3^{\\,n-1}a_{n}=n\\cdot3^{\\,n+1}$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "数列通项",
+    "等差求和"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "$F(1,0)$，准线$x=-1$，$H(-1,0)$。设$P(x_{0},y_{0})$，$A(x_{1},y_{1})$，$B(x_{2},y_{2})$。A：$|PF|=x_{0}+1\\ge1$，正确。B：$l:x=ky+1$时$y_{1}+y_{2}=4k$，$y_{1}y_{2}=-4$；$M(-1,t)$时$\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=(2k-t)^{2}\\ge0$，故$\\angle AMB\\le\\dfrac{\\pi}{2}$，不可能为钝角，错误。C：$x_{1}+x_{2}=8$时$|AB|\\le|AF|+|BF|=x_{1}+x_{2}+2=10$，当$l$过$F$且$k^{2}=\\dfrac{3}{2}$时取等号，正确。D：$\\dfrac{|PH|^{2}}{|PF|^{2}}=\\dfrac{(x_{0}+1)^{2}+4x_{0}}{(x_{0}+1)^{2}}=1+\\dfrac{4x_{0}}{(x_{0}+1)^{2}}\\le2$，故$\\dfrac{|PH|}{|PF|}$最大值为$\\sqrt{2}$，错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-11",
+   "no": "11",
+   "options": [
+    "A. $|PF|$最小值为$1$",
+    "B. 若直线$l$过点$F$，则$C$的准线上存在点$M$使得$\\angle AMB$为钝角",
+    "C. 若线段$AB$的中点横坐标为$4$，则$|AB|$的最大值为$10$",
+    "D. $\\dfrac{|PH|}{|PF|}$的最大值为$3$"
+   ],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 6,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第11题",
+   "stem": "已知抛物线$C:y^{2}=4x$的焦点为$F$，$C$的准线与$x$轴的交点为$H$，直线$l$与$C$交于$A$，$B$两点，$P$是$C$上一点，则下列结论正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦半径",
+    "数量积"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "$f'(x)=\\mathrm{e}^{x}(\\cos x-\\sin x)$，$f'(0)=1$，$f(0)=1$，切线方程为$y-1=x$，即$x-y+1=0$。",
+   "answer": "$x-y+1=0$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "导数的四则运算法则"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第12题",
+   "stem": "已知函数$f(x)=\\mathrm{e}^{x}\\cos x$，则曲线$y=f(x)$在点$(0,f(0))$处的切线方程为__________。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "由双曲线定义$||PF_{1}|-|PF_{2}||=2a>0$，故直角顶点只能是$F_{1}$或$F_{2}$。以$\\angle PF_{2}F_{1}=90^{\\circ}$为例，等腰直角三角形给出$|PF_{2}|=|F_{1}F_{2}|=2c$，$|PF_{1}|=2\\sqrt{2}c$，于是$2\\sqrt{2}c-2c=2a$，离心率$e=\\dfrac{c}{a}=\\sqrt{2}+1$；另一情形同理。",
+   "answer": "$\\sqrt{2}+1$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第13题",
+   "stem": "已知点$F_{1}$，$F_{2}$分别是双曲线的两个焦点，$P$为该双曲线上一点，若$\\triangle PF_{1}F_{2}$为等腰直角三角形，则该双曲线的离心率为____________。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "离心率"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "回到$O$要求左右步数相等、上下步数相等。分类：左$3$右$3$有$\\mathrm{C}_{6}^{3}=20$种；上$3$下$3$有$20$种；左$2$右$2$上$1$下$1$有$\\dfrac{6!}{2!\\,2!\\,1!\\,1!}=180$种；上$2$下$2$左$1$右$1$有$180$种。总数为$20+20+180+180=400$。",
+   "answer": "$400$",
+   "checkpointTags": [
+    "分类加法计数原理",
+    "组合与组合数公式",
+    "两个原理的综合应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 270\" width=\"330\" height=\"270\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"240\"/><line x1=\"60\" y1=\"30\" x2=\"270\" y2=\"30\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"240\"/><line x1=\"60\" y1=\"65\" x2=\"270\" y2=\"65\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"240\"/><line x1=\"60\" y1=\"100\" x2=\"270\" y2=\"100\"/><line x1=\"165\" y1=\"30\" x2=\"165\" y2=\"240\"/><line x1=\"60\" y1=\"135\" x2=\"270\" y2=\"135\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"240\"/><line x1=\"60\" y1=\"170\" x2=\"270\" y2=\"170\"/><line x1=\"235\" y1=\"30\" x2=\"235\" y2=\"240\"/><line x1=\"60\" y1=\"205\" x2=\"270\" y2=\"205\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"240\"/><line x1=\"60\" y1=\"240\" x2=\"270\" y2=\"240\"/><circle cx=\"165\" cy=\"135\" r=\"4\" fill=\"#222\"/><text x=\"172\" y=\"130\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 270\" width=\"330\" height=\"270\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"240\"/><line x1=\"60\" y1=\"30\" x2=\"270\" y2=\"30\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"240\"/><line x1=\"60\" y1=\"65\" x2=\"270\" y2=\"65\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"240\"/><line x1=\"60\" y1=\"100\" x2=\"270\" y2=\"100\"/><line x1=\"165\" y1=\"30\" x2=\"165\" y2=\"240\"/><line x1=\"60\" y1=\"135\" x2=\"270\" y2=\"135\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"240\"/><line x1=\"60\" y1=\"170\" x2=\"270\" y2=\"170\"/><line x1=\"235\" y1=\"30\" x2=\"235\" y2=\"240\"/><line x1=\"60\" y1=\"205\" x2=\"270\" y2=\"205\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"240\"/><line x1=\"60\" y1=\"240\" x2=\"270\" y2=\"240\"/><circle cx=\"165\" cy=\"135\" r=\"4\" fill=\"#222\"/><text x=\"172\" y=\"130\">O</text></svg>",
+   "id": "mock-xhs21-math-yilun-2027-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第14题",
+   "stem": "平常我们用的方格纸，都画着纵横两组平行线，相邻平行线之间的距离总是相等的。方格纸上两条直线的交点称为格点。图中每个小正方形的边长为$1$，假设方格纸足够大，已知一只蚂蚁从格点$O$出发，沿格子四个方向移动，每次移动距离为$1$，则蚂蚁移动$6$次回到出发点$O$的不同方法总数为________（用数字作答）。",
+   "subject": "数学",
+   "tags": [
+    "计数原理",
+    "排列组合"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "(1)展开得$a\\sin C+\\sqrt{3}a\\cos C=\\sqrt{3}b$，由正弦定理$\\sin A\\sin C+\\sqrt{3}\\sin A\\cos C=\\sqrt{3}\\sin B=\\sqrt{3}\\sin(A+C)=\\sqrt{3}\\sin A\\cos C+\\sqrt{3}\\cos A\\sin C$，化简得$\\sin A\\sin C=\\sqrt{3}\\cos A\\sin C$。$\\sin C\\ne0$，故$\\tan A=\\sqrt{3}$，$A=\\dfrac{\\pi}{3}$。(2)面积$\\dfrac{1}{2}bc\\sin A=\\dfrac{\\sqrt{3}}{4}bc=10\\sqrt{3}$得$bc=40$；余弦定理$a^{2}=b^{2}+c^{2}-2bc\\cos A=(b+c)^{2}-3bc$，即$49=(b+c)^{2}-120$，$b+c=13$，周长为$7+13=20$。",
+   "answer": "(1)$A=\\dfrac{\\pi}{3}$；(2)$20$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "三角形面积公式体系",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 13,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第15题",
+   "stem": "已知$a$，$b$，$c$分别为$\\triangle ABC$的内角$A$，$B$，$C$的对边，且$2a\\sin\\left(C+\\dfrac{\\pi}{3}\\right)=\\sqrt{3}b$。(1)求$A$；(2)若$a=7$，$\\triangle ABC$的面积为$10\\sqrt{3}$，求$\\triangle ABC$的周长。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "正弦定理",
+    "余弦定理"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "(1)$|MF_{1}|+|MF_{2}|=4>|F_{1}F_{2}|=2\\sqrt{3}$，曲线$C$是焦点在$y$轴上的椭圆，$a=2$，$c=\\sqrt{3}$，$b^{2}=a^{2}-c^{2}=1$，方程为$x^{2}+\\dfrac{y^{2}}{4}=1$。(2)设$A(x_{1},y_{1})$，$B(x_{2},y_{2})$，联立$y=x+m$与椭圆方程得$5x^{2}+2mx+m^{2}-4=0$，$x_{1}+x_{2}=-\\dfrac{2m}{5}$，$x_{1}x_{2}=\\dfrac{m^{2}-4}{5}$。以$AB$为直径的圆过原点等价于$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=x_{1}x_{2}+y_{1}y_{2}=0$；$y_{1}y_{2}=x_{1}x_{2}+m(x_{1}+x_{2})+m^{2}$，代入得$2\\cdot\\dfrac{m^{2}-4}{5}-\\dfrac{2m^{2}}{5}+m^{2}=0$，解得$m=\\pm\\dfrac{2\\sqrt{10}}{5}$，此时判别式$\\Delta=16(5-m^{2})>0$，符合条件。",
+   "answer": "(1)$x^{2}+\\dfrac{y^{2}}{4}=1$；(2)$m=\\pm\\dfrac{2\\sqrt{10}}{5}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "直线与椭圆的位置关系初步"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 15,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第16题",
+   "stem": "已知曲线$C$上动点$M$到两点$F_{1}(0,-\\sqrt{3})$，$F_{2}(0,\\sqrt{3})$的距离之和为$4$，直线$l:y=x+m$和曲线$C$相交于$A$，$B$两点，$O$为坐标原点。(1)写出曲线$C$的方程；(2)若以$AB$为直径的圆经过原点，求实数$m$的值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "韦达定理"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "(1)设$AD\\cap BC=E$。$AB=BC=AC$给出$\\angle ABC=\\angle BCA=\\angle CAB=60^{\\circ}$；$D$为劣弧$BC$的中点给出$\\angle BAD=\\angle CAD=30^{\\circ}$，故$BC\\perp AD$。又$PB=PC$，$BE=EC$，故$PE\\perp BC$。$PE\\cap AD=E$，于是$BC\\perp$平面$PAD$，而$PD\\subset$平面$PAD$，故$PD\\perp BC$。(2)以$O$为原点、过$O$平行于$BC$的直线为$x$轴、$OD$为$y$轴、$OP$为$z$轴建系。$AD$为底面直径，取$PA=AD=2$，则底面半径为$1$，$OP=\\sqrt{3}$，$B\\left(\\dfrac{\\sqrt{3}}{2},\\dfrac{1}{2},0\\right)$，$C\\left(-\\dfrac{\\sqrt{3}}{2},\\dfrac{1}{2},0\\right)$，$D(0,1,0)$，$P(0,0,\\sqrt{3})$。平面$PBC$的法向量$\\vec m=(x_{1},y_{1},z_{1})$满足$\\overrightarrow{PB}\\cdot\\vec m=0$，$\\overrightarrow{CB}\\cdot\\vec m=0$，即$\\dfrac{\\sqrt{3}}{2}x_{1}+\\dfrac{1}{2}y_{1}-\\sqrt{3}z_{1}=0$，$\\sqrt{3}x_{1}=0$，取$\\vec m=(0,2\\sqrt{3},1)$。平面$PBD$的法向量$\\vec n=(x_{2},y_{2},z_{2})$满足$\\overrightarrow{PB}\\cdot\\vec n=0$，$\\overrightarrow{PD}\\cdot\\vec n=0$，即$\\dfrac{\\sqrt{3}}{2}x_{2}+\\dfrac{1}{2}y_{2}-\\sqrt{3}z_{2}=0$，$y_{2}-\\sqrt{3}z_{2}=0$，取$\\vec n=(1,\\sqrt{3},1)$。设二面角$C-PB-D$为$\\theta$，$\\cos\\theta=\\dfrac{|\\vec m\\cdot\\vec n|}{|\\vec m||\\vec n|}=\\dfrac{7}{\\sqrt{13}\\cdot\\sqrt{5}}=\\dfrac{7\\sqrt{65}}{65}$，故$\\sin\\theta=\\sqrt{1-\\cos^{2}\\theta}=\\dfrac{4\\sqrt{65}}{65}$。",
+   "answer": "(1)见解析；(2)$\\dfrac{4\\sqrt{65}}{65}$",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "直线与平面垂直的判定与性质",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><ellipse cx=\"160\" cy=\"170\" rx=\"105\" ry=\"34\"/><line x1=\"160\" y1=\"35\" x2=\"58\" y2=\"162\"/><line x1=\"160\" y1=\"35\" x2=\"262\" y2=\"162\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"170\" class=\"dash\"/><line x1=\"95\" y1=\"195\" x2=\"225\" y2=\"195\"/><line x1=\"160\" y1=\"35\" x2=\"205\" y2=\"198\"/><line x1=\"95\" y1=\"195\" x2=\"160\" y2=\"35\"/><circle cx=\"160\" cy=\"170\" r=\"3\" fill=\"#222\"/><text x=\"155\" y=\"28\">P</text><text x=\"78\" y=\"212\">B</text><text x=\"228\" y=\"212\">C</text><text x=\"196\" y=\"214\">D</text><text x=\"166\" y=\"168\">O</text><text x=\"48\" y=\"150\">A</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><ellipse cx=\"160\" cy=\"170\" rx=\"105\" ry=\"34\"/><line x1=\"160\" y1=\"35\" x2=\"58\" y2=\"162\"/><line x1=\"160\" y1=\"35\" x2=\"262\" y2=\"162\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"170\" class=\"dash\"/><line x1=\"95\" y1=\"195\" x2=\"225\" y2=\"195\"/><line x1=\"160\" y1=\"35\" x2=\"205\" y2=\"198\"/><line x1=\"95\" y1=\"195\" x2=\"160\" y2=\"35\"/><circle cx=\"160\" cy=\"170\" r=\"3\" fill=\"#222\"/><text x=\"155\" y=\"28\">P</text><text x=\"78\" y=\"212\">B</text><text x=\"228\" y=\"212\">C</text><text x=\"196\" y=\"214\">D</text><text x=\"166\" y=\"168\">O</text><text x=\"48\" y=\"150\">A</text></svg>",
+   "id": "mock-xhs21-math-yilun-2027-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 15,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第17题",
+   "stem": "如图，$A$，$B$，$C$是圆锥$PO$的底面圆$O$的圆周上三点，且$AB=BC=AC$，$D$为劣弧$BC$的中点。(1)证明：$PD\\perp BC$；(2)若$PA=AD$，求二面角$C-PB-D$的正弦值。（图中$P$为圆锥顶点，$O$为底面圆心，$D$在劣弧$BC$上）",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "线面垂直",
+    "二面角"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "(1)$h(x)=a\\mathrm{e}^{x}+2x$，定义域$(0,+\\infty)$，$h'(x)=a\\mathrm{e}^{x}+2$。$a\\ge0$时$h'(x)>0$，$h$单调递增；$-2<a<0$时$h'(x)>0\\iff0<x<\\ln\\left(-\\dfrac{2}{a}\\right)$，故$h$在$\\left(0,\\ln\\left(-\\dfrac{2}{a}\\right)\\right)$上单调递增、在$\\left(\\ln\\left(-\\dfrac{2}{a}\\right),+\\infty\\right)$上单调递减；$a\\le-2$时$x>0$给出$\\mathrm{e}^{x}>1$，$a\\mathrm{e}^{x}<a\\le-2$，$h'(x)<0$，$h$单调递减。(2)$a=0$时$f(x)=x(2+\\ln x-x)$。令$g(x)=2+\\ln x-x$，$g'(x)=\\dfrac{1-x}{x}$，$g$在$(0,1)$上单调递增、在$(1,+\\infty)$上单调递减，$g(x)_{\\max}=g(1)=1>0$；$g\\left(\\dfrac{1}{\\mathrm{e}^{2}}\\right)=-\\dfrac{1}{\\mathrm{e}^{2}}<0$，$g(\\mathrm{e}^{2})=4-\\mathrm{e}^{2}<0$，故$g$在$(0,1)$、$(1,+\\infty)$上各有一个零点，$f(x)$有$2$个零点。(3)$f(x)\\ge0\\iff a\\ge\\dfrac{x^{2}-2x-x\\ln x}{\\mathrm{e}^{x}}$在$(0,1]$上恒成立。令$F(x)=\\dfrac{x^{2}-2x-x\\ln x}{\\mathrm{e}^{x}}$，则$F'(x)=\\dfrac{(1-x)(x-\\ln x-3)}{\\mathrm{e}^{x}}$。令$G(x)=x-\\ln x-3$，$G'(x)=\\dfrac{x-1}{x}\\le0$，$G$在$(0,1]$上单调递减，$G\\left(\\dfrac{1}{\\mathrm{e}^{3}}\\right)=\\dfrac{1}{\\mathrm{e}^{3}}>0$，$G(1)=-2<0$，故存在唯一$x_{0}\\in(0,1]$使$G(x_{0})=0$，即$\\ln x_{0}=x_{0}-3$，$\\mathrm{e}^{x_{0}}=x_{0}\\mathrm{e}^{3}$。$F$在$(0,x_{0})$上单调递增、在$[x_{0},1]$上单调递减，$F(x)_{\\max}=F(x_{0})=\\dfrac{x_{0}^{2}-2x_{0}-x_{0}(x_{0}-3)}{x_{0}\\mathrm{e}^{3}}=\\dfrac{1}{\\mathrm{e}^{3}}$，故$a\\ge\\dfrac{1}{\\mathrm{e}^{3}}$，取值范围为$\\left[\\dfrac{1}{\\mathrm{e}^{3}},+\\infty\\right)$。",
+   "answer": "(1)$a\\ge0$时在$(0,+\\infty)$上单调递增；$-2<a<0$时在$\\left(0,\\ln\\left(-\\dfrac{2}{a}\\right)\\right)$上单调递增、在$\\left(\\ln\\left(-\\dfrac{2}{a}\\right),+\\infty\\right)$上单调递减；$a\\le-2$时在$(0,+\\infty)$上单调递减；(2)$2$个；(3)$\\left[\\dfrac{1}{\\mathrm{e}^{3}},+\\infty\\right)$",
+   "checkpointTags": [
+    "含参函数的单调性讨论",
+    "利用导数研究函数的零点与方程的根",
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 17,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第18题",
+   "stem": "已知函数$f(x)=a\\mathrm{e}^{x}+2x+x\\ln x-x^{2}$。(1)讨论$h(x)=f(x)-x\\ln x+x^{2}$的单调性；(2)$a=0$时，求$f(x)$零点的个数；(3)若$x\\in(0,1]$时$f(x)\\ge0$恒成立，求实数$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数单调性",
+    "零点",
+    "恒成立",
+    "隐零点"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "(1)第$1$天一定晨跑，$P_{1}=1$；$P_{2}=\\dfrac{1}{3}$；第$3$天晨跑分第$2$天不跑、第$3$天必跑与第$2$、$3$天都跑两种情况，概率为$\\left(1-\\dfrac{1}{3}\\right)+\\dfrac{1}{3}\\cdot\\dfrac{1}{3}=\\dfrac{7}{9}$。(2)$n\\ge3$时，第$n$天晨跑或由第$n-1$天晨跑而来（概率$\\dfrac{1}{3}P_{n-1}$），或第$n-1$天不跑而第$n$天必跑（此时第$n-2$天必跑，概率$\\dfrac{2}{3}P_{n-2}$），故$P_{n}=\\dfrac{1}{3}P_{n-1}+\\dfrac{2}{3}P_{n-2}$，整理得$P_{n}-P_{n-1}=-\\dfrac{2}{3}(P_{n-1}-P_{n-2})$。$\\{P_{n+1}-P_{n}\\}$是以$P_{2}-P_{1}=-\\dfrac{2}{3}$为首项、$-\\dfrac{2}{3}$为公比的等比数列，累加得$P_{n}=1+\\sum_{k=1}^{n-1}\\left(-\\dfrac{2}{3}\\right)^{k}=\\dfrac{3}{5}-\\dfrac{3}{5}\\left(-\\dfrac{2}{3}\\right)^{n}$（$1\\le n\\le30$）。(3)记第$i$天晨跑次数为$X_{i}$，$X_{i}$服从两点分布，$E(X_{i})=P_{i}$，$X=X_{1}+\\cdots+X_{n}$，故$E(X)=\\sum_{i=1}^{n}P_{i}=\\dfrac{3n}{5}-\\dfrac{3}{5}\\sum_{i=1}^{n}\\left(-\\dfrac{2}{3}\\right)^{i}=\\dfrac{3n}{5}+\\dfrac{6}{25}\\left[1-\\left(-\\dfrac{2}{3}\\right)^{n}\\right]$。",
+   "answer": "(1)$P_{1}=1$，$P_{2}=\\dfrac{1}{3}$，$P_{3}=\\dfrac{7}{9}$；(2)$P_{n}=\\dfrac{3}{5}-\\dfrac{3}{5}\\left(-\\dfrac{2}{3}\\right)^{n}$；(3)$E(X)=\\dfrac{3n}{5}+\\dfrac{6}{25}\\left[1-\\left(-\\dfrac{2}{3}\\right)^{n}\\right]$",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "离散型随机变量的均值（期望）",
+    "均值的性质与实际意义（决策问题）",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs21-math-yilun-2027-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun-2027",
+   "province": "全国",
+   "score": 17,
+   "source": "小红书21批2027年高考一轮复习检测卷（全国通用）数学第19题",
+   "stem": "小明在暑假为了锻炼身体，制定了一项坚持晨跑的计划：$30$天晨跑训练。规则如下：从第$1$天开始晨跑，若第$i$天晨跑，则他第$(i+1)$天晨跑的概率为$\\dfrac{1}{3}$，且他不能连续两天没有晨跑。设他第$n$天晨跑的概率为$P_{n}$（$1\\le n\\le30$，$n\\in\\mathbf{N}^{*}$）。(1)求$P_{1}$，$P_{2}$，$P_{3}$的值；(2)求数列$\\{P_{n}\\}$的通项公式；(3)若$X$，$Y$都是离散型随机变量，则$E(X+Y)=E(X)+E(Y)$，记小明前$n$天晨跑的天数为$X$，求$E(X)$。",
+   "subject": "数学",
+   "tags": [
+    "概率递推",
+    "期望"
+   ],
+   "type": "解答",
+   "year": 2027
+  }
+ ]
+}

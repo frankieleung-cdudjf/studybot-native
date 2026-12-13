@@ -1,0 +1,36 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs21-math-yilun12-2026",
+  "province": "一轮复习",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$A=3$；相邻两零点距离$4$为半个周期，$T=8$，$\\omega=\\dfrac{2\\pi}{T}=\\dfrac{\\pi}{4}$；最高点在$x=1$处，$\\dfrac{\\pi}{4}+\\varphi=2k\\pi$，结合$|\\varphi|<\\dfrac{\\pi}{2}$得$\\varphi=-\\dfrac{\\pi}{4}$，故$f(x)=3\\cos\\left(\\dfrac{\\pi}{4}x-\\dfrac{\\pi}{4}\\right)$。",
+   "answer": "$f(x)=3\\cos\\left(\\dfrac{\\pi}{4}x-\\dfrac{\\pi}{4}\\right)$",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"30\" y1=\"140\" x2=\"340\" y2=\"140\"/><line x1=\"110\" y1=\"245\" x2=\"110\" y2=\"20\"/><path d=\"M45,205 C70,150 85,70 130,48 C175,28 205,95 230,140 C255,185 275,225 305,228 C330,230 340,190 348,160\" /><line x1=\"70\" y1=\"140\" x2=\"70\" y2=\"148\"/><line x1=\"230\" y1=\"140\" x2=\"230\" y2=\"148\"/><line x1=\"110\" y1=\"45\" x2=\"118\" y2=\"45\"/><line x1=\"110\" y1=\"228\" x2=\"300\" y2=\"228\" stroke-dasharray=\"5 5\"/><text x=\"342\" y=\"158\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"118\" y=\"28\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y</text><text x=\"58\" y=\"162\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-1</text><text x=\"118\" y=\"158\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"226\" y=\"162\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3</text><text x=\"92\" y=\"50\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3</text><text x=\"82\" y=\"234\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-3</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"30\" y1=\"140\" x2=\"340\" y2=\"140\"/><line x1=\"110\" y1=\"245\" x2=\"110\" y2=\"20\"/><path d=\"M45,205 C70,150 85,70 130,48 C175,28 205,95 230,140 C255,185 275,225 305,228 C330,230 340,190 348,160\" /><line x1=\"70\" y1=\"140\" x2=\"70\" y2=\"148\"/><line x1=\"230\" y1=\"140\" x2=\"230\" y2=\"148\"/><line x1=\"110\" y1=\"45\" x2=\"118\" y2=\"45\"/><line x1=\"110\" y1=\"228\" x2=\"300\" y2=\"228\" stroke-dasharray=\"5 5\"/><text x=\"342\" y=\"158\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"118\" y=\"28\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y</text><text x=\"58\" y=\"162\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-1</text><text x=\"118\" y=\"158\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"226\" y=\"162\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3</text><text x=\"92\" y=\"50\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3</text><text x=\"82\" y=\"234\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-3</text></g></svg>",
+   "id": "mock-xhs21-math-yilun12-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs21-math-yilun12-2026",
+   "province": "一轮复习",
+   "score": 5,
+   "source": "小红书21批2026届高三一轮复习12月质量检测数学试题第13题",
+   "stem": "如图是函数$f(x)=A\\cos(\\omega x+\\varphi)$（$A>0$，$\\omega>0$，$|\\varphi|<\\dfrac{\\pi}{2}$）的部分图象，图中最高点纵坐标为$3$、最低点纵坐标为$-3$，图象与$x$轴交于$(-1,0)$和$(3,0)$，则$f(x)$的解析式为______。",
+   "subject": "数学",
+   "tags": [
+    "余弦型函数图象"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}

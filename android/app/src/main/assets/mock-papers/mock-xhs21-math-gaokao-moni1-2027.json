@@ -1,0 +1,67 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs21-math-gaokao-moni1-2027",
+  "province": "高考模拟",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "区间$[0,a]$要求$a>0$；与$(2,3)$无公共点要求$a\\le2$，故$0<a\\le2$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "集合运算中的含参问题"
+   ],
+   "id": "mock-xhs21-math-gaokao-moni1-2027-1",
+   "no": "1",
+   "options": [
+    "A. $0<a\\le2$",
+    "B. $0<a<2$",
+    "C. $0<a<3$",
+    "D. $0<a\\le3$"
+   ],
+   "paperId": "mock-xhs21-math-gaokao-moni1-2027",
+   "province": "高考模拟",
+   "score": 5,
+   "source": "小红书21批2027届高考模拟测试卷1数学第1题",
+   "stem": "设集合$A=[0,a]$，$B=(2,3)$。若$A\\cap B=\\varnothing$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "集合交集"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$-2<2$，分布函数递增，B正确、A错误。$X$的标准差为$2$，$Y$的标准差为$3$，$Y$更分散，落在$[-1,1]$内的概率更小，C正确、D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "正态曲线与正态分布",
+    "正态分布的均值、方差与 3σ 原则",
+    "正态分布的概率计算"
+   ],
+   "id": "mock-xhs21-math-gaokao-moni1-2027-9",
+   "no": "9",
+   "options": [
+    "A. $P(X\\le-2)>P(X\\le2)$",
+    "B. $P(X\\le-2)<P(X\\le2)$",
+    "C. $P(|X|\\le1)>P(|Y|\\le1)$",
+    "D. $P(|X|\\le1)<P(|Y|\\le1)$"
+   ],
+   "paperId": "mock-xhs21-math-gaokao-moni1-2027",
+   "province": "高考模拟",
+   "score": 6,
+   "source": "小红书21批2027届高考模拟测试卷1数学第9题",
+   "stem": "设随机变量$X$服从正态分布$N(0,4)$，随机变量$Y$服从正态分布$N(0,9)$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "正态分布"
+   ],
+   "type": "多选",
+   "year": 2027
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs21-math-gaoer-qimo-2026",
+  "province": "未注明",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "斜率$k=\\tan\\dfrac{\\pi}{3}=\\sqrt{3}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-1",
+   "no": "1",
+   "options": [
+    "A. $\\dfrac{\\sqrt{3}}{2}$",
+    "B. $\\sqrt{3}$",
+    "C. $\\dfrac{1}{2}$",
+    "D. $\\dfrac{\\sqrt{3}}{3}$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第1题",
+   "stem": "直线$l$的倾斜角为$\\dfrac{\\pi}{3}$，则直线$l$的斜率为（　）。",
+   "subject": "数学",
+   "tags": [
+    "倾斜角与斜率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{BD_{1}}=\\overrightarrow{BA}+\\overrightarrow{AD}+\\overrightarrow{DD_{1}}=-\\vec a+\\vec b+\\vec c$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><polygon points=\"55,195 175,195 235,145 115,145\"/><polygon points=\"95,80 215,80 275,30 155,30\"/><line x1=\"55\" y1=\"195\" x2=\"95\" y2=\"80\"/><line x1=\"175\" y1=\"195\" x2=\"215\" y2=\"80\"/><line x1=\"235\" y1=\"145\" x2=\"275\" y2=\"30\"/><line x1=\"115\" y1=\"145\" x2=\"155\" y2=\"30\" class=\"dash\"/><line x1=\"175\" y1=\"195\" x2=\"155\" y2=\"30\" class=\"dash\"/><text x=\"42\" y=\"210\">A</text><text x=\"178\" y=\"210\">B</text><text x=\"240\" y=\"148\">C</text><text x=\"98\" y=\"148\">D</text><text x=\"78\" y=\"80\">A₁</text><text x=\"218\" y=\"80\">B₁</text><text x=\"278\" y=\"30\">C₁</text><text x=\"140\" y=\"24\">D₁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><polygon points=\"55,195 175,195 235,145 115,145\"/><polygon points=\"95,80 215,80 275,30 155,30\"/><line x1=\"55\" y1=\"195\" x2=\"95\" y2=\"80\"/><line x1=\"175\" y1=\"195\" x2=\"215\" y2=\"80\"/><line x1=\"235\" y1=\"145\" x2=\"275\" y2=\"30\"/><line x1=\"115\" y1=\"145\" x2=\"155\" y2=\"30\" class=\"dash\"/><line x1=\"175\" y1=\"195\" x2=\"155\" y2=\"30\" class=\"dash\"/><text x=\"42\" y=\"210\">A</text><text x=\"178\" y=\"210\">B</text><text x=\"240\" y=\"148\">C</text><text x=\"98\" y=\"148\">D</text><text x=\"78\" y=\"80\">A₁</text><text x=\"218\" y=\"80\">B₁</text><text x=\"278\" y=\"30\">C₁</text><text x=\"140\" y=\"24\">D₁</text></svg>",
+   "id": "mock-xhs21-math-gaoer-qimo-2026-2",
+   "no": "2",
+   "options": [
+    "A. $-\\vec a+\\vec b+\\vec c$",
+    "B. $\\vec a-\\vec b+\\vec c$",
+    "C. $\\vec a+\\vec b-\\vec c$",
+    "D. $-\\vec a-\\vec b+\\vec c$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第2题",
+   "stem": "如图，平行六面体$ABCD-A_{1}B_{1}C_{1}D_{1}$中，设$\\overrightarrow{AB}=\\vec a$，$\\overrightarrow{AD}=\\vec b$，$\\overrightarrow{AA_{1}}=\\vec c$，则$\\overrightarrow{BD_{1}}=$（　）。（图中$ABCD$为下底面，$A_{1}B_{1}C_{1}D_{1}$为上底面，$BD_{1}$为体对角线）",
+   "subject": "数学",
+   "tags": [
+    "空间向量线性运算"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\sin10^{\\circ}$为常数，导数为$0$，A错误；$(\\lg x)'=\\dfrac{1}{x\\ln10}$，B错误；$[(2x+1)(2x-1)]'=(4x^{2}-1)'=8x$，C正确；$(\\mathrm{e}^{-x})'=-\\mathrm{e}^{-x}$，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "基本初等函数的导数公式",
+    "复合函数的导数",
+    "求导的综合与易错点"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-3",
+   "no": "3",
+   "options": [
+    "A. $(\\sin10^{\\circ})'=\\cos10^{\\circ}$",
+    "B. $(\\lg x)'=\\dfrac{1}{x}$",
+    "C. $[(2x+1)(2x-1)]'=8x$",
+    "D. $(\\mathrm{e}^{-x})'=\\mathrm{e}^{-x}$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第3题",
+   "stem": "下列选项正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "求导公式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两直线垂直给出$a\\cdot1+3\\cdot[-(a-4)]=0$，即$-2a+12=0$，$a=6$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "两条直线平行与垂直的斜率关系",
+    "两条直线的交点与位置关系判定"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-4",
+   "no": "4",
+   "options": [
+    "A. $6$",
+    "B. $-6$",
+    "C. $1$或$3$",
+    "D. $-1$或$-3$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第4题",
+   "stem": "已知直线$l_{1}:ax+3y-1=0$，$l_{2}:x-(a-4)y+1=0$，且$l_{1}\\perp l_{2}$，则$a=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "直线垂直"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设棱长为$1$，以$A$为原点、$AB$，$AD$，$AA_{1}$为坐标轴建系，$\\overrightarrow{AD}=(0,1,0)$，$\\overrightarrow{BD_{1}}=(-1,1,1)$。所成角$\\theta$满足$\\cos\\theta=\\dfrac{|\\overrightarrow{AD}\\cdot\\overrightarrow{BD_{1}}|}{|\\overrightarrow{AD}||\\overrightarrow{BD_{1}}|}=\\dfrac{1}{\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-5",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $\\dfrac{\\sqrt{2}}{2}$",
+    "C. $\\dfrac{\\sqrt{3}}{2}$",
+    "D. $\\dfrac{\\sqrt{3}}{3}$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第5题",
+   "stem": "在正方体$ABCD-A_{1}B_{1}C_{1}D_{1}$中，异面直线$AD$，$BD_{1}$所成角的余弦值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "异面直线所成角",
+    "空间向量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "曲线是圆$x^{2}+y^{2}=4$的右半圆（含端点$(0,\\pm2)$），直线$l$过定点$(0,4)$。$m=0$时$l$为$y$轴，与曲线交于$(0,2)$，$(0,-2)$两点；$m<0$时交点横坐标$x=-m(y-4)$在$y\\le2$时为负，无交点；$m>0$时$l$与圆相切给出圆心到$l$的距离$\\dfrac{4m}{\\sqrt{1+m^{2}}}=2$，即$m=\\dfrac{\\sqrt{3}}{3}$，此时只有一个交点，$m$更大时无交点。故$0\\le m<\\dfrac{\\sqrt{3}}{3}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "直线系方程（过定点、平行、垂直系）*",
+    "圆的标准方程"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-6",
+   "no": "6",
+   "options": [
+    "A. $0<m<\\dfrac{\\sqrt{3}}{3}$",
+    "B. $0\\le m<\\dfrac{\\sqrt{3}}{3}$",
+    "C. $0<m\\le\\sqrt{3}$",
+    "D. $0\\le m\\le\\sqrt{3}$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第6题",
+   "stem": "若直线$l:x+m(y-4)=0$与曲线$x=\\sqrt{4-y^{2}}$有两个交点，则实数$m$的取值范围是（　）。",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "半圆"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_{1}<a_{2}$给出$t>0$；$n\\ge3$时$a_{n}=t-2^{-n}$自动递增；还需$a_{2}<a_{3}$，即$2t-1<t-\\dfrac{1}{8}$，$t<\\dfrac{7}{8}$。故$0<t<\\dfrac{7}{8}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "数列的单调性",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-7",
+   "no": "7",
+   "options": [
+    "A. $(0,+\\infty)$",
+    "B. $\\left(\\dfrac{7}{8},+\\infty\\right)$",
+    "C. $\\left(0,\\dfrac{7}{8}\\right)$",
+    "D. $\\left(0,\\dfrac{9}{8}\\right)$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第7题",
+   "stem": "已知数列$\\{a_{n}\\}$满足$a_n=tn-1\\ (n<3)$，$a_n=t-2^{-n}\\ (n\\ge3)$，若$\\{a_{n}\\}$为递增数列，则实数$t$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "数列单调性",
+    "分段"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(c,0)$。$B$在一条渐近线上且$\\overrightarrow{OB}\\cdot\\overrightarrow{BF}=0$给出$|OB|^{2}=c\\,x_{B}$；又$|OB|^{2}=x_{B}^{2}+\\dfrac{b^{2}}{a^{2}}x_{B}^{2}=\\dfrac{c^{2}}{a^{2}}x_{B}^{2}$，故$x_{B}=\\dfrac{a^{2}}{c}$。由$\\overrightarrow{AB}=2\\overrightarrow{BF}$得$A=3B-2F$（位置向量），$x_{A}=\\dfrac{3a^{2}}{c}-2c$，$y_{A}=3y_{B}$；$A$，$B$在两条渐近线上，斜率互为相反数，$\\dfrac{y_{A}}{x_{A}}=-\\dfrac{y_{B}}{x_{B}}$（$y_{B}\\ne0$），即$3x_{B}=-x_{A}$，$\\dfrac{3a^{2}}{c}=-\\dfrac{3a^{2}}{c}+2c$，得$c^{2}=3a^{2}$，离心率$e=\\sqrt{3}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率的求值与范围问题",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-8",
+   "no": "8",
+   "options": [
+    "A. $\\sqrt{2}$",
+    "B. $\\sqrt{3}$",
+    "C. $2$",
+    "D. $\\sqrt{5}$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第8题",
+   "stem": "已知双曲线$C:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1$（$a>0$，$b>0$）的右焦点为$F$，过$F$作直线分别与双曲线的两条渐近线相交于$A$，$B$两点，且$\\overrightarrow{OB}\\cdot\\overrightarrow{BF}=0$，$\\overrightarrow{AB}=2\\overrightarrow{BF}$，则该双曲线的离心率为（　）。",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "离心率",
+    "数量积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_{2}=5$，$a_{3}=11$，A正确。$a_{n+1}+1=2(a_{n}+1)$，$\\{a_{n}+1\\}$是首项$3$、公比$2$的等比数列，$a_{n}=3\\cdot2^{\\,n-1}-1$，C正确；$\\{a_{n}-1\\}$前三项为$1$，$4$，$10$，不是等比数列，B错误。$a_{n+1}-a_{n}=a_{n}+1=3\\cdot2^{\\,n-1}$，是等比数列，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "等比数列的判定与证明",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-9",
+   "no": "9",
+   "options": [
+    "A. $a_{3}=11$",
+    "B. $\\{a_{n}-1\\}$是等比数列",
+    "C. $a_{n}=3\\cdot2^{\\,n-1}-1$",
+    "D. $\\{a_{n+1}-a_{n}\\}$是等比数列"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第9题",
+   "stem": "已知数列$\\{a_{n}\\}$满足$a_{n+1}=2a_{n}+1$，$a_{1}=2$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "等比数列"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "取坐标$A(1,1,1)$，$B(1,-1,-1)$，$C(-1,1,-1)$，$D(-1,-1,1)$（棱长$2\\sqrt{2}$，以下长度按比例折算为棱长$1$）。$\\overrightarrow{AB}=(0,-2,-2)$，$\\overrightarrow{CD}=(0,-2,2)$，数量积为$0$，A正确。$M(0,0,-1)$，$N(0,0,1)$，$MN$与棱长之比为$\\dfrac{2}{2\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}$，即$MN=\\dfrac{\\sqrt{2}}{2}\\ne\\dfrac{1}{2}$，B错误。正四面体高为$\\sqrt{\\dfrac{2}{3}}$，侧棱与底面所成角的余弦值为$\\sqrt{1-\\dfrac{2}{3}}=\\dfrac{\\sqrt{3}}{3}$，C正确。$\\overrightarrow{AM}=(-1,-1,-2)$，$\\overrightarrow{CN}=(1,-1,2)$，两直线所成角的余弦值为$\\dfrac{|\\overrightarrow{AM}\\cdot\\overrightarrow{CN}|}{|\\overrightarrow{AM}||\\overrightarrow{CN}|}=\\dfrac{4}{6}=\\dfrac{2}{3}$，正弦值为$\\dfrac{\\sqrt{5}}{3}$，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "空间中直线与直线的位置关系（异面直线）",
+    "异面直线所成的角",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><line x1=\"160\" y1=\"30\" x2=\"60\" y2=\"150\"/><line x1=\"160\" y1=\"30\" x2=\"265\" y2=\"150\"/><line x1=\"160\" y1=\"30\" x2=\"150\" y2=\"215\"/><line x1=\"60\" y1=\"150\" x2=\"150\" y2=\"215\"/><line x1=\"265\" y1=\"150\" x2=\"150\" y2=\"215\"/><line x1=\"60\" y1=\"150\" x2=\"265\" y2=\"150\" class=\"dash\"/><line x1=\"160\" y1=\"30\" x2=\"105\" y2=\"182\"/><line x1=\"150\" y1=\"215\" x2=\"212\" y2=\"90\"/><text x=\"160\" y=\"24\">A</text><text x=\"42\" y=\"152\">B</text><text x=\"142\" y=\"232\">C</text><text x=\"270\" y=\"152\">D</text><text x=\"84\" y=\"196\">M</text><text x=\"216\" y=\"86\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><line x1=\"160\" y1=\"30\" x2=\"60\" y2=\"150\"/><line x1=\"160\" y1=\"30\" x2=\"265\" y2=\"150\"/><line x1=\"160\" y1=\"30\" x2=\"150\" y2=\"215\"/><line x1=\"60\" y1=\"150\" x2=\"150\" y2=\"215\"/><line x1=\"265\" y1=\"150\" x2=\"150\" y2=\"215\"/><line x1=\"60\" y1=\"150\" x2=\"265\" y2=\"150\" class=\"dash\"/><line x1=\"160\" y1=\"30\" x2=\"105\" y2=\"182\"/><line x1=\"150\" y1=\"215\" x2=\"212\" y2=\"90\"/><text x=\"160\" y=\"24\">A</text><text x=\"42\" y=\"152\">B</text><text x=\"142\" y=\"232\">C</text><text x=\"270\" y=\"152\">D</text><text x=\"84\" y=\"196\">M</text><text x=\"216\" y=\"86\">N</text></svg>",
+   "id": "mock-xhs21-math-gaoer-qimo-2026-10",
+   "no": "10",
+   "options": [
+    "A. $AB\\perp CD$",
+    "B. $MN=\\dfrac{1}{2}$",
+    "C. 侧棱与底面所成角的余弦值为$\\dfrac{\\sqrt{3}}{3}$",
+    "D. 直线$AM$与$CN$所成角的正弦值为$\\dfrac{\\sqrt{5}}{3}$"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第10题",
+   "stem": "如图，在棱长为$1$的正四面体$ABCD$中，点$M$，$N$分别为棱$BC$，$AD$的中点，则（　）。（图中$BD$为虚线，$M$在$BC$上，$N$在$AD$上）",
+   "subject": "数学",
+   "tags": [
+    "正四面体",
+    "线线角",
+    "线面角"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(2,0)$，准线$x=-2$，A正确。$|AF|=x_{1}+2=8$得$x_{1}=6$，B正确。$l:x=my+2$代入抛物线得$y^{2}-8my-16=0$，$y_{1}y_{2}=-16$，$x_{1}x_{2}=4$；$|AF|\\cdot|BF|=(x_{1}+2)(x_{2}+2)\\ge16$（$m=0$时取等号），$16$是最小值而非最大值，C错误。$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=x_{1}x_{2}+y_{1}y_{2}=4-16=-12<0$，$\\angle AOB$为钝角，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-11",
+   "no": "11",
+   "options": [
+    "A. $C$的准线方程为$x=-2$",
+    "B. 若$|AF|=8$，则$x_{1}=6$",
+    "C. $|AF|\\cdot|BF|$的最大值为$16$",
+    "D. $\\angle AOB$为钝角"
+   ],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第11题",
+   "stem": "已知抛物线$C:y^{2}=8x$的焦点为$F$，过$F$的直线$l$与$C$交于$A(x_{1},y_{1})$，$B(x_{2},y_{2})$两点，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点弦"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(1)=2\\cdot1+1=3$，$f'(1)$为切线斜率$2$，和为$5$。",
+   "answer": "$5$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "导数的概念与导函数"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第12题",
+   "stem": "函数$y=f(x)$的图象在点$M(1,f(1))$处的切线方程是$y=2x+1$，则$f(1)+f'(1)=$__________。",
+   "subject": "数学",
+   "tags": [
+    "导数几何意义"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "与直线$y=x-3$平行的抛物线切线切点处距离最短。$y=\\dfrac{x^{2}}{4}$，$y'=\\dfrac{x}{2}=1$得切点$P(2,1)$，距离为$\\dfrac{|2-1-3|}{\\sqrt{2}}=\\sqrt{2}$。",
+   "answer": "$\\sqrt{2}$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "两点间距离与点到直线的距离",
+    "导数的几何意义与切线方程"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第13题",
+   "stem": "抛物线$x^{2}=4y$上一动点$P$到直线$y=x-3$的最短距离为__________。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "点到直线距离"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{CD}=\\overrightarrow{CA}+\\overrightarrow{AB}+\\overrightarrow{BD}$，其中$\\overrightarrow{CA}\\perp\\overrightarrow{AB}$，$\\overrightarrow{AB}\\perp\\overrightarrow{BD}$，故$|CD|^{2}=|CA|^{2}+|AB|^{2}+|BD|^{2}+2\\overrightarrow{CA}\\cdot\\overrightarrow{BD}$，即$60=25+16+64+2\\overrightarrow{CA}\\cdot\\overrightarrow{BD}$，$\\overrightarrow{CA}\\cdot\\overrightarrow{BD}=-\\dfrac{45}{2}$。平面夹角的余弦值为$\\dfrac{|\\overrightarrow{CA}\\cdot\\overrightarrow{BD}|}{|CA||BD|}=\\dfrac{45}{2\\cdot5\\cdot8}=\\dfrac{9}{16}$。",
+   "answer": "$\\dfrac{9}{16}$",
+   "checkpointTags": [
+    "二面角的概念与作法初步",
+    "空间向量的数量积",
+    "数量积求夹角与模"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><polygon points=\"70,80 210,45 290,80 150,115\"/><polygon points=\"70,170 210,135 290,170 150,205\"/><line x1=\"70\" y1=\"170\" x2=\"290\" y2=\"80\"/><line x1=\"150\" y1=\"205\" x2=\"290\" y2=\"80\"/><line x1=\"120\" y1=\"95\" x2=\"120\" y2=\"178\"/><line x1=\"215\" y1=\"150\" x2=\"120\" y2=\"95\"/><line x1=\"215\" y1=\"150\" x2=\"120\" y2=\"178\"/><text x=\"72\" y=\"74\">α</text><text x=\"72\" y=\"190\">β</text><text x=\"294\" y=\"84\">l</text><text x=\"104\" y=\"92\">C</text><text x=\"222\" y=\"148\">B</text><text x=\"196\" y=\"132\">A</text><text x=\"112\" y=\"196\">D</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><polygon points=\"70,80 210,45 290,80 150,115\"/><polygon points=\"70,170 210,135 290,170 150,205\"/><line x1=\"70\" y1=\"170\" x2=\"290\" y2=\"80\"/><line x1=\"150\" y1=\"205\" x2=\"290\" y2=\"80\"/><line x1=\"120\" y1=\"95\" x2=\"120\" y2=\"178\"/><line x1=\"215\" y1=\"150\" x2=\"120\" y2=\"95\"/><line x1=\"215\" y1=\"150\" x2=\"120\" y2=\"178\"/><text x=\"72\" y=\"74\">α</text><text x=\"72\" y=\"190\">β</text><text x=\"294\" y=\"84\">l</text><text x=\"104\" y=\"92\">C</text><text x=\"222\" y=\"148\">B</text><text x=\"196\" y=\"132\">A</text><text x=\"112\" y=\"196\">D</text></svg>",
+   "id": "mock-xhs21-math-gaoer-qimo-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第14题",
+   "stem": "如图，已知二面角$\\alpha-l-\\beta$的棱上有两个点$A$，$B$，线段$BD$与$AC$分别在这个二面角的两个半平面内，且都垂直于棱$l$。若$AB=4$，$AC=5$，$BD=8$，$CD=2\\sqrt{15}$，平面$\\alpha$与平面$\\beta$夹角的余弦值为__________。（图中$AC$在半平面$\\alpha$内，$BD$在半平面$\\beta$内）",
+   "subject": "数学",
+   "tags": [
+    "二面角",
+    "空间向量数量积"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "联立$AB$，$AC$方程得$A(-1,5)$。(1)$AM$的斜率为$\\dfrac{6-5}{1-(-1)}=\\dfrac{1}{2}$，$BC\\perp AM$给出$BC$斜率为$-2$，过$M(1,6)$的方程为$y-6=-2(x-1)$，即$2x+y-8=0$。(2)$|BM|=|CM|$且$M$在$BC$上，故$M$为$BC$中点。设$B(b,2b+7)$，$C(c,c+6)$，中点为$M(1,6)$给出$b+c=2$，$2b+c=-1$，解得$b=-3$，$c=5$，$B(-3,1)$，$C(5,11)$。$BC$方程为$y-6=\\dfrac{5}{4}(x-1)$，令$y=0$得$x=-\\dfrac{19}{5}$，横截距为$-\\dfrac{19}{5}$。",
+   "answer": "(1)$2x+y-8=0$；(2)$-\\dfrac{19}{5}$",
+   "checkpointTags": [
+    "直线方程的选择与求法",
+    "直线方程的五种形式",
+    "两条直线的交点与位置关系判定"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 13,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第15题",
+   "stem": "在$\\triangle ABC$中，已知$M(1,6)$是$BC$边上一点，边$AB$，$AC$所在直线的方程分别为$2x-y+7=0$，$x-y+6=0$。(1)若$AM\\perp BC$，求直线$BC$的方程；(2)若$|BM|=|CM|$，求直线$BC$的横截距。",
+   "subject": "数学",
+   "tags": [
+    "直线方程",
+    "中点"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "以$A$为原点、$AB$，$AC$，$AP$为坐标轴建系：$A(0,0,0)$，$B(1,0,0)$，$C(0,1,0)$，$P(0,0,2)$，$D\\left(\\dfrac{1}{2},0,0\\right)$，$E\\left(\\dfrac{1}{2},\\dfrac{1}{2},0\\right)$，$F\\left(0,\\dfrac{1}{2},1\\right)$。(1)$\\overrightarrow{EF}=\\left(-\\dfrac{1}{2},0,1\\right)$，$\\overrightarrow{PB}=(1,0,-2)=-2\\overrightarrow{EF}$，故$PB\\parallel EF$；$EF\\subset$平面$DEF$，PB⊄平面$DEF$，故$PB\\parallel$平面$DEF$。(2)平面$DEF$的法向量$\\vec n=(x,y,z)$满足$\\overrightarrow{DE}\\cdot\\vec n=0$，$\\overrightarrow{DF}\\cdot\\vec n=0$，即$\\dfrac{1}{2}y=0$，$-\\dfrac{1}{2}x+\\dfrac{1}{2}y+z=0$，取$\\vec n=(2,0,1)$。直线$PA$的方向向量为$(0,0,1)$，所成角$\\theta$的正弦值为$\\dfrac{|(0,0,1)\\cdot\\vec n|}{|\\vec n|}=\\dfrac{1}{\\sqrt{5}}=\\dfrac{\\sqrt{5}}{5}$。(3)$\\overrightarrow{DP}=\\left(-\\dfrac{1}{2},0,2\\right)$，点$P$到平面$DEF$的距离为$\\dfrac{|\\overrightarrow{DP}\\cdot\\vec n|}{|\\vec n|}=\\dfrac{|-1+2|}{\\sqrt{5}}=\\dfrac{\\sqrt{5}}{5}$。",
+   "answer": "(1)见解析；(2)$\\dfrac{\\sqrt{5}}{5}$；(3)$\\dfrac{\\sqrt{5}}{5}$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "直线与平面所成的角",
+    "点到平面的距离",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><line x1=\"175\" y1=\"30\" x2=\"60\" y2=\"195\"/><line x1=\"175\" y1=\"30\" x2=\"285\" y2=\"180\"/><line x1=\"175\" y1=\"30\" x2=\"165\" y2=\"165\" class=\"dash\"/><line x1=\"60\" y1=\"195\" x2=\"285\" y2=\"180\"/><line x1=\"60\" y1=\"195\" x2=\"165\" y2=\"165\" class=\"dash\"/><line x1=\"165\" y1=\"165\" x2=\"285\" y2=\"180\" class=\"dash\"/><line x1=\"112\" y1=\"180\" x2=\"230\" y2=\"105\"/><line x1=\"112\" y1=\"180\" x2=\"172\" y2=\"196\"/><line x1=\"172\" y1=\"196\" x2=\"230\" y2=\"105\"/><text x=\"172\" y=\"24\">P</text><text x=\"44\" y=\"200\">B</text><text x=\"288\" y=\"184\">C</text><text x=\"160\" y=\"162\">A</text><text x=\"96\" y=\"176\">D</text><text x=\"168\" y=\"214\">E</text><text x=\"234\" y=\"102\">F</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><style>text{font-family:sans-serif;font-size:15px}line,path,polygon,polyline,circle,ellipse{stroke:#222;fill:none;stroke-width:1.6}.dash{stroke-dasharray:5 4}</style><line x1=\"175\" y1=\"30\" x2=\"60\" y2=\"195\"/><line x1=\"175\" y1=\"30\" x2=\"285\" y2=\"180\"/><line x1=\"175\" y1=\"30\" x2=\"165\" y2=\"165\" class=\"dash\"/><line x1=\"60\" y1=\"195\" x2=\"285\" y2=\"180\"/><line x1=\"60\" y1=\"195\" x2=\"165\" y2=\"165\" class=\"dash\"/><line x1=\"165\" y1=\"165\" x2=\"285\" y2=\"180\" class=\"dash\"/><line x1=\"112\" y1=\"180\" x2=\"230\" y2=\"105\"/><line x1=\"112\" y1=\"180\" x2=\"172\" y2=\"196\"/><line x1=\"172\" y1=\"196\" x2=\"230\" y2=\"105\"/><text x=\"172\" y=\"24\">P</text><text x=\"44\" y=\"200\">B</text><text x=\"288\" y=\"184\">C</text><text x=\"160\" y=\"162\">A</text><text x=\"96\" y=\"176\">D</text><text x=\"168\" y=\"214\">E</text><text x=\"234\" y=\"102\">F</text></svg>",
+   "id": "mock-xhs21-math-gaoer-qimo-2026-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 15,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第16题",
+   "stem": "如图，在三棱锥$P-ABC$中，$PA\\perp$平面$ABC$，$\\angle BAC=90^{\\circ}$，$D$，$E$，$F$分别是棱$AB$，$BC$，$CP$的中点，$AB=AC=1$，$PA=2$。(1)证明：$PB\\parallel$平面$DEF$；(2)求直线$PA$与平面$DEF$所成角的正弦值；(3)求点$P$到平面$DEF$的距离。（图中$PA$为虚线，$D$在$AB$上，$E$在$BC$上，$F$在$CP$上）",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "线面角",
+    "点面距离"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$S_{1}=1$，$S_{2}=2+d$，$S_{3}+3=6+3d$，成等比数列给出$(2+d)^{2}=6+3d$，即$d^{2}+d-2=0$，由$d>0$得$d=1$，$a_{n}=n$。(2)$b_{n}=n\\cdot2^{n}$，$T_{n}=1\\cdot2+2\\cdot2^{2}+\\cdots+n\\cdot2^{n}$，$2T_{n}=1\\cdot2^{2}+\\cdots+(n-1)2^{n}+n\\cdot2^{\\,n+1}$，相减得$-T_{n}=(2+2^{2}+\\cdots+2^{n})-n\\cdot2^{\\,n+1}=2^{\\,n+1}-2-n\\cdot2^{\\,n+1}$，故$T_{n}=(n-1)2^{\\,n+1}+2$。",
+   "answer": "(1)$a_{n}=n$；(2)$T_{n}=(n-1)2^{\\,n+1}+2$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "错位相减法"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 15,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第17题",
+   "stem": "在等差数列$\\{a_{n}\\}$中，已知公差$d>0$，$a_{1}=1$，前$n$项和为$S_{n}$，且$S_{1}$，$S_{2}$，$S_{3}+3$成等比数列。(1)求数列$\\{a_{n}\\}$的通项公式；(2)记$b_{n}=n\\cdot2^{a_{n}}$，求数列$\\{b_{n}\\}$的前$n$项和$T_{n}$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "错位相减"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)设圆心$(a,b)$，半径$r$。$a+2b=0$；与$y$轴负半轴相切给出$r=|a|$且$b<0$；截$x$轴弦长$2\\sqrt{3}$给出$r^{2}=b^{2}+3$。由$a=-2b$得$4b^{2}=b^{2}+3$，$b=-1$（舍正），$a=2$，$r=2$，圆$C$为$(x-2)^{2}+(y+1)^{2}=4$。(2)切线斜率不存在时$x=4$，圆心到它的距离为$2$，是切线；斜率为$k$时$y+2=k(x-4)$，圆心到它的距离$\\dfrac{|-2k-1|}{\\sqrt{k^{2}+1}}=2$，解得$k=\\dfrac{3}{4}$，方程为$3x-4y-20=0$。(3)到直线距离为$1$的点在两条平行线上，恰有$3$个点等价于一条与圆相切、另一条与圆相交，即圆心到直线$x+y+m=0$的距离为$1$：$\\dfrac{|2-1+m|}{\\sqrt{2}}=1$，解得$m=-1\\pm\\sqrt{2}$。",
+   "answer": "(1)$(x-2)^{2}+(y+1)^{2}=4$；(2)$x=4$或$3x-4y-20=0$；(3)$m=-1\\pm\\sqrt{2}$",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的切线问题",
+    "圆的弦长问题（几何法与弦长公式）",
+    "直线与圆的位置关系判断"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 17,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第18题",
+   "stem": "圆心在直线$x+2y=0$上的圆$C$与$y$轴的负半轴相切，圆$C$截$x$轴所得弦长为$2\\sqrt{3}$。(1)求圆$C$的标准方程；(2)过点$P(4,-2)$作圆$C$的切线$l$，求切线$l$的方程；(3)若圆$C$上恰好有$3$个点到直线$x+y+m=0$的距离为$1$，求$m$的值。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "切线",
+    "弦长"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$2c=2$，$e=\\dfrac{c}{a}=\\dfrac{1}{2}$给出$c=1$，$a=2$，$b^{2}=a^{2}-c^{2}=3$，方程为$\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{3}=1$。(2)$A(-2,0)$，$B(0,-\\sqrt{3})$，设$P(x_{0},y_{0})$（$x_{0}>0$，$y_{0}>0$），$3x_{0}^{2}+4y_{0}^{2}=12$。直线$PB$交$x$轴于$C\\left(\\dfrac{\\sqrt{3}x_{0}}{y_{0}+\\sqrt{3}},0\\right)$，直线$PA$交$y$轴于$D\\left(0,\\dfrac{2y_{0}}{x_{0}+2}\\right)$。(i)四边形$ABCD$的对角线$AC$，$BD$互相垂直，面积为$\\dfrac{1}{2}|AC||BD|=\\dfrac{1}{2}\\left(\\dfrac{\\sqrt{3}x_{0}}{y_{0}+\\sqrt{3}}+2\\right)\\left(\\dfrac{2y_{0}}{x_{0}+2}+\\sqrt{3}\\right)=\\dfrac{1}{2}\\cdot\\dfrac{(\\sqrt{3}x_{0}+2y_{0}+2\\sqrt{3})^{2}}{(y_{0}+\\sqrt{3})(x_{0}+2)}$。由$3x_{0}^{2}+4y_{0}^{2}=12$展开分子得$24+4\\sqrt{3}(x_{0}y_{0}+\\sqrt{3}x_{0}+2y_{0})=4\\sqrt{3}(x_{0}+2)(y_{0}+\\sqrt{3})$，故面积为$2\\sqrt{3}$，为定值。(ii)设$P(2\\cos\\theta,\\sqrt{3}\\sin\\theta)$，$\\theta\\in\\left(0,\\dfrac{\\pi}{2}\\right)$，则$C$的横坐标为$\\dfrac{2\\cos\\theta}{1+\\sin\\theta}$，$D$的纵坐标为$\\dfrac{\\sqrt{3}\\sin\\theta}{1+\\cos\\theta}$。由坐标面积公式化简得$S_{\\triangle PCD}=\\sqrt{3}\\sin\\theta\\cos\\theta\\cdot\\dfrac{1+\\sin\\theta+\\cos\\theta}{(1+\\sin\\theta)(1+\\cos\\theta)}$。记$u=\\sin\\theta+\\cos\\theta\\in(1,\\sqrt{2}]$，$\\sin\\theta\\cos\\theta=\\dfrac{u^{2}-1}{2}$，代入化简得$S_{\\triangle PCD}=\\sqrt{3}(u-1)\\le\\sqrt{3}(\\sqrt{2}-1)=\\sqrt{6}-\\sqrt{3}$，当$\\theta=\\dfrac{\\pi}{4}$时取最大值$\\sqrt{6}-\\sqrt{3}$。",
+   "answer": "(1)$\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{3}=1$；(2)(i)面积为定值$2\\sqrt{3}$；(ii)最大值为$\\sqrt{6}-\\sqrt{3}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "定值问题",
+    "范围与最值问题",
+    "弦长与三角形面积问题"
+   ],
+   "id": "mock-xhs21-math-gaoer-qimo-2026-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs21-math-gaoer-qimo-2026",
+   "province": "未注明",
+   "score": 17,
+   "source": "小红书21批2025-2026学年上期高二年级期末学情调研数学学科第19题",
+   "stem": "已知椭圆$C$的焦点在$x$轴上，焦距为$2$，离心率$e=\\dfrac{1}{2}$。(1)求椭圆$C$的标准方程；(2)若椭圆$C$的左顶点为$A$，下顶点为$B$，$P$是椭圆$C$在第一象限上的一点，直线$PB$与$x$轴相交于点$C$，直线$PA$与$y$轴相交于点$D$。(i)求证：四边形$ABCD$的面积为定值；(ii)求$\\triangle PCD$面积的最大值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "定值",
+    "面积最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
