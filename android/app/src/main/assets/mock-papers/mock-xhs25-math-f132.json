@@ -1,0 +1,562 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f132",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【自做】全称量词改为存在量词，结论取否定，得 $\\exists x\\geqslant 1,\\lg x<0$。",
+   "answer": "D",
+   "checkpointTags": [
+    "全称量词命题与存在量词命题",
+    "命题的否定"
+   ],
+   "id": "mock-xhs25-math-f132-q01",
+   "no": "1",
+   "options": [
+    "A. $\\exists x\\leqslant 1,\\lg x<0$",
+    "B. $\\forall x\\leqslant 1,\\lg x<0$",
+    "C. $\\forall x\\geqslant 1,\\lg x<0$",
+    "D. $\\exists x\\geqslant 1,\\lg x<0$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "命题“$\\forall x\\geqslant 1,\\lg x\\geqslant 0$”的否定为",
+   "subject": "数学",
+   "tags": [
+    "命题的否定",
+    "量词"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】阴影为 $B\\cap(\\complement_U A)=\\{x\\mid -2<x\\leqslant 3\\}=(-2,3]$。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "Venn 图法解集合运算",
+    "用数轴求交、并、补"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"140\"/><circle cx=\"130\" cy=\"100\" r=\"58\" fill=\"white\"/><path d=\"M185 55 A58 58 0 1 1 185 145 A58 58 0 0 0 185 55\" fill=\"#999\"/><circle cx=\"205\" cy=\"100\" r=\"58\"/><text x=\"32\" y=\"52\" stroke=\"none\" fill=\"black\">U</text><text x=\"105\" y=\"105\" stroke=\"none\" fill=\"black\">A</text><text x=\"225\" y=\"105\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><rect x=\"20\" y=\"30\" width=\"280\" height=\"140\"/><circle cx=\"130\" cy=\"100\" r=\"58\" fill=\"white\"/><path d=\"M185 55 A58 58 0 1 1 185 145 A58 58 0 0 0 185 55\" fill=\"#999\"/><circle cx=\"205\" cy=\"100\" r=\"58\"/><text x=\"32\" y=\"52\" stroke=\"none\" fill=\"black\">U</text><text x=\"105\" y=\"105\" stroke=\"none\" fill=\"black\">A</text><text x=\"225\" y=\"105\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "id": "mock-xhs25-math-f132-q02",
+   "no": "2",
+   "options": [
+    "A. $[-2,3]$",
+    "B. $(-2,3)$",
+    "C. $(-2,3]$",
+    "D. $[-2,3)$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "全集 $U=\\mathbf{R}$，集合 $A=\\{x\\mid x>3\\}$，$B=\\{x\\mid -2<x<4\\}$，则图中阴影部分表示的集合为（图示转述：Venn 图中阴影为 $B$ 中不属于 $A$ 的部分）",
+   "subject": "数学",
+   "tags": [
+    "Venn图",
+    "集合运算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$\\sin70^\\circ=\\cos20^\\circ$，$\\cos80^\\circ=\\sin10^\\circ$，原式 $=\\sin20^\\circ\\cos10^\\circ+\\cos20^\\circ\\sin10^\\circ=\\sin30^\\circ=\\dfrac{1}{2}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "诱导公式的体系（奇变偶不变，符号看象限）"
+   ],
+   "id": "mock-xhs25-math-f132-q03",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $\\dfrac{\\sqrt2}{2}$",
+    "C. $\\dfrac{\\sqrt3}{2}$",
+    "D. $1$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "$\\sin20^\\circ\\cos10^\\circ+\\sin70^\\circ\\cos80^\\circ=$",
+   "subject": "数学",
+   "tags": [
+    "两角和的正弦",
+    "诱导公式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$\\sin\\left(3x-\\dfrac{\\pi}{4}\\right)=\\sin3\\left(x-\\dfrac{\\pi}{12}\\right)$，故向右平移 $\\dfrac{\\pi}{12}$ 个单位长度。",
+   "answer": "B",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义"
+   ],
+   "id": "mock-xhs25-math-f132-q04",
+   "no": "4",
+   "options": [
+    "A. 向左平移 $\\dfrac{\\pi}{12}$ 个单位长度",
+    "B. 向右平移 $\\dfrac{\\pi}{12}$ 个单位长度",
+    "C. 向左平移 $\\dfrac{\\pi}{4}$ 个单位长度",
+    "D. 向右平移 $\\dfrac{\\pi}{4}$ 个单位长度"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "要得到函数 $y=\\sin\\left(3x-\\dfrac{\\pi}{4}\\right)$ 的图象，只需将 $y=\\sin3x$ 的图象",
+   "subject": "数学",
+   "tags": [
+    "图象平移",
+    "三角函数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$x+\\dfrac{1}{x-1}=(x-1)+\\dfrac{1}{x-1}+1\\geqslant2+1=3$，当 $x=2$ 时取等号。",
+   "answer": "C",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "配凑法（凑项、凑系数）"
+   ],
+   "id": "mock-xhs25-math-f132-q05",
+   "no": "5",
+   "options": [
+    "A. 最小值为 $2$",
+    "B. 最大值为 $2$",
+    "C. 最小值为 $3$",
+    "D. 最大值为 $3$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知实数 $x>1$，则 $x+\\dfrac{1}{x-1}$ 的",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】偶函数在 $[0,+\\infty)$ 上递减。$0<0.2^{0.4}<1<\\log_4 7<\\log_2 3=\\left|\\log_{\\dfrac{1}{2}}3\\right|$，故 $f(0.2^{0.4})>f(\\log_4 7)>f\\left(\\log_{\\dfrac{1}{2}}3\\right)$，即 $b<a<c$。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "奇偶性与单调性的综合应用",
+    "指数型函数比较大小",
+    "对数型函数比较大小"
+   ],
+   "id": "mock-xhs25-math-f132-q06",
+   "no": "6",
+   "options": [
+    "A. $c<b<a$",
+    "B. $b<a<c$",
+    "C. $c<a<b$",
+    "D. $a<b<c$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知 $f(x)$ 是定义在 $(-\\infty,+\\infty)$ 上的偶函数，且在 $(-\\infty,0]$ 上是增函数，若 $a=f(\\log_4 7)$，$b=f\\left(\\log_{\\dfrac{1}{2}}3\\right)$，$c=f(0.2^{0.4})$，则 $a,b,c$ 的大小关系是",
+   "subject": "数学",
+   "tags": [
+    "奇偶性",
+    "单调性",
+    "比较大小"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】由图 $A=2$，最大值点 $x=-1$ 到其后上升零点 $x=5$ 相差 $\\dfrac{3}{4}$ 个周期，故周期 $T=8$，$\\omega=\\dfrac{\\pi}{4}$；再由 $-\\dfrac{\\pi}{4}+\\varphi=\\dfrac{\\pi}{2}+2k\\pi$ 及 $0<\\varphi<\\pi$ 得 $\\varphi=\\dfrac{3\\pi}{4}$，$f(x)=2\\sin\\left(\\dfrac{\\pi}{4}x+\\dfrac{3\\pi}{4}\\right)$。一个周期内函数值和为 $0$，$2026=253\\times8+2$，故所求 $=f(1)+f(2)=0-\\sqrt2=-\\sqrt2$。",
+   "answer": "C",
+   "checkpointTags": [
+    "由图像求解析式",
+    "正弦、余弦函数的周期性与奇偶性",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"120\" y1=\"190\" x2=\"120\" y2=\"15\"/><path d=\"M35 62 Q80 38 120 72 T205 158 T285 110\"/><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"50\" stroke-dasharray=\"4\"/><text x=\"68\" y=\"130\" stroke=\"none\" fill=\"black\">-1</text><text x=\"128\" y=\"55\" stroke=\"none\" fill=\"black\">2</text><text x=\"282\" y=\"130\" stroke=\"none\" fill=\"black\">5</text><text x=\"126\" y=\"28\" stroke=\"none\" fill=\"black\">y</text><text x=\"292\" y=\"104\" stroke=\"none\" fill=\"black\">x</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"120\" y1=\"190\" x2=\"120\" y2=\"15\"/><path d=\"M35 62 Q80 38 120 72 T205 158 T285 110\"/><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"50\" stroke-dasharray=\"4\"/><text x=\"68\" y=\"130\" stroke=\"none\" fill=\"black\">-1</text><text x=\"128\" y=\"55\" stroke=\"none\" fill=\"black\">2</text><text x=\"282\" y=\"130\" stroke=\"none\" fill=\"black\">5</text><text x=\"126\" y=\"28\" stroke=\"none\" fill=\"black\">y</text><text x=\"292\" y=\"104\" stroke=\"none\" fill=\"black\">x</text></g></svg>",
+   "id": "mock-xhs25-math-f132-q07",
+   "no": "7",
+   "options": [
+    "A. $\\sqrt2$",
+    "B. $\\dfrac{\\sqrt2}{2}$",
+    "C. $-\\sqrt2$",
+    "D. $-\\dfrac{\\sqrt2}{2}$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "函数 $f(x)=A\\sin(\\omega x+\\varphi)\\left(A>0,\\omega>0,0<\\varphi<\\pi\\right)$ 的部分图象如图所示，则 $f(1)+f(2)+f(3)+\\cdots+f(2026)$ 的值为（图示转述：图象在 $x=-1$ 处取得最大值 $2$，并在 $x=5$ 处由下向上穿过 $x$ 轴）",
+   "subject": "数学",
+   "tags": [
+    "由图象求解析式",
+    "周期性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$f(x)$ 为奇函数且在 $\\mathbf{R}$ 上递增，由 $f\\left(\\dfrac{1}{2}-3a\\right)=-f\\left(\\dfrac{1}{2}-b\\right)=f\\left(b-\\dfrac{1}{2}\\right)$ 得 $\\dfrac{1}{2}-3a=b-\\dfrac{1}{2}$，即 $3a+b=1$。于是 $\\dfrac{1}{a}+\\dfrac{1}{b}=(3a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)=4+\\dfrac{b}{a}+\\dfrac{3a}{b}\\geqslant4+2\\sqrt3$，当 $b=\\sqrt3\\,a$ 时取等号。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "利用单调性比较大小与解不等式",
+    "常数代换（“1”的代换）",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-xhs25-math-f132-q08",
+   "no": "8",
+   "options": [
+    "A. $4+2\\sqrt3$",
+    "B. $4-2\\sqrt3$",
+    "C. $2\\sqrt6+4$",
+    "D. $2\\sqrt6-4$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=\\dfrac{2026^x-2026^{-x}}{2}+x^{2025}$，若正实数 $a,b$ 满足 $f\\left(\\dfrac{1}{2}-3a\\right)+f\\left(\\dfrac{1}{2}-b\\right)=0$，则 $\\dfrac{1}{a}+\\dfrac{1}{b}$ 的最小值为",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "基本不等式",
+    "常数代换"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】A 中 $|\\cos4x|$ 的最小正周期为 $\\dfrac{\\pi}{4}$；B 中 $\\cos|4x|=\\cos4x$，最小正周期为 $\\dfrac{\\pi}{2}$；C 中正切函数取绝对值后最小正周期仍为 $\\dfrac{\\pi}{2}$；D 中 $|\\sin(2x+\\dfrac{\\pi}{3})|$ 的最小正周期为 $\\dfrac{\\pi}{2}$。故选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "对称变换（翻折：|f(x)| 与 f(|x|)）",
+    "正切函数的图像与性质"
+   ],
+   "id": "mock-xhs25-math-f132-q09",
+   "no": "9",
+   "options": [
+    "A. $y=|\\cos4x|$",
+    "B. $y=\\cos|4x|$",
+    "C. $y=\\left|\\tan\\left(2x-\\dfrac{\\pi}{4}\\right)\\right|$",
+    "D. $y=\\left|\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)\\right|$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "下列函数中，最小正周期为 $\\dfrac{\\pi}{2}$ 的是",
+   "subject": "数学",
+   "tags": [
+    "周期",
+    "绝对值图象"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】A：$\\tan225^\\circ=\\tan45^\\circ=1$。B：$\\sqrt2\\cos45^\\circ=1$。C：$\\sin50^\\circ=\\cos40^\\circ=2\\cos^2 20^\\circ-1$，分母 $=4-2\\cos^2 20^\\circ$，该式 $=\\dfrac{1}{2}$。D：该式 $=\\tan45^\\circ=1$。故选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "给角求值与化简证明"
+   ],
+   "id": "mock-xhs25-math-f132-q10",
+   "no": "10",
+   "options": [
+    "A. $\\tan225^\\circ$",
+    "B. $\\sqrt2\\left(\\cos^2 22.5^\\circ-\\sin^2 22.5^\\circ\\right)$",
+    "C. $\\dfrac{2-\\cos^2 20^\\circ}{3-\\sin50^\\circ}$",
+    "D. $\\dfrac{2\\tan22.5^\\circ}{1-\\tan^2 22.5^\\circ}$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "下列各式中值为 $1$ 的是",
+   "subject": "数学",
+   "tags": [
+    "二倍角",
+    "诱导公式"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】左支 $x^2+2x-3=(x+1)^2-4$（$x\\leqslant0$），右支 $-2+\\ln x$（$x>0$）递增。方程有三个不等实根当且仅当 $-4<k\\leqslant-3$（$k=-3$ 时三根为 $-2,0,\\dfrac{1}{e}$），A 错。此时 $x_3=e^{k+2}\\in\\left(\\dfrac{1}{e^2},\\dfrac{1}{e}\\right]$，B 错。$x_1,x_2$ 为 $x^2+2x-3-k=0$ 的两根，$x_1+x_2=-2$，$x_1x_2=-3-k\\in[0,1)$，故 D 对；$x_1x_3+x_2x_3=-2x_3\\in\\left[-\\dfrac{2}{e},-\\dfrac{2}{e^2}\\right)$，C 对。故选 CD。",
+   "answer": "CD",
+   "checkpointTags": [
+    "函数的三种表示法与分段函数",
+    "分段函数的求值与图像",
+    "图像交点与方程根的个数",
+    "函数零点的概念"
+   ],
+   "id": "mock-xhs25-math-f132-q11",
+   "no": "11",
+   "options": [
+    "A. $k\\in(-3,0)$",
+    "B. $x_3\\in\\left(\\dfrac{1}{e^3},\\dfrac{1}{e^2}\\right]$",
+    "C. $x_1x_3+x_2x_3\\in\\left[-\\dfrac{2}{e},-\\dfrac{2}{e^2}\\right)$",
+    "D. $x_1x_2<1$"
+   ],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=x^2+2x-3,&x\\leqslant0；-2+\\ln x,&x>0$，若方程 $f(x)=k$ 有三个不等的实数解 $x_1,x_2,x_3$，且 $x_1<x_2<x_3$，则",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "方程根的个数",
+    "韦达定理"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$\\sin\\alpha=\\dfrac{4}{5}$，$\\tan\\alpha=\\dfrac{4}{3}$，$\\tan\\left(\\alpha+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\dfrac{4}{3}+1}{1-\\dfrac{4}{3}}=-7$。",
+   "answer": "$-7$",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-xhs25-math-f132-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知 $\\alpha$ 为锐角，若 $\\cos\\alpha=\\dfrac{3}{5}$，则 $\\tan\\left(\\alpha+\\dfrac{\\pi}{4}\\right)=$________。",
+   "subject": "数学",
+   "tags": [
+    "同角关系",
+    "两角和的正切"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$f(15)=f(7)=-f(3)=-(8+m)$，$f(1)=2+m$，由 $-(8+m)=-3(2+m)$ 解得 $m=1$。",
+   "answer": "$1$",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "分段函数的求值与图像"
+   ],
+   "id": "mock-xhs25-math-f132-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足 $f(x+4)=-f(x)$，当 $x\\in[0,4)$ 时，$f(x)=2^x+m$，若 $f(15)=-3f(1)$，则 $m=$________。",
+   "subject": "数学",
+   "tags": [
+    "函数周期性",
+    "分段求值"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$f(x)=a+\\dfrac{1}{x}-\\dfrac{1}{x^2}$，令 $t=\\dfrac{1}{x}\\in(0,1)$，$t-t^2\\in\\left(0,\\dfrac{1}{4}\\right]$，故 $f(x_1)$ 的最大值为 $a+\\dfrac{1}{4}$。$g(x)=2-a+2a\\sin^2x-2a\\sin x$，令 $s=\\sin x\\in\\left[0,\\dfrac{\\sqrt3}{2}\\right]$。当 $a>0$ 时 $g$ 在 $s=0$ 处最大，最大值为 $2-a$；当 $a=0$ 时 $g≡2$；当 $a<0$ 时 $g$ 在 $s=\\dfrac{1}{2}$ 处最大，最大值为 $2-\\dfrac{3a}{2}$。题设等价于 $a+\\dfrac{1}{4}<g(x_2)$ 的最大值，分别解得 $0<a<\\dfrac{7}{8}$、$a=0$ 可、$a<0$ 恒可，故 $a<\\dfrac{7}{8}$。",
+   "answer": "$\\left(-\\infty,\\dfrac{7}{8}\\right)$",
+   "checkpointTags": [
+    "函数的值域（常见求法）",
+    "函数的最大（小）值",
+    "正弦、余弦函数的单调性与最值",
+    "由命题真假求参数范围"
+   ],
+   "id": "mock-xhs25-math-f132-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=\\dfrac{ax^2+x-1}{x^2}$，函数 $g(x)=2-a\\cos2x-2a\\sin x$，若 $\\forall x_1\\in(1,+\\infty)$，$\\exists x_2\\in\\left[0,\\dfrac{\\pi}{3}\\right]$，使不等式 $f(x_1)<g(x_2)$ 成立，则实数 $a$ 的取值范围为________。",
+   "subject": "数学",
+   "tags": [
+    "恒成立与能成立",
+    "值域",
+    "二次函数最值"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】（1）$a=\\log_5 10$，$b=\\log_4 10$，故 $\\dfrac{1}{a}=\\log_{10}5$，$\\dfrac{1}{b}=\\log_{10}4$，$\\dfrac{2}{a}+\\dfrac{1}{b}=2\\log_{10}5+\\log_{10}4=\\log_{10}100=2$。（2）$x=\\dfrac{1}{\\log_2 3}=\\log_3 2$，故 $3^x=2$，$3^{-x}=\\dfrac{1}{2}$，和为 $\\dfrac{5}{2}$。",
+   "answer": "（1）$2$；（2）$\\dfrac{5}{2}$",
+   "checkpointTags": [
+    "对数的运算性质",
+    "换底公式及其应用",
+    "对数与指数的互化综合"
+   ],
+   "id": "mock-xhs25-math-f132-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 12,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "（1）若 $5^a=4^b=10$，求 $\\dfrac{2}{a}+\\dfrac{1}{b}$ 的值。（2）若 $x\\log_2 3=1$，求 $3^x+3^{-x}$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "对数运算",
+    "换底公式"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】（1）$\\sin\\alpha=\\dfrac{2\\tan\\dfrac{\\alpha}{2}}{1+\\tan^2\\dfrac{\\alpha}{2}}=\\dfrac{\\dfrac{2}{3}}{1+\\dfrac{1}{9}}=\\dfrac{3}{5}$，且 $\\cos\\alpha=\\dfrac{4}{5}$。（2）$\\alpha-\\beta\\in(-\\pi,0)$，$\\sin(\\alpha-\\beta)=-\\sqrt{1-\\dfrac{2}{100}}=-\\dfrac{7\\sqrt2}{10}$。$\\cos\\beta=\\cos[\\alpha-(\\alpha-\\beta)]=\\cos\\alpha\\cos(\\alpha-\\beta)+\\sin\\alpha\\sin(\\alpha-\\beta)=\\dfrac{4}{5}\\cdot\\left(-\\dfrac{\\sqrt2}{10}\\right)+\\dfrac{3}{5}\\cdot\\left(-\\dfrac{7\\sqrt2}{10}\\right)=-\\dfrac{\\sqrt2}{2}$，由 $\\dfrac{\\pi}{2}<\\beta<\\pi$ 得 $\\beta=\\dfrac{3\\pi}{4}$。",
+   "answer": "（1）$\\dfrac{3}{5}$；（2）$\\dfrac{3\\pi}{4}$",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "给值求值（角的配凑）",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-xhs25-math-f132-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 12,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知 $0<\\alpha<\\dfrac{\\pi}{2}<\\beta<\\pi$，$\\tan\\dfrac{\\alpha}{2}=\\dfrac{1}{3}$，$\\cos(\\alpha-\\beta)=-\\dfrac{\\sqrt2}{10}$。（1）求 $\\sin\\alpha$ 的值；（2）求 $\\beta$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "半角",
+    "给值求角"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】（1）$f(x)+f(-x)=(m-1)(a^x+a^{-x})=0$ 对一切 $x$ 成立，故 $m=1$，$f(x)=a^x-a^{-x}$。（2）$a>1$ 时 $a^x$ 递增，$-a^{-x}$ 递增，故 $f(x)$ 在 $\\mathbf{R}$ 上递增（也可按定义作差：$x_1<x_2$ 时 $f(x_2)-f(x_1)=(a^{x_2}-a^{x_1})+\\left(\\dfrac{1}{a^{x_1}}-\\dfrac{1}{a^{x_2}}\\right)>0$）。（3）$f$ 为奇函数且递增，$f(x^2)<-f(3x-10)=f(10-3x)$ 等价于 $x^2<10-3x$，即 $x^2+3x-10<0$，解得 $-5<x<2$。",
+   "answer": "（1）$m=1$；（2）在 $\\mathbf{R}$ 上单调递增；（3）$-5<x<2$",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "指数函数的图像与性质",
+    "指数方程与指数不等式",
+    "奇偶性含参问题（由奇偶性求参数与解析式）"
+   ],
+   "id": "mock-xhs25-math-f132-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 12,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "设函数 $f(x)=m\\cdot a^x-a^{-x}\\ (a>1)$ 满足 $f(x)+f(-x)=0$。（1）求常数 $m$ 的值；（2）判断函数 $y=f(x)$ 在 $\\mathbf{R}$ 上的单调性，并证明；（3）解关于 $x$ 的不等式 $f(x^2)+f(3x-10)<0$。",
+   "subject": "数学",
+   "tags": [
+    "奇函数求参",
+    "单调性证明",
+    "指数不等式"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$f(x)=\\dfrac{\\sqrt3}{2}\\cos2x+\\dfrac{1}{2}\\sin2x+1+\\sin2x=\\sqrt3\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)+1$。左移 $\\dfrac{\\pi}{4}$、下移 $1$ 得 $g(x)=\\sqrt3\\sin\\left(2x+\\dfrac{2\\pi}{3}\\right)$。（1）最小正周期 $T=\\dfrac{2\\pi}{2}=\\pi$；由 $-\\dfrac{\\pi}{2}+2k\\pi\\leqslant2x+\\dfrac{2\\pi}{3}\\leqslant\\dfrac{\\pi}{2}+2k\\pi$ 得递增区间 $\\left[k\\pi-\\dfrac{7\\pi}{12},k\\pi-\\dfrac{\\pi}{12}\\right]\\ (k\\in\\mathbf{Z})$。（2）$x\\in\\left[\\dfrac{\\pi}{12},\\dfrac{7\\pi}{12}\\right]$ 时 $2x+\\dfrac{2\\pi}{3}\\in\\left[\\dfrac{5\\pi}{6},\\dfrac{11\\pi}{6}\\right]$，正弦最小值为 $-1$，故 $g(x)$ 的最小值为 $-\\sqrt3$。",
+   "answer": "（1）最小正周期 $\\pi$，单调递增区间 $\\left[k\\pi-\\dfrac{7\\pi}{12},k\\pi-\\dfrac{\\pi}{12}\\right]\\ (k\\in\\mathbf{Z})$；（2）$-\\sqrt3$",
+   "checkpointTags": [
+    "三角恒等变换的综合应用",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-xhs25-math-f132-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=\\cos\\left(2x-\\dfrac{\\pi}{6}\\right)+2\\sin^2\\left(x+\\dfrac{\\pi}{4}\\right)$，将函数 $f(x)$ 的图象左移 $\\dfrac{\\pi}{4}$ 个单位，再向下平移 $1$ 个单位，得到函数 $g(x)$ 的图象。（1）求函数 $g(x)$ 的最小正周期及单调递增区间；（2）当 $x\\in\\left[\\dfrac{\\pi}{12},\\dfrac{7\\pi}{12}\\right]$ 时，求 $g(x)$ 的最小值。",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "图象变换",
+    "单调区间"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】（1）$AD=AE=3$。在 $\\mathrm{Rt}\\,\\triangle ADB$ 中 $AB=\\dfrac{3}{\\sin\\alpha}$；$\\angle EAC=\\alpha$，在 $\\mathrm{Rt}\\,\\triangle AEC$ 中 $AC=\\dfrac{3}{\\cos\\alpha}$；由勾股定理 $BC=\\sqrt{AB^2+AC^2}=\\dfrac{3}{\\sin\\alpha\\cos\\alpha}$。故 $l(\\alpha)=3\\left(\\dfrac{1}{\\sin\\alpha}+\\dfrac{1}{\\cos\\alpha}+\\dfrac{1}{\\sin\\alpha\\cos\\alpha}\\right)$，$\\alpha\\in\\left(0,\\dfrac{\\pi}{2}\\right)$。（2）令 $s=\\sin\\alpha+\\cos\\alpha\\in(1,\\sqrt2]$，$\\sin\\alpha\\cos\\alpha=\\dfrac{s^2-1}{2}$，则 $\\dfrac{l(\\alpha)}{3}=\\dfrac{s}{\\sin\\alpha\\cos\\alpha}+\\dfrac{1}{\\sin\\alpha\\cos\\alpha}=\\dfrac{2s+2}{s^2-1}=\\dfrac{2}{s-1}$。$s$ 最大为 $\\sqrt2$（$\\alpha=\\dfrac{\\pi}{4}$）时 $l$ 最小，最小值为 $\\dfrac{6}{\\sqrt2-1}=6(\\sqrt2+1)$。",
+   "answer": "（1）$l(\\alpha)=3\\left(\\dfrac{1}{\\sin\\alpha}+\\dfrac{1}{\\cos\\alpha}+\\dfrac{1}{\\sin\\alpha\\cos\\alpha}\\right)$，$\\alpha\\in\\left(0,\\dfrac{\\pi}{2}\\right)$；（2）$6(\\sqrt2+1)$",
+   "checkpointTags": [
+    "三角函数综合大题的常见结构",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "同角三角函数的基本关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><line x1=\"30\" y1=\"45\" x2=\"300\" y2=\"45\"/><line x1=\"30\" y1=\"165\" x2=\"300\" y2=\"165\"/><line x1=\"105\" y1=\"45\" x2=\"105\" y2=\"165\"/><line x1=\"105\" y1=\"105\" x2=\"215\" y2=\"165\"/><line x1=\"105\" y1=\"105\" x2=\"140\" y2=\"45\"/><path d=\"M118 98 L128 112 L115 120\" /><text x=\"98\" y=\"38\" stroke=\"none\" fill=\"black\">E</text><text x=\"140\" y=\"38\" stroke=\"none\" fill=\"black\">C</text><text x=\"304\" y=\"50\" stroke=\"none\" fill=\"black\">m</text><text x=\"88\" y=\"110\" stroke=\"none\" fill=\"black\">A</text><text x=\"98\" y=\"185\" stroke=\"none\" fill=\"black\">D</text><text x=\"212\" y=\"185\" stroke=\"none\" fill=\"black\">B</text><text x=\"304\" y=\"170\" stroke=\"none\" fill=\"black\">n</text><text x=\"185\" y=\"158\" stroke=\"none\" fill=\"black\">α</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><line x1=\"30\" y1=\"45\" x2=\"300\" y2=\"45\"/><line x1=\"30\" y1=\"165\" x2=\"300\" y2=\"165\"/><line x1=\"105\" y1=\"45\" x2=\"105\" y2=\"165\"/><line x1=\"105\" y1=\"105\" x2=\"215\" y2=\"165\"/><line x1=\"105\" y1=\"105\" x2=\"140\" y2=\"45\"/><path d=\"M118 98 L128 112 L115 120\" /><text x=\"98\" y=\"38\" stroke=\"none\" fill=\"black\">E</text><text x=\"140\" y=\"38\" stroke=\"none\" fill=\"black\">C</text><text x=\"304\" y=\"50\" stroke=\"none\" fill=\"black\">m</text><text x=\"88\" y=\"110\" stroke=\"none\" fill=\"black\">A</text><text x=\"98\" y=\"185\" stroke=\"none\" fill=\"black\">D</text><text x=\"212\" y=\"185\" stroke=\"none\" fill=\"black\">B</text><text x=\"304\" y=\"170\" stroke=\"none\" fill=\"black\">n</text><text x=\"185\" y=\"158\" stroke=\"none\" fill=\"black\">α</text></g></svg>",
+   "id": "mock-xhs25-math-f132-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "如图，已知直线 $m\\parallel n$，$ED$ 垂直于直线 $m,n$，$ED=6$。点 $A$ 是 $ED$ 的中点，$B$ 是 $n$ 上一动点，作 $AC\\perp AB$，交直线 $m$ 于 $C$，设 $\\angle ABD=\\alpha$。（1）写出 $\\triangle ABC$ 的周长 $l$ 关于角 $\\alpha$ 的函数解析式 $l(\\alpha)$；（2）求 $l(\\alpha)$ 的最小值。（图示转述：$m$ 在上、$n$ 在下，$ED$ 为竖直垂线段，$A$ 为其中点，$B$ 在 $n$ 上 $D$ 的右侧，$C$ 在 $m$ 上，$AC\\perp AB$）",
+   "subject": "数学",
+   "tags": [
+    "三角函数模型",
+    "周长最值",
+    "换元"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】（1）$f(-x)=\\ln(e^{-2x}+1)-kx=\\ln(e^{2x}+1)-2x-kx$。由 $f(-x)=f(x)$ 对一切 $x$ 成立得 $-2x-kx=kx$，故 $k=-1$。（2）此时 $f(x)=\\ln(e^{2x}+1)-x=\\ln(e^x+e^{-x})$。$F(x)=0$ 等价于 $me^x+\\dfrac{e^{-x}}{2}+2m=e^x+e^{-x}$。令 $t=e^x>0$，整理得 $2(m-1)t^2+4mt-1=0$。$F$ 有两个不同零点当且仅当该方程有两个不同的正根：判别式 $16m^2+8(m-1)=8(2m-1)(m+1)>0$，两根之积 $\\dfrac{-1}{2(m-1)}>0$，两根之和 $\\dfrac{2m}{1-m}>0$。结合 $m>0$ 解得 $\\dfrac{1}{2}<m<1$。",
+   "answer": "（1）$k=-1$；（2）$\\dfrac{1}{2}<m<1$",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "函数零点的概念",
+    "零点问题含参讨论",
+    "对数函数的图像与性质"
+   ],
+   "id": "mock-xhs25-math-f132-q20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs25-math-f132",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f132 页图转录（f132-1至f132-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=\\ln(e^{2x}+1)+kx$ 是偶函数。（1）求实数 $k$ 的值；（2）函数 $h(x)=\\ln\\left(me^x+\\dfrac{e^{-x}}{2}+2m\\right)\\ (m>0$，且 $m\\neq1)$，函数 $F(x)=h(x)-f(x)$ 有 $2$ 个不同的零点，求实数 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "偶函数求参",
+    "零点个数",
+    "换元"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

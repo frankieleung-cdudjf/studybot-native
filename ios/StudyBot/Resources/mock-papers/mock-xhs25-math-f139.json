@@ -1,0 +1,543 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f139",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "四条直线的斜率依次为 $-\\sqrt3,\\sqrt3,-1,1$，倾斜角依次为 $120^\\circ,60^\\circ,135^\\circ,45^\\circ$，最大的是 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围"
+   ],
+   "id": "mock-xhs25-math-f139-q01",
+   "no": "1",
+   "options": [
+    "A. $\\sqrt3x+y+1=0$",
+    "B. $\\sqrt3x-y+1=0$",
+    "C. $x+y+1=0$",
+    "D. $x-y+1=0$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "下列直线中，倾斜角最大的是（　）",
+   "subject": "数学",
+   "tags": [
+    "倾斜角",
+    "斜率"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$a_2a_4=a_3^2=4$，由正项得 $a_3=2$。设公比为 $q$，$S_3=\\dfrac{2}{q^2}+\\dfrac{2}{q}+2=14$，解得 $q=\\dfrac12$（$q>0$）。故 $a_n=2^{4-n}$，$b_n=4-n$，前 $6$ 项和为 $3+2+1+0-1-2=3$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs25-math-f139-q02",
+   "no": "2",
+   "options": [
+    "A. 0",
+    "B. 2",
+    "C. 3",
+    "D. 5"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "在正项等比数列 $\\{a_n\\}$ 中，$a_2a_4=4$，$S_3=14$，数列 $\\{b_n\\}$ 满足 $b_n=\\log_2a_n$，则数列 $\\{b_n\\}$ 的前 $6$ 项和是（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "对数"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{OM}=\\dfrac23\\vec a$，$\\overrightarrow{ON}=\\dfrac12(\\vec b+\\vec c)$，故 $\\overrightarrow{MN}=\\overrightarrow{ON}-\\overrightarrow{OM}=-\\dfrac23\\vec a+\\dfrac12\\vec b+\\dfrac12\\vec c$。",
+   "answer": "D",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"180,30 70,180 290,180\" fill=\"none\" stroke=\"black\"/><line x1=\"180\" y1=\"30\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"200\" y1=\"205\" x2=\"290\" y2=\"180\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"290\" y2=\"180\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"118\" y1=\"115\" x2=\"245\" y2=\"192\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"172\" y=\"22\" font-size=\"16\">O</text><text x=\"52\" y=\"185\" font-size=\"16\">A</text><text x=\"195\" y=\"228\" font-size=\"16\">B</text><text x=\"298\" y=\"185\" font-size=\"16\">C</text><text x=\"98\" y=\"112\" font-size=\"15\">M</text><text x=\"248\" y=\"210\" font-size=\"15\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"180,30 70,180 290,180\" fill=\"none\" stroke=\"black\"/><line x1=\"180\" y1=\"30\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"200\" y1=\"205\" x2=\"290\" y2=\"180\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"290\" y2=\"180\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"118\" y1=\"115\" x2=\"245\" y2=\"192\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"172\" y=\"22\" font-size=\"16\">O</text><text x=\"52\" y=\"185\" font-size=\"16\">A</text><text x=\"195\" y=\"228\" font-size=\"16\">B</text><text x=\"298\" y=\"185\" font-size=\"16\">C</text><text x=\"98\" y=\"112\" font-size=\"15\">M</text><text x=\"248\" y=\"210\" font-size=\"15\">N</text></svg>",
+   "id": "mock-xhs25-math-f139-q03",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac12\\vec a-\\dfrac23\\vec b+\\dfrac12\\vec c$",
+    "B. $\\dfrac23\\vec a-\\dfrac12\\vec b-\\dfrac12\\vec c$",
+    "C. $\\dfrac12\\vec a+\\dfrac12\\vec b-\\dfrac12\\vec c$",
+    "D. $-\\dfrac23\\vec a+\\dfrac12\\vec b+\\dfrac12\\vec c$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "如图，空间四边形 $OABC$ 中，$\\overrightarrow{OA}=\\vec a$，$\\overrightarrow{OB}=\\vec b$，$\\overrightarrow{OC}=\\vec c$，点 $M$ 在线段 $OA$ 上，且 $OM=2MA$，点 $N$ 为 $BC$ 中点，则 $\\overrightarrow{MN}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "空间向量线性运算",
+    "中点"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "扁平程度相同即短轴长与长轴长之比相同。小椭圆该比值为 $\\dfrac{15}{30}=\\dfrac12$，故大椭圆短轴长为 $60\\times\\dfrac12=30$。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><ellipse cx=\"180\" cy=\"120\" rx=\"150\" ry=\"75\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"120\" rx=\"75\" ry=\"38\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"130\" y=\"225\" font-size=\"15\">大小椭圆扁平程度相同</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><ellipse cx=\"180\" cy=\"120\" rx=\"150\" ry=\"75\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"120\" rx=\"75\" ry=\"38\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"130\" y=\"225\" font-size=\"15\">大小椭圆扁平程度相同</text></svg>",
+   "id": "mock-xhs25-math-f139-q04",
+   "no": "4",
+   "options": [
+    "A. $30$",
+    "B. $20$",
+    "C. $30\\sqrt3$",
+    "D. $20\\sqrt3$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "北京冬奥会将于2022年2月4日正式开幕，继2008年北京奥运会之后，国家体育场（又名鸟巢）将再次承办奥运会开幕式。某校一个数学兴趣小组为了给奥运献礼，从网上查找了鸟巢的有关资料，制作了一个近似鸟巢的金属模型，其俯视图可近似看成是两个大小不同、但扁平程度相同的椭圆，已知小椭圆的长轴长为 $30\\mathrm{cm}$，短轴长为 $15\\mathrm{cm}$，大椭圆的长轴长为 $60\\mathrm{cm}$，则大椭圆的短轴长为（　）$\\mathrm{cm}$",
+   "subject": "数学",
+   "tags": [
+    "椭圆扁平程度",
+    "离心率"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=m\\mathrm{e}^x-x$。当 $m\\leqslant0$ 时 $f'$ 严格递减且有唯一零点，符号由正变负，恰有一个极值点。当 $m>0$ 时，$f'(x)=0$ 等价于 $m=x\\mathrm{e}^{-x}$；函数 $x\\mathrm{e}^{-x}$ 的最大值为 $\\dfrac1{\\mathrm{e}}$。$0<m<\\dfrac1{\\mathrm{e}}$ 时两根、$m=\\dfrac1{\\mathrm{e}}$ 时 $f'$ 不变号、$m>\\dfrac1{\\mathrm{e}}$ 时无根，均不合。故 $m\\leqslant0$。",
+   "answer": "A",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "含参极值、最值问题",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-xhs25-math-f139-q05",
+   "no": "5",
+   "options": [
+    "A. $(-\\infty,0]$",
+    "B. $(-\\infty,0)$",
+    "C. $(-\\infty,0]\\cup\\left\\{\\dfrac1{\\mathrm{e}}\\right\\}$",
+    "D. $\\left(0,\\dfrac1{\\mathrm{e}}\\right]$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知函数 $f(x)=m\\mathrm{e}^x-\\dfrac{x^2}{2}$，只有一个极值点，则实数 $m$ 的取值范围为（　）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "极值点",
+    "含参讨论"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "设公比为 $q$。$a_5=a_3q^2$ 且 $0<a_5<a_3$，得 $0<q^2<1$；又 $a_3=a_1q^2>0$ 得 $a_1>0$。若 $0<q<1$，各项为正，$\\{S_n\\}$ 递增，最小值为 $S_1$，无最大值；若 $-1<q<0$，奇数项和递减、偶数项和递增且都趋于同一极限，最小值为 $S_2$。两种情形都有最小值，故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "数列的单调性",
+    "数列的周期性与最值"
+   ],
+   "id": "mock-xhs25-math-f139-q06",
+   "no": "6",
+   "options": [
+    "A. $\\{S_n\\}$ 是递增数列",
+    "B. $\\{S_n\\}$ 是递减数列",
+    "C. $\\{S_n\\}$ 一定有最大值",
+    "D. $\\{S_n\\}$ 一定有最小值"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知无穷等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $a_3>a_5>0$，则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列求和",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "焦点 $F\\left(0,\\dfrac p2\\right)$，直线 $l:y=kx+\\dfrac p2$。联立抛物线得 $x^2-2pkx-p^2=0$，由焦半径公式 $|AB|=y_A+y_B+p=2p(k^2+1)$。圆的圆心为 $\\left(0,\\dfrac p2\\right)$、半径为 $p$，直线过圆心，故 $|CD|=2p$。由 $2p(k^2+1)=6p$ 得 $k^2=2$，$k>0$，故 $k=\\sqrt2$。",
+   "answer": "A",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "圆的弦长问题（几何法与弦长公式）",
+    "直线与抛物线的位置关系初步"
+   ],
+   "id": "mock-xhs25-math-f139-q07",
+   "no": "7",
+   "options": [
+    "A. $\\sqrt2$",
+    "B. $2\\sqrt2$",
+    "C. $4$",
+    "D. $8$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知斜率为 $k$（$k>0$）的直线 $l$ 过抛物线 $C:x^2=2py$（$p>0$）的焦点 $F$，与抛物线 $C$ 交于 $A,B$ 两点，又直线 $l$ 与圆 $x^2+y^2-py-\\dfrac34p^2=0$ 交于 $C,D$ 两点。若 $|AB|=3|CD|$，则 $k$ 的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点弦",
+    "圆的弦长"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "令 $g(x)=\\dfrac{f(x)}{x}$，则 $g'(x)=\\dfrac{xf'(x)-f(x)}{x^2}<0$，$g$ 在 $(0,+\\infty)$ 上单调递减。又 $g(2)=0$，故 $g(x)>0$ 当且仅当 $0<x<2$。",
+   "answer": "A",
+   "checkpointTags": [
+    "构造函数证明不等式",
+    "导数与单调性的关系",
+    "导数的四则运算法则"
+   ],
+   "id": "mock-xhs25-math-f139-q08",
+   "no": "8",
+   "options": [
+    "A. $(0,2)$",
+    "B. $(0,2)\\cup(2,+\\infty)$",
+    "C. $(2,+\\infty)$",
+    "D. $\\varnothing$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "定义在 $(0,+\\infty)$ 上的可导函数 $f(x)$ 满足 $f'(x)\\cdot x<f(x)$，且 $f(2)=0$，则 $\\dfrac{f(x)}{x}>0$ 的解集为（　）",
+   "subject": "数学",
+   "tags": [
+    "构造函数",
+    "导数单调性"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "两圆圆心为 $(0,0)$、$(3,-4)$，圆心距为 $5$，第一圆半径为 $2$。A：$3$ 条公切线即外切，$5=2+r$，$r=3$，正确。B：两方程相减得公共弦直线 $3x-4y+\\dfrac{r^2-29}{2}=0$，与所给比较得 $r^2=25$，$r=5$，正确。C：公共弦长 $2\\sqrt3$ 时圆心 $(0,0)$ 到公共弦距离为 $1$，即 $\\dfrac{|r^2-29|}{10}=1$，得 $r=\\sqrt{39}$ 或 $r=\\sqrt{19}$，故 C 错误。D：交点处两半径垂直，得 $r^2+2^2=5^2$，$r=\\sqrt{21}$，正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆系与公共弦 *",
+    "圆的切线问题",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs25-math-f139-q09",
+   "no": "9",
+   "options": [
+    "A. 若两圆有 $3$ 条公切线，则 $r=3$",
+    "B. 若两圆公共弦所在的直线方程为 $3x-4y-2=0$，则 $r=5$",
+    "C. 若两圆公共弦长为 $2\\sqrt3$，则 $r=\\sqrt{39}$",
+    "D. 若两圆在交点处的切线互相垂直，则 $r=\\sqrt{21}$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知两圆方程为 $x^2+y^2=4$ 与 $(x-3)^2+(y+4)^2=r^2$（$r\\geqslant0$），则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "圆与圆位置关系",
+    "公共弦",
+    "公切线"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "准线 $y=-\\dfrac p2=-1$ 得 $p=2$，A 正确。$|AF|+|BF|=(y_A+1)+(y_B+1)=8$，得 $y_A+y_B=6$，中点纵坐标为 $3$，到 $x$ 轴距离为定值 $3$，D 正确。$|AB|\\leqslant|AF|+|BF|=8$，等号仅当 $F$ 在线段 $AB$ 上时成立；以 $AB$ 为直径的圆的圆心到准线距离为 $4$，半径为 $\\dfrac{|AB|}{2}\\leqslant4$，不一定相切，B 错误。取 $y_A=y_B=3$ 得 $|AB|=4\\sqrt3$，取 $y_A=1,y_B=5$ 得 $|AB|$ 为另一值，C 错误。",
+   "answer": "AD",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "圆锥曲线中的焦点、准线问题",
+    "抛物线的几何性质"
+   ],
+   "id": "mock-xhs25-math-f139-q10",
+   "no": "10",
+   "options": [
+    "A. $p=2$",
+    "B. 以线段 $AB$ 为直径的圆必与准线相切",
+    "C. 线段 $AB$ 的长为定值",
+    "D. 线段 $AB$ 的中点 $M$ 到 $x$ 轴的距离为定值"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "设抛物线 $E:x^2=2py$（$p>0$）的焦点为 $F$，准线为 $y=-1$，点 $A,B$ 是抛物线 $E$ 上不同的两点，且 $|AF|+|BF|=8$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "焦半径"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "建系 $A(0,0,0),B(2,0,0),C(2,2,0),D(0,2,0),A_1(0,0,2)$ 等，则 $E(1,0,0),F(0,2,1),H(2,1,1)$。平面 $ABH$ 的方程为 $y=z$，$C_1,D_1$ 都在该平面内，直线 $C_1D_1$ 在平面内而非与平面平行，A 错误。平面 $BDA_1$ 的方程为 $x+y+z=2$，法向量 $(1,1,1)$ 与 $\\overrightarrow{AC_1}=(2,2,2)$ 平行，B 正确。$\\overrightarrow{EF}=(-1,2,1)$，$\\overrightarrow{BC_1}=(0,2,2)$，夹角余弦为 $\\dfrac{6}{\\sqrt6\\cdot2\\sqrt2}=\\dfrac{\\sqrt3}{2}$，角为 $30^\\circ$，C 正确。设 $G(0,t,2)$（$0\\leqslant t\\leqslant2$），三棱锥 $G$-$DBC_1$ 的体积为 $\\dfrac{|4t-16|}{6}$，在 $t=0$ 时最大，为 $\\dfrac83$，D 正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "用向量证明线线、线面、面面垂直",
+    "异面直线所成的角",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"90,80 230,80 230,210 90,210\" fill=\"none\" stroke=\"black\"/><polygon points=\"140,40 280,40 280,170 140,170\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"80\" x2=\"140\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"80\" x2=\"280\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"210\" x2=\"280\" y2=\"170\" stroke=\"black\"/><line x1=\"90\" y1=\"210\" x2=\"140\" y2=\"170\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"72\" y=\"215\" font-size=\"15\">A</text><text x=\"232\" y=\"228\" font-size=\"15\">B</text><text x=\"284\" y=\"175\" font-size=\"15\">C</text><text x=\"122\" y=\"175\" font-size=\"15\">D</text><text x=\"70\" y=\"82\" font-size=\"15\">A₁</text><text x=\"232\" y=\"72\" font-size=\"15\">B₁</text><text x=\"284\" y=\"42\" font-size=\"15\">C₁</text><text x=\"122\" y=\"38\" font-size=\"15\">D₁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"90,80 230,80 230,210 90,210\" fill=\"none\" stroke=\"black\"/><polygon points=\"140,40 280,40 280,170 140,170\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"80\" x2=\"140\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"80\" x2=\"280\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"210\" x2=\"280\" y2=\"170\" stroke=\"black\"/><line x1=\"90\" y1=\"210\" x2=\"140\" y2=\"170\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"72\" y=\"215\" font-size=\"15\">A</text><text x=\"232\" y=\"228\" font-size=\"15\">B</text><text x=\"284\" y=\"175\" font-size=\"15\">C</text><text x=\"122\" y=\"175\" font-size=\"15\">D</text><text x=\"70\" y=\"82\" font-size=\"15\">A₁</text><text x=\"232\" y=\"72\" font-size=\"15\">B₁</text><text x=\"284\" y=\"42\" font-size=\"15\">C₁</text><text x=\"122\" y=\"38\" font-size=\"15\">D₁</text></svg>",
+   "id": "mock-xhs25-math-f139-q11",
+   "no": "11",
+   "options": [
+    "A. $C_1D_1\\parallel$ 平面 $ABH$",
+    "B. $AC_1\\perp$ 平面 $BDA_1$",
+    "C. 直线 $EF$ 与 $BC_1$ 所成的角为 $30^\\circ$",
+    "D. 三棱锥 $G$-$DBC_1$ 的体积最大值为 $\\dfrac83$"
+   ],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "如图，已知在棱长为 $2$ 的正方体 $ABCD$-$A_1B_1C_1D_1$ 中，点 $E,F,H$ 分别是 $AB,DD_1,BC_1$ 的中点，点 $G$ 是 $A_1D_1$ 上的动点，下列结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "线面平行",
+    "线面垂直",
+    "异面直线角",
+    "体积最值"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$S_5=5a_1+10d=5+10d=35$，得 $d=3$。",
+   "answer": "$3$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs25-math-f139-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，已知 $a_1=1,S_5=35$，则公差 $d=$______。",
+   "subject": "数学",
+   "tags": [
+    "等差数列求和"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "类比得距离为 $\\dfrac{|2\\times1+(-1)-1+3|}{\\sqrt{2^2+1^2+(-1)^2}}=\\dfrac{3}{\\sqrt6}=\\dfrac{\\sqrt6}{2}$。",
+   "answer": "$\\dfrac{\\sqrt6}{2}$",
+   "checkpointTags": [
+    "点到平面的距离",
+    "空间距离的综合计算"
+   ],
+   "id": "mock-xhs25-math-f139-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "平面内一点 $P(x_0,y_0)$ 到直线 $l:Ax+By+C=0$ 的距离为 $d=\\dfrac{|Ax_0+By_0+C|}{\\sqrt{A^2+B^2}}$。由此类比，空间中一点 $M(1,-1,1)$ 到平面 $\\alpha:2x+y-z+3=0$ 的距离为______。",
+   "subject": "数学",
+   "tags": [
+    "点到平面距离",
+    "类比"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "取渐近线 $y=\\dfrac{b}{a}x$，垂线为 $a(x+c)+by=0$，记 $t=\\dfrac{b}{a}$。联立双曲线并取右支交点，化简可得直线 $PF_1$ 与 $PF_2$ 夹角的正切绝对值为 $\\left|\\dfrac{2(t-1)}{t(t-2)}\\right|$；右支交点存在要求 $t>1$，夹角为锐角要求 $t<2$（由 $\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}$ 的符号化简为与 $2-t$ 同号）。令该绝对值等于 $\\tan\\dfrac{\\pi}{4}=1$ 并结合 $1<t<2$，解得 $t=\\sqrt2$。故 $e=\\sqrt{1+t^2}=\\sqrt3$。",
+   "answer": "$\\sqrt3$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求",
+    "直线与双曲线的位置关系初步",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-xhs25-math-f139-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$（$a>0,b>0$）的左、右焦点分别为 $F_1,F_2$。过 $F_1$ 作其中一条渐近线的垂线，交双曲线的右支于点 $P$，若 $\\angle F_1PF_2=\\dfrac{\\pi}{4}$，则双曲线的离心率为______。",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "离心率",
+    "焦点三角形"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）圆心在过切点 $(3,4)$ 且垂直于切线的直线上，该直线方向向量为 $(1,-2)$；与 $x-2y=0$ 联立得圆心 $(4,2)$，半径为 $\\sqrt{(4-3)^2+(2-4)^2}=\\sqrt5$，方程为 $(x-4)^2+(y-2)^2=5$。（2）弦长 $\\dfrac{22}{5}$ 对应圆心到直线距离 $d$ 满足 $\\left(\\dfrac{11}{5}\\right)^2+d^2=5$，得 $d=\\dfrac25$。所求直线不竖直（$x=2$ 时距离为 $2$），设 $y=k(x-2)$，由 $\\dfrac{|2k-2|}{\\sqrt{k^2+1}}=\\dfrac25$ 解得 $k=\\dfrac43$ 或 $k=\\dfrac34$。",
+   "answer": "（1）$(x-4)^2+(y-2)^2=5$；（2）$y=\\dfrac43(x-2)$ 或 $y=\\dfrac34(x-2)$",
+   "checkpointTags": [
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "圆的弦长问题（几何法与弦长公式）",
+    "圆的切线问题"
+   ],
+   "id": "mock-xhs25-math-f139-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知圆 $C$ 的圆心在直线 $x-2y=0$ 上，且与直线 $x-2y+5=0$ 相切于点 $(3,4)$。（1）求圆 $C$ 的标准方程；（2）求过点 $(2,0)$ 且被圆 $C$ 截得的弦长为 $\\dfrac{22}{5}$ 的直线方程。",
+   "subject": "数学",
+   "tags": [
+    "圆的标准方程",
+    "弦长"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$\\overrightarrow{BD}=\\overrightarrow{AD}-\\overrightarrow{AB}$。$\\overrightarrow{BD}\\cdot\\overrightarrow{AA_1}=|\\overrightarrow{AD}||\\overrightarrow{AA_1}|\\cos60^\\circ-|\\overrightarrow{AB}||\\overrightarrow{AA_1}|\\cos60^\\circ=0$；$\\overrightarrow{BD}\\cdot\\overrightarrow{AC}=(\\overrightarrow{AD}-\\overrightarrow{AB})\\cdot(\\overrightarrow{AD}+\\overrightarrow{AB})=|\\overrightarrow{AD}|^2-|\\overrightarrow{AB}|^2=0$。故 $BD\\perp$ 平面 $A_1AC$，而 $BD$ 在平面 $A_1BD$ 内，两平面垂直。（2）建系 $A(0,0,0),B(2,0,0),D(1,\\sqrt3,0)$，由棱长与夹角得 $A_1\\left(1,\\dfrac{1}{\\sqrt3},\\dfrac{2\\sqrt6}{3}\\right)$，$C(3,\\sqrt3,0)$，$C_1\\left(4,\\dfrac{4}{\\sqrt3},\\dfrac{2\\sqrt6}{3}\\right)$。平面 $A_1AC$ 的一个法向量为 $(1,-\\sqrt3,0)$，$\\overrightarrow{BC_1}=\\left(2,\\dfrac{4}{\\sqrt3},\\dfrac{2\\sqrt6}{3}\\right)$，$|\\overrightarrow{BC_1}|=2\\sqrt3$。$\\sin\\theta=\\dfrac{|\\overrightarrow{BC_1}\\cdot(1,-\\sqrt3,0)|}{2\\sqrt3\\cdot2}=\\dfrac{\\sqrt3}{6}$。",
+   "answer": "（1）见解析；（2）$\\sin\\theta=\\dfrac{\\sqrt3}{6}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "用向量证明线线、线面、面面垂直",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"80,190 190,210 260,150 150,130\" fill=\"none\" stroke=\"black\"/><polygon points=\"120,60 230,80 300,25 190,10\" fill=\"none\" stroke=\"black\"/><line x1=\"80\" y1=\"190\" x2=\"120\" y2=\"60\" stroke=\"black\"/><line x1=\"190\" y1=\"210\" x2=\"230\" y2=\"80\" stroke=\"black\"/><line x1=\"260\" y1=\"150\" x2=\"300\" y2=\"25\" stroke=\"black\"/><line x1=\"150\" y1=\"130\" x2=\"190\" y2=\"10\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"60\" x2=\"190\" y2=\"210\" stroke=\"black\"/><line x1=\"120\" y1=\"60\" x2=\"260\" y2=\"150\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"62\" y=\"195\" font-size=\"15\">A</text><text x=\"190\" y=\"230\" font-size=\"15\">B</text><text x=\"266\" y=\"155\" font-size=\"15\">C</text><text x=\"132\" y=\"128\" font-size=\"15\">D</text><text x=\"100\" y=\"58\" font-size=\"15\">A₁</text><text x=\"232\" y=\"78\" font-size=\"15\">B₁</text><text x=\"304\" y=\"28\" font-size=\"15\">C₁</text><text x=\"192\" y=\"12\" font-size=\"15\">D₁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"80,190 190,210 260,150 150,130\" fill=\"none\" stroke=\"black\"/><polygon points=\"120,60 230,80 300,25 190,10\" fill=\"none\" stroke=\"black\"/><line x1=\"80\" y1=\"190\" x2=\"120\" y2=\"60\" stroke=\"black\"/><line x1=\"190\" y1=\"210\" x2=\"230\" y2=\"80\" stroke=\"black\"/><line x1=\"260\" y1=\"150\" x2=\"300\" y2=\"25\" stroke=\"black\"/><line x1=\"150\" y1=\"130\" x2=\"190\" y2=\"10\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"60\" x2=\"190\" y2=\"210\" stroke=\"black\"/><line x1=\"120\" y1=\"60\" x2=\"260\" y2=\"150\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"62\" y=\"195\" font-size=\"15\">A</text><text x=\"190\" y=\"230\" font-size=\"15\">B</text><text x=\"266\" y=\"155\" font-size=\"15\">C</text><text x=\"132\" y=\"128\" font-size=\"15\">D</text><text x=\"100\" y=\"58\" font-size=\"15\">A₁</text><text x=\"232\" y=\"78\" font-size=\"15\">B₁</text><text x=\"304\" y=\"28\" font-size=\"15\">C₁</text><text x=\"192\" y=\"12\" font-size=\"15\">D₁</text></svg>",
+   "id": "mock-xhs25-math-f139-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知四棱柱 $ABCD$-$A_1B_1C_1D_1$ 的所有棱长都为 $2$，且 $\\angle A_1AB=\\angle A_1AD=\\angle BAD=60^\\circ$。（1）证明：平面 $A_1AC\\perp$ 平面 $A_1BD$；（2）求直线 $BC_1$ 与平面 $A_1AC$ 所成的角 $\\theta$ 的正弦值。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "线面角",
+    "空间向量"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$f'(x)=2f'(1)x-1+\\dfrac2x$，令 $x=1$ 得 $f'(1)=2f'(1)+1$，故 $f'(1)=1$，$f(x)=x^2-x+2\\ln x$。（2）$g(x)=x^2+\\ln x+a$。曲线 $y=\\mathrm{e}^x+2x$ 在 $(0,1)$ 处切线斜率为 $3$，方程为 $y=3x+1$。它与 $g$ 相切时切点横坐标满足 $g'(x)=2x+\\dfrac1x=3$，得 $x=1$ 或 $x=\\dfrac12$。代入切线与 $g$ 的方程：$x=1$ 时 $1+a=4$，$a=3$；$x=\\dfrac12$ 时 $\\dfrac14-\\ln2+a=\\dfrac52$，$a=\\dfrac94+\\ln2$。",
+   "answer": "（1）$f'(1)=1$，$f(x)=x^2-x+2\\ln x$；（2）$a=3$ 或 $a=\\dfrac94+\\ln2$",
+   "checkpointTags": [
+    "基本初等函数的导数公式",
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）"
+   ],
+   "id": "mock-xhs25-math-f139-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知 $f(x)=f'(1)x^2-x+2\\ln x$。（1）求 $f'(1)$ 并写出 $f(x)$ 的表达式；（2）记 $g(x)=\\dfrac12(f(x)+x^2+x)+a$，若曲线 $y=\\mathrm{e}^x+2x$ 在点 $(0,1)$ 处的切线也是曲线 $g(x)$ 的切线，求 $a$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "公切线"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$a_{n+1}-3^{n+1}=4\\times3^n-a_n-3^{n+1}=-(a_n-3^n)$，且 $a_1-3=-1\\neq0$，故 $\\{a_n-3^n\\}$ 是公比为 $-1$ 的等比数列，$a_n-3^n=(-1)^n$，$a_n=3^n+(-1)^n$。（2）$b_n=3^n$，$nb_n=n\\cdot3^n$。错位相减得 $S_n=\\dfrac{(2n-1)3^{n+1}+3}{4}$。",
+   "answer": "（1）$a_n=3^n+(-1)^n$；（2）$S_n=\\dfrac{(2n-1)3^{n+1}+3}{4}$",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "等比数列的判定与证明",
+    "错位相减法"
+   ],
+   "id": "mock-xhs25-math-f139-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知数列 $\\{a_n\\}$ 的首项 $a_1=2$，且满足 $a_{n+1}+a_n=4\\times3^n$。（1）求证：$\\{a_n-3^n\\}$ 是等比数列，并求出 $\\{a_n\\}$ 的通项公式；（2）设 $b_n=a_n-(-1)^n$，求数列 $\\{nb_n\\}$ 的前 $n$ 项和 $S_n$。",
+   "subject": "数学",
+   "tags": [
+    "构造等比",
+    "错位相减"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设半焦距为 $c$，由对称性 $\\tan\\dfrac{\\pi}{3}=\\dfrac{c}{b}=\\sqrt3$，且 $b^2+c^2=4$，解得 $b=1$，椭圆方程为 $\\dfrac{x^2}{4}+y^2=1$，$A(0,1)$。（2）斜率为 $k$ 的直线 $y=kx+1$ 与椭圆的另一交点为 $\\left(-\\dfrac{8k}{4k^2+1},\\dfrac{1-4k^2}{4k^2+1}\\right)$。该点与点 $(-4,1)$ 连线的斜率为 $-\\dfrac{2k^2}{4k^2-2k+1}$。对 $k_1,k_2$，两斜率相等当且仅当 $(k_1-k_2)(k_1+k_2-2k_1k_2)=0$；$P\\neq Q$ 故 $k_1\\neq k_2$，由已知条件等式成立。所以 $P,Q,(-4,1)$ 共线，直线 $PQ$ 过定点 $(-4,1)$。",
+   "answer": "（1）$\\dfrac{x^2}{4}+y^2=1$；（2）直线 $PQ$ 过定点 $(-4,1)$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程",
+    "定点问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs25-math-f139-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f139",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f139 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知椭圆 $C:\\dfrac{x^2}{4}+\\dfrac{y^2}{b^2}=1$（$0<b<2$）的左、右焦点分别为 $F_1,F_2$，设点 $A(0,b)$，在 $\\triangle AF_1F_2$ 中，$\\angle F_1AF_2=\\dfrac{2\\pi}{3}$。（1）求椭圆 $C$ 的方程；（2）设 $P,Q$ 为 $C$ 上异于点 $A$ 的两动点，记直线 $AP,AQ$ 的斜率分别为 $k_1,k_2$，若 $k_1+k_2=2k_1k_2$，求证：直线 $PQ$ 过定点。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "定点问题",
+    "斜率"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

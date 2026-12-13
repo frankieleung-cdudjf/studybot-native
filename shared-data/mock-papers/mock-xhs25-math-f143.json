@@ -1,0 +1,516 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f143",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "已知直线斜率为 $\\dfrac12$，所求直线斜率为 $-2$，方程为 $y-2=-2(x-3)$，即 $2x+y-8=0$。",
+   "answer": "C",
+   "checkpointTags": [
+    "两条直线平行与垂直的斜率关系",
+    "直线方程的选择与求法"
+   ],
+   "id": "mock-xhs25-math-f143-q01",
+   "no": "1",
+   "options": [
+    "A. $2x-y-4=0$",
+    "B. $2x-y+4=0$",
+    "C. $2x+y-8=0$",
+    "D. $x-2y+4=0$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "过点 $(3,2)$ 且垂直于直线 $x-2y+1=0$ 的直线方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "直线垂直",
+    "直线方程"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "由 $\\overrightarrow{AM}=2\\overrightarrow{MO}$ 且 $M$ 在 $OA$ 上得 $\\overrightarrow{OM}=\\dfrac13\\vec a$；$\\overrightarrow{ON}=\\dfrac12(\\vec b+\\vec c)$。故 $\\overrightarrow{MN}=-\\dfrac13\\vec a+\\dfrac12\\vec b+\\dfrac12\\vec c$。",
+   "answer": "B",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"180,30 70,180 290,180\" fill=\"none\" stroke=\"black\"/><line x1=\"180\" y1=\"30\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"200\" y1=\"205\" x2=\"290\" y2=\"180\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"290\" y2=\"180\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"118\" y1=\"115\" x2=\"245\" y2=\"192\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"172\" y=\"22\" font-size=\"16\">O</text><text x=\"52\" y=\"185\" font-size=\"16\">A</text><text x=\"195\" y=\"228\" font-size=\"16\">B</text><text x=\"298\" y=\"185\" font-size=\"16\">C</text><text x=\"98\" y=\"112\" font-size=\"15\">M</text><text x=\"248\" y=\"210\" font-size=\"15\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"180,30 70,180 290,180\" fill=\"none\" stroke=\"black\"/><line x1=\"180\" y1=\"30\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"200\" y2=\"205\" stroke=\"black\"/><line x1=\"200\" y1=\"205\" x2=\"290\" y2=\"180\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"290\" y2=\"180\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"118\" y1=\"115\" x2=\"245\" y2=\"192\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"172\" y=\"22\" font-size=\"16\">O</text><text x=\"52\" y=\"185\" font-size=\"16\">A</text><text x=\"195\" y=\"228\" font-size=\"16\">B</text><text x=\"298\" y=\"185\" font-size=\"16\">C</text><text x=\"98\" y=\"112\" font-size=\"15\">M</text><text x=\"248\" y=\"210\" font-size=\"15\">N</text></svg>",
+   "id": "mock-xhs25-math-f143-q02",
+   "no": "2",
+   "options": [
+    "A. $\\dfrac12\\vec a-\\dfrac13\\vec b-\\dfrac13\\vec c$",
+    "B. $-\\dfrac13\\vec a+\\dfrac12\\vec b+\\dfrac12\\vec c$",
+    "C. $-\\dfrac23\\vec a+\\dfrac12\\vec b+\\dfrac12\\vec c$",
+    "D. $\\dfrac13\\vec a-\\dfrac23\\vec b+\\dfrac12\\vec c$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "如图，三棱锥 $O$-$ABC$ 中 $\\overrightarrow{OA}=\\vec a$，$\\overrightarrow{OB}=\\vec b$，$\\overrightarrow{OC}=\\vec c$，点 $N$ 为 $BC$ 中点，点 $M$ 满足 $\\overrightarrow{AM}=2\\overrightarrow{MO}$，则 $\\overrightarrow{MN}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "空间向量线性运算"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "渐近线斜率为 $\\dfrac{b}{2}=2$，得 $b=4$。$a=2$，$c=\\sqrt{a^2+b^2}=2\\sqrt5$，离心率 $e=\\dfrac{c}{a}=\\sqrt5$。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "id": "mock-xhs25-math-f143-q03",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{\\sqrt5}{2}$",
+    "B. $\\sqrt5$",
+    "C. $\\dfrac{\\sqrt3}{2}$",
+    "D. $\\dfrac{\\sqrt5}{2}$ 或 $\\sqrt5$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知直线 $y=2x$ 是双曲线 $C:\\dfrac{x^2}{4}-\\dfrac{y^2}{b^2}=1$（$b>0$）的一条渐近线，则 $C$ 的离心率等于（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "离心率"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$S_7=7a_4=7$ 得 $a_4=1$，$a_3+a_5=2a_4=2$。等比数列 $2,b_1,b_2,b_3,8$ 的公比记为 $q$，$q^4=4$，$b_2=2q^2=4$。故所求值为 $\\dfrac{8}{2}=4$。",
+   "answer": "A",
+   "checkpointTags": [
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式",
+    "等比中项与等比数列的性质"
+   ],
+   "id": "mock-xhs25-math-f143-q04",
+   "no": "4",
+   "options": [
+    "A. 4",
+    "B. -4",
+    "C. 4 或 -4",
+    "D. 2"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，其中 $S_7=7$，又 $2,b_1,b_2,b_3,8$ 成等比数列，则 $\\dfrac{2b_2}{a_3+a_5}$ 的值是（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列性质",
+    "等比中项"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{MN}=(0,2,a+1)$，方向向量单位化为 $\\left(\\dfrac{1}{\\sqrt2},0,\\dfrac{1}{\\sqrt2}\\right)$，投影长平方为 $\\dfrac{(a+1)^2}{2}$。距离平方 $=|\\overrightarrow{MN}|^2-\\dfrac{(a+1)^2}{2}=4+\\dfrac{(a+1)^2}{2}\\geqslant4$，最小距离为 $2$。",
+   "answer": "B",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "数量积的坐标表示与夹角、距离",
+    "方向向量与法向量"
+   ],
+   "id": "mock-xhs25-math-f143-q05",
+   "no": "5",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $\\sqrt6$",
+    "D. $6$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知直线 $l$ 的方向向量为 $\\vec n=(3,0,3)$，且过点 $M(1,-1,-1)$，则点 $N(1,1,a)$ 到直线 $l$ 的距离的最小值为（　）",
+   "subject": "数学",
+   "tags": [
+    "点到直线距离",
+    "投影"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "两圆方程相减得公共弦所在直线 $-(2+m)x-(4+n)y=0$。圆 $C_2$ 平分圆 $C_1$ 的周长，意味着公共弦为 $C_1$ 的直径，$C_1$ 的圆心 $(1,2)$ 在该直线上，得 $m+2n+10=0$。于是 $n^2-m=n^2+2n+10=(n+1)^2+9\\geqslant9$，当 $n=-1,m=-8$ 时两圆确相交且平分周长，最小值为 $9$。",
+   "answer": "D",
+   "checkpointTags": [
+    "圆系与公共弦 *",
+    "圆与圆的位置关系",
+    "圆的方程含参问题"
+   ],
+   "id": "mock-xhs25-math-f143-q06",
+   "no": "6",
+   "options": [
+    "A. 4",
+    "B. 6",
+    "C. 8",
+    "D. 9"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知圆 $C_1:x^2+y^2-2x-4y=0$，圆 $C_2:x^2+y^2+mx+ny=0$，若圆 $C_2$ 平分圆 $C_1$ 的周长，则 $n^2-m$ 的最小值为（　）",
+   "subject": "数学",
+   "tags": [
+    "公共弦",
+    "圆平分周长",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "由归纳可得 $T_n=2n+1$，$a_n=\\dfrac{2n+1}{2n-1}$：$n=1$ 时由 $(a_1-1)a_1=2a_1$ 及 $a_1>0$ 得 $a_1=3$；若 $T_{n-1}=2n-1$，由 $(a_n-1)(2n-1)a_n=2a_n$ 得 $a_n=\\dfrac{2n+1}{2n-1}$，从而 $T_n=2n+1$。不等式 $\\dfrac{2n+1}{2n-1}<\\dfrac{1001}{1000}$ 化为 $2001<2n$，即 $n>1000.5$，最小正整数 $n=1001$。",
+   "answer": "C",
+   "checkpointTags": [
+    "数列的概念与通项公式",
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "数列与不等式（放缩证明）"
+   ],
+   "id": "mock-xhs25-math-f143-q08",
+   "no": "8",
+   "options": [
+    "A. 999",
+    "B. 1000",
+    "C. 1001",
+    "D. 1002"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "记正项数列 $\\{a_n\\}$ 的前 $n$ 项积为 $T_n$，已知 $(a_n-1)T_n=2a_n$，若 $a_n<\\dfrac{1001}{1000}$，则 $n$ 的最小值是（　）",
+   "subject": "数学",
+   "tags": [
+    "数列递推",
+    "前n项积"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "A 显然正确。$l_2$ 斜率为 $\\dfrac12$，垂直时 $m\\cdot\\dfrac12=-1$，$m=-2$，B 正确。平行时 $m=\\dfrac12$，$l_1:x-2y+5=0$，距离 $\\dfrac{|\\lambda-5|}{\\sqrt5}=2\\sqrt5$ 得 $\\lambda=15$ 或 $-5$，C 错误。$l_1$ 过定点 $(-1,2)$，$P$ 到 $l_1$ 的距离不超过 $P$ 与定点距离 $\\sqrt{3^2+4^2}=5$，且可取到，D 正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "含参直线的过定点问题",
+    "两条直线平行与垂直的斜率关系",
+    "两条平行直线间的距离",
+    "距离公式的综合应用"
+   ],
+   "id": "mock-xhs25-math-f143-q09",
+   "no": "9",
+   "options": [
+    "A. 直线 $l_1$ 过定点 $(-1,2)$",
+    "B. 若 $l_1\\perp l_2$，则 $m=-2$",
+    "C. 若两条平行直线 $l_1$ 与 $l_2$ 间的距离为 $2\\sqrt5$，则 $\\lambda=-5$",
+    "D. 点 $P(2,6)$ 到直线 $l_1$ 距离的最大值为 $5$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知直线 $l_1:y-2=m(x+1)$（$m\\in\\mathbf{R}$），直线 $l_2:x-2y+\\lambda=0$（$\\lambda\\in\\mathbf{R}$），则下列说法正确的为（　）",
+   "subject": "数学",
+   "tags": [
+    "直线系",
+    "平行垂直",
+    "距离最值"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "建系 $A(0,0,0),B(2,0,0),C(2,2,0),D(0,2,0),A_1(0,0,2)$ 等，则 $P(2x,0,2y)$。A：$x=1$ 时 $\\overrightarrow{CP}=(0,-2,2y)$ 与 $\\overrightarrow{AB}=(2,0,0)$ 数量积为 $0$，正确。B：$y=1$ 时三棱锥 $P$-$BCD_1$ 的体积为 $\\dfrac{4x}{3}$，随 $x$ 变化，错误。C：平面 $ACD_1$ 的方程为 $x-y+z=0$；$x=\\dfrac12$ 时 $\\overrightarrow{BP}=(-1,0,2y)$ 与平面法向量 $(1,-1,1)$ 的数量积为 $2y-1$，为零当且仅当 $y=\\dfrac12$，且 $B$ 不在平面内，故恰有一点，正确。D：$x+y=1$ 时 $\\overrightarrow{C_1P}$ 与 $\\overrightarrow{CD_1}$ 夹角余弦的绝对值为 $\\dfrac{|1-2x|}{2\\sqrt{x^2-x+1}}$，等于 $\\dfrac12$ 时 $x=0$ 或 $x=1$，有两点，错误。",
+   "answer": "AC",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "用向量证明线线、线面、面面垂直",
+    "异面直线所成的角",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"90,80 230,80 230,210 90,210\" fill=\"none\" stroke=\"black\"/><polygon points=\"140,40 280,40 280,170 140,170\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"80\" x2=\"140\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"80\" x2=\"280\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"210\" x2=\"280\" y2=\"170\" stroke=\"black\"/><line x1=\"90\" y1=\"210\" x2=\"140\" y2=\"170\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"72\" y=\"215\" font-size=\"15\">A</text><text x=\"232\" y=\"228\" font-size=\"15\">B</text><text x=\"284\" y=\"175\" font-size=\"15\">C</text><text x=\"122\" y=\"175\" font-size=\"15\">D</text><text x=\"70\" y=\"82\" font-size=\"15\">A₁</text><text x=\"232\" y=\"72\" font-size=\"15\">B₁</text><text x=\"284\" y=\"42\" font-size=\"15\">C₁</text><text x=\"122\" y=\"38\" font-size=\"15\">D₁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"90,80 230,80 230,210 90,210\" fill=\"none\" stroke=\"black\"/><polygon points=\"140,40 280,40 280,170 140,170\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"80\" x2=\"140\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"80\" x2=\"280\" y2=\"40\" stroke=\"black\"/><line x1=\"230\" y1=\"210\" x2=\"280\" y2=\"170\" stroke=\"black\"/><line x1=\"90\" y1=\"210\" x2=\"140\" y2=\"170\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"72\" y=\"215\" font-size=\"15\">A</text><text x=\"232\" y=\"228\" font-size=\"15\">B</text><text x=\"284\" y=\"175\" font-size=\"15\">C</text><text x=\"122\" y=\"175\" font-size=\"15\">D</text><text x=\"70\" y=\"82\" font-size=\"15\">A₁</text><text x=\"232\" y=\"72\" font-size=\"15\">B₁</text><text x=\"284\" y=\"42\" font-size=\"15\">C₁</text><text x=\"122\" y=\"38\" font-size=\"15\">D₁</text></svg>",
+   "id": "mock-xhs25-math-f143-q10",
+   "no": "10",
+   "options": [
+    "A. 当 $x=1$ 时，$AB\\perp CP$",
+    "B. 当 $y=1$ 时，三棱锥 $P$-$BCD_1$ 的体积为定值",
+    "C. 当 $x=\\dfrac12$ 时，有且仅有一个点 $P$，使得 $BP\\parallel$ 平面 $ACD_1$",
+    "D. 当 $x+y=1$ 时，有且仅有一个点 $P$，使得 $C_1P$ 与 $CD_1$ 所成角为 $60^\\circ$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "在正方体 $ABCD$-$A_1B_1C_1D_1$ 中，$AB=2$，点 $E$ 是 $AA_1$ 的中点，空间中一点 $P$ 满足 $\\overrightarrow{AP}=x\\overrightarrow{AB}+y\\overrightarrow{AA_1}$（$x,y\\in[0,1]$），则（　）",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "线线垂直",
+    "线面平行",
+    "线线角"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "相邻两式相减得 $na_n=\\left[\\dfrac{n(n+1)}{2}\\right]^2-\\left[\\dfrac{(n-1)n}{2}\\right]^2=n^3$，故 $a_n=n^2$（$n=1$ 也成立）。A：$\\sqrt{a_n}=n$ 为等差数列，正确。B：$a_n+a_{n+2}=2n^2+4n+4>2(n+1)^2=2a_{n+1}$，错误。C：$\\sum\\limits_{i=1}^{n}\\dfrac{1}{i^2}<1+\\sum\\limits_{i=2}^{n}\\dfrac{1}{i(i-1)}=2-\\dfrac1n<2$，正确。D：按相邻两项分组，$-(2k-1)^2+(2k)^2=4k-1$，求和得 $2n^2+n$，正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "等差数列的判定与证明",
+    "裂项相消法",
+    "并项求和与倒序相加"
+   ],
+   "id": "mock-xhs25-math-f143-q11",
+   "no": "11",
+   "options": [
+    "A. 数列 $\\{\\sqrt{a_n}\\}$ 为等差数列",
+    "B. $a_n+a_{n+2}<2a_{n+1}$",
+    "C. $\\sum\\limits_{i=1}^{n}\\dfrac{1}{a_i}<2$",
+    "D. 数列 $\\{(-1)^na_n\\}$ 的前 $2n$ 项和为 $2n^2+n$"
+   ],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1+2a_2+3a_3+\\cdots+na_n=\\left[\\dfrac{n(n+1)}{2}\\right]^2$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "由和求通项",
+    "裂项放缩",
+    "分组求和"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$k\\vec a+\\vec b=(k-1,k,2)$。与 $\\vec c$ 平行且第三个分量相同，比例系数为 $1$，故 $k-1=1$，得 $k=2$；此时第二个分量 $k=2=\\dfrac4k$，符合。",
+   "answer": "$2$",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "mock-xhs25-math-f143-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知空间向量 $\\vec a=(1,1,0)$，$\\vec b=(-1,0,2)$，$\\vec c=\\left(1,\\dfrac4k,2\\right)$ 且 $k\\vec a+\\vec b$ 与 $\\vec c$ 互相平行，则实数 $k$ 的值______。",
+   "subject": "数学",
+   "tags": [
+    "空间向量平行",
+    "坐标运算"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "代入点得 $\\dfrac{4}{a^2}+\\dfrac24=1$，$a^2=8$，椭圆焦点为 $(-2,0),(2,0)$，正是两圆圆心。$|PM|\\leqslant|PF_1|+1$，$|PN|\\leqslant|PF_2|+1$，而 $|PF_1|+|PF_2|=2a=4\\sqrt2$，故 $|PM|+|PN|\\leqslant4\\sqrt2+2$，且 $M,N$ 分别取在射线 $F_1P$、$F_2P$ 与两圆交点处时取等。",
+   "answer": "$4\\sqrt2+2$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "圆锥曲线定义的应用（最值、转化）",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs25-math-f143-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知 $(2,\\sqrt2)$ 为椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{4}=1$（$a>0$）上一点，$C_1:(x+2)^2+y^2=1$，$C_2:(x-2)^2+y^2=1$，$P,M,N$ 分别为 $C,C_1,C_2$ 上动点，则 $|PM|+|PN|$ 的最大值为______。",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "距离最值"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "指数为 $j$ 的数据有 $n-j$ 个（$j=0,1,\\cdots,n-1$），总和为 $\\sum\\limits_{j=0}^{n-1}(n-j)2^j$。错位相减得总和为 $2^{n+1}-n-2$。",
+   "answer": "$2^{n+1}-n-2$",
+   "checkpointTags": [
+    "错位相减法",
+    "公式法与分组求和",
+    "求和方法的选择与综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 245\" width=\"380\" height=\"245\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"150\" y=\"35\" font-size=\"17\">2ⁿ⁻¹</text><text x=\"105\" y=\"75\" font-size=\"17\">2ⁿ⁻²　2ⁿ⁻²</text><text x=\"165\" y=\"112\" font-size=\"17\">⋯</text><text x=\"70\" y=\"150\" font-size=\"17\">2²　2²　⋯　2²</text><text x=\"55\" y=\"188\" font-size=\"17\">2¹　2¹　⋯　2¹</text><text x=\"40\" y=\"226\" font-size=\"17\">2⁰　2⁰　⋯　2⁰</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 245\" width=\"380\" height=\"245\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"150\" y=\"35\" font-size=\"17\">2ⁿ⁻¹</text><text x=\"105\" y=\"75\" font-size=\"17\">2ⁿ⁻²　2ⁿ⁻²</text><text x=\"165\" y=\"112\" font-size=\"17\">⋯</text><text x=\"70\" y=\"150\" font-size=\"17\">2²　2²　⋯　2²</text><text x=\"55\" y=\"188\" font-size=\"17\">2¹　2¹　⋯　2¹</text><text x=\"40\" y=\"226\" font-size=\"17\">2⁰　2⁰　⋯　2⁰</text></svg>",
+   "id": "mock-xhs25-math-f143-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "将数据 $2^0,2^1,2^2,\\cdots$ 排成如图的三角形数阵（第一行一个 $2^{n-1}$，第二行两个 $2^{n-2}$，$\\cdots$，最下面一行有 $n$ 个 $2^0$，$n\\in\\mathbf{N}^*$），则数阵中所有数据的和为______。",
+   "subject": "数学",
+   "tags": [
+    "数阵求和",
+    "错位相减"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设 $\\{a_n\\}$ 公差为 $d$，$\\{b_n\\}$ 公比为 $q>0$。由 $2q+2+d=7$ 与 $1+d+2q^2=10$ 相减得 $2q^2-2q-4=0$，解得 $q=2$，进而 $d=1$。故 $a_n=n$，$b_n=2^n$。（2）奇数项和为 $1+3+\\cdots+19=100$；偶数项和为 $2^2+2^4+\\cdots+2^{20}=\\dfrac{4(4^{10}-1)}{3}=1398100$。总和 $T_{20}=1398200$。",
+   "answer": "（1）$a_n=n$，$b_n=2^n$；（2）$T_{20}=1398200$",
+   "checkpointTags": [
+    "等差与等比的综合问题",
+    "等差数列的定义与通项公式",
+    "等比数列的定义与通项公式",
+    "公式法与分组求和"
+   ],
+   "id": "mock-xhs25-math-f143-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知等差数列 $\\{a_n\\}$ 中，$a_1=1$，前 $n$ 项和为 $S_n$，$\\{b_n\\}$ 为各项均为正数的等比数列，$b_1=2$，且 $b_2+S_2=7$，$a_2+b_3=10$。（1）求 $a_n$ 与 $b_n$；（2）定义新数列 $\\{C_n\\}$ 满足 $C_n=a_n,&n\\text{ 为奇数}； b_n,&n\\text{ 为偶数}$（$n\\in\\mathbf{N}^*$），求 $\\{C_n\\}$ 前 $20$ 项的和 $T_{20}$。",
+   "subject": "数学",
+   "tags": [
+    "等差等比综合",
+    "分组求和"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "圆 $C$ 化为 $(x-2)^2+(y-3)^2=9$，圆心 $(2,3)$，半径 $3$。（1）直线 $x=-1$ 到圆心距离为 $3$，为一条切线；另一条设为 $y+3=k(x+1)$，由圆心到直线距离等于 $3$ 解得 $k=\\dfrac34$，方程为 $3x-4y-9=0$。（2）$M$ 是 $D$ 与圆上点 $E$ 的中点，轨迹是以 $D$ 与圆心连线中点 $\\left(\\dfrac52,\\dfrac52\\right)$ 为圆心、$\\dfrac32$ 为半径的圆，长度为 $2\\pi\\cdot\\dfrac32=3\\pi$。",
+   "answer": "（1）$x=-1$ 或 $3x-4y-9=0$；（2）$3\\pi$",
+   "checkpointTags": [
+    "圆的标准方程",
+    "圆的切线问题",
+    "求轨迹方程（定义法、直接法、相关点法）"
+   ],
+   "id": "mock-xhs25-math-f143-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知圆 $C:x^2+y^2-4x-6y+4=0$。（1）若直线 $l$ 经过点 $A(-1,-3)$，且与圆 $C$ 相切，求直线 $l$ 的方程；（2）设点 $D(3,2)$，点 $E$ 在圆 $C$ 上，$M$ 为线段 $DE$ 的中点，求 $M$ 的轨迹的长度。",
+   "subject": "数学",
+   "tags": [
+    "圆的切线",
+    "轨迹",
+    "中点"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "建系 $A(0,0,0),B(6,0,0),C(6,6,0),D(0,6,0)$，则 $A_1(0,0,2),B_1(3,0,2),C_1(3,3,2),D_1(0,3,2)$。（1）$\\overrightarrow{BD}=(-6,6,0)$ 与 $\\overrightarrow{AC}=(6,6,0)$、$\\overrightarrow{AA_1}=(0,0,2)$ 的数量积均为 $0$，故 $BD\\perp$ 平面 $ACC_1A_1$。（2）平面 $BCC_1B_1$ 的方程为 $2x+3z=12$，法向量 $(2,0,3)$；$\\overrightarrow{DD_1}=(0,-3,2)$。所成角正弦为 $\\dfrac{|(0,-3,2)\\cdot(2,0,3)|}{\\sqrt{13}\\cdot\\sqrt{13}}=\\dfrac{6}{13}$。（3）设 $P(6,t,0)$，$0\\leqslant t\\leqslant6$，$BP=t$。平面 $AD_1D$ 为 $x=0$；平面 $PAD_1$ 的一个法向量为 $(-t,6,-9)$。二面角为锐角时余弦为 $\\dfrac{t}{\\sqrt{t^2+117}}$，令其等于 $\\dfrac{2}{11}$，解得 $t=2$（在棱上，且经检验二面角确为锐角）。故存在，$BP=2$。",
+   "answer": "（1）见解析；（2）$\\dfrac{6}{13}$；（3）存在，$BP=2$",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "二面角的向量求法",
+    "探索性问题（存在性、定值、定点）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"70,200 210,220 300,150 160,130\" fill=\"none\" stroke=\"black\"/><polygon points=\"120,70 210,82 255,45 165,35\" fill=\"none\" stroke=\"black\"/><line x1=\"70\" y1=\"200\" x2=\"120\" y2=\"70\" stroke=\"black\"/><line x1=\"210\" y1=\"220\" x2=\"210\" y2=\"82\" stroke=\"black\"/><line x1=\"300\" y1=\"150\" x2=\"255\" y2=\"45\" stroke=\"black\"/><line x1=\"160\" y1=\"130\" x2=\"165\" y2=\"35\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"200\" x2=\"300\" y2=\"150\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"52\" y=\"205\" font-size=\"15\">A</text><text x=\"210\" y=\"240\" font-size=\"15\">B</text><text x=\"306\" y=\"155\" font-size=\"15\">C</text><text x=\"142\" y=\"128\" font-size=\"15\">D</text><text x=\"98\" y=\"68\" font-size=\"15\">A₁</text><text x=\"212\" y=\"80\" font-size=\"15\">B₁</text><text x=\"260\" y=\"42\" font-size=\"15\">C₁</text><text x=\"168\" y=\"30\" font-size=\"15\">D₁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"70,200 210,220 300,150 160,130\" fill=\"none\" stroke=\"black\"/><polygon points=\"120,70 210,82 255,45 165,35\" fill=\"none\" stroke=\"black\"/><line x1=\"70\" y1=\"200\" x2=\"120\" y2=\"70\" stroke=\"black\"/><line x1=\"210\" y1=\"220\" x2=\"210\" y2=\"82\" stroke=\"black\"/><line x1=\"300\" y1=\"150\" x2=\"255\" y2=\"45\" stroke=\"black\"/><line x1=\"160\" y1=\"130\" x2=\"165\" y2=\"35\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"200\" x2=\"300\" y2=\"150\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"52\" y=\"205\" font-size=\"15\">A</text><text x=\"210\" y=\"240\" font-size=\"15\">B</text><text x=\"306\" y=\"155\" font-size=\"15\">C</text><text x=\"142\" y=\"128\" font-size=\"15\">D</text><text x=\"98\" y=\"68\" font-size=\"15\">A₁</text><text x=\"212\" y=\"80\" font-size=\"15\">B₁</text><text x=\"260\" y=\"42\" font-size=\"15\">C₁</text><text x=\"168\" y=\"30\" font-size=\"15\">D₁</text></svg>",
+   "id": "mock-xhs25-math-f143-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "如图，在四棱台 $ABCD$-$A_1B_1C_1D_1$ 中，底面 $ABCD$ 是正方形，$AB=3AA_1=2A_1B_1=6$，$AA_1\\perp$ 平面 $ABCD$。（1）证明：$BD\\perp$ 平面 $ACC_1A_1$；（2）求直线 $DD_1$ 与平面 $BCC_1B_1$ 所成角的正弦值；（3）棱 $BC$ 上是否存在一点 $P$，使得二面角 $P$-$AD_1$-$D$ 的余弦值为 $\\dfrac{2}{11}$？若存在，求线段 $BP$ 的长；若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "线面垂直",
+    "线面角",
+    "二面角",
+    "存在性"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$a+c=2(\\sqrt3+\\sqrt2)$，$a-c=2(\\sqrt3-\\sqrt2)$，得 $a=2\\sqrt3$，$c=2\\sqrt2$，$b^2=a^2-c^2=4$，椭圆方程为 $\\dfrac{x^2}{12}+\\dfrac{y^2}{4}=1$。（2）设 $l:y=-\\dfrac13x+m$，联立椭圆得 $4x^2-6mx+9m^2-36=0$。弦长平方为 $\\dfrac{10}{9}\\left(36-\\dfrac{27}{4}m^2\\right)=10$，解得 $m=\\pm2$。$m=2$ 时直线过 $P(3,1)$，交点之一为 $P$，与题设矛盾，舍去；故 $l:y=-\\dfrac13x-2$，即 $x+3y+6=0$。（3）设 $M(x_1,y_1),N(x_2,y_2)$，由（2）的方程 $x_1+x_2=\\dfrac{3m}{2}$，$x_1x_2=\\dfrac{9m^2-36}{4}$。$k_1k_2=\\dfrac{\\left(-\\dfrac{x_1}{3}+m-1\\right)\\left(-\\dfrac{x_2}{3}+m-1\\right)}{(x_1-3)(x_2-3)}$，分子化简为 $\\dfrac{3m(m-2)}{4}$，分母化简为 $\\dfrac{9m(m-2)}{4}$；由 $PM,PN$ 不与 $x$ 轴垂直知分母不为零，比值为 $\\dfrac13$，为定值。",
+   "answer": "（1）$\\dfrac{x^2}{12}+\\dfrac{y^2}{4}=1$；（2）$x+3y+6=0$；（3）$k_1k_2=\\dfrac13$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "弦长与三角形面积问题",
+    "定值问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><ellipse cx=\"180\" cy=\"115\" rx=\"145\" ry=\"80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"25\" y1=\"115\" x2=\"340\" y2=\"115\" stroke=\"black\"/><line x1=\"180\" y1=\"220\" x2=\"180\" y2=\"15\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"290\" y2=\"75\" stroke=\"black\"/><line x1=\"290\" y1=\"75\" x2=\"215\" y2=\"185\" stroke=\"black\"/><line x1=\"70\" y1=\"185\" x2=\"285\" y2=\"175\" stroke=\"black\"/><text x=\"186\" y=\"28\" font-size=\"15\">y</text><text x=\"330\" y=\"132\" font-size=\"15\">x</text><text x=\"160\" y=\"132\" font-size=\"15\">O</text><text x=\"296\" y=\"72\" font-size=\"15\">P</text><text x=\"48\" y=\"190\" font-size=\"15\">M</text><text x=\"212\" y=\"208\" font-size=\"15\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><ellipse cx=\"180\" cy=\"115\" rx=\"145\" ry=\"80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"25\" y1=\"115\" x2=\"340\" y2=\"115\" stroke=\"black\"/><line x1=\"180\" y1=\"220\" x2=\"180\" y2=\"15\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"290\" y2=\"75\" stroke=\"black\"/><line x1=\"290\" y1=\"75\" x2=\"215\" y2=\"185\" stroke=\"black\"/><line x1=\"70\" y1=\"185\" x2=\"285\" y2=\"175\" stroke=\"black\"/><text x=\"186\" y=\"28\" font-size=\"15\">y</text><text x=\"330\" y=\"132\" font-size=\"15\">x</text><text x=\"160\" y=\"132\" font-size=\"15\">O</text><text x=\"296\" y=\"72\" font-size=\"15\">P</text><text x=\"48\" y=\"190\" font-size=\"15\">M</text><text x=\"212\" y=\"208\" font-size=\"15\">N</text></svg>",
+   "id": "mock-xhs25-math-f143-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "如图，已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）上的点到其左焦点的最大距离和最小距离分别为 $2(\\sqrt3+\\sqrt2)$ 和 $2(\\sqrt3-\\sqrt2)$，斜率为 $-\\dfrac13$ 的直线 $l$ 与椭圆 $C$ 相交于异于点 $P(3,1)$ 的 $M,N$ 两点。（1）求椭圆 $C$ 的方程；（2）若 $|MN|=\\sqrt{10}$，求直线 $l$ 的方程；（3）当直线 $PM,PN$ 均不与 $x$ 轴垂直时，设直线 $PM$ 的斜率为 $k_1$，直线 $PN$ 的斜率为 $k_2$，求证：$k_1k_2$ 为定值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "弦长",
+    "斜率定值"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设公差为 $d$，则 $a_m=(m-1)d$，$S_n=\\dfrac{n(n-1)}{2}d$。取 $m=\\dfrac{n(n-1)}{2}+1$（正整数），即有 $S_n=a_m$，故为“H 数列”。（2）由 $S_n=2a_n-1$ 得 $a_1=1$，且 $n\\geqslant2$ 时 $a_n=S_n-S_{n-1}=2a_n-2a_{n-1}$，即 $a_n=2a_{n-1}$，故 $a_n=2^{n-1}$，$S_n=2^n-1$。当 $n=2$ 时 $S_2=3$，不是 $\\{a_n\\}$ 的任何一项，故不是“H 数列”。（3）取 $n=2$：$S_2=2+d$ 应等于某项 $a_m=1+(m-1)d$，得 $1=(m-2)d$。因 $d<0$ 且 $m$ 为正整数，只能 $m=1$，$d=-1$。检验：$a_m=2-m$，$S_n=n-\\dfrac{n(n-1)}{2}$，取 $m=\\dfrac{n^2-3n+4}{2}$ 为正整数即有 $S_n=a_m$，符合。故 $d=-1$。",
+   "answer": "（1）见解析；（2）见解析；（3）$d=-1$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列综合大题的结构"
+   ],
+   "id": "mock-xhs25-math-f143-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f143",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f143 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "设数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$。若对任意正整数 $n$，总存在正整数 $m$，使得 $S_n=a_m$，则称 $\\{a_n\\}$ 是“H 数列”。（1）已知数列 $\\{a_n\\}$ 是等差数列，且 $a_1=0$，求证：数列 $\\{a_n\\}$ 是“H 数列”；（2）若数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=2a_n-1$（$n\\in\\mathbf{N}^*$），证明：数列 $\\{a_n\\}$ 不是“H 数列”；（3）设 $\\{a_n\\}$ 是等差数列，其首项 $a_1=1$，公差 $d<0$，若 $\\{a_n\\}$ 是“H 数列”，求 $d$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "新定义数列",
+    "等差数列",
+    "存在性"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f120",
+  "province": "未注明",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\complement_U A=\\{0,2,3\\}$，与 $B$ 的交集为 $\\{0,2\\}$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "全集与补集",
+    "并集与交集",
+    "集合的表示方法（列举法与描述法）"
+   ],
+   "id": "mock-xhs25-math-f120-q01",
+   "no": "1",
+   "options": [
+    "A. $\\{-1,1\\}$",
+    "B. $\\{1,2\\}$",
+    "C. $\\{0,2\\}$",
+    "D. $\\{-1,1,2\\}$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第1页",
+   "stem": "设全集 $U=\\{-1,0,1,2,3\\}$，集合 $A=\\{-1,1\\}$，$B=\\{0,1,2\\}$，则 $(\\complement_U A)\\cap B=$（　）",
+   "subject": "数学",
+   "tags": [
+    "集合补集与交集"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=5+12\\mathrm{i}$，$|z|=13$，$\\overline{z}=5-12\\mathrm{i}$，故 $\\dfrac{\\overline{z}}{|z|}=\\dfrac{5}{13}-\\dfrac{12}{13}\\mathrm{i}$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "复数的模",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-xhs25-math-f120-q02",
+   "no": "2",
+   "options": [
+    "A. $\\dfrac{13}{5}-\\dfrac{13}{12}\\mathrm{i}$",
+    "B. $\\dfrac{13}{5}+\\dfrac{13}{12}\\mathrm{i}$",
+    "C. $\\dfrac{5}{13}-\\dfrac{12}{13}\\mathrm{i}$",
+    "D. $\\dfrac{5}{13}+\\dfrac{12}{13}\\mathrm{i}$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第1页",
+   "stem": "已知复数 $z$ 在复平面内对应的点为 $(5,12)$，则 $\\dfrac{\\overline{z}}{|z|}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复平面",
+    "复数模",
+    "共轭复数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$|\\vec a+\\vec b|=|\\vec a|+|\\vec b|$ 当且仅当 $\\vec a,\\vec b$ 同向，此时必平行；反之平行还可能是反向，此时等式不成立。故为充分不必要条件。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-xhs25-math-f120-q03",
+   "no": "3",
+   "options": [
+    "A. 必要不充分条件",
+    "B. 充分不必要条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第1页",
+   "stem": "设 $\\vec a,\\vec b$ 是两个非零向量，则“$|\\vec a+\\vec b|=|\\vec a|+|\\vec b|$”是“$\\vec a\\parallel\\vec b$”成立的（　）",
+   "subject": "数学",
+   "tags": [
+    "向量模",
+    "充分必要条件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$f^\\prime(2)=3(2-a)$（用乘积求导法则代入 $x=2$），极值点处导数为 $0$ 得 $a=2$。此时 $f(x)=(x+1)(x-2)^2$，$f^\\prime(x)=(x-2)(3x)$ 在 $x=2$ 两侧变号，确为极值点。$f(1)=2\\times1\\times1=2$。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "导数与单调性的关系",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "id": "mock-xhs25-math-f120-q04",
+   "no": "4",
+   "options": [
+    "A. $-1$",
+    "B. $0$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第1页",
+   "stem": "若 $x=2$ 是函数 $f(x)=(x+1)(x-2)(x-a)$ 的极值点，则 $f(1)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "导数与极值"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设首项 $a_1$、公差 $d$。$S_3=3a_1+3d=6$；$S_6-2S_4=-2a_1+3d=6$。联立得 $a_1=0,d=2$，故 $a_{18}=0+17\\times2=34$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "mock-xhs25-math-f120-q05",
+   "no": "5",
+   "options": [
+    "A. $30$",
+    "B. $32$",
+    "C. $34$",
+    "D. $36$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第1页",
+   "stem": "已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $S_3=6,S_6=2S_4+6$，则 $a_{18}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $f(2+x)=-f(2-x)$ 及奇性得 $f(x+2)=f(x-2)$，周期为 $4$。$\\log_2 25\\in(4,5)$，$f(\\log_2 25)=f(\\log_2 25-4)=-f(4-\\log_2 25)$。$4-\\log_2 25\\in(-1,0)$，故 $f(4-\\log_2 25)=2^{\\log_2 25-4}=\\dfrac{25}{16}$，结果为 $-\\dfrac{25}{16}$。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性与单调性的综合应用",
+    "对数的运算性质"
+   ],
+   "id": "mock-xhs25-math-f120-q06",
+   "no": "6",
+   "options": [
+    "A. $-\\dfrac{25}{16}$",
+    "B. $-\\dfrac{16}{25}$",
+    "C. $\\dfrac{16}{25}$",
+    "D. $\\dfrac{25}{16}$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第1页",
+   "stem": "已知 $f(x)$ 是定义在 $\\mathbb{R}$ 上的奇函数，且 $f(2+x)+f(2-x)=0$，若当 $x\\in(-2,0)$ 时，$f(x)=2^{-x}$，则 $f(\\log_2 25)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "周期性",
+    "对数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "零点满足 $\\omega x-\\dfrac{\\pi}{4}=k\\pi$，即 $x=\\dfrac{k\\pi+\\dfrac{\\pi}{4}}{\\omega}$（$k=0,1,2,\\cdots$）。恰有 $5$ 个零点须第 $5$ 个（$k=4$）在区间内、第 $6$ 个（$k=5$）在区间外：$\\dfrac{4\\pi+\\dfrac{\\pi}{4}}{\\omega}\\le2\\pi<\\dfrac{5\\pi+\\dfrac{\\pi}{4}}{\\omega}$，解得 $\\dfrac{17}{8}\\le\\omega<\\dfrac{21}{8}$。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正弦函数的图像与五点法",
+    "函数零点的概念",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-xhs25-math-f120-q07",
+   "no": "7",
+   "options": [
+    "A. $\\left[\\dfrac{13}{8},\\dfrac{17}{8}\\right)$",
+    "B. $\\left[\\dfrac{17}{8},\\dfrac{21}{8}\\right)$",
+    "C. $\\left[\\dfrac{21}{8},\\dfrac{25}{8}\\right)$",
+    "D. $\\left[\\dfrac{25}{8},\\dfrac{29}{8}\\right)$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第2页",
+   "stem": "已知函数 $f(x)=2\\sin\\left(\\omega x-\\dfrac{\\pi}{4}\\right)$（$\\omega>0$），若 $f(x)$ 在区间 $[0,2\\pi]$ 上恰有 $5$ 个零点，则 $\\omega$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数零点"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(2,0)$，$\\overrightarrow{FT}=(3,1)$。设 $l:y=k(x-3)$（$k\\ne0$），$A(x_1,y_1),B(x_2,y_2)$，与双曲线联立得 $(k^2-3)x^2-6k^2x+9k^2+3=0$，$x_1+x_2=\\dfrac{6k^2}{k^2-3},x_1x_2=\\dfrac{9k^2+3}{k^2-3}$。双曲线上点满足 $|FA|=|2x_1-1|$ 等焦半径关系，$FT$ 平分 $\\angle AFB$ 等价于 $\\overrightarrow{FT}$ 与 $\\dfrac{\\overrightarrow{FA}}{|FA|}+\\dfrac{\\overrightarrow{FB}}{|FB|}$ 同向。代入坐标化简得 $4x_1x_2-5(x_1+x_2)+4=3\\left[(2x_2-1)y_1+(2x_1-1)y_2\\right]$ 的相应比例关系，再用 $y_i=k(x_i-3)$ 及韦达定理化简得 $10k^2=-18k$，故 $k=-\\dfrac95$（舍 $k=0$）。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "直线与双曲线的位置关系初步",
+    "直线与圆锥曲线联立与韦达定理",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-xhs25-math-f120-q08",
+   "no": "8",
+   "options": [
+    "A. $-\\dfrac52$",
+    "B. $-2$",
+    "C. $-\\dfrac74$",
+    "D. $-\\dfrac95$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第2页",
+   "stem": "双曲线 $x^2-\\dfrac{y^2}{3}=1$ 的右焦点为 $F$，过点 $P(3,0)$ 的动直线 $l$ 交双曲线于 $A,B$ 两点，点 $T(5,1)$，若直线 $FT$ 平分 $\\angle AFB$，则直线 $l$ 的斜率为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "角平分线",
+    "韦达定理"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$S_3=a_1(1+q+q^2)$，$3a_3=3a_1q^2$，$a_1\\ne0$，故 $1+q+q^2=3q^2$，即 $2q^2-q-1=0$，解得 $q=1$ 或 $q=-\\dfrac12$。故选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs25-math-f120-q09",
+   "no": "9",
+   "options": [
+    "A. $-1$",
+    "B. $-\\dfrac12$",
+    "C. $\\dfrac12$",
+    "D. $1$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书25批 f120 2026高三二模数学 第2页",
+   "stem": "已知数列 $\\{a_n\\}$ 是等比数列，其前 $n$ 项和为 $S_n$，且 $S_3=3a_3$，则公比 $q$ 的值可以是（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列前n项和"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由对数条件得 $a>2,b>2$ 或 $1<a<2,1<b<2$。$a^2\\mathrm{e}^b<b^2\\mathrm{e}^a$ 两边取对数得 $2\\ln a-a<2\\ln b-b$；函数 $f(x)=2\\ln x-x$ 在 $(1,2)$ 上递增、在 $(2,+\\infty)$ 上递减，结合 $b<a$ 排除前一情形中 $1<b<a<2$ 的可能，故 $a>b>2$。A：$\\ln(b-1)<b-2<a-2$（用 $\\ln t<t-1$，$t\\ne1$），正确。B：取 $b=\\dfrac52,a=3$ 满足题设，但 $(a-1)\\ln(b-1)=2\\ln\\dfrac32<(b-1)\\ln(a-1)=\\dfrac32\\ln2$，故 B 不一定成立。C：等价于 $\\dfrac{\\ln(b-1)}{b-2}>\\dfrac{\\ln(a-1)}{a-2}$；$h(x)=\\dfrac{\\ln(x-1)}{x-2}$ 在 $(2,+\\infty)$ 上递减（导数分子为 $\\dfrac{x-2}{x-1}-\\ln(x-1)<0$），由 $2<b<a$ 得 C 正确。D：$\\varphi(x)=\\log_x(x-1)=\\dfrac{\\ln(x-1)}{\\ln x}$ 在 $(2,+\\infty)$ 上递增（导数符号由 $x\\ln x-(x-1)\\ln(x-1)>0$ 决定），故 $\\varphi(a)>\\varphi(b)$，D 正确。故选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "对数的概念与常用对数、自然对数",
+    "导数与单调性的关系",
+    "构造函数证明不等式",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs25-math-f120-q11",
+   "no": "11",
+   "options": [
+    "A. $\\ln(b-1)<a-2$",
+    "B. $(a-1)\\ln(b-1)>(b-1)\\ln(a-1)$",
+    "C. $(b-1)^{a-2}>(a-1)^{b-2}$",
+    "D. $\\log_a(a-1)>\\log_b(b-1)$"
+   ],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书25批 f120 2026高三二模数学 第2页",
+   "stem": "已知 $\\log_{a-1}(b-1)>0$（$a>1$ 且 $a\\ne2$），若 $b<a$，且 $a^2\\mathrm{e}^b<b^2\\mathrm{e}^a$（$\\mathrm{e}$ 为自然对数的底数），则（　）",
+   "subject": "数学",
+   "tags": [
+    "对数不等式",
+    "构造函数",
+    "导数单调性"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "通项为 $\\mathrm{C}_{10}^{r}(2x^2)^{10-r}\\left(-\\dfrac{1}{\\sqrt{x}}\\right)^r$，$x$ 的指数为 $20-2r-\\dfrac r2$。令其为 $0$ 得 $r=8$，常数项为 $\\mathrm{C}_{10}^{8}\\cdot2^2=45\\times4=180$。",
+   "answer": "180",
+   "checkpointTags": [
+    "求特定项与特定项的系数",
+    "组合与组合数公式",
+    "根式与分数指数幂"
+   ],
+   "id": "mock-xhs25-math-f120-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第2页",
+   "stem": "$\\left(2x^2-\\dfrac{1}{\\sqrt{x}}\\right)^{10}$ 的展开式中常数项为 ______。",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "常数项"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "取倒数得 $\\dfrac{1}{a_{n+1}}=\\dfrac{1}{a_n}+n$。累加：$\\dfrac{1}{a_6}=\\dfrac{1}{a_1}+1+2+3+4+5=2+15=17$，故 $a_6=\\dfrac{1}{17}$。",
+   "answer": "$\\dfrac{1}{17}$",
+   "checkpointTags": [
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs25-math-f120-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第2页",
+   "stem": "已知数列 $\\{a_n\\}$ 的首项 $a_1=\\dfrac12$，且满足 $a_{n+1}=\\dfrac{a_n}{na_n+1}$，则 $a_6=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "取倒数累加"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "设四分之一球所在球半径为 $R$，最大正方体棱长为 $a=2+\\sqrt2$。正方体一面贴水平底面、一面贴竖直平面且左右居中时，最远的顶部顶点到球心的距离满足 $(\\sqrt2\\,a)^2+\\left(\\dfrac a2\\right)^2=R^2$，得 $a=\\dfrac23R$，故 $R=3+\\dfrac{3\\sqrt2}{2}$。正四面体能任意角度旋转，当且仅当其外接球能放入盒内；盒内最大内切小球半径 $r$ 满足 $(\\sqrt2+1)r=R$（球心到两平面的距离均为 $r$，到球心的距离为 $\\sqrt2\\,r$），得 $r=\\dfrac{3\\sqrt2}{2}$。设正四面体最大棱长为 $x$，其外接球半径为 $\\dfrac{\\sqrt6}{4}x=r$，解得 $x=2\\sqrt3$。",
+   "answer": "$2\\sqrt3$",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "外接球与内切球问题",
+    "组合体的表面积与体积",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"300\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70,215 L70,70 A145,145 0 0 1 215,215 Z\"/><polygon points=\"120,215 120,160 175,160 175,215\" fill=\"none\"/><line x1=\"120\" y1=\"160\" x2=\"138\" y2=\"146\"/><line x1=\"175\" y1=\"160\" x2=\"193\" y2=\"146\"/><line x1=\"193\" y1=\"146\" x2=\"193\" y2=\"201\"/><line x1=\"175\" y1=\"215\" x2=\"193\" y2=\"201\"/><line x1=\"138\" y1=\"146\" x2=\"193\" y2=\"146\"/><line x1=\"138\" y1=\"146\" x2=\"138\" y2=\"201\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"215\" x2=\"138\" y2=\"201\" stroke-dasharray=\"5 4\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"300\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70,215 L70,70 A145,145 0 0 1 215,215 Z\"/><polygon points=\"120,215 120,160 175,160 175,215\" fill=\"none\"/><line x1=\"120\" y1=\"160\" x2=\"138\" y2=\"146\"/><line x1=\"175\" y1=\"160\" x2=\"193\" y2=\"146\"/><line x1=\"193\" y1=\"146\" x2=\"193\" y2=\"201\"/><line x1=\"175\" y1=\"215\" x2=\"193\" y2=\"201\"/><line x1=\"138\" y1=\"146\" x2=\"193\" y2=\"146\"/><line x1=\"138\" y1=\"146\" x2=\"138\" y2=\"201\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"215\" x2=\"138\" y2=\"201\" stroke-dasharray=\"5 4\"/></g></svg>",
+   "id": "mock-xhs25-math-f120-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书25批 f120 2026高三二模数学 第3页",
+   "stem": "如图，已知在一个四分之一球形状的玩具储物盒内可放入的最大正方体棱长为 $2+\\sqrt2$，若重新放入一个正四面体，并使该正四面体可以在储物盒内以任意角度旋转，则可放正四面体的最大棱长为 ______。图中储物盒为四分之一球，正方体置于盒内。",
+   "subject": "数学",
+   "tags": [
+    "四分之一球",
+    "内切球",
+    "正四面体外接球"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由 $b=2$，条件即 $b\\cos A+\\dfrac12a=c$。由正弦定理 $\\sin B\\cos A+\\dfrac12\\sin A=\\sin C=\\sin(A+B)=\\sin B\\cos A+\\cos B\\sin A$，故 $\\dfrac12\\sin A=\\cos B\\sin A$，$\\sin A>0$ 得 $\\cos B=\\dfrac12$；$B$ 为锐角，故 $B=\\dfrac{\\pi}{3}$。\n\n（2）锐角三角形中 $A=\\dfrac{2\\pi}{3}-C$，由 $0<A<\\dfrac{\\pi}{2},0<C<\\dfrac{\\pi}{2}$ 得 $\\dfrac{\\pi}{6}<C<\\dfrac{\\pi}{2}$。$\\dfrac{a}{c}=\\dfrac{\\sin A}{\\sin C}=\\dfrac{\\sin\\left(C+\\dfrac{\\pi}{3}\\right)}{\\sin C}=\\dfrac12+\\dfrac{\\sqrt3}{2\\tan C}$。$\\tan C>\\dfrac{\\sqrt3}{3}$ 给出 $\\dfrac{a}{c}\\in\\left(\\dfrac12,2\\right)$。记 $t=\\dfrac{a}{c}$，$\\dfrac{a^2+c^2}{ac}=t+\\dfrac1t$ 在 $\\left(\\dfrac12,1\\right)$ 上递减、在 $(1,2)$ 上递增，最小值在 $t=1$ 处为 $2$，端点极限均为 $\\dfrac52$ 但取不到，故取值范围为 $\\left[2,\\dfrac52\\right)$。",
+   "answer": "（1）$\\dfrac{\\pi}{3}$；（2）$\\left[2,\\dfrac52\\right)$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "解三角形中的范围与最值问题",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-xhs25-math-f120-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 13,
+   "source": "小红书25批 f120 2026高三二模数学 第3页",
+   "stem": "已知锐角 $\\triangle ABC$ 的内角 $A,B,C$ 所对的边分别为 $a,b,c$，且 $b=2,2\\cos A+\\dfrac12a=c$。\n\n（1）求 $B$；\n\n（2）求 $\\dfrac{a^2+c^2}{ac}$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "锐角三角形",
+    "范围问题"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$a=1$ 时 $f(x)=\\mathrm{e}^x+x^2-1$，$f^\\prime(x)=\\mathrm{e}^x+2x$，$f(0)=0,f^\\prime(0)=1$，切线方程为 $y=x$。\n\n（2）$a=0$ 时 $f(x)=\\mathrm{e}^x-1$，不等式等价于 $\\mathrm{e}^x\\le-1+\\dfrac{4}{2-x}$。当 $x\\in[0,1]$ 时 $2-x>0$，整理等价于 $n(x):=x+2+(x-2)\\mathrm{e}^x\\ge0$。$n^\\prime(x)=1+(x-1)\\mathrm{e}^x=:m(x)$，$m^\\prime(x)=x\\mathrm{e}^x\\ge0$，故 $m$ 在 $[0,1]$ 上递增，$m(x)\\ge m(0)=0$，即 $n^\\prime(x)\\ge0$，$n$ 递增，$n(x)\\ge n(0)=0$。故不等式恒成立。",
+   "answer": "（1）$y=x$；（2）见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "构造函数证明不等式",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-xhs25-math-f120-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 15,
+   "source": "小红书25批 f120 2026高三二模数学 第3页",
+   "stem": "已知函数 $f(x)=\\mathrm{e}^x+ax^2-1$。\n\n（1）若 $a=1$，求 $f(x)$ 在 $x=0$ 处的切线方程；\n\n（2）若 $a=0$，证明不等式 $f(x)\\le-2+\\dfrac{4}{2-x}$ 在 $[0,1]$ 上恒成立。",
+   "subject": "数学",
+   "tags": [
+    "导数与切线",
+    "构造函数证不等式"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$X$ 的可能取值为 $0,20,40,60$，概率依次为 $\\left(\\dfrac12\\right)^3=\\dfrac18$、$\\mathrm{C}_3^1\\left(\\dfrac12\\right)^3=\\dfrac38$、$\\mathrm{C}_3^2\\left(\\dfrac12\\right)^3=\\dfrac38$、$\\dfrac18$。设答对 $A$ 类题个数为 $Y$，则 $Y$ 服从二项分布 $B\\left(3,\\dfrac12\\right)$，$X=20Y$，$D(Y)=3\\times\\dfrac12\\times\\dfrac12=\\dfrac34$，故 $D(X)=400\\times\\dfrac34=300$。\n\n（2）每人得分的分布为：$0$ 分概率 $\\dfrac16$，$20$ 分概率 $\\dfrac13$，$30$ 分概率 $\\dfrac{1}{12}$，$40$ 分概率 $\\dfrac16$，$50$ 分概率 $\\dfrac16$，$70$ 分概率 $\\dfrac{1}{12}$（由 $2$ 个 $A$ 类题与 $1$ 个 $B$ 类题的独立性计算）。甲乙独立同分布，$P(\\text{甲高于乙})=\\dfrac{1-P(\\text{相等})}{2}$。$P(\\text{相等})=\\left(\\dfrac16\\right)^2+\\left(\\dfrac13\\right)^2+\\left(\\dfrac{1}{12}\\right)^2+\\left(\\dfrac16\\right)^2+\\left(\\dfrac16\\right)^2+\\left(\\dfrac{1}{12}\\right)^2=\\dfrac{5}{24}$，故所求概率为 $\\dfrac{1-\\dfrac{5}{24}}{2}=\\dfrac{19}{48}$。",
+   "answer": "（1）分布列见解析，方差 $300$；（2）$\\dfrac{19}{48}$",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "分布列及其性质",
+    "离散型随机变量的方差",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-xhs25-math-f120-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 15,
+   "source": "小红书25批 f120 2026高三二模数学 第3页",
+   "stem": "某单位为了提高职工业务能力，举行相关的知识竞赛，规则如下：利用计算机在题库中选出 $3$ 个题由职工作答，已知题库中有 $A,B$ 两类题，每个 $A$ 类题答对可以得到 $20$ 分，每个 $B$ 类题答对得 $30$ 分。两类题的数量足够，每位职工正确回答 $A$ 类和 $B$ 类题的概率分别是 $\\dfrac12$ 和 $\\dfrac13$，且回答 $A,B$ 两类题正确与否相互独立。\n\n（1）若职工甲选 $3$ 个 $A$ 类题作答，试求甲得分 $X$ 的分布列和方差；\n\n（2）若甲乙两人每人选择 $2$ 个 $A$ 类题和 $1$ 个 $B$ 类题作答，求甲得分高于乙的概率。",
+   "subject": "数学",
+   "tags": [
+    "二项分布",
+    "分布列与方差",
+    "独立事件"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$SA\\perp$ 平面 $ABCD$ 得 $SA\\perp BC$；又 $AB\\perp BC$，$SA,AB$ 相交于 $A$ 且同在平面 $SAB$ 内，故 $BC\\perp$ 平面 $SAB$。$BC$ 在平面 $SBC$ 内，故平面 $SBC\\perp$ 平面 $SAB$。\n\n（2）以 $A$ 为原点、$AB,AD,AS$ 为 $x,y,z$ 轴建系，则 $A(0,0,0),B(1,0,0),D\\left(0,\\dfrac12,0\\right),C(1,1,0),S(0,0,1),E\\left(0,0,\\dfrac12\\right)$。①设球心 $O(x_0,y_0,z_0)$，由 $OA=OB=OC=OE$ 解得 $O\\left(\\dfrac12,\\dfrac12,\\dfrac14\\right)$。$\\overrightarrow{EC}=\\left(1,1,-\\dfrac12\\right)$，$\\overrightarrow{OC}=\\left(\\dfrac12,\\dfrac12,-\\dfrac14\\right)$，故 $\\overrightarrow{EC}=2\\overrightarrow{OC}$，$C,E,O$ 三点共线。②设 $\\overrightarrow{BF}=\\lambda\\overrightarrow{BC}=(0,\\lambda,0)$（$0\\le\\lambda\\le1$），则 $\\overrightarrow{OF}=\\left(\\dfrac12,\\lambda-\\dfrac12,-\\dfrac14\\right)$。平面 $SBD$ 的法向量设为 $\\vec m=(x,y,z)$，由 $\\vec m\\cdot\\overrightarrow{SB}=0,\\vec m\\cdot\\overrightarrow{SD}=0$（$\\overrightarrow{SB}=(1,0,-1),\\overrightarrow{SD}=\\left(0,\\dfrac12,-1\\right)$）取 $\\vec m=(1,2,1)$。直线 $OF$ 与平面 $SBD$ 所成角 $\\theta$ 满足 $\\sin\\theta=\\dfrac{|\\vec m\\cdot\\overrightarrow{OF}|}{|\\vec m||\\overrightarrow{OF}|}=\\dfrac16$，化简得 $23\\lambda^2-17\\lambda+\\dfrac{45}{16}=0$，解得 $\\lambda=\\dfrac14$ 或 $\\lambda=\\dfrac{45}{92}$，均在 $[0,1]$ 内。故 $|BF|=\\dfrac14$ 或 $\\dfrac{45}{92}$。",
+   "answer": "（1）见解析；（2）①见解析；②$\\dfrac14$ 或 $\\dfrac{45}{92}$",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "平面与平面垂直的判定与性质",
+    "外接球与内切球问题",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"215\" x2=\"300\" y2=\"215\"/><line x1=\"300\" y1=\"215\" x2=\"255\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"255\" y1=\"165\" x2=\"115\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"165\" x2=\"60\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"175\" y1=\"35\" x2=\"60\" y2=\"215\"/><line x1=\"175\" y1=\"35\" x2=\"300\" y2=\"215\"/><line x1=\"175\" y1=\"35\" x2=\"255\" y2=\"165\"/><line x1=\"175\" y1=\"35\" x2=\"115\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"165\" x2=\"300\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"145\" y1=\"100\" x2=\"60\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"145\" y1=\"100\" x2=\"300\" y2=\"215\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"215\" r=\"3\" fill=\"#222\"/><text x=\"175\" y=\"28\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">S</text><text x=\"145\" y=\"95\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"105\" y=\"162\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"45\" y=\"222\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"315\" y=\"222\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"268\" y=\"162\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"180\" y=\"235\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"215\" x2=\"300\" y2=\"215\"/><line x1=\"300\" y1=\"215\" x2=\"255\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"255\" y1=\"165\" x2=\"115\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"165\" x2=\"60\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"175\" y1=\"35\" x2=\"60\" y2=\"215\"/><line x1=\"175\" y1=\"35\" x2=\"300\" y2=\"215\"/><line x1=\"175\" y1=\"35\" x2=\"255\" y2=\"165\"/><line x1=\"175\" y1=\"35\" x2=\"115\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"165\" x2=\"300\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"145\" y1=\"100\" x2=\"60\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"145\" y1=\"100\" x2=\"300\" y2=\"215\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"215\" r=\"3\" fill=\"#222\"/><text x=\"175\" y=\"28\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">S</text><text x=\"145\" y=\"95\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"105\" y=\"162\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"45\" y=\"222\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"315\" y=\"222\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"268\" y=\"162\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"180\" y=\"235\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">F</text></g></svg>",
+   "id": "mock-xhs25-math-f120-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 17,
+   "source": "小红书25批 f120 2026高三二模数学 第4页",
+   "stem": "如图，四棱锥 $S-ABCD$ 的底面 $ABCD$ 为直角梯形，$SA\\perp$ 平面 $ABCD$，$AD\\parallel BC$，$\\angle ABC=\\dfrac{\\pi}{2}$，$SA=BC=AB=1,AD=\\dfrac12$，$E$ 为 $SA$ 的中点，点 $F$ 在线段 $BC$ 上。\n\n（1）证明：平面 $SBC\\perp$ 平面 $SAB$；\n\n（2）已知 $E,A,B,C$ 四点均在球 $O$ 的球面上。\n\n①证明：$C,E,O$ 三点共线；\n\n②若直线 $OF$ 与平面 $SBD$ 所成角的正弦值为 $\\dfrac16$，求 $|BF|$。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "外接球",
+    "线面角"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$F\\left(\\dfrac p2,0\\right)$。设 $MN:x=\\lambda y+\\dfrac p2$，与 $y^2=2px$ 联立得 $y^2-2p\\lambda y-p^2=0$。设 $M(x_1,y_1),N(x_2,y_2)$，则 $y_1+y_2=2p\\lambda,y_1y_2=-p^2$。$H$ 到直线 $MN$ 的水平距离为 $p$，面积 $S_{\\triangle HMN}=\\dfrac12 p|y_1-y_2|=\\dfrac12p\\sqrt{4p^2\\lambda^2+4p^2}=p^2\\sqrt{\\lambda^2+1}$，最小值为 $p^2=4$，故 $p=2$，$C$ 的方程为 $y^2=4x$，$F(1,0),D(2,0)$。\n\n（2）设 $A(x_3,y_3),B(x_4,y_4)$。直线 $MD$ 过 $D(2,0)$，写成 $x=my+2$ 形式与 $y^2=4x$ 联立得 $y^2-4my-8=0$，两根为 $y_1,y_3$，故 $y_1y_3=-8$；同理 $y_2y_4=-8$。$k_1=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{4}{y_1+y_2}$，$k_2=\\dfrac{4}{y_3+y_4}=\\dfrac{4}{-\\dfrac{8}{y_1}-\\dfrac{8}{y_2}}=-\\dfrac{y_1y_2}{2(y_1+y_2)}$。当 $MN$ 斜率存在时 $MN$ 过 $F(1,0)$ 且不为 $x$ 轴，联立得 $y_1y_2=-4$，故 $\\dfrac{k_1}{k_2}=-\\dfrac{8}{y_1y_2}=2$。\n\n（3）$MN$ 斜率不存在时由对称性 $AB$ 斜率亦不存在，$\\alpha=\\beta=\\dfrac{\\pi}{2}$，$\\alpha-\\beta=0$。斜率存在时设 $k_1=k\\ne0$，则 $\\tan\\alpha=k,\\tan\\beta=k_2=\\dfrac k2$，$\\alpha-\\beta\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$，$\\tan(\\alpha-\\beta)=\\dfrac{k-\\dfrac k2}{1+\\dfrac{k^2}{2}}=\\dfrac{1}{k+\\dfrac2k}$。$\\alpha-\\beta$ 最大时 $\\tan(\\alpha-\\beta)$ 最大，须 $k>0$ 且 $k+\\dfrac2k$ 最小，由基本不等式 $k+\\dfrac2k\\ge2\\sqrt2$，当 $k=\\sqrt2$ 时取等号。此时 $y_1+y_2=\\dfrac4k=2\\sqrt2$，$y_3+y_4=-\\dfrac{8(y_1+y_2)}{y_1y_2}=4\\sqrt2$，$y_3y_4=\\dfrac{64}{y_1y_2}=-16$。直线 $AB$ 方程可写为 $4x-(y_3+y_4)y+y_3y_4=0$，即 $4x-4\\sqrt2\\,y-16=0$，亦即 $x-\\sqrt2\\,y-4=0$。",
+   "answer": "（1）$y^2=4x$；（2）见解析；（3）$x-\\sqrt2\\,y-4=0$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与抛物线的位置关系初步",
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 265\" width=\"350\" height=\"265\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"140\" x2=\"330\" y2=\"140\"/><line x1=\"95\" y1=\"255\" x2=\"95\" y2=\"15\"/><path d=\"M194,235 C145,200 108,172 95,140 C108,108 160,58 240,26\" /><line x1=\"131\" y1=\"83\" x2=\"120\" y2=\"187\"/><line x1=\"131\" y1=\"83\" x2=\"194\" y2=\"235\"/><line x1=\"120\" y1=\"187\" x2=\"240\" y2=\"26\"/><line x1=\"194\" y1=\"235\" x2=\"240\" y2=\"26\"/><text x=\"335\" y=\"145\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">x</text><text x=\"95\" y=\"12\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">y</text><text x=\"62\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">H</text><text x=\"86\" y=\"132\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"118\" y=\"158\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">F</text><text x=\"155\" y=\"160\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"122\" y=\"78\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"110\" y=\"202\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">N</text><text x=\"194\" y=\"252\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"248\" y=\"24\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 265\" width=\"350\" height=\"265\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"140\" x2=\"330\" y2=\"140\"/><line x1=\"95\" y1=\"255\" x2=\"95\" y2=\"15\"/><path d=\"M194,235 C145,200 108,172 95,140 C108,108 160,58 240,26\" /><line x1=\"131\" y1=\"83\" x2=\"120\" y2=\"187\"/><line x1=\"131\" y1=\"83\" x2=\"194\" y2=\"235\"/><line x1=\"120\" y1=\"187\" x2=\"240\" y2=\"26\"/><line x1=\"194\" y1=\"235\" x2=\"240\" y2=\"26\"/><text x=\"335\" y=\"145\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">x</text><text x=\"95\" y=\"12\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">y</text><text x=\"62\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">H</text><text x=\"86\" y=\"132\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"118\" y=\"158\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">F</text><text x=\"155\" y=\"160\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"122\" y=\"78\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"110\" y=\"202\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">N</text><text x=\"194\" y=\"252\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"248\" y=\"24\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text></g></svg>",
+   "id": "mock-xhs25-math-f120-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f120",
+   "province": "未注明",
+   "score": 17,
+   "source": "小红书25批 f120 2026高三二模数学 第4页",
+   "stem": "已知抛物线 $C:y^2=2px$（$p>0$）的焦点为 $F$，点 $H\\left(-\\dfrac p2,0\\right)$，点 $D(p,0)$，过焦点 $F$ 的直线交 $C$ 于 $M,N$ 两点，$\\triangle HMN$ 的面积的最小值为 $4$。设直线 $MD,ND$ 与 $C$ 的另一个交点分别为 $A,B$，直线 $MN,AB$ 的倾斜角分别为 $\\alpha,\\beta$，当直线 $MN,AB$ 的斜率存在时分别记为 $k_1,k_2$。\n\n（1）求抛物线 $C$ 的方程；\n\n（2）证明：$\\dfrac{k_1}{k_2}=2$；\n\n（3）当 $\\alpha-\\beta$ 取得最大值时，求直线 $AB$ 的方程。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦",
+    "倾斜角",
+    "基本不等式"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

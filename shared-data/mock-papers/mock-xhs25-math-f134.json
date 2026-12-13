@@ -1,0 +1,533 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f134",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$\\alpha$ 在第三象限且 $\\tan\\alpha=2$，得 $\\sin\\alpha=-\\dfrac{2}{\\sqrt5}$，$\\cos\\alpha=-\\dfrac{1}{\\sqrt5}$。故 $\\sin\\left(\\alpha+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\sqrt2}{2}(\\sin\\alpha+\\cos\\alpha)=-\\dfrac{3\\sqrt{10}}{10}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "已知一个三角函数值求其他值",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-xhs25-math-f134-q01",
+   "no": "1",
+   "options": [
+    "A. $-\\dfrac{\\sqrt{10}}{10}$",
+    "B. $\\dfrac{\\sqrt{10}}{10}$",
+    "C. $-\\dfrac{3\\sqrt{10}}{10}$",
+    "D. $\\dfrac{3\\sqrt{10}}{10}$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "假设 $\\alpha$ 是第三象限的角，且 $\\tan\\alpha=2$，那么 $\\sin\\left(\\alpha+\\dfrac{\\pi}{4}\\right)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "同角关系",
+    "两角和正弦"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "由 $|\\cos\\theta|=\\cos\\theta$ 得 $\\cos\\theta\\geqslant0$；又 $\\sin\\theta\\cos\\theta>0$，故 $\\cos\\theta>0$ 且 $\\sin\\theta>0$，$\\theta$ 为第一象限角。",
+   "answer": "A",
+   "checkpointTags": [
+    "任意角与象限角",
+    "三角函数值的符号规律"
+   ],
+   "id": "mock-xhs25-math-f134-q02",
+   "no": "2",
+   "options": [
+    "A. 第一象限角",
+    "B. 第二象限角",
+    "C. 第三象限角",
+    "D. 第四象限角"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知 $\\sin\\theta\\cos\\theta>0$，且 $|\\cos\\theta|=\\cos\\theta$，则角 $\\theta$ 是（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数符号",
+    "象限角"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$N$ 满足 $x\\geqslant0$ 且 $1-\\sqrt{x}>0$，即 $N=[0,1)$。与 $M=\\left[\\dfrac12,3\\right)$ 求交得 $\\left[\\dfrac12,1\\right)$。",
+   "answer": "D",
+   "checkpointTags": [
+    "函数的定义域（具体型）",
+    "并集与交集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs25-math-f134-q03",
+   "no": "3",
+   "options": [
+    "A. $\\left[0,\\dfrac12\\right]$",
+    "B. $\\left(0,\\dfrac12\\right]$",
+    "C. $\\left[\\dfrac12,1\\right]$",
+    "D. $\\left[\\dfrac12,1\\right)$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "设集合 $M=\\left\\{x|\\dfrac12\\leqslant x<3\\right\\}$，函数 $f(x)=\\ln(1-\\sqrt{x})$ 的定义域为 $N$，则 $M\\cap N$ 为（　）",
+   "subject": "数学",
+   "tags": [
+    "定义域",
+    "交集"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$f(x)=\\cos x(1-2\\sqrt3\\sin x)$。$\\cos x=0$ 在区间内有 $x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}$；$\\sin x=\\dfrac{1}{2\\sqrt3}$ 在 $[0,2\\pi]$ 内有两解，在 $\\left(2\\pi,\\dfrac{13\\pi}{6}\\right]$ 内有一解（因 $\\arcsin\\dfrac{1}{2\\sqrt3}<\\dfrac{\\pi}{6}$）。共 $5$ 个零点。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "判断零点个数与所在区间",
+    "二倍角公式及其变形"
+   ],
+   "id": "mock-xhs25-math-f134-q04",
+   "no": "4",
+   "options": [
+    "A. 3",
+    "B. 4",
+    "C. 5",
+    "D. 6"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "函数 $f(x)=\\cos x-\\sqrt3\\sin2x$ 在 $\\left[0,\\dfrac{13\\pi}{6}\\right]$ 上的零点个数为（　）",
+   "subject": "数学",
+   "tags": [
+    "零点个数",
+    "二倍角"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "定义域为 $(1,+\\infty)$，$f$ 单调递增。$f(2)=8+0-10=-2<0$，$f(3)=27+1-10=18>0$，故零点在 $(2,3)$ 内。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数零点的概念",
+    "零点存在定理",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-xhs25-math-f134-q05",
+   "no": "5",
+   "options": [
+    "A. $(0,1)$",
+    "B. $(1,2)$",
+    "C. $(2,3)$",
+    "D. $(3,4)$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "函数 $f(x)=x^3+\\log_2(x-1)-10$ 零点存在的区间为（　）",
+   "subject": "数学",
+   "tags": [
+    "零点存在定理"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\tan\\alpha+\\tan\\beta=-4$，$\\tan\\alpha\\tan\\beta=2$，故 $\\tan\\alpha,\\tan\\beta$ 均为负，$\\alpha,\\beta$ 均为第二象限角，$\\alpha+\\beta\\in(\\pi,2\\pi)$。$\\tan(\\alpha+\\beta)=\\dfrac{-4}{1-2}=4>0$，所以 $\\alpha+\\beta$ 为第三象限角，$\\cos^2(\\alpha+\\beta)=\\dfrac{1}{1+\\tan^2(\\alpha+\\beta)}=\\dfrac1{17}$，得 $\\cos(\\alpha+\\beta)=-\\dfrac{\\sqrt{17}}{17}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "两角和与差的正弦、余弦、正切公式",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-xhs25-math-f134-q06",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac{\\sqrt{17}}{17}$",
+    "B. $-\\dfrac{\\sqrt{17}}{17}$",
+    "C. $\\dfrac45$",
+    "D. $-\\dfrac45$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知 $\\alpha,\\beta\\in(0,\\pi)$，$\\tan\\alpha,\\tan\\beta$ 是方程 $x^2+4x+2=0$ 的两根，则 $\\cos(\\alpha+\\beta)$ 的值是（　）",
+   "subject": "数学",
+   "tags": [
+    "韦达定理",
+    "两角和正切"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$a=\\dfrac{\\ln\\pi}{\\ln3}$，因 $\\ln3>1$ 且 $\\ln\\pi>0$，得 $a<b$。又 $\\dfrac{b}{\\ln2}=\\log_2\\pi$，由 $\\pi<2^{\\sqrt{\\pi}}$（$\\sqrt{\\pi}>1.7$，$2^{1.7}>3.2>\\pi$）得 $\\log_2\\pi<\\sqrt{\\pi}$，即 $b<c$。故 $a<b<c$。",
+   "answer": "A",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "换底公式及其应用",
+    "比较两数（式）大小（作差法、作商法）"
+   ],
+   "id": "mock-xhs25-math-f134-q07",
+   "no": "7",
+   "options": [
+    "A. $a<b<c$",
+    "B. $a<c<b$",
+    "C. $b<a<c$",
+    "D. $b<c<a$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "若实数 $a,b,c$ 满足 $a=\\log_3\\pi$，$b=\\ln\\pi$，$c=\\sqrt{\\pi}\\ln2$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "对数比较大小"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "左端因式分解为 $\\dfrac12(x_1-2x_2)[f(x_1)-f(2x_2)]>0$，故 $f$ 在 $[0,+\\infty)$ 上单调递增。由偶函数性质，$f(2x)>f(x-1)$ 等价于 $|2x|>|x-1|$，即 $3x^2+2x-1>0$，解得 $x<-1$ 或 $x>\\dfrac13$。",
+   "answer": "C",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-xhs25-math-f134-q08",
+   "no": "8",
+   "options": [
+    "A. $\\left\\{x|-\\dfrac13<x<\\dfrac13\\right\\}$",
+    "B. $\\left\\{x|-1<x<\\dfrac13\\right\\}$",
+    "C. $\\left\\{x|x<-1\\text{ 或}x>\\dfrac13\\right\\}$",
+    "D. $\\left\\{x|x<-\\dfrac13\\text{ 或}x>\\dfrac13\\right\\}$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知函数 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数。若对于任意两个不等实数 $x_1$、$2x_2\\in[0,+\\infty)$，不等式 $\\dfrac12x_1f(x_1)+x_2f(2x_2)-\\dfrac12x_1f(2x_2)-x_2f(x_1)>0$ 恒成立，则不等式 $f(2x)>f(x-1)$ 的解集为（　）",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "单调性",
+    "因式分解"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "A 中 $c=0$ 时不成立；B 中 $0<1<\\dfrac{\\pi}{3}<\\dfrac{\\pi}{2}$，正弦在 $\\left[0,\\dfrac{\\pi}{2}\\right]$ 上递增，成立；C 中 $a<0$ 时也有 $\\dfrac1a<\\dfrac1{10}$，不是充要条件；D 中由 $0\\leqslant2x\\leqslant2$ 得 $0\\leqslant x\\leqslant1$，成立。",
+   "answer": "BD",
+   "checkpointTags": [
+    "不等式性质的辨析与证明",
+    "充分条件、必要条件与充要条件的概念",
+    "抽象函数的定义域",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-xhs25-math-f134-q09",
+   "no": "9",
+   "options": [
+    "A. 若 $a>b>0$，则 $ac^2>bc^2$",
+    "B. $\\sin1<\\sin\\dfrac{\\pi}{3}$",
+    "C. “$a>10$”是“$\\dfrac1a<\\dfrac1{10}$”的充要条件",
+    "D. 若函数 $f(x)$ 的定义域为 $[0,2]$，则函数 $f(2x)$ 的定义域为 $[0,1]$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "不等式性质",
+    "充要条件",
+    "抽象函数定义域"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "由图 $A=1$；$\\dfrac{7\\pi}{12}-\\dfrac{\\pi}{3}=\\dfrac{\\pi}{4}$ 为四分之一个周期，故周期为 $\\pi$，$\\omega=2$。再由 $2\\cdot\\dfrac{\\pi}{3}+\\varphi=\\pi+2k\\pi$ 及 $|\\varphi|<\\dfrac{\\pi}{2}$ 得 $\\varphi=\\dfrac{\\pi}{3}$，A 正确。$f(x)=\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$ 的对称中心满足 $2x+\\dfrac{\\pi}{3}=k\\pi$，$x=-\\dfrac{\\pi}{6}$ 为其一，B 正确。在所给区间上相位属于 $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$，C 正确。右移 $\\dfrac{\\pi}{12}$ 得 $\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)$，D 错误。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "由图像求解析式",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"120\" x2=\"340\" y2=\"120\" stroke=\"black\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"20\" stroke=\"black\"/><path d=\"M55,150 C85,95 105,55 135,55 C170,55 190,120 215,165 C235,195 260,195 280,160 C300,125 315,95 335,75\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"195\" y1=\"120\" x2=\"195\" y2=\"185\" stroke=\"black\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"185\" x2=\"255\" y2=\"185\" stroke=\"black\" stroke-dasharray=\"4 3\"/><text x=\"118\" y=\"35\" font-size=\"16\">y</text><text x=\"330\" y=\"140\" font-size=\"16\">x</text><text x=\"92\" y=\"140\" font-size=\"15\">O</text><text x=\"178\" y=\"142\" font-size=\"14\">π/3</text><text x=\"238\" y=\"112\" font-size=\"14\">7π/12</text><text x=\"82\" y=\"190\" font-size=\"14\">-1</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"120\" x2=\"340\" y2=\"120\" stroke=\"black\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"20\" stroke=\"black\"/><path d=\"M55,150 C85,95 105,55 135,55 C170,55 190,120 215,165 C235,195 260,195 280,160 C300,125 315,95 335,75\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"195\" y1=\"120\" x2=\"195\" y2=\"185\" stroke=\"black\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"185\" x2=\"255\" y2=\"185\" stroke=\"black\" stroke-dasharray=\"4 3\"/><text x=\"118\" y=\"35\" font-size=\"16\">y</text><text x=\"330\" y=\"140\" font-size=\"16\">x</text><text x=\"92\" y=\"140\" font-size=\"15\">O</text><text x=\"178\" y=\"142\" font-size=\"14\">π/3</text><text x=\"238\" y=\"112\" font-size=\"14\">7π/12</text><text x=\"82\" y=\"190\" font-size=\"14\">-1</text></svg>",
+   "id": "mock-xhs25-math-f134-q10",
+   "no": "10",
+   "options": [
+    "A. $\\varphi=\\dfrac{\\pi}{3}$",
+    "B. 函数 $f(x)$ 的图象关于点 $\\left(-\\dfrac{\\pi}{6},0\\right)$ 对称",
+    "C. 函数 $f(x)$ 在 $\\left[-\\dfrac{5\\pi}{12},\\dfrac{\\pi}{12}\\right]$ 上单调递增",
+    "D. 将函数 $f(x)$ 的图象向右平移 $\\dfrac{\\pi}{12}$ 个单位得到函数 $g(x)=\\sin\\left(2x+\\dfrac{\\pi}{4}\\right)$ 的图象"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "函数 $f(x)=A\\sin(\\omega x+\\varphi)$（$A>0$，$\\omega>0$，$|\\varphi|<\\dfrac{\\pi}{2}$）的部分图象如图所示（图象最低点为 $-1$，与 $x$ 轴交点横坐标为 $\\dfrac{\\pi}{3}$，最低点横坐标为 $\\dfrac{7\\pi}{12}$），下列结论中正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "由图求解析式",
+    "对称中心",
+    "图象平移"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "A 错误：$1$ 不在定义域内时无公共点。B 中定义域为 $[-1,0)\\cup(0,1]$，此时 $|x+3|-3=x$，$f(x)=\\dfrac{\\sqrt{1-x^2}}{x}$ 为奇函数，B 错误。C 中 $x<0$ 时 $f(x)=-f(-x)=x^3+x-1$，正确。D 中需 $x^2+x+a$ 能取遍一切正数，即最小值 $a-\\dfrac14\\leqslant0$，正确。",
+   "answer": "CD",
+   "checkpointTags": [
+    "函数的定义与三要素",
+    "奇偶性的判断与证明",
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "对数型复合函数的单调性与最值"
+   ],
+   "id": "mock-xhs25-math-f134-q11",
+   "no": "11",
+   "options": [
+    "A. 函数 $f(x)$ 的图象与直线 $x=1$ 一定有 $1$ 个公共点",
+    "B. $f(x)=\\dfrac{\\sqrt{1-x^2}}{|x+3|-3}$ 是非奇非偶函数",
+    "C. 若函数 $f(x)$ 是奇函数，且当 $x>0$ 时，$f(x)=x^3+x+1$，则当 $x<0$ 时，$f(x)$ 的解析式为 $f(x)=x^3+x-1$",
+    "D. 若函数 $y=\\log_2(x^2+x+a)$ 的值域为 $\\mathbf{R}$，则 $a$ 的取值范围为 $\\left(-\\infty,\\dfrac14\\right]$"
+   ],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "以下命题正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "函数图象",
+    "奇偶性",
+    "对数值域"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "圆心角为 $\\dfrac{2\\pi}{3}$，面积 $S=\\dfrac12r^2\\theta=\\dfrac12\\cdot9\\cdot\\dfrac{2\\pi}{3}=3\\pi$。",
+   "answer": "$3\\pi$",
+   "checkpointTags": [
+    "弧度制的概念与角度互化",
+    "扇形的弧长与面积公式"
+   ],
+   "id": "mock-xhs25-math-f134-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知扇形的圆心角为 $120^\\circ$，半径为 $3$，则扇形的面积是______。",
+   "subject": "数学",
+   "tags": [
+    "扇形面积"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "零点满足 $\\sin\\left(\\omega x+\\dfrac{\\pi}{6}\\right)=\\dfrac12$。相位属于 $\\left(\\dfrac{\\pi}{6},\\omega\\pi+\\dfrac{\\pi}{6}\\right)$，其中使正弦为 $\\dfrac12$ 的相位依次为 $\\dfrac{5\\pi}{6},\\dfrac{13\\pi}{6},\\dfrac{17\\pi}{6}$。恰有两个需 $\\dfrac{13\\pi}{6}<\\omega\\pi+\\dfrac{\\pi}{6}\\leqslant\\dfrac{17\\pi}{6}$，得 $2<\\omega\\leqslant\\dfrac83$。",
+   "answer": "$\\left(2,\\dfrac83\\right]$",
+   "checkpointTags": [
+    "判断零点个数与所在区间",
+    "零点问题含参讨论",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-xhs25-math-f134-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知函数 $f(x)=2\\sin\\left(\\omega x+\\dfrac{\\pi}{6}\\right)-1$（$\\omega>0$）在 $(0,\\pi)$ 上恰有两个零点，则实数 $\\omega$ 的取值范围为______。",
+   "subject": "数学",
+   "tags": [
+    "三角函数零点",
+    "含参范围"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "第一式化为 $\\mathrm{e}^{x+1}+\\ln\\mathrm{e}^{x+1}=\\dfrac52$；第二式两边乘 $2$ 得 $y^2+\\ln(y^2)=\\dfrac52$。函数 $h(t)=t+\\ln t$ 在 $(0,+\\infty)$ 上严格递增，故 $y^2=\\mathrm{e}^{x+1}$，于是 $\\dfrac{\\mathrm{e}^x}{y^2}=\\dfrac1{\\mathrm{e}}$。",
+   "answer": "$\\dfrac{1}{\\mathrm{e}}$",
+   "checkpointTags": [
+    "条件求值与整体代换",
+    "对数的运算性质",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs25-math-f134-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知实数 $x,y$ 满足 $\\mathrm{e}^{x+1}+x=\\dfrac32$，$\\dfrac12y^2+\\ln y=\\dfrac54$，则 $\\dfrac{\\mathrm{e}^x}{y^2}=$______。",
+   "subject": "数学",
+   "tags": [
+    "整体代换",
+    "单调性"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）分子分母化简得 $a^{\\dfrac76}b^{\\dfrac16}$；括号内为 $a^{-\\dfrac32}b^{-\\dfrac32}$，其 $-\\dfrac23$ 次幂为 $ab$。相除得 $a^{\\dfrac16}b^{-\\dfrac56}$。（2）$\\log_3\\left(\\dfrac{\\sqrt[4]{27}}{3}\\right)=\\log_3 3^{-\\dfrac14}=-\\dfrac14$；方括号内 $4^{\\dfrac12\\log_2 10}=10$，$(3\\sqrt3)^{\\dfrac23}=3$，$7^{\\log_7 2}=2$，故方括号内为 $5$，$\\log_5 5=1$。结果为 $-\\dfrac14$。",
+   "answer": "（1）$a^{\\dfrac16}b^{-\\dfrac56}$；（2）$-\\dfrac14$",
+   "checkpointTags": [
+    "根式与分数指数幂",
+    "有理数指数幂的运算性质",
+    "对数化简求值",
+    "对数与指数的互化综合"
+   ],
+   "id": "mock-xhs25-math-f134-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "求下列各式的值：（1）$\\dfrac{a^{\\dfrac23}\\cdot\\sqrt{b}}{a^{-\\dfrac12}\\cdot\\sqrt[3]{b}}\\div\\left(\\dfrac{a^{-1}\\cdot\\sqrt{b^{-1}}}{b\\cdot\\sqrt{a}}\\right)^{-\\dfrac23}$（其中 $a>0$，$b>0$，注意：计算结果用分数指数幂表示）；（2）$\\log_3\\left(\\dfrac{\\sqrt[4]{27}}{3}\\right)\\cdot\\log_5\\left[4^{\\dfrac12\\log_2 10}-(3\\sqrt3)^{\\dfrac23}-7^{\\log_7 2}\\right]$。",
+   "subject": "数学",
+   "tags": [
+    "分数指数幂",
+    "对数运算"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "$A=[-3,4]$。（1）$k=2$ 时 $B=(3,5)$，$A\\cup B=[-3,5)$。（2）两条件都等价于 $B\\subseteq A$。若 $B=\\varnothing$，则 $2k-1\\geqslant k+3$，即 $k\\geqslant4$；若 $B\\neq\\varnothing$，则 $k<4$ 且 $2k-1\\geqslant-3$、$k+3\\leqslant4$，得 $-1\\leqslant k\\leqslant1$。故 $k\\in[-1,1]\\cup[4,+\\infty)$。",
+   "answer": "（1）$[-3,5)$；（2）选①或②均为 $[-1,1]\\cup[4,+\\infty)$",
+   "checkpointTags": [
+    "并集与交集",
+    "由包含关系求参数范围",
+    "充分、必要条件与集合包含的对应",
+    "空集及其性质"
+   ],
+   "id": "mock-xhs25-math-f134-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知集合 $A=\\{x\\mid -x^2+x+12\\geqslant0\\}$，集合 $B=\\{x\\mid 2k-1<x<k+3\\}$。（1）当 $k=2$ 时，求 $A\\cup B$；（2）请在下面两个条件中任选一个，作为已知条件，求实数 $k$ 的取值范围（全选按照第一个给分）。条件：①“$x\\in B$”是“$x\\in A$”的充分条件；②$B\\cap A=B$。",
+   "subject": "数学",
+   "tags": [
+    "集合运算",
+    "充分条件",
+    "子集"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）分子为 $\\cos\\alpha\\cdot\\cos\\alpha\\cdot\\tan\\alpha$，分母为 $-\\cos\\alpha$，化简得 $f(\\alpha)=-\\cos\\alpha\\tan\\alpha=-\\sin\\alpha$。（2）$\\sin\\alpha=-\\dfrac{2\\sqrt5}{5}$，由同角关系 $\\cos^2\\alpha=1-\\dfrac45=\\dfrac15$，且 $\\alpha$ 为第三象限角，得 $\\cos\\alpha=-\\dfrac{\\sqrt5}{5}$。",
+   "answer": "（1）$f(\\alpha)=-\\sin\\alpha$；（2）$\\cos\\alpha=-\\dfrac{\\sqrt5}{5}$",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-xhs25-math-f134-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知 $\\alpha$ 为第三象限角，且 $f(\\alpha)=\\dfrac{\\sin\\left(\\dfrac{\\pi}{2}-\\alpha\\right)\\cos(-\\alpha)\\tan(\\pi+\\alpha)}{\\cos(\\pi-\\alpha)}$。（1）化简 $f(\\alpha)$；（2）若 $f(\\alpha)=\\dfrac{2\\sqrt5}{5}$，求 $\\cos\\alpha$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "同角关系"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "定义域为 $(-1,1)$，且 $f(x)=\\lg(1-x^2)$。（1）$f(-x)=f(x)$，为偶函数。（2）当 $0<x_1<x_2<1$ 时 $1-x_1^2>1-x_2^2>0$，故 $f(x_1)>f(x_2)$，单调递减。（3）$\\left|\\dfrac{t}{t^2+1}\\right|\\leqslant\\dfrac12$ 且最大值 $\\dfrac12$ 可取到。$f$ 随 $|x|$ 增大而减小，故需 $\\dfrac1m$ 在定义域内且 $\\left|\\dfrac1m\\right|\\geqslant\\dfrac12$，即 $1<|m|\\leqslant2$，得 $m\\in[-2,-1)\\cup(1,2]$。",
+   "answer": "（1）偶函数；（2）在 $(0,1)$ 上单调递减；（3）$m\\in[-2,-1)\\cup(1,2]$",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "单调性的证明（定义法五步）",
+    "对数型复合函数的单调性与最值",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-xhs25-math-f134-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知函数 $f(x)=\\lg(1+x)+\\lg(1-x)$。（1）判断 $f(x)$ 的奇偶性，并说明理由；（2）判断 $f(x)$ 在 $(0,1)$ 上的单调性，并证明你的判断；（3）对任意 $t\\in\\mathbf{R}$，若 $f\\left(\\dfrac{t}{t^2+1}\\right)\\geqslant f\\left(\\dfrac1m\\right)$ 恒成立，求实数 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "对数函数",
+    "奇偶性",
+    "单调性",
+    "恒成立"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）由 $\\dfrac{\\pi}{3}+2k\\pi\\leqslant2x+\\dfrac{\\pi}{6}\\leqslant\\dfrac{2\\pi}{3}+2k\\pi$ 得 $k\\pi+\\dfrac{\\pi}{12}\\leqslant x\\leqslant k\\pi+\\dfrac{\\pi}{4}$。（2）$g(x)=\\cos\\left(2x+\\dfrac{2\\pi}{3}\\right)=-\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)=-f(x)$。不等式化为 $f(x_1)<f(x_2)$，即 $f$ 在 $[t,0]$ 上严格递增。$f$ 含 $0$ 的递增区间为 $\\left[-\\dfrac{\\pi}{3},\\dfrac{\\pi}{6}\\right]$，故 $t\\geqslant-\\dfrac{\\pi}{3}$，最小值为 $-\\dfrac{\\pi}{3}$。",
+   "answer": "（1）$\\left[k\\pi+\\dfrac{\\pi}{12},k\\pi+\\dfrac{\\pi}{4}\\right]$（$k\\in\\mathbf{Z}$）；（2）$t$ 的最小值为 $-\\dfrac{\\pi}{3}$",
+   "checkpointTags": [
+    "正弦、余弦函数的单调性与最值",
+    "三角函数性质的综合应用（含参）",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "mock-xhs25-math-f134-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f134",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f134 页图逐页转录；原卷无答案页，独立求解",
+   "stem": "已知函数 $f(x)=\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)$，其中 $x\\in\\mathbf{R}$。（1）求使 $f(x)\\geqslant\\dfrac{\\sqrt3}{2}$ 成立的 $x$ 取值范围；（2）若函数 $g(x)=\\cos\\left(2x+\\dfrac{2\\pi}{3}\\right)$，且对任意的 $x_1,x_2\\in[t,0]$，当 $x_1<x_2$ 时，都有 $f(x_1)-f(x_2)<g(x_1)-g(x_2)$ 成立，求实数 $t$ 的最小值。",
+   "subject": "数学",
+   "tags": [
+    "三角不等式",
+    "单调区间"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

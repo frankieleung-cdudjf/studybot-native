@@ -1,0 +1,399 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs25-phys-f136",
+  "province": "未注明",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "汽车做曲线运动，合力有指向圆心的法向分量（垂直桥面向下）；减速上坡，切向加速度沿桥面向下。合力为两分量之和，指向左下方，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "汽车过桥（拱形、凹形）",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"360\" height=\"205\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><g transform=\"translate(0,0)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L55 17\"/><path d=\"M55 17 l10 0 l4 8\"/></g><text x=\"15\" y=\"55\" fill=\"black\" stroke=\"none\">A</text><g transform=\"translate(175,0)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L131 73\"/><path d=\"M131 73 l-10 0 l4 8\"/></g><text x=\"190\" y=\"55\" fill=\"black\" stroke=\"none\">B</text><g transform=\"translate(0,95)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L68 83\"/><path d=\"M68 83 l8 0 l4 8\"/></g><text x=\"15\" y=\"150\" fill=\"black\" stroke=\"none\">C</text><g transform=\"translate(175,95)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L123 13\"/><path d=\"M123 13 l-10 0 l4 8\"/></g><text x=\"190\" y=\"150\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"360\" height=\"205\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><g transform=\"translate(0,0)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L55 17\"/><path d=\"M55 17 l10 0 l4 8\"/></g><text x=\"15\" y=\"55\" fill=\"black\" stroke=\"none\">A</text><g transform=\"translate(175,0)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L131 73\"/><path d=\"M131 73 l-10 0 l4 8\"/></g><text x=\"190\" y=\"55\" fill=\"black\" stroke=\"none\">B</text><g transform=\"translate(0,95)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L68 83\"/><path d=\"M68 83 l8 0 l4 8\"/></g><text x=\"15\" y=\"150\" fill=\"black\" stroke=\"none\">C</text><g transform=\"translate(175,95)\"><path d=\"M20 82 Q95 15 170 82\"/><rect x=\"72\" y=\"38\" width=\"42\" height=\"20\" transform=\"rotate(-18 93 48)\"/><path d=\"M93 45 L123 13\"/><path d=\"M123 13 l-10 0 l4 8\"/></g><text x=\"190\" y=\"150\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q01",
+   "no": "1",
+   "options": [
+    "A. 合力指向左上方",
+    "B. 合力指向右下方（垂直桥面向下）",
+    "C. 合力指向左下方，介于沿桥面向下与垂直桥面向下之间",
+    "D. 合力指向右上方"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 4,
+   "source": "f136 小红书25批第1页",
+   "stem": "汽车在圆形拱形桥上进行性能测试，图中汽车正在减速上坡（沿桥面向右上方运动），则汽车此时所受合力 $F$ 的画法合理的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "曲线运动",
+    "合力方向",
+    "拱形桥"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "上坡需克服重力沿坡面分量，功率不变时牵引力须增大、速度减小直至新的平衡速度，非匀减速且小于水平速度；维持速度不变则牵引力增大，由 $P=Fv$ 功率须增大，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "功率与平均功率",
+    "功的定义与公式 W=Flcosα"
+   ],
+   "id": "mock-xhs25-phys-f136-q02",
+   "no": "2",
+   "options": [
+    "A. 若维持汽车的输出功率不变，汽车的速度不变",
+    "B. 若维持汽车的输出功率不变，汽车将做匀减速直线运动",
+    "C. 若维持汽车的输出功率不变，经过足够长的坡路，汽车仍能以水平面上的速度大小运动",
+    "D. 若维持汽车的速度大小不变，需要增大汽车的输出功率"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 4,
+   "source": "f136 小红书25批第1页",
+   "stem": "汽车正在水平路面匀速行驶，然后驶上坡路。设水平路面与上坡路面对汽车的阻力大小相等。关于上坡过程下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "功率",
+    "机车上坡"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "周期比 $T_B:T_A=2t_2:t_1=2\\sqrt{2}:1$，A 错。由引力最大值与最小值之比得 A 远、近距离比为 $2:1$，B 为 $3:1$；由开普勒第三定律半长轴比 $a_B:a_A=2:1$。设 A 近距离为 $x$，则 A 远距离 $2x$、$a_A=\\dfrac{3x}{2}$，$a_B=3x$，B 近距离 $\\dfrac{3x}{2}$、远距离 $\\dfrac{9x}{2}$。故 $r_A$ 最大与 $r_B$ 最小之比 $2x:\\dfrac{3x}{2}=4:3$，B 对；C 应为 $2:9$。由最大引力 $8F$ 与 $9F$ 及近距离得质量比 $32:81$，D 错。",
+   "answer": "B",
+   "checkpointTags": [
+    "开普勒三定律及其应用",
+    "万有引力定律的内容与公式",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 175 L55 25 M55 175 L335 175\"/><path d=\"M55 45 Q110 165 190 160 Q255 155 285 45 Q305 95 330 130\"/><path d=\"M55 130 Q85 45 115 130 Q145 45 175 130 Q205 45 235 130 Q265 45 295 130\" stroke=\"#a33\"/><path d=\"M45 45 H285 M45 60 H250 M45 130 H295 M45 145 H190\" stroke-dasharray=\"4 4\"/><text x=\"60\" y=\"22\" fill=\"black\" stroke=\"none\">引力大小</text><text x=\"310\" y=\"195\" fill=\"black\" stroke=\"none\">时间</text><text x=\"25\" y=\"50\" fill=\"black\" stroke=\"none\">9F</text><text x=\"25\" y=\"65\" fill=\"black\" stroke=\"none\">8F</text><text x=\"25\" y=\"135\" fill=\"black\" stroke=\"none\">2F</text><text x=\"32\" y=\"150\" fill=\"black\" stroke=\"none\">F</text><text x=\"108\" y=\"195\" fill=\"black\" stroke=\"none\">t₁</text><text x=\"150\" y=\"195\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"185\" y=\"195\" fill=\"black\" stroke=\"none\">2t₁</text><text x=\"255\" y=\"195\" fill=\"black\" stroke=\"none\">2t₂</text><text x=\"292\" y=\"195\" fill=\"black\" stroke=\"none\">3t₁</text><text x=\"238\" y=\"82\" fill=\"black\" stroke=\"none\">A</text><text x=\"298\" y=\"82\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 175 L55 25 M55 175 L335 175\"/><path d=\"M55 45 Q110 165 190 160 Q255 155 285 45 Q305 95 330 130\"/><path d=\"M55 130 Q85 45 115 130 Q145 45 175 130 Q205 45 235 130 Q265 45 295 130\" stroke=\"#a33\"/><path d=\"M45 45 H285 M45 60 H250 M45 130 H295 M45 145 H190\" stroke-dasharray=\"4 4\"/><text x=\"60\" y=\"22\" fill=\"black\" stroke=\"none\">引力大小</text><text x=\"310\" y=\"195\" fill=\"black\" stroke=\"none\">时间</text><text x=\"25\" y=\"50\" fill=\"black\" stroke=\"none\">9F</text><text x=\"25\" y=\"65\" fill=\"black\" stroke=\"none\">8F</text><text x=\"25\" y=\"135\" fill=\"black\" stroke=\"none\">2F</text><text x=\"32\" y=\"150\" fill=\"black\" stroke=\"none\">F</text><text x=\"108\" y=\"195\" fill=\"black\" stroke=\"none\">t₁</text><text x=\"150\" y=\"195\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"185\" y=\"195\" fill=\"black\" stroke=\"none\">2t₁</text><text x=\"255\" y=\"195\" fill=\"black\" stroke=\"none\">2t₂</text><text x=\"292\" y=\"195\" fill=\"black\" stroke=\"none\">3t₁</text><text x=\"238\" y=\"82\" fill=\"black\" stroke=\"none\">A</text><text x=\"298\" y=\"82\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q04",
+   "no": "4",
+   "options": [
+    "A. B 与 A 的绕行周期之比为 $\\sqrt{2}:1$",
+    "B. $r_A$ 的最大值与 $r_B$ 的最小值之比为 $4:3$",
+    "C. $r_A$ 的最小值与 $r_B$ 的最大值之比为 $1:3$",
+    "D. 卫星 A 与卫星 B 的质量之比为 $16:27$"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 4,
+   "source": "f136 小红书25批第2页",
+   "stem": "某行星的卫星 A、B 绕以该行星为焦点的椭圆轨道运行，作用于 A、B 的引力随时间变化的图像中：A（红线）引力在 $2F$ 与 $8F$ 之间周期变化，周期为 $t_1$；B（黑线）引力在 $F$ 与 $9F$ 之间变化，周期为 $2t_2$，其中 $t_2=\\sqrt{2}t_1$。行星到卫星 A、B 轨道上点的距离分别记为 $r_A$、$r_B$，假设 A、B 只受到行星的引力，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "椭圆轨道",
+    "开普勒第三定律",
+    "图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "轻杆可推可拉：最高点速度较小时杆向上支持、速度较大时杆向下拉，A 对。最低点杆作用力向上且随速度增大而增大，B、D 错；最高点作用力大小随速度变化非单调减小，C 错。",
+   "answer": "A",
+   "checkpointTags": [
+    "轻杆模型（最高点 v 可为 0 的两种情形）",
+    "竖直面圆周的动力学与能量综合",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><circle cx=\"180\" cy=\"105\" r=\"72\" stroke-dasharray=\"6 4\"/><path d=\"M180 105 L180 33\"/><circle cx=\"180\" cy=\"33\" r=\"7\" fill=\"#f7c873\"/><text x=\"188\" y=\"35\" fill=\"black\" stroke=\"none\">A</text><text x=\"186\" y=\"110\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><circle cx=\"180\" cy=\"105\" r=\"72\" stroke-dasharray=\"6 4\"/><path d=\"M180 105 L180 33\"/><circle cx=\"180\" cy=\"33\" r=\"7\" fill=\"#f7c873\"/><text x=\"188\" y=\"35\" fill=\"black\" stroke=\"none\">A</text><text x=\"186\" y=\"110\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q05",
+   "no": "5",
+   "options": [
+    "A. 在最高点，杆对重物的作用力可能向上，也可能向下",
+    "B. 在最低点，杆对重物的作用力可能向上，也可能向下",
+    "C. 在最高点，速度越大，杆对重物的作用力越小",
+    "D. 在最低点，速度越大，杆对重物的作用力越小"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 4,
+   "source": "f136 小红书25批第3页",
+   "stem": "在轻杆 $OA$ 的 $A$ 端固定一个可视为质点的重物，轻杆以 $O$ 点为圆心在竖直平面内做圆周运动。下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "轻杆模型",
+    "竖直圆周"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A 落地前系统机械能守恒：$(3-1)g\\times0.4=\\dfrac{1}{2}(3+1)v²$，得 $v=2\\ \\mathrm{m/s}$，此时 B 已上升 $0.4\\ \\mathrm{m}$；绳松弛后 B 竖直上抛再上升 $\\dfrac{v²}{2g}=0.2\\ \\mathrm{m}$，最大高度 $0.6\\ \\mathrm{m}$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "系统（连接体、弹簧）的机械能守恒",
+    "重力做功与路径无关",
+    "动能定理的内容与推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M180 25 L300 25\"/><circle cx=\"225\" cy=\"48\" r=\"24\"/><path d=\"M201 48 L201 160 M249 48 L249 125\"/><circle cx=\"249\" cy=\"133\" r=\"9\"/><circle cx=\"201\" cy=\"166\" r=\"9\" fill=\"#888\"/><path d=\"M35 178 L330 178\"/><path d=\"M275 70 L275 166\" stroke-dasharray=\"4 4\"/><text x=\"262\" y=\"130\" fill=\"black\" stroke=\"none\">A</text><text x=\"178\" y=\"170\" fill=\"black\" stroke=\"none\">B</text><text x=\"282\" y=\"125\" fill=\"black\" stroke=\"none\">h</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M180 25 L300 25\"/><circle cx=\"225\" cy=\"48\" r=\"24\"/><path d=\"M201 48 L201 160 M249 48 L249 125\"/><circle cx=\"249\" cy=\"133\" r=\"9\"/><circle cx=\"201\" cy=\"166\" r=\"9\" fill=\"#888\"/><path d=\"M35 178 L330 178\"/><path d=\"M275 70 L275 166\" stroke-dasharray=\"4 4\"/><text x=\"262\" y=\"130\" fill=\"black\" stroke=\"none\">A</text><text x=\"178\" y=\"170\" fill=\"black\" stroke=\"none\">B</text><text x=\"282\" y=\"125\" fill=\"black\" stroke=\"none\">h</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q06",
+   "no": "6",
+   "options": [
+    "A. $1.2\\ \\mathrm{m}$",
+    "B. $0.8\\ \\mathrm{m}$",
+    "C. $0.6\\ \\mathrm{m}$",
+    "D. $0.4\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 4,
+   "source": "f136 小红书25批第3页",
+   "stem": "一足够长的轻绳跨过轻质定滑轮，绳的两端各系一个小球 A 和 B，A 球质量为 $3\\ \\mathrm{kg}$，B 球质量为 $1\\ \\mathrm{kg}$。先用手托住 A 球，使两边轻绳刚好竖直绷紧，此时 A 球离地面高度 $h=0.4\\ \\mathrm{m}$，B 球静止于地面。忽略一切阻力，$g=10\\ \\mathrm{m/s^2}$。现无初速度释放 A 球，则 B 球上升的最大高度为（　　）",
+   "subject": "物理",
+   "tags": [
+    "系统机械能守恒",
+    "竖直上抛"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由图像弹簧劲度系数 $k=\\dfrac{mg}{x_0}$。重力势能与弹性势能之和在平衡位置 $x=h+x_0$ 最小、动能最大，最大值 $mg(h+x_0)-\\dfrac{1}{2}kx_0^2=mgh+\\dfrac{1}{2}mgx_0$，D 对、A 错。最低点弹性势能等于重力势能减少量 $mg(h+x_{max})$，$x_{max}$ 一般不等于 $2x_0$，最大弹力也不恒为 $2mg$。",
+   "answer": "D",
+   "checkpointTags": [
+    "弹性势能与弹力做功",
+    "机械能的概念",
+    "动能定理的内容与推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><circle cx=\"95\" cy=\"35\" r=\"11\"/><path d=\"M95 55 L95 145\"/><path d=\"M78 82 q17-12 34 0 q-17 12-34 0 q17-12 34 0 q-17 12-34 0\"/><path d=\"M55 160 L140 160\"/><path d=\"M205 165 L205 35 M205 165 L335 165\"/><path d=\"M235 165 L325 65\"/><path d=\"M235 165 L235 105 M205 105 L275 105\" stroke-dasharray=\"4 4\"/><text x=\"72\" y=\"32\" fill=\"black\" stroke=\"none\">O</text><text x=\"112\" y=\"72\" fill=\"black\" stroke=\"none\">h</text><text x=\"62\" y=\"182\" fill=\"black\" stroke=\"none\">力传感器</text><text x=\"192\" y=\"32\" fill=\"black\" stroke=\"none\">F</text><text x=\"330\" y=\"185\" fill=\"black\" stroke=\"none\">x</text><text x=\"172\" y=\"112\" fill=\"black\" stroke=\"none\">mg</text><text x=\"228\" y=\"185\" fill=\"black\" stroke=\"none\">h</text><text x=\"272\" y=\"185\" fill=\"black\" stroke=\"none\">h+x₀</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><circle cx=\"95\" cy=\"35\" r=\"11\"/><path d=\"M95 55 L95 145\"/><path d=\"M78 82 q17-12 34 0 q-17 12-34 0 q17-12 34 0 q-17 12-34 0\"/><path d=\"M55 160 L140 160\"/><path d=\"M205 165 L205 35 M205 165 L335 165\"/><path d=\"M235 165 L325 65\"/><path d=\"M235 165 L235 105 M205 105 L275 105\" stroke-dasharray=\"4 4\"/><text x=\"72\" y=\"32\" fill=\"black\" stroke=\"none\">O</text><text x=\"112\" y=\"72\" fill=\"black\" stroke=\"none\">h</text><text x=\"62\" y=\"182\" fill=\"black\" stroke=\"none\">力传感器</text><text x=\"192\" y=\"32\" fill=\"black\" stroke=\"none\">F</text><text x=\"330\" y=\"185\" fill=\"black\" stroke=\"none\">x</text><text x=\"172\" y=\"112\" fill=\"black\" stroke=\"none\">mg</text><text x=\"228\" y=\"185\" fill=\"black\" stroke=\"none\">h</text><text x=\"272\" y=\"185\" fill=\"black\" stroke=\"none\">h+x₀</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q07",
+   "no": "7",
+   "options": [
+    "A. 当 $x=h$ 时，小球重力势能与弹簧弹性势能之和最小",
+    "B. 力传感器示数的最大值等于 $2mg$",
+    "C. 小球运动到最低点时，弹簧的弹性势能为 $mg(h+2x_0)$",
+    "D. 小球动能的最大值为 $mgh+\\dfrac{1}{2}mgx_0$"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 4,
+   "source": "f136 小红书25批第4页",
+   "stem": "轻弹簧竖直放置，下端连接固定在水平地面上的力传感器。质量为 $m$ 的小球从离弹簧上端高 $h$ 处静止释放。以释放点为原点 $O$、竖直向下为 $x$ 轴正方向，力传感器记录的弹簧弹力大小 $F$ 随下落距离 $x$ 的图像为：$x<h$ 时 $F=0$，其后 $F$ 随 $x$ 线性增大，且 $x=h+x_0$ 时 $F=mg$。不计空气阻力，重力加速度为 $g$。以下说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "弹簧",
+    "弹性势能",
+    "图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A 中不存在真实的离心力，是向心力不足的离心现象；B 速度小于设计速度时内轨受挤压，磨损不一定小；C 合外力方向始终指向圆心、不断变化；D 最低点 $N-mg=\\dfrac{mv²}{R}$，速度越大压力越大。选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "离心现象及其应用、危害",
+    "汽车过桥（拱形、凹形）",
+    "曲线运动的速度方向与产生条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><circle cx=\"70\" cy=\"75\" r=\"42\"/><path d=\"M70 33 q30 20 8 42 q-25 25 8 42\"/><path d=\"M155 130 Q225 55 300 130\"/><rect x=\"205\" y=\"72\" width=\"42\" height=\"20\"/><path d=\"M35 185 Q180 145 335 185\"/><rect x=\"160\" y=\"150\" width=\"48\" height=\"22\" fill=\"#f7c873\"/><text x=\"62\" y=\"140\" fill=\"black\" stroke=\"none\">甲</text><text x=\"215\" y=\"145\" fill=\"black\" stroke=\"none\">乙·火车弯道</text><text x=\"175\" y=\"195\" fill=\"black\" stroke=\"none\">丁·凹形桥</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><circle cx=\"70\" cy=\"75\" r=\"42\"/><path d=\"M70 33 q30 20 8 42 q-25 25 8 42\"/><path d=\"M155 130 Q225 55 300 130\"/><rect x=\"205\" y=\"72\" width=\"42\" height=\"20\"/><path d=\"M35 185 Q180 145 335 185\"/><rect x=\"160\" y=\"150\" width=\"48\" height=\"22\" fill=\"#f7c873\"/><text x=\"62\" y=\"140\" fill=\"black\" stroke=\"none\">甲</text><text x=\"215\" y=\"145\" fill=\"black\" stroke=\"none\">乙·火车弯道</text><text x=\"175\" y=\"195\" fill=\"black\" stroke=\"none\">丁·凹形桥</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q08",
+   "no": "8",
+   "options": [
+    "A. 图甲，制作棉花糖时，糖水因为受到离心力而被甩出去",
+    "B. 图乙，火车轨道的外轨略高于内轨，火车拐弯时速度越小，对轨道磨损不一定越小",
+    "C. 图丙，该自行车在赛道上做匀速圆周运动，所受的合外力不变",
+    "D. 图丁，在一座凹形桥的最低点，同一辆车子速度越大，对桥面压力就越大"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 6,
+   "source": "f136 小红书25批第4页",
+   "stem": "下面四幅图用曲线运动知识描述正确的是（　　）甲：制作棉花糖；乙：火车在外轨略高于内轨的弯道上转弯；丙：自行车在倾斜赛道上做匀速圆周运动；丁：汽车过凹形桥最低点。",
+   "subject": "物理",
+   "tags": [
+    "离心现象",
+    "火车转弯",
+    "凹形桥"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $h=\\dfrac{1}{2}gt^2$ 得 $g=\\dfrac{2h}{t^2}$；月球质量应为 $M=\\dfrac{gR^2}{G}=\\dfrac{2hR^2}{Gt^2}$，B 漏了一个 $R$。第一宇宙速度 $v=\\sqrt{gR}=\\sqrt{\\dfrac{2hR}{t^2}}$。D 式是近月卫星周期而非月球绕地球周期。选 AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "天体表面与高空的重力加速度",
+    "第一宇宙速度的推导与双重意义",
+    "黄金代换 GM=gR²"
+   ],
+   "id": "mock-xhs25-phys-f136-q09",
+   "no": "9",
+   "options": [
+    "A. 月球表面重力加速度为 $g=\\dfrac{2h}{t^2}$",
+    "B. 月球质量为 $M=\\dfrac{2Rh}{Gt^2}$",
+    "C. 月球表面的第一宇宙速度为 $v=\\sqrt{\\dfrac{2hR}{t^2}}$",
+    "D. 月球绕地球周期为 $T=2\\pi\\sqrt{\\dfrac{Rt^2}{2h}}$"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 6,
+   "source": "f136 小红书25批第5页",
+   "stem": "嫦娥六号探测器落到月球表面过程中先悬停选定着陆点，然后缓慢竖直下降，距月面 $h$ 高度时发动机关闭，以自由落体方式到达月面，测得下落时间为 $t$。已知月球半径为 $R$，万有引力常量为 $G$，忽略关闭发动机时探测器的速度，则（　　）",
+   "subject": "物理",
+   "tags": [
+    "表面重力加速度",
+    "第一宇宙速度",
+    "黄金代换"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "物块最终随传送带以 $v_2$ 沿斜面向上运动，传送带上表面向上运动即顺时针，A 对。加速上行阶段摩擦力沿斜面向上且大于重力分量，$\\mu mg\\cos\\theta>mg\\sin\\theta$，B 对。C 式是动能变化量，传送带做功还须计重力做功，C 错。机械能变化等于摩擦力做功，故克服摩擦力做功等于机械能减少量，D 对。选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "传送带模型初步",
+    "动能定理的内容与推导",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M45 150 L215 70\"/><circle cx=\"45\" cy=\"150\" r=\"18\"/><circle cx=\"215\" cy=\"70\" r=\"18\"/><rect x=\"118\" y=\"88\" width=\"34\" height=\"22\" transform=\"rotate(-25 135 99)\" fill=\"#f3d9c8\"/><path d=\"M255 165 L255 30 M255 125 L345 125\"/><path d=\"M262 160 L292 78 L345 78\"/><text x=\"70\" y=\"165\" fill=\"black\" stroke=\"none\">θ</text><text x=\"118\" y=\"150\" fill=\"black\" stroke=\"none\">图a</text><text x=\"282\" y=\"150\" fill=\"black\" stroke=\"none\">图b</text><text x=\"238\" y=\"82\" fill=\"black\" stroke=\"none\">v₂</text><text x=\"222\" y=\"162\" fill=\"black\" stroke=\"none\">-v₁</text><text x=\"292\" y=\"145\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"345\" y=\"145\" fill=\"black\" stroke=\"none\">t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M45 150 L215 70\"/><circle cx=\"45\" cy=\"150\" r=\"18\"/><circle cx=\"215\" cy=\"70\" r=\"18\"/><rect x=\"118\" y=\"88\" width=\"34\" height=\"22\" transform=\"rotate(-25 135 99)\" fill=\"#f3d9c8\"/><path d=\"M255 165 L255 30 M255 125 L345 125\"/><path d=\"M262 160 L292 78 L345 78\"/><text x=\"70\" y=\"165\" fill=\"black\" stroke=\"none\">θ</text><text x=\"118\" y=\"150\" fill=\"black\" stroke=\"none\">图a</text><text x=\"282\" y=\"150\" fill=\"black\" stroke=\"none\">图b</text><text x=\"238\" y=\"82\" fill=\"black\" stroke=\"none\">v₂</text><text x=\"222\" y=\"162\" fill=\"black\" stroke=\"none\">-v₁</text><text x=\"292\" y=\"145\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"345\" y=\"145\" fill=\"black\" stroke=\"none\">t</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q10",
+   "no": "10",
+   "options": [
+    "A. 传送带沿顺时针方向运动",
+    "B. 若物块与传送带间的动摩擦因数为 $\\mu$，则 $\\mu>\\tan\\theta$",
+    "C. $0\\sim t_2$ 时间内，传送带对物块做的功为 $\\dfrac{1}{2}m(v_2^2-v_1^2)$",
+    "D. 物块克服摩擦力做的功一定等于物块机械能的减少量"
+   ],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 6,
+   "source": "f136 小红书25批第5页",
+   "stem": "足够长的传送带与水平面的倾角为 $\\theta$，以一定的速度匀速运动。某时刻在传送带上放上一个具有一定初速度的物块，以此时为 $t=0$ 时刻，物块速度随时间变化的图像（沿传送带向上为正）为：初速度为 $-v_1$，速度线性增大，$t_1$ 时刻为零，$t_2$ 时刻达到 $v_2$ 后保持不变，其中 $v_1>v_2$。传送带速度保持不变，则下列判断正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "传送带",
+    "v-t图像",
+    "功能关系"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)A、B 始终同高说明竖直方向同为自由落体，水平等时等距说明水平匀速，选 C。(2)挡板不必等间距，钢球每次须从同一位置释放，原点为斜槽末端球心投影，选 C。(3)竖直方向 $y_2-y_1=gT^2$，水平方向 $x=v_0T$，消去 $T$ 得 $v_0=x\\sqrt{\\dfrac{g}{y_2-y_1}}$。",
+   "answer": "(1)C；(2)C；(3)$x\\sqrt{\\dfrac{g}{y_2-y_1}}$",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛的位移规律",
+    "平抛的速度规律与速度偏角、位移偏角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 40 L55 165 M35 165 L180 165\"/><circle cx=\"72\" cy=\"48\" r=\"8\" fill=\"#cfe3f5\"/><circle cx=\"48\" cy=\"48\" r=\"8\" fill=\"#f3d9c8\"/><path d=\"M72 56 Q120 65 150 165\" stroke-dasharray=\"5 4\"/><circle cx=\"205\" cy=\"42\" r=\"4\"/><circle cx=\"219\" cy=\"47\" r=\"4\"/><circle cx=\"233\" cy=\"62\" r=\"4\"/><circle cx=\"247\" cy=\"87\" r=\"4\"/><circle cx=\"261\" cy=\"122\" r=\"4\"/><circle cx=\"275\" cy=\"167\" r=\"4\"/><circle cx=\"289\" cy=\"222\" r=\"4\"/><text x=\"75\" y=\"40\" fill=\"black\" stroke=\"none\">A</text><text x=\"28\" y=\"40\" fill=\"black\" stroke=\"none\">B</text><text x=\"200\" y=\"30\" fill=\"black\" stroke=\"none\">频闪轨迹</text><text x=\"250\" y=\"175\" fill=\"black\" stroke=\"none\">A、B、C等距</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 40 L55 165 M35 165 L180 165\"/><circle cx=\"72\" cy=\"48\" r=\"8\" fill=\"#cfe3f5\"/><circle cx=\"48\" cy=\"48\" r=\"8\" fill=\"#f3d9c8\"/><path d=\"M72 56 Q120 65 150 165\" stroke-dasharray=\"5 4\"/><circle cx=\"205\" cy=\"42\" r=\"4\"/><circle cx=\"219\" cy=\"47\" r=\"4\"/><circle cx=\"233\" cy=\"62\" r=\"4\"/><circle cx=\"247\" cy=\"87\" r=\"4\"/><circle cx=\"261\" cy=\"122\" r=\"4\"/><circle cx=\"275\" cy=\"167\" r=\"4\"/><circle cx=\"289\" cy=\"222\" r=\"4\"/><text x=\"75\" y=\"40\" fill=\"black\" stroke=\"none\">A</text><text x=\"28\" y=\"40\" fill=\"black\" stroke=\"none\">B</text><text x=\"200\" y=\"30\" fill=\"black\" stroke=\"none\">频闪轨迹</text><text x=\"250\" y=\"175\" fill=\"black\" stroke=\"none\">A、B、C等距</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 6,
+   "source": "f136 小红书25批第6页",
+   "stem": "探究平抛运动的特点。(1)用小锤击打弹性金属片，A 球沿水平方向抛出，同时 B 球自由落下，频闪照相记录两球在不同时刻的位置：两球始终同高，A 球相邻相等时间内水平间距相等。以下说法合理的是____。A. 仅可判断 A 球竖直方向做自由落体运动 B. 仅可判断 A 球竖直方向做匀速直线运动 C. 可判断 A 球竖直方向做自由落体运动，水平方向做匀速直线运动。(2)用斜槽与可调挡板装置探究平抛运动特点时，下面说法合理的是____。A. 挡板高度必须等间距变化 B. 每次可从斜槽上不同的位置无初速度释放钢球 C. 在白纸上记录斜槽末端小球球心的位置 $O$，作为所建坐标系的原点。(3)频闪轨迹图中 A、B、C 是连续三次摄影时小球的位置，$AB$ 和 $BC$ 的水平间距相等且均为 $x$，竖直间距分别是 $y_1$ 和 $y_2$，则平抛的初速度大小为____（当地重力加速度为 $g$，用上述字母表示）。",
+   "subject": "物理",
+   "tags": [
+    "平抛实验",
+    "频闪照相"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)应先接通电源后释放纸带；质量在等式两边约去可不测；起点不必为第一个点，选 B。(2)$v_C=\\dfrac{0.2600-0.1800}{2\\times0.02}=2.00\\ \\mathrm{m/s}$，$\\Delta E_k=\\dfrac{1}{2}\\times0.500\\times2.00^2=1.00\\ \\mathrm{J}$；$\\Delta E_p=mgh_C=0.500\\times9.80\\times0.2181\\approx1.07\\ \\mathrm{J}$。(3)还须图线斜率等于 $g$，仅过原点不够，不合理。",
+   "answer": "(1)B；(2)$1.00$；$1.07$；(3)不合理",
+   "checkpointTags": [
+    "实验原理与器材选择（纸带、重物）",
+    "速度测量与机械能的计算（不用公式 v=√2gh 的原因）",
+    "实验注意事项与改进"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 25 L70 170 M40 170 L130 170\"/><rect x=\"75\" y=\"72\" width=\"48\" height=\"30\"/><path d=\"M112 25 L112 135\"/><rect x=\"100\" y=\"135\" width=\"24\" height=\"22\" fill=\"#888\"/><path d=\"M165 95 L345 95 M165 125 L345 125\"/><circle cx=\"185\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"213\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"241\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"269\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"297\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"325\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"78\" y=\"62\" fill=\"black\" stroke=\"none\">打点计时器</text><text x=\"128\" y=\"155\" fill=\"black\" stroke=\"none\">重锤</text><text x=\"172\" y=\"88\" fill=\"black\" stroke=\"none\">O</text><text x=\"225\" y=\"88\" fill=\"black\" stroke=\"none\">A B C D E</text><text x=\"275\" y=\"145\" fill=\"black\" stroke=\"none\">单位:cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 25 L70 170 M40 170 L130 170\"/><rect x=\"75\" y=\"72\" width=\"48\" height=\"30\"/><path d=\"M112 25 L112 135\"/><rect x=\"100\" y=\"135\" width=\"24\" height=\"22\" fill=\"#888\"/><path d=\"M165 95 L345 95 M165 125 L345 125\"/><circle cx=\"185\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"213\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"241\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"269\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"297\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"325\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"78\" y=\"62\" fill=\"black\" stroke=\"none\">打点计时器</text><text x=\"128\" y=\"155\" fill=\"black\" stroke=\"none\">重锤</text><text x=\"172\" y=\"88\" fill=\"black\" stroke=\"none\">O</text><text x=\"225\" y=\"88\" fill=\"black\" stroke=\"none\">A B C D E</text><text x=\"275\" y=\"145\" fill=\"black\" stroke=\"none\">单位:cm</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 8,
+   "source": "f136 小红书25批第6页",
+   "stem": "用打点计时器装置做“验证机械能守恒定律”实验，所用计时器为电火花打点计时器。(1)下列说法正确的是（　　）A. 必须在接通电源的同时释放纸带 B. 利用本装置验证机械能守恒定律，可以不测量重物的质量 C. 必须选择纸带上打出的第一个点作为起点。(2)纸带上 O 是重锤刚释放时所打的点，连续五点 A、B、C、D、E 到 O 点的距离依次为 $14.59$、$18.00$、$21.81$、$26.00$、$30.59$（单位：cm）。交流电源频率为 $50\\ \\mathrm{Hz}$，重锤质量为 $500\\ \\mathrm{g}$，当地重力加速度为 $9.80\\ \\mathrm{m/s^2}$。在打 O 点到 C 点的时间内，重锤动能的增加量 $\\Delta E_k=$____ J，重锤重力势能的减少量 $\\Delta E_p=$____ J（保留三位有效数字）。(3)求出各点速度 $v$ 后作出 $\\dfrac{1}{2}v²$-$h$ 图像，图线通过坐标原点。该同学认为只要图线通过坐标原点就可以判定机械能守恒，该分析____（选填“合理”或“不合理”）。",
+   "subject": "物理",
+   "tags": [
+    "验证机械能守恒",
+    "纸带数据处理"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$r=R+L\\sin37^\\circ=0.2+0.3=0.5\\ \\mathrm{m}$。(2)由 $mg\\tan\\theta=\\dfrac{mv²}{r}$ 得 $v=\\sqrt{gr\\tan37^\\circ}=\\dfrac{\\sqrt{15}}{2}\\ \\mathrm{m/s}$。(3)$53^\\circ$ 时 $r_2=0.2+0.5\\times0.8=0.6\\ \\mathrm{m}$，$v_2^2=gr_2\\tan53^\\circ=8\\ \\mathrm{m^2/s^2}$；配重升高 $L(\\cos37^\\circ-\\cos53^\\circ)=0.1\\ \\mathrm{m}$。绳做功等于动能与重力势能增量之和：$\\dfrac{1}{2}m(v_2^2-v²)+mg\\times0.1=1.5625\\ \\mathrm{J}$，约 $1.56\\ \\mathrm{J}$。",
+   "answer": "(1)$0.5\\ \\mathrm{m}$；(2)$\\dfrac{\\sqrt{15}}{2}\\ \\mathrm{m/s}$（约 $1.94\\ \\mathrm{m/s}$）；(3)约 $1.56\\ \\mathrm{J}$",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "用动能定理求变力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><ellipse cx=\"205\" cy=\"72\" rx=\"72\" ry=\"26\"/><path d=\"M205 20 L205 180\" stroke-dasharray=\"5 4\"/><path d=\"M140 82 L92 155\"/><circle cx=\"88\" cy=\"162\" r=\"9\" fill=\"#888\"/><ellipse cx=\"205\" cy=\"160\" rx=\"118\" ry=\"28\" stroke-dasharray=\"6 4\"/><path d=\"M140 82 L140 125\" stroke-dasharray=\"4 4\"/><text x=\"128\" y=\"78\" fill=\"black\" stroke=\"none\">P</text><text x=\"202\" y=\"68\" fill=\"black\" stroke=\"none\">O</text><text x=\"168\" y=\"62\" fill=\"black\" stroke=\"none\">R</text><text x=\"118\" y=\"112\" fill=\"black\" stroke=\"none\">θ</text><text x=\"45\" y=\"180\" fill=\"black\" stroke=\"none\">配重</text><text x=\"282\" y=\"72\" fill=\"black\" stroke=\"none\">腰带</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><ellipse cx=\"205\" cy=\"72\" rx=\"72\" ry=\"26\"/><path d=\"M205 20 L205 180\" stroke-dasharray=\"5 4\"/><path d=\"M140 82 L92 155\"/><circle cx=\"88\" cy=\"162\" r=\"9\" fill=\"#888\"/><ellipse cx=\"205\" cy=\"160\" rx=\"118\" ry=\"28\" stroke-dasharray=\"6 4\"/><path d=\"M140 82 L140 125\" stroke-dasharray=\"4 4\"/><text x=\"128\" y=\"78\" fill=\"black\" stroke=\"none\">P</text><text x=\"202\" y=\"68\" fill=\"black\" stroke=\"none\">O</text><text x=\"168\" y=\"62\" fill=\"black\" stroke=\"none\">R</text><text x=\"118\" y=\"112\" fill=\"black\" stroke=\"none\">θ</text><text x=\"45\" y=\"180\" fill=\"black\" stroke=\"none\">配重</text><text x=\"282\" y=\"72\" fill=\"black\" stroke=\"none\">腰带</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 12,
+   "source": "f136 小红书25批第8页",
+   "stem": "智能计数呼啦圈刚性腰带外侧带有半径 $R=0.2\\ \\mathrm{m}$ 的轨道，小滑块 P 置于轨道内，滑块连接一根带有配重的轻绳，配重随滑块在水平面做匀速圆周运动。腰带视为水平且不动，配重视为质点。已知配重质量 $m=0.5\\ \\mathrm{kg}$，绳长 $L=0.5\\ \\mathrm{m}$，绳子与竖直方向夹角为 $\\theta=37^\\circ$。取 $g=10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：(1)配重运动的半径 $r$；(2)配重线速度的大小 $v$；(3)通过增大转速使夹角 $\\theta$ 从 $37^\\circ$ 缓慢增加到 $53^\\circ$ 的过程中绳子对配重做的功。",
+   "subject": "物理",
+   "tags": [
+    "圆锥摆",
+    "动能定理",
+    "变力做功"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)C 点速度与水平方向夹角为 $60^\\circ$，$v_y=v_0\\tan60^\\circ=3\\ \\mathrm{m/s}$，$t=\\dfrac{v_y}{g}=0.3\\ \\mathrm{s}$。(2)$v_C=\\sqrt{v_0^2+v_y^2}=2\\sqrt{3}\\ \\mathrm{m/s}$，C 点高出 D 点 $R(1-\\cos60^\\circ)=0.2\\ \\mathrm{m}$，由机械能守恒得 $v_D=4\\ \\mathrm{m/s}$；D 点 $N-mg=\\dfrac{mv_D^2}{R}$，$N=50\\ \\mathrm{N}$，压力大小为 $50\\ \\mathrm{N}$。(3)物块与木板最终共速，由动量守恒 $mv_D=(m+M)v$ 得 $v=1\\ \\mathrm{m/s}$；摩擦生热 $\\mu mgL=\\dfrac{1}{2}mv_D^2-\\dfrac{1}{2}(m+M)v²=6\\ \\mathrm{J}$，得 $L=2\\ \\mathrm{m}$。",
+   "answer": "(1)$0.3\\ \\mathrm{s}$；(2)$50\\ \\mathrm{N}$；(3)$2\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "平抛运动的综合计算",
+    "竖直面圆周的动力学与能量综合",
+    "滑块—木板模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M285 55 L340 55 L340 105 L250 105\"/><path d=\"M250 105 Q215 105 205 150 L35 150 L35 168 L205 168\"/><path d=\"M205 48 L205 150\" stroke-dasharray=\"4 4\"/><path d=\"M205 48 L250 105\"/><rect x=\"292\" y=\"38\" width=\"24\" height=\"18\"/><path d=\"M292 47 L255 47\"/><text x=\"198\" y=\"42\" fill=\"black\" stroke=\"none\">O</text><text x=\"255\" y=\"100\" fill=\"black\" stroke=\"none\">C</text><text x=\"198\" y=\"185\" fill=\"black\" stroke=\"none\">D</text><text x=\"322\" y=\"82\" fill=\"black\" stroke=\"none\">B</text><text x=\"300\" y=\"32\" fill=\"black\" stroke=\"none\">A</text><text x=\"258\" y=\"42\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"218\" y=\"82\" fill=\"black\" stroke=\"none\">60°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M285 55 L340 55 L340 105 L250 105\"/><path d=\"M250 105 Q215 105 205 150 L35 150 L35 168 L205 168\"/><path d=\"M205 48 L205 150\" stroke-dasharray=\"4 4\"/><path d=\"M205 48 L250 105\"/><rect x=\"292\" y=\"38\" width=\"24\" height=\"18\"/><path d=\"M292 47 L255 47\"/><text x=\"198\" y=\"42\" fill=\"black\" stroke=\"none\">O</text><text x=\"255\" y=\"100\" fill=\"black\" stroke=\"none\">C</text><text x=\"198\" y=\"185\" fill=\"black\" stroke=\"none\">D</text><text x=\"322\" y=\"82\" fill=\"black\" stroke=\"none\">B</text><text x=\"300\" y=\"32\" fill=\"black\" stroke=\"none\">A</text><text x=\"258\" y=\"42\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"218\" y=\"82\" fill=\"black\" stroke=\"none\">60°</text></g></svg>",
+   "id": "mock-xhs25-phys-f136-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f136",
+   "province": "未注明",
+   "score": 18,
+   "source": "f136 小红书25批第9页",
+   "stem": "可视为质点的小物块质量为 $m=1\\ \\mathrm{kg}$，从光滑平台上的 A 点以 $v_0=\\sqrt{3}\\ \\mathrm{m/s}$ 的初速度水平向左抛出，到达 C 点时恰好沿 C 点的切线方向进入固定在水平地面上的光滑圆弧轨道，最后滑上紧靠轨道末端 D 点的质量为 $M=3\\ \\mathrm{kg}$ 的长木板。木板上表面与圆弧轨道末端切线相平，木板下表面与水平地面之间光滑，小物块与长木板间的动摩擦因数 $\\mu=0.3$，圆弧轨道半径为 $R=0.4\\ \\mathrm{m}$，C 点和圆弧圆心连线与竖直方向的夹角 $\\theta=60^\\circ$。不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。求：(1)小物块从 A 到 C 所需的时间；(2)小物块刚到达圆弧轨道末端 D 点时对轨道的压力大小；(3)要使小物块不滑出长木板，木板的长度 $L$ 至少多大。",
+   "subject": "物理",
+   "tags": [
+    "平抛",
+    "圆弧轨道",
+    "滑块木板"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

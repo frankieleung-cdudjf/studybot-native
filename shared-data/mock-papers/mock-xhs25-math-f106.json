@@ -1,0 +1,520 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f106",
+  "province": "四川省成都市",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "要使 $(1,2)\\subseteq(-\\infty,a)$，须且只须 $a\\ge 2$（$a=2$ 时 $x<2$ 仍成立）。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "子集与真子集的概念",
+    "由包含关系求参数范围",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs25-math-f106-q01",
+   "no": "1",
+   "options": [
+    "A. $a\\le 1$",
+    "B. $a<1$",
+    "C. $a\\ge 2$",
+    "D. $a>2$"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第1页",
+   "stem": "已知集合 $A=\\{x\\mid x<a\\}$，$B=\\{x\\mid 1<x<2\\}$，$B\\subseteq A$，则实数 $a$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "集合包含",
+    "参数范围"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $-\\dfrac{\\pi}{2}+2k\\pi\\le 2x\\le\\dfrac{\\pi}{2}+2k\\pi$ 得递增区间 $\\left[-\\dfrac{\\pi}{4}+k\\pi,\\dfrac{\\pi}{4}+k\\pi\\right]$（$k\\in\\mathbb{Z}$），故 B 正确；其余区间均不含于单一单调区间。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正弦函数的图像与五点法",
+    "正弦、余弦函数的单调性与最值",
+    "单调性与单调区间的概念"
+   ],
+   "id": "mock-xhs25-math-f106-q03",
+   "no": "3",
+   "options": [
+    "A. 在 $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$ 上单调递增",
+    "B. 在 $\\left(-\\dfrac{\\pi}{4},\\dfrac{\\pi}{4}\\right)$ 上单调递增",
+    "C. 在 $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$ 上单调递减",
+    "D. 在 $\\left(-\\dfrac{\\pi}{4},\\dfrac{\\pi}{4}\\right)$ 上单调递减"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第1页",
+   "stem": "已知函数 $f(x)=\\sin 2x$，则 $f(x)$（　）",
+   "subject": "数学",
+   "tags": [
+    "正弦函数单调性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$|\\vec a|^2=4$，$|\\vec b|^2=1$，$\\vec a\\cdot\\vec b=-\\dfrac{\\sqrt3}{2}+\\dfrac{\\sqrt3}{2}=0$。由 $(k\\vec a+\\vec b)\\cdot(\\vec a-2\\vec b)=4k-2=0$ 得 $k=\\dfrac12$。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "向量的坐标表示与坐标运算",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-xhs25-math-f106-q04",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac12$",
+    "B. $-\\dfrac12$",
+    "C. $-2$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第1页",
+   "stem": "已知平面向量 $\\vec a=(-1,\\sqrt3)$，$\\vec b=\\left(\\dfrac{\\sqrt3}{2},\\dfrac12\\right)$。若 $(k\\vec a+\\vec b)\\perp(\\vec a-2\\vec b)$，则 $k=$（　）",
+   "subject": "数学",
+   "tags": [
+    "平面向量数量积",
+    "向量垂直"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A 为直线；B、D 均有水平渐近线且在 $x\\to0^+$ 时不趋于 $-\\infty$（B 趋于 $-\\infty$ 但图象为双曲线型且过 $(1,1)$ 后迅速贴近 $y=2$，与图中 $x=4$ 时 $y$ 已超过 $2$ 不符；D 在 $x\\to0^+$ 时趋于 $-1$）。C 为对数型，过 $\\left(\\dfrac12,0\\right)$、$(1,1)$、$(2,2)$，与图象一致。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数图像的识别与作图初步",
+    "函数图像的识别（排除法）",
+    "对数函数的图像与性质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 285\" width=\"360\" height=\"285\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"262\" x2=\"90\" y2=\"25\"/><line x1=\"55\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"135\" y1=\"176\" x2=\"135\" y2=\"184\"/><line x1=\"180\" y1=\"176\" x2=\"180\" y2=\"184\"/><line x1=\"225\" y1=\"176\" x2=\"225\" y2=\"184\"/><line x1=\"270\" y1=\"176\" x2=\"270\" y2=\"184\"/><line x1=\"86\" y1=\"140\" x2=\"94\" y2=\"140\"/><line x1=\"86\" y1=\"100\" x2=\"94\" y2=\"100\"/><line x1=\"86\" y1=\"220\" x2=\"94\" y2=\"220\"/><line x1=\"86\" y1=\"260\" x2=\"94\" y2=\"260\"/><path d=\"M94,258 C96,228 100,210 106,192 112,180 C122,158 128,148 135,140 C155,118 168,108 180,100 C215,78 240,68 270,60 C295,54 310,50 322,47\" /><text x=\"82\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"135\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"180\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"225\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"270\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"72\" y=\"145\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"72\" y=\"105\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"66\" y=\"225\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">-1</text><text x=\"66\" y=\"265\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">-2</text><text x=\"338\" y=\"185\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">x</text><text x=\"90\" y=\"18\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">y</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 285\" width=\"360\" height=\"285\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"262\" x2=\"90\" y2=\"25\"/><line x1=\"55\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"135\" y1=\"176\" x2=\"135\" y2=\"184\"/><line x1=\"180\" y1=\"176\" x2=\"180\" y2=\"184\"/><line x1=\"225\" y1=\"176\" x2=\"225\" y2=\"184\"/><line x1=\"270\" y1=\"176\" x2=\"270\" y2=\"184\"/><line x1=\"86\" y1=\"140\" x2=\"94\" y2=\"140\"/><line x1=\"86\" y1=\"100\" x2=\"94\" y2=\"100\"/><line x1=\"86\" y1=\"220\" x2=\"94\" y2=\"220\"/><line x1=\"86\" y1=\"260\" x2=\"94\" y2=\"260\"/><path d=\"M94,258 C96,228 100,210 106,192 112,180 C122,158 128,148 135,140 C155,118 168,108 180,100 C215,78 240,68 270,60 C295,54 310,50 322,47\" /><text x=\"82\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"135\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"180\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"225\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"270\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"72\" y=\"145\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"72\" y=\"105\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"66\" y=\"225\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">-1</text><text x=\"66\" y=\"265\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">-2</text><text x=\"338\" y=\"185\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">x</text><text x=\"90\" y=\"18\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">y</text></g></svg>",
+   "id": "mock-xhs25-math-f106-q05",
+   "no": "5",
+   "options": [
+    "A. $y=2x-2$",
+    "B. $y=2-x^{-1}$",
+    "C. $y=\\log_2(2x)$",
+    "D. $y=3-2^{2-x}$"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第1页",
+   "stem": "已知函数 $y=f(x)$（$x>0$）的图象如图所示：图象在 $x>0$ 时单调递增、增速渐缓，过点 $(0.5,0)$ 附近且当 $x\\to0^+$ 时 $y\\to-\\infty$，刻度为横轴 $1,2,3,4$、纵轴 $-2,-1,1,2$。则其解析式可能为（　）",
+   "subject": "数学",
+   "tags": [
+    "函数图象识别",
+    "对数函数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "不放回抽签对各位置对称：每人抽到任一张奖券等可能，故 $P_1=P_2=P_3=\\dfrac25$。例如 $P_2=\\dfrac25\\cdot\\dfrac14+\\dfrac35\\cdot\\dfrac24=\\dfrac25$。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "概率的基本性质",
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-xhs25-math-f106-q06",
+   "no": "6",
+   "options": [
+    "A. $P_1$ 最大",
+    "B. $P_2$ 最大",
+    "C. $P_3$ 最大",
+    "D. $P_1=P_2=P_3$"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第2页",
+   "stem": "已知 $5$ 张奖券中只有 $2$ 张有奖，甲、乙、丙 $3$ 名同学依次不放回地各随机抽取 $1$ 张，设甲、乙、丙中奖的概率分别为 $P_1,P_2,P_3$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "抽签公平性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\sin\\beta+\\cos\\beta=\\sqrt2\\sin\\left(\\beta+\\dfrac{\\pi}{4}\\right)>1$，故乙推出 $\\cos\\alpha<1-\\cos\\beta<\\sin\\beta=\\cos\\left(\\dfrac{\\pi}{2}-\\beta\\right)$，由余弦在锐角范围递减得 $\\alpha>\\dfrac{\\pi}{2}-\\beta$，即甲成立，甲是乙的必要条件。取 $\\alpha=\\beta=\\dfrac{\\pi}{3}$，甲成立但 $\\cos\\alpha+\\cos\\beta=1$，乙不成立，故甲不是乙的充分条件。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "余弦函数的图像与性质"
+   ],
+   "id": "mock-xhs25-math-f106-q07",
+   "no": "7",
+   "options": [
+    "A. 甲是乙的充分条件但不是必要条件",
+    "B. 甲是乙的必要条件但不是充分条件",
+    "C. 甲是乙的充要条件",
+    "D. 甲既不是乙的充分条件也不是乙的必要条件"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第2页",
+   "stem": "已知 $\\alpha,\\beta\\in\\left(0,\\dfrac{\\pi}{2}\\right)$，设甲：$\\alpha+\\beta>\\dfrac{\\pi}{2}$，乙：$\\cos\\alpha+\\cos\\beta<1$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "三角不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "准线为 $x=-\\dfrac p2=-2$，故 $p=4$，抛物线为 $y^2=8x$。与 $y=2x-8$ 联立得 $x^2-10x+16=0$，交点为 $(8,8),(2,-4)$。设外接圆为 $x^2+y^2+Dx+Ey+F=0$，代入三点解得 $D=-\\dfrac{26}{3},E=-\\dfrac{14}{3},F=-\\dfrac{64}{3}$。令 $y=0$ 得 $3x^2-26x-64=0$，两根差的绝对值为 $\\dfrac{38}{3}$，即所求弦长。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "id": "mock-xhs25-math-f106-q08",
+   "no": "8",
+   "options": [
+    "A. $\\dfrac{34}{3}$",
+    "B. $12$",
+    "C. $\\dfrac{38}{3}$",
+    "D. $\\dfrac{98}{3}$"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第2页",
+   "stem": "已知抛物线 $y^2=2px$（$p>0$）的准线与对称轴的交点为 $C(-2,0)$，直线 $2x-y-8=0$ 与抛物线交于 $A,B$ 两点，则 $\\triangle ABC$ 的外接圆在 $x$ 轴上截得的弦长为（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "圆的方程",
+    "弦长"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $a_1+3d=7,3a_1+3d=9$ 得 $a_1=1,d=2$，故 $a_n=2n-1,S_n=n^2$。A：$a_2=3$ 正确。B：$a_{2n}=4n-1$，$2a_n-1=4n-3$，错误。C：$\\sqrt{S_n}=n$ 为等差数列。D：$S_{2^n}=4^n$，相邻项比为 $4$，为等比数列。故选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs25-math-f106-q09",
+   "no": "9",
+   "options": [
+    "A. $a_2=3$",
+    "B. $a_{2n}=2a_n-1$",
+    "C. $\\{\\sqrt{S_n}\\}$ 为等差数列",
+    "D. $\\{S_{2^n}\\}$ 为等比数列"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 6,
+   "source": "小红书25批 f106 成都高三二模数学 第2页",
+   "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和。已知 $a_4=7,S_3=9$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比数列"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$B_1D_1\\parallel BD$，$AB_1\\parallel C_1D$，故两平面平行。设 $\\overrightarrow{CD}=\\vec a,\\overrightarrow{CB}=\\vec b,\\overrightarrow{CC_1}=\\vec c$，$|\\vec a|=|\\vec b|=1$，两两夹角均为 $\\dfrac{\\pi}{3}$，设 $|\\vec c|=t$。由 $CA_1\\perp$ 平面 $C_1BD$ 得 $\\overrightarrow{CA_1}\\cdot\\overrightarrow{BD}=0$ 与 $\\overrightarrow{CA_1}\\cdot\\overrightarrow{C_1B}=0$，即 $(\\vec a+\\vec b+\\vec c)\\cdot(\\vec a-\\vec b)=0$、$(\\vec a+\\vec b+\\vec c)\\cdot(\\vec b-\\vec c)=0$，解得 $t=1$，且 $\\vec a\\cdot\\vec b=\\vec a\\cdot\\vec c=\\vec b\\cdot\\vec c=\\dfrac12$。B：$\\overrightarrow{BD}\\cdot\\overrightarrow{CC_1}=(\\vec a-\\vec b)\\cdot\\vec c=0$，正确。C：$|\\overrightarrow{AC_1}|^2=|\\vec c-\\vec a-\\vec b|^2=2$，故 $AC_1=\\sqrt2\\ne\\sqrt3$，错误。D：四面体 $C_1CBD$ 为棱长 $1$ 的正四面体，$C_1$ 到底面 $BCD$ 的距离为 $\\sqrt{\\dfrac23}$，底面菱形面积为 $\\dfrac{\\sqrt3}{2}$，体积为 $\\dfrac{\\sqrt3}{2}\\cdot\\sqrt{\\dfrac23}=\\dfrac{\\sqrt2}{2}$，正确。故选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "平面与平面平行的判定定理",
+    "空间向量的数量积",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"340\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"205\" x2=\"200\" y2=\"205\"/><line x1=\"200\" y1=\"205\" x2=\"265\" y2=\"160\"/><line x1=\"265\" y1=\"160\" x2=\"125\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"160\" x2=\"60\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"95\" x2=\"235\" y2=\"95\"/><line x1=\"235\" y1=\"95\" x2=\"300\" y2=\"50\"/><line x1=\"300\" y1=\"50\" x2=\"160\" y2=\"50\"/><line x1=\"160\" y1=\"50\" x2=\"95\" y2=\"95\"/><line x1=\"60\" y1=\"205\" x2=\"95\" y2=\"95\"/><line x1=\"200\" y1=\"205\" x2=\"235\" y2=\"95\"/><line x1=\"265\" y1=\"160\" x2=\"300\" y2=\"50\"/><line x1=\"125\" y1=\"160\" x2=\"160\" y2=\"50\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"95\" x2=\"200\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"160\" x2=\"200\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"95\" x2=\"125\" y2=\"160\" stroke-dasharray=\"5 4\"/><text x=\"48\" y=\"212\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"205\" y=\"225\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"280\" y=\"165\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"112\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"82\" y=\"90\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C₁</text><text x=\"252\" y=\"82\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D₁</text><text x=\"315\" y=\"48\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A₁</text><text x=\"160\" y=\"38\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"340\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"205\" x2=\"200\" y2=\"205\"/><line x1=\"200\" y1=\"205\" x2=\"265\" y2=\"160\"/><line x1=\"265\" y1=\"160\" x2=\"125\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"160\" x2=\"60\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"95\" x2=\"235\" y2=\"95\"/><line x1=\"235\" y1=\"95\" x2=\"300\" y2=\"50\"/><line x1=\"300\" y1=\"50\" x2=\"160\" y2=\"50\"/><line x1=\"160\" y1=\"50\" x2=\"95\" y2=\"95\"/><line x1=\"60\" y1=\"205\" x2=\"95\" y2=\"95\"/><line x1=\"200\" y1=\"205\" x2=\"235\" y2=\"95\"/><line x1=\"265\" y1=\"160\" x2=\"300\" y2=\"50\"/><line x1=\"125\" y1=\"160\" x2=\"160\" y2=\"50\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"95\" x2=\"200\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"160\" x2=\"200\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"95\" x2=\"125\" y2=\"160\" stroke-dasharray=\"5 4\"/><text x=\"48\" y=\"212\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"205\" y=\"225\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"280\" y=\"165\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"112\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"82\" y=\"90\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C₁</text><text x=\"252\" y=\"82\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D₁</text><text x=\"315\" y=\"48\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A₁</text><text x=\"160\" y=\"38\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B₁</text></g></svg>",
+   "id": "mock-xhs25-math-f106-q10",
+   "no": "10",
+   "options": [
+    "A. 平面 $C_1BD\\parallel$ 平面 $AB_1D_1$",
+    "B. $BD\\perp CC_1$",
+    "C. $AC_1=\\sqrt3$",
+    "D. 平行六面体 $ABCD-A_1B_1C_1D_1$ 的体积为 $\\dfrac{\\sqrt2}{2}$"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 6,
+   "source": "小红书25批 f106 成都高三二模数学 第3页",
+   "stem": "如图，平行六面体 $ABCD-A_1B_1C_1D_1$ 的底面 $ABCD$ 是边长为 $1$ 的菱形，且 $\\angle C_1CB=\\angle C_1CD=\\angle BCD=\\dfrac{\\pi}{3}$，$CA_1\\perp$ 平面 $C_1BD$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "平行六面体",
+    "空间向量数量积",
+    "体积"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "注意 $h(x)=\\min\\{f(x),g(x)\\}$。A：取 $f(x)=x,g(x)=-x$，则 $h(x)=-|x|$ 为偶函数，错误。B：$x_1<x_2$ 时，若 $h(x_2)=f(x_2)$，则 $h(x_1)\\le f(x_1)<f(x_2)=h(x_2)$；若 $h(x_2)=g(x_2)$ 同理，故 $h$ 严格递增，正确。C：设 $f,g$ 的最小值分别为 $m,n$，则 $h(x)\\ge\\min\\{m,n\\}$ 且该值可取到，正确。D：反例 $f(x)=-|x+1|,&x\\le0,； -\\dfrac{1}{x+1},&x>0,$ $g(x)=1-|x-2|,&x\\le3,； -\\dfrac{1}{x-2},&x>3,$ 二者均有最大值，而 $h(x)=1-|x-2|,&x\\le0,； -\\dfrac{1}{x+1},&x>0$ 严格递增、无最大值，错误。故选 BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "函数的三种表示法与分段函数",
+    "单调性与单调区间的概念",
+    "函数的最大（小）值",
+    "奇偶性的概念与图像特征"
+   ],
+   "id": "mock-xhs25-math-f106-q11",
+   "no": "11",
+   "options": [
+    "A. 当函数 $f(x),g(x)$ 均为奇函数时，$h(x)$ 为奇函数",
+    "B. 当函数 $f(x),g(x)$ 均为增函数时，$h(x)$ 为增函数",
+    "C. 当函数 $f(x),g(x)$ 均有最小值时，$h(x)$ 有最小值",
+    "D. 当函数 $f(x),g(x)$ 均有最大值时，$h(x)$ 有最大值"
+   ],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 6,
+   "source": "小红书25批 f106 成都高三二模数学 第3页",
+   "stem": "已知 $f(x),g(x)$ 是定义在 $\\mathbb{R}$ 上的函数，若 $h(x)=f(x),&f(x)\\le g(x),； g(x),&f(x)>g(x),$ 则（　）",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "单调性",
+    "最值",
+    "奇偶性"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$x^3$ 项由三个因式取 $x$、一个因式取常数得到，系数为 $1+2+3+4=10$。",
+   "answer": "10",
+   "checkpointTags": [
+    "求特定项与特定项的系数",
+    "分步乘法计数原理",
+    "二项展开式的综合问题（整除、近似）*"
+   ],
+   "id": "mock-xhs25-math-f106-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第3页",
+   "stem": "在 $(x+1)(x+2)(x+3)(x+4)$ 的展开式中，$x^3$ 项的系数为 ______。",
+   "subject": "数学",
+   "tags": [
+    "多项式展开",
+    "系数"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "若直角在 $P$，则 $|PF_1|=|PF_2|$，与 $||PF_1|-|PF_2||=2a>0$ 矛盾，故直角在焦点处。不妨设 $\\angle PF_1F_2=90^\\circ$，则 $|PF_1|=|F_1F_2|=2c$，$|PF_2|=2\\sqrt2\\,c$。由双曲线定义 $2a=2\\sqrt2\\,c-2c$，得 $e=\\dfrac{c}{a}=\\sqrt2+1$。",
+   "answer": "$\\sqrt2+1$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "离心率的求值与范围问题",
+    "椭圆的焦点三角形"
+   ],
+   "id": "mock-xhs25-math-f106-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第3页",
+   "stem": "已知双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$（$a>0,b>0$）的左、右焦点分别为 $F_1,F_2$，$P$ 为双曲线上一点，若 $\\triangle F_1PF_2$ 为等腰直角三角形，则双曲线的离心率的值为 ______。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "离心率",
+    "焦点三角形"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "两内切圆半径相等，记为 $r$。设 $\\triangle ACD$ 的内切圆与 $AC$ 切于 $E$、圆心为 $O_1$，$\\triangle BCD$ 的内切圆与 $BC$ 切于 $G$、圆心为 $O_2$。由 $\\tan\\angle CAB=\\dfrac12$ 及 $AO_1$ 平分 $\\angle CAB$，用二倍角公式得 $\\tan\\angle EAO_1=\\sqrt5-2$；同理 $\\tan\\angle GBO_2=\\dfrac{\\sqrt5-1}{2}$。设 $\\angle O_1CE=\\alpha$，则 $\\angle GCO_2=\\dfrac{\\pi}{4}-\\alpha$。由 $AC=2,BC=1$ 分别得 $\\dfrac{r}{\\tan\\alpha}+\\dfrac{r}{\\sqrt5-2}=2$ 与 $\\dfrac{r}{\\tan\\left(\\dfrac{\\pi}{4}-\\alpha\\right)}+\\dfrac{r}{\\tan\\angle GBO_2}=1$（其中 $\\tan\\angle GBO_2=\\dfrac{\\sqrt5-1}{2}$），两式相除整理得 $\\tan\\alpha=\\dfrac13$。于是 $\\tan\\angle DCA=\\tan2\\alpha=\\dfrac34$，$\\sin\\angle DCA=\\dfrac35$；又 $\\sin\\angle DAC=\\dfrac{1}{\\sqrt5},\\cos\\angle DAC=\\dfrac{2}{\\sqrt5}$，故 $\\sin\\angle ADC=\\sin(\\angle ACD+\\angle DAC)=\\dfrac{2}{\\sqrt5}$。在 $\\triangle ACD$ 中由正弦定理 $\\dfrac{AD}{\\sin\\angle ACD}=\\dfrac{AC}{\\sin\\angle ADC}$ 得 $AD=\\dfrac{3\\sqrt5}{5}$，故 $BD=AB-AD=\\sqrt5-\\dfrac{3\\sqrt5}{5}=\\dfrac{2\\sqrt5}{5}$。",
+   "answer": "$\\dfrac{2\\sqrt5}{5}$",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "正弦定理",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\" width=\"320\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"70,90 70,190 270,190\" fill=\"none\"/><line x1=\"70\" y1=\"90\" x2=\"150\" y2=\"130\"/><line x1=\"150\" y1=\"130\" x2=\"270\" y2=\"190\"/><line x1=\"70\" y1=\"190\" x2=\"150\" y2=\"130\"/><circle cx=\"98\" cy=\"135\" r=\"28\"/><circle cx=\"153\" cy=\"162\" r=\"28\"/><text x=\"58\" y=\"88\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"58\" y=\"205\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"285\" y=\"195\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"152\" y=\"118\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"98\" y=\"140\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">O₂</text><text x=\"153\" y=\"167\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">O₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\" width=\"320\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"70,90 70,190 270,190\" fill=\"none\"/><line x1=\"70\" y1=\"90\" x2=\"150\" y2=\"130\"/><line x1=\"150\" y1=\"130\" x2=\"270\" y2=\"190\"/><line x1=\"70\" y1=\"190\" x2=\"150\" y2=\"130\"/><circle cx=\"98\" cy=\"135\" r=\"28\"/><circle cx=\"153\" cy=\"162\" r=\"28\"/><text x=\"58\" y=\"88\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"58\" y=\"205\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"285\" y=\"195\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"152\" y=\"118\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"98\" y=\"140\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">O₂</text><text x=\"153\" y=\"167\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">O₁</text></g></svg>",
+   "id": "mock-xhs25-math-f106-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 5,
+   "source": "小红书25批 f106 成都高三二模数学 第4页",
+   "stem": "在直角三角形 $ABC$ 中，$AC=2,BC=1$，$D$ 为斜边 $AB$ 上一点，若 $\\triangle ACD$ 与 $\\triangle BCD$ 的内切圆面积相等，则 $BD=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "内切圆",
+    "正弦定理",
+    "二倍角"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由 $80+b=150$ 得 $b=70$；由 $80+70+c+10=200$ 得 $c=40$。列联表为：爱好运动 $80,70$，合计 $150$；不爱好运动 $40,10$，合计 $50$；总计合格 $120$、良好及以上 $80$、共 $200$。零假设 $H_0$：体质情况与爱好运动无关。$\\chi^2=\\dfrac{200(80\\times10-70\\times40)^2}{150\\times50\\times120\\times80}\\approx11.111>6.635$，故推断 $H_0$ 不成立，依据小概率值 $\\alpha=0.01$ 的独立性检验，认为体质情况与爱好运动有关。\n\n（2）“合格”共 $120$ 人，其中爱好运动 $80$ 人、不爱好运动 $40$ 人。分层抽取 $6$ 人中爱好运动 $6\\times\\dfrac{80}{120}=4$ 人，不爱好运动 $2$ 人。$X$ 的可能取值为 $0,1,2$，$P(X=0)=\\dfrac{\\mathrm{C}_2^2}{\\mathrm{C}_6^2}=\\dfrac{1}{15}$，$P(X=1)=\\dfrac{\\mathrm{C}_4^1\\mathrm{C}_2^1}{\\mathrm{C}_6^2}=\\dfrac{8}{15}$，$P(X=2)=\\dfrac{\\mathrm{C}_4^2}{\\mathrm{C}_6^2}=\\dfrac25$。分布列为 $X=0,1,2$ 对应概率 $\\dfrac{1}{15},\\dfrac{8}{15},\\dfrac25$。$E(X)=0\\times\\dfrac{1}{15}+1\\times\\dfrac{8}{15}+2\\times\\dfrac25=\\dfrac43$。",
+   "answer": "（1）$b=70,c=40$，体质情况与爱好运动有关；（2）分布列见解析，$E(X)=\\dfrac43$",
+   "checkpointTags": [
+    "分类变量与列联表",
+    "χ² 的计算与临界值比较",
+    "分布列及其性质",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-xhs25-math-f106-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 13,
+   "source": "小红书25批 f106 成都高三二模数学 第4页",
+   "stem": "国民体质是国家和社会发展的重要基础。为贯彻落实《“健康中国2030”规划纲要》《体育强国建设纲要》，2025年国家体育总局开展了第六次全国国民体质监测工作，旨在提高国民体质和健康水平，促进国家经济建设和社会发展。《国民体质制定标准（2023年修订）》将体质情况综合评级为优秀、良好、合格和不合格四个等级。某地区为了解国民体质情况是否与爱好运动有关，从该地区体质达到“合格”及以上的人群中随机抽取了 $200$ 人进行问卷调查，得到如下列联表：\n\n| 体质情况组别 | 合格 | 良好及以上 | 合计 |\n|---|---|---|---|\n| 爱好运动 | $80$ | $b$ | $150$ |\n| 不爱好运动 | $c$ | $10$ |  |\n| 合计 |  |  | $200$ |\n\n（1）求 $b,c$ 的值，并依据小概率值 $\\alpha=0.01$ 的独立性检验，分析体质情况是否与爱好运动有关；\n\n（2）在体质情况综合评级为“合格”的对象中，按是否爱好运动进行分层，用比例分配的分层随机抽样方法，从样本中抽取 $6$ 人作进一步调查，再从这 $6$ 人中随机抽取 $2$ 人线下访谈，记这 $2$ 人中“爱好运动”的人数为 $X$，求 $X$ 的分布列及数学期望。\n\n附：$\\chi^2=\\dfrac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$，其中 $n=a+b+c+d$。\n\n| $\\alpha$ | $0.1$ | $0.01$ | $0.001$ |\n|---|---|---|---|\n| $x_\\alpha$ | $2.706$ | $6.635$ | $10.828$ |",
+   "subject": "数学",
+   "tags": [
+    "列联表",
+    "独立性检验",
+    "分层抽样",
+    "分布列与期望"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）底面为正方形，故 $CD\\perp AD$。侧面 $PAD\\perp$ 底面 $ABCD$ 且交线为 $AD$，$CD$ 在底面内，故 $CD\\perp$ 平面 $PAD$，从而 $CD\\perp AM$。正三角形 $PAD$ 中 $M$ 为 $PD$ 中点，故 $AM\\perp PD$。$PD,CD$ 相交于 $D$ 且同在平面 $PCD$ 内，故 $AM\\perp$ 平面 $PCD$，于是 $AM\\perp PC$。\n\n（2）设 $AD=1$，以 $D$ 为原点、$DA,DC$ 所在直线为 $x,y$ 轴、过 $D$ 垂直于底面的直线为 $z$ 轴建系，则 $A(1,0,0),C(0,1,0),M\\left(\\dfrac14,0,\\dfrac{\\sqrt3}{4}\\right)$。平面 $ABCD$ 的一个法向量为 $\\vec m=(0,0,1)$。设平面 $MAC$ 的法向量为 $\\vec n=(x,y,z)$，由 $\\vec n\\cdot\\overrightarrow{AC}=0,\\vec n\\cdot\\overrightarrow{AM}=0$，即 $-x+y=0,-\\dfrac34x+\\dfrac{\\sqrt3}{4}z=0$，取 $\\vec n=(\\sqrt3,\\sqrt3,3)$。则 $\\cos\\langle\\vec m,\\vec n\\rangle=\\dfrac{\\vec m\\cdot\\vec n}{|\\vec m||\\vec n|}=\\dfrac{3}{\\sqrt{15}}=\\dfrac{\\sqrt{15}}{5}$，即两平面夹角的余弦值为 $\\dfrac{\\sqrt{15}}{5}$。",
+   "answer": "（1）见解析；（2）$\\dfrac{\\sqrt{15}}{5}$",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "平面与平面垂直的判定与性质",
+    "方向向量与法向量",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"175\" x2=\"145\" y2=\"215\"/><line x1=\"145\" y1=\"215\" x2=\"305\" y2=\"195\"/><line x1=\"305\" y1=\"195\" x2=\"250\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"250\" y1=\"150\" x2=\"90\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"175\" x2=\"195\" y2=\"45\"/><line x1=\"145\" y1=\"215\" x2=\"195\" y2=\"45\"/><line x1=\"305\" y1=\"195\" x2=\"195\" y2=\"45\"/><line x1=\"250\" y1=\"150\" x2=\"195\" y2=\"45\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"175\" x2=\"305\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"175\" x2=\"222\" y2=\"98\" stroke-dasharray=\"5 4\"/><line x1=\"222\" y1=\"98\" x2=\"305\" y2=\"195\" stroke-dasharray=\"5 4\"/><text x=\"75\" y=\"180\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"145\" y=\"235\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"320\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"258\" y=\"168\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"195\" y=\"35\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"235\" y=\"95\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">M</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"175\" x2=\"145\" y2=\"215\"/><line x1=\"145\" y1=\"215\" x2=\"305\" y2=\"195\"/><line x1=\"305\" y1=\"195\" x2=\"250\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"250\" y1=\"150\" x2=\"90\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"175\" x2=\"195\" y2=\"45\"/><line x1=\"145\" y1=\"215\" x2=\"195\" y2=\"45\"/><line x1=\"305\" y1=\"195\" x2=\"195\" y2=\"45\"/><line x1=\"250\" y1=\"150\" x2=\"195\" y2=\"45\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"175\" x2=\"305\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"175\" x2=\"222\" y2=\"98\" stroke-dasharray=\"5 4\"/><line x1=\"222\" y1=\"98\" x2=\"305\" y2=\"195\" stroke-dasharray=\"5 4\"/><text x=\"75\" y=\"180\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"145\" y=\"235\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"320\" y=\"200\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"258\" y=\"168\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"195\" y=\"35\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"235\" y=\"95\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\" font-family=\"serif\">M</text></g></svg>",
+   "id": "mock-xhs25-math-f106-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 15,
+   "source": "小红书25批 f106 成都高三二模数学 第5页",
+   "stem": "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 为正方形，侧面 $PAD$ 为正三角形，侧面 $PAD\\perp$ 底面 $ABCD$，$M$ 是 $PD$ 的中点。\n\n（1）求证：$AM\\perp PC$；\n\n（2）求平面 $MAC$ 与平面 $ABCD$ 的夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "线面垂直",
+    "面面夹角",
+    "空间向量"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f^\\prime(x)=\\mathrm{e}^x-\\dfrac{1}{x+a}$。切线斜率为 $\\dfrac12$ 且过点 $(0,1-\\ln2)$，故 $f^\\prime(0)=\\dfrac12,f(0)=1-\\ln2$，即 $1-\\dfrac1a=\\dfrac12,1-\\ln a+b=1-\\ln2$，解得 $a=2,b=0$。\n\n（2）令 $g(x)=f(x)-\\dfrac1{\\mathrm{e}}=\\mathrm{e}^x-\\ln(x+2)-\\dfrac1{\\mathrm{e}}$（$x>-2$），不妨设 $x_1<x_2$。$g^\\prime(x)=\\mathrm{e}^x-\\dfrac{1}{x+2}$ 在 $(-2,+\\infty)$ 上单调递增，$g^\\prime(-1)=\\mathrm{e}^{-1}-1<0,g^\\prime(0)=\\dfrac12>0$，故存在唯一 $x_0\\in(-1,0)$ 使 $g^\\prime(x_0)=0$；$g$ 在 $(-2,x_0)$ 上递减、在 $(x_0,+\\infty)$ 上递增。由 $g(-1)=0$ 得 $x_1=-1$。又 $g(0)=1-\\ln2-\\dfrac1{\\mathrm{e}}<1-\\ln2-\\dfrac13=\\dfrac13(2-\\ln8)<0$，$g\\left(\\dfrac12\\right)=\\mathrm{e}^{\\frac12}-\\ln\\dfrac52-\\dfrac1{\\mathrm{e}}>\\sqrt{\\mathrm{e}}-1-\\dfrac12>0$，故 $x_2\\in\\left(0,\\dfrac12\\right)$，于是 $-1<x_1+x_2<-\\dfrac12$。",
+   "answer": "（1）$a=2,b=0$；（2）见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "导数与单调性的关系",
+    "利用导数研究函数的零点与方程的根",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs25-math-f106-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 15,
+   "source": "小红书25批 f106 成都高三二模数学 第6页",
+   "stem": "已知函数 $f(x)=\\mathrm{e}^x-\\ln(x+a)+b$ 在 $(0,f(0))$ 处的切线方程为 $x-2y+2-2\\ln2=0$。\n\n（1）求 $a,b$；\n\n（2）设 $x_1,x_2$ 是方程 $f(x)=\\dfrac{1}{\\mathrm{e}}$ 的两根，求证：$-1<x_1+x_2<-\\dfrac12$。\n\n（注：$\\mathrm{e}=2.71828\\cdots$ 是自然对数的底数）",
+   "subject": "数学",
+   "tags": [
+    "导数与切线",
+    "函数零点",
+    "不等式证明"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$F(c,0),A(0,b)$，$\\triangle AOF$ 面积为 $\\dfrac{bc}{2}=\\dfrac{b^2}{2}$，故 $b=c$。由 $a^2=b^2+c^2=2b^2$ 得 $e=\\dfrac{c}{a}=\\dfrac{\\sqrt2}{2}$。\n\n（2）（i）设 $B(x_0,y_0)$，则 $\\dfrac{x_0^2}{2b^2}+\\dfrac{y_0^2}{b^2}=1$，$|AB|^2=x_0^2+(y_0-b)^2=-(y_0+b)^2+4b^2$。$y_0\\in[-b,b]$，当 $y_0=-b$ 时 $|AB|$ 最大，为 $2b=2$，故 $b=1$，$C$ 的方程为 $\\dfrac{x^2}{2}+y^2=1$。\n\n（ii）此时 $A(0,1),F(1,0)$，$B(x_0,y_0)$（$x_0>0,y_0>0$，$\\dfrac{x_0^2}{2}+y_0^2=1$）。当 $x_0=1$ 时 $B\\left(1,\\dfrac{\\sqrt2}{2}\\right),D(0,-1)$，$\\dfrac{S_1}{S_2}=\\dfrac{|AD|}{|BF|}=2\\sqrt2$。当 $x_0\\ne1$ 时直线 $AD$ 方程为 $y=\\dfrac{y_0}{x_0-1}x+1$，与 $x^2+2y^2-2=0$ 联立得 $D$ 的横坐标 $x_D=\\dfrac{4y_0(1-x_0)}{(x_0-1)^2+2y_0^2}$。因 $AD\\parallel BF$，两三角形共底 $AB$，$\\dfrac{S_1}{S_2}=\\dfrac{|AD|}{|BF|}=\\dfrac{|x_A-x_D|}{|x_B-x_F|}=\\dfrac{4y_0}{(x_0-1)^2+2y_0^2}=\\dfrac{4y_0}{3-2x_0}$（用到 $x_0^2+2y_0^2=2$；$x_0=1$ 时该式亦成立）。令 $t=3-2x_0$，则 $\\left(\\dfrac{S_1}{S_2}\\right)^2=\\dfrac{16y_0^2}{(3-2x_0)^2}=\\dfrac{16-8x_0^2}{t^2}=-2\\left(\\dfrac1t-3\\right)^2+16\\le16$，当 $\\dfrac1t=3$ 即 $x_0=\\dfrac43$（此时 $y_0=\\dfrac13$）时取等号。故 $\\dfrac{S_1}{S_2}$ 的最大值为 $4$。",
+   "answer": "（1）$\\dfrac{\\sqrt2}{2}$；（2）（i）$\\dfrac{x^2}{2}+y^2=1$；（ii）$4$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs25-math-f106-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 17,
+   "source": "小红书25批 f106 成都高三二模数学 第7页",
+   "stem": "设椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的右焦点为 $F$，上顶点为 $A$。已知 $\\triangle AOF$（$O$ 为坐标原点）的面积为 $\\dfrac{b^2}{2}$。\n\n（1）求 $C$ 的离心率；\n\n（2）设 $B$ 为椭圆 $C$ 上一动点，已知 $|AB|$ 的最大值为 $2$。\n\n（i）求 $C$ 的方程；\n\n（ii）若 $B$ 在第一象限内，连接 $BF$，过 $A$ 作 $BF$ 的平行线交 $C$ 于另一点 $D$，记 $\\triangle ABD$ 与 $\\triangle ABF$ 的面积分别为 $S_1,S_2$，求 $\\dfrac{S_1}{S_2}$ 的最大值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "离心率",
+    "面积比最值"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$S_1=1$，$[S_1]=1$。$a_2=\\sqrt3$，$S_2=1+\\sqrt3\\in(2,3)$，$[S_2]=2$。$a_3=\\sqrt{\\sqrt3+2}=\\dfrac{\\sqrt6+\\sqrt2}{2}\\in\\left(\\dfrac32,2\\right)$，$S_3=1+\\sqrt3+\\dfrac{\\sqrt6+\\sqrt2}{2}\\in(4,5)$，$[S_3]=4$。\n\n（2）由 $a_1=1,a_2=\\sqrt3$ 得 $A\\cos\\dfrac{\\omega}{2}=1,A\\cos\\dfrac{\\omega}{4}=\\sqrt3$。因 $\\cos\\dfrac{\\omega}{2}=2\\cos^2\\dfrac{\\omega}{4}-1$，得 $\\dfrac1A=\\dfrac{6}{A^2}-1$，解得 $A=2$（舍负），故 $\\cos\\dfrac{\\omega}{2}=\\dfrac12$，结合 $0<\\dfrac{\\omega}{2}<\\pi$ 得 $\\omega=\\dfrac{2\\pi}{3}$，$a_n=2\\cos\\dfrac{\\pi}{3\\cdot2^{\\,n-1}}$。验证：$\\sqrt{a_n+2}=\\sqrt{2\\left(\\cos\\dfrac{\\pi}{3\\cdot2^{\\,n-1}}+1\\right)}=2\\cos\\dfrac{\\pi}{3\\cdot2^{\\,n}}=a_{n+1}$。故存在 $A=2,\\omega=\\dfrac{2\\pi}{3}$。\n\n（3）$n=1$ 时 $[2S_1+1]=3$。$n\\ge2$ 时 $a_k<2$（$k\\ge2$），故 $S_n<1+2(n-1)=2n-1$，$2S_n+1<4n-1$。由 $x>\\sin x$（$0<x<\\dfrac{\\pi}{2}$，可由函数 $x-\\sin x$ 的导数 $1-\\cos x>0$ 得到），$a_k=2\\cos\\dfrac{\\pi}{3\\cdot2^{\\,k-1}}=2-4\\sin^2\\dfrac{\\pi}{3\\cdot2^{\\,k}}>2-\\dfrac{\\pi^2}{9\\cdot4^{\\,k-1}}$（$k\\ge2$）。求和得 $S_n>(2n-1)-\\dfrac{\\pi^2}{27}\\left(1-\\dfrac{1}{4^{\\,n-1}}\\right)>(2n-1)-\\dfrac12=2n-\\dfrac32$，故 $2S_n+1>4n-2$。于是 $4n-2<2S_n+1<4n-1$，$[2S_n+1]=4n-2$（$n\\ge2$）。所求和 $T_n=3+\\sum_{k=2}^{n}(4k-2)=2n^2+1$，且 $n=1$ 时亦成立。故结果为 $2n^2+1$（$n\\in\\mathbb{N}^*$）。",
+   "answer": "（1）$1,2,4$；（2）存在，$A=2,\\omega=\\dfrac{2\\pi}{3}$；（3）$2n^2+1$",
+   "checkpointTags": [
+    "数列的概念与通项公式",
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "数列与不等式（放缩证明）",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-xhs25-math-f106-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f106",
+   "province": "四川省成都市",
+   "score": 17,
+   "source": "小红书25批 f106 成都高三二模数学 第8页",
+   "stem": "在数列 $\\{a_n\\}$ 中，$a_1=1,a_{n+1}=\\sqrt{a_n+2}$，设 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$。记 $[x]$ 表示不超过 $x$ 的最大整数。\n\n（1）求 $[S_1],[S_2],[S_3]$；\n\n（2）是否存在常数 $A,\\omega$（$A>0,0<\\omega<2\\pi$），使得 $a_n=A\\cos\\dfrac{\\omega}{2^n}$？若存在，求 $A$ 和 $\\omega$ 的值；若不存在，请说明理由；\n\n（3）求 $[2S_1+1]+[2S_2+1]+\\cdots+[2S_n+1]$。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "取整函数",
+    "三角代换",
+    "放缩求和"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

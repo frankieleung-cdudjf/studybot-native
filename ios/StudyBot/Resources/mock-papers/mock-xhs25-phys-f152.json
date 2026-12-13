@@ -1,0 +1,436 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs25-phys-f152",
+  "province": "未标注",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "线圈转动时磁通量变化，匀速转动也产生感应电流，A错。导线下方磁场方向向里，小磁针$N$极向里偏转，B对。变化的电场和磁场互相激发形成电磁波，C错。红外线和紫外线均不可见，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "电流的磁效应与奥斯特实验",
+    "麦克斯韦电磁场理论的两个要点",
+    "电磁波谱的排列",
+    "感应电流产生的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"55\" y=\"45\" width=\"55\" height=\"80\"/><text x=\"70\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"170\" y1=\"55\" x2=\"300\" y2=\"55\"/><polyline points=\"205,85 265,85\"/><text x=\"195\" y=\"90\" font-size=\"13\" fill=\"black\" stroke=\"none\">N</text><text x=\"270\" y=\"90\" font-size=\"13\" fill=\"black\" stroke=\"none\">S</text><text x=\"225\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙</text><polyline points=\"45,175 285,175\"/><text x=\"120\" y=\"192\" font-size=\"13\" fill=\"black\" stroke=\"none\">丙 丁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"55\" y=\"45\" width=\"55\" height=\"80\"/><text x=\"70\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"170\" y1=\"55\" x2=\"300\" y2=\"55\"/><polyline points=\"205,85 265,85\"/><text x=\"195\" y=\"90\" font-size=\"13\" fill=\"black\" stroke=\"none\">N</text><text x=\"270\" y=\"90\" font-size=\"13\" fill=\"black\" stroke=\"none\">S</text><text x=\"225\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙</text><polyline points=\"45,175 285,175\"/><text x=\"120\" y=\"192\" font-size=\"13\" fill=\"black\" stroke=\"none\">丙 丁</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q01",
+   "no": "1",
+   "options": [
+    "A. 对甲：当线圈匀速转动时，不会产生感应电流，当线圈非匀速转动时，会产生感应电流",
+    "B. 对乙：当导线中通有从左向右的电流时，小磁针的$N$极向里偏转，$S$极向外偏转",
+    "C. 对丙：恒定的电场和恒定的磁场互相激发交替产生，就形成电磁波",
+    "D. 对丁：电磁波谱中，红外线就是红光，紫外线就是紫光，均属于可见光"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "下列有关电与磁的四幅情景图像，说法正确的是（　　）甲图为线圈在匀强磁场中绕轴转动，乙图为导线位于小磁针正上方，丙图为电磁场的传播，丁图为电磁波谱。",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "奥斯特实验",
+    "电磁波谱"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "电流$I=\\dfrac{E}{2R+r}$，导体棒有效长度$MN=\\dfrac{d}{\\sin30^{\\circ}}=2d$，安培力$F=B I\\cdot2d=\\dfrac{2BEd}{2R+r}$，B、D错。电流由$M$流向$N$，由左手定则安培力垂直于$MN$向右下方，C对、A错。",
+   "answer": "C",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "部分电路欧姆定律及其适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"65\" y1=\"55\" x2=\"290\" y2=\"55\"/><line x1=\"65\" y1=\"145\" x2=\"290\" y2=\"145\"/><line x1=\"65\" y1=\"55\" x2=\"65\" y2=\"145\"/><polyline points=\"245,45 150,155\"/><text x=\"55\" y=\"48\" font-size=\"13\" fill=\"black\" stroke=\"none\">A</text><text x=\"292\" y=\"60\" font-size=\"13\" fill=\"black\" stroke=\"none\">B</text><text x=\"55\" y=\"162\" font-size=\"13\" fill=\"black\" stroke=\"none\">C</text><text x=\"292\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">D</text><text x=\"225\" y=\"48\" font-size=\"13\" fill=\"black\" stroke=\"none\">M</text><text x=\"140\" y=\"168\" font-size=\"13\" fill=\"black\" stroke=\"none\">N</text><text x=\"150\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × ×</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"65\" y1=\"55\" x2=\"290\" y2=\"55\"/><line x1=\"65\" y1=\"145\" x2=\"290\" y2=\"145\"/><line x1=\"65\" y1=\"55\" x2=\"65\" y2=\"145\"/><polyline points=\"245,45 150,155\"/><text x=\"55\" y=\"48\" font-size=\"13\" fill=\"black\" stroke=\"none\">A</text><text x=\"292\" y=\"60\" font-size=\"13\" fill=\"black\" stroke=\"none\">B</text><text x=\"55\" y=\"162\" font-size=\"13\" fill=\"black\" stroke=\"none\">C</text><text x=\"292\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">D</text><text x=\"225\" y=\"48\" font-size=\"13\" fill=\"black\" stroke=\"none\">M</text><text x=\"140\" y=\"168\" font-size=\"13\" fill=\"black\" stroke=\"none\">N</text><text x=\"150\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × ×</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q02",
+   "no": "2",
+   "options": [
+    "A. 导体棒所受安培力的方向垂直于$AC$边向右",
+    "B. 导体棒所受安培力大小为$\\dfrac{BEd}{2R+r}$",
+    "C. 导体棒所受安培力的方向垂直于$MN$向右下方",
+    "D. 导体棒所受安培力大小为$\\dfrac{2BEd}{R+r}$"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "如图所示，平行长直金属导轨$AB$、$CD$水平放置，间距为$d$，电阻值不计。左侧接电动势为$E$、内阻$r$的电源。导体棒静止放在导轨上，与轨道$CD$间的夹角$\\theta=30^{\\circ}$，$MN$两点间电阻为$2R$且与轨道接触良好。导轨所在区域有垂直纸面向下的匀强磁场，磁感应强度为$B$。则以下说法中正确的是（　　）图中$M$为上导轨接触点，$N$为下导轨接触点，电源正极接上导轨。",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "闭合电路"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "电子在磁场中偏向后表面，前表面电势较高，A错。霍尔电压$U=\\dfrac{IB}{nec}$，磁场变强或电流变大使电压增大，更易熄屏，B、C错。增大高度$c$使霍尔电压减小，可能达不到临界值而无法熄屏，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "霍尔效应",
+    "霍尔元件",
+    "洛伦兹力的方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"70,130 185,130 225,95 110,95 70,130\"/><polyline points=\"185,130 185,55 225,35 225,95\"/><text x=\"95\" y=\"155\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><polyline points=\"245,125 305,125 305,85 245,85 245,125\"/><text x=\"255\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">B↓</text><text x=\"282\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">电流→</text><text x=\"245\" y=\"165\" font-size=\"13\" fill=\"black\" stroke=\"none\">前表面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"70,130 185,130 225,95 110,95 70,130\"/><polyline points=\"185,130 185,55 225,35 225,95\"/><text x=\"95\" y=\"155\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><polyline points=\"245,125 305,125 305,85 245,85 245,125\"/><text x=\"255\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">B↓</text><text x=\"282\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">电流→</text><text x=\"245\" y=\"165\" font-size=\"13\" fill=\"black\" stroke=\"none\">前表面</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q03",
+   "no": "3",
+   "options": [
+    "A. 合屏状态下，前表面的电势比后表面的低",
+    "B. 若磁场变强，可能出现闭合屏幕时无法熄屏",
+    "C. 前、后表面间的电压与流过霍尔元件的电流大小无关",
+    "D. 增大霍尔元件的高度$c$，可能出现闭合屏幕时无法熄屏"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "笔记本电脑机身和显示屏（如图甲）分别装有霍尔元件和磁体，实现开屏变亮，合屏熄灭。图乙为一块利用自由电子导电，长、宽、高分别为$a$、$b$、$c$的霍尔元件，电流大小恒定且方向向右。当合上显示屏时，水平放置的元件处于竖直向下的匀强磁场中，元件前、后表面间产生电压，当电压超过某一临界值时，屏幕自动熄灭。下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "霍尔效应",
+    "传感器"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "粒子须向上偏转穿过$x$轴，由左手定则知粒子带正电，A错。由轨迹几何关系得半径$r=\\dfrac{5}{3}d$，B错。由$qvB=\\dfrac{mv^{2}}{r}$得$v=\\dfrac{5qdB}{3m}$，C对。减小$B$使半径增大，轨迹最高点升高，仍能穿过$x$轴，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "半径的确定与几何关系",
+    "洛伦兹力的方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"70\" x2=\"300\" y2=\"70\"/><line x1=\"105\" y1=\"185\" x2=\"105\" y2=\"25\"/><text x=\"292\" y=\"62\" font-size=\"13\" fill=\"black\" stroke=\"none\">x</text><text x=\"112\" y=\"35\" font-size=\"13\" fill=\"black\" stroke=\"none\">y</text><text x=\"88\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">M</text><polyline points=\"105,118 145,155\"/><text x=\"160\" y=\"115\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × × ×</text><text x=\"160\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × × ×</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"70\" x2=\"300\" y2=\"70\"/><line x1=\"105\" y1=\"185\" x2=\"105\" y2=\"25\"/><text x=\"292\" y=\"62\" font-size=\"13\" fill=\"black\" stroke=\"none\">x</text><text x=\"112\" y=\"35\" font-size=\"13\" fill=\"black\" stroke=\"none\">y</text><text x=\"88\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">M</text><polyline points=\"105,118 145,155\"/><text x=\"160\" y=\"115\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × × ×</text><text x=\"160\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × × ×</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q04",
+   "no": "4",
+   "options": [
+    "A. 粒子可能带负电",
+    "B. 粒子在磁场中做匀速圆周运动的半径为$\\dfrac{5}{4}d$",
+    "C. 粒子的速度大小为$\\dfrac{5qdB}{3m}$",
+    "D. 若仅减小磁感应强度大小，粒子可能不会穿过$x$轴"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "如图所示，在平面直角坐标系$xOy$中只有第四象限存在垂直纸面向里的匀强磁场，磁感应强度大小为$B$，点$M$的坐标为$(0,-d)$。一电荷量为$q$、质量为$m$的带电粒子以某一速度从点$M$与$y$轴负方向成$37^{\\circ}$角垂直磁场射入第四象限，粒子恰好垂直穿过$x$轴，已知$\\sin37^{\\circ}=0.6$，$\\cos37^{\\circ}=0.8$。若不考虑粒子重力，下列说法正确的是（　　）图中粒子初速度指向右下方。",
+   "subject": "物理",
+   "tags": [
+    "有界磁场",
+    "轨迹半径"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "滑片向$a$端滑动使接入电阻减小，总电流增大，电流表示数增大，A对。电容器两端电压减小，电场力减小，质点向下运动，B错。电容由本身结构决定，不变，C错。外电阻与内阻关系未知，输出功率变化不能确定，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "电容器两端电压等于与之并联部分的电压",
+    "结论法“串反并同”及其适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"105\" y=\"42\" width=\"42\" height=\"16\"/><line x1=\"55\" y1=\"50\" x2=\"105\" y2=\"50\"/><line x1=\"147\" y1=\"50\" x2=\"275\" y2=\"50\"/><line x1=\"55\" y1=\"50\" x2=\"55\" y2=\"150\"/><line x1=\"55\" y1=\"150\" x2=\"275\" y2=\"150\"/><line x1=\"165\" y1=\"50\" x2=\"165\" y2=\"82\"/><line x1=\"140\" y1=\"82\" x2=\"190\" y2=\"82\"/><line x1=\"140\" y1=\"108\" x2=\"190\" y2=\"108\"/><line x1=\"165\" y1=\"108\" x2=\"165\" y2=\"150\"/><circle cx=\"165\" cy=\"95\" r=\"3\"/><text x=\"178\" y=\"98\" font-size=\"13\" fill=\"black\" stroke=\"none\">P</text><rect x=\"258\" y=\"65\" width=\"18\" height=\"55\"/><text x=\"240\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">a</text><text x=\"240\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">b</text><circle cx=\"215\" cy=\"150\" r=\"13\"/><text x=\"209\" y=\"155\" font-size=\"13\" fill=\"black\" stroke=\"none\">A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"105\" y=\"42\" width=\"42\" height=\"16\"/><line x1=\"55\" y1=\"50\" x2=\"105\" y2=\"50\"/><line x1=\"147\" y1=\"50\" x2=\"275\" y2=\"50\"/><line x1=\"55\" y1=\"50\" x2=\"55\" y2=\"150\"/><line x1=\"55\" y1=\"150\" x2=\"275\" y2=\"150\"/><line x1=\"165\" y1=\"50\" x2=\"165\" y2=\"82\"/><line x1=\"140\" y1=\"82\" x2=\"190\" y2=\"82\"/><line x1=\"140\" y1=\"108\" x2=\"190\" y2=\"108\"/><line x1=\"165\" y1=\"108\" x2=\"165\" y2=\"150\"/><circle cx=\"165\" cy=\"95\" r=\"3\"/><text x=\"178\" y=\"98\" font-size=\"13\" fill=\"black\" stroke=\"none\">P</text><rect x=\"258\" y=\"65\" width=\"18\" height=\"55\"/><text x=\"240\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">a</text><text x=\"240\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">b</text><circle cx=\"215\" cy=\"150\" r=\"13\"/><text x=\"209\" y=\"155\" font-size=\"13\" fill=\"black\" stroke=\"none\">A</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q06",
+   "no": "6",
+   "options": [
+    "A. 电流表的示数增大",
+    "B. 带电质点$P$将向上运动",
+    "C. 电容器的电容减小",
+    "D. 电源的输出功率减小"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "如图所示的闭合电路，电源的电动势$E$、内阻$r$保持不变，$R_{1}$为定值电阻，水平放置的平行板电容器中间有一带电质点$P$处于静止状态；现将滑动变阻器$R_{2}$的滑片向$a$端滑动，电表为理想电表，则（　　）图中$R_{1}$与电源串联，电容器与滑动变阻器支路并联，电流表在滑动变阻器支路中，$a$端在滑动变阻器上端。",
+   "subject": "物理",
+   "tags": [
+    "动态电路",
+    "含容电路"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$t=0$时磁通量为零，线圈平面与磁场平行，不在中性面，A错。电动势最大值$E_{m}=n\\Phi_{m}\\omega=30\\pi\\mathrm{V}$，$BC$边与磁场成$30^{\\circ}$时瞬时值大小为$E_{m}\\sin60^{\\circ}$，B错。电流有效值$\\dfrac{E_{m}}{\\sqrt{2}(R+r)}=\\dfrac{3\\pi}{\\sqrt{2}}\\mathrm{A}$，C错。电荷量$q=\\dfrac{n\\Delta\\Phi}{R+r}=\\dfrac{30\\times0.2}{10}\\mathrm{C}=0.6\\mathrm{C}$，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "交变电流的产生原理",
+    "中性面与峰值面",
+    "有效值的计算",
+    "平均值与电荷量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"42\" height=\"75\"/><text x=\"65\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">N</text><rect x=\"205\" y=\"55\" width=\"42\" height=\"75\"/><text x=\"218\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">S</text><polyline points=\"105,130 150,70 195,115 150,160 105,130\"/><text x=\"135\" y=\"180\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"35\"/><line x1=\"250\" y1=\"115\" x2=\"315\" y2=\"115\"/><polyline points=\"270,115 282,70 295,115 307,160 315,115\"/><text x=\"275\" y=\"50\" font-size=\"13\" fill=\"black\" stroke=\"none\">Φ</text><text x=\"300\" y=\"132\" font-size=\"13\" fill=\"black\" stroke=\"none\">t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"42\" height=\"75\"/><text x=\"65\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">N</text><rect x=\"205\" y=\"55\" width=\"42\" height=\"75\"/><text x=\"218\" y=\"100\" font-size=\"13\" fill=\"black\" stroke=\"none\">S</text><polyline points=\"105,130 150,70 195,115 150,160 105,130\"/><text x=\"135\" y=\"180\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"35\"/><line x1=\"250\" y1=\"115\" x2=\"315\" y2=\"115\"/><polyline points=\"270,115 282,70 295,115 307,160 315,115\"/><text x=\"275\" y=\"50\" font-size=\"13\" fill=\"black\" stroke=\"none\">Φ</text><text x=\"300\" y=\"132\" font-size=\"13\" fill=\"black\" stroke=\"none\">t</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q07",
+   "no": "7",
+   "options": [
+    "A. $t=0$时，线圈位于中性面",
+    "B. 当$BC$边与磁场方向的夹角为$30^{\\circ}$时，感应电动势的瞬时值$e=15\\pi\\mathrm{V}$",
+    "C. 该交流电电流的有效值$3\\pi\\mathrm{A}$",
+    "D. 在$0\\sim0.1\\mathrm{s}$内，通过电阻$R$的电荷量为$0.6\\mathrm{C}$"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "如图甲所示为交流发电机的示意图。一矩形线圈在两磁极间的匀强磁场中绕轴$OO^{\\prime}$逆时针匀速转动，线圈匝数$n=30$，线圈电阻$r=2\\Omega$，穿过线圈的磁通量随时间的变化规律如图乙所示，定值电阻$R=8\\Omega$，其余电阻不计。下列说法正确的是（　　）图乙磁通量最大值$0.2\\mathrm{Wb}$，周期$0.4\\mathrm{s}$，$t=0$时磁通量为零且增大。",
+   "subject": "物理",
+   "tags": [
+    "交流发电机",
+    "有效值",
+    "电荷量"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "火箭推进力来自喷出气体，A不正确。真空冶炼靠金属中涡流发热，B不正确。回旋加速器最大动能由磁场和半径决定，与加速电压无关，C不正确。铝框起电磁阻尼作用，D正确。故选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "涡流的应用与防止",
+    "回旋加速器的原理",
+    "电磁阻尼",
+    "反冲现象与原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"55,160 70,55 85,160\"/><text x=\"58\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><polyline points=\"120,70 175,70 165,150 130,150 120,70\"/><text x=\"135\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙</text><circle cx=\"225\" cy=\"105\" r=\"42\"/><text x=\"212\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">丙</text><rect x=\"282\" y=\"70\" width=\"30\" height=\"70\"/><text x=\"282\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">丁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"55,160 70,55 85,160\"/><text x=\"58\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><polyline points=\"120,70 175,70 165,150 130,150 120,70\"/><text x=\"135\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙</text><circle cx=\"225\" cy=\"105\" r=\"42\"/><text x=\"212\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">丙</text><rect x=\"282\" y=\"70\" width=\"30\" height=\"70\"/><text x=\"282\" y=\"185\" font-size=\"13\" fill=\"black\" stroke=\"none\">丁</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q08",
+   "no": "8",
+   "options": [
+    "A. 甲图中，火箭升空过程中受到推进力的施力物体是大气层中的空气",
+    "B. 乙图是真空冶炼炉，当炉外线圈通入高频交流电时，线圈中产生大量热量从而冶炼金属",
+    "C. 丙图中增加电压$U$，即可增大粒子获得的最大动能",
+    "D. 丁图中，磁电式仪表线圈的铝框骨架在指针偏转时起到了电磁阻尼的作用"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "如图所示，下列说法不正确的是（　　）甲图为火箭升空，乙图为真空冶炼炉且炉外线圈接高频交流电源，丙图为回旋加速器，丁图为磁电式仪表且线圈有铝框骨架。",
+   "subject": "物理",
+   "tags": [
+    "反冲",
+    "涡流",
+    "回旋加速器",
+    "电磁阻尼"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "升压后$U_{2}=10^{6}\\mathrm{V}$，输电电流$I_{2}=\\dfrac{P_{1}}{U_{2}}=1000\\mathrm{A}$，C错。线路损失$I_{2}^{2}r=5\\times10^{7}\\mathrm{W}$，用户功率$9.5\\times10^{8}\\mathrm{W}$，D对。$U_{3}=U_{2}-I_{2}r=9.5\\times10^{5}\\mathrm{V}$，$U_{4}=9500\\mathrm{V}$，A错。$I_{1}=\\dfrac{P_{1}}{U_{1}}=10^{5}\\mathrm{A}$，$I_{4}=\\dfrac{9.5\\times10^{8}}{9500}\\mathrm{A}=10^{5}\\mathrm{A}$，B对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "输电线上的功率损失",
+    "电压比与电流比"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"35\" y=\"70\" width=\"45\" height=\"60\"/><text x=\"42\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">发电厂</text><circle cx=\"105\" cy=\"90\" r=\"20\"/><circle cx=\"105\" cy=\"120\" r=\"20\"/><line x1=\"125\" y1=\"80\" x2=\"185\" y2=\"80\"/><rect x=\"150\" y=\"72\" width=\"28\" height=\"16\"/><text x=\"158\" y=\"65\" font-size=\"13\" fill=\"black\" stroke=\"none\">r</text><circle cx=\"215\" cy=\"90\" r=\"20\"/><circle cx=\"215\" cy=\"120\" r=\"20\"/><rect x=\"255\" y=\"70\" width=\"45\" height=\"60\"/><text x=\"265\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">用户</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"35\" y=\"70\" width=\"45\" height=\"60\"/><text x=\"42\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">发电厂</text><circle cx=\"105\" cy=\"90\" r=\"20\"/><circle cx=\"105\" cy=\"120\" r=\"20\"/><line x1=\"125\" y1=\"80\" x2=\"185\" y2=\"80\"/><rect x=\"150\" y=\"72\" width=\"28\" height=\"16\"/><text x=\"158\" y=\"65\" font-size=\"13\" fill=\"black\" stroke=\"none\">r</text><circle cx=\"215\" cy=\"90\" r=\"20\"/><circle cx=\"215\" cy=\"120\" r=\"20\"/><rect x=\"255\" y=\"70\" width=\"45\" height=\"60\"/><text x=\"265\" y=\"105\" font-size=\"13\" fill=\"black\" stroke=\"none\">用户</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q09",
+   "no": "9",
+   "options": [
+    "A. $U_{4}=U_{1}$",
+    "B. $I_{4}=I_{1}$",
+    "C. 通过电阻$r$的电流$I_{2}=2\\times10^{4}\\mathrm{A}$",
+    "D. 用户端的电功率为$9.5\\times10^{8}\\mathrm{W}$"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "如图为远距离输电示意图，发电厂输出电压$U_{1}=10^{4}\\mathrm{V}$，输出功率$P_{1}=10^{9}\\mathrm{W}$，两个理想变压器的匝数比分别为$n_{1}:n_{2}=1:100$、$n_{3}:n_{4}=100:1$，输电线总电阻$r=50\\Omega$。则（　　）",
+   "subject": "物理",
+   "tags": [
+    "远距离输电",
+    "变压器"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "由$eU_{1}=\\dfrac{1}{2}mv^{2}$得A对。偏转半径$R=\\dfrac{mv}{eB_{2}}$，磁场上下边界最小间距为$R$，B错。速度选择器中$e\\dfrac{U_{2}}{d_{A}}=evB_{1}$，得C对。氘核偏转半径为质子的$\\sqrt{2}$倍，不能从原出口进入$D$，D错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "质谱仪的原理",
+    "质谱仪的计算",
+    "速度选择器",
+    "动能定理的内容与推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"65\" x2=\"150\" y2=\"65\"/><line x1=\"45\" y1=\"90\" x2=\"150\" y2=\"90\"/><text x=\"35\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">A</text><polyline points=\"120,90 120,150 190,150 190,65\"/><text x=\"70\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">C × ×</text><line x1=\"225\" y1=\"35\" x2=\"225\" y2=\"115\"/><line x1=\"270\" y1=\"35\" x2=\"270\" y2=\"115\"/><text x=\"238\" y=\"70\" font-size=\"13\" fill=\"black\" stroke=\"none\">E→</text><text x=\"282\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"65\" x2=\"150\" y2=\"65\"/><line x1=\"45\" y1=\"90\" x2=\"150\" y2=\"90\"/><text x=\"35\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">A</text><polyline points=\"120,90 120,150 190,150 190,65\"/><text x=\"70\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">C × ×</text><line x1=\"225\" y1=\"35\" x2=\"225\" y2=\"115\"/><line x1=\"270\" y1=\"35\" x2=\"270\" y2=\"115\"/><text x=\"238\" y=\"70\" font-size=\"13\" fill=\"black\" stroke=\"none\">E→</text><text x=\"282\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q10",
+   "no": "10",
+   "options": [
+    "A. 质子进入偏转分离器$C$时的速度$v=\\sqrt{\\dfrac{2eU_{1}}{m}}$",
+    "B. 质子恰好通过偏转分离器，其磁场上下边界的最小间距$L=2\\sqrt{\\dfrac{mU_{1}}{3B_{2}}}$",
+    "C. 速度选择器两板间电压$U_{2}=B_{1}d_{A}\\sqrt{\\dfrac{2eU_{1}}{m}}$",
+    "D. 若将质子更换为氘核${}^{2}_{1}\\mathrm{H}$，氘核粒子可以穿过$C$偏转分离器进入$D$速度选择器"
+   ],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "某一具有速度选择器的质谱仪原理如图所示，$A$为粒子加速器，加速电压为$U_{1}$；$C$为偏转分离器，磁感应强度为$B_{2}$，偏转分离器的入口和出口之间的距离确定；$D$为速度选择器，磁场与电场正交，两极板间的距离为$d_{A}$，磁感应强度为$B_{1}$。今有一质子${}^{1}_{1}\\mathrm{H}$［质量为$m$，电荷量为$e$的带正电粒子（不计重力）］，由静止经$A$加速后由入口垂直进入$C$，然后恰好由出口垂直进入速度选择器，然后沿竖直直线飞出。则（　　）图中质子在$C$中做半圆运动后向上进入$D$，$D$中电场水平向右、磁场垂直纸面向里。",
+   "subject": "物理",
+   "tags": [
+    "质谱仪",
+    "速度选择器"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "第一次通电安培力向下，第二次反向通电安培力向上，两次平衡状态之差给出$\\Delta mg=2NBIL$，故$B=\\dfrac{\\Delta mg}{2NIL}$，第二次需在右盘加砝码。",
+   "answer": "（1）灵敏电流计的示数$I$；（2）右盘；（3）$\\dfrac{\\Delta mg}{2NIL}$",
+   "checkpointTags": [
+    "安培力的大小",
+    "磁感应强度的引入",
+    "安培力作用下导体的平衡问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"55\" x2=\"205\" y2=\"55\"/><polyline points=\"75,55 55,105 95,105 75,55\"/><polyline points=\"185,55 165,105 205,105 185,55\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"135\"/><rect x=\"155\" y=\"135\" width=\"62\" height=\"45\"/><text x=\"160\" y=\"168\" font-size=\"13\" fill=\"black\" stroke=\"none\">× I← ×</text><text x=\"235\" y=\"120\" font-size=\"13\" fill=\"black\" stroke=\"none\">a c</text><text x=\"235\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">b d</text><circle cx=\"285\" cy=\"150\" r=\"16\"/><text x=\"279\" y=\"155\" font-size=\"13\" fill=\"black\" stroke=\"none\">G</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"55\" x2=\"205\" y2=\"55\"/><polyline points=\"75,55 55,105 95,105 75,55\"/><polyline points=\"185,55 165,105 205,105 185,55\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"135\"/><rect x=\"155\" y=\"135\" width=\"62\" height=\"45\"/><text x=\"160\" y=\"168\" font-size=\"13\" fill=\"black\" stroke=\"none\">× I← ×</text><text x=\"235\" y=\"120\" font-size=\"13\" fill=\"black\" stroke=\"none\">a c</text><text x=\"235\" y=\"145\" font-size=\"13\" fill=\"black\" stroke=\"none\">b d</text><circle cx=\"285\" cy=\"150\" r=\"16\"/><text x=\"279\" y=\"155\" font-size=\"13\" fill=\"black\" stroke=\"none\">G</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "（6分）某实验小组用图示电路测量匀强磁场的磁感应强度。实验器材如下：边长为$L$、匝数为$N$的正方形线圈（$a$、$b$为引出端）一个，天平一台，各种质量砝码若干，直流电源一个，灵敏电流计一个，定值电阻一个，开关、导线等若干。实验步骤如下：（1）将线圈悬挂在天平右臂，添加合适质量的砝码，使天平平衡，将$a$与$c$连接、$b$与$d$连接，闭合开关$S$，记录______（填物理量名称及符号），添加合适质量的砝码，使天平再次平衡；（2）断开开关$S$，将$a$与$d$连接、$b$与$c$连接，再次闭合开关$S$，这时需要在天平的______（选填“左盘”“右盘”）中放入质量为$\\Delta m$的砝码，仍旧使天平平衡；（3）已知重力加速度大小为$g$，则磁感应强度的大小为$B=$______（用上述物理量表示）。图中线圈下边位于垂直纸面向里的匀强磁场中，第一次通电时下边电流向左。",
+   "subject": "物理",
+   "tags": [
+    "测磁感应强度",
+    "天平",
+    "安培力"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）读数$2.5\\mathrm{mm}+40\\times0.01\\mathrm{mm}=2.900\\mathrm{mm}$。（2）20等分游标卡尺精度$0.05\\mathrm{mm}$，读数$10.2\\mathrm{cm}+8\\times0.005\\mathrm{cm}=10.240\\mathrm{cm}$。（3）待测电阻较小，应采用电流表外接法，即乙电路。（4）外接法电流表示数偏大，电阻测量值偏小。（5）由$R=\\dfrac{U}{I}$和$R=\\rho\\dfrac{L}{S}$、$S=\\dfrac{\\pi d^{2}}{4}$得$\\rho=\\dfrac{\\pi d^{2}U}{4IL}$。",
+   "answer": "（1）2.900；（2）10.240；（3）乙；（4）小于；（5）$\\dfrac{\\pi d^{2}U}{4IL}$",
+   "checkpointTags": [
+    "螺旋测微器的读数",
+    "游标卡尺的读数",
+    "伏安法内接法与外接法的选择判据",
+    "内接法与外接法的误差及修正方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"95\" x2=\"150\" y2=\"95\"/><text x=\"70\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">0   1   2</text><text x=\"160\" y=\"85\" font-size=\"13\" fill=\"black\" stroke=\"none\">40</text><text x=\"85\" y=\"135\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"205\" y1=\"95\" x2=\"310\" y2=\"95\"/><text x=\"210\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">10</text><text x=\"270\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">11</text><text x=\"250\" y=\"135\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"95\" x2=\"150\" y2=\"95\"/><text x=\"70\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">0   1   2</text><text x=\"160\" y=\"85\" font-size=\"13\" fill=\"black\" stroke=\"none\">40</text><text x=\"85\" y=\"135\" font-size=\"13\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"205\" y1=\"95\" x2=\"310\" y2=\"95\"/><text x=\"210\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">10</text><text x=\"270\" y=\"80\" font-size=\"13\" fill=\"black\" stroke=\"none\">11</text><text x=\"250\" y=\"135\" font-size=\"13\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 10,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "（10分）在“测定金属的电阻率”的实验中，待测金属丝的电阻$R_{x}$小于$5\\Omega$。实验室备有下列实验器材：A. 电压表$V$（量程$3\\mathrm{V}$，内阻约为$15\\mathrm{k\\Omega}$）　B. 电流表$A$（量程$0.6\\mathrm{A}$，内阻约为$1\\Omega$）　C. 滑动变阻器（$0\\sim100\\Omega$，$0.6\\mathrm{A}$）　D. 电池$E$（电动势为$3\\mathrm{V}$，内阻约为$0.3\\Omega$）　E. 开关$S$，导线若干（1）如图甲所示，用螺旋测微器测金属丝的直径$d=$______$\\mathrm{mm}$。图甲固定刻度为$2.5\\mathrm{mm}$，可动刻度40格与基准线对齐。（2）如图乙所示，用游标卡尺（20等分）测得金属丝长度$L=$______$\\mathrm{cm}$。图乙主尺读数$10.2\\mathrm{cm}$，游标第8格与主尺刻线对齐。（3）为减小实验误差，应选用图中______（填“甲”或“乙”）电路。甲电路电压表跨接在待测电阻与电流表两端，乙电路电压表只跨接待测电阻两端。（4）所测电阻的测量值与真实值相比较，测量值______真实值（填“大于”“小于”或“等于”）。（5）若用游标卡尺测得金属导线长度为$L$、用螺旋测微器测得金属导线的直径为$d$、电压表示数为$U$、电流表的示数为$I$，则金属丝的电阻率$\\rho=$______（用字母表示）。",
+   "subject": "物理",
+   "tags": [
+    "测电阻率",
+    "螺旋测微器",
+    "游标卡尺",
+    "伏安法"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）开关断开时外电路电流$I_{1}=\\dfrac{U_{1}}{R_{2}+R_{3}}=2\\mathrm{A}$，输出功率$P=U_{1}I_{1}=48\\mathrm{W}$。（2）开关闭合时$R_{1}$与$R_{2}+R_{3}$并联，等效电阻$6\\Omega$，总电流$I_{2}=\\dfrac{21}{6}\\mathrm{A}=3.5\\mathrm{A}$。由$E=U_{1}+I_{1}r$和$E=U_{2}+I_{2}r$解得$E=28\\mathrm{V}$、$r=2\\Omega$。（3）电容器电压等于$R_{3}$两端电压，断开时为$16\\mathrm{V}$，闭合时为$14\\mathrm{V}$，电荷量变化$Q=C\\Delta U=3\\times10^{-12}\\times2\\mathrm{C}=6\\times10^{-12}\\mathrm{C}$。",
+   "answer": "（1）$48\\mathrm{W}$；（2）$E=28\\mathrm{V}$，$r=2\\Omega$；（3）$6\\times10^{-12}\\mathrm{C}$",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "电容器两端电压等于与之并联部分的电压",
+    "开关通断或滑片移动前后两稳态对比求通过电阻的电荷量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"55\" x2=\"290\" y2=\"55\"/><line x1=\"45\" y1=\"155\" x2=\"290\" y2=\"155\"/><line x1=\"45\" y1=\"55\" x2=\"45\" y2=\"155\"/><text x=\"25\" y=\"110\" font-size=\"13\" fill=\"black\" stroke=\"none\">E r</text><circle cx=\"85\" cy=\"105\" r=\"15\"/><text x=\"79\" y=\"110\" font-size=\"13\" fill=\"black\" stroke=\"none\">V</text><rect x=\"120\" y=\"70\" width=\"18\" height=\"42\"/><text x=\"112\" y=\"65\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₁</text><rect x=\"175\" y=\"47\" width=\"34\" height=\"16\"/><text x=\"180\" y=\"40\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₂</text><rect x=\"228\" y=\"80\" width=\"18\" height=\"42\"/><text x=\"220\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₃</text><rect x=\"272\" y=\"47\" width=\"30\" height=\"16\"/><text x=\"270\" y=\"40\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₄</text><line x1=\"262\" y1=\"105\" x2=\"292\" y2=\"105\"/><line x1=\"262\" y1=\"118\" x2=\"292\" y2=\"118\"/><text x=\"295\" y=\"115\" font-size=\"13\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"55\" x2=\"290\" y2=\"55\"/><line x1=\"45\" y1=\"155\" x2=\"290\" y2=\"155\"/><line x1=\"45\" y1=\"55\" x2=\"45\" y2=\"155\"/><text x=\"25\" y=\"110\" font-size=\"13\" fill=\"black\" stroke=\"none\">E r</text><circle cx=\"85\" cy=\"105\" r=\"15\"/><text x=\"79\" y=\"110\" font-size=\"13\" fill=\"black\" stroke=\"none\">V</text><rect x=\"120\" y=\"70\" width=\"18\" height=\"42\"/><text x=\"112\" y=\"65\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₁</text><rect x=\"175\" y=\"47\" width=\"34\" height=\"16\"/><text x=\"180\" y=\"40\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₂</text><rect x=\"228\" y=\"80\" width=\"18\" height=\"42\"/><text x=\"220\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₃</text><rect x=\"272\" y=\"47\" width=\"30\" height=\"16\"/><text x=\"270\" y=\"40\" font-size=\"13\" fill=\"black\" stroke=\"none\">R₄</text><line x1=\"262\" y1=\"105\" x2=\"292\" y2=\"105\"/><line x1=\"262\" y1=\"118\" x2=\"292\" y2=\"118\"/><text x=\"295\" y=\"115\" font-size=\"13\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 10,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "（10分）一电路如图所示，电阻$R_{1}=12\\Omega$，$R_{2}=R_{4}=4\\Omega$，$R_{3}=8\\Omega$，平行板电容器的电容$C=3\\mathrm{pF}$，电压表为理想电压表。已知开关$S$断开时，电压表的示数$U_{1}=24\\mathrm{V}$；开关$S$闭合时，电压表的示数$U_{2}=21\\mathrm{V}$。求：（1）开关$S$断开时，电源的输出功率$P$；（2）电源的电动势$E$和内阻$r$；（3）开关$S$由断开到闭合，流过$R_{4}$的总电荷量$Q$。图中电压表测路端电压，$R_{1}$与开关串联后与电源并联，$R_{2}$与$R_{3}$串联支路与电源并联，$R_{4}$与电容器串联后与$R_{3}$并联。",
+   "subject": "物理",
+   "tags": [
+    "闭合电路",
+    "含容电路",
+    "输出功率"
+   ],
+   "type": "计算题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）感应电动势$\\mathcal{E}=BLv=10\\mathrm{V}$，电流$I=\\dfrac{\\mathcal{E}}{R+r}=1\\mathrm{A}$。安培力$BIL=2\\mathrm{N}$沿斜面向上，由$mg\\sin30^{\\circ}-BIL=ma$得$a=3\\mathrm{m\\cdot s^{-2}}$。（2）最大速度时$mg\\sin30^{\\circ}=\\dfrac{B^{2}L^{2}v_{m}}{R+r}$，解得$v_{m}=12.5\\mathrm{m\\cdot s^{-1}}$。（3）由能量守恒，电路总焦耳热$Q_{\\text{总}}=mgd\\sin30^{\\circ}-\\dfrac{1}{2}mv_{m}^{2}=20\\mathrm{J}$，电阻$R$产生的热量$Q=\\dfrac{R}{R+r}Q_{\\text{总}}=18\\mathrm{J}$。",
+   "answer": "（1）$1\\mathrm{A}$，$3\\mathrm{m\\cdot s^{-2}}$；（2）$12.5\\mathrm{m\\cdot s^{-1}}$；（3）$18\\mathrm{J}$",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "电磁感应中的能量转化",
+    "导体棒切割磁感线"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"45,155 190,70 290,70\"/><polyline points=\"85,175 230,90 290,115\"/><polyline points=\"165,92 205,112\"/><text x=\"255\" y=\"62\" font-size=\"13\" fill=\"black\" stroke=\"none\">M  R  P</text><text x=\"150\" y=\"88\" font-size=\"13\" fill=\"black\" stroke=\"none\">a</text><text x=\"210\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">b</text><text x=\"55\" y=\"160\" font-size=\"13\" fill=\"black\" stroke=\"none\">θ=30°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"45,155 190,70 290,70\"/><polyline points=\"85,175 230,90 290,115\"/><polyline points=\"165,92 205,112\"/><text x=\"255\" y=\"62\" font-size=\"13\" fill=\"black\" stroke=\"none\">M  R  P</text><text x=\"150\" y=\"88\" font-size=\"13\" fill=\"black\" stroke=\"none\">a</text><text x=\"210\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">b</text><text x=\"55\" y=\"160\" font-size=\"13\" fill=\"black\" stroke=\"none\">θ=30°</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 12,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "（12分）如图所示，两根足够长的直金属导轨$MN$、$PQ$平行放置在倾角为$\\theta=30^{\\circ}$的绝缘斜面上，两导轨间距为$L=2\\mathrm{m}$，$M$、$P$两点间接有阻值为$R=9\\Omega$的电阻，一根质量为$m=1\\mathrm{kg}$的均匀直金属杆$ab$放在两导轨上，并与导轨垂直，金属杆的电阻为$r=1\\Omega$，整套装置处于磁感应强度为$B=1\\mathrm{T}$的匀强磁场中，磁场方向垂直于斜面向下，导轨电阻可忽略，让$ab$杆沿导轨由静止开始下滑，导轨和金属杆接触良好，不计它们之间的摩擦。（重力加速度为$g$，取$10\\mathrm{m\\cdot s^{-2}}$）（1）在加速下滑过程中，当$ab$杆的速度大小为$v=5\\mathrm{m\\cdot s^{-1}}$时，求此时$ab$杆中的电流及其加速度的大小；（2）求在下滑过程中，$ab$杆可以达到的速度最大值。（3）杆在下滑距离$d=19.625\\mathrm{m}$时已经达到最大速度，求此过程中通过电阻$R$的热量$Q$。",
+   "subject": "物理",
+   "tags": [
+    "斜面导轨",
+    "单杆模型",
+    "能量守恒"
+   ],
+   "type": "计算题",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）半径$r=\\dfrac{mv_{0}}{qB}$，周期$T=\\dfrac{2\\pi m}{qB}$。（2）粒子在磁场中第一次到达直线$OM$上的点$(r,r)$时速度沿$y$轴正方向，在电场中返回该点时速度沿$y$轴负方向；再次进入磁场运动四分之三周期到达点$(2r,2r)$，速度沿$x$轴负方向，此时为第三次经过直线$OM$。电场方向调整后，沿$OM$方向粒子匀速运动，垂直$OM$方向做匀变速运动。由回到原点的条件得加速度大小$a=\\dfrac{v_{0}^{2}}{2\\sqrt{2}r}$，又$a=\\dfrac{qE}{m}$，解得$E=\\dfrac{\\sqrt{2}Bv_{0}}{4}$。（3）磁场中运动时间为$\\dfrac{T}{4}+\\dfrac{3T}{4}=T$，第一次电场中运动时间为$\\dfrac{2v_{0}}{a}=\\dfrac{4\\sqrt{2}m}{qB}$，电场方向调整后运动时间为$\\dfrac{4r}{v_{0}}=\\dfrac{4m}{qB}$，总时间$t=\\dfrac{(2\\pi+4+4\\sqrt{2})m}{qB}$。",
+   "answer": "（1）半径$\\dfrac{mv_{0}}{qB}$，周期$\\dfrac{2\\pi m}{qB}$；（2）$\\dfrac{\\sqrt{2}Bv_{0}}{4}$；（3）$\\dfrac{(2\\pi+4+4\\sqrt{2})m}{qB}$",
+   "checkpointTags": [
+    "带电粒子在复合场中的一般运动分析",
+    "带电粒子在有界磁场中的运动",
+    "类平抛运动的分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"165\" x2=\"305\" y2=\"165\"/><line x1=\"75\" y1=\"185\" x2=\"75\" y2=\"30\"/><polyline points=\"75,165 275,45\"/><text x=\"292\" y=\"160\" font-size=\"13\" fill=\"black\" stroke=\"none\">x</text><text x=\"82\" y=\"40\" font-size=\"13\" fill=\"black\" stroke=\"none\">y</text><text x=\"62\" y=\"180\" font-size=\"13\" fill=\"black\" stroke=\"none\">O</text><text x=\"278\" y=\"42\" font-size=\"13\" fill=\"black\" stroke=\"none\">M</text><text x=\"120\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">E↓ ↓ ↓</text><text x=\"205\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × ×</text><text x=\"205\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × ×</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"320\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"165\" x2=\"305\" y2=\"165\"/><line x1=\"75\" y1=\"185\" x2=\"75\" y2=\"30\"/><polyline points=\"75,165 275,45\"/><text x=\"292\" y=\"160\" font-size=\"13\" fill=\"black\" stroke=\"none\">x</text><text x=\"82\" y=\"40\" font-size=\"13\" fill=\"black\" stroke=\"none\">y</text><text x=\"62\" y=\"180\" font-size=\"13\" fill=\"black\" stroke=\"none\">O</text><text x=\"278\" y=\"42\" font-size=\"13\" fill=\"black\" stroke=\"none\">M</text><text x=\"120\" y=\"75\" font-size=\"13\" fill=\"black\" stroke=\"none\">E↓ ↓ ↓</text><text x=\"205\" y=\"125\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × ×</text><text x=\"205\" y=\"150\" font-size=\"13\" fill=\"black\" stroke=\"none\">× × ×</text></g></svg>",
+   "id": "mock-xhs25-phys-f152-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-phys-f152",
+   "province": "未标注",
+   "score": 16,
+   "source": "小红书25批 f152 页图转录（无答案页，独立求解；第5题跳过）",
+   "stem": "（16分）如图所示，在$xOy$平面内，直线$OM$与$x$轴正方向夹角为$45^{\\circ}$，直线$OM$左侧存在平行于$y$轴的匀强电场，方向沿$y$轴负方向。直线$OM$右侧存在垂直$xOy$平面向里的磁感应强度为$B$的匀强磁场。一带电量为$q$，质量为$m$带正电的粒子（忽略重力）从原点$O$沿$x$轴正方向以速度$v_{0}$射入磁场。当粒子第三次经过直线$OM$时，电场方向突然调整为垂直于直线$OM$斜向右下方，电场强度的大小不变，粒子恰好从电场中回到原点$O$。粒子通过边界时，其运动不受边界的影响。求：（1）粒子第一次在磁场中做圆周运动的半径和周期；（2）匀强电场电场强度的大小；（3）从$O$点射出至第一次回到$O$点所用的时间。",
+   "subject": "物理",
+   "tags": [
+    "复合场",
+    "有界磁场",
+    "电场偏转"
+   ],
+   "type": "计算题",
+   "year": 2025
+  }
+ ]
+}

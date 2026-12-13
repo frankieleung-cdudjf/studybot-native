@@ -1,0 +1,524 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f133",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "【自做】$A=\\left(\\dfrac{1}{2},\\dfrac{5}{2}\\right)$，故 $A\\cap B=\\{1,2\\}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs25-math-f133-q01",
+   "no": "1",
+   "options": [
+    "A. $\\{1,2,3\\}$",
+    "B. $\\{1,2\\}$",
+    "C. $\\{2,3\\}$",
+    "D. $\\{2\\}$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知集合 $A=\\{x\\mid1<2x<5\\}$，$B=\\{1,2,3\\}$，则 $A\\cap B=$",
+   "subject": "数学",
+   "tags": [
+    "交集"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】设 $f(x)=x^{\\alpha}$，由 $4^{\\alpha}=2$ 得 $\\alpha=\\dfrac{1}{2}$，$f(8)=8^{\\dfrac{1}{2}}=2\\sqrt2$。",
+   "answer": "A",
+   "checkpointTags": [
+    "幂函数的概念",
+    "五个常见幂函数的图像与性质"
+   ],
+   "id": "mock-xhs25-math-f133-q02",
+   "no": "2",
+   "options": [
+    "A. $2\\sqrt2$",
+    "B. $4$",
+    "C. $4\\sqrt2$",
+    "D. $8$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知幂函数 $y=f(x)$ 过点 $P(4,2)$，则 $f(8)=$",
+   "subject": "数学",
+   "tags": [
+    "幂函数"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】扇形面积 $=\\dfrac{1}{2}r^2\\theta=\\dfrac{1}{2}\\times16\\times\\dfrac{3\\pi}{8}=3\\pi\\ \\mathrm{cm}^2$。",
+   "answer": "C",
+   "checkpointTags": [
+    "扇形的弧长与面积公式",
+    "弧度制的概念与角度互化"
+   ],
+   "id": "mock-xhs25-math-f133-q03",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{3}{2}\\pi\\ \\mathrm{cm}^2$",
+    "B. $\\dfrac{9}{2}\\pi\\ \\mathrm{cm}^2$",
+    "C. $3\\pi\\ \\mathrm{cm}^2$",
+    "D. $9\\pi\\ \\mathrm{cm}^2$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "若圆的半径是 $4\\ \\mathrm{cm}$，则该圆中圆心角为 $\\dfrac{3}{8}\\pi$ 的扇形面积是",
+   "subject": "数学",
+   "tags": [
+    "扇形面积",
+    "弧度制"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】A、B、C 均由 $a<b<0$ 推出。D 不恒成立，如 $a=-2,b=-1$ 时 $\\dfrac{1}{a-b}=-1=\\dfrac{1}{b}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-xhs25-math-f133-q04",
+   "no": "4",
+   "options": [
+    "A. $|a|>|b|$",
+    "B. $ab>b^2$",
+    "C. $\\dfrac{1}{a}>\\dfrac{1}{b}$",
+    "D. $\\dfrac{1}{a-b}>\\dfrac{1}{b}$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "若 $a<b<0$，则下列不等式不能恒成立的是",
+   "subject": "数学",
+   "tags": [
+    "不等式性质",
+    "反例"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】原式 $=\\dfrac{\\tan45^\\circ+\\tan15^\\circ}{1-\\tan45^\\circ\\tan15^\\circ}=\\tan60^\\circ=\\sqrt3$。",
+   "answer": "A",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "给角求值与化简证明"
+   ],
+   "id": "mock-xhs25-math-f133-q05",
+   "no": "5",
+   "options": [
+    "A. $\\sqrt3$",
+    "B. $2+\\sqrt3$",
+    "C. $\\dfrac{\\sqrt3}{3}$",
+    "D. $2-\\sqrt3$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "计算 $\\dfrac{1+\\tan15^\\circ}{1-\\tan15^\\circ}$ 的结果为",
+   "subject": "数学",
+   "tags": [
+    "两角和的正切"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】A 在 $x<0$ 时可为负，无最小值 $2$；B $=(x+1)^2+1$ 最小值为 $1$；C $\\geqslant2\\sqrt{3^x\\cdot3^{-x}}=2$，$x=0$ 时取等号；D 最小值为 $0$。",
+   "answer": "C",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "指数函数的图像与性质",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-xhs25-math-f133-q06",
+   "no": "6",
+   "options": [
+    "A. $x+\\dfrac{1}{x}$",
+    "B. $x^2+2x+2$",
+    "C. $3^x+3^{-x}$",
+    "D. $1-\\sin x$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "下列式子中最小值为 $2$ 的是",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】$1$ 弧度在 $\\left(\\dfrac{\\pi}{4},\\dfrac{\\pi}{2}\\right)$ 内，故 $0<\\cos1<\\sin1<1<\\tan1$，即 $b<a<c$。",
+   "answer": "D",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "三角函数值的符号规律",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-xhs25-math-f133-q07",
+   "no": "7",
+   "options": [
+    "A. $c<b<a$",
+    "B. $b<c<a$",
+    "C. $a<b<c$",
+    "D. $b<a<c$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "设 $a=\\sin1$，$b=\\cos1$，$c=\\tan1$，则 $a,b,c$ 大小关系正确的是",
+   "subject": "数学",
+   "tags": [
+    "三角函数值比较"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】$f(x)$ 为偶函数，在 $[0,+\\infty)$ 上递增且 $f(1)=0$，故 $f(x)<0$ 当且仅当 $|x|<1$，$f(x)>0$ 当且仅当 $|x|>1$。结合 $2x-1$ 的符号，$(2x-1)f(x)<0$ 的解集为 $(-\\infty,-1)\\cup\\left(\\dfrac{1}{2},1\\right)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "一元二次不等式的标准解法",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs25-math-f133-q08",
+   "no": "8",
+   "options": [
+    "A. $\\left(-1,\\dfrac{1}{2}\\right)\\cup(1,+\\infty)$",
+    "B. $(-\\infty,-1)\\cup\\left(\\dfrac{1}{2},1\\right)$",
+    "C. $(-1,0)\\cup\\left(\\dfrac{1}{2},1\\right)$",
+    "D. $(-\\infty,-1)\\cup\\left(\\dfrac{1}{2},+\\infty\\right)$"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知 $f(x)=x^2+2^{|x|}-3$，则不等式 $(2x-1)f(x)<0$ 的解集为",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "不等式解集"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】A 中正确否定应为“$\\forall n\\in\\mathbf{Q},n\\notin\\mathbf{Z}$”，A 错。三角形不是中心对称图形，B 对。$a^2<1$ 等价于 $-1<a<1$，可推出 $a<1$，反之不可，C 对。两组对边分别相等的四边形是平行四边形，反之亦然，D 对。故选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "命题的否定",
+    "充分条件、必要条件与充要条件的概念",
+    "子集与真子集的概念"
+   ],
+   "id": "mock-xhs25-math-f133-q09",
+   "no": "9",
+   "options": [
+    "A. 命题“$\\exists n\\in\\mathbf{Q},n\\in\\mathbf{Z}$”的否定为“$\\forall n\\notin\\mathbf{Q},n\\notin\\mathbf{Z}$”",
+    "B. 命题“任意三角形都不是中心对称图形”为真命题",
+    "C. “$a<1$”是“$a^2<1$”的必要不充分条件",
+    "D. “四边形为平行四边形”是“四边形两组对边分别相等”的充要条件"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "下列说法中正确的有",
+   "subject": "数学",
+   "tags": [
+    "命题否定",
+    "充要条件"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】$f(x)=\\sqrt2\\sin\\left(2x+\\dfrac{\\pi}{4}\\right)$，最小正周期为 $\\pi$，$2\\pi$ 也是周期，A 对。$x=\\dfrac{\\pi}{8}$ 时相位为 $\\dfrac{\\pi}{2}$，取最大值，图象关于该直线对称，B 对。$x\\in\\left[\\dfrac{\\pi}{8},\\dfrac{\\pi}{4}\\right]$ 时相位在 $\\left[\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4}\\right]$，函数递减，C 错。左移 $\\dfrac{\\pi}{8}$ 得 $\\sqrt2\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)=\\sqrt2\\cos2x$，为偶函数，D 对。故选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "正弦、余弦函数的周期性与奇偶性",
+    "函数的对称性（轴对称与中心对称）",
+    "三角函数的图像变换（平移与伸缩的两种路径）"
+   ],
+   "id": "mock-xhs25-math-f133-q10",
+   "no": "10",
+   "options": [
+    "A. $2\\pi$ 是 $f(x)$ 的一个周期",
+    "B. $f(x)$ 的图象关于直线 $x=\\dfrac{\\pi}{8}$ 对称",
+    "C. $f(x)$ 在区间 $\\left[\\dfrac{\\pi}{8},\\dfrac{\\pi}{4}\\right]$ 上单调递增",
+    "D. 将 $f(x)$ 的图象向左平移 $\\dfrac{\\pi}{8}$ 个单位后图象关于 $y$ 轴对称"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知 $f(x)=\\sin2x+\\cos2x$，则下列说法中正确的是",
+   "subject": "数学",
+   "tags": [
+    "辅助角",
+    "周期与对称"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】取 $x=1,y=0$ 得 $2f(1)=2f(1)f(0)$，故 $f(0)=1$，A 错。取 $x=0$ 得 $f(y)+f(-y)=2f(y)$，即 $f(-y)=f(y)$，C 对。取 $y=x$ 得 $f(2x)=2f(x)^2-1$，故对任意 $t$，$f(t)=2f\\left(\\dfrac{t}{2}\\right)^2-1\\geqslant-1$，B 对。取 $y=1$ 得 $f(x+1)+f(x-1)=f(x)$，由此递推可得 $f(x+3)=-f(x)$、$f(x+6)=f(x)$，D 对。故选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "函数的对称性（轴对称与中心对称）",
+    "正弦、余弦函数的周期性与奇偶性",
+    "函数的值域（常见求法）"
+   ],
+   "id": "mock-xhs25-math-f133-q11",
+   "no": "11",
+   "options": [
+    "A. $f(0)=0$",
+    "B. $f(x)\\geqslant-1$",
+    "C. $f(x)$ 是偶函数",
+    "D. $f(x)$ 是周期函数"
+   ],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)$ 对任意实数 $x,y$ 都满足 $f(x+y)+f(x-y)=2f(x)f(y)$，且 $f(1)=\\dfrac{1}{2}$，则下列说法中正确的是",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "奇偶性与周期性"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】由子集定义，$a=1$ 或 $a=a^2$；$a=a^2$ 得 $a=0$ 或 $a=1$。检验：$a=0$ 时 $\\{0\\}\\subseteq\\{1,0\\}$ 成立，$a=1$ 时 $\\{1\\}\\subseteq\\{1\\}$ 成立。故 $a=0$ 或 $a=1$。",
+   "answer": "$0$ 或 $1$",
+   "checkpointTags": [
+    "子集与真子集的概念",
+    "元素与集合的属于关系及求参问题",
+    "集合相等与含参集合的互异性检验"
+   ],
+   "id": "mock-xhs25-math-f133-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "若 $\\{a\\}\\subseteq\\{1,a^2\\}$，则实数 $a$ 的值为________。",
+   "subject": "数学",
+   "tags": [
+    "子集",
+    "互异性"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】$f(2026)=f(2024)=\\cdots=f(0)=f(-2)=-2+1=-1$。",
+   "answer": "$-1$",
+   "checkpointTags": [
+    "函数的三种表示法与分段函数",
+    "分段函数的求值与图像"
+   ],
+   "id": "mock-xhs25-math-f133-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "若函数 $f(x)=x+1\\ (x<0)$，$f(x)=f(x-2)\\ (x\\geqslant0)$，则 $f(2026)=$________。",
+   "subject": "数学",
+   "tags": [
+    "分段函数求值",
+    "递推"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】$f(m)=0$ 即 $e^{m-1}+(m-1)=4$；$g(n)=0$ 即 $\\ln n+n=4$，令 $t=\\ln n$ 得 $e^t+t=4$。由 $e^t+t$ 严格递增得 $t=m-1$，即 $\\ln n=m-1$；又 $\\ln n=4-n$，故 $m+n=5$。",
+   "answer": "$5$",
+   "checkpointTags": [
+    "函数零点的概念",
+    "指数函数与对数函数互为反函数",
+    "对数函数的图像与性质",
+    "指数函数的图像与性质"
+   ],
+   "id": "mock-xhs25-math-f133-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=e^{x-1}+x-5$ 与函数 $g(x)=\\ln x+x-4$ 的零点分别为 $m,n$，则 $m+n=$________。",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "反函数思想"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】（1）$1+\\dfrac{1}{4}\\times2-2=-\\dfrac{1}{2}$。（2）$6+\\log_3 9+\\log_2 4=6+2+2=10$。（3）$\\sin600^\\circ=\\sin240^\\circ=-\\dfrac{\\sqrt3}{2}$，$\\tan240^\\circ=\\sqrt3$，$\\sin(-30^\\circ)\\cos210^\\circ=\\left(-\\dfrac{1}{2}\\right)\\left(-\\dfrac{\\sqrt3}{2}\\right)=\\dfrac{\\sqrt3}{4}$，和为 $-\\dfrac{\\sqrt3}{2}-\\sqrt3+\\dfrac{\\sqrt3}{4}=-\\dfrac{5\\sqrt3}{4}$。",
+   "answer": "（1）$-\\dfrac{1}{2}$；（2）$10$；（3）$-\\dfrac{5\\sqrt3}{4}$",
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "用诱导公式化简求值"
+   ],
+   "id": "mock-xhs25-math-f133-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "计算：（1）$10^0+2^{-2}\\times8^{\\dfrac{1}{3}}-(\\sqrt2)^2$；（2）$\\log_2 64+\\log_3 18-\\log_3 2+\\log_2 3\\times\\log_3 4$；（3）$\\sin600^\\circ-\\tan240^\\circ+\\sin(-30^\\circ)\\cos210^\\circ$。",
+   "subject": "数学",
+   "tags": [
+    "指数与对数运算",
+    "诱导公式"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】（1）$-1,\\dfrac{1}{5}$ 为方程 $x^2-mx+n=0$ 的两根，故 $m=-1+\\dfrac{1}{5}=-\\dfrac{4}{5}$，$n=-\\dfrac{1}{5}$。不等式 $-\\dfrac{1}{5}x^2-\\dfrac{4}{5}x+1\\geqslant0$ 即 $x^2+4x-5\\leqslant0$，解集为 $[-5,1]$。（2）$f(a)=a^2-2a$。$x+2y=(x+2y)\\left(\\dfrac{1}{x}+\\dfrac{2}{y}\\right)=5+\\dfrac{2y}{x}+\\dfrac{2x}{y}\\geqslant5+4=9$，当 $x=y=3$ 时取等号。恒成立等价于 $a^2-2a\\leqslant9$，即 $a^2-2a-9\\leqslant0$，解得 $1-\\sqrt{10}\\leqslant a\\leqslant1+\\sqrt{10}$。",
+   "answer": "（1）$[-5,1]$；（2）$[1-\\sqrt{10},\\,1+\\sqrt{10}]$",
+   "checkpointTags": [
+    "三个“二次”之间的关系",
+    "一元二次不等式的标准解法",
+    "常数代换（“1”的代换）",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-xhs25-math-f133-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知函数 $f(x)=x^2-mx+n$。（1）若关于 $x$ 的不等式 $f(x)<0$ 的解集为 $\\left\\{x\\mid-1<x<\\dfrac{1}{5}\\right\\}$，求不等式 $nx^2+mx+1\\geqslant0$ 的解集；（2）当 $m=2,n=0$ 时，对任意 $x>0,y>0$ 满足 $\\dfrac{1}{x}+\\dfrac{2}{y}=1$，且 $x+2y-f(a)\\geqslant0$ 恒成立，求实数 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "三个二次",
+    "常数代换",
+    "恒成立"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】（1）$\\theta(t)=15+60e^{-kt}$，由 $\\theta(20)=35$ 得 $e^{-20k}=\\dfrac{1}{3}$，$k=\\dfrac{\\ln3}{20}$。（2）$\\theta(t)=20+80e^{-kt}=24$ 得 $e^{-kt}=\\dfrac{1}{20}$，$t=\\dfrac{\\ln20}{k}=\\dfrac{20\\ln20}{\\ln3}=\\dfrac{20(2\\ln2+\\ln5)}{\\ln3}\\approx\\dfrac{20\\times2.91}{1.10}\\approx52.9$ 分钟。（3）$m=\\theta_0$ 为环境（空气）温度，是物体温度随时间无限接近的极限值；$n=\\theta_1-\\theta_0$ 为初始时刻物体温度高出环境温度的差值；$e^{-kt}$ 随 $t$ 增大而衰减，表示温差按指数规律缩小，$k$ 越大冷却越快。",
+   "answer": "（1）$k=\\dfrac{\\ln3}{20}$；（2）约 $52.9$ 分钟；（3）见解析",
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "指数方程与指数不等式",
+    "函数模型的拟合与选择"
+   ],
+   "id": "mock-xhs25-math-f133-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "把物体放在冷空气中冷却，如果物体原来的温度为 $\\theta_1\\,{}^\\circ\\mathrm{C}$，空气温度为 $\\theta_0\\,{}^\\circ\\mathrm{C}$（$\\theta_1>\\theta_0$），那么经过 $t\\ \\mathrm{min}$ 后物体的温度 $\\theta(t)$（单位：${}^\\circ\\mathrm{C}$）可由公式 $\\theta(t)=m+n\\cdot e^{-kt}$（其中 $m=\\theta_0,n=\\theta_1-\\theta_0$）求得，其中 $k$ 是一个随着物体与空气的接触状况而定的正常数。现有 $75^\\circ\\mathrm{C}$ 的物体，放在 $15^\\circ\\mathrm{C}$ 的空气中冷却，$20\\ \\mathrm{min}$ 以后的温度是 $35^\\circ\\mathrm{C}$。（1）求 $k$ 的值；（2）若将 $100^\\circ\\mathrm{C}$ 的物体，放在 $20^\\circ\\mathrm{C}$ 的空气中冷却，该物体的温度降至 $24^\\circ\\mathrm{C}$ 需要多少分钟？（精确到小数点后一位）（参考数值：$\\ln2\\approx0.70,\\ln3\\approx1.10,\\ln5\\approx1.51$）（3）该函数模型为 $\\theta(t)=m+n\\cdot e^{-kt}$（其中 $m=\\theta_0,n=\\theta_1-\\theta_0$，$k>0$），请结合实际意义对函数模型及其系数 $m,n$ 给出合理的解释。",
+   "subject": "数学",
+   "tags": [
+    "指数函数模型",
+    "实际应用"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】由 $A$ 在单位圆上且 $\\alpha$ 为锐角得 $\\cos\\alpha=\\dfrac{1}{2}$，$\\alpha=\\dfrac{\\pi}{3}$，$f(\\theta)=\\sin\\left(\\theta+\\dfrac{\\pi}{3}\\right)$。（1）$\\cos2\\alpha=2\\cos^2\\alpha-1=-\\dfrac{1}{2}$。（2）$\\tan\\dfrac{\\alpha}{2}=\\tan\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{3}$，即 $\\sin\\left(\\theta+\\dfrac{\\pi}{3}\\right)=\\dfrac{\\sqrt3}{3}$。$\\theta+\\dfrac{\\pi}{3}\\in\\left(\\dfrac{2\\pi}{3},2\\pi\\right)$ 且正弦为正，故 $\\theta+\\dfrac{\\pi}{3}\\in\\left(\\dfrac{2\\pi}{3},\\pi\\right)$，$\\cos\\left(\\theta+\\dfrac{\\pi}{3}\\right)=-\\dfrac{\\sqrt6}{3}$。$\\sin\\left(\\dfrac{\\pi}{3}-\\theta\\right)=\\sin\\left[\\dfrac{2\\pi}{3}-\\left(\\theta+\\dfrac{\\pi}{3}\\right)\\right]=\\dfrac{\\sqrt3}{2}\\cdot\\left(-\\dfrac{\\sqrt6}{3}\\right)+\\dfrac{1}{2}\\cdot\\dfrac{\\sqrt3}{3}=\\dfrac{\\sqrt3-3\\sqrt2}{6}$。（3）$g(x)=\\sin\\left(2\\omega x+\\dfrac{5\\pi}{6}\\right)$，$x\\in\\left(\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}\\right)$ 时相位在开区间 $\\left(\\dfrac{\\omega\\pi}{2}+\\dfrac{5\\pi}{6},\\dfrac{3\\omega\\pi}{2}+\\dfrac{5\\pi}{6}\\right)$ 内。无零点当且仅当该开区间不含 $\\pi$ 的整数倍，即存在整数 $k$ 使 $k\\pi\\leqslant\\dfrac{\\omega\\pi}{2}+\\dfrac{5\\pi}{6}$ 且 $\\dfrac{3\\omega\\pi}{2}+\\dfrac{5\\pi}{6}\\leqslant(k+1)\\pi$。$k=0$ 得 $0<\\omega\\leqslant\\dfrac{1}{9}$；$k=1$ 得 $\\dfrac{1}{3}\\leqslant\\omega\\leqslant\\dfrac{7}{9}$；$k\\geqslant2$ 无解。故 $\\omega\\in\\left(0,\\dfrac{1}{9}\\right]\\cup\\left[\\dfrac{1}{3},\\dfrac{7}{9}\\right]$。",
+   "answer": "（1）$-\\dfrac{1}{2}$；（2）$\\dfrac{\\sqrt3-3\\sqrt2}{6}$；（3）$\\left(0,\\dfrac{1}{9}\\right]\\cup\\left[\\dfrac{1}{3},\\dfrac{7}{9}\\right]$",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "二倍角公式及其变形",
+    "零点问题含参讨论",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><line x1=\"20\" y1=\"105\" x2=\"300\" y2=\"105\"/><line x1=\"160\" y1=\"195\" x2=\"160\" y2=\"12\"/><circle cx=\"160\" cy=\"105\" r=\"78\"/><line x1=\"160\" y1=\"105\" x2=\"238\" y2=\"38\"/><circle cx=\"199\" cy=\"37\" r=\"2.5\" fill=\"black\"/><text x=\"150\" y=\"125\" stroke=\"none\" fill=\"black\">O</text><text x=\"205\" y=\"34\" stroke=\"none\" fill=\"black\">A</text><text x=\"185\" y=\"100\" stroke=\"none\" fill=\"black\">α</text><text x=\"164\" y=\"24\" stroke=\"none\" fill=\"black\">y</text><text x=\"292\" y=\"100\" stroke=\"none\" fill=\"black\">x</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><line x1=\"20\" y1=\"105\" x2=\"300\" y2=\"105\"/><line x1=\"160\" y1=\"195\" x2=\"160\" y2=\"12\"/><circle cx=\"160\" cy=\"105\" r=\"78\"/><line x1=\"160\" y1=\"105\" x2=\"238\" y2=\"38\"/><circle cx=\"199\" cy=\"37\" r=\"2.5\" fill=\"black\"/><text x=\"150\" y=\"125\" stroke=\"none\" fill=\"black\">O</text><text x=\"205\" y=\"34\" stroke=\"none\" fill=\"black\">A</text><text x=\"185\" y=\"100\" stroke=\"none\" fill=\"black\">α</text><text x=\"164\" y=\"24\" stroke=\"none\" fill=\"black\">y</text><text x=\"292\" y=\"100\" stroke=\"none\" fill=\"black\">x</text></g></svg>",
+   "id": "mock-xhs25-math-f133-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "如图，在平面直角坐标系 $xOy$ 中，锐角 $\\alpha$ 的终边与单位圆交于点 $A\\left(\\dfrac{1}{2},m\\right)$，射线 $OA$ 绕点 $O$ 按逆时针方向旋转 $\\theta$ 角后交单位圆于点 $B$，点 $B$ 的纵坐标为 $f(\\theta)$。（1）求 $\\cos2\\alpha$ 值；（2）若 $\\theta\\in\\left(\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3}\\right)$，且 $f(\\theta)=\\tan\\dfrac{\\alpha}{2}$，求 $\\sin\\left(\\dfrac{\\pi}{3}-\\theta\\right)$ 的值；（3）设 $g(x)=f\\left(2\\omega x+\\dfrac{\\pi}{2}\\right)$，其中 $\\omega>0$，函数 $g(x)$ 在 $\\left(\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}\\right)$ 上没有零点，求 $\\omega$ 的取值范围。（图示转述：单位圆上第一象限点 $A$，$OA$ 与 $x$ 轴夹角为锐角 $\\alpha$）",
+   "subject": "数学",
+   "tags": [
+    "单位圆",
+    "二倍角",
+    "零点与参数"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "【自做】（1）令 $g(x)=f(x+a)-b$，由题设 $g$ 为奇函数，$g(x-a)+g(a-x)=0$，即 $[f(x)-b]+[f(2a-x)-b]=0$，得 $f(x)+f(2a-x)=2b$。（2）$f(x)=(x-1)^3+3-\\dfrac{1}{x-1}$，对称中心为 $(1,3)$。在 $(1,+\\infty)$ 上单调递增：任取 $1<x_1<x_2$，记 $t_i=x_i-1>0$，$f(x_2)-f(x_1)=(t_2^3-t_1^3)+\\left(\\dfrac{1}{t_1}-\\dfrac{1}{t_2}\\right)>0$。（3）$f$ 的定义域为 $(0,e^2)$，且 $f(x)+f(e^2-x)=2c$。求和式中第 $k$ 项与第 $2027-k$ 项配对，和均为 $2c$，共 $1013$ 对，总和 $=2026c\\leqslant1013(a+b)$，故 $a+b\\geqslant2c$。不等式等价于 $\\lambda\\leqslant\\dfrac{a^2+2ac+2b^2}{b(a+2c)}=\\dfrac{a}{b}+\\dfrac{2b}{a+2c}$。由 $2c\\leqslant a+b$ 得 $a+2c\\leqslant2a+b$，故右端 $\\geqslant\\dfrac{a}{b}+\\dfrac{2b}{2a+b}$；令 $u=\\dfrac{a}{b}>0$，$u+\\dfrac{2}{2u+1}$ 在 $u=\\dfrac{1}{2}$ 处取得最小值 $\\dfrac{3}{2}$（且此时取 $a+b=2c$ 可达到）。故 $\\lambda\\leqslant\\dfrac{3}{2}$。",
+   "answer": "（1）见解析；（2）对称中心 $(1,3)$，在 $(1,+\\infty)$ 上单调递增；（3）$\\lambda\\leqslant\\dfrac{3}{2}$",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "单调性的证明（定义法五步）",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-xhs25-math-f133-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs25-math-f133",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书25批 f133 页图转录（f133-1至f133-4）；原卷无答案，独立求解【自做】",
+   "stem": "我们知道，函数 $f(x)$ 的图象关于原点中心对称的充要条件是函数 $y=f(x)$ 为奇函数。该结论可以推广为：函数 $y=f(x)$ 的图象关于点 $P(a,b)$ 中心对称的充要条件是函数 $y=f(x+a)-b$ 为奇函数。（1）若函数 $y=f(x)$ 的图象关于点 $P(a,b)$ 中心对称，证明：$f(x)+f(2a-x)=2b$；（2）直接写出函数 $f(x)=(x-1)^3+\\dfrac{3x-4}{x-1}$ 图象的对称中心，请判定 $f(x)$ 在区间 $(1,+\\infty)$ 的单调性并用定义证明；（3）已知函数 $f(x)=x-\\dfrac{e^2}{2}+\\ln\\dfrac{e^c x}{e^2-x}$，其中 $c>0$，若正数 $a,b$ 满足 $f\\left(\\dfrac{e^2}{2027}\\right)+f\\left(\\dfrac{2e^2}{2027}\\right)+\\cdots+f\\left(\\dfrac{2026e^2}{2027}\\right)\\leqslant1013(a+b)$，且不等式 $\\lambda(a+2c)b\\leqslant2ac+a^2+2b^2$ 恒成立，求实数 $\\lambda$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "中心对称",
+    "单调性定义",
+    "基本不等式恒成立"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

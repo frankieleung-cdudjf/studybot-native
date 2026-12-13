@@ -1,0 +1,131 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs25-math-f138",
+  "province": "河南",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【自做】A 中 $\\sin10^\\circ$ 为常数，导数为 $0$；B 中 $(\\lg x)^\\prime=\\dfrac{1}{x\\ln10}$；C 中 $(4x^2-1)^\\prime=8x$；D 中 $(e^{-x})^\\prime=-e^{-x}$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "基本初等函数的导数公式",
+    "导数的四则运算法则",
+    "复合函数的导数"
+   ],
+   "id": "mock-xhs25-math-f138-q03",
+   "no": "3",
+   "options": [
+    "A. $(\\sin10^\\circ)^\\prime=\\cos10^\\circ$",
+    "B. $(\\lg x)^\\prime=\\dfrac{1}{x}$",
+    "C. $[(2x+1)(2x-1)]^\\prime=8x$",
+    "D. $(e^{-x})^\\prime=e^{-x}$"
+   ],
+   "paperId": "mock-xhs25-math-f138",
+   "province": "河南",
+   "score": 5,
+   "source": "小红书25批 f138 页图转录（f138-1至f138-4）；原卷无答案，独立求解【自做】",
+   "stem": "下列选项正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "导数公式",
+    "复合函数求导"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】曲线为圆 $x^2+y^2=4$ 的右半圆（含端点），直线过定点 $(0,4)$。$m<0$ 时由 $x=m(4-y)$ 及 $y\\leqslant2$ 得 $x<0$，与曲线无交点；$m=0$ 时直线 $x=0$ 与曲线交于 $(0,2),(0,-2)$ 两点；$m>0$ 时两交点当且仅当圆心到直线距离 $\\dfrac{4m}{\\sqrt{1+m^2}}<2$，即 $m<\\dfrac{\\sqrt3}{3}$（此时交点横坐标 $x=m(4-y)\\geqslant0$，均在右半圆上）。故 $0\\leqslant m<\\dfrac{\\sqrt3}{3}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "直线与圆的最值问题（距离、斜率、截面积）",
+    "斜率的几何应用（范围、定点意识）"
+   ],
+   "id": "mock-xhs25-math-f138-q06",
+   "no": "6",
+   "options": [
+    "A. $0<m<\\dfrac{\\sqrt3}{3}$",
+    "B. $0\\leqslant m<\\dfrac{\\sqrt3}{3}$",
+    "C. $0<m\\leqslant\\sqrt3$",
+    "D. $0\\leqslant m\\leqslant\\sqrt3$"
+   ],
+   "paperId": "mock-xhs25-math-f138",
+   "province": "河南",
+   "score": 5,
+   "source": "小红书25批 f138 页图转录（f138-1至f138-4）；原卷无答案，独立求解【自做】",
+   "stem": "若直线 $l:x+m(y-4)=0$ 与曲线 $x=\\sqrt{4-y^2}$ 有两个交点，则实数 $m$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "半圆交点"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】$a_1=t-1,a_2=2t-1,a_3=t-\\dfrac{1}{8}$，且 $n\\geqslant3$ 时 $t-2^{-n}$ 递增。递增需 $a_1<a_2$ 即 $t>0$，且 $a_2<a_3$ 即 $2t-1<t-\\dfrac{1}{8}$，得 $t<\\dfrac{7}{8}$。故 $0<t<\\dfrac{7}{8}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "数列的单调性",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs25-math-f138-q07",
+   "no": "7",
+   "options": [
+    "A. $(0,+\\infty)$",
+    "B. $\\left(\\dfrac{7}{8},+\\infty\\right)$",
+    "C. $\\left(0,\\dfrac{7}{8}\\right)$",
+    "D. $\\left(0,\\dfrac{9}{8}\\right)$"
+   ],
+   "paperId": "mock-xhs25-math-f138",
+   "province": "河南",
+   "score": 5,
+   "source": "小红书25批 f138 页图转录（f138-1至f138-4）；原卷无答案，独立求解【自做】",
+   "stem": "已知数列 $\\{a_n\\}$ 满足 $a_n=tn-1,&n<3；t-2^{-n},&n\\geqslant3$，若 $\\{a_n\\}$ 为递增数列，则实数 $t$ 的取值范围为（　）",
+   "subject": "数学",
+   "tags": [
+    "数列单调性",
+    "分段数列"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做】正四面体对棱互相垂直，A 对。对棱中点连线长 $MN=\\dfrac{\\sqrt2}{2}$，B 错。侧棱在底面上的射影长为底面外接圆半径 $\\dfrac{1}{\\sqrt3}$，故所成角余弦值为 $\\dfrac{\\sqrt3}{3}$，C 对。$AM=CN=\\dfrac{\\sqrt3}{2}$，用坐标或数量积可得 $\\overrightarrow{AM}$ 与 $\\overrightarrow{CN}$ 夹角余弦值的绝对值为 $\\dfrac{2}{3}$，故所成角正弦值为 $\\sqrt{1-\\dfrac{4}{9}}=\\dfrac{\\sqrt5}{3}$，D 对。故选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "直线与平面所成的角",
+    "数量积的坐标表示与夹角、距离",
+    "空间中直线与直线的位置关系（异面直线）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><polygon points=\"160,22 62,128 258,128\"/><line x1=\"62\" y1=\"128\" x2=\"258\" y2=\"128\" stroke-dasharray=\"5\"/><line x1=\"160\" y1=\"22\" x2=\"128\" y2=\"172\"/><line x1=\"62\" y1=\"128\" x2=\"128\" y2=\"172\"/><line x1=\"258\" y1=\"128\" x2=\"128\" y2=\"172\"/><line x1=\"160\" y1=\"22\" x2=\"95\" y2=\"150\"/><line x1=\"128\" y1=\"172\" x2=\"209\" y2=\"75\"/><text x=\"156\" y=\"18\" stroke=\"none\" fill=\"black\">A</text><text x=\"42\" y=\"132\" stroke=\"none\" fill=\"black\">B</text><text x=\"262\" y=\"132\" stroke=\"none\" fill=\"black\">D</text><text x=\"124\" y=\"190\" stroke=\"none\" fill=\"black\">C</text><text x=\"78\" y=\"162\" stroke=\"none\" fill=\"black\">M</text><text x=\"214\" y=\"72\" stroke=\"none\" fill=\"black\">N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.5\" font-family=\"serif\" font-size=\"15\"><polygon points=\"160,22 62,128 258,128\"/><line x1=\"62\" y1=\"128\" x2=\"258\" y2=\"128\" stroke-dasharray=\"5\"/><line x1=\"160\" y1=\"22\" x2=\"128\" y2=\"172\"/><line x1=\"62\" y1=\"128\" x2=\"128\" y2=\"172\"/><line x1=\"258\" y1=\"128\" x2=\"128\" y2=\"172\"/><line x1=\"160\" y1=\"22\" x2=\"95\" y2=\"150\"/><line x1=\"128\" y1=\"172\" x2=\"209\" y2=\"75\"/><text x=\"156\" y=\"18\" stroke=\"none\" fill=\"black\">A</text><text x=\"42\" y=\"132\" stroke=\"none\" fill=\"black\">B</text><text x=\"262\" y=\"132\" stroke=\"none\" fill=\"black\">D</text><text x=\"124\" y=\"190\" stroke=\"none\" fill=\"black\">C</text><text x=\"78\" y=\"162\" stroke=\"none\" fill=\"black\">M</text><text x=\"214\" y=\"72\" stroke=\"none\" fill=\"black\">N</text></g></svg>",
+   "id": "mock-xhs25-math-f138-q10",
+   "no": "10",
+   "options": [
+    "A. $AB\\perp CD$",
+    "B. $MN=\\dfrac{1}{2}$",
+    "C. 侧棱与底面所成角的余弦值为 $\\dfrac{\\sqrt3}{3}$",
+    "D. 直线 $AM$ 与 $CN$ 所成角的正弦值为 $\\dfrac{\\sqrt5}{3}$"
+   ],
+   "paperId": "mock-xhs25-math-f138",
+   "province": "河南",
+   "score": 6,
+   "source": "小红书25批 f138 页图转录（f138-1至f138-4）；原卷无答案，独立求解【自做】",
+   "stem": "如图，在棱长为 $1$ 的正四面体 $ABCD$ 中，点 $M,N$ 分别为棱 $BC,AD$ 的中点，则（　）（图示转述：正四面体，$M$ 为 $BC$ 中点，$N$ 为 $AD$ 中点，连 $AM,CN,MN$ 相关线段）",
+   "subject": "数学",
+   "tags": [
+    "正四面体",
+    "线面角",
+    "异面直线角"
+   ],
+   "type": "多选题",
+   "year": 2026
+  }
+ ]
+}
