@@ -644,7 +644,7 @@ subtitle: "入库 \(results.filter { $0.ingested}.count) 题 · 跳过 \(results
 ForEach(results) { r in
 HStack(alignment:.top, spacing: 10) {
 Image(systemName: r.ingested ? "checkmark.circle.fill" : "xmark.circle.fill")
-.foregroundStyle(r.ingested? .green :.orange)
+.foregroundStyle(r.ingested ? Color.green : Color.orange)
 VStack(alignment:.leading, spacing: 2) {
 Text(r.title).font(.subheadline.weight(.medium))
 Text(r.reason).font(.caption).foregroundStyle(.secondary)
@@ -711,8 +711,8 @@ if selectedIds.contains(record.id) { selectedIds.remove(record.id) }
 else if done { selectedIds.insert(record.id) }
 } label: {
 Image(systemName: selectedIds.contains(record.id) && done
-? "checkmark.circle.fill": "circle")
-.foregroundStyle(selectedIds.contains(record.id) && done? .green :.secondary)
+? "checkmark.circle.fill" : "circle")
+.foregroundStyle(selectedIds.contains(record.id) && done ? Color.green : Color.secondary)
 .font(.title3)
 }
 .frame(minWidth: 44, minHeight: 44)
@@ -727,7 +727,7 @@ SBChip(text: ByteCountFormatter.string(fromByteCount: Int64(size), countStyle:.f
 systemImage: "internaldrive", tint:.gray)
 }
 SBChip(text: done ? "已下载" : (state == .downloading ? "下载中" : "未完成"),
-tint: done? .green :.orange)
+tint: done ? Color.green : Color.orange)
 }
 }
 Spacer(minLength: 0)
