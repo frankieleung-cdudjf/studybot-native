@@ -1,5 +1,5 @@
 {
- "batch": "抖音26批合入（2026-12-13，Victoria明确同意）新增5套/39题（数学27、物理12；终查重剔除0题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1290套、结构化1283套/17718题，距25000差7282道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音27批合入（2026-12-13，Victoria明确同意）新增5套/112题（生物76、化学36；终查重剔除2题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1295套、结构化1288套/17830题，距25000差7170道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -39809,12 +39809,167 @@
    "title": "高一赤峰二中第二次月考物理（抖音26批）",
    "totalScore": 28,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三湖南师大附中第三次月考生物（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin27-bio1",
+   "note": "抖音27批合入（双验闸门，终查重后入库20题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三湖南师大附中第三次月考生物（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 20,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin27-bio1.json",
+   "subject": "生物",
+   "title": "高三湖南师大附中第三次月考生物（抖音27批）",
+   "totalScore": 98,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二哈三中12月月考生物（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin27-bio2",
+   "note": "抖音27批合入（双验闸门，终查重后入库28题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二哈三中12月月考生物（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "黑龙江",
+   "questionCount": 28,
+   "structure": {
+    "objective": 23,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin27-bio2.json",
+   "subject": "生物",
+   "title": "高二哈三中12月月考生物（抖音27批）",
+   "totalScore": 96,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一东北育才第一次月考生物（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin27-bio3",
+   "note": "抖音27批合入（双验闸门，终查重后入库28题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一东北育才第一次月考生物（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "辽宁",
+   "questionCount": 28,
+   "structure": {
+    "objective": 25,
+    "subjective": 3
+   },
+   "structuredFile": "mock-douyin27-bio3.json",
+   "subject": "生物",
+   "title": "高一东北育才第一次月考生物（抖音27批）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三雅礼中学月考三化学（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin27-chem1",
+   "note": "抖音27批合入（双验闸门，终查重后入库18题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三雅礼中学月考三化学（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-douyin27-chem1.json",
+   "subject": "化学",
+   "title": "高三雅礼中学月考三化学（抖音27批）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一长沙10月质量检测化学（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin27-chem2",
+   "note": "抖音27批合入（双验闸门，终查重后入库18题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一长沙10月质量检测化学（抖音27批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-douyin27-chem2.json",
+   "subject": "化学",
+   "title": "高一长沙10月质量检测化学（抖音27批）",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 249,
-   "structured": 3216
+   "papers": 251,
+   "structured": 3252
   },
   "数学": {
    "papers": 315,
@@ -39825,8 +39980,8 @@
    "structured": 3046
   },
   "生物": {
-   "papers": 239,
-   "structured": 3203
+   "papers": 242,
+   "structured": 3279
   },
   "英语": {
    "papers": 218,
@@ -39837,11 +39992,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1290,
+  "papers": 1295,
   "searchIndexEntries": 728,
-  "structuredPapers": 1283,
-  "structuredQuestions": 17718
+  "structuredPapers": 1288,
+  "structuredQuestions": 17830
  },
  "updatedAt": "2026-12-13",
- "version": 125
+ "version": 126
 }
