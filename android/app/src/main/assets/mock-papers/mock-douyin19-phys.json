@@ -1,0 +1,203 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin19-phys",
+  "province": "江苏",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【手写紫笔答案对照一致，独立复核】31分钟是骑行所用时间间隔，A错；5.6千米是路程，B错；导航研究位置变化，人的大小形状可忽略，可看作质点，C对；两方案位移相同、用时不同，平均速度不同，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "时刻与时间间隔",
+    "路程与位移的区别与联系",
+    "平均速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">导航方案：大众常选 31分钟 5.6千米；备选二 34分钟 5.8千米</text><line x1=\"50\" y1=\"150\" x2=\"130\" y2=\"90\" stroke=\"#333\" stroke-width=\"3\" /><line x1=\"130\" y1=\"90\" x2=\"250\" y2=\"90\" stroke=\"#333\" stroke-width=\"3\" /><line x1=\"250\" y1=\"90\" x2=\"315\" y2=\"60\" stroke=\"#333\" stroke-width=\"3\" /><circle cx=\"50\" cy=\"150\" r=\"6\" fill=\"#c00\"/><circle cx=\"315\" cy=\"60\" r=\"6\" fill=\"#06c\"/><text x=\"50\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">出发地</text><text x=\"315\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">景区</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">导航方案：大众常选 31分钟 5.6千米；备选二 34分钟 5.8千米</text><line x1=\"50\" y1=\"150\" x2=\"130\" y2=\"90\" stroke=\"#333\" stroke-width=\"3\" /><line x1=\"130\" y1=\"90\" x2=\"250\" y2=\"90\" stroke=\"#333\" stroke-width=\"3\" /><line x1=\"250\" y1=\"90\" x2=\"315\" y2=\"60\" stroke=\"#333\" stroke-width=\"3\" /><circle cx=\"50\" cy=\"150\" r=\"6\" fill=\"#c00\"/><circle cx=\"315\" cy=\"60\" r=\"6\" fill=\"#06c\"/><text x=\"50\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">出发地</text><text x=\"315\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">景区</text></svg>",
+   "id": "mock-douyin19-phys-1",
+   "no": "1",
+   "options": [
+    "A. 31分钟表示时刻",
+    "B. 5.6千米表示位移的大小",
+    "C. 导航过程中，可以把人看作质点",
+    "D. 两个方案的平均速度相同"
+   ],
+   "paperId": "mock-douyin19-phys",
+   "province": "江苏",
+   "score": 4,
+   "source": "抖音19批g5（南京市2025—2026学年度第一学期期末学情调研测试高一物理，2026.01，第1页）",
+   "stem": "如图为某同学骑行去景区的导航图，图中给出两个方案：大众常选31分钟、5.6千米；备选二34分钟、5.8千米。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "质点",
+    "时间间隔",
+    "路程与位移",
+    "平均速度"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "【手写紫笔答案对照一致，独立复核】等效替代要求两次橡皮条形变相同，即小圆环都拉到同一O点，A对；夹角适中为宜，B错；标记方向的点应离O点远些以减小误差，C错；橡皮条方向与合力方向相反，不必与夹角平分线重合（仅两分力等大时才重合），D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "合成与分解的综合应用",
+    "平行四边形定则与三角形定则",
+    "验证力的平行四边形定则（等效替代思想）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"150\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"156\" y1=\"180\" x2=\"149\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"172\" y1=\"180\" x2=\"165\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"188\" y1=\"180\" x2=\"181\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"204\" y1=\"180\" x2=\"197\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"185\" y1=\"180\" x2=\"185\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"185\" cy=\"100\" r=\"4\" fill=\"#111\"/><text x=\"198\" y=\"104\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">O</text><line x1=\"185\" y1=\"100\" x2=\"130\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"130\" cy=\"40\" r=\"3\" fill=\"#111\"/><line x1=\"185\" y1=\"100\" x2=\"240\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"240\" cy=\"40\" r=\"3\" fill=\"#111\"/><text x=\"120\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">F₂</text><text x=\"250\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">F₁</text><line x1=\"280\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"286\" y1=\"180\" x2=\"279\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"302\" y1=\"180\" x2=\"295\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"318\" y1=\"180\" x2=\"311\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"334\" y1=\"180\" x2=\"327\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"310\" y1=\"180\" x2=\"310\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"310\" cy=\"100\" r=\"4\" fill=\"#111\"/><line x1=\"310\" y1=\"100\" x2=\"310\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"310\" cy=\"35\" r=\"3\" fill=\"#111\"/><text x=\"322\" y=\"40\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">F</text><line x1=\"185\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"150\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"156\" y1=\"180\" x2=\"149\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"172\" y1=\"180\" x2=\"165\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"188\" y1=\"180\" x2=\"181\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"204\" y1=\"180\" x2=\"197\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"185\" y1=\"180\" x2=\"185\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"185\" cy=\"100\" r=\"4\" fill=\"#111\"/><text x=\"198\" y=\"104\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">O</text><line x1=\"185\" y1=\"100\" x2=\"130\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"130\" cy=\"40\" r=\"3\" fill=\"#111\"/><line x1=\"185\" y1=\"100\" x2=\"240\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"240\" cy=\"40\" r=\"3\" fill=\"#111\"/><text x=\"120\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">F₂</text><text x=\"250\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">F₁</text><line x1=\"280\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"286\" y1=\"180\" x2=\"279\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"302\" y1=\"180\" x2=\"295\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"318\" y1=\"180\" x2=\"311\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"334\" y1=\"180\" x2=\"327\" y2=\"189\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"310\" y1=\"180\" x2=\"310\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"310\" cy=\"100\" r=\"4\" fill=\"#111\"/><line x1=\"310\" y1=\"100\" x2=\"310\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"310\" cy=\"35\" r=\"3\" fill=\"#111\"/><text x=\"322\" y=\"40\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">F</text><line x1=\"185\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "id": "mock-douyin19-phys-2",
+   "no": "2",
+   "options": [
+    "A. 两次实验均应将小圆环拉到O点处",
+    "B. 两细线的夹角越大越好",
+    "C. 标记细线方向的点要尽量离O点近些",
+    "D. 橡皮条应与两细线夹角的平分线在同一直线上"
+   ],
+   "paperId": "mock-douyin19-phys",
+   "province": "江苏",
+   "score": 4,
+   "source": "抖音19批g5（南京市2025—2026学年度第一学期期末学情调研测试高一物理，2026.01，第1页）",
+   "stem": "如图所示，在“探究两个互成角度的力的合成规律”实验中，左图两弹簧测力计拉小圆环至O点（橡皮条下端固定于G），右图一个弹簧测力计将小圆环拉到同一O点。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "力的合成",
+    "等效替代",
+    "平行四边形定则"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "【手写紫笔答案对照一致，独立复核】毛笔相对白纸向右运动，受白纸向左的滑动摩擦力，故毛笔给白纸的摩擦力向右，A错。白纸静止，水平方向桌面摩擦力向左与毛笔给的向右摩擦力平衡，B对。镇纸水平方向不受其他力，白纸给镇纸的摩擦力为零，C错；镇纸与桌面不接触，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "静摩擦力的特点与取值范围",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"40\" y=\"35\" width=\"300\" height=\"130\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"58\" y=\"65\" width=\"20\" height=\"70\" fill=\"#111\"/><text x=\"105\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">镇纸</text><line x1=\"215\" y1=\"110\" x2=\"285\" y2=\"110\" stroke=\"#111\" stroke-width=\"5\" /><text x=\"180\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">白纸平铺于桌面，毛笔自左向右行笔</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"40\" y=\"35\" width=\"300\" height=\"130\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"58\" y=\"65\" width=\"20\" height=\"70\" fill=\"#111\"/><text x=\"105\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">镇纸</text><line x1=\"215\" y1=\"110\" x2=\"285\" y2=\"110\" stroke=\"#111\" stroke-width=\"5\" /><text x=\"180\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">白纸平铺于桌面，毛笔自左向右行笔</text></svg>",
+   "id": "mock-douyin19-phys-3",
+   "no": "3",
+   "options": [
+    "A. 毛笔给白纸的摩擦力向左",
+    "B. 桌面给白纸的摩擦力向左",
+    "C. 白纸给镇纸的摩擦力向右",
+    "D. 镇纸给桌面的摩擦力向右"
+   ],
+   "paperId": "mock-douyin19-phys",
+   "province": "江苏",
+   "score": 4,
+   "source": "抖音19批g5（南京市2025—2026学年度第一学期期末学情调研测试高一物理，2026.01，第1页）",
+   "stem": "如图所示，某同学在水平桌面上平铺一张白纸，为防打滑，他在白纸的左侧靠近边缘处用镇纸压住，使得白纸始终保持静止，则在自左向右行笔的过程中",
+   "subject": "物理",
+   "tags": [
+    "摩擦力方向",
+    "静摩擦力",
+    "平衡"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "【手写紫笔答案对照一致，独立复核】直尺自由下落，h=\\frac{1}{2}gt²，t=\\sqrt{\\frac{2h}{g}}。零刻度在B手指初始位置即b端，A错；h与t²成正比，刻度不均匀，B错；等时间间隔对应的下落距离越来越大，离b越远（靠a端）刻度越稀疏、b端密集，C错。t=0.10s时h=\\frac{1}{2}×10×0.10²m=0.05m=5cm，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "自由落体运动的条件与性质",
+    "自由落体公式与比例规律",
+    "匀变速直线运动的定义与特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"175\" stroke=\"#111\" stroke-width=\"4\" /><text x=\"200\" y=\"35\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">a（上端）</text><text x=\"200\" y=\"172\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">b（下端）</text><text x=\"120\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">A同学捏住a端</text><text x=\"120\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">B同学手指在b端待捏</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"120\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"150\" cy=\"120\" r=\"3\" fill=\"#111\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"175\" stroke=\"#111\" stroke-width=\"4\" /><text x=\"200\" y=\"35\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">a（上端）</text><text x=\"200\" y=\"172\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">b（下端）</text><text x=\"120\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">A同学捏住a端</text><text x=\"120\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">B同学手指在b端待捏</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"120\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"150\" cy=\"120\" r=\"3\" fill=\"#111\"/></svg>",
+   "id": "mock-douyin19-phys-4",
+   "no": "4",
+   "options": [
+    "A. 反应时间测量尺的零刻度位于线刻度尺的a端",
+    "B. 反应时间测量尺上的刻度应该是均匀的",
+    "C. 反应时间测量尺上的刻度应该是a端密集，b端稀疏",
+    "D. 通过查阅资料，发现普通人的最短反应时间约为0.10s，所以制作尺子时最短大约需要5cm"
+   ],
+   "paperId": "mock-douyin19-phys",
+   "province": "江苏",
+   "score": 4,
+   "source": "抖音19批g5（南京市2025—2026学年度第一学期期末学情调研测试高一物理，2026.01，第1页）",
+   "stem": "如图所示为用来测量人反应时间的装置，A同学捏住直尺上端a，B同学手指位于直尺下端b处待捏，根据B同学捏住直尺的位置就能测算出B同学的反应时间。把刻度尺直接标注成时间刻度，使它变为“人的反应时间测量尺”，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "反应时间测量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "【手写紫笔答案对照一致，独立复核】垂直河岸方向：匀速时速度恒为v₀，匀加速时速度由v₀增大，渡河时间较短，A错、B对。到达对岸时沿水流方向分速度相同，垂直河岸分速度AC较大，故合速率AC较大，C、D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "小船过河模型（最短时间与最短位移）",
+    "运动的合成与分解（等时性、独立性）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"46\" y1=\"170\" x2=\"39\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"62\" y1=\"170\" x2=\"55\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"78\" y1=\"170\" x2=\"71\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"94\" y1=\"170\" x2=\"87\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"110\" y1=\"170\" x2=\"103\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"126\" y1=\"170\" x2=\"119\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"142\" y1=\"170\" x2=\"135\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"158\" y1=\"170\" x2=\"151\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"174\" y1=\"170\" x2=\"167\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"190\" y1=\"170\" x2=\"183\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"206\" y1=\"170\" x2=\"199\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"222\" y1=\"170\" x2=\"215\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"238\" y1=\"170\" x2=\"231\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"254\" y1=\"170\" x2=\"247\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"270\" y1=\"170\" x2=\"263\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"286\" y1=\"170\" x2=\"279\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"302\" y1=\"170\" x2=\"295\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"318\" y1=\"170\" x2=\"311\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"40\" y1=\"35\" x2=\"330\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"46\" y1=\"35\" x2=\"39\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"62\" y1=\"35\" x2=\"55\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"78\" y1=\"35\" x2=\"71\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"94\" y1=\"35\" x2=\"87\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"110\" y1=\"35\" x2=\"103\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"126\" y1=\"35\" x2=\"119\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"142\" y1=\"35\" x2=\"135\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"158\" y1=\"35\" x2=\"151\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"174\" y1=\"35\" x2=\"167\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"190\" y1=\"35\" x2=\"183\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"206\" y1=\"35\" x2=\"199\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"222\" y1=\"35\" x2=\"215\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"238\" y1=\"35\" x2=\"231\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"254\" y1=\"35\" x2=\"247\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"270\" y1=\"35\" x2=\"263\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"286\" y1=\"35\" x2=\"279\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"302\" y1=\"35\" x2=\"295\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"318\" y1=\"35\" x2=\"311\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><text x=\"80\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">A</text><line x1=\"80\" y1=\"170\" x2=\"80\" y2=\"115\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"80\" cy=\"115\" r=\"3\" fill=\"#111\"/><text x=\"62\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">v₀</text><line x1=\"80\" y1=\"170\" x2=\"300\" y2=\"35\" stroke=\"#333\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"305\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">B</text><path d=\"M80 170 Q150 110 205 35\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"210\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">C</text><line x1=\"230\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"300\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"265\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">水流方向</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"46\" y1=\"170\" x2=\"39\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"62\" y1=\"170\" x2=\"55\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"78\" y1=\"170\" x2=\"71\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"94\" y1=\"170\" x2=\"87\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"110\" y1=\"170\" x2=\"103\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"126\" y1=\"170\" x2=\"119\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"142\" y1=\"170\" x2=\"135\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"158\" y1=\"170\" x2=\"151\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"174\" y1=\"170\" x2=\"167\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"190\" y1=\"170\" x2=\"183\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"206\" y1=\"170\" x2=\"199\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"222\" y1=\"170\" x2=\"215\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"238\" y1=\"170\" x2=\"231\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"254\" y1=\"170\" x2=\"247\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"270\" y1=\"170\" x2=\"263\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"286\" y1=\"170\" x2=\"279\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"302\" y1=\"170\" x2=\"295\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"318\" y1=\"170\" x2=\"311\" y2=\"179\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"40\" y1=\"35\" x2=\"330\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\" /><line x1=\"46\" y1=\"35\" x2=\"39\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"62\" y1=\"35\" x2=\"55\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"78\" y1=\"35\" x2=\"71\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"94\" y1=\"35\" x2=\"87\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"110\" y1=\"35\" x2=\"103\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"126\" y1=\"35\" x2=\"119\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"142\" y1=\"35\" x2=\"135\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"158\" y1=\"35\" x2=\"151\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"174\" y1=\"35\" x2=\"167\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"190\" y1=\"35\" x2=\"183\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"206\" y1=\"35\" x2=\"199\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"222\" y1=\"35\" x2=\"215\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"238\" y1=\"35\" x2=\"231\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"254\" y1=\"35\" x2=\"247\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"270\" y1=\"35\" x2=\"263\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"286\" y1=\"35\" x2=\"279\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"302\" y1=\"35\" x2=\"295\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><line x1=\"318\" y1=\"35\" x2=\"311\" y2=\"44\" stroke=\"#111\" stroke-width=\"1\" /><text x=\"80\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">A</text><line x1=\"80\" y1=\"170\" x2=\"80\" y2=\"115\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"80\" cy=\"115\" r=\"3\" fill=\"#111\"/><text x=\"62\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">v₀</text><line x1=\"80\" y1=\"170\" x2=\"300\" y2=\"35\" stroke=\"#333\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"305\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">B</text><path d=\"M80 170 Q150 110 205 35\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"210\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">C</text><line x1=\"230\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#111\" stroke-width=\"2\" /><circle cx=\"300\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"265\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">水流方向</text></svg>",
+   "id": "mock-douyin19-phys-5",
+   "no": "5",
+   "options": [
+    "A. 小船沿两条不同轨迹渡河的时间相同",
+    "B. 小船沿AC轨迹渡河的时间较小",
+    "C. 小船沿两条不同轨迹到达河对岸时的速率相同",
+    "D. 小船沿AC轨迹运动到达河对岸时的速率较小"
+   ],
+   "paperId": "mock-douyin19-phys",
+   "province": "江苏",
+   "score": 4,
+   "source": "抖音19批g5（南京市2025—2026学年度第一学期期末学情调研测试高一物理，2026.01，第2页）",
+   "stem": "一只小船渡河，它相对于静水以初速度v₀分别做匀速运动和匀加速运动，船头方向始终垂直于河岸，水流速度各处相同且恒定不变。运动轨迹如图所示：匀速时轨迹为直线AB，匀加速时轨迹为曲线AC，C、B在对岸且C离出发点A的正对岸位置更近。则",
+   "subject": "物理",
+   "tags": [
+    "小船过河",
+    "运动的合成与分解"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "【手写紫笔答案对照一致，独立复核】弹簧拉力向右大于最大静摩擦力。木箱向右加速时A需要向右的合力，F弹-f=ma可成立，A可以；木箱向上加速或在物块上加重物都增大正压力、增大最大静摩擦力，可能使之不小于弹簧拉力，B、D可以；木箱向下加速使正压力减小、最大静摩擦力更小，水平方向合力无法为零，A必相对滑动，C一定不可以。",
+   "answer": "C",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "超重与失重",
+    "牛顿第二定律的矢量性与瞬时性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"50\" y=\"40\" width=\"280\" height=\"120\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"110\" y=\"115\" width=\"70\" height=\"45\" fill=\"#ddd\" stroke=\"#111\"/><text x=\"145\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">A</text><path d=\"M180 138 h12 l6 -10 l12 20 l12 -20 l12 20 l12 -20 l12 20 l6 -10 h66\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">木箱内物块A被右侧弹簧向右拉</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"50\" y=\"40\" width=\"280\" height=\"120\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"110\" y=\"115\" width=\"70\" height=\"45\" fill=\"#ddd\" stroke=\"#111\"/><text x=\"145\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">A</text><path d=\"M180 138 h12 l6 -10 l12 20 l12 -20 l12 20 l12 -20 l12 20 l6 -10 h66\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\">木箱内物块A被右侧弹簧向右拉</text></svg>",
+   "id": "mock-douyin19-phys-9",
+   "no": "9",
+   "options": [
+    "A. 让木箱向右加速",
+    "B. 让木箱向上加速",
+    "C. 让木箱向下加速",
+    "D. 在物块上加重物"
+   ],
+   "paperId": "mock-douyin19-phys",
+   "province": "江苏",
+   "score": 4,
+   "source": "抖音19批g5（南京市2025—2026学年度第一学期期末学情调研测试高一物理，2026.01，第2页）",
+   "stem": "如图，物块A放在一个静止的木箱内，A右侧与固定在木箱右壁的弹簧相连，由于A受到弹簧拉力大于最大静摩擦力而不能保持静止，设最大静摩擦力等于滑动摩擦力。要使A相对木箱静止不动，下列情况中一定不可以的是",
+   "subject": "物理",
+   "tags": [
+    "静摩擦力",
+    "超重失重",
+    "临界"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
