@@ -1,5 +1,5 @@
 {
- "batch": "小红书17批合入（2026-12-13，Victoria明确同意）新增16套/255题（数学99、物理92、生物30、化学34；终查重剔除30题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1025套、结构化1018套/14192题，距25000差10808道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音12批合入（2026-12-13，Victoria明确同意）新增5套/77题（生物25、化学20、数学15、物理17；终查重剔除22题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1030套、结构化1023套/14269题，距25000差10731道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -31594,24 +31594,179 @@
    "title": "高中物理选择性必修一、二高二物理上学期期末模拟考试",
    "totalScore": 95,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2022～2023年度下学年高一年级第三次联考生物（金太阳大联考，人教版必修2）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin12-bio-bixiu2",
+   "note": "抖音12批合入（双验闸门，终查重后入库25题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022～2023年度下学年高一年级第三次联考生物（金太阳大联考，人教版必修2）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin12-bio-bixiu2.json",
+   "subject": "生物",
+   "title": "2022～2023年度下学年高一年级第三次联考生物（金太阳大联考，人教版必修2）",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2024级年终考试化学学科模拟试题（一）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin12-chem-xuan2",
+   "note": "抖音12批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024级年终考试化学学科模拟试题（一）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（模拟）",
+   "questionCount": 20,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin12-chem-xuan2.json",
+   "subject": "化学",
+   "title": "2024级年终考试化学学科模拟试题（一）",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高一年级2025—2026学年第一学期期末考试数学（人教A版必修第一册）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin12-math-bixiu1",
+   "note": "抖音12批合入（双验闸门，终查重后入库7题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一年级2025—2026学年第一学期期末考试数学（人教A版必修第一册）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "",
+   "questionCount": 7,
+   "structure": {
+    "objective": 3,
+    "subjective": 4
+   },
+   "structuredFile": "mock-douyin12-math-bixiu1.json",
+   "subject": "数学",
+   "title": "高一年级2025—2026学年第一学期期末考试数学（人教A版必修第一册）",
+   "totalScore": 70,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年度高二数学期末复习卷（选修三全册，抖音第十二批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin12-math-xuan3",
+   "note": "抖音12批合入（双验闸门，终查重后入库8题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年度高二数学期末复习卷（选修三全册，抖音第十二批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知",
+   "questionCount": 8,
+   "structure": {
+    "objective": 6,
+    "subjective": 2
+   },
+   "structuredFile": "mock-douyin12-math-xuan3.json",
+   "subject": "数学",
+   "title": "2025-2026学年度高二数学期末复习卷（选修三全册，抖音第十二批）",
+   "totalScore": 50,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一物理下学期期末考试模拟测试卷（考试版）（人教版2019必修第二册全册+必修第三册第9~10章）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin12-phys",
+   "note": "抖音12批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一物理下学期期末考试模拟测试卷（考试版）（人教版2019必修第二册全册+必修第三册第9~10章）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（期末模拟）",
+   "questionCount": 17,
+   "structure": {
+    "objective": 12,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin12-phys.json",
+   "subject": "物理",
+   "title": "高一物理下学期期末考试模拟测试卷（考试版）（人教版2019必修第二册全册+必修第三册第9~10章）",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 196,
-   "structured": 2469
+   "papers": 197,
+   "structured": 2489
   },
   "数学": {
-   "papers": 241,
-   "structured": 3112
+   "papers": 243,
+   "structured": 3127
   },
   "物理": {
-   "papers": 186,
-   "structured": 2186
+   "papers": 187,
+   "structured": 2203
   },
   "生物": {
-   "papers": 184,
-   "structured": 2340
+   "papers": 185,
+   "structured": 2365
   },
   "英语": {
    "papers": 218,
@@ -31622,11 +31777,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1025,
+  "papers": 1030,
   "searchIndexEntries": 728,
-  "structuredPapers": 1018,
-  "structuredQuestions": 14192
+  "structuredPapers": 1023,
+  "structuredQuestions": 14269
  },
  "updatedAt": "2026-12-13",
- "version": 101
+ "version": 102
 }

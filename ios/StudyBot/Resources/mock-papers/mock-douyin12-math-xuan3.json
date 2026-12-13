@@ -1,0 +1,247 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin12-math-xuan3",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "二项分布$X\\sim B(n,p)$的期望$E(X)=np$，故$9p=3$，解得$p=\\dfrac{1}{3}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-douyin12-math-xuan3-1",
+   "no": "1",
+   "options": [
+    "A. $\\dfrac{1}{3}$",
+    "B. $\\dfrac{2}{3}$",
+    "C. $\\dfrac{1}{9}$",
+    "D. $\\dfrac{2}{9}$"
+   ],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十二批数学选必三卷第1题",
+   "stem": "设随机变量$X\\sim B(9,p)$，且$E(X)=3$，则$p=$（　）",
+   "subject": "数学",
+   "tags": [
+    "二项分布",
+    "期望"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设刮东风为$A$、下雨为$B$，则$P(A|B)=\\dfrac{P(AB)}{P(B)}=\\dfrac{\\dfrac{4}{15}}{\\dfrac{11}{30}}=\\dfrac{8}{11}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "概率的乘法公式"
+   ],
+   "id": "mock-douyin12-math-xuan3-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac{2}{5}$",
+    "B. $\\dfrac{8}{9}$",
+    "C. $\\dfrac{8}{11}$",
+    "D. $\\dfrac{9}{11}$"
+   ],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十二批数学选必三卷第4题",
+   "stem": "根据历年气象统计资料，某地四月份某日刮东风的概率为$\\dfrac{3}{10}$，下雨的概率为$\\dfrac{11}{30}$，既刮东风又下雨的概率为$\\dfrac{4}{15}$，则在下雨条件下刮东风的概率为（　）",
+   "subject": "数学",
+   "tags": [
+    "条件概率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "通项$T_{k+1}=C_{4}^{k}(x^{2})^{4-k}\\left(-\\dfrac{1}{x}\\right)^{k}=C_{4}^{k}(-1)^{k}x^{8-3k}$。令$8-3k=-1$得$k=3$，系数为$C_{4}^{3}(-1)^{3}=-4$。",
+   "answer": "B",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数"
+   ],
+   "id": "mock-douyin12-math-xuan3-5",
+   "no": "5",
+   "options": [
+    "A. 2",
+    "B. $-4$",
+    "C. 6",
+    "D. $-8$"
+   ],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十二批数学选必三卷第5题",
+   "stem": "$\\left(x^{2}-\\dfrac{1}{x}\\right)^{4}$展开式中，$x^{-1}$的系数是（　）",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "通项公式",
+    "特定项系数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "从4个选项中选2个共有$C_{4}^{2}=6$种等可能选法，其中恰为2个正确选项的只有1种，故概率为$\\dfrac{1}{6}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "组合与组合数公式",
+    "简单的组合问题",
+    "排列、组合的辨析（有序与无序）"
+   ],
+   "id": "mock-douyin12-math-xuan3-6",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $\\dfrac{1}{3}$",
+    "C. $\\dfrac{1}{4}$",
+    "D. $\\dfrac{1}{6}$"
+   ],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十二批数学选必三卷第6题",
+   "stem": "已知一道多选题的4个选项中有2个选项正确，现从中随机选出2个选项作答，则回答正确的概率是（　）",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "组合"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由分布列性质$a+b=\\dfrac{1}{2}$；由$E(\\xi)=a+2\\times\\dfrac{1}{2}+3b=2$得$a+3b=1$，解得$a=b=\\dfrac{1}{4}$，故A错、B对。$E(\\eta)=3E(\\xi)+1=7$，C对。$E(\\xi^{2})=\\dfrac{1}{4}+4\\times\\dfrac{1}{2}+9\\times\\dfrac{1}{4}=\\dfrac{9}{2}$，$D(\\xi)=\\dfrac{9}{2}-2^{2}=\\dfrac{1}{2}$，$D(\\eta)=9D(\\xi)=\\dfrac{9}{2}$，D对。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "分布列及其性质",
+    "离散型随机变量的均值（期望）",
+    "离散型随机变量的方差",
+    "方差的性质与计算技巧",
+    "均值的性质与实际意义（决策问题）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 68\" width=\"270\" height=\"68\" font-family=\"sans-serif\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"0\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"30.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">ξ</text><rect x=\"60\" y=\"0\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"95.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1</text><rect x=\"130\" y=\"0\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"165.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">2</text><rect x=\"200\" y=\"0\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"235.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">3</text><rect x=\"0\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"30.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">P</text><rect x=\"60\" y=\"34\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"95.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">a</text><rect x=\"130\" y=\"34\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"165.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">0.5</text><rect x=\"200\" y=\"34\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"235.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">b</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 68\" width=\"270\" height=\"68\" font-family=\"sans-serif\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"0\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"30.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">ξ</text><rect x=\"60\" y=\"0\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"95.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1</text><rect x=\"130\" y=\"0\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"165.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">2</text><rect x=\"200\" y=\"0\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"235.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">3</text><rect x=\"0\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"30.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">P</text><rect x=\"60\" y=\"34\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"95.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">a</text><rect x=\"130\" y=\"34\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"165.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">0.5</text><rect x=\"200\" y=\"34\" width=\"70\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"235.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">b</text></svg>",
+   "id": "mock-douyin12-math-xuan3-9",
+   "no": "9",
+   "options": [
+    "A. $a=\\dfrac{1}{3}$",
+    "B. $b=\\dfrac{1}{4}$",
+    "C. $E(\\eta)=7$",
+    "D. $D(\\eta)=\\dfrac{9}{2}$"
+   ],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 6,
+   "source": "抖音第十二批数学选必三卷第9题",
+   "stem": "已知随机变量$\\eta$和$\\xi$满足：$\\eta=3\\xi+1$，且$E(\\xi)=2$，若$\\xi$的分布列如下表（$\\xi$取1，2，3的概率依次为$a$，$\\dfrac{1}{2}$，$b$），则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "分布列",
+    "期望",
+    "方差",
+    "线性变换"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：由对称性$P(\\xi<-1)=P(\\xi>1)=0.16$，$P(-1\\le\\xi\\le0)=0.5-0.16=0.34$，对。B：数据作$2x-1$变换后方差变为$2^{2}\\times1=4$，错。C：残差相等即$m-(4+\\hat{a})=3-(2n+\\hat{a})$，得$m+2n=7$，对。D：$P(AB)=P(A)P(B|A)=0.24$，$P(\\overline{A}B)=0.3-0.24=0.06$，$P(B|\\overline{A})=\\dfrac{0.06}{0.4}=0.15$，对。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "方差的性质与计算技巧",
+    "残差与决定系数 R²",
+    "条件概率的概念与计算",
+    "概率的乘法公式"
+   ],
+   "id": "mock-douyin12-math-xuan3-11",
+   "no": "11",
+   "options": [
+    "A. 已知$\\xi\\sim N(0,1)$，若$P(\\xi>1)=0.16$，则$P(-1\\le\\xi\\le0)=0.34$",
+    "B. 若样本数据$x_{1},x_{2},x_{3},\\cdots,x_{10}$的方差为1，则数据$2x_{1}-1,2x_{2}-1,2x_{3}-1,\\cdots,2x_{10}-1$的方差为2",
+    "C. 已知样本点$(x_{i},y_{i})(i=1,2,3,\\cdots)$的经验回归方程为$\\hat{y}=2x+\\hat{a}$，若样本点$(2,m)$与$(n,3)$的残差相等，则$m+2n=7$",
+    "D. 若$A$，$B$是两个随机事件，$P(A)=0.6$，$P(B)=0.3$，$P(B|A)=0.4$，则$P(B|\\overline{A})=0.15$"
+   ],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 6,
+   "source": "抖音第十二批数学选必三卷第11题",
+   "stem": "下列说法正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "方差性质",
+    "残差",
+    "条件概率"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "设球总数为$N=4+m+n$。$\\dfrac{C_{4}^{2}}{C_{N}^{2}}=\\dfrac{1}{6}$得$N(N-1)=72$，$N=9$。一红一黄概率$\\dfrac{4m}{C_{9}^{2}}=\\dfrac{1}{3}$得$m=3$，故$n=9-4-3=2$，$m-n=1$。$\\xi$服从超几何分布，$E(\\xi)=2\\times\\dfrac{4}{9}=\\dfrac{8}{9}$。",
+   "answer": "$1$；$\\dfrac{8}{9}$",
+   "checkpointTags": [
+    "超几何分布",
+    "组合与组合数公式",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-douyin12-math-xuan3-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十二批数学选必三卷第12题",
+   "stem": "袋中有4个红球、$m$个黄球、$n$个绿球。现从中任取两个球，记取出的红球数为$\\xi$，若取出的两个球都是红球的概率为$\\dfrac{1}{6}$，一红一黄的概率为$\\dfrac{1}{3}$，则$m-n=$______，$E(\\xi)=$______。",
+   "subject": "数学",
+   "tags": [
+    "超几何分布",
+    "组合",
+    "期望"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$\\overline{x}=\\dfrac{2+3+4+5+6}{5}=4$，$\\overline{y}=\\dfrac{1+1.1+1.5+1.8+2.1}{5}=1.5$。$\\sum(x_{i}-\\overline{x})(y_{i}-\\overline{y})=(-2)(-0.5)+(-1)(-0.4)+0+1\\times0.3+2\\times0.6=2.9$，$\\sum(x_{i}-\\overline{x})^{2}=4+1+0+1+4=10$，故$\\hat{b}=\\dfrac{2.9}{10}=0.29$，$\\hat{a}=1.5-0.29\\times4=0.34$，经验回归方程为$\\hat{y}=0.29x+0.34$。（2）日营销费用1000元即$x=10$（百元），$\\hat{y}=0.29\\times10+0.34=3.24$，估计日销售量约为3.24百件。",
+   "answer": "（1）$\\hat{y}=0.29x+0.34$；（2）约$3.24$百件",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "利用回归方程进行预测",
+    "回归分析综合大题的结构"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 68\" width=\"470\" height=\"68\" font-family=\"sans-serif\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"0\" y=\"0\" width=\"170\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">日营销费用x（百元）</text><rect x=\"170\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">2</text><rect x=\"230\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">3</text><rect x=\"290\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"320.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">4</text><rect x=\"350\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"380.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">5</text><rect x=\"410\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"440.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">6</text><rect x=\"0\" y=\"34\" width=\"170\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">日销售量y（百件）</text><rect x=\"170\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1</text><rect x=\"230\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1.1</text><rect x=\"290\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"320.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1.5</text><rect x=\"350\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"380.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1.8</text><rect x=\"410\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"440.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">2.1</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 68\" width=\"470\" height=\"68\" font-family=\"sans-serif\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"0\" y=\"0\" width=\"170\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">日营销费用x（百元）</text><rect x=\"170\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">2</text><rect x=\"230\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">3</text><rect x=\"290\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"320.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">4</text><rect x=\"350\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"380.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">5</text><rect x=\"410\" y=\"0\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"440.0\" y=\"22.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">6</text><rect x=\"0\" y=\"34\" width=\"170\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">日销售量y（百件）</text><rect x=\"170\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1</text><rect x=\"230\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1.1</text><rect x=\"290\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"320.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1.5</text><rect x=\"350\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"380.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">1.8</text><rect x=\"410\" y=\"34\" width=\"60\" height=\"34\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"440.0\" y=\"56.25\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">2.1</text></svg>",
+   "id": "mock-douyin12-math-xuan3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin12-math-xuan3",
+   "province": "未知",
+   "score": 13,
+   "source": "抖音第十二批数学选必三卷第15题",
+   "stem": "端午节将至，某商家统计了去年某商品的日营销费用$x$（单位：百元）与日销售量$y$（单位：百件），为今年的营销方案制定提供相关的数据参考，得到的数据如下表：日营销费用$x$（百元）依次为2，3，4，5，6，对应日销售量$y$（百件）依次为1，1.1，1.5，1.8，2.1。已知$y$与$x$线性相关。（1）根据上表数据，求$y$关于$x$的经验回归方程；（2）请利用（1）中的经验回归方程，试估计当今的日营销费用为1000元时，日销售量为多少百件。参考公式：对于一组具有线性相关关系的数据$(x_{i},y_{i})(i=1,2,\\cdots,n)$，其经验回归直线$\\hat{y}=bx+\\hat{a}$的斜率和截距的最小二乘估计公式分别为$\\hat{b}=\\dfrac{\\sum_{i=1}^{n}(x_{i}-\\overline{x})(y_{i}-\\overline{y})}{\\sum_{i=1}^{n}(x_{i}-\\overline{x})^{2}}=\\dfrac{\\sum_{i=1}^{n}x_{i}y_{i}-n\\overline{x}\\,\\overline{y}}{\\sum_{i=1}^{n}x_{i}^{2}-n\\overline{x}^{2}}$，$\\hat{a}=\\overline{y}-\\hat{b}\\overline{x}$。",
+   "subject": "数学",
+   "tags": [
+    "线性回归",
+    "最小二乘法",
+    "预测"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

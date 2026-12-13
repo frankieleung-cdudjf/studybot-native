@@ -1,0 +1,625 @@
+{
+ "answerNote": "试卷7页无答案（2024级年终考试化学学科模拟试题（一），选必二；源PDF p14-p20，@高中化学园 modal 7681206965473548985；抽图raw p14-*至p20-*及chem/甄别UI与混入的其他卷预览，主图依次为chem/u06、u01、u02、u05、u20、u03、u04）。卷面未标注时长与非选择题各题分值，按化学常规75分钟、非选择题5题各12分计（选择题10×2+5×4=40，非选择题共60，总分100）。全部答案为自制并独立复算：单选1D 2C 3B 4B 5C 6A 7A 8C 9D 10C；多选11D 12D 13CD 14AB 15D；非选择题16题A、Mn²⁺3d⁵半充满、sp³、H＞B＞Li、7种能级/Fe³⁺3d⁵半充满，17题A=N、B=O、C=Mg、D=S、E=Cl、F=K，H₂O、NO₂⁺、2HN₃+Na₂CO₃=2NaN₃+CO₂↑+H₂O、不相同且∠1＞∠2、S²⁻＞Cl⁻＞K⁺，18题R=S、3s²3p⁴、4种、键长①＞②、sp³、σ∶π=7∶1，19题第11族、N/直线形/sp、配位数4、18Nₐ，20题11∶2、bce、N和O/N＞C＞H/sp²和sp³/21Nₐ。共20题全部入库，跳过0题；未发现印刷错误或矛盾题（第9题B项电子式表示不规范、第13题C项按VSEPR孤电子对排斥的教材模型判定，均不影响答案唯一性）。图依赖题1、2、6、9、10、12、13、14、15、16、17、18、19、20均已转述图示数据并配figureSvg，表格题5、11已在题干转述表格。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin12-chem-xuan2",
+  "province": "全国（模拟）",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "同一n=6→n=3跃迁产生多条谱线，说明同一能层内还存在能量不同的能级（亚层），玻尔模型只按能层划分无法解释谱线精细结构，量子力学模型引入能级、轨道等概念可较好解释。故选D。自制答案，独立复算。",
+   "answer": "D",
+   "checkpointTags": [
+    "基态与激发态、原子光谱的成因 *",
+    "能层与能级（s、p、d、f 的轨道数与最多容纳电子数）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">钠原子光谱：多条谱线</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">两条不同谱线均标注 n=6 → n=3</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">钠原子光谱：多条谱线</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">两条不同谱线均标注 n=6 → n=3</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-1",
+   "no": "1",
+   "options": [
+    "A. “葡萄干布丁”模型",
+    "B. 卢瑟福核式模型",
+    "C. 玻尔模型",
+    "D. 量子力学模型"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第1题",
+   "stem": "实验数据推动了人类对原子结构认识的不断深化。下列可以较好地解释“钠原子中处于n=6的状态上的核外电子跃迁到n=3的状态，会产生多条谱线（如下图）”的原子结构模型是（图示转述：钠原子光谱图中有多条谱线，其中两条不同位置的谱线均标注为n=6→n=3）",
+   "subject": "化学",
+   "tags": [
+    "原子结构模型",
+    "原子光谱",
+    "能级"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "Fe³⁺为[Ar]3d⁵，最高能层n=3排布3s²3p⁶3d⁵，A正确；AsH₃中As有1对孤电子对，呈三角锥形，B正确；乙烯碳碳σ键由两个碳的sp²杂化轨道“头碰头”重叠形成，图示p轨道肩并肩重叠形成的是π键，C错误；Al电子占据1s、2s、2p（3个）、3s、3p（1个）共7个轨道，即7种空间运动状态，D正确。故选C。自制答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "电子排布式与轨道表示式的正误判断",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">B：AsH₃ 球棍模型（三角锥形）</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">C：p 轨道肩并肩重叠 → π 键</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">B：AsH₃ 球棍模型（三角锥形）</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">C：p 轨道肩并肩重叠 → π 键</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-2",
+   "no": "2",
+   "options": [
+    "A. Fe³⁺的最高能层电子排布为：3s²3p⁶3d⁵",
+    "B. 砷化氢（AsH₃）分子的球棍模型为三角锥形（图示）",
+    "C. 乙烯形成碳碳σ键时的轨道重叠方式为两个p轨道肩并肩重叠（图示）",
+    "D. 基态Al原子中电子的空间运动状态有7种"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第2题",
+   "stem": "下列化学用语表述错误的是（图示转述：B项为AsH₃的球棍模型，中心大球为As、三个小球为H，呈三角锥形；C项图示为两个p轨道“肩并肩”重叠形成π键的过程）",
+   "subject": "化学",
+   "tags": [
+    "化学用语",
+    "σ键与π键",
+    "空间运动状态"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "A忽略了NH₃与水形成氢键及与水反应；乳酸中间碳连有—CH₃、—H、—OH、—COOH四种不同基团，为手性碳，B正确；水的热稳定性由O—H共价键强弱决定，与氢键无关，C错误；含氧酸酸性比较看非羟基氧原子数，H₃PO₄非羟基氧1个、HClO为0个，而非氧原子总数，D错误。故选B。自制答案，独立复算。",
+   "answer": "B",
+   "checkpointTags": [
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）",
+    "无机含氧酸酸性强弱的比较（非羟基氧原子数）*",
+    "相似相溶原理与溶解性比较"
+   ],
+   "id": "mock-douyin12-chem-xuan2-3",
+   "no": "3",
+   "options": [
+    "A. NH₃极易溶于水而CH₄难溶于水只是因为NH₃是极性分子，CH₄是非极性分子",
+    "B. 乳酸（CH₃—CH(OH)—COOH）具有光学活性，因为其分子中含有一个手性碳原子",
+    "C. 水很稳定（1000℃以上才会部分分解）是因为水分子间存在大量的氢键",
+    "D. 已知酸性：H₃PO₄＞HClO，因为H₃PO₄的氧原子数大于HClO的氧原子数"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第3题",
+   "stem": "下列对分子性质的解释中，正确的是",
+   "subject": "化学",
+   "tags": [
+    "手性碳",
+    "氢键",
+    "含氧酸酸性"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "HF分子间有氢键，沸点高于HCl，A错误；FeCl₃、AlCl₃水解生成HCl，蒸干时HCl挥发促进水解，低温蒸干均得相应氢氧化物，B正确；SF₄中S有1对孤电子对，呈变形四面体（翘翘板）形，为极性分子，C错误；NF₃中F电负性大于N，N显正价且不易水解，不生成NH₃，D错误。故选B。自制答案，独立复算。",
+   "answer": "B",
+   "checkpointTags": [
+    "盐类水解的应用（净水、泡沫灭火器、溶液配制、化肥混用）",
+    "分子的极性判断（键的极性与空间构型的综合）",
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）"
+   ],
+   "id": "mock-douyin12-chem-xuan2-4",
+   "no": "4",
+   "options": [
+    "A. CH₄的沸点低于SiH₄，HF的沸点也低于HCl",
+    "B. FeCl₃溶液低温蒸干得到Fe(OH)₃，AlCl₃溶液低温蒸干也可得到Al(OH)₃",
+    "C. SiCl₄是非极性分子，SF₄也是非极性分子",
+    "D. NCl₃水解生成NH₃与HClO，NF₃水解同样生成NH₃"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第4题",
+   "stem": "类比推理是化学中常用的思维方法，下列“类比”结果正确的是",
+   "subject": "化学",
+   "tags": [
+    "类比推理",
+    "盐类水解",
+    "分子极性"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "HCl、HBr、HI热稳定性减弱是因H—X键长增大、键能减小；三者范德华力实际依次增大，C解释不符。故选C。自制答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "键参数（键能、键长、键角）与分子性质",
+    "范德华力及其对熔沸点的影响",
+    "温度、催化剂与活化能（能量图像）"
+   ],
+   "id": "mock-douyin12-chem-xuan2-5",
+   "no": "5",
+   "options": [
+    "A. MnO₂能加快H₂O₂的分解：MnO₂改变反应历程，降低反应的活化能",
+    "B. 原子光谱是不连续的线状谱线：原子的能级是量子化的",
+    "C. HCl、HBr、HI的热稳定性依次减弱：HCl、HBr、HI中的范德华力依次减小",
+    "D. 金属具有导热性：“自由电子”与金属阳离子间碰撞传递能量"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第5题",
+   "stem": "从微观视角探析物质结构及性质是学习化学的有效方法。下列实例与解释不符的是（表格转述：A MnO₂能加快H₂O₂的分解——MnO₂改变反应历程，降低反应的活化能；B 原子光谱是不连续的线状谱线——原子的能级是量子化的；C HCl、HBr、HI的热稳定性依次减弱——HCl、HBr、HI中的范德华力依次减小；D 金属具有导热性——“自由电子”与金属阳离子间碰撞传递能量）",
+   "subject": "化学",
+   "tags": [
+    "键能",
+    "范德华力",
+    "活化能"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "W³⁺遇KSCN呈血红色，W为Fe；ZY₄³⁻中Z与Y成一双键三单键，为PO₄³⁻，Z为P、Y为O；由15=3×(8−X的核外电子数)得X为Li，该物质为LiFePO₄，其中Fe为+2价，具有还原性，A正确。原子半径Li＞P＞O，B错误；氢化物稳定性H₂O＞PH₃，C错误；Fe位于d区，D错误。故选A。自制答案，独立复算。",
+   "answer": "A",
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "五区划分（s、p、d、ds、f 区）与各区元素特点",
+    "Fe²⁺ 与 Fe³⁺ 的性质与相互转化（铁三角）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">[Y=Z(−Y)(−Y)−Y]³⁻</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">Z 与 1 个 Y 双键、3 个 Y 单键</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">[Y=Z(−Y)(−Y)−Y]³⁻</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">Z 与 1 个 Y 双键、3 个 Y 单键</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-6",
+   "no": "6",
+   "options": [
+    "A. XWZY₄具有还原性",
+    "B. 原子半径：Y＞Z＞X",
+    "C. 简单氢化物的稳定性：Z＞Y",
+    "D. W元素在元素周期表中位于ds区"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第6题",
+   "stem": "某物质的化学式为XWZY₄，X和Y为第二周期主族元素，Z为第三周期主族元素，Z原子的核外电子数是Y与X原子核外电子数之差的3倍，W³⁺遇KSCN溶液呈血红色，ZY₄³⁻结构式如图所示（图示转述：Z与一个Y以双键相连、与另外三个Y以单键相连，整体带3个负电荷），下列叙述正确的是",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "LiFePO4",
+    "原子半径"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "三氟乙酸乙酯为酯类，虽为极性分子但难溶于水，A不正确；羰基碳sp²、其余碳sp³，B正确；—CF₃吸电子使三氟乙酸酸性强于乙酸，C正确；σ键：3个C—F、C—C、C=O中σ键、C—O、O—C、C—C及5个C—H共13个，π键1个，D正确。故选A。自制答案，独立复算。",
+   "answer": "A",
+   "checkpointTags": [
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "电负性的递变规律与应用（键型判断、化合价）"
+   ],
+   "id": "mock-douyin12-chem-xuan2-7",
+   "no": "7",
+   "options": [
+    "A. 该分子是极性分子，所以在水中的溶解度很大",
+    "B. 该分子中的碳原子有两种杂化方式",
+    "C. 合成该分子所需的原料三氟乙酸的酸性大于乙酸",
+    "D. 1个该分子中含有13个σ键和1个π键"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第7题",
+   "stem": "三氟乙酸乙酯（CF₃COOC₂H₅）是制备某种抗新冠病毒药物的原料，下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "酯的溶解性",
+    "杂化",
+    "σ键计数"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "CS₂为直线形非极性分子，A错误；ClO₃⁻中心Cl有1对孤电子对，呈三角锥形，B错误；ICl₄⁻价层电子对数为(7+4+1)÷2=6，VSEPR模型为八面体形（分子构型为平面四边形），C正确；SiF₄与SO₃²⁻中心原子均为sp³杂化，D错误。故选C。自制答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）"
+   ],
+   "id": "mock-douyin12-chem-xuan2-8",
+   "no": "8",
+   "options": [
+    "A. CS₂为角形的极性分子",
+    "B. ClO₃⁻的空间结构为平面三角形",
+    "C. ICl₄⁻的VSEPR模型为八面体形",
+    "D. SiF₄和SO₃²⁻的中心原子杂化方式不同"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第8题",
+   "stem": "下列描述正确的是",
+   "subject": "化学",
+   "tags": [
+    "VSEPR",
+    "杂化",
+    "空间构型"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "HCHO中C为sp²杂化，A错误；B项电子式中碳原子与氧原子成键的电子表示不规范（碳的未成对电子与氧的成键方式表示有误），B错误；燃烧热规定生成液态水，C中H₂O为气态，错误；尿素σ键：C=O中1个、2个C—N、4个N—H共7个，π键1个，比为7∶1，D正确。故选D。自制答案，独立复算。",
+   "answer": "D",
+   "checkpointTags": [
+    "燃烧热（定义、条件、计算）",
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">A：C 的 2s、2p → sp³（图示）</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">B：电子式表示 CO₂ 的形成（图示）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">A：C 的 2s、2p → sp³（图示）</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">B：电子式表示 CO₂ 的形成（图示）</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-9",
+   "no": "9",
+   "options": [
+    "A. 用轨道表示式表示HCHO中C原子的杂化：2s、2p轨道杂化为sp³（图示）",
+    "B. 用电子式表示CO₂的形成（图示）",
+    "C. CH₄燃烧热的热化学方程式：CH₄(g)+2O₂(g)=CO₂(g)+2H₂O(g)　ΔH=−890.3 kJ·mol⁻¹",
+    "D. 尿素（CO(NH₂)₂）中σ键与π键的数目比为7∶1"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第9题",
+   "stem": "CH₄可做燃料，具有较大的燃烧热（−890.3 kJ·mol⁻¹）。尿素可用于消除NOₓ污染。下列化学用语的表达正确的是（图示转述：A项轨道表示式为2s轨道一对电子、2p两个轨道各一个电子，杂化后变为4个sp³轨道各一个电子；B项为用电子式表示CO₂的形成过程）",
+   "subject": "化学",
+   "tags": [
+    "燃烧热",
+    "σ键与π键",
+    "杂化"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "NO₃⁻为平面三角形，A错误；该盐为离子化合物且含亲水基团，易溶于水，B错误；五元环为平面结构，环上5个原子均为sp²杂化，C正确；该化合物受热迅速分解放出N₂，化学性质不稳定，D错误。故选C。自制答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "离子键与离子化合物"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">阳离子：平面五元环 N—N(H)—C(NH₂)=N(H)—N（环内双键）</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">阴离子：NO₃⁻</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">阳离子：平面五元环 N—N(H)—C(NH₂)=N(H)—N（环内双键）</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">阴离子：NO₃⁻</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-10",
+   "no": "10",
+   "options": [
+    "A. 阴离子的空间构型为三角锥形",
+    "B. 该化合物难溶于水",
+    "C. 该化合物中五元环上的5个原子的杂化方式都相同",
+    "D. 该化合物存在类似于苯分子的大π键，化学性质比较稳定"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 2,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第10题",
+   "stem": "5—氨基四唑硝酸盐受热迅速生成以N₂为主的环境友好型气体，并放出大量的热，是制造HTPB火箭推进剂的重要原料。该盐结构简式如图，其中五元环为平面结构，下列说法正确的是（图示转述：阳离子为五元环，环上依次为N、N(H)、C(—NH₂)、N(H)、N，环内含N=N与C=N双键，阳离子带1个正电荷，阴离子为NO₃⁻）",
+   "subject": "化学",
+   "tags": [
+    "杂化",
+    "硝酸根构型",
+    "大π键"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "A、B、C解释均正确；邻羟基苯甲醛形成分子内氢键、沸点较低，对羟基苯甲醛形成分子间氢键、沸点较高，D中事实与解释均颠倒，错误。故选D。自制答案，独立复算。",
+   "answer": "D",
+   "checkpointTags": [
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "金属键与金属晶体的通性（导电、导热、延展性）"
+   ],
+   "id": "mock-douyin12-chem-xuan2-11",
+   "no": "11",
+   "options": [
+    "A. 金属的导热性好：遍布晶体的自由电子受热加速运动",
+    "B. 酸性CF₃COOH＞CCl₃COOH：—CF₃极性大于—CCl₃极性，使羧基羟基更易电离出H⁺",
+    "C. 聚四氟乙烯化学稳定性高于聚乙烯：C—F键能比C—H键能大",
+    "D. 对羟基苯甲醛比邻羟基苯甲醛沸点低：对位形成分子内氢键、邻位形成分子间氢键"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 4,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第11题",
+   "stem": "下列对一些实验事实的理论解释，错误的是（表格转述：A 金属的导热性好——遍布晶体的自由电子受热加速运动；B 酸性CF₃COOH＞CCl₃COOH——氟的电负性大于氯，F—C极性大于Cl—C极性，使—CF₃极性大于—CCl₃极性，导致CF₃COOH羧基中羟基的极性更大，更易电离出H⁺；C 聚四氟乙烯的化学稳定性高于聚乙烯——C—F键能比C—H键能大，键能越大化学性质越稳定；D 对羟基苯甲醛比邻羟基苯甲醛的沸点低——对羟基苯甲醛形成分子内氢键，邻羟基苯甲醛形成分子间氢键）",
+   "subject": "化学",
+   "tags": [
+    "氢键",
+    "电负性",
+    "键能"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "Z电子填充3个能级且有2个未成对电子，Z为O；结合结构推得M为H、W为B、X为C、Y为N，阳离子为[(CH₃)₂NH₂]⁺、阴离子为[B(OCH₃)₄]⁻。电负性N＞C，A错误；原子半径C＞N＞O，B错误；第一电离能N＞O，C中Y＜Z不成立；阳离子中心N、阴离子中心B均连4个原子且无孤电子对，均为sp³杂化，D正确。故选D。自制答案，独立复算。",
+   "answer": "D",
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">阳离子 [Y(M)(M)(XM₃)(XM₃)]⁺</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">阴离子 [W(Z—XM₃)₄]⁻</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">阳离子 [Y(M)(M)(XM₃)(XM₃)]⁺</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">阴离子 [W(Z—XM₃)₄]⁻</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-12",
+   "no": "12",
+   "options": [
+    "A. 电负性：X＞Y",
+    "B. 原子半径：M＜X＜Y＜Z",
+    "C. 第一电离能：W＜X＜Y＜Z",
+    "D. 两种离子的中心原子均为sp³杂化"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 4,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第12题",
+   "stem": "某多孔储氢材料前驱体结构如图，M、W、X、Y、Z五种元素原子序数依次增大，基态Z原子的电子填充了3个能级，其中有2个未成对电子。下列说法正确的是（图示转述：阳离子为[Y(M)(M)(XM₃)(XM₃)]⁺，Y与2个M、2个XM₃相连；阴离子为[W(Z—XM₃)₄]⁻，W与4个Z相连、每个Z再与XM₃相连）",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "电离能",
+    "杂化"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "吡咯分子间可形成氢键，沸点高于噻吩，A错误；乙醇与水任意比互溶，溶解度大于丁醇，B错误；ClO₂⁻、ClO₃⁻、ClO₄⁻中心Cl孤电子对数依次为2、1、0，对成键电子对排斥依次减弱，键角依次增大，C正确；—CF₃吸电子能力强于—CCl₃、强于—CH₃，酸性依次增强，D正确。故选CD。自制答案，独立复算。",
+   "answer": "CD",
+   "checkpointTags": [
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "电负性的递变规律与应用（键型判断、化合价）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 98\" width=\"760\" height=\"98\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">A：噻吩（含 S 五元环）与吡咯（含 NH 五元环）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 98\" width=\"760\" height=\"98\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">A：噻吩（含 S 五元环）与吡咯（含 NH 五元环）</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-13",
+   "no": "13",
+   "options": [
+    "A. 噻吩（五元环含S）相对分子质量大于吡咯（五元环含NH），故噻吩的沸点高于吡咯",
+    "B. 乙醇在水中的溶解度小于丁醇（CH₃CH₂CH₂CH₂OH），可以用相似相溶原理解释",
+    "C. 键角：ClO₂⁻＜ClO₃⁻＜ClO₄⁻",
+    "D. 酸性：CH₃COOH＜CCl₃COOH＜CF₃COOH"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 4,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第13题",
+   "stem": "下列有关物质的性质规律正确的是",
+   "subject": "化学",
+   "tags": [
+    "氢键与沸点",
+    "键角",
+    "羧酸酸性"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "R为F；阴离子[YF₄]⁻为BF₄⁻，Y为B；由原子序数顺序及阳离子结构推得X为H、Z为C、W为N（阳离子为二甲基咪唑类阳离子）。氢化物NH₃沸点高于CH₄，A正确；BF₄⁻中存在F⁻向BF₃提供孤电子对形成的配位键，B正确；N₃⁻为直线形，C错误；最高价含氧酸酸性H₂CO₃＞H₃BO₃，D错误。故选AB。自制答案，独立复算。",
+   "answer": "AB",
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "等电子原理与等电子体 *"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">阳离子：W、Z、Z、W、Z 五元环，两 W 各连 ZX₃</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">阴离子：[Y(R)₄]⁻</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">阳离子：W、Z、Z、W、Z 五元环，两 W 各连 ZX₃</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">阴离子：[Y(R)₄]⁻</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-14",
+   "no": "14",
+   "options": [
+    "A. 氢化物的沸点：W＞Z",
+    "B. 该物质中存在配位键",
+    "C. W₃⁻的空间构型为平面三角形",
+    "D. 最高价含氧酸的酸性：Y＞Z"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 4,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第14题",
+   "stem": "原子序数依次增大的短周期元素X、Y、Z、W、R组成的一种物质结构如图所示，R是短周期中电负性最大的元素，下列说法正确的是（图示转述：阳离子为五元环，环上依次为W、Z(X)=Z(X)、W、Z(X)（环内含Z=Z与Z=W双键），两个W各连一个ZX₃基团，阳离子带1个正电荷；阴离子为[Y(R)(R)(R)R]⁻，Y与4个R相连）",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "配位键",
+    "氢化物沸点"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "N₂H₄中σ键5个、无π键，A错误；N₂H₄+O₂=N₂+2H₂O，1 mol N₂H₄处理1 mol O₂，B错误；[Cu(NH₃)₄]²⁺内存在配位键与极性共价键，无离子键，C错误；NH₃与H₂O间可形成氢键，D正确。故选D。自制答案，独立复算。",
+   "answer": "D",
+   "checkpointTags": [
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "氢键的形成条件与表示（X—H…Y）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 174\" width=\"760\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">① CuO —N₂H₄→ Cu₂O + N₂</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">② Cu₂O —NH₃·H₂O→ [Cu(NH₃)₂]⁺</text><text x=\"30\" y=\"131\" font-size=\"21\" font-family=\"serif\">③ [Cu(NH₃)₂]⁺ —O₂→ [Cu(NH₃)₄]²⁺</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 174\" width=\"760\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">① CuO —N₂H₄→ Cu₂O + N₂</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">② Cu₂O —NH₃·H₂O→ [Cu(NH₃)₂]⁺</text><text x=\"30\" y=\"131\" font-size=\"21\" font-family=\"serif\">③ [Cu(NH₃)₂]⁺ —O₂→ [Cu(NH₃)₄]²⁺</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-15",
+   "no": "15",
+   "options": [
+    "A. N₂H₄分子中σ键与π键的数目之比为5∶1",
+    "B. 1 mol N₂H₄可处理水中1.5 mol O₂",
+    "C. [Cu(NH₃)₄]²⁺中存在离子键、配位键和极性共价键",
+    "D. 氨水中NH₃与H₂O间存在氢键"
+   ],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 4,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第15题",
+   "stem": "联氨（N₂H₄）可用于处理锅炉水中的溶解氧，防止锅炉被腐蚀，其中一种反应机理如图所示。下列叙述正确的是（图示转述：①CuO与N₂H₄反应生成Cu₂O与N₂；②Cu₂O与NH₃·H₂O反应生成[Cu(NH₃)₂]⁺；③[Cu(NH₃)₂]⁺与O₂反应生成[Cu(NH₃)₄]²⁺）",
+   "subject": "化学",
+   "tags": [
+    "联氨",
+    "配位键",
+    "氢键"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）氮原子基态1s²2s²2p³，2p三个电子分占三个轨道且自旋平行，选A。（2）比较Mn²⁺（3d⁵半充满）与Fe²⁺（3d⁶→3d⁵）。（3）As连3个S且有1对孤电子对，价层电子对数4，sp³杂化。（4）LiBH₄中H显−1价、B显+3价，电负性H＞B＞Li。（5）Cu为1s²2s²2p⁶3s²3p⁶3d¹⁰4s¹，共7个能级；Fe³⁺3d⁵半充满稳定。自制答案，独立复算。",
+   "answer": "（1）A\n（2）Mn²⁺的价电子排布为3d⁵，3d轨道半充满较稳定，再失去一个电子需破坏半充满结构；而Fe²⁺为3d⁶，失去一个电子后变为3d⁵半充满稳定结构，故锰的第三电离能远大于铁\n（3）sp³\n（4）H＞B＞Li\n（5）7；Fe²⁺的价电子排布为3d⁶，Fe³⁺为3d⁵，3d轨道半充满较稳定，Fe²⁺易被氧化为Fe³⁺",
+   "checkpointTags": [
+    "轨道表示式的书写",
+    "洪特规则（简并轨道分占、特例）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "电负性的递变规律与应用（键型判断、化合价）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">(1) A：1s↑↓ 2s↑↓ 2p↑ ↑ ↑</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">(3) As₂S₃ 笼状结构，每 As 连 3 个 S</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">(1) A：1s↑↓ 2s↑↓ 2p↑ ↑ ↑</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">(3) As₂S₃ 笼状结构，每 As 连 3 个 S</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 12,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第16题",
+   "stem": "综合填空题：\n（1）下列电子排布图能表示氮原子的最低能量状态的是______。（图示转述：A 1s、2s各一对电子，2p三个轨道各一个自旋平行电子；B 1s、2s各一对，2p三个轨道电子自旋为↑、↑、↓；C 1s、2s为空，2p为一对加一个电子；D 1s、2s各一对，2p仅一个电子）\n（2）基态锰原子的第三电离能远大于基态铁原子第三电离能的原因为：______。\n（3）雌黄的分子式为As₂S₃，其分子结构如图（图示转述：2个As与3个S构成笼状结构，每个As与3个S相连），As原子的杂化类型为______。\n（4）根据化合物LiBH₄判断，Li、B、H的电负性由大到小的顺序为______。\n（5）基态Cu原子有______种不同能级的电子；在空气中FeO稳定性小于Fe₂O₃，从电子排布的角度分析，其主要原因是______。",
+   "subject": "化学",
+   "tags": [
+    "轨道表示式",
+    "电离能",
+    "杂化",
+    "电负性"
+   ],
+   "type": "non_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "A为第二周期未成对电子最多者N；B的p电子与s电子数相等且原子序数大于N，B为O；C的I₃骤增，为第ⅡA族Mg；D最高正价与最低负价代数和为4，为第ⅥA族且序数大于Mg，D为S；E介于S与F之间为Cl；F为第四周期电负性最小者K。（1）NH₃、H₂O、H₂S中H₂O沸点最高。（2）N₂O₅固态为[NO₂]⁺[NO₃]⁻。（3）HN₃酸性强于H₂CO₃，足量时生成CO₂。（4）SO₃(g)中S为sp²杂化，SO₃(s)中S连4个O（2双键2单键）为sp³杂化，不相同；双键排斥作用大于单键，∠1＞∠2。（5）S²⁻、Cl⁻、K⁺电子层结构相同，核电荷数越大半径越小。自制答案，独立复算。",
+   "answer": "（1）H₂O\n（2）NO₂⁺\n（3）2HN₃+Na₂CO₃=2NaN₃+CO₂↑+H₂O\n（4）不相同；＞\n（5）S²⁻＞Cl⁻＞K⁺",
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "原子半径的递变规律与微观解释",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">DB₃(s)：每 D 与 2 个 B 双键、2 个桥连 B 单键</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">∠1 双键—单键，∠2 单键—单键</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 136\" width=\"760\" height=\"136\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">DB₃(s)：每 D 与 2 个 B 双键、2 个桥连 B 单键</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">∠1 双键—单键，∠2 单键—单键</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 12,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第17题",
+   "stem": "元素A、B、C、D、E、F原子序数依次增大。F为第四周期元素，其余为短周期主族元素。它们的性质或结构信息见下表（表格转述：A 处于第二周期且基态原子核外电子排布中未成对电子最多；B 基态原子的核外p电子与s电子数目相等；C 第一至第四电离能I₁=738 kJ·mol⁻¹、I₂=1451 kJ·mol⁻¹、I₃=7733 kJ·mol⁻¹、I₄=10540 kJ·mol⁻¹；D 最高正价与最低负价的代数和为4；F 前四周期中电负性最小）。回答下列问题：\n（1）A、B、D的简单氢化物中沸点最高的是______（填化学式）。\n（2）固态A₂B₅由两种离子构成：阴离子为平面三角形，阳离子为直线形。阳离子为______（填化学式）。\n（3）HA₃是一种弱酸。已知常温下Kₐ(HA₃)=10⁻⁴·⁷，Kₐ₁(H₂CO₃)=4.2×10⁻⁷，则足量HA₃与Na₂CO₃溶液反应的化学方程式为______。\n（4）DB₃(g)以单分子形式存在，DB₃(s)的结构有多种，其中一种如图（图示转述：每个D与2个B以双键相连、与2个桥连B以单键相连，∠1为双键B与桥连B之间的键角，∠2为两个桥连B之间的键角）。DB₃(g)与DB₃(s)中D原子的杂化方式______（填“相同”或“不相同”），DB₃(s)中B—D—B键角：∠1______∠2（填“＞”“＜”或“=”）。\n（5）D、E、F的简单离子半径从大到小的顺序为______（用离子符号表示）。",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "电离能",
+    "离子半径",
+    "杂化"
+   ],
+   "type": "non_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "R有9种空间运动状态、2个单电子，R为S（3s²3p⁴）；T⁺的d轨道半充满，T为Cr；结合半径顺序与结构推得X为H、Q为F、Y为O、Z为N、W为C、M为B，化合物为[(CH₃)₃NCH₂SH][B(OH)₄]。（1）第三周期第一电离能小于S的有Na、Mg、Al、Si共4种。（2）XZY₃为HNO₃，①为N—OH单键，②为参与大π键的N—O键，键级大于1，键长较短。（3）ZX₃MX₃为NH₃·BH₃，B为sp³杂化；TY₅为CrO₅，含4个过氧O（−1价）与1个−2价O，σ键7个（5个Cr—O、2个O—O），π键1个，比为7∶1。自制答案，独立复算。",
+   "answer": "（1）3s²3p⁴；4\n（2）＞；①为N—O单键，②参与形成大π键（π₃⁴），键级大于1，故键长①＞②（或②的键级较大，键长较短）\n（3）sp³；7∶1",
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "键参数（键能、键长、键角）与分子性质",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "σ 键与 π 键的判断（成键方式、数目）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 174\" width=\"760\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">图Ⅰ 阳离子 [Z(WX₃)₃(WX₂—RX)]⁺</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">图Ⅰ 阴离子 [M(YX)₄]⁻</text><text x=\"30\" y=\"131\" font-size=\"21\" font-family=\"serif\">图Ⅱ XZY₃：键① Z—Y 单键，键②参与 π₃⁴ 大π键</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 174\" width=\"760\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">图Ⅰ 阳离子 [Z(WX₃)₃(WX₂—RX)]⁺</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">图Ⅰ 阴离子 [M(YX)₄]⁻</text><text x=\"30\" y=\"131\" font-size=\"21\" font-family=\"serif\">图Ⅱ XZY₃：键① Z—Y 单键，键②参与 π₃⁴ 大π键</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 12,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第18题",
+   "stem": "X、Q、Y、Z、W、M、R、T是原子半径依次增大的前四周期元素，基态R原子核外电子有9种空间运动状态，并有2个单电子；基态T⁺的d轨道半充满。由上述元素中的六种组成的一种化合物常作为“相转移催化剂”被广泛应用于有机合成中，其结构简式如图Ⅰ所示（图示转述：阳离子中心Z与3个WX₃及1个WX₂—RX相连，带1个正电荷；阴离子中心M与4个YX相连，带1个负电荷）。回答下列问题：\n（1）基态R原子价电子排布式为______，第一电离能小于R的同周期元素有______种。\n（2）XZY₃的结构如图Ⅱ所示（图示转述：Z与一个Y以单键①相连且该Y与X相连，Z与另外两个Y之间存在大π键π₃⁴，键②为Z与其中一个Y之间的键），分子中存在大π键（π₃⁴），比较键长：①______②（填“＞”“＜”或“=”），理由是______。\n（3）ZX₃MX₃分子中M原子的杂化方式为______；TY₅中T的化合价为+6，且含有4个−1价的Y，则该分子中σ键与π键的个数比为______。",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "大π键",
+    "键长",
+    "杂化"
+   ],
+   "type": "non_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）二价离子3d⁹为Cu²⁺，Cu位于第四周期第11族（ⅠB族）。（2）K、O、C、N中第一电离能最大的是N；OCN⁻与CO₂互为等电子体，为直线形，C为sp杂化。（3）4个N原子与Mg²⁺配位，配位数为4。（4）σ键：Ti—Cl 1个、Ti—O 5个、配位水O—H 10个、结晶水O—H 2个，共18个，1 mol含18Nₐ个。自制答案，独立复算。",
+   "answer": "（1）11（或ⅠB）\n（2）N；直线形；sp\n（3）4\n（4）18Nₐ（Nₐ为阿伏加德罗常数的值）",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "等电子原理与等电子体 *",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "σ 键与 π 键的判断（成键方式、数目）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 98\" width=\"760\" height=\"98\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">[Mg(C₂H₈N₂)₂]²⁺：4 个 NH₂ 的 N 与 Mg 配位</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 98\" width=\"760\" height=\"98\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">[Mg(C₂H₈N₂)₂]²⁺：4 个 NH₂ 的 N 与 Mg 配位</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 12,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第19题",
+   "stem": "回答下列问题。\n（1）某二价金属离子有9个价电子，价电子的能级为3d，该元素位于周期表中的第四周期第______族。\n（2）在氰酸钾（KOCN）的组成元素中，第一电离能最大的是______（填元素符号，下同）、其中阴离子的空间结构是______，C的杂化方式为______。\n（3）乙二胺能与Mg²⁺离子形成稳定环状离子[Mg(C₂H₈N₂)₂]²⁺，其结构如图所示（图示转述：2个乙二胺分子各以2个NH₂中的N原子与Mg配位）。则该环状离子中镁离子配位数为______。\n（4）用锌还原TiCl₄的盐酸溶液，经后续处理可制得绿色的晶体[TiCl(H₂O)₅]Cl₂·H₂O。1 mol该配合物中含有σ键数目为______。",
+   "subject": "化学",
+   "tags": [
+    "配合物",
+    "配位数",
+    "等电子体",
+    "σ键计数"
+   ],
+   "type": "non_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）环戊二烯C₅H₆中σ键：5个C—C、6个C—H共11个，π键2个，比为11∶2。（2）二茂铁中存在σ键、π键及Fe与环戊二烯阴离子间的配位键，无离子键与氢键，选bce。（3）①bte以N、水以O与Co²⁺配位；②电负性N＞C＞H；③环上碳sp²、—CH₂—碳sp³；④σ键：两环环内10个、环上C—H 4个、N—CH₂ 2个、C—C 1个、CH₂中C—H 4个，共21个，1 mol含21Nₐ个。自制答案，独立复算。",
+   "answer": "（1）11∶2\n（2）bce\n（3）①N、O　②N＞C＞H　③sp²、sp³　④21Nₐ（Nₐ为阿伏加德罗常数的值）",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 174\" width=\"760\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">环戊二烯：含 2 个双键的五元环</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">二茂铁：Fe 位于两个 C₅H₅⁻ 环之间</text><text x=\"30\" y=\"131\" font-size=\"21\" font-family=\"serif\">bte：两三唑环由 —CH₂CH₂— 连接</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 174\" width=\"760\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"30\" y=\"55\" font-size=\"21\" font-family=\"serif\">环戊二烯：含 2 个双键的五元环</text><text x=\"30\" y=\"93\" font-size=\"21\" font-family=\"serif\">二茂铁：Fe 位于两个 C₅H₅⁻ 环之间</text><text x=\"30\" y=\"131\" font-size=\"21\" font-family=\"serif\">bte：两三唑环由 —CH₂CH₂— 连接</text></svg>",
+   "id": "mock-douyin12-chem-xuan2-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-douyin12-chem-xuan2",
+   "province": "全国（模拟）",
+   "score": 12,
+   "source": "抖音第十二批化学卷（@高中化学园，选必二，modal 7681206965473548985）第20题",
+   "stem": "有机金属化合物的应用研究是当前科学研究的前沿之一，二茂铁[(C₅H₅)₂Fe]的发现是有机金属化合物研究中具有里程碑意义的事件，它开辟了有机金属化合物研究的新领域。二茂铁分子是一种金属有机配合物，熔点173℃，沸点249℃，100℃以上能升华；不溶于水，易溶于苯、乙醚、汽油等有机溶剂。环戊二烯和二茂铁的结构如图所示（图示转述：环戊二烯为含2个双键的五元环；二茂铁中Fe位于两个环戊二烯阴离子五元环之间）。回答下列问题。\n（1）环戊二烯分子中σ键和π键的个数比为______。\n（2）已知环戊二烯阴离子（C₅H₅⁻）的结构与苯分子相似，具有芳香性。二茂铁[(C₅H₅)₂Fe]晶体中存在的微粒间的作用力有______（填字母序号）。\na.离子键　b.σ键　c.π键　d.氢键　e.配位键\n（3）钴的一种配位聚合物的化学式为{[Co(bte)₂(H₂O)₂](NO₃)₂}ₙ。其中bte的分子式为C₆H₈N₆，其结构简式为两个三唑五元环（每环含3个N、2个CH）由—CH₂CH₂—连接（图示转述）。\n①[Co(bte)₂(H₂O)₂]²⁺中，与Co²⁺形成配位键的原子是______（填元素符号）。\n②C、H、N的电负性从大到小顺序为______。\n③bte分子中碳原子轨道杂化类型为______。\n④1 mol bte分子中含σ键的数目为______。",
+   "subject": "化学",
+   "tags": [
+    "二茂铁",
+    "配位键",
+    "σ键计数",
+    "杂化"
+   ],
+   "type": "non_choice",
+   "year": 2025
+  }
+ ]
+}

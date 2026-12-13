@@ -1,0 +1,202 @@
+{
+ "answerNote": "试卷4页无参考答案（@陌瑾高一上期末数学，人教A版必修第一册第一章至第五章5.5.1，卷面校名被遮挡、省份未显示，province留空不编造；年份据卷面2025—2026学年第一学期取2026），全部逐题独立求解。第1题B选项在原图上空白缺失（印刷/扫描缺陷），跳过未入库、不编造（独立求解结果为C.{2}，仅作记录）；其余第2—19题共18题入库。此卷抖音10批可能已收（当时缺第4页），照常转录，终查重处理；本次第18、19题为第4页新增。第17题单位圆图示已转述入题干并配figureSvg。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin12-math-bixiu1",
+  "province": "",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "当$x<-2$时，$\\dfrac{1}{x+2}<0<2$，充分性成立；$\\dfrac{1}{x+2}<2\\iff\\dfrac{2x+3}{x+2}>0\\iff x<-2$或$x>-\\dfrac{3}{2}$，故必要性不成立。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ],
+   "id": "mock-douyin12-math-bixiu1-2",
+   "no": "2",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第2题",
+   "stem": "“$x<-2$”是“$\\dfrac{1}{x+2}<2$”的",
+   "subject": "数学",
+   "tags": [
+    "充分不必要条件",
+    "分式不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "区间$(-2,-1)$的中点为$-\\dfrac{3}{2}$，$f\\left(-\\dfrac{3}{2}\\right)=-\\dfrac{27}{8}+3+2=\\dfrac{13}{8}>0$，与$f(-2)<0$异号，故下一步考察$\\left(-2,-\\dfrac{3}{2}\\right)$。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "用二分法求方程的近似解",
+    "零点存在定理",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-douyin12-math-bixiu1-5",
+   "no": "5",
+   "options": [
+    "A. $(-\\dfrac{3}{2},-1)$",
+    "B. $(-2,-\\dfrac{5}{4})$",
+    "C. $(-2,-\\dfrac{3}{2})$",
+    "D. $(-\\dfrac{5}{4},-1)$"
+   ],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第5题",
+   "stem": "用二分法研究函数$f(x)=x^3-2x+2$的零点时，通过计算得到$f(-1)>0$，$f(-2)<0$，则下一步应考察的区间为",
+   "subject": "数学",
+   "tags": [
+    "二分法",
+    "零点"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$a>b$且$c<0$，故$ac<bc$；B：$c<b<0$时$\\dfrac{1}{c}>\\dfrac{1}{b}$，不成立；C：取$c=-10,b=-1$则$3c<4b$，不一定成立；D：$0<b-c<a-c$，取倒数得$\\dfrac{1}{b-c}>\\dfrac{1}{a-c}$。选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "不等式性质的辨析与证明",
+    "不等式的性质体系"
+   ],
+   "id": "mock-douyin12-math-bixiu1-9",
+   "no": "9",
+   "options": [
+    "A. $ac<bc$",
+    "B. $\\dfrac{1}{c}<\\dfrac{1}{b}$",
+    "C. $3c>4b$",
+    "D. $\\dfrac{1}{b-c}>\\dfrac{1}{a-c}$"
+   ],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第9题",
+   "stem": "若$a,b,c\\in\\mathbf{R}$，$a>0$，$c<b<0$，则下列不等式一定成立的是",
+   "subject": "数学",
+   "tags": [
+    "不等式性质"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$x+\\dfrac{1}{x-1}=(x-1)+\\dfrac{1}{x-1}+1\\ge2+1=3$，当$x=2$时取等号，最小值为$3$。",
+   "answer": "$3$",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "配凑法（凑项、凑系数）"
+   ],
+   "id": "mock-douyin12-math-bixiu1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第13题",
+   "stem": "已知$x>1$，则$x+\\dfrac{1}{x-1}$的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由三角函数定义，$\\cos\\alpha=\\dfrac{1}{2}$，$\\sin\\alpha=\\dfrac{\\sqrt{3}}{2}$，故$\\tan\\alpha=\\sqrt{3}$（$\\alpha=\\dfrac{\\pi}{3}$）。(2)点$B$对应的角为$\\theta+\\dfrac{\\pi}{3}$，故$f(\\theta)=\\cos\\left(\\theta+\\dfrac{\\pi}{3}\\right)$，$f\\left(\\dfrac{5\\pi}{6}\\right)=\\cos\\dfrac{7\\pi}{6}=-\\dfrac{\\sqrt{3}}{2}$。(3)$f\\left(\\theta-\\dfrac{\\pi}{3}\\right)=\\cos\\theta=\\dfrac{1}{3}$，$\\theta\\in(-\\pi,0)$时$\\sin\\theta=-\\sqrt{1-\\cos^2\\theta}=-\\dfrac{2\\sqrt{2}}{3}$，故$\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}=-2\\sqrt{2}$。",
+   "answer": "(1)$\\sqrt{3}$；(2)$f(\\theta)=\\cos\\left(\\theta+\\dfrac{\\pi}{3}\\right)$，$f\\left(\\dfrac{5\\pi}{6}\\right)=-\\dfrac{\\sqrt{3}}{2}$；(3)$-2\\sqrt{2}$",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "同角三角函数的基本关系",
+    "诱导公式与同角关系的综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\"><line x1=\"20\" y1=\"130\" x2=\"285\" y2=\"130\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"285,130 273,125 273,135\" fill=\"#333\"/><line x1=\"150\" y1=\"245\" x2=\"150\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"150,15 145,27 155,27\" fill=\"#333\"/><circle cx=\"150\" cy=\"130\" r=\"90\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"130\" x2=\"195\" y2=\"52\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"130\" x2=\"105\" y2=\"52\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"195\" cy=\"52\" r=\"3\" fill=\"#333\"/><circle cx=\"105\" cy=\"52\" r=\"3\" fill=\"#333\"/><text x=\"200\" y=\"48\" font-size=\"16\" fill=\"#333\">A</text><text x=\"88\" y=\"48\" font-size=\"16\" fill=\"#333\">B</text><text x=\"138\" y=\"150\" font-size=\"16\" fill=\"#333\">O</text><text x=\"272\" y=\"152\" font-size=\"16\" fill=\"#333\">x</text><text x=\"160\" y=\"28\" font-size=\"16\" fill=\"#333\">y</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"300\" height=\"260\"><line x1=\"20\" y1=\"130\" x2=\"285\" y2=\"130\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"285,130 273,125 273,135\" fill=\"#333\"/><line x1=\"150\" y1=\"245\" x2=\"150\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"150,15 145,27 155,27\" fill=\"#333\"/><circle cx=\"150\" cy=\"130\" r=\"90\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"130\" x2=\"195\" y2=\"52\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"130\" x2=\"105\" y2=\"52\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"195\" cy=\"52\" r=\"3\" fill=\"#333\"/><circle cx=\"105\" cy=\"52\" r=\"3\" fill=\"#333\"/><text x=\"200\" y=\"48\" font-size=\"16\" fill=\"#333\">A</text><text x=\"88\" y=\"48\" font-size=\"16\" fill=\"#333\">B</text><text x=\"138\" y=\"150\" font-size=\"16\" fill=\"#333\">O</text><text x=\"272\" y=\"152\" font-size=\"16\" fill=\"#333\">x</text><text x=\"160\" y=\"28\" font-size=\"16\" fill=\"#333\">y</text></svg>",
+   "id": "mock-douyin12-math-bixiu1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 15,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第17题",
+   "stem": "如图（图示转述：平面直角坐标系$xOy$中以$O$为圆心的单位圆，锐角$\\alpha$的终边交单位圆于第一象限点$A$，射线$OA$绕$O$逆时针旋转角$\\theta$后交单位圆于点$B$），锐角$\\alpha$的终边与单位圆交于点$A\\left(\\dfrac{1}{2},\\dfrac{\\sqrt{3}}{2}\\right)$，射线$OA$绕点$O$按逆时针方向旋转角$\\theta$后交单位圆于点$B$，点$B$的横坐标为$f(\\theta)$。(1)求$\\tan\\alpha$的值；(2)求$f(\\theta)$的表达式，并求$f\\left(\\dfrac{5\\pi}{6}\\right)$的值；(3)若$f\\left(\\theta-\\dfrac{\\pi}{3}\\right)=\\dfrac{1}{3}$，$\\theta\\in(-\\pi,0)$，求$\\tan\\theta$的值。",
+   "subject": "数学",
+   "tags": [
+    "单位圆",
+    "三角函数定义",
+    "同角关系"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)设$f(x)=a^x\\ (a>0,a\\ne1)$，由$a^{-2}=9$得$a=\\dfrac{1}{3}$，故$f(x)=\\left(\\dfrac{1}{3}\\right)^x$。(2)$g(x)=\\left(\\dfrac{1}{3}\\right)^x+3^x$，为偶函数。(i)任取$0\\le x_1<x_2$，则$g(x_2)-g(x_1)=(3^{x_2}-3^{x_1})+(3^{-x_2}-3^{-x_1})=(3^{x_2}-3^{x_1})\\left(1-\\dfrac{1}{3^{x_1+x_2}}\\right)>0$，故$g(x)$在$[0,+\\infty)$上单调递增。(ii)由$g$为偶函数且在$[0,+\\infty)$上递增，$g(x+1)>g(3x-2)\\iff|x+1|>|3x-2|\\iff(x+1)^2>(3x-2)^2\\iff8x^2-14x+3<0\\iff\\dfrac{1}{4}<x<\\dfrac{3}{2}$，解集为$\\left(\\dfrac{1}{4},\\dfrac{3}{2}\\right)$。",
+   "answer": "(1)$f(x)=\\left(\\dfrac{1}{3}\\right)^x$；(2)(i)证明见解析；(ii)$\\left(\\dfrac{1}{4},\\dfrac{3}{2}\\right)$",
+   "checkpointTags": [
+    "指数函数的概念",
+    "指数函数的图像与性质",
+    "单调性的证明（定义法五步）",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin12-math-bixiu1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 17,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第18题",
+   "stem": "已知指数函数$f(x)$的图象经过点$(-2,9)$。(1)求$f(x)$的解析式。(2)若函数$g(x)=f(x)+f(-x)$，(i)利用定义证明$g(x)$在$[0,+\\infty)$上单调递增；(ii)求关于$x$的不等式$g(x+1)>g(3x-2)$的解集。",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "单调性证明",
+    "偶函数",
+    "解不等式"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由$\\log_a8=3$得$a=2$，$f(x)=\\log_2x$在$(0,+\\infty)$上递增。不等式等价于$\\begin{cases}3x-1>0,\\\\x>0,\\\\3x-1<x,\\end{cases}$解得$\\dfrac{1}{3}<x<\\dfrac{1}{2}$，解集为$\\left(\\dfrac{1}{3},\\dfrac{1}{2}\\right)$。(2)$g(x_1)=g(x_2)$即$|\\log_a(x_1+1)|=|\\log_a(x_2+1)|$（$x_1,x_2>-1$）。由$x_1\\ne x_2$知$\\log_a(x_1+1)\\ne\\log_a(x_2+1)$，故$\\log_a(x_1+1)=-\\log_a(x_2+1)$，即$\\log_a[(x_1+1)(x_2+1)]=0$，得$(x_1+1)(x_2+1)=1$。(3)方程定义域要求$x+1>0,x+2>0,ax>0$，结合$a>0$得$x>0$。方程化为$\\log_a[(x+1)(x+2)]=\\log_a(ax)^2$，即$(x+1)(x+2)=a^2x^2$，整理得$(a^2-1)x^2-3x-2=0$。当$a>1$时该方程两根异号，必有正根；当$0<a<1$时$(x+1)(x+2)>x^2>a^2x^2$，无正根（$a=1$已排除）。故$a$的取值范围为$(1,+\\infty)$。",
+   "answer": "(1)$\\left(\\dfrac{1}{3},\\dfrac{1}{2}\\right)$；(2)证明见解析；(3)$(1,+\\infty)$",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "对数函数的图像与性质",
+    "对数方程与对数不等式",
+    "对数的运算性质"
+   ],
+   "id": "mock-douyin12-math-bixiu1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin12-math-bixiu1",
+   "province": "",
+   "score": 17,
+   "source": "抖音第十二批数学必修一高一上期末卷（@陌瑾，modal 7599132342389620089）第19题",
+   "stem": "已知函数$f(x)=\\log_a x\\ (a>0,a\\ne1)$。(1)若函数$f(x)$的图象经过点$(8,3)$，求不等式$f(3x-1)<f(x)$的解集；(2)设$g(x)=|f(x+1)|$，若$g(x_1)=g(x_2)\\ (x_1\\ne x_2)$，证明：$(x_1+1)(x_2+1)=1$；(3)若关于$x$的方程$f(x+1)+f(x+2)=2f(ax)$有解，求实数$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "对数函数",
+    "对数不等式",
+    "方程有解",
+    "参数范围"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

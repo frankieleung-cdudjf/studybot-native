@@ -1,0 +1,541 @@
+{
+ "answerNote": "源PDF p05-p13抽图与phys/去重图甄别：UI模糊背景图及其他试卷图剔除；目标卷为《高一物理下学期期末考试模拟测试卷（考试版）》（人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875），试卷页脚1/8-7/8共7页、缺第8页，参考答案2页齐全。第2页（2/8）不在phys去重集内，由raw/p06-227.jpg找回核对。题1-17在第1-7页内完整呈现（选择12题48分、实验2题18分、计算3题34分，合计100分，75分钟），缺失的第8页无对应题号，故无缺页跳过题（第8页内容未知，不编造）。逐题独立复算与原答案全部一致：选择题1-12为B C A C B D C D ACD CD AD BD；13题大、小、<、异种、可能；14题0.42、2d/(Dt)、(m2-m1)gH-(m2+m1)d²/(2t²)、偏大；15题10⁻³C、25m/s；16题g=2v0/t、ρ=3v0/(2πGtR)、√(2v0R/t)；17题5m/s、2√7m/s、31N、2m。无印刷错误跳过题；源图个别斜体字形缺失（如第6题B选项“1:”、第8题速度v、第9题c/e、第14题遮光时间t、第16题时间t）均可由图示、语境与答案唯一确定，已按原意补全并在题干中呈现。计算题15-17分项分值题面未标，按10/12/12分分配（合计34分，与题面总分一致，此为推定）；实验题13题10分、14题8分由每空2分计得。题面未标学年，年份按第5题“2026年”情境记2026。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin12-phys",
+  "province": "全国（期末模拟）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "匀强电场中$U=Ed=2\\times10^{5}\\times2\\times10^{3}\\mathrm{V}=4\\times10^{8}\\mathrm{V}$，选B。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "公式 U=Ed 的推导",
+    "U=Ed 的适用条件与 d 的含义（沿场强方向的距离）",
+    "匀强电场"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 130 Q40 90 90 70 Q110 35 160 55 Q200 30 240 60 Q300 55 295 105 Q310 145 250 150 Q220 175 170 155 Q110 175 70 130Z\"/><text x=\"120\" y=\"85\" font-size=\"14\" stroke=\"none\" fill=\"black\">+ + + +</text><text x=\"115\" y=\"135\" font-size=\"14\" stroke=\"none\" fill=\"black\">− − − −</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 130 Q40 90 90 70 Q110 35 160 55 Q200 30 240 60 Q300 55 295 105 Q310 145 250 150 Q220 175 170 155 Q110 175 70 130Z\"/><text x=\"120\" y=\"85\" font-size=\"14\" stroke=\"none\" fill=\"black\">+ + + +</text><text x=\"115\" y=\"135\" font-size=\"14\" stroke=\"none\" fill=\"black\">− − − −</text></g></svg>",
+   "id": "mock-douyin12-phys-1",
+   "no": "1",
+   "options": [
+    "A. $3\\times10^{7}\\mathrm{V}$",
+    "B. $4\\times10^{8}\\mathrm{V}$",
+    "C. $6\\times10^{7}\\mathrm{V}$",
+    "D. $8\\times10^{8}\\mathrm{V}$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "闪电通常由雷电云放电产生，多数闪电发生在云内。如图所示，由于云内冰状颗粒相互碰撞小颗粒冰晶带正电，随气流上浮到云上端；较大颗粒带负电，下坠到云下端。若某雷电云的厚度为$2\\mathrm{km}$，云层内的电场可视为匀强电场，电场强度大小为$2\\times10^{5}\\mathrm{V/m}$，云层上、下两端相当于平行板电容器的两个极板，则该云层上、下两端的电势差为（　）（图示转述：云层上部带正电、下部带负电）",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "电势差",
+    "必修三"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "$P$、$Q$同轴转动，角速度、周期相同，相同时间内转过角度相等，A错、C对；由$v=\\omega r$、$a=\\omega^{2}r$且$r_{Q}>r_{P}$，知$v_{Q}>v_{P}$、$a_{Q}>a_{P}$，B、D错。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "线速度与角速度",
+    "周期、频率与转速",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
+    "传动装置问题（共轴、皮带、齿轮）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M130 40 Q110 90 130 150 L240 150 Q260 90 240 40\"/><line x1=\"185\" y1=\"25\" x2=\"185\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"100\" y1=\"160\" x2=\"285\" y2=\"160\"/><circle cx=\"232\" cy=\"70\" r=\"3\" fill=\"black\"/><circle cx=\"250\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"240\" y=\"72\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"258\" y=\"117\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q</text><text x=\"172\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">O′</text><text x=\"172\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"288\" y=\"163\" font-size=\"14\" stroke=\"none\" fill=\"black\">转台</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M130 40 Q110 90 130 150 L240 150 Q260 90 240 40\"/><line x1=\"185\" y1=\"25\" x2=\"185\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"100\" y1=\"160\" x2=\"285\" y2=\"160\"/><circle cx=\"232\" cy=\"70\" r=\"3\" fill=\"black\"/><circle cx=\"250\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"240\" y=\"72\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"258\" y=\"117\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q</text><text x=\"172\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">O′</text><text x=\"172\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"288\" y=\"163\" font-size=\"14\" stroke=\"none\" fill=\"black\">转台</text></g></svg>",
+   "id": "mock-douyin12-phys-2",
+   "no": "2",
+   "options": [
+    "A. $P$点转动的周期比$Q$点的大",
+    "B. $P$点与$Q$点的线速度相同",
+    "C. 相同时间内，$P$点转过的角度与$Q$点相等",
+    "D. $Q$点的向心加速度大小比$P$点的小"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "陶瓷是中华瑰宝，是中华文明的重要名片。在陶瓷制作过程中有一道工序叫“利坯”，如图甲所示。工匠将陶瓷粗坯固定在绕竖直轴转动的水平转台上，用刀旋削，使坯体厚度适当、表里光洁。对应的简化模型如图乙所示，粗坯的对称轴与转台转轴$OO'$重合。当转台以恒定的转速匀速转动时，关于粗坯上位于不同半径处的$P$、$Q$两质点，下列说法正确的是（　）（图示转述：图乙粗坯置于转台上，$P$点半径小于$Q$点半径）",
+   "subject": "物理",
+   "tags": [
+    "圆周运动",
+    "同轴转动",
+    "必修二"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "电场线在$a$处较密、$b$处较疏，故$E_{a}>E_{b}$，同一电荷在$a$点受静电力较大，A对；场强由场源决定，与试探电荷无关，B错；负电荷受力与场强反向，C错；正电荷在$a$点加速度较大，D错。原答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "由电场线判断场强、电场力与加速度",
+    "场强与电场力、电荷量的关系辨析（E 由场源决定）",
+    "电场强度的定义式 E=F/q 与比值定义法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M50 60 L310 30 M50 100 L310 100 M50 140 L310 170\"/><path d=\"M310 30 l-14 1 M310 30 l-8 11 M310 100 l-14 -6 M310 100 l-14 6 M310 170 l-14 -11 M310 170 l-8 -1\"/><circle cx=\"140\" cy=\"100\" r=\"4\" fill=\"black\"/><circle cx=\"200\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"134\" y=\"88\" font-size=\"14\" stroke=\"none\" fill=\"black\">a</text><text x=\"194\" y=\"88\" font-size=\"14\" stroke=\"none\" fill=\"black\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M50 60 L310 30 M50 100 L310 100 M50 140 L310 170\"/><path d=\"M310 30 l-14 1 M310 30 l-8 11 M310 100 l-14 -6 M310 100 l-14 6 M310 170 l-14 -11 M310 170 l-8 -1\"/><circle cx=\"140\" cy=\"100\" r=\"4\" fill=\"black\"/><circle cx=\"200\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"134\" y=\"88\" font-size=\"14\" stroke=\"none\" fill=\"black\">a</text><text x=\"194\" y=\"88\" font-size=\"14\" stroke=\"none\" fill=\"black\">b</text></g></svg>",
+   "id": "mock-douyin12-phys-3",
+   "no": "3",
+   "options": [
+    "A. 负电荷在$a$点受到的静电力一定大于它在$b$点受到的静电力",
+    "B. $a$点的场强大小与放在该点的试探电荷$q$的大小有关",
+    "C. 点电荷在$a$点受到的静电力一定沿着该点的场强方向",
+    "D. 正电荷在$a$点的加速度小于在$b$点的加速度"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "某电场区域的电场线如图所示，$a$、$b$是其中一条电场线上的两点，下列说法正确的是（　）（图示转述：三条电场线向右且逐渐发散，中间一条上$a$在左、$b$在右）",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "场强",
+    "必修三"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "$E$-$x$图线与$x$轴所围面积表示电势差的大小，$x_{2}$到$x_{3}$间面积大于$x_{1}$到$x_{2}$间面积，A错。由对称性电势关于原点对称分布，$\\varphi_{x_{1}}=\\varphi_{-x_{1}}$，C对；$O$点电势最高，电子电势能最小，B错；$-x_{1}$点电势大于零，D错。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "电势差与静电力做功 UAB=WAB/q",
+    "电势的标量性、正负与高低判断",
+    "沿电场线电势逐渐降低",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"110\" x2=\"335\" y2=\"110\"/><line x1=\"180\" y1=\"180\" x2=\"180\" y2=\"20\"/><path d=\"M40 105 Q110 115 145 160 Q168 175 180 110 Q195 45 225 40 Q255 45 285 85 Q310 105 330 108\"/><line x1=\"205\" y1=\"110\" x2=\"205\" y2=\"68\" stroke-dasharray=\"4 3\"/><line x1=\"228\" y1=\"110\" x2=\"228\" y2=\"42\" stroke-dasharray=\"4 3\"/><line x1=\"268\" y1=\"110\" x2=\"268\" y2=\"68\" stroke-dasharray=\"4 3\"/><line x1=\"205\" y1=\"68\" x2=\"268\" y2=\"68\" stroke-dasharray=\"4 3\"/><text x=\"186\" y=\"32\" font-size=\"14\" stroke=\"none\" fill=\"black\">E</text><text x=\"338\" y=\"115\" font-size=\"14\" stroke=\"none\" fill=\"black\">x</text><text x=\"160\" y=\"102\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"128\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">−x₁</text><text x=\"196\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">x₁</text><text x=\"220\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">x₂</text><text x=\"260\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">x₃</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"110\" x2=\"335\" y2=\"110\"/><line x1=\"180\" y1=\"180\" x2=\"180\" y2=\"20\"/><path d=\"M40 105 Q110 115 145 160 Q168 175 180 110 Q195 45 225 40 Q255 45 285 85 Q310 105 330 108\"/><line x1=\"205\" y1=\"110\" x2=\"205\" y2=\"68\" stroke-dasharray=\"4 3\"/><line x1=\"228\" y1=\"110\" x2=\"228\" y2=\"42\" stroke-dasharray=\"4 3\"/><line x1=\"268\" y1=\"110\" x2=\"268\" y2=\"68\" stroke-dasharray=\"4 3\"/><line x1=\"205\" y1=\"68\" x2=\"268\" y2=\"68\" stroke-dasharray=\"4 3\"/><text x=\"186\" y=\"32\" font-size=\"14\" stroke=\"none\" fill=\"black\">E</text><text x=\"338\" y=\"115\" font-size=\"14\" stroke=\"none\" fill=\"black\">x</text><text x=\"160\" y=\"102\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"128\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">−x₁</text><text x=\"196\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">x₁</text><text x=\"220\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">x₂</text><text x=\"260\" y=\"128\" font-size=\"14\" stroke=\"none\" fill=\"black\">x₃</text></g></svg>",
+   "id": "mock-douyin12-phys-4",
+   "no": "4",
+   "options": [
+    "A. $x_{1}$和$x_{2}$之间的电势差大于$x_{2}$和$x_{3}$之间的电势差",
+    "B. 电子在$O$点的电势能最大",
+    "C. $x_{1}$和$-x_{1}$两点电势相等",
+    "D. $-x_{1}$点的电势小于$0$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "有一沿$x$轴对称分布的电场，其电场强度$E$随$x$变化的图像如图所示。$E$的正方向与$x$轴的正方向一致，取无穷远处电势为零。下列说法正确的是（　）（图示转述：$E$-$x$图线关于原点中心对称，$x>0$时$E>0$且在$x_{2}$处最大，$E$在$x_{1}$与$x_{3}$处相等，$-x_{1}$与$x_{1}$关于原点对称）",
+   "subject": "物理",
+   "tags": [
+    "E-x图像",
+    "电势",
+    "必修三"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "重力势能增加$mgh$，A错；由动能定理合力做功$mah=\\dfrac{1}{3}mgh$等于动能增加量，B对；机械能增加$mgh+\\dfrac{1}{3}mgh=\\dfrac{4}{3}mgh$，C错；推力$F=mg+ma=\\dfrac{4}{3}mg$，做功$\\dfrac{4}{3}mgh$，D错。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "重力做功与重力势能变化的关系",
+    "动能定理的内容与推导",
+    "机械能的概念",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "id": "mock-douyin12-phys-5",
+   "no": "5",
+   "options": [
+    "A. 火箭的重力势能增加了$\\dfrac{1}{3}mgh$",
+    "B. 火箭的动能增加了$\\dfrac{1}{3}mgh$",
+    "C. 火箭的机械能增加了$mgh$",
+    "D. 发动机推力对火箭做的功为$\\dfrac{2}{3}mgh$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "2026年，我国新一代重型运载火箭在海南文昌发射场点火升空。质量为$m$的火箭（含燃料）在发动机推力$F$作用下，由静止开始以$a=\\dfrac{1}{3}g$的加速度竖直向上做匀加速直线运动（$g$为地球表面的重力加速度）。在火箭竖直上升高度为$h$的过程中，忽略空气阻力及火箭质量的变化。下列关于该过程中火箭能量变化的说法，正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "功能关系",
+    "机械能",
+    "必修二"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "双星角速度相同，由$m_{A}r_{A}=m_{B}r_{B}$得轨道半径之比为$1:k$，A错；向心加速度$a=\\omega^{2}r$之比为$1:k$，B错；A星第一宇宙速度$v=\\sqrt{gR}$，C错；由$\\dfrac{Gm_{A}}{R^{2}}=g$得$m_{A}=\\dfrac{gR^{2}}{G}$，故$m_{B}=\\dfrac{m_{A}}{k}=\\dfrac{gR^{2}}{kG}$，D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "双星模型（周期同、向心力同、半径和等于间距）",
+    "黄金代换 GM=gR²",
+    "第一宇宙速度的推导与双重意义",
+    "计算天体的质量（环绕法）"
+   ],
+   "id": "mock-douyin12-phys-6",
+   "no": "6",
+   "options": [
+    "A. A、B两星做圆周运动的轨道半径之比为$k:1$",
+    "B. A、B两星做圆周运动的向心加速度大小之比为$1:k^{2}$",
+    "C. A星的第一宇宙速度为$\\sqrt{2gR}$",
+    "D. B星的质量为$\\dfrac{gR^{2}}{kG}$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "2025年，我国深空探测器成功抵达某双小行星系统（由A、B两颗小行星组成）进行抵近考察。已知A、B两星均可视为质量分布均匀的球体，它们依靠相互间的万有引力，绕两者连线上的某一点$O$做匀速圆周运动，且两星之间的距离$L$保持不变。若测得A星的质量为B星质量的$k$倍（$k>1$），A星的半径为$R$，A星表面的重力加速度大小为$g$，引力常量为$G$。忽略其他天体的影响，下列关于该双星系统的说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "双星",
+    "万有引力",
+    "必修二"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "释放时$OQ=L\\sin37^{\\circ}=0.6L$，弹簧处于原长；P到最低点时$OQ=L\\sin53^{\\circ}=0.8L$，P下降高度$L(\\cos37^{\\circ}-\\cos53^{\\circ})=0.2L$，初、末动能均为零，由系统（含弹簧）能量守恒得弹簧弹性势能最大值$E_{p}=mg\\times0.2L=0.2mgL$，C对。P先加速后减速，加速度方向并非一直向下，A错；弹簧弹力做功，P、Q系统机械能不守恒，B错；P速度最大时其加速度为零，但杆对Q有竖直分力，地面支持力不等于$3mg$，D错。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "弹性势能与弹力做功",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "系统（连接体、弹簧）的机械能守恒",
+    "关联速度问题（绳、杆端点的速度分解）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"165\"/><line x1=\"70\" y1=\"165\" x2=\"320\" y2=\"165\"/><rect x=\"138\" y=\"45\" width=\"24\" height=\"24\"/><rect x=\"255\" y=\"141\" width=\"26\" height=\"24\"/><line x1=\"162\" y1=\"69\" x2=\"255\" y2=\"145\"/><path d=\"M150 165 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l9 8\"/><text x=\"122\" y=\"62\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"288\" y=\"158\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q</text><text x=\"132\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"215\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">L</text><text x=\"168\" y=\"88\" font-size=\"14\" stroke=\"none\" fill=\"black\">α</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"165\"/><line x1=\"70\" y1=\"165\" x2=\"320\" y2=\"165\"/><rect x=\"138\" y=\"45\" width=\"24\" height=\"24\"/><rect x=\"255\" y=\"141\" width=\"26\" height=\"24\"/><line x1=\"162\" y1=\"69\" x2=\"255\" y2=\"145\"/><path d=\"M150 165 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l8 8 l8 -8 l9 8\"/><text x=\"122\" y=\"62\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"288\" y=\"158\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q</text><text x=\"132\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"215\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">L</text><text x=\"168\" y=\"88\" font-size=\"14\" stroke=\"none\" fill=\"black\">α</text></g></svg>",
+   "id": "mock-douyin12-phys-7",
+   "no": "7",
+   "options": [
+    "A. P的加速度方向一直向下",
+    "B. P和Q组成的系统机械能守恒",
+    "C. 弹簧弹性势能最大值为$0.2mgL$",
+    "D. P速度最大时，Q受到地面的支持力大小为$3mg$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "如图所示，两个可视为质点的滑块P和Q质量分别为$m$和$3m$，P、Q通过光滑铰链用长为$L$的轻杆连接，P套在固定的光滑竖直杆上，Q在光滑水平地面上。原长为$0.6L$的轻弹簧水平放置，右端与Q相连，左端固定在竖直杆上$O$点。将P由静止释放，此时轻杆与竖直方向夹角$\\alpha=37^{\\circ}$；P下降到最低点时$\\alpha$变为$53^{\\circ}$。已知$\\sin37^{\\circ}=0.6$，$\\cos37^{\\circ}=0.8$，重力加速度为$g$，则在P下降的过程中，下列说法正确的是（　）（图示转述：竖直杆下端为$O$，弹簧沿水平地面连接$O$与Q，轻杆连接P、Q）",
+   "subject": "物理",
+   "tags": [
+    "弹簧",
+    "系统机械能",
+    "必修二"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "重物上升速度$v_{物}=v\\cos\\alpha$；人向左移动时$\\alpha$减小，$\\cos\\alpha$增大，重物加速上升，处于超重状态，拉力大于重力，A、B、C错；速度之比为$2:1$时$\\cos\\alpha=\\dfrac{1}{2}$，$\\alpha=60^{\\circ}$，D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "关联速度问题（绳、杆端点的速度分解）",
+    "超重与失重",
+    "运动的合成与分解（等时性、独立性）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"285\" cy=\"45\" r=\"18\"/><line x1=\"285\" y1=\"27\" x2=\"285\" y2=\"12\"/><line x1=\"303\" y1=\"45\" x2=\"303\" y2=\"110\"/><rect x=\"288\" y=\"110\" width=\"30\" height=\"30\"/><line x1=\"120\" y1=\"140\" x2=\"272\" y2=\"55\"/><line x1=\"120\" y1=\"140\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"140\" x2=\"65\" y2=\"140\"/><path d=\"M65 140 l12 -5 M65 140 l12 5\"/><line x1=\"40\" y1=\"175\" x2=\"200\" y2=\"175\"/><text x=\"48\" y=\"132\" font-size=\"14\" stroke=\"none\" fill=\"black\">v</text><text x=\"185\" y=\"132\" font-size=\"14\" stroke=\"none\" fill=\"black\">α</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"285\" cy=\"45\" r=\"18\"/><line x1=\"285\" y1=\"27\" x2=\"285\" y2=\"12\"/><line x1=\"303\" y1=\"45\" x2=\"303\" y2=\"110\"/><rect x=\"288\" y=\"110\" width=\"30\" height=\"30\"/><line x1=\"120\" y1=\"140\" x2=\"272\" y2=\"55\"/><line x1=\"120\" y1=\"140\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"140\" x2=\"65\" y2=\"140\"/><path d=\"M65 140 l12 -5 M65 140 l12 5\"/><line x1=\"40\" y1=\"175\" x2=\"200\" y2=\"175\"/><text x=\"48\" y=\"132\" font-size=\"14\" stroke=\"none\" fill=\"black\">v</text><text x=\"185\" y=\"132\" font-size=\"14\" stroke=\"none\" fill=\"black\">α</text></g></svg>",
+   "id": "mock-douyin12-phys-8",
+   "no": "8",
+   "options": [
+    "A. 重物正在匀速上升",
+    "B. 重物处于失重状态",
+    "C. 重物受到细绳的拉力小于它的重力",
+    "D. 当小明与重物的速度大小之比为$2:1$时，有$\\alpha=60^{\\circ}$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "如图所示，轻质细绳绕过光滑定滑轮，一端系着质量为$m$的重物，小明拉着另一端以速度$v$沿水平地面向左匀速移动，细绳与水平方向的夹角为$\\alpha$。在人匀速移动过程中，下列说法正确的是（　）（图示转述：定滑轮在右上方，重物悬挂于滑轮右侧，人位于滑轮左下方拉绳向左移动）",
+   "subject": "物理",
+   "tags": [
+    "关联速度",
+    "超重失重",
+    "必修二"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "等量异种电荷连线及中垂线上场强分布关于$O$对称：$b$、$c$场强大小相等、方向均由甲指向乙，A对；$a$、$d$场强大小相等、方向相同，B错；中垂线上$O$点离两电荷最近，场强最大，C对；连线上两电荷之间$O$点场强最小，D对。原答案ACD，复算一致。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "场强叠加原理",
+    "对称法求场强"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"100\" x2=\"330\" y2=\"100\" stroke-dasharray=\"6 4\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"180\" stroke-dasharray=\"6 4\"/><circle cx=\"115\" cy=\"100\" r=\"14\"/><circle cx=\"265\" cy=\"100\" r=\"14\"/><text x=\"109\" y=\"105\" font-size=\"14\" stroke=\"none\" fill=\"black\">+</text><text x=\"259\" y=\"105\" font-size=\"14\" stroke=\"none\" fill=\"black\">−</text><circle cx=\"55\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"155\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"190\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"225\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"325\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"190\" cy=\"45\" r=\"3.5\" fill=\"black\"/><circle cx=\"190\" cy=\"155\" r=\"3.5\" fill=\"black\"/><text x=\"48\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">a</text><text x=\"105\" y=\"72\" font-size=\"14\" stroke=\"none\" fill=\"black\">甲</text><text x=\"148\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">b</text><text x=\"182\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"218\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">c</text><text x=\"255\" y=\"72\" font-size=\"14\" stroke=\"none\" fill=\"black\">乙</text><text x=\"318\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">d</text><text x=\"198\" y=\"48\" font-size=\"14\" stroke=\"none\" fill=\"black\">e</text><text x=\"198\" y=\"158\" font-size=\"14\" stroke=\"none\" fill=\"black\">f</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"100\" x2=\"330\" y2=\"100\" stroke-dasharray=\"6 4\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"180\" stroke-dasharray=\"6 4\"/><circle cx=\"115\" cy=\"100\" r=\"14\"/><circle cx=\"265\" cy=\"100\" r=\"14\"/><text x=\"109\" y=\"105\" font-size=\"14\" stroke=\"none\" fill=\"black\">+</text><text x=\"259\" y=\"105\" font-size=\"14\" stroke=\"none\" fill=\"black\">−</text><circle cx=\"55\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"155\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"190\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"225\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"325\" cy=\"100\" r=\"3.5\" fill=\"black\"/><circle cx=\"190\" cy=\"45\" r=\"3.5\" fill=\"black\"/><circle cx=\"190\" cy=\"155\" r=\"3.5\" fill=\"black\"/><text x=\"48\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">a</text><text x=\"105\" y=\"72\" font-size=\"14\" stroke=\"none\" fill=\"black\">甲</text><text x=\"148\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">b</text><text x=\"182\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"218\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">c</text><text x=\"255\" y=\"72\" font-size=\"14\" stroke=\"none\" fill=\"black\">乙</text><text x=\"318\" y=\"122\" font-size=\"14\" stroke=\"none\" fill=\"black\">d</text><text x=\"198\" y=\"48\" font-size=\"14\" stroke=\"none\" fill=\"black\">e</text><text x=\"198\" y=\"158\" font-size=\"14\" stroke=\"none\" fill=\"black\">f</text></g></svg>",
+   "id": "mock-douyin12-phys-9",
+   "no": "9",
+   "options": [
+    "A. $b$、$c$两点场强大小和方向都相同",
+    "B. $a$、$d$两点场强大小相等，方向相反",
+    "C. $e$、$O$、$f$三点比较，$O$点场强最大",
+    "D. $b$、$O$、$c$三点比较，$O$点场强最小"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（多选）如图所示，在真空中有两个固定的等量异种点电荷甲和乙，它们连线与其中垂线相交于$O$点，$b$、$c$和$a$、$d$以及$e$、$f$均相对$O$对称，下列说法正确的是（　）（图示转述：甲为正电荷在左、乙为负电荷在右，$a$、甲、$b$、$O$、$c$、乙、$d$自左至右共线，$e$、$O$、$f$在中垂线上）",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "场强叠加",
+    "必修三"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "两轨道中心天体不同，开普勒第三定律的比例系数不同，A错；由$a$、$T_{1}$可求火星质量，但火星半径未知，不能求密度，B错；由圆轨道进入较低的椭圆轨道需减速，发动机向前喷气，C对；由$M=\\dfrac{4\\pi^{2}a^{3}}{GT^{2}}$得质量比为$\\dfrac{a^{3}T_{2}^{2}}{r^{3}T_{1}^{2}}$，D对。原答案CD，复算一致。",
+   "answer": "CD",
+   "checkpointTags": [
+    "开普勒三定律及其应用",
+    "计算天体的质量（环绕法）",
+    "卫星的变轨问题（点火加速离心、减速向心）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"120\" r=\"12\"/><ellipse cx=\"110\" cy=\"120\" rx=\"62\" ry=\"48\"/><ellipse cx=\"110\" cy=\"128\" rx=\"62\" ry=\"32\"/><path d=\"M48 120 Q90 25 300 40\"/><circle cx=\"315\" cy=\"45\" r=\"20\"/><text x=\"28\" y=\"125\" font-size=\"14\" stroke=\"none\" fill=\"black\">A</text><text x=\"150\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">地火转移轨道</text><text x=\"300\" y=\"22\" font-size=\"14\" stroke=\"none\" fill=\"black\">地球</text><text x=\"180\" y=\"105\" font-size=\"14\" stroke=\"none\" fill=\"black\">环火星圆轨道</text><text x=\"55\" y=\"185\" font-size=\"14\" stroke=\"none\" fill=\"black\">着陆准备轨道</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"120\" r=\"12\"/><ellipse cx=\"110\" cy=\"120\" rx=\"62\" ry=\"48\"/><ellipse cx=\"110\" cy=\"128\" rx=\"62\" ry=\"32\"/><path d=\"M48 120 Q90 25 300 40\"/><circle cx=\"315\" cy=\"45\" r=\"20\"/><text x=\"28\" y=\"125\" font-size=\"14\" stroke=\"none\" fill=\"black\">A</text><text x=\"150\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">地火转移轨道</text><text x=\"300\" y=\"22\" font-size=\"14\" stroke=\"none\" fill=\"black\">地球</text><text x=\"180\" y=\"105\" font-size=\"14\" stroke=\"none\" fill=\"black\">环火星圆轨道</text><text x=\"55\" y=\"185\" font-size=\"14\" stroke=\"none\" fill=\"black\">着陆准备轨道</text></g></svg>",
+   "id": "mock-douyin12-phys-10",
+   "no": "10",
+   "options": [
+    "A. $\\dfrac{a^{3}}{T_{1}^{2}}=\\dfrac{r^{3}}{T_{2}^{2}}$",
+    "B. 由题目已知数据可以估算火星的质量和密度",
+    "C. “天问一号”在$A$点从环火星圆轨道进入着陆准备轨道时需要开启发动机向前喷气",
+    "D. 火星质量和地球质量的比值$\\dfrac{a^{3}T_{2}^{2}}{r^{3}T_{1}^{2}}$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（多选）2021年5月15日7时18分，“天问一号”探测器成功着陆于火星。假设“天问一号”发射后经过地火转移轨道被火星捕获，进入环火星圆轨道，经变轨调整后，从$A$点进入着陆准备轨道，如图所示。已知“天问一号”火星探测器的火星着陆准备轨道为半长轴为$a$，周期为$T_{1}$的椭圆轨道，我国北斗导航系统的中圆地球轨道卫星轨道半径为$r$，周期为$T_{2}$，引力常量为$G$。则下列判断正确的是（　）（图示转述：地火转移轨道连接地球与火星附近，环火星圆轨道与椭圆着陆准备轨道相切于$A$点）",
+   "subject": "物理",
+   "tags": [
+    "开普勒定律",
+    "变轨",
+    "必修二"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "速度等于$\\sqrt{gR\\tan\\theta}$时，重力与支持力的合力恰好提供向心力，轮缘无挤压，A对；速度减小时内侧轮缘挤压内轨，B错；竖直方向$F_{N}\\cos\\theta=mg$，得$F_{N}=\\dfrac{mg}{\\cos\\theta}$，C错、D对。原答案AD，复算一致。",
+   "answer": "AD",
+   "checkpointTags": [
+    "火车转弯与倾斜路面",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "水平面圆周运动（圆盘摩擦、圆锥摆）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"160\" x2=\"310\" y2=\"160\"/><line x1=\"90\" y1=\"105\" x2=\"285\" y2=\"158\"/><rect x=\"105\" y=\"55\" width=\"26\" height=\"55\" transform=\"rotate(15 118 82)\"/><rect x=\"235\" y=\"92\" width=\"26\" height=\"55\" transform=\"rotate(15 248 120)\"/><line x1=\"118\" y1=\"82\" x2=\"248\" y2=\"120\"/><text x=\"45\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">外轨</text><text x=\"292\" y=\"165\" font-size=\"14\" stroke=\"none\" fill=\"black\">内轨</text><text x=\"300\" y=\"120\" font-size=\"14\" stroke=\"none\" fill=\"black\">车轮</text><text x=\"250\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"160\" x2=\"310\" y2=\"160\"/><line x1=\"90\" y1=\"105\" x2=\"285\" y2=\"158\"/><rect x=\"105\" y=\"55\" width=\"26\" height=\"55\" transform=\"rotate(15 118 82)\"/><rect x=\"235\" y=\"92\" width=\"26\" height=\"55\" transform=\"rotate(15 248 120)\"/><line x1=\"118\" y1=\"82\" x2=\"248\" y2=\"120\"/><text x=\"45\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">外轨</text><text x=\"292\" y=\"165\" font-size=\"14\" stroke=\"none\" fill=\"black\">内轨</text><text x=\"300\" y=\"120\" font-size=\"14\" stroke=\"none\" fill=\"black\">车轮</text><text x=\"250\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">θ</text></g></svg>",
+   "id": "mock-douyin12-phys-11",
+   "no": "11",
+   "options": [
+    "A. 内轨和外轨均未受到车轮轮缘的挤压",
+    "B. 若减小转弯速度，外侧车轮轮缘对外轨有挤压",
+    "C. 这时铁轨对火车的支持力等于$mg\\sin\\theta$",
+    "D. 这时铁轨对火车的支持力等于$\\dfrac{mg}{\\cos\\theta}$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（多选）铁路在弯道处的内外轨道高度是不同的，已知内外轨道平面与水平面的夹角为$\\theta$，如图所示，弯道处的圆弧半径为$R$，若质量为$m$的火车转弯时速度等于$\\sqrt{gR\\tan\\theta}$，$g$为重力加速度，则（　）（图示转述：外轨高于内轨，轨道平面与水平面夹角为$\\theta$）",
+   "subject": "物理",
+   "tags": [
+    "火车转弯",
+    "圆周运动",
+    "必修二"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "物块在弹簧弹力等于滑动摩擦力时速度最大，该位置在$N$点左侧，A错；刚好到达$C$点时$mg=m\\dfrac{v_{C}^{2}}{R}$，$v_{C}=\\sqrt{gR}$，B对；从$N$到$C$由动能定理$-\\mu mgL-2mgR=\\dfrac{1}{2}mv_{C}^{2}-\\dfrac{1}{2}mv_{N}^{2}$，得$v_{N}=\\sqrt{5gR+2\\mu gL}$，C错；从释放到$C$，弹性势能$E_{p}=\\mu mg(L+d)+2mgR+\\dfrac{1}{2}mv_{C}^{2}=\\dfrac{5}{2}mgR+\\mu mg(L+d)$，D对。原答案BD，复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "轻绳模型（最高点临界速度 √gr）",
+    "竖直面圆周的动力学与能量综合",
+    "动能定理综合大题的规范结构",
+    "弹性势能与弹力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"150\" x2=\"235\" y2=\"150\"/><path d=\"M235 150 A55 55 0 0 1 235 40\"/><rect x=\"52\" y=\"105\" width=\"8\" height=\"45\"/><path d=\"M60 135 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l8 8\"/><rect x=\"140\" y=\"128\" width=\"24\" height=\"22\"/><circle cx=\"235\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"42\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">M</text><text x=\"82\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"128\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">N</text><text x=\"228\" y=\"168\" font-size=\"14\" stroke=\"none\" fill=\"black\">B</text><text x=\"228\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">C</text><text x=\"212\" y=\"98\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"82\" y=\"175\" font-size=\"14\" stroke=\"none\" fill=\"black\">d</text><text x=\"180\" y=\"175\" font-size=\"14\" stroke=\"none\" fill=\"black\">L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"150\" x2=\"235\" y2=\"150\"/><path d=\"M235 150 A55 55 0 0 1 235 40\"/><rect x=\"52\" y=\"105\" width=\"8\" height=\"45\"/><path d=\"M60 135 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l8 8\"/><rect x=\"140\" y=\"128\" width=\"24\" height=\"22\"/><circle cx=\"235\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"42\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">M</text><text x=\"82\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"128\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"black\">N</text><text x=\"228\" y=\"168\" font-size=\"14\" stroke=\"none\" fill=\"black\">B</text><text x=\"228\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">C</text><text x=\"212\" y=\"98\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"82\" y=\"175\" font-size=\"14\" stroke=\"none\" fill=\"black\">d</text><text x=\"180\" y=\"175\" font-size=\"14\" stroke=\"none\" fill=\"black\">L</text></g></svg>",
+   "id": "mock-douyin12-phys-12",
+   "no": "12",
+   "options": [
+    "A. 物块在$N$点的速度最大",
+    "B. 物块在$C$点的速度为$\\sqrt{gR}$",
+    "C. 物块刚离开弹簧时的速度大小为$\\sqrt{4gR+2\\mu gL}$",
+    "D. 刚释放物块时，弹簧的弹性势能为$\\dfrac{5}{2}mgR+\\mu mg(L+d)$"
+   ],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 4,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（多选）如图所示，水平粗糙滑道$AB$与竖直光滑半圆形轨道$BC$在$B$处平滑相接，$BC$半径为$R$。轻质弹簧的一端接在固定挡板$M$上，弹簧自然伸长时另一端$N$与$B$点的距离为$L$。质量为$m$的小物块在外力作用下向左压缩弹簧（不拴接）到某一位置$P$处，此时弹簧的压缩量为$d$。由静止释放小物块，小物块沿滑道$AB$运动后进入半圆形轨道$BC$，且刚好能到达半圆形轨道的顶端$C$点，已知小物块与水平滑道间的动摩擦因数为$\\mu$，重力加速度为$g$，小物块可视为质点，则（　）（图示转述：挡板$M$在左，$P$到$N$距离为$d$，$N$到$B$距离为$L$，半圆轨道圆心为$O$、顶端为$C$）",
+   "subject": "物理",
+   "tags": [
+    "弹簧",
+    "竖直圆周",
+    "动能定理",
+    "必修二"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)距离越小、电荷量越大，库仑力越大，偏角越大，故依次填“大”“小”。(2)两球间库仑力大小相等，由$\\tan\\alpha=\\dfrac{F}{m_{1}g}$、$\\tan\\beta=\\dfrac{F}{m_{2}g}$及$\\alpha>\\beta$得$m_{1}<m_{2}$；两球相互吸引，带异种电荷；接触后若电荷恰好中和，偏角可能为零。原答案大、小、$<$、异种、可能，复算一致。",
+   "answer": "(1)大；小；(2)$<$；异种；可能",
+   "checkpointTags": [
+    "库仑定律的内容与表达式",
+    "悬挂带电小球的共点力平衡",
+    "接触后电荷重新分配再平衡",
+    "库仑扭秤实验的思想"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"35\" x2=\"330\" y2=\"35\"/><line x1=\"90\" y1=\"35\" x2=\"140\" y2=\"130\"/><line x1=\"280\" y1=\"35\" x2=\"255\" y2=\"130\"/><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"120\" stroke-dasharray=\"4 3\"/><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"120\" stroke-dasharray=\"4 3\"/><circle cx=\"143\" cy=\"140\" r=\"10\"/><circle cx=\"253\" cy=\"140\" r=\"10\"/><text x=\"100\" y=\"70\" font-size=\"14\" stroke=\"none\" fill=\"black\">α</text><text x=\"262\" y=\"70\" font-size=\"14\" stroke=\"none\" fill=\"black\">β</text><text x=\"150\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">q₁,m₁</text><text x=\"238\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">q₂,m₂</text><text x=\"160\" y=\"190\" font-size=\"14\" stroke=\"none\" fill=\"black\">乙图（甲图见题干转述）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"35\" x2=\"330\" y2=\"35\"/><line x1=\"90\" y1=\"35\" x2=\"140\" y2=\"130\"/><line x1=\"280\" y1=\"35\" x2=\"255\" y2=\"130\"/><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"120\" stroke-dasharray=\"4 3\"/><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"120\" stroke-dasharray=\"4 3\"/><circle cx=\"143\" cy=\"140\" r=\"10\"/><circle cx=\"253\" cy=\"140\" r=\"10\"/><text x=\"100\" y=\"70\" font-size=\"14\" stroke=\"none\" fill=\"black\">α</text><text x=\"262\" y=\"70\" font-size=\"14\" stroke=\"none\" fill=\"black\">β</text><text x=\"150\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">q₁,m₁</text><text x=\"238\" y=\"155\" font-size=\"14\" stroke=\"none\" fill=\"black\">q₂,m₂</text><text x=\"160\" y=\"190\" font-size=\"14\" stroke=\"none\" fill=\"black\">乙图（甲图见题干转述）</text></g></svg>",
+   "id": "mock-douyin12-phys-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 10,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（10分）用如图甲所示的实验装置来探究电荷之间相互作用的规律，用如图乙所示的装置结合库仑定律来分析力的平衡问题。（图示转述：图甲带正电物体固定于$M$处，带正电小球悬挂于$P$位置并偏转$\\theta$角；图乙两小球$q_{1}$、$q_{2}$分别悬挂，细线与竖直方向夹角分别为$\\alpha$、$\\beta$）(1)甲图中，把一个带正电的物体固定在$M$处，然后把系在绝缘细线上的带正电小球悬挂在$P$位置，小球带动细线发生偏转。改变$M$处带电体与小球之间的距离$L$（远大于小球直径），若$L$越小，则可观察到偏角$\\theta$越______（填“大”或“小”）；固定带电体的位置，改变其所带电荷量$Q$的大小，若$Q$越小，则可观察到偏角$\\theta$越______（填“大”或“小”）。可以通过偏角的大小来定性判断小球受到的静电力的大小，偏角$\\theta$越大表示小球受到的静电力越大，反之越小。(2)乙图中，把小球A、B（体积相同）分别挂在不等长绝缘细线下端，稳定时小球A、B处于同一水平面上，细线与竖直方向的夹角分别为$\\alpha$、$\\beta$（$\\alpha>\\beta$），可知小球A的质量$m_{1}$______（填“$>$”或“$<$”）小球B的质量$m_{2}$，两小球带______（填“同种”或“异种”）电荷。使小球A、B接触一下，再悬挂起来，静止时细线相对于竖直方向的偏角______（填“可能”或“一定”）等于零。",
+   "subject": "物理",
+   "tags": [
+    "库仑定律实验",
+    "平衡",
+    "必修三"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)游标卡尺读数$d=0.4\\mathrm{cm}+2\\times0.01\\mathrm{cm}=0.42\\mathrm{cm}$。(4)遮光片过光电门速度$v=\\dfrac{d}{t}$，滑轮边缘线速度等于$v$，$\\omega=\\dfrac{v}{D/2}=\\dfrac{2d}{Dt}$；由能量守恒$(m_{2}-m_{1})gH=\\dfrac{1}{2}(m_{1}+m_{2})v^{2}+E_{k}$，得$E_{k}=(m_{2}-m_{1})gH-\\dfrac{(m_{2}+m_{1})d^{2}}{2t^{2}}$。(5)空气阻力做负功被计入滑轮动能，测量值偏大。原答案0.42、$\\dfrac{2d}{Dt}$、$(m_{2}-m_{1})gH-\\dfrac{(m_{2}+m_{1})d^{2}}{2t^{2}}$、偏大，复算一致。",
+   "answer": "(1)$0.42$；(4)$\\dfrac{2d}{Dt}$；$(m_{2}-m_{1})gH-\\dfrac{(m_{2}+m_{1})d^{2}}{2t^{2}}$；(5)偏大",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "能量守恒定律与能源、能量耗散 *",
+    "功与能的对应关系汇总（一一对应）",
+    "误差分析（空气阻力与摩擦）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"175\"/><circle cx=\"165\" cy=\"45\" r=\"18\"/><line x1=\"147\" y1=\"45\" x2=\"147\" y2=\"150\"/><line x1=\"183\" y1=\"45\" x2=\"183\" y2=\"85\"/><rect x=\"170\" y=\"85\" width=\"26\" height=\"24\"/><rect x=\"130\" y=\"150\" width=\"34\" height=\"20\"/><circle cx=\"110\" cy=\"95\" r=\"7\"/><line x1=\"205\" y1=\"95\" x2=\"205\" y2=\"160\"/><line x1=\"60\" y1=\"175\" x2=\"230\" y2=\"175\"/><text x=\"55\" y=\"98\" font-size=\"14\" stroke=\"none\" fill=\"black\">光电门</text><text x=\"60\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">遮光片</text><text x=\"212\" y=\"132\" font-size=\"14\" stroke=\"none\" fill=\"black\">H</text><text x=\"176\" y=\"102\" font-size=\"14\" stroke=\"none\" fill=\"black\">2</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"175\"/><circle cx=\"165\" cy=\"45\" r=\"18\"/><line x1=\"147\" y1=\"45\" x2=\"147\" y2=\"150\"/><line x1=\"183\" y1=\"45\" x2=\"183\" y2=\"85\"/><rect x=\"170\" y=\"85\" width=\"26\" height=\"24\"/><rect x=\"130\" y=\"150\" width=\"34\" height=\"20\"/><circle cx=\"110\" cy=\"95\" r=\"7\"/><line x1=\"205\" y1=\"95\" x2=\"205\" y2=\"160\"/><line x1=\"60\" y1=\"175\" x2=\"230\" y2=\"175\"/><text x=\"55\" y=\"98\" font-size=\"14\" stroke=\"none\" fill=\"black\">光电门</text><text x=\"60\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">遮光片</text><text x=\"212\" y=\"132\" font-size=\"14\" stroke=\"none\" fill=\"black\">H</text><text x=\"176\" y=\"102\" font-size=\"14\" stroke=\"none\" fill=\"black\">2</text></g></svg>",
+   "id": "mock-douyin12-phys-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 8,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（8分）某实验小组想研究滑轮转动时的动能与转动角速度的关系，特设计了如下实验装置。细绳跨过固定在铁架台上的待测滑轮，两端分别悬挂质量为$m_{1}$的重锤1（含遮光片）、质量为$m_{2}$的重锤2，$m_{1}$、$m_{2}$已知且$m_{2}>m_{1}$。实验步骤如下：（图示转述：重锤1在下方、遮光片正对光电门，重锤2悬于滑轮另一侧，遮光片中心到光电门的竖直距离为$H$；游标卡尺主尺读数$0.4\\mathrm{cm}$，游标第2格与主尺刻线对齐）(1)实验前，该小组同学首先用游标卡尺测量遮光片的宽度，如图所示，则遮光片的宽度$d=$______$\\mathrm{cm}$。(2)用刻度尺测量遮光片中心到光电门的竖直距离$H$以及待测滑轮的直径$D$。(3)启动光电门，释放重锤1，用光电计时器测出遮光片的遮光时间$t$。(4)若运动过程中细绳与滑轮未打滑，则可求出此时滑轮的角速度$\\omega=$______，滑轮转动的动能$E_{k}=$______。（均用题中物理量的符号表示）(5)若考虑空气阻力，该小组测量的滑轮转动动能与实际值相比______。（选填“偏大”、“偏小”或“相等”）",
+   "subject": "物理",
+   "tags": [
+    "光电门",
+    "游标卡尺",
+    "能量守恒",
+    "必修二"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)平衡时$qE=mg\\tan\\theta$，$\\tan37^{\\circ}=\\dfrac{0.6}{0.8}=0.75$，解得$q=\\dfrac{0.4\\times10\\times0.75}{3\\times10^{3}}\\mathrm{C}=10^{-3}\\mathrm{C}$。(2)剪断细线后小球受重力与电场力，合力$F=\\dfrac{mg}{\\cos\\theta}$，加速度$a=\\dfrac{g}{\\cos37^{\\circ}}=12.5\\mathrm{m/s^{2}}$，方向与竖直方向成$37^{\\circ}$斜向右下方；第$2\\mathrm{s}$末$v=at=25\\mathrm{m/s}$。原答案$10^{-3}\\mathrm{C}$、$25\\mathrm{m/s}$，复算一致。",
+   "answer": "(1)$q=10^{-3}\\mathrm{C}$；(2)$25\\mathrm{m/s}$，方向与竖直方向成$37^{\\circ}$斜向右下方",
+   "checkpointTags": [
+    "带电液滴/小球在板间的平衡（密立根实验思想）",
+    "悬挂带电小球的共点力平衡",
+    "带电微粒在电场与重力场中的直线运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"25\" x2=\"200\" y2=\"25\"/><line x1=\"150\" y1=\"25\" x2=\"205\" y2=\"115\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"115\" stroke-dasharray=\"4 3\"/><circle cx=\"210\" cy=\"122\" r=\"10\"/><line x1=\"60\" y1=\"60\" x2=\"310\" y2=\"60\"/><line x1=\"60\" y1=\"95\" x2=\"310\" y2=\"95\"/><line x1=\"60\" y1=\"130\" x2=\"310\" y2=\"130\"/><line x1=\"60\" y1=\"165\" x2=\"310\" y2=\"165\"/><path d=\"M310 60 l-12 -5 M310 60 l-12 5 M310 95 l-12 -5 M310 95 l-12 5 M310 130 l-12 -5 M310 130 l-12 5 M310 165 l-12 -5 M310 165 l-12 5\"/><text x=\"205\" y=\"127\" font-size=\"14\" stroke=\"none\" fill=\"black\">+</text><text x=\"320\" y=\"125\" font-size=\"14\" stroke=\"none\" fill=\"black\">E</text><text x=\"160\" y=\"70\" font-size=\"14\" stroke=\"none\" fill=\"black\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"25\" x2=\"200\" y2=\"25\"/><line x1=\"150\" y1=\"25\" x2=\"205\" y2=\"115\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"115\" stroke-dasharray=\"4 3\"/><circle cx=\"210\" cy=\"122\" r=\"10\"/><line x1=\"60\" y1=\"60\" x2=\"310\" y2=\"60\"/><line x1=\"60\" y1=\"95\" x2=\"310\" y2=\"95\"/><line x1=\"60\" y1=\"130\" x2=\"310\" y2=\"130\"/><line x1=\"60\" y1=\"165\" x2=\"310\" y2=\"165\"/><path d=\"M310 60 l-12 -5 M310 60 l-12 5 M310 95 l-12 -5 M310 95 l-12 5 M310 130 l-12 -5 M310 130 l-12 5 M310 165 l-12 -5 M310 165 l-12 5\"/><text x=\"205\" y=\"127\" font-size=\"14\" stroke=\"none\" fill=\"black\">+</text><text x=\"320\" y=\"125\" font-size=\"14\" stroke=\"none\" fill=\"black\">E</text><text x=\"160\" y=\"70\" font-size=\"14\" stroke=\"none\" fill=\"black\">θ</text></g></svg>",
+   "id": "mock-douyin12-phys-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 10,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（10分）如图所示，一绝缘细线上端固定，下端拴一质量为$m=0.4\\mathrm{kg}$的带正电小球，将它置于一水平向右的电场强度为$E=3\\times10^{3}\\mathrm{N/C}$的匀强电场中，当细线与竖直方向偏角为$\\theta=37^{\\circ}$时，小球处于平衡状态，重力加速度$g$取$10\\mathrm{m/s^{2}}$，$\\sin37^{\\circ}=0.6$，求：（图示转述：电场线水平向右，细线向右下方倾斜，小球带正电）(1)小球的带电荷量$q$；(2)剪断绳子后，第$2\\mathrm{s}$末的速度。",
+   "subject": "物理",
+   "tags": [
+    "电场平衡",
+    "匀加速",
+    "必修三"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)竖直上抛往返时间$t=\\dfrac{2v_{0}}{g}$，得$g=\\dfrac{2v_{0}}{t}$。(2)行星表面$\\dfrac{GMm}{R^{2}}=mg$，$M=\\dfrac{gR^{2}}{G}$；$\\rho=\\dfrac{M}{\\dfrac{4}{3}\\pi R^{3}}=\\dfrac{3g}{4\\pi GR}=\\dfrac{3v_{0}}{2\\pi GtR}$。(3)最小发射速度即第一宇宙速度，$mg=m\\dfrac{v^{2}}{R}$，$v=\\sqrt{gR}=\\sqrt{\\dfrac{2v_{0}R}{t}}$。原答案$g=\\dfrac{2v_{0}}{t}$、$\\rho=\\dfrac{3v_{0}}{2\\pi GtR}$、$\\sqrt{\\dfrac{2v_{0}R}{t}}$，复算一致。",
+   "answer": "(1)$g=\\dfrac{2v_{0}}{t}$；(2)$\\rho=\\dfrac{3v_{0}}{2\\pi GtR}$；(3)$\\sqrt{\\dfrac{2v_{0}R}{t}}$",
+   "checkpointTags": [
+    "自由落体与竖直上抛的综合计算",
+    "计算天体的密度（含近地卫星式）",
+    "黄金代换 GM=gR²",
+    "第一宇宙速度的推导与双重意义"
+   ],
+   "id": "mock-douyin12-phys-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 12,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（12分）在未来的“流浪地球”计划中，地球正借助木星的引力弹弓效应加速飞出太阳系。在此过程中，一艘先遣探测器飞掠一颗未知的类地行星P。为了快速测算该行星的引力参数以规划航线，探测器悬停在距行星表面极近的高度（高度可忽略不计），将一枚质量为$m$的探测弹以初速度$v_{0}$竖直向上弹出。探测弹在空中运动一段时间后，经过时间$t$恰好落回探测器手中。已知行星P的半径为$R$，引力常量为$G$，忽略行星自转及大气阻力。求：(1)行星P表面的重力加速度大小$g$；(2)行星P平均密度$\\rho$；(3)在行星P表面要想成功发射一颗近地卫星，其最小发射速度为多大？",
+   "subject": "物理",
+   "tags": [
+    "竖直上抛",
+    "天体密度",
+    "第一宇宙速度",
+    "必修二"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$A$到$B$平抛，竖直方向$H-h=\\dfrac{1}{2}gt^{2}$得$t=0.3\\mathrm{s}$，$v_{y}=gt=3\\mathrm{m/s}$；$B$点速度方向与水平方向成$37^{\\circ}$，$\\tan37^{\\circ}=\\dfrac{v_{y}}{v_{0}}$得$v_{0}=4\\mathrm{m/s}$，$v_{B}=\\sqrt{v_{0}^{2}+v_{y}^{2}}=5\\mathrm{m/s}$。(2)$A$到$C$由动能定理$mgH=\\dfrac{1}{2}mv_{C}^{2}-\\dfrac{1}{2}mv_{0}^{2}$，得$v_{C}=2\\sqrt{7}\\mathrm{m/s}$；$C$点$F_{N}-mg=m\\dfrac{v_{C}^{2}}{R}$，得$F_{N}=31\\mathrm{N}$。(3)物块与木板间滑动摩擦力$f_{1}=\\mu_{1}mg=7\\mathrm{N}$，木板与地面间最大静摩擦力$f_{2}=\\mu_{2}(m+M)g=10\\mathrm{N}$，$f_{1}<f_{2}$，木板静止；物块减速加速度$a=\\mu_{1}g=7\\mathrm{m/s^{2}}$，由$v_{C}^{2}=2al$得$l=2\\mathrm{m}$，长木板至少$2\\mathrm{m}$。原答案$5\\mathrm{m/s}$、$2\\sqrt{7}\\mathrm{m/s}$、$31\\mathrm{N}$、$2\\mathrm{m}$，复算一致。",
+   "answer": "(1)$v_{B}=5\\mathrm{m/s}$；(2)$v_{C}=2\\sqrt{7}\\mathrm{m/s}$，$F_{N}=31\\mathrm{N}$；(3)$2\\mathrm{m}$",
+   "checkpointTags": [
+    "平抛运动的综合计算",
+    "竖直面圆周的动力学与能量综合",
+    "动能定理综合大题的规范结构",
+    "滑动摩擦力与公式 f=μN"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"55\" y=\"45\" width=\"18\" height=\"18\"/><line x1=\"80\" y1=\"54\" x2=\"130\" y2=\"54\"/><path d=\"M130 54 l-12 -5 M130 54 l-12 5\"/><path d=\"M64 63 Q150 70 185 140\" stroke-dasharray=\"5 4\"/><path d=\"M185 140 Q215 168 255 168 L340 168\"/><line x1=\"255\" y1=\"168\" x2=\"255\" y2=\"45\"/><line x1=\"255\" y1=\"45\" x2=\"185\" y2=\"140\"/><line x1=\"40\" y1=\"168\" x2=\"340\" y2=\"168\"/><text x=\"38\" y=\"60\" font-size=\"14\" stroke=\"none\" fill=\"black\">A</text><text x=\"135\" y=\"50\" font-size=\"14\" stroke=\"none\" fill=\"black\">v₀</text><text x=\"168\" y=\"138\" font-size=\"14\" stroke=\"none\" fill=\"black\">B</text><text x=\"258\" y=\"40\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"258\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">C</text><text x=\"215\" y=\"95\" font-size=\"14\" stroke=\"none\" fill=\"black\">R</text><text x=\"238\" y=\"80\" font-size=\"14\" stroke=\"none\" fill=\"black\">37°</text><text x=\"48\" y=\"115\" font-size=\"14\" stroke=\"none\" fill=\"black\">H</text><text x=\"160\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">h</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"55\" y=\"45\" width=\"18\" height=\"18\"/><line x1=\"80\" y1=\"54\" x2=\"130\" y2=\"54\"/><path d=\"M130 54 l-12 -5 M130 54 l-12 5\"/><path d=\"M64 63 Q150 70 185 140\" stroke-dasharray=\"5 4\"/><path d=\"M185 140 Q215 168 255 168 L340 168\"/><line x1=\"255\" y1=\"168\" x2=\"255\" y2=\"45\"/><line x1=\"255\" y1=\"45\" x2=\"185\" y2=\"140\"/><line x1=\"40\" y1=\"168\" x2=\"340\" y2=\"168\"/><text x=\"38\" y=\"60\" font-size=\"14\" stroke=\"none\" fill=\"black\">A</text><text x=\"135\" y=\"50\" font-size=\"14\" stroke=\"none\" fill=\"black\">v₀</text><text x=\"168\" y=\"138\" font-size=\"14\" stroke=\"none\" fill=\"black\">B</text><text x=\"258\" y=\"40\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text><text x=\"258\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">C</text><text x=\"215\" y=\"95\" font-size=\"14\" stroke=\"none\" fill=\"black\">R</text><text x=\"238\" y=\"80\" font-size=\"14\" stroke=\"none\" fill=\"black\">37°</text><text x=\"48\" y=\"115\" font-size=\"14\" stroke=\"none\" fill=\"black\">H</text><text x=\"160\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">h</text></g></svg>",
+   "id": "mock-douyin12-phys-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin12-phys",
+   "province": "全国（期末模拟）",
+   "score": 12,
+   "source": "抖音第十二批物理卷（高一物理下学期期末考试模拟测试卷（考试版），人教版2019必修第二册全册+必修第三册第9~10章，@高中物理丁老师 modal 7652911590010134875）",
+   "stem": "（12分）如图所示，从$A$点以某一水平速度$v_{0}$抛出一质量$m=1\\mathrm{kg}$的小物块（可视为质点），当物块运动至$B$点时，恰好沿切线方向进入$\\angle BOC=37^{\\circ}$的固定光滑圆弧轨道$BC$，经圆弧轨道后滑上与$C$点等高、静止在粗糙水平面上的长木板上，圆弧轨道$C$端的切线水平。已知长木板的质量$M=4\\mathrm{kg}$，$A$、$B$两点距$C$点的高度分别为$H=0.6\\mathrm{m}$、$h=0.15\\mathrm{m}$、$R=\\dfrac{4}{3}\\mathrm{m}$，物块与长木板之间的动摩擦因数$\\mu_{1}=0.7$，长木板与地面间的动摩擦因数$\\mu_{2}=0.2$，$g=10\\mathrm{m/s^{2}}$，$\\sin37^{\\circ}=0.6$，$\\cos37^{\\circ}=0.8$。求：（图示转述：$A$点水平抛出，虚线为平抛轨迹，$B$点进入圆弧轨道，圆心为$O$，$OB$与竖直方向夹角$37^{\\circ}$，$C$点与长木板等高）(1)小物块在$B$点时的速度大小$v_{B}$；(2)小物块滑至$C$点时的速度大小$v_{C}$和圆弧轨道对小物块的支持力大小$F_{N}$；(3)长木板至少为多长，才能保证小物块不滑出长木板。",
+   "subject": "物理",
+   "tags": [
+    "平抛",
+    "圆弧轨道",
+    "板块模型",
+    "必修二"
+   ],
+   "type": "calculation",
+   "year": 2026
+  }
+ ]
+}
