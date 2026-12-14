@@ -303,6 +303,17 @@ enum PhotoSolveService {
         }
     }
 
+    /// v10 原图框选：只纠方向不压尺寸，裁剪后再由 normalizedImage 压缩，
+    /// 框内小字不因先压 1600 而糊。
+    static func orientedImage(_ image: UIImage) -> UIImage {
+        guard image.imageOrientation != .up, image.size.width > 0 else { return image }
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = image.scale
+        return UIGraphicsImageRenderer(size: image.size, format: format).image { _ in
+            image.draw(in: CGRect(origin: .zero, size: image.size))
+        }
+    }
+
     static func jpegData(of image: UIImage) -> Data? {
         image.jpegData(compressionQuality: 0.82)
     }
@@ -330,12 +341,15 @@ enum PhotoSolveService {
             request.recognitionLanguages = ["zh-Hans", "en-US"]
             request.usesLanguageCorrection = true
             let handler = VNImageRequestHandler(cgImage: cgImage, options: [:])
+            // v10 OCR 后台队列执行，不占主线程（perform 是同步阻塞调用）
+            DispatchQueue.global(qos: .userInitiated).async {
             do {
                 try handler.perform([request])
             } catch {
                 guard !resumed else { return }
                 resumed = true
                 continuation.resume(throwing: error)
+            }
             }
         }
     }

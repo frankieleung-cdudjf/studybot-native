@@ -64,7 +64,7 @@ struct DemosView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        // v10：本页由首页 NavigationLink 推入，不再嵌套 NavigationStack（双导航栏/手势冲突）。
             VStack(spacing: 0) {
                 VStack(spacing: 12) {
                     TextField("搜索模型，例如：正弦、平抛、原电池", text: $query)
@@ -168,12 +168,10 @@ struct DemosView: View {
                 .listStyle(.plain)
                 .scrollContentBackground(.hidden)
                 .tabBarAutoHide()
-                .floatingTabClearance()
             }
             .background(GlassBackground())
             .navigationTitle("图形演示")
             .glassNavBar()
-        }
     }
 }
 
@@ -227,7 +225,8 @@ struct DemoDetailView: View {
             } else {
                 hostTabs
                 paramSliders
-                playbackDock
+                // v10 平抛双播放统一：平抛自带播放/进度，只保留它一套
+                if model.data.sim != "projectile" { playbackDock }
                 // 实验场景画布只给数据里明确写了 scene 的模型（地理 2D 16 个）；
                 // 内置正弦/平抛无 scene，此前按 kind 推断成「运动轨道」小车叠在
                 // 原电池等模型上方错配（真机截图），现不再推断叠加。

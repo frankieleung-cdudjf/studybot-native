@@ -63,8 +63,10 @@ struct StudyBotApp: App {
 
 struct RootView: View {
     @State private var showSplash = true
-    @State private var logoScale: CGFloat = 0.7
-    @State private var logoOpacity: Double = 0
+    // v10 首帧对齐 LaunchScreen：初始 scale=1/opacity=1/同位置同背景，
+    // 不再先缩小透明再放大（与启动图跳变）。
+    @State private var logoScale: CGFloat = 1.0
+    @State private var logoOpacity: Double = 1.0
 
     var body: some View {
         ZStack {
@@ -77,11 +79,9 @@ struct RootView: View {
             }
         }
         .onAppear {
-            // Logo 缩放淡入约 1.0s，再平滑过渡进首页；冷启动首帧只许是开屏。
-            withAnimation(.spring(response: 0.9, dampingFraction: 0.75)) {
-                logoScale = 1.0
-                logoOpacity = 1.0
-            }
+            // 首帧与 LaunchScreen 完全一致（静止对齐），短暂停留后淡入首页。
+            logoScale = 1.0
+            logoOpacity = 1.0
             Task {
                 try? await Task.sleep(nanoseconds: 1_100_000_000)
                 await MainActor.run {
@@ -98,7 +98,8 @@ struct SplashView: View {
 
     var body: some View {
         ZStack {
-            GlassBackground()
+            // 与 LaunchScreen.storyboard 的 systemBackground 一致
+            Color(.systemBackground).ignoresSafeArea()
             VStack(spacing: 16) {
                 // 与 LaunchScreen 共用同一 LaunchLogo 资产（透明圆角），
                 // 启动图→开屏形状零变化，不再先方形后圆角。
@@ -108,7 +109,7 @@ struct SplashView: View {
                 Text("StudyBot")
                     .font(.system(size: 34, weight: .bold))
                 Text("新高考复习助手")
-                    .font(.subheadline)
+                    .font(.system(size: 17))
                     .foregroundStyle(.secondary)
             }
             .scaleEffect(scale)
@@ -186,7 +187,9 @@ struct ContentView: View {
                 .opacity(tabVisibility.isTabBarHidden ? 0 : 1)
                 .animation(.spring(response: 0.45, dampingFraction: 0.8), value: tabVisibility.isTabBarHidden)
                 .accessibilityHidden(tabVisibility.isTabBarHidden)
+                .allowsHitTesting(!tabVisibility.isTabBarHidden)
         }
+        .onChange(of: selection) { _, _ in tabVisibility.resetForTabChange() }
         .background(GlassBackground())
     }
 }

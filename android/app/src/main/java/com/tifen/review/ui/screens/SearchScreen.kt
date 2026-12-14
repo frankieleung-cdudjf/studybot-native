@@ -620,6 +620,8 @@ fun ExamScreen(paperId: String) {
         EmptyHint("未找到该套试卷（$paperId），请返回重选。")
         return
     }
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     val totalSeconds = paper.paper.duration * 60
     var remaining by remember(paperId) { mutableStateOf(totalSeconds) }
     var started by remember(paperId) { mutableStateOf(false) }
@@ -649,6 +651,15 @@ fun ExamScreen(paperId: String) {
             (objective.filter { it.elective }.maxOfOrNull { objectiveEarned(it) } ?: 0.0)
     } else 0.0
     val hasElective = paper.questions.any { it.elective }
+    fun submitExam() { if (!submitted) submitted = true }
+    // v10 交卷落盘：手动/超时任一路径 submitted 变 true 后只记一次
+    var drillRecorded by remember(paperId) { mutableStateOf(false) }
+    LaunchedEffect(submitted) {
+        if (submitted && !drillRecorded) {
+            drillRecorded = true
+            Store.recordDrill(context, paperId, objectiveScore.toInt(), paper.paper.totalScore.toInt())
+        }
+    }
 
     Column(Modifier.fillMaxSize()) {
         Text(
@@ -679,7 +690,7 @@ fun ExamScreen(paperId: String) {
             ) { Text("开始计时演练") }
         } else if (!submitted) {
             Button(
-                onClick = { submitted = true },
+                onClick = { submitExam() },
                 modifier = Modifier.padding(horizontal = 16.dp).height(48.dp)
             ) { Text("交卷") }
         }
@@ -839,7 +850,7 @@ private fun MatchingTab() {
         }
         Row(Modifier.padding(horizontal = 16.dp)) {
             Button(onClick = { runSearch() }, modifier = Modifier.height(48.dp).padding(end = 8.dp)) { Text("匹配出题") }
-            TextButton(onClick = { results = results.shuffled(); selected.clear(); results.take(10).forEach { selected[it.id] = true } }, modifier = Modifier.height(48.dp)) { Text("随机抽10题") }
+            TextButton(onClick = { val pool = displayResults.shuffled(); selected.clear(); pool.take(10).forEach { selected[it.id] = true } }, modifier = Modifier.height(48.dp)) { Text("随机抽10题") }
         }
         if (searched && results.isNotEmpty()) {
             Row(
@@ -853,14 +864,15 @@ private fun MatchingTab() {
                 )
                 TextButton(
                     onClick = {
-                        if (selectedCount == results.size) {
-                            selected.clear()
+                        // v10 全选只选当前筛选结果
+                        if (displayResults.isNotEmpty() && displayResults.all { selected[it.id] == true }) {
+                            displayResults.forEach { selected[it.id] = false }
                         } else {
-                            results.forEach { selected[it.id] = true }
+                            displayResults.forEach { selected[it.id] = true }
                         }
                     },
                     modifier = Modifier.height(44.dp)
-                ) { Text(if (selectedCount == results.size) "取消全选" else "全选") }
+                ) { Text(if (displayResults.isNotEmpty() && displayResults.all { selected[it.id] == true }) "取消全选" else "全选") }
             }
             if (selectedCount > 0) {
                 // 批量选择后才出现重命名 + 「生成套卷」按钮（规格 13:55）。

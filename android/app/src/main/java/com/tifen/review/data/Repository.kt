@@ -227,12 +227,15 @@ object Repo {
     fun searchPapers(query: String): List<PaperIndex> {
         val q = query.trim()
         if (q.isEmpty()) return papers.filter { it.kind == "paper" }.sortedByDescending { it.year }
+        // v10 多词 AND + 大小写不敏感 + note/source/grade/examType 全字段
+        val terms = q.lowercase().split(Regex("\\s+")).filter { it.isNotEmpty() }
         val hits = papers.filter { p ->
-            p.kind == "paper" && (
-                p.province.contains(q) || p.subject.contains(q) ||
-                    p.filename.contains(q) || p.year.toString() == q ||
-                    p.id.contains(q, ignoreCase = true)
-                )
+            if (p.kind != "paper") return@filter false
+            val hay = listOf(
+                p.year.toString(), p.province, p.subject, p.filename, p.id,
+                p.note, p.source, p.grade, p.examType, p.credibility
+            ).joinToString(" ").lowercase()
+            terms.all { hay.contains(it) }
         }
         return hits.sortedWith(compareByDescending<PaperIndex> { it.year }.thenBy { it.subject })
     }
@@ -424,6 +427,20 @@ object Store {
     }
 
     suspend fun readSynthetic(ctx: Context): String = ctx.dataStore.data.first()[SYNTHETIC] ?: "[]"
+
+    /** v10 演练交卷落盘：追加到 DRILL_JSON（备份导出自动带上），保留最近 200 条。 */
+    suspend fun recordDrill(ctx: Context, paperId: String, score: Int, totalScore: Int) {
+        val now = System.currentTimeMillis()
+        ctx.dataStore.edit { prefs ->
+            val cur: List<BackupDrillRecord> = try {
+                json.decodeFromString(prefs[DRILL_JSON] ?: "[]")
+            } catch (e: Exception) { emptyList() }
+            val next = (listOf(
+                BackupDrillRecord("drill-$paperId-$now", paperId, maxOf(0, score), maxOf(0, totalScore), now)
+            ) + cur).take(200)
+            prefs[DRILL_JSON] = json.encodeToString(next)
+        }
+    }
 
     /** PDF 生成成功后调用：被引用每题 +1（同批重复 id 只计一次，空 id 跳过）。
      *  DataStore edit 为原子事务，写入后 Flow 发射新值，列表即时刷新。 */

@@ -476,8 +476,12 @@ struct SearchView: View {
             if kindFilter != "全部" && (kindFilter == "试卷" ? e.kind != "paper" : e.kind != "answer") { return false }
             if yearFilter != "全部" && String(e.year) != yearFilter { return false }
             guard !q.isEmpty else { return true }
-            return String(e.year).contains(q) || e.province.contains(q) || e.subject.contains(q)
-                || e.filename.contains(q) || e.id.contains(q)
+            // v10 多词 AND + 大小写不敏感 + 字段覆盖 note/source/grade/examType
+            let hay = [String(e.year), e.province, e.subject, e.filename, e.id,
+                       e.note ?? "", e.source ?? "", e.grade ?? "", e.examType ?? "",
+                       e.credibility ?? ""].joined(separator: " ").lowercased()
+            return q.lowercased().split(whereSeparator: { $0.isWhitespace })
+                .allSatisfy { hay.contains($0) }
         }
         .sorted { ($0.year, $0.id) > ($1.year, $1.id) }
     }
@@ -1237,7 +1241,12 @@ struct ExamView: View {
     }
 
     private func submit() {
+        if submitted { return }
         submitted = true
+        // v10 交卷落盘演练记录（客观分；主观自评后不回写，如实为交卷时分）
+        BackupStore.recordDrill(paperId: paperFile.paper.id,
+                                score: Int(objectiveScore.rounded()),
+                                totalScore: Int(paperFile.paper.totalScore.rounded()))
         timerCancellable?.cancel()
         // 答错的客观题自动进错题集
         for q in questions where q.isObjective {
@@ -1414,14 +1423,17 @@ struct TopicMatchView: View {
     @State private var sortMode = "相关度"
     @State private var visibleCount = 100 // 分页加载：总数真实全量，列表逐页展开
     @AppStorage("topicMatchHistory") private var historyRaw = ""
-    private var displayResults: [(question: PracticeQuestion, score: Int)] {
+    // v10：结果缓存 @State（此前 computed 每行重算过滤+排序，O(n²) 卡顿）
+    @State private var displayResults: [(question: PracticeQuestion, score: Int)] = []
+    private func refreshDisplay() {
         var r = results.filter { (typeFilter == "全部题型" || $0.question.type.contains(typeFilter)) && (sourceFilter == "全部来源" || $0.question.sourceKind == sourceFilter) }
         if sortMode == "年份新→旧" { r.sort { $0.question.year > $1.question.year } }
         if sortMode == "分值高→低" { r.sort { $0.question.score > $1.question.score } }
-        return r
+        displayResults = r
     }
     private func runSearch() {
         results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions, subject: subjectFilter)
+        refreshDisplay()
         selectedIds.removeAll(); hasSearched = true; visibleCount = 100
         var h = historyRaw.split(separator: "|").map(String.init).filter { $0 != keyword }
         h.insert(keyword, at: 0); historyRaw = h.prefix(8).joined(separator: "|")
@@ -1446,7 +1458,7 @@ struct TopicMatchView: View {
                         Picker("题型", selection: $typeFilter) { ForEach(["全部题型", "单选", "多选", "填空", "解答"], id: \.self) { Text($0).tag($0) } }.pickerStyle(.menu)
                         Picker("来源", selection: $sourceFilter) { ForEach(["全部来源", "真题", "模拟", "题库"], id: \.self) { Text($0).tag($0) } }.pickerStyle(.menu)
                         Picker("排序", selection: $sortMode) { ForEach(["相关度", "年份新→旧", "分值高→低"], id: \.self) { Text($0).tag($0) } }.pickerStyle(.menu)
-                        Button("随机抽10题") { results.shuffle(); selectedIds = Set(results.prefix(10).map { $0.question.id }) }.frame(minHeight: 44)
+                        Button("随机抽10题") { displayResults.shuffle(); selectedIds = Set(displayResults.prefix(10).map { $0.question.id }) }.frame(minHeight: 44)
                     }
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 8) {
@@ -1469,11 +1481,11 @@ struct TopicMatchView: View {
                         Text("共匹配 \(displayResults.count) 题（已显示 \(min(visibleCount, displayResults.count)) 题），已选篮子 \(selectedIds.count) 题")
                             .font(.subheadline).foregroundStyle(.secondary)
                         Spacer()
-                        Button(selectedIds.count == results.count ? "取消全选" : "全选") {
-                            if selectedIds.count == results.count {
-                                selectedIds.removeAll()
+                        Button(!displayResults.isEmpty && displayResults.allSatisfy { selectedIds.contains($0.question.id) } ? "取消全选" : "全选") {
+                            if !displayResults.isEmpty && displayResults.allSatisfy({ selectedIds.contains($0.question.id) }) {
+                                selectedIds.subtract(displayResults.map { $0.question.id })
                             } else {
-                                selectedIds = Set(results.map { $0.question.id })
+                                selectedIds.formUnion(displayResults.map { $0.question.id })
                             }
                         }
                         .frame(minHeight: 44)
@@ -1509,6 +1521,13 @@ let q = item.question
                                     // 列表截断行保留 Text（同 ExerciseViews 取舍）：
                                     // plain 分数已上标⁄下标式，无斜杠分数
                                     Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(3)
+                                    if let figure = q.figure, !figure.isEmpty {
+                                        // v10 行内题图缩略（小图，点开看大图）
+                                        FigureSVGView(svg: figure)
+                                            .frame(width: 120)
+                                            .clipShape(RoundedRectangle(cornerRadius: 8))
+                                            .overlay(RoundedRectangle(cornerRadius: 8).stroke(Color.primary.opacity(0.12)))
+                                    }
                                     Text("点开预览：题干 / 选项 / 立即看解析")
                                         .font(.caption2).foregroundStyle(.secondary)
                                 }
@@ -1574,6 +1593,9 @@ let q = item.question
             }
             .background(GlassBackground())
             .navigationTitle("考点匹配出题")
+            .onChange(of: typeFilter) { _, _ in refreshDisplay() }
+            .onChange(of: sourceFilter) { _, _ in refreshDisplay() }
+            .onChange(of: sortMode) { _, _ in refreshDisplay() }
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("关闭") { dismiss() }

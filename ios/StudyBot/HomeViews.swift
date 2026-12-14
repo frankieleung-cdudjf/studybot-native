@@ -1009,6 +1009,9 @@ struct FigureSVGView: View {
 private struct SVGWebView: UIViewRepresentable {
     var html: String
 
+    final class Coordinator { var loadedHTML: String? }
+    func makeCoordinator() -> Coordinator { Coordinator() }
+
     func makeUIView(context: Context) -> WKWebView {
         let webView = WKWebView()
         webView.isOpaque = false
@@ -1017,10 +1020,16 @@ private struct SVGWebView: UIViewRepresentable {
         webView.scrollView.bounces = false
         webView.isUserInteractionEnabled = false
         webView.loadHTMLString(html, baseURL: nil)
+        context.coordinator.loadedHTML = html
         return webView
     }
 
-    func updateUIView(_ uiView: WKWebView, context: Context) {}
+    // v10 串图修复：列表复用时 html 变化必须重载，否则显示上一题的图。
+    func updateUIView(_ uiView: WKWebView, context: Context) {
+        guard context.coordinator.loadedHTML != html else { return }
+        context.coordinator.loadedHTML = html
+        uiView.loadHTMLString(html, baseURL: nil)
+    }
 }
 
 // MARK: - 公式搜索（条数以 formulas.json 实测为准，表格展示）
@@ -1220,7 +1229,7 @@ struct PhotoSolveView: View {
             .onChange(of: pendingImage) { _, newImage in
                 // 新图先进入框选页，不直接解题
                 if let newImage {
-                    cropSourceImage = PhotoSolveService.normalizedImage(newImage)
+                    cropSourceImage = PhotoSolveService.orientedImage(newImage) // v10 原图框选，裁剪后才压缩
                 }
             }
             .onChange(of: image) { _, _ in

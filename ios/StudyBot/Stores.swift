@@ -26,6 +26,7 @@ private var lessonsLoading = false
 @Published var vectorQuestions: [VectorQuestion] = []
 @Published var manifest: QuestionManifest?
 @Published var loadError: String?
+@Published var heavyLoaded = false // v10：大题库后台加载完成标记（占位/计数刷新）
 
 /// 科目顺序（固定）：物理 / 数学 / 化学 / 生物 / 地理
 let subjectOrder = ["physics", "math", "chem", "bio", "geo"]
@@ -169,6 +170,13 @@ guard let data = try? Data(contentsOf: url) else { return nil}
 return try? JSONDecoder().decode(type, from: data)
 }
 
+/// 后台线程用静默解码（不碰 @Published loadError）。
+private static func silentDecodeFromSubpath<T: Decodable>(_ type: T.Type, subpath: String, resource: String) -> T? {
+guard let url = Bundle.main.url(forResource: resource, withExtension: "json", subdirectory: subpath),
+let data = try? Data(contentsOf: url) else { return nil }
+return try? JSONDecoder().decode(type, from: data)
+}
+
 private func loadAll() {
 catalog = decode(CatalogData.self, resource: "review-catalog")
 papers = decode([PaperIndexEntry].self, resource: "papers-index") ?? []
@@ -194,14 +202,19 @@ all += list
 all += DataStore.builtinDemos
 demos = all
 
+// v10 冷启动：结构化真题+模拟卷（大 JSON）后台加载，开屏/首页先出，
+// 加载完 @Published 回主线程刷新；papers 快照避免后台读可变状态。
+let papersSnapshot = papers
+DispatchQueue.global(qos: .userInitiated).async { [weak self] in
+guard self != nil else { return }
 // 结构化真题：以 papers-structured/index.json 为准增量加载（后续批次追加只需加文件 + 改 index，
 // 不用改代码）；index 缺失或损坏时回退到写死的 7 套，保证旧包不崩溃。
 var sps: [StructuredPaperFile] = []
 var structuredIndexEntries: [StructuredPaperIndexEntry] = []
-if let idx = decodeFromSubpath(StructuredPaperIndex.self, subpath: "papers-structured", resource: "index") {
+if let idx = Self.silentDecodeFromSubpath(StructuredPaperIndex.self, subpath: "papers-structured", resource: "index") {
 structuredIndexEntries = idx.papers
 for entry in idx.papers {
-if let sp = decodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: entry.file.replacingOccurrences(of: ".json", with: "")) {
+if let sp = Self.silentDecodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: entry.file.replacingOccurrences(of: ".json", with: "")) {
 sps.append(sp)
 }
 }
@@ -210,23 +223,32 @@ if sps.isEmpty {
 for name in ["2021-newgaokao1-math", "2022-beijing-math",
 "2024-zhejiang1-english", "2025-beijing-physics",
 "2025-newgaokao2-math", "2026-beijing-physics", "2026-newgaokao2-math"] {
-if let sp = decodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: name) {
+if let sp = Self.silentDecodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: name) {
 sps.append(sp)
 }
 }
 }
-structuredPapers = sps.sorted { $0.paper.year > $1.paper.year}
+let sortedStructured = sps.sorted { $0.paper.year > $1.paper.year}
 
 // 结构化模拟卷：按 mock-papers/index.json 索引加载（v9.2 Lane D）
-mockPapers = MockMatching.loadMockPapers()
+let loadedMock = MockMatching.loadMockPapers()
 
 // 试卷预览映射（本地整卷预览优先于在线直链，见 buildPreviewMap）
-previewPaperByEntryId = DataStore.buildPreviewMap(
-papers: papers,
+let previewMap = DataStore.buildPreviewMap(
+papers: papersSnapshot,
 structuredIndexEntries: structuredIndexEntries,
-structuredPapers: structuredPapers,
+structuredPapers: sortedStructured,
 mockIndexEntries: MockMatching.loadMockIndexEntries(),
-mockPapers: mockPapers)
+mockPapers: loadedMock)
+DispatchQueue.main.async { [weak self] in
+guard let self else { return }
+self.structuredPapers = sortedStructured
+self.mockPapers = loadedMock
+self.previewPaperByEntryId = previewMap
+self.heavyLoaded = true
+}
+}
+
 }
 
 /// 代码内置模型：只留平抛 1 个（B8：正弦并入 math-func-comp-cos 页签、弹性碰撞并入
@@ -418,6 +440,7 @@ var group: String // 题库 / 真题 / 浏览器
 var filename: String
 var size: Int?
 var downloadedAt: Date?
+var url: String? // v10：存源地址，下载管理页可暂停/继续/重试
 }
 
 final class DownloadManager: NSObject, ObservableObject, URLSessionDownloadDelegate {
@@ -459,18 +482,29 @@ FileManager.default.urls(for:.documentDirectory, in:.userDomainMask).first
 ?? FileManager.default.temporaryDirectory
 }
 
+/// v10：group 白名单防路径穿越（备份导入的恶意 group 如 ../../ 不得逃出 Downloads）。
+static let allowedGroups: Set<String> = ["题库", "真题", "浏览器", "待入库"]
+static func safeGroup(_ group: String) -> String {
+allowedGroups.contains(group) ? group : "待入库"
+}
+/// 文件名只取末段，防 ../ 穿越。
+static func safeFilename(_ filename: String) -> String {
+let base = (filename as NSString).lastPathComponent
+return base.isEmpty || base == "." || base == ".." ? "download" : base
+}
+
 func downloadsDir(group: String) -> URL {
-let dir = documentsURL().appendingPathComponent("Downloads/\(group)")
+let dir = documentsURL().appendingPathComponent("Downloads/\(Self.safeGroup(group))")
 try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
 return dir
 }
 
 func fileExists(_ record: DownloadRecord) -> Bool {
-FileManager.default.fileExists(atPath: downloadsDir(group: record.group).appendingPathComponent(record.filename).path)
+FileManager.default.fileExists(atPath: localURL(for: record).path)
 }
 
 func localURL(for record: DownloadRecord) -> URL {
-downloadsDir(group: record.group).appendingPathComponent(record.filename)
+downloadsDir(group: record.group).appendingPathComponent(Self.safeFilename(record.filename))
 }
 
 func record(id: String) -> DownloadRecord? { records.first { $0.id == id}}
@@ -485,7 +519,24 @@ errorMessage = "下载地址无效：\(urlString)"
 return
 }
 if tasks[id] != nil { return}
-let dest = downloadsDir(group: group).appendingPathComponent(filename)
+let safeName = Self.safeFilename(filename)
+var dest = downloadsDir(group: group).appendingPathComponent(safeName)
+// v10 同名覆盖防护：另一条记录已占用同路径时改名 -2/-3，不覆盖别人的文件。
+if records.contains(where: { $0.id != id && localURL(for: $0).path == dest.path }) {
+let base = (safeName as NSString).deletingPathExtension
+let ext = (safeName as NSString).pathExtension
+var n = 2
+repeat {
+let cand = ext.isEmpty ? "\(base)-\(n)" : "\(base)-\(n).\(ext)"
+dest = downloadsDir(group: group).appendingPathComponent(cand)
+n += 1
+} while records.contains(where: { $0.id != id && localURL(for: $0).path == dest.path })
+}
+// v10 重新下载先删旧文件（无续传数据时）：坏包/空包不残留冒充已下载。
+if resumeData[id] == nil {
+try? FileManager.default.removeItem(at: dest)
+if states[id] == .done { states[id] = .downloading }
+}
 destinations[id] = dest
 let task: URLSessionDownloadTask
 if let resume = resumeData[id] {
@@ -498,9 +549,12 @@ tasks[id] = task
 progress[id] = 0
 states[id] = .downloading
 if record(id: id) == nil {
-records.append(DownloadRecord(id: id, title: title, group: group, filename: filename, size: size, downloadedAt: nil))
-save()
+records.append(DownloadRecord(id: id, title: title, group: Self.safeGroup(group), filename: dest.lastPathComponent, size: size, downloadedAt: nil, url: urlString))
+} else if let idx = records.firstIndex(where: { $0.id == id }) {
+records[idx].url = urlString
+records[idx].filename = dest.lastPathComponent
 }
+save()
 task.resume()
 }
 
@@ -582,6 +636,31 @@ func urlSession(_ session: URLSession, downloadTask: URLSessionDownloadTask,
 didFinishDownloadingTo location: URL) {
 guard let id = tasks.first(where: { $0.value.taskIdentifier == downloadTask.taskIdentifier})?.key,
 let dest = destinations[id] else { return}
+// v10 HTTP 状态校验：404/500 错误页不得落盘标 done。
+if let http = downloadTask.response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
+DispatchQueue.main.async { [weak self] in
+self?.states[id] = .failed
+self?.errorMessage = "下载失败：服务器返回 HTTP \(http.statusCode)，请稍后重试。"
+self?.tasks.removeValue(forKey: id)
+}
+return
+}
+// v10 题库 JSON 校验：>2 字节且试解析为非空数组，否则不落盘不标 done。
+if dest.pathExtension.lowercased() == "json" {
+var valid = false
+if let data = try? Data(contentsOf: location), data.count > 2,
+let arr = (try? JSONSerialization.jsonObject(with: data)) as? [Any], !arr.isEmpty {
+valid = true
+}
+if !valid {
+DispatchQueue.main.async { [weak self] in
+self?.states[id] = .failed
+self?.errorMessage = "下载到的题库包为空或格式损坏，已丢弃，请重新下载。"
+self?.tasks.removeValue(forKey: id)
+}
+return
+}
+}
 do {
 if FileManager.default.fileExists(atPath: dest.path) {
 try FileManager.default.removeItem(at: dest)

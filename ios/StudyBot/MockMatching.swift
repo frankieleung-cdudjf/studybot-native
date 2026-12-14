@@ -52,12 +52,18 @@ struct MockSubjectCount: Decodable {
 }
 
 enum MockMatching {
+    // v10：索引只解析一次（此前 loadMockPapers 与预览映射各解析一遍）
+    private static var cachedIndexEntries: [MockPaperIndexEntry]?
+    private static let cacheLock = NSLock()
     /// mock-papers/index.json 的全部索引条目（预览映射要用 paperFile/answerFile
     /// 的 filename 与 sourceUrl 把 papers-index 条目对到结构化套卷）。
     static func loadMockIndexEntries() -> [MockPaperIndexEntry] {
+        cacheLock.lock(); defer { cacheLock.unlock() }
+        if let cachedIndexEntries { return cachedIndexEntries }
         guard let url = Bundle.main.url(forResource: "index", withExtension: "json", subdirectory: "mock-papers"),
               let data = try? Data(contentsOf: url),
               let index = try? JSONDecoder().decode(MockPaperIndex.self, from: data) else { return [] }
+        cachedIndexEntries = index.papers
         return index.papers
     }
 

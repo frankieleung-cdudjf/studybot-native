@@ -328,11 +328,11 @@ enum BackupEngine {
         var local = ""
         if !d.localQuestions.isEmpty {
             let items = d.localQuestions.map { q in
-                "{\"id\":\(esc(q.id)),\"subject\":\(esc(q.subject)),\"chapter\":\(esc(q.chapter)),\"type\":\(esc(q.type)),\"stem\":\(esc(q.stem)),\"options\":\(strArray(q.options)),\"answer\":\(esc(q.answer)),\"analysis\":\(esc(q.analysis)),\"score\":\(String(format: "%.2f", q.score)),\"tags\":\(strArray(q.tags)),\"checkpointTags\":\(strArray(q.checkpointTags)),\"sourceFilename\":\(esc(q.sourceFilename)),\"sourceURL\":\(esc(q.sourceURL)),\"ingestedAtEpochMs\":\(q.ingestedAtEpochMs),\"selfMadeAnswer\":\(q.selfMadeAnswer),\"figureNote\":\(esc(q.figureNote ?? "")),\"matchExcluded\":\(q.matchExcluded)}"
+                "{\"id\":\(esc(q.id)),\"subject\":\(esc(q.subject)),\"type\":\(esc(q.type)),\"stem\":\(esc(q.stem)),\"options\":\(strArray(q.options)),\"answer\":\(esc(q.answer)),\"analysis\":\(esc(q.analysis)),\"score\":\(String(format: \"%.2f\", q.score)),\"tags\":\(strArray(q.tags)),\"checkpointTags\":\(strArray(q.checkpointTags)),\"ingestedAtEpochMs\":\(q.ingestedAtEpochMs),\"selfMadeAnswer\":\(q.selfMadeAnswer),\"figureNote\":\(esc(q.figureNote ?? \"\")),\"matchExcluded\":\(q.matchExcluded)}"
             }.joined(separator: ",")
             local = ",\"localQuestions\":[\(items)]"
         }
-        return "{\"favoriteQuestionIds\":\(strArray(d.favoriteQuestionIds)),\"wrongQuestionIds\":\(strArray(d.wrongQuestionIds)),\"favoritePaperIds\":\(strArray(d.favoritePaperIds)),\"studiedModuleIds\":\(intArray(d.studiedModuleIds)),\"questionRefCounts\":\(ref),\"generatedSets\":\(gen),\"textbooks\":\(tb),\"downloadRecords\":\(dl),\"drillRecords\":\(drill),\"browserHistory\":\(hist),\"browserFavorites\":\(strArray(d.browserFavorites)),\"browserTabs\":\(strArray(d.browserTabs)),\"settings\":\(settings)\(local)}"
+        return "{\"favoriteQuestionIds\":\(strArray(d.favoriteQuestionIds)),\"wrongQuestionIds\":\(strArray(d.wrongQuestionIds)),\"favoritePaperIds\":\(strArray(d.favoritePaperIds)),\"studiedModuleIds\":\(intArray(d.studiedModuleIds)),\"questionRefCounts\":\(ref),\"generatedSets\":\(gen),\"textbooks\":\(tb),\"downloadRecords\":\(dl),\"drillRecords\":\(drill),\"browserHistory\":\(hist),\"browserFavorites\":\(strArray(d.browserFavorites)),\"browserTabs\":\(strArray(d.browserTabs))\(local),\"settings\":\(settings)}"
     }
 
     static func checksum(_ d: BackupData) -> String {
@@ -373,7 +373,13 @@ enum BackupEngine {
         d.questionRefCounts = d.questionRefCounts.filter { !$0.key.isEmpty && $0.value > 0 }
         d.generatedSets = d.generatedSets.sorted { $0.createdAtEpochMs > $1.createdAtEpochMs }
         d.textbooks = d.textbooks.sorted { $0.importedAtEpochMs > $1.importedAtEpochMs }
-        d.downloadRecords = d.downloadRecords.sorted { $0.downloadedAtEpochMs > $1.downloadedAtEpochMs }
+        // v10 group 白名单防路径穿越：非白名单 group 归「待入库」，filename 只取末段
+        d.downloadRecords = d.downloadRecords.map { r in
+            var r = r
+            if !["题库", "真题", "浏览器", "待入库"].contains(r.group) { r.group = "待入库" }
+            r.filename = (r.filename as NSString).lastPathComponent
+            return r
+        }.sorted { $0.downloadedAtEpochMs > $1.downloadedAtEpochMs }
         d.drillRecords = d.drillRecords.sorted { $0.finishedAtEpochMs > $1.finishedAtEpochMs }
         d.browserHistory = d.browserHistory.sorted { $0.visitedAtEpochMs > $1.visitedAtEpochMs }
         // 本机题：只认 local- 前缀且题干非空，同 id 取入库时间较新，按时间倒序
@@ -554,6 +560,20 @@ enum BackupStore {
     private static var defaults: UserDefaults { .standard }
     static let searchEngineKey = "browserSearchEngine" // bing | baidu
     static let drillRecordsKey = "drillRecordsBackup"
+
+    /// v10 演练交卷落盘：追加一条记录（同 paperId+时间戳 id），备份导出自动带上。
+    static func recordDrill(paperId: String, score: Int, totalScore: Int) {
+        var list: [BackupDrillRecord] = []
+        if let raw = defaults.data(forKey: drillRecordsKey),
+           let v = try? JSONDecoder().decode([BackupDrillRecord].self, from: raw) { list = v }
+        let now = Int64(Date().timeIntervalSince1970 * 1000)
+        list.insert(BackupDrillRecord(id: "drill-\(paperId)-\(now)", paperId: paperId,
+                                      score: max(0, score), totalScore: max(0, totalScore),
+                                      finishedAtEpochMs: now), at: 0)
+        if let data = try? JSONEncoder().encode(Array(list.prefix(200))) {
+            defaults.set(data, forKey: drillRecordsKey)
+        }
+    }
 
     static func appVersion() -> String {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "未知"

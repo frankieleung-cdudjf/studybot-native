@@ -25,6 +25,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import com.tifen.review.data.BankQuestion
 import com.tifen.review.data.DownloadDirs
 import com.tifen.review.data.Repo
 import com.tifen.review.data.Store
@@ -69,6 +70,9 @@ fun ExerciseScreen() {
     val favs by Store.favFlow(context).collectAsState(initial = emptySet())
     val manifest = remember { loadManifest(context) }
     var downloadState by remember { mutableStateOf<Map<String, String>>(emptyMap()) }
+    // v10：已下载题库包打开解析展示（此前下载后无入口、打不开）
+    var openedTitle by remember { mutableStateOf<String?>(null) }
+    var openedQuestions by remember { mutableStateOf<List<BankQuestion>>(emptyList()) }
 
     val questions = remember(query, typeFilter, Repo.localQuestions) {
         // 本机搜集入库题一并进习题池（图依赖无图、matchExcluded 的不进，避免无图做题）
@@ -134,7 +138,7 @@ fun ExerciseScreen() {
                     }
                     Text(
                         when {
-                            done -> "已下载到应用目录（${file?.length() ?: 0} 字节），结构化解析在 v9.1 接入做题"
+                            done -> "已下载到应用目录（${file?.length() ?: 0} 字节），点「打开」解析做题"
                             state != null -> state
                             entry.downloadUrl == null -> "无下载链接"
                             else -> "未下载"
@@ -142,21 +146,59 @@ fun ExerciseScreen() {
                         style = MaterialTheme.typography.bodySmall
                     )
                     Spacer(Modifier.height(4.dp))
-                    Button(
-                        onClick = {
-                            val url = entry.downloadUrl ?: return@Button
-                            val target = File(DownloadDirs.bankDir(context), "${entry.id}.json")
-                            scope.launch {
-                                downloadState = downloadState + (entry.id to "downloading: 0%")
-                                val ok = downloadFile(url, target) { pct ->
-                                    downloadState = downloadState + (entry.id to "downloading: $pct%")
+                    Row {
+                        if (done) {
+                            Button(
+                                onClick = {
+                                    val target = File(DownloadDirs.bankDir(context), "${entry.id}.json")
+                                    scope.launch {
+                                        val parsed = withContext(Dispatchers.IO) {
+                                            try {
+                                                manifestJson.decodeFromString<List<BankQuestion>>(target.readText())
+                                            } catch (e: Exception) { null }
+                                        }
+                                        if (parsed.isNullOrEmpty()) {
+                                            // 空包/坏包：删文件报错，可重新下载，不假装已下载
+                                            withContext(Dispatchers.IO) { try { target.delete() } catch (_: Exception) { } }
+                                            openedTitle = null; openedQuestions = emptyList()
+                                            downloadState = downloadState + (entry.id to "题库包为空或损坏，已删除，请重新下载")
+                                        } else {
+                                            openedTitle = entry.title
+                                            openedQuestions = parsed
+                                            downloadState = downloadState + (entry.id to "已打开 ${parsed.size} 道（见下方列表）")
+                                        }
+                                    }
+                                },
+                                modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                            ) { Text("打开") }
+                        }
+                        Button(
+                            onClick = {
+                                val url = entry.downloadUrl ?: return@Button
+                                val target = File(DownloadDirs.bankDir(context), "${entry.id}.json")
+                                scope.launch {
+                                    downloadState = downloadState + (entry.id to "downloading: 0%")
+                                    val ok = downloadFile(url, target) { pct ->
+                                        downloadState = downloadState + (entry.id to "downloading: $pct%")
+                                    }
+                                    downloadState = downloadState + (entry.id to if (ok) "下载完成，点「打开」做题" else "下载失败：请检查网络后重试")
                                 }
-                                downloadState = downloadState + (entry.id to if (ok) "下载完成" else "下载失败：请检查网络后重试")
-                            }
-                        },
-                        enabled = !done && entry.downloadUrl != null,
-                        modifier = Modifier.height(44.dp)
-                    ) { Text(if (done) "已下载" else "下载") }
+                            },
+                            enabled = !done && entry.downloadUrl != null,
+                            modifier = Modifier.height(44.dp)
+                        ) { Text(if (done) "已下载" else "下载") }
+                    }
+                }
+            }
+            if (openedTitle != null) {
+                item { SectionTitle("$openedTitle（${openedQuestions.size} 道）") }
+                items(openedQuestions, key = { "pack-" + it.id }) { bq ->
+                    QuestionCard(
+                        q = bq.toDoable(0),
+                        isFav = favs.contains(bq.id),
+                        onToggleFav = { scope.launch { Store.toggleFav(context, bq.id) } },
+                        onWrong = { wrong -> scope.launch { Store.addWrong(context, wrong.id) } }
+                    )
                 }
             }
             item { Spacer(Modifier.height(24.dp)) }
@@ -195,6 +237,13 @@ suspend fun downloadFile(url: String, target: File, onProgress: (Int) -> Unit): 
                             read += n
                             if (total > 0) onProgress(((read * 100) / total).toInt())
                         }
+                    }
+                }
+                // v10：题库 JSON 空包/错误页校验，坏包删文件报失败
+                if (target.name.endsWith(".json")) {
+                    val head = target.readText().trim()
+                    if (head.length <= 2 || !head.startsWith("[")) {
+                        target.delete(); return@withContext false
                     }
                 }
                 true

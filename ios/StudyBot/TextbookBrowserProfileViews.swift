@@ -387,7 +387,10 @@ struct BrowserHomeView: View {
             return
         }
         let filename = url.lastPathComponent.isEmpty ? "download-\(Int(Date().timeIntervalSince1970))" : url.lastPathComponent
-        downloads.startDownload(id: "browser-\(text.hashValue)", title: filename, group: "浏览器",
+        // v10：hashValue 每启动随机，改 FNV-1a 稳定 hash，重启后记录可对上。
+        var fnv: UInt64 = 1469598103934665603
+        for b in text.utf8 { fnv = (fnv ^ UInt64(b)) &* 1099511628211 }
+        downloads.startDownload(id: "browser-\(String(fnv, radix: 16))", title: filename, group: "浏览器",
                                 filename: filename, urlString: text)
         downloadMessage = "已开始下载“\(filename)”，可在“我的 → 下载管理 → 浏览器”查看进度。"
         showDownloadAlert = true
@@ -725,7 +728,30 @@ struct DownloadRecordRow: View {
                     }
                 }
                 Spacer()
+                if state == .downloading {
+                    Button("暂停") { downloads.pauseDownload(id: record.id) }
+                        .buttonStyle(SBGlassCapsuleButtonStyle()).frame(minHeight: 44)
+                } else if state == .paused || state == .failed {
+                    if let url = record.url {
+                        Button(state == .paused ? "继续" : "重试") {
+                            downloads.startDownload(id: record.id, title: record.title,
+                                                    group: record.group, filename: record.filename,
+                                                    urlString: url, size: record.size)
+                        }
+                        .buttonStyle(SBGlassCapsuleButtonStyle()).frame(minHeight: 44)
+                    }
+                }
                 if state == .done {
+                    if record.filename.lowercased().hasSuffix(".json") {
+                        // v10：题库 JSON 在下载管理页也能直接打开做题
+                        NavigationLink(destination: DownloadedPackQuestionsView(pack: ManifestPack(
+                            id: record.id, title: record.title, subject: nil, chapter: nil,
+                            count: nil, structured: nil, file: nil, bytes: record.size,
+                            downloadUrl: record.url)).hideFloatingTabBarOnDetail()) {
+                            Text("打开").font(.subheadline)
+                        }
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
+                    }
                     if record.filename.lowercased().hasSuffix(".pdf") {
                         NavigationLink(destination: LocalPDFView(url: downloads.localURL(for: record), title: record.title)) {
                             Text("打开").font(.subheadline)
@@ -747,9 +773,9 @@ struct DownloadRecordRow: View {
                 SBProportionBar(label: "下载进度", value: Int(progress * 100), total: 100,
                                 tint: .blue, valueText: "\(Int(progress * 100))%")
             } else if state == .paused {
-                Text("已暂停，可在原位置继续下载。").font(.caption).foregroundStyle(.secondary)
+                Text("已暂停，点右侧「继续」恢复下载。").font(.caption).foregroundStyle(.secondary)
             } else if state == .failed {
-                Text("下载失败，可在原位置重试。").font(.caption).foregroundStyle(.red)
+                Text("下载失败，点右侧「重试」。").font(.caption).foregroundStyle(.red)
             } else if state == .done {
                 Text("已下载完成").font(.caption).foregroundStyle(.secondary)
             }

@@ -160,15 +160,14 @@ object BackupEngine {
         val settings = "{\"apiProvider\":${esc(d.settings.apiProvider)},\"apiModel\":${esc(d.settings.apiModel)},\"searchEngine\":${esc(d.settings.searchEngine)}}"
         // 本机题为空时 canonical 与旧版逐字一致（旧备份 checksum 不失效）；
         // 非空时在 settings 前插入 localQuestions 字段参与校验。
+        // v10 canonical 统一：双端共同字段集、score 固定 %.2f、localQuestions 在 settings 前
         val local = if (d.localQuestions.isEmpty()) "" else
             ",\"localQuestions\":" + d.localQuestions.joinToString(",", "[", "]") { q ->
                 "{\"id\":${esc(q.id)},\"subject\":${esc(q.subject)},\"type\":${esc(q.type)}," +
                     "\"stem\":${esc(q.stem)},\"options\":${strArray(q.options)},\"answer\":${esc(q.answer)}," +
-                    "\"analysis\":${esc(q.analysis)},\"score\":${q.score},\"tags\":${strArray(q.tags)}," +
-                    "\"checkpointTags\":${strArray(q.checkpointTags)},\"source\":${esc(q.source)}," +
-                    "\"sourceFile\":${esc(q.sourceFile)},\"ingestedAtEpochMs\":${q.ingestedAtEpochMs}," +
-                    "\"selfMadeAnswer\":${q.selfMadeAnswer},\"figureDependent\":${q.figureDependent}," +
-                    "\"figure\":${esc(q.figure)},\"figureNote\":${esc(q.figureNote)},\"matchExcluded\":${q.matchExcluded}}"
+                    "\"analysis\":${esc(q.analysis)},\"score\":${String.format(java.util.Locale.US, "%.2f", q.score)},\"tags\":${strArray(q.tags)}," +
+                    "\"checkpointTags\":${strArray(q.checkpointTags)},\"ingestedAtEpochMs\":${q.ingestedAtEpochMs}," +
+                    "\"selfMadeAnswer\":${q.selfMadeAnswer},\"figureNote\":${esc(q.figureNote)},\"matchExcluded\":${q.matchExcluded}}"
             }
         return "{\"favoriteQuestionIds\":${strArray(d.favoriteQuestionIds)},\"wrongQuestionIds\":${strArray(d.wrongQuestionIds)},\"favoritePaperIds\":${strArray(d.favoritePaperIds)},\"studiedModuleIds\":${intArray(d.studiedModuleIds)},\"questionRefCounts\":$ref,\"generatedSets\":$gen,\"textbooks\":$tb,\"downloadRecords\":$dl,\"drillRecords\":$drill,\"browserHistory\":$hist,\"browserFavorites\":${strArray(d.browserFavorites)},\"browserTabs\":${strArray(d.browserTabs)}$local,\"settings\":$settings}"
     }
@@ -206,7 +205,13 @@ object BackupEngine {
             questionRefCounts = input.questionRefCounts.filterKeys { it.isNotEmpty() }.filterValues { it > 0 },
             generatedSets = input.generatedSets.sortedByDescending { it.createdAtEpochMs },
             textbooks = input.textbooks.sortedByDescending { it.importedAtEpochMs },
-            downloadRecords = input.downloadRecords.sortedByDescending { it.downloadedAtEpochMs },
+            // v10 group 白名单防路径穿越
+            downloadRecords = input.downloadRecords.map { r ->
+                r.copy(
+                    group = if (r.group in setOf("题库", "真题", "浏览器", "待入库")) r.group else "待入库",
+                    filename = r.filename.substringAfterLast('/').substringAfterLast('\\')
+                )
+            }.sortedByDescending { it.downloadedAtEpochMs },
             drillRecords = input.drillRecords.sortedByDescending { it.finishedAtEpochMs },
             browserHistory = input.browserHistory.sortedByDescending { it.visitedAtEpochMs },
             localQuestions = LocalBank.sanitize(input.localQuestions)

@@ -254,6 +254,10 @@ continue
 progress("正在处理「\(record.title)」…")
 do {
 let extracted = try await extractText(url: url, provider: provider)
+if let note = extracted.note {
+progress(note)
+results.append(CollectItemResult(title: record.title, ingested: false, reason: note))
+}
 let chunks = chunkText(extracted.text)
 var fileQuestions = 0
 for (idx, chunk) in chunks.enumerated() {
@@ -308,7 +312,7 @@ return results
 
 // MARK: 文本抽取（PDFKit / OCR / 豆包视觉）
 
-private struct Extracted { var text: String; var imageBase64: String?}
+private struct Extracted { var text: String; var imageBase64: String?; var note: String? = nil }
 
 private static func extractText(url: URL, provider: String) async throws -> Extracted {
 let ext = url.pathExtension.lowercased()
@@ -343,8 +347,12 @@ ocrParts.append(t)
 }
 }
 let ocrText = ocrParts.joined(separator: "\n")
+// v10 扫描 PDF 超 6 页明示只处理前 6 页，不静默截断
+let truncNote = doc.pageCount > 6
+? "扫描版 PDF 共 \(doc.pageCount) 页，本次只 OCR 前 6 页，第 7 页起未处理（可拆分后分批导入）。"
+: nil
 if ocrText.trimmingCharacters(in:.whitespacesAndNewlines).count >= 40 {
-return Extracted(text: ocrText, imageBase64: firstImageB64)
+return Extracted(text: ocrText, imageBase64: firstImageB64, note: truncNote)
 }
 if let firstImageB64 {
 return Extracted(text: "（扫描版 PDF，OCR 无有效文本，请直接看图转录）",
@@ -663,9 +671,7 @@ Text(r.reason).font(.caption).foregroundStyle(.secondary)
 .hideFloatingTabBarOnDetail()
 .onAppear {
 refreshLocalCount()
-if selectedIds.isEmpty {
-selectedIds = Set(pending.filter { downloads.isDownloaded(id: $0.id) }.map { $0.id})
-}
+// v10 取消自动全选：默认不选，用户逐个勾（防误转录整批文件）
 }
 .sheet(isPresented: $showBrowser) {
 NavigationStack {
@@ -673,7 +679,7 @@ BrowserHomeView(initialQuery: CollectIngestService.searchTemplate(subject: subje
 }
 .sbSheetStyle()
 .onDisappear {
-selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id) }.map { $0.id})
+// 浏览器新下载的文件不自动勾选，回列表手动勾
 }
 }
 .fileImporter(isPresented: $showImporter,
@@ -683,9 +689,9 @@ switch result {
 case .success(let urls):
 var ok = 0
 for url in urls {
-if downloads.registerImportedFile(url) != nil { ok += 1 }
+if let rec = downloads.registerImportedFile(url) { ok += 1; selectedIds.insert(rec.id) }
 }
-selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id) }.map { $0.id})
+// v10 只勾本次新增导入的文件，不全选存量
 message = ok == urls.count
 ? "已导入 \(ok) 个文件到待入库。"
 : "导入 \(ok)/\(urls.count) 个文件，其余读取失败。"

@@ -1146,14 +1146,18 @@ private class True3DRenderer : GLSurfaceView.Renderer {
              normals, roughness, metalness, emissive)
 
     /** B0 材质预设（与 iOS benchMaterial 同名同参）：返回 (roughness, metalness, emissive)。 */
-    private fun b0Mat(mat: String): Triple<Float, Float, Float> = when (mat) {
-        "glass" -> Triple(0.08f, 0f, 0f)
-        "liquid" -> Triple(0.15f, 0f, 0f)
-        "metal" -> Triple(0.28f, 0.9f, 0f)
-        "rubber" -> Triple(0.9f, 0f, 0f)
-        "ceramic" -> Triple(0.35f, 0f, 0f)
-        "flame", "gas" -> Triple(0.5f, 0f, 1f)
-        else -> Triple(0.5f, 0.05f, 0f) // plastic
+    private fun b0Mat(mat: String, type: String = ""): Triple<Float, Float, Float> {
+        // v10 flame 降级：只保留锥形真火焰/细杆轨迹，实体降 plastic（与 iOS 一致）
+        val effective = if (mat == "flame" && type != "cone" && type != "rod") "plastic" else mat
+        return when (effective) {
+            "glass" -> Triple(0.08f, 0f, 0f)
+            "liquid" -> Triple(0.10f, 0f, 0f)
+            "metal" -> Triple(0.22f, 0.9f, 0f)
+            "rubber" -> Triple(0.9f, 0f, 0f)
+            "ceramic" -> Triple(0.30f, 0f, 0f)
+            "flame", "gas" -> Triple(0.5f, 0f, 1f)
+            else -> Triple(0.42f, 0.05f, 0f) // plastic
+        }
     }
 
     private fun lineDraw(
@@ -4106,7 +4110,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                         "torus" -> if (size.size >= 2) b.torus(size[0].toFloat(), size[1].toFloat())
                     }
                     if (b.tris.isNotEmpty()) {
-                        val bm = b0Mat(part.mat)
+                        val bm = b0Mat(part.mat, part.type)
                         out += triDraw(b.tris.toFloatArray(), b.normals.toFloatArray(), col, alpha.toFloat(),
                                        model = modelMat(pos, part.rot, scale),
                                        roughness = bm.first, metalness = bm.second, emissive = bm.third)
@@ -4133,7 +4137,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                           floatArrayOf(bb[0].toFloat(), bb[1].toFloat(), bb[2].toFloat()),
                           (size.firstOrNull() ?: 0.04).toFloat())
                     if (b.tris.isNotEmpty()) {
-                        val bm2 = b0Mat(part.mat)
+                        val bm2 = b0Mat(part.mat, part.type)
                     out += triDraw(b.tris.toFloatArray(), b.normals.toFloatArray(), col, alpha.toFloat(),
                                    roughness = bm2.first, metalness = bm2.second, emissive = bm2.third)
                     }
@@ -4147,7 +4151,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     if (pts.size >= 3) {
                         val b = MeshBuilder()
                         for (i in 1 until pts.size - 1) b.tri(pts[0], pts[i], pts[i + 1])
-                        val bm2 = b0Mat(part.mat)
+                        val bm2 = b0Mat(part.mat, part.type)
                         out += triDraw(b.tris.toFloatArray(), b.normals.toFloatArray(), col,
                                        alpha.toFloat(), roughness = bm2.first,
                                        metalness = bm2.second, emissive = bm2.third)
@@ -4164,7 +4168,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                               (size.firstOrNull() ?: 0.05).toFloat())
                     }
                     if (b.tris.isNotEmpty()) {
-                        val bm2 = b0Mat(part.mat)
+                        val bm2 = b0Mat(part.mat, part.type)
                     out += triDraw(b.tris.toFloatArray(), b.normals.toFloatArray(), col, alpha.toFloat(),
                                    roughness = bm2.first, metalness = bm2.second, emissive = bm2.third)
                     }

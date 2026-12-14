@@ -1241,7 +1241,9 @@ struct MathNodeView: View {
         case .fraction(let num, let den):
             // 横线只覆盖分子/分母较宽者：不用贪婪 Rectangle 撑满整行，
             // 以 VStack 自身宽度（=较宽一行）为横线长度，居中紧凑。禁斜杠式。
-            VStack(spacing: 3) {
+            // v10：横杠作 VStack 中间行（嵌套分数分子/分母不等高时 overlay 居中会错位）；
+            // 横杠宽度由 VStack 固有宽（分子/分母较宽者）决定，只覆盖分子分母。
+            VStack(spacing: 2) {
                 HStack(spacing: 0) {
                     ForEach(Array(num.enumerated()), id: \.offset) { _, child in
                         MathNodeView(node: child, fontSize: fontSize * 0.85,
@@ -1249,6 +1251,7 @@ struct MathNodeView: View {
                     }
                 }
                 .frame(minHeight: fontSize * 0.98)
+                Rectangle().fill(color).frame(height: 1)
                 HStack(spacing: 0) {
                     ForEach(Array(den.enumerated()), id: \.offset) { _, child in
                         MathNodeView(node: child, fontSize: fontSize * 0.85,
@@ -1258,9 +1261,6 @@ struct MathNodeView: View {
                 .frame(minHeight: fontSize * 0.98)
             }
             .padding(.horizontal, 3)
-            .overlay(alignment: .center) {
-                Rectangle().fill(color).frame(height: 1)
-            }
             .fixedSize(horizontal: true, vertical: false)
         case .sqrt(let children):
             // 根号带横线且横线覆盖全部被开方数：√ 字形按内容高度放大
@@ -1374,8 +1374,25 @@ struct MathNodeView: View {
 // Text(renderMixed) 且 plain 已无斜杠分数，点开详情即富排版。
 
 struct RichMathText: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     var text: String
     var fontSize: CGFloat
+
+    /// v10 Dynamic Type：按系统字号档缩放（上限 1.6 倍，防公式爆版）。
+    private var scaledFontSize: CGFloat {
+        let factor: CGFloat
+        switch dynamicTypeSize {
+        case .xSmall: factor = 0.85
+        case .small: factor = 0.92
+        case .medium: factor = 0.97
+        case .large: factor = 1.0
+        case .xLarge: factor = 1.12
+        case .xxLarge: factor = 1.24
+        case .xxxLarge: factor = 1.36
+        default: factor = 1.6 // accessibility 档封顶
+        }
+        return fontSize * min(factor, 1.6)
+    }
     var bold: Bool
     var color: Color
 
@@ -1389,12 +1406,12 @@ struct RichMathText: View {
 
     var body: some View {
         let atoms = RichMathAtomizer.atoms(from: text)
-        RichFlowLayout(lineSpacing: max(4, fontSize * 0.35),
-                       emptyLineHeight: fontSize * 1.25) {
+        RichFlowLayout(lineSpacing: max(4, scaledFontSize * 0.35),
+                       emptyLineHeight: scaledFontSize * 1.25) {
             ForEach(atoms) { atom in
                 atomView(atom)
                     .layoutValue(key: RichSpaceBeforeKey.self,
-                                 value: atom.spaceBefore ? fontSize * 0.28 : 0)
+                                 value: atom.spaceBefore ? scaledFontSize * 0.28 : 0)
                     .layoutValue(key: RichLineBreakKey.self,
                                  value: atom.isLineBreak)
             }
@@ -1408,11 +1425,11 @@ struct RichMathText: View {
         switch atom.kind {
         case .text(let s):
             Text(s)
-                .font(.system(size: fontSize, weight: bold ? .bold : .regular))
+                .font(.system(size: scaledFontSize, weight: bold ? .bold : .regular))
                 .foregroundStyle(color)
                 .fixedSize(horizontal: true, vertical: false)
         case .node(let node):
-            MathNodeView(node: node, fontSize: fontSize,
+            MathNodeView(node: node, fontSize: scaledFontSize,
                          weight: bold ? .bold : .regular, color: color)
         case .lineBreak:
             Color.clear.frame(width: 0, height: 0)

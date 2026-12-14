@@ -174,6 +174,7 @@ struct DownloadedPackQuestionsView: View {
                     EmptyStateView(text: parseError, systemImage: "exclamationmark.triangle")
                     if let url = pack.downloadUrl {
                         Button("重新下载该题库包") {
+                            downloads.deleteDownload(id: pack.id)
                             downloads.startDownload(id: pack.id, title: pack.title, group: "题库",
                                                     filename: "\(pack.id).json", urlString: url, size: pack.bytes)
                         }
@@ -203,10 +204,11 @@ struct DownloadedPackQuestionsView: View {
             return
         }
         // 先按向量库同形解析，再按通用结构解析
-        if let list = try? JSONDecoder().decode([VectorQuestion].self, from: data) {
+        if let list = try? JSONDecoder().decode([VectorQuestion].self, from: data), !list.isEmpty {
             questions = list.map { PracticeQuestion(vector: $0) }
             return
         }
+        // v10：空数组（如旧 chitoh 0 题包 "[]")落 parseError，不再无限转圈。
         if let list = try? JSONDecoder().decode([PackQuestion].self, from: data) {
             questions = list.compactMap { $0.asPractice }
             if !questions.isEmpty { return }

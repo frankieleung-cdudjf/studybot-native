@@ -102,6 +102,9 @@ final class TabBarVisibility: ObservableObject {
     var isDetailPresented: Bool { !detailPresenters.isEmpty }
     var isTabBarHidden: Bool { isHidden || isDetailPresented }
 
+    /// v10：切 Tab 时重置滚动隐藏态，避免上一 Tab 的收起残留到新 Tab。
+    func resetForTabChange() { isHidden = false; lastOffset = 0 }
+
     func presentDetail(_ id: UUID) { detailPresenters.insert(id) }
     func dismissDetail(_ id: UUID) { detailPresenters.remove(id) }
 

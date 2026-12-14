@@ -1271,6 +1271,18 @@ struct True3DSceneView: UIViewRepresentable {
             lbl(model.data.scene == "electro3d" ? "e⁻/离子定向移动 · 气体↑"
                 : "气泡↑ · 沉淀生成 · 气体逸出", -1.55, 3.35)
         case "mol3d", "lattice3d":
+            // v10：石墨/金刚石/共价晶格不是离子晶体，不画离子迁移（概念错误）；
+            // 只保留电子云示意与层间/键合标注。
+            if model.data.scene == "lattice3d" &&
+                ["graphite", "diamond", "crystal"].contains(model.data.shape ?? "") {
+                for i in 0..<6 {
+                    let a = (t * 2 + Double(i) / 6) * 2 * Double.pi
+                    dot(1.65 * cos(a), 0.55 * sin(a), 1.65 * sin(a), 0.07, cyan)
+                }
+                lbl(model.data.shape == "graphite" ? "层间范德华力 · 层内共价键"
+                    : "共价键三维网状结构", -1.5, 2.1)
+                break
+            }
             // 电子绕核运动 + 离子迁移（微观粒子有身份、有轨迹）
             for i in 0..<6 {
                 let a = (t * 2 + Double(i) / 6) * 2 * Double.pi
@@ -4580,26 +4592,30 @@ struct True3DSceneView: UIViewRepresentable {
         m.diffuse.contents = benchColor(color)
         m.transparency = CGFloat(alpha)
         if alpha < 1 { m.writesToDepthBuffer = false; m.fresnelExponent = 2.0 }
-        switch part.mat {
+        // v10 材质再分配：flame 此前被滥用到球/盒/杆等实体（constant 自发光=平面假感）；
+        // 只保留给锥形真火焰与细杆轨迹/场线，其余实体降为 plastic PBR 有光影。
+        let effectiveMat = (part.mat == "flame" && part.type != "cone" && part.type != "rod")
+            ? "plastic" : part.mat
+        switch effectiveMat {
         case "glass":
             m.roughness.contents = 0.08; m.metalness.contents = 0.0
             m.isDoubleSided = true
         case "liquid":
-            m.roughness.contents = 0.15; m.metalness.contents = 0.0
+            m.roughness.contents = 0.10; m.metalness.contents = 0.0
         case "metal":
-            m.roughness.contents = 0.28; m.metalness.contents = 0.9
+            m.roughness.contents = 0.22; m.metalness.contents = 0.9
         case "rubber":
             m.roughness.contents = 0.9; m.metalness.contents = 0.0
         case "ceramic":
-            m.roughness.contents = 0.35; m.metalness.contents = 0.0
+            m.roughness.contents = 0.30; m.metalness.contents = 0.0
         case "flame", "gas":
             m.lightingModel = .constant
             m.emission.contents = benchColor(color)
             m.isDoubleSided = true
         default: // plastic
-            m.roughness.contents = 0.5; m.metalness.contents = 0.05
+            m.roughness.contents = 0.42; m.metalness.contents = 0.05
         }
-        if highlight && part.mat != "glass" {
+        if highlight && effectiveMat != "glass" {
             m.emission.contents = UIColor(red: 0.45, green: 0.32, blue: 0.05, alpha: 1)
         }
         return m

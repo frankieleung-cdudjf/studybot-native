@@ -9,6 +9,8 @@ import kotlinx.serialization.encoding.Decoder
 import kotlinx.serialization.encoding.Encoder
 import kotlinx.serialization.json.JsonDecoder
 import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonPrimitive
 
 // ---------- 复习目录：review-catalog.json ----------
@@ -306,6 +308,24 @@ object FlexibleIntSerializer : KSerializer<Int> {
     }
 }
 
+/**
+ * v10 figure 容错：数据里既有单图字符串、也有多图数组、也可能缺失/null；
+ * 严格 String 解码会让整包题库打开失败。数组拼接为一段 SVG 串，缺失为空。
+ */
+object FlexibleFigureSerializer : KSerializer<String> {
+    override val descriptor: SerialDescriptor =
+        PrimitiveSerialDescriptor("FlexibleFigure", PrimitiveKind.STRING)
+    override fun serialize(encoder: Encoder, value: String) = encoder.encodeString(value)
+    override fun deserialize(decoder: Decoder): String {
+        val input = decoder as? JsonDecoder ?: return decoder.decodeString()
+        return when (val el = input.decodeJsonElement()) {
+            is JsonPrimitive -> if (el is JsonNull) "" else el.content
+            is JsonArray -> el.joinToString("") { (it as? JsonPrimitive)?.content ?: "" }
+            else -> ""
+        }
+    }
+}
+
 @Serializable
 data class StructuredQuestion(
     val id: String,
@@ -328,6 +348,7 @@ data class StructuredQuestion(
     val checkpointTags: List<String> = emptyList(),
     val source: String = "",
     // 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段走默认值）
+    @Serializable(with = FlexibleFigureSerializer::class)
     val figure: String = "",
     // 缺图/缺材料说明（2026-12-13「见原卷」清零：无法重绘随题标注原因）
     val figureNote: String = "",
@@ -408,6 +429,7 @@ data class BankQuestion(
     val answer: String = "",
     val analysis: String = "",
     val source: String = "",
+    @Serializable(with = FlexibleFigureSerializer::class)
     val figure: String = ""
 )
 
