@@ -268,7 +268,7 @@ fun TopicHubScreen(navigate: (Route) -> Unit) {
                                 if (dataTopic != null) TagChip("含数据专题", Color(0xFF60A5FA))
                             }
                         }
-                        FavStar(topic.id in Favorites.topics) { Favorites.toggleTopic(topic.id) }
+                        FavStar(topic.id in Favorites.topics, onToggle = { Favorites.toggleTopic(topic.id) })
                         Text("›", color = Palette.Faint, fontSize = 24.sp)
                     }
                 }
@@ -289,7 +289,7 @@ fun TopicHubScreen(navigate: (Route) -> Unit) {
                                     lineHeight = 19.sp, maxLines = 2)
                             }
                         }
-                        FavStar(topic.id in Favorites.topics) { Favorites.toggleTopic(topic.id) }
+                        FavStar(topic.id in Favorites.topics, onToggle = { Favorites.toggleTopic(topic.id) })
                         Text("›", color = Palette.Faint, fontSize = 24.sp)
                     }
                 }
@@ -328,7 +328,7 @@ fun TopicDetailScreen(id: String, navigate: (Route) -> Unit) {
                                 fontSize = 13.sp, lineHeight = 19.sp)
                         }
                     }
-                    FavStar(id in Favorites.topics) { Favorites.toggleTopic(id) }
+                    FavStar(id in Favorites.topics, onToggle = { Favorites.toggleTopic(id) })
                 }
             }
         }

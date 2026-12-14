@@ -418,9 +418,9 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
             "我的收藏",
             "共 ${Favorites.totalCount()} 条 · 本地保存 · 设置页可 JSON 导出/导入合并"
         )
-        CategoryCapsules(tabs, tabs[tabIndex.coerceIn(0, tabs.lastIndex)]) { selected ->
+        CategoryCapsules(tabs, tabs[tabIndex.coerceIn(0, tabs.lastIndex)], onSelect = { selected ->
             tabIndex = tabs.indexOf(selected).coerceAtLeast(0)
-        }
+        })
         Spacer(Modifier.height(12.dp))
         when (tabIndex) {
             0 -> {
@@ -494,7 +494,7 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
                                                 fontSize = 13.sp, lineHeight = 18.sp, maxLines = 2)
                                         }
                                     }
-                                    FavStar(true) { Favorites.toggleTopic(topic.id) }
+                                    FavStar(true, onToggle = { Favorites.toggleTopic(topic.id) })
                                 }
                             }
                         }

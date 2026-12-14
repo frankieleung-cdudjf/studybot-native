@@ -1,5 +1,6 @@
 package com.tifen.chem
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -15,6 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -23,6 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -165,14 +168,13 @@ private fun preparationReactions(c: Compound): List<CompoundReaction> {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun DetailSection(title: String, accent: androidx.compose.ui.graphics.Color = Palette.Mint,
+private fun DetailSection(title: String, accent: Color = Palette.Mint,
                           content: @Composable () -> Unit) {
     PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
         Column {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(width = 4.dp, height = 17.dp)
-                    .androidx.compose.foundation.background(accent,
-                        androidx.compose.foundation.shape.RoundedCornerShape(2.dp)))
+                    .background(accent, RoundedCornerShape(2.dp)))
                 Spacer(Modifier.size(8.dp))
                 Text(title, color = accent, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold,
                     maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -292,7 +294,7 @@ fun CompoundDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                     commonReactions.forEachIndexed { i, r ->
                         if (i > 0) {
                             Box(Modifier.fillMaxWidth().height(1.dp)
-                                .androidx.compose.foundation.background(Palette.Stroke))
+                                .background(Palette.Stroke))
                         }
                         ReactionEntry(r, navigate = navigate)
                     }

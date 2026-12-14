@@ -89,6 +89,7 @@ fun searchSubstances(query: String, limit: Int = 30): List<SubstanceHit> {
     ).take(limit)
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SubstanceHubScreen(navigate: (Route) -> Unit) {
     var query by remember { mutableStateOf("") }
