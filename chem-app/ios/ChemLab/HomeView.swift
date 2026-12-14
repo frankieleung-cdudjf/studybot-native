@@ -31,8 +31,9 @@ struct HomeView: View {
                 header.staggered(0)
                 searchSection.staggered(1)
                 gridSection.staggered(2)
-                if !commonCompounds.isEmpty { compoundsSection.staggered(3) }
-                if !commonExperiments.isEmpty { experimentsSection.staggered(4) }
+                industrialSection.staggered(3)
+                if !commonCompounds.isEmpty { compoundsSection.staggered(4) }
+                if !commonExperiments.isEmpty { experimentsSection.staggered(5) }
                 if let loadError = store.loadError {
                     Text(loadError)
                         .font(.footnote)
@@ -104,6 +105,7 @@ struct HomeView: View {
                 statChip("\(Experiment3DCatalog.coveredCount) 个实验 3D")
                 statChip("\(checkpointTotal) 个考点")
                 statChip("\(QuestionStore.shared.questions.count) 道例题")
+                statChip("\(IndustrialStore.shared.themes.count) 个工业主题")
             }
         }
         .padding(20)
@@ -255,6 +257,48 @@ struct HomeView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(PressableStyle(scale: 0.94))
+    }
+
+    // MARK: 工业反应专区入口（主题 3D 全过程 + 高考流程题库）
+
+    private var industrialSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionTitle(title: "工业反应专区",
+                         subtitle: "制碱 · 合成氨 · 硫酸 · 氯碱 · 海水提镁等主题与流程题")
+            NavigationLink {
+                IndustrialHubView()
+            } label: {
+                HStack(spacing: 14) {
+                    Image(systemName: "factory.fill")
+                        .font(.title2).foregroundStyle(.white)
+                        .frame(width: 56, height: 56)
+                        .background(.white.opacity(0.22),
+                                    in: RoundedRectangle(cornerRadius: 17,
+                                                         style: .continuous))
+                    VStack(alignment: .leading, spacing: 5) {
+                        Text("工业主题 3D 全过程 + 高考流程题库")
+                            .font(.headline).foregroundStyle(.white)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text("\(IndustrialStore.shared.themes.count) 个主题逐步生成装置 · \(IndustrialStore.shared.questions.count) 道流程题（真题 \(IndustrialStore.shared.realQuestionCount) · 模拟 \(IndustrialStore.shared.mockQuestionCount)）· 仪器作用与考场视角解析")
+                            .font(.footnote).foregroundStyle(.white.opacity(0.9))
+                            .lineSpacing(3)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 4)
+                    Image(systemName: "play.circle.fill")
+                        .font(.title2).foregroundStyle(.white)
+                }
+                .padding(16)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Theme.tileGradient(3),
+                            in: RoundedRectangle(cornerRadius: 24,
+                                                 style: .continuous))
+                .shadow(color: .orange.opacity(0.30), radius: 14, x: 0, y: 7)
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(PressableStyle(scale: 0.97))
+            .accessibilityLabel("打开工业反应专区")
+        }
     }
 
     // MARK: 常用物质横滑（点开直达物质中心）

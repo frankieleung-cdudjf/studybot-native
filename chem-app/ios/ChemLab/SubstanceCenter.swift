@@ -982,12 +982,13 @@ struct ReactionDetailView: View {
                 BulletSection(title: "高考考点", icon: "target",
                               items: item.examPoints).staggered(6)
                 models3DSection.staggered(7)
-                relatedReactionsSection.staggered(8)
+                processAnalysisSection.staggered(8)
+                relatedReactionsSection.staggered(9)
                 QuestionSectionView(
                     subtitle: "按本反应及参与物质匹配 · 选择题点选判对错，解答题分步展开",
                     questions: QuestionStore.shared.forReaction(item),
                     generalFallback: QuestionStore.shared.general())
-                    .staggered(9)
+                    .staggered(10)
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
@@ -1123,6 +1124,17 @@ struct ReactionDetailView: View {
                 .fixedSize(horizontal: false, vertical: true)
         }
         .chemCard()
+    }
+
+    // MARK: 全过程详情解析（与反应 3D 场景下方解析区同源）
+
+    private var processAnalysisSection: some View {
+        let scene = ReactionSceneFactory.make(for: item)
+        let analysis = ProcessAnalysisFactory.forReaction(
+            item, apparatus: scene.experiment.apparatus)
+        return ProcessAnalysisSection(
+            subtitle: "反应 3D 模型内仅简标，仪器作用、产物与考场视角在此逐条讲清",
+            steps: analysis.steps, examAngles: analysis.angles)
     }
 
     // MARK: 关联 3D 模型（分子 / 实验装置）

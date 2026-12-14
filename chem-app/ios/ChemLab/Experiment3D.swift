@@ -174,6 +174,10 @@ struct Experiment3DView: View {
         ScrollView {
             LazyVStack(spacing: 14) {
                 sceneCard
+                // 3D 下方全过程详情解析区：模型内仅仪器简标，仪器作用/
+                // 操作/现象/产物/方程式与考场视角 examAngles 在下方分步卡
+                // （实验 3D 与反应 3D 场景共用，与 3D 当前步同步、点卡跳步）
+                processAnalysisSection
                 // 图示下方：完整方程式 + 离子方程式 + 现象对应
                 EquationListSection(title: "反应方程式", items: equations.chemical,
                                     emptyNote: equations.physicalNote)
@@ -213,6 +217,21 @@ struct Experiment3DView: View {
                 }
             }
         }
+    }
+
+    private var processAnalysisSection: some View {
+        let analysis = ProcessAnalysisFactory.forExperiment(
+            item, equations: equations)
+        return ProcessAnalysisSection(
+            steps: analysis.steps, examAngles: analysis.angles,
+            currentStep: step,
+            onSelectStep: { index in
+                playing = false
+                withAnimation(.spring(response: 0.42, dampingFraction: 0.78)) {
+                    step = index
+                    syncProgress()
+                }
+            })
     }
 
     private var sceneCard: some View {

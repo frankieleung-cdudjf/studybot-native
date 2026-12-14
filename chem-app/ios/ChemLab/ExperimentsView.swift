@@ -232,20 +232,28 @@ struct ExperimentDetailView: View {
     private var apparatusSection: some View {
         if !item.apparatus.isEmpty {
             VStack(alignment: .leading, spacing: 10) {
-                Label("仪器与药品", systemImage: "shippingbox")
+                Label("仪器与药品 · 作用标注", systemImage: "shippingbox")
                     .font(.headline)
                     .foregroundStyle(Theme.teal)
-                LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 8)],
-                          alignment: .leading, spacing: 8) {
-                    ForEach(Array(item.apparatus.enumerated()), id: \.offset) { _, name in
+                // 仪器作用逐条标注（与 3D 下方解析区同源词典）
+                ForEach(Array(item.apparatus.enumerated()), id: \.offset) { _, name in
+                    HStack(alignment: .top, spacing: 12) {
                         Text(name)
-                            .font(.subheadline)
-                            .multilineTextAlignment(.center)
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                            .padding(.horizontal, 6)
-                            .background(Theme.teal.opacity(0.10),
-                                        in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(Theme.teal)
+                            .frame(width: 104, alignment: .leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(ApparatusRoleCatalog.role(for: name))
+                            .font(.subheadline).foregroundStyle(.secondary)
+                            .lineSpacing(3)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 0)
                     }
+                    .padding(10)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Theme.teal.opacity(0.07),
+                                in: RoundedRectangle(cornerRadius: 12,
+                                                     style: .continuous))
                 }
             }
             .chemCard()
