@@ -821,8 +821,7 @@ enum ParticleKit {
 
     static func system(_ spec: Spec) -> SCNParticleSystem {
         let ps = SCNParticleSystem()
-        ps.birthRate = spec.birthRate
-            * CGFloat(RenderSettings.shared.particleScale)
+        ps.birthRate = spec.birthRate * CGFloat(RenderSettings.shared.particleScale)
         ps.particleLifeSpan = spec.lifeSpan
         ps.particleLifeSpanVariation = spec.lifeSpan * 0.45
         ps.particleVelocity = spec.velocity
