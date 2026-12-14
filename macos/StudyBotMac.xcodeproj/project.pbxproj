@@ -1,0 +1,254 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		CC53EEFB3D6C3748DD3467A9 = {isa = PBXBuildFile; fileRef = 9E5C57E64CFC6AA69AFEE15E; };
+		88E52DB428FB84B58B8A5CB5 = {isa = PBXBuildFile; fileRef = 5B0D7F785B5F125816677B52; };
+		2CFF80B8474761579F6FB48A = {isa = PBXBuildFile; fileRef = B3D52017FDE185A582EB0164; };
+		C87ABFDCC797AD7FAFCB046F = {isa = PBXBuildFile; fileRef = 148457CA2984AD20F6E277F2; };
+		55A3CFA61244F2E42A91B6A5 = {isa = PBXBuildFile; fileRef = CE325545868D151A83790A82; };
+		0B8B17EDEF880B543114329C = {isa = PBXBuildFile; fileRef = DCB1CA7AE2633212F7A23E2C; };
+		14939A4B37955FF8A77EBB8E = {isa = PBXBuildFile; fileRef = DF735F217FD7D7D774835C9C; };
+		8A249AC80E98EDEB082552F5 = {isa = PBXBuildFile; fileRef = C002DA7F611E642982A9D205; };
+		9C1A067E670ED23A51F381CA = {isa = PBXBuildFile; fileRef = E9A952CC3083B0A9B2439D18; };
+		8C9D9F751167EA9BD8279FEF = {isa = PBXBuildFile; fileRef = F2EC5EFDD4BB4F28753ECBA9; };
+		EA679F88DA48EF1422AAAE5C = {isa = PBXBuildFile; fileRef = 305B5BD0A4E58A3F75AF4C35; };
+		9E5C57E64CFC6AA69AFEE15E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyBotMacApp.swift; path = StudyBotMacApp.swift; sourceTree = "<group>"; };
+		5B0D7F785B5F125816677B52 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
+		B3D52017FDE185A582EB0164 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataStore.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		148457CA2984AD20F6E277F2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CE325545868D151A83790A82 = {isa = PBXFileReference; lastKnownFileType = text.json; name = review-catalog.json; path = review-catalog.json; sourceTree = "<group>"; };
+		DCB1CA7AE2633212F7A23E2C = {isa = PBXFileReference; lastKnownFileType = text.json; name = formulas.json; path = formulas.json; sourceTree = "<group>"; };
+		DF735F217FD7D7D774835C9C = {isa = PBXFileReference; lastKnownFileType = text.json; name = vector-bank.json; path = vector-bank.json; sourceTree = "<group>"; };
+		C002DA7F611E642982A9D205 = {isa = PBXFileReference; lastKnownFileType = text.json; name = question-manifest.json; path = question-manifest.json; sourceTree = "<group>"; };
+		E9A952CC3083B0A9B2439D18 = {isa = PBXFileReference; lastKnownFileType = folder; name = exercise-packs; path = exercise-packs; sourceTree = "<group>"; };
+		F2EC5EFDD4BB4F28753ECBA9 = {isa = PBXFileReference; lastKnownFileType = folder; name = demo-packs; path = demo-packs; sourceTree = "<group>"; };
+		C3AF60BE4902CD7F19170C3E = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
+		305B5BD0A4E58A3F75AF4C35 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		F5BF48AA40CAD7891EB709FC = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudyBotMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F6F5CC3FCCF73F75AE9CCF4 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		956934E60556FDCE0710C957 = {
+			isa = PBXGroup;
+			children = (
+				56A1B566039BA486F2D6DC66,
+				CC0F68FE2D81F9614883F277,
+			);
+			sourceTree = "<group>";
+		};
+		CC0F68FE2D81F9614883F277 = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		56A1B566039BA486F2D6DC66 = {
+			isa = PBXGroup;
+			children = (
+				9E5C57E64CFC6AA69AFEE15E,
+				5B0D7F785B5F125816677B52,
+				B3D52017FDE185A582EB0164,
+				148457CA2984AD20F6E277F2,
+				C3AF60BE4902CD7F19170C3E,
+				305B5BD0A4E58A3F75AF4C35,
+				D3A1D7DE1CAC7DE87512B7E2,
+			);
+			name = StudyBotMac;
+			path = StudyBotMac;
+			sourceTree = "<group>";
+		};
+		D3A1D7DE1CAC7DE87512B7E2 = {
+			isa = PBXGroup;
+			children = (
+				CE325545868D151A83790A82,
+				DCB1CA7AE2633212F7A23E2C,
+				DF735F217FD7D7D774835C9C,
+				C002DA7F611E642982A9D205,
+				E9A952CC3083B0A9B2439D18,
+				F2EC5EFDD4BB4F28753ECBA9,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		42AEFBAE01D2DFD981F7DA7D = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B02DB3ADAA7BA48B413726A8;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557,
+				4F6F5CC3FCCF73F75AE9CCF4,
+				55B558C7EF820E6E00E5993B,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudyBotMac;
+			productName = StudyBotMac;
+			productReference = F5BF48AA40CAD7891EB709FC;
+			productType = "com.apple.product-type.application";
+		};
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 9E46753F7FB30AFEC4F4CD75;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 956934E60556FDCE0710C957;
+			productRefGroup = CC0F68FE2D81F9614883F277;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+			);
+		};
+		55B558C7EF820E6E00E5993B = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55A3CFA61244F2E42A91B6A5,
+				0B8B17EDEF880B543114329C,
+				14939A4B37955FF8A77EBB8E,
+				8A249AC80E98EDEB082552F5,
+				9C1A067E670ED23A51F381CA,
+				8C9D9F751167EA9BD8279FEF,
+				EA679F88DA48EF1422AAAE5C,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2AB5FB218DA8B84623F4557 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC53EEFB3D6C3748DD3467A9,
+				88E52DB428FB84B58B8A5CB5,
+				2CFF80B8474761579F6FB48A,
+				C87ABFDCC797AD7FAFCB046F,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E59047DDF7144BA57DB5F654 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 11.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		E35F8313DC47B3F7EA4D9B5A = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 11.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			};
+			name = Release;
+		};
+		DCE8378CD5B2447BEE0DC71E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StudyBotMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		419F9F6523D6FB123FCFE4B4 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StudyBotMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9E46753F7FB30AFEC4F4CD75 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E59047DDF7144BA57DB5F654,
+				E35F8313DC47B3F7EA4D9B5A,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B02DB3ADAA7BA48B413726A8 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCE8378CD5B2447BEE0DC71E,
+				419F9F6523D6FB123FCFE4B4,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}
