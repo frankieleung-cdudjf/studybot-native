@@ -1,6 +1,6 @@
 import SwiftUI
 
-// MARK: - 虚拟实验模拟（8 个可交互模拟：参数滑杆 + 实时读数 + 步骤引导 + 粒子动画）
+// MARK: - 虚拟实验模拟（8 个可交互模拟：装置类 5 个为 SceneKit 真 3D，滴定/平衡/速率为数据曲线图）
 
 struct SimInfo: Identifiable {
     var id: String; var title: String; var subtitle: String; var icon: String; var gradientIndex: Int
@@ -434,49 +434,14 @@ struct GalvanicSimView: View {
                             "电子经外电路流向铜片（正极）：Cu²⁺ + 2e⁻ = Cu，铜片增重。",
                             "盐桥中 K⁺ 移向正极区、NO₃⁻ 移向负极区，保持电中性。",
                             "改变离子浓度，观察电动势按能斯特方程变化。"]) {
-            TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { tl in
-                let t = tl.date.timeIntervalSinceReferenceDate
-                Canvas { ctx, size in
-                    let left = CGPoint(x: size.width * 0.27, y: size.height * 0.62)
-                    let right = CGPoint(x: size.width * 0.73, y: size.height * 0.62)
-                    SimDraw.beaker(&ctx, center: left, w: 150, h: 170, liquid: Color.gray.opacity(0.5), fill: 0.78)
-                    SimDraw.beaker(&ctx, center: right, w: 150, h: 170, liquid: Color.blue, fill: 0.78)
-                    ctx.fill(Path(CGRect(x: left.x - 13, y: 92, width: 26, height: 168)),
-                             with: .color(Color(white: 0.72)))
-                    ctx.fill(Path(CGRect(x: right.x - 13, y: 92, width: 26, height: 168 + minutes * 0.7)),
-                             with: .color(Color.orange.opacity(0.9)))
-                    SimDraw.label(&ctx, "Zn 负极", at: CGPoint(x: left.x, y: 76))
-                    SimDraw.label(&ctx, "Cu 正极", at: CGPoint(x: right.x, y: 76))
-                    SimDraw.label(&ctx, "ZnSO₄", at: CGPoint(x: left.x, y: 296), size: 11)
-                    SimDraw.label(&ctx, "CuSO₄", at: CGPoint(x: right.x, y: 296), size: 11)
-                    // 盐桥
-                    var bridge = Path()
-                    bridge.move(to: CGPoint(x: left.x + 42, y: 150))
-                    bridge.addQuadCurve(to: CGPoint(x: right.x - 42, y: 150),
-                                        control: CGPoint(x: size.width / 2, y: 58))
-                    ctx.stroke(bridge, with: .color(Color.pink.opacity(0.85)), lineWidth: 13)
-                    SimDraw.label(&ctx, "盐桥 KCl", at: CGPoint(x: size.width / 2, y: 96), size: 11)
-                    // 导线 + 电子
-                    var wire = Path()
-                    wire.move(to: CGPoint(x: left.x, y: 92))
-                    wire.addLine(to: CGPoint(x: left.x, y: 42))
-                    wire.addLine(to: CGPoint(x: right.x, y: 42))
-                    wire.addLine(to: CGPoint(x: right.x, y: 92))
-                    ctx.stroke(wire, with: .color(Theme.amber), lineWidth: 3)
-                    for i in 0..<8 {
-                        let ph = SimDraw.frac(t * 0.32 + Double(i) / 8)
-                        let x = left.x + ph * (right.x - left.x)
-                        ctx.fill(Path(ellipseIn: CGRect(x: x - 7, y: 35, width: 14, height: 14)),
-                                 with: .color(Theme.amber))
-                        SimDraw.label(&ctx, "e⁻", at: CGPoint(x: x, y: 42), color: .black, size: 8)
-                    }
-                    SimDraw.particles(&ctx, center: left, w: 150, h: 170, count: 14, time: t,
-                                      color: Color.white, label: "Zn²⁺")
-                    SimDraw.particles(&ctx, center: right, w: 150, h: 170, count: 14, time: t * 0.9,
-                                      color: Color.blue, label: "Cu²⁺")
-                    SimDraw.label(&ctx, "E = \(String(format: "%.3f", emf)) V",
-                                  at: CGPoint(x: size.width / 2, y: 22), color: Theme.mint, size: 15)
-                }
+            ZStack(alignment: .top) {
+                VirtualScene3DView(sceneID: "galvanic", kind: .galvanic,
+                                   params: VirtualSceneParams(
+                                       progress: min(minutes / 60, 1),
+                                       intensity: min(max(emf, 0), 1.4)))
+                Text("E = \(String(format: "%.3f", emf)) V · 真 3D（拖动旋转）")
+                    .font(.subheadline.bold()).foregroundStyle(Theme.mint)
+                    .padding(.top, 10).allowsHitTesting(false)
             }
         } controls: {
             ParamSlider(title: "lg c(Zn²⁺)", value: $logZn, range: -3...0,
@@ -513,51 +478,16 @@ struct ElectrolysisSimView: View {
                             "阴极得电子（还原），阳极失电子（氧化）——与原电池电极名称别混淆。",
                             "按放电顺序判断产物：阳极 S²⁻>I⁻>Br⁻>Cl⁻>OH⁻；阴极 Ag⁺>Cu²⁺>H⁺>Zn²⁺…",
                             "由 Q=It 与电子守恒计算析出量（法拉第定律）。"]) {
-            TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { tl in
-                let t = tl.date.timeIntervalSinceReferenceDate
-                Canvas { ctx, size in
-                    let center = CGPoint(x: size.width / 2, y: size.height * 0.60)
-                    let liquid: Color = kind == 0 ? .teal : (kind == 1 ? Color.white.opacity(0.4) : Color.blue.opacity(0.5))
-                    SimDraw.beaker(&ctx, center: center, w: 280, h: 200, liquid: liquid, fill: 0.82)
-                    let lx = Double(center.x) - 82, rx = Double(center.x) + 82
-                    ctx.fill(Path(CGRect(x: lx - 11, y: 78, width: 22, height: 196)),
-                             with: .color(Color(white: 0.35)))
-                    ctx.fill(Path(CGRect(x: rx - 11, y: 78, width: 22, height: 196)),
-                             with: .color(Color(white: 0.35)))
-                    if kind == 0 {
-                        ctx.fill(Path(CGRect(x: lx - 15, y: 170, width: 30, height: 104)),
-                                 with: .color(Color.orange.opacity(0.9)))
-                    }
-                    SimDraw.label(&ctx, "阴极（−）", at: CGPoint(x: lx, y: 62))
-                    SimDraw.label(&ctx, "阳极（+）", at: CGPoint(x: rx, y: 62))
-                    SimDraw.label(&ctx, kind == 0 ? "Cu²⁺→Cu" : "H⁺→H₂↑",
-                                  at: CGPoint(x: lx, y: 296), color: Theme.mint, size: 12)
-                    SimDraw.label(&ctx, kind == 2 ? "OH⁻→O₂↑" : "Cl⁻→Cl₂↑",
-                                  at: CGPoint(x: rx, y: 296), color: Theme.amber, size: 12)
-                    var wire = Path()
-                    wire.move(to: CGPoint(x: lx, y: 78)); wire.addLine(to: CGPoint(x: lx, y: 36))
-                    wire.addLine(to: CGPoint(x: rx, y: 36)); wire.addLine(to: CGPoint(x: rx, y: 78))
-                    ctx.stroke(wire, with: .color(Theme.amber), lineWidth: 3)
-                    SimDraw.label(&ctx, "直流电源 \(String(format: "%.0f", voltage)) V",
-                                  at: CGPoint(x: center.x, y: 22), color: Theme.mint)
-                    // 离子迁移
-                    for i in 0..<16 {
-                        let ph = SimDraw.frac(t * 0.28 + Double(i) / 16)
-                        let toLeft = i % 2 == 0
-                        let x = toLeft ? rx - 30 - ph * (rx - lx - 60) : lx + 30 + ph * (rx - lx - 60)
-                        let y = 150 + Double(i % 5) * 26
-                        ctx.fill(Path(ellipseIn: CGRect(x: x - 9, y: y - 9, width: 18, height: 18)),
-                                 with: .color(toLeft ? Color.blue.opacity(0.92) : Color.red.opacity(0.92)))
-                        SimDraw.label(&ctx, toLeft ? "+" : "−", at: CGPoint(x: x, y: y), size: 12)
-                    }
-                    SimDraw.particles(&ctx, center: CGPoint(x: rx, y: center.y), w: 60, h: 190,
-                                      count: kind == 0 ? 12 : 16, time: t,
-                                      color: kind == 2 ? Color.white : Color.green)
-                    if kind != 0 {
-                        SimDraw.particles(&ctx, center: CGPoint(x: lx, y: center.y), w: 60, h: 190,
-                                          count: 16, time: t * 1.1, color: Color.white)
-                    }
-                }
+            ZStack(alignment: .top) {
+                VirtualScene3DView(sceneID: "electrolysis-\(kind)", kind: .electrolysis,
+                                   params: VirtualSceneParams(
+                                       progress: min(minutes / 60, 1),
+                                       intensity: voltage / 12,
+                                       colorHex: kind == 0 ? 0x0E7490 : (kind == 1 ? 0xE0F2FE : 0x38BDF8),
+                                       value: Double(kind)))
+                Text("直流电源 \(String(format: "%.0f", voltage)) V · 真 3D（拖动旋转）")
+                    .font(.subheadline.bold()).foregroundStyle(Theme.mint)
+                    .padding(.top, 10).allowsHitTesting(false)
             }
         } controls: {
             Picker("电解质", selection: $kind) {
@@ -597,42 +527,18 @@ struct GasSimView: View {
                             "导管伸入集气瓶底部，排尽空气；排水法待气泡连续均匀再收集。",
                             "验满：O₂ 带火星木条、CO₂ 燃着木条、Cl₂ 湿润淀粉碘化钾试纸。",
                             "有毒气体（Cl₂、SO₂、H₂S）必须尾气吸收，防倒吸。"]) {
-            TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { tl in
-                let t = tl.date.timeIntervalSinceReferenceDate
-                Canvas { ctx, size in
-                    let gen = CGPoint(x: size.width * 0.26, y: size.height * 0.62)
-                    SimDraw.beaker(&ctx, center: gen, w: 150, h: 175,
-                                   liquid: Color.teal.opacity(0.55), fill: 0.72)
-                    SimDraw.particles(&ctx, center: gen, w: 150, h: 175,
-                                      count: Int(rate / 2.2), time: t, color: Color.white)
-                    SimDraw.label(&ctx, "发生装置", at: CGPoint(x: gen.x, y: 300), size: 11)
-                    // 导管
-                    var tube = Path()
-                    tube.move(to: CGPoint(x: gen.x, y: gen.y - 92))
-                    tube.addQuadCurve(to: CGPoint(x: size.width * 0.70, y: 128),
-                                      control: CGPoint(x: size.width * 0.50, y: 52))
-                    ctx.stroke(tube, with: .color(Color.white.opacity(0.75)), lineWidth: 7)
-                    ctx.stroke(tube, with: .color(Theme.teal.opacity(0.55)), lineWidth: 3)
-                    for i in 0..<8 {
-                        let ph = SimDraw.frac(t * rate / 90 + Double(i) / 8)
-                        let x = Double(gen.x) + ph * (Double(size.width) * 0.70 - Double(gen.x))
-                        let y = (Double(gen.y) - 92) + (128 - (Double(gen.y) - 92)) * ph - sin(ph * .pi) * 42
-                        ctx.fill(Path(ellipseIn: CGRect(x: x - 5, y: y - 5, width: 10, height: 10)),
-                                 with: .color(gas == 3 ? Color.green : Theme.mint))
-                    }
-                    // 集气瓶
-                    let jar = CGPoint(x: size.width * 0.74, y: size.height * 0.62)
-                    let gasColor: Color = gas == 3 ? Color.green.opacity(0.75) : Theme.teal.opacity(0.45)
-                    SimDraw.beaker(&ctx, center: jar, w: 150, h: 195, liquid: gasColor,
-                                   fill: max(volume / 500, 0.04))
-                    SimDraw.label(&ctx, "\(gases[gas]) \(Int(volume)) mL",
-                                  at: CGPoint(x: jar.x, y: jar.y - 118), color: Theme.amber, size: 14)
-                    SimDraw.label(&ctx, method, at: CGPoint(x: jar.x, y: 300), size: 11)
-                    if volume >= 495 {
-                        SimDraw.label(&ctx, "已集满 ✓", at: CGPoint(x: jar.x, y: jar.y),
-                                      color: .white, size: 17)
-                    }
-                }
+            ZStack(alignment: .top) {
+                VirtualScene3DView(sceneID: "gas-\(gas)", kind: .gas,
+                                   params: VirtualSceneParams(
+                                       progress: volume / 500,
+                                       intensity: rate / 80,
+                                       colorHex: gas == 3 ? 0x22C55E : 0x5EEAD4))
+                VStack(spacing: 3) {
+                    Text("\(gases[gas]) \(Int(volume)) mL\(volume >= 495 ? " · 已集满 ✓" : "")")
+                        .font(.subheadline.bold()).foregroundStyle(Theme.amber)
+                    Text(method).font(.caption.weight(.semibold))
+                        .foregroundStyle(.white.opacity(0.85))
+                }.padding(.top, 10).allowsHitTesting(false)
             }
         } controls: {
             Picker("气体", selection: $gas) {
@@ -666,49 +572,20 @@ struct FlameSimView: View {
                             "蘸取待测盐溶液，在酒精灯外焰灼烧，观察火焰颜色。",
                             "检验钾元素时透过蓝色钴玻璃滤去钠的黄光干扰。",
                             "每次检验后用稀盐酸洗净铂丝再灼烧。"]) {
-            TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { tl in
-                let t = tl.date.timeIntervalSinceReferenceDate
-                Canvas { ctx, size in
-                    let cx = size.width / 2
-                    // 酒精灯
-                    ctx.fill(Path(roundedRect: CGRect(x: cx - 52, y: 252, width: 104, height: 52),
-                                  cornerRadius: 18), with: .color(Color.blue.opacity(0.55)))
-                    ctx.stroke(Path(roundedRect: CGRect(x: cx - 52, y: 252, width: 104, height: 52),
-                                      cornerRadius: 18), with: .color(.white.opacity(0.7)), lineWidth: 2)
-                    // 火焰三层（外焰/内焰/焰心）+ 焰色
-                    let flick = 1 + 0.10 * sin(t * 10) + 0.05 * sin(t * 23)
-                    let flameHex = (element == 1 && !cobalt) ? 0xFACC15 : data[element].1
-                    for (w, h, alpha) in [(118.0, 205.0, 0.55), (76.0, 150.0, 0.8), (38.0, 88.0, 0.95)] {
-                        var flame = Path()
-                        flame.move(to: CGPoint(x: cx - w / 2, y: 254))
-                        flame.addQuadCurve(to: CGPoint(x: cx + sin(t * 3) * 7, y: 254 - h * flick * (0.55 + intensity * 0.6)),
-                                           control: CGPoint(x: cx - w / 2, y: 254 - h * 0.55))
-                        flame.addQuadCurve(to: CGPoint(x: cx + w / 2, y: 254),
-                                           control: CGPoint(x: cx + w / 2, y: 254 - h * 0.55))
-                        flame.closeSubpath()
-                        ctx.fill(flame, with: .color(hexColor(flameHex, opacity: alpha * (0.45 + intensity * 0.55))))
-                    }
-                    // 铂丝
-                    var wire = Path()
-                    wire.move(to: CGPoint(x: cx + 118, y: 118))
-                    wire.addLine(to: CGPoint(x: cx + 14, y: 196))
-                    ctx.stroke(wire, with: .color(Color(white: 0.85)), lineWidth: 3.4)
-                    ctx.fill(Path(ellipseIn: CGRect(x: cx + 6, y: 190, width: 16, height: 16)),
-                             with: .color(hexColor(data[element].1)))
-                    if cobalt {
-                        ctx.fill(Path(roundedRect: CGRect(x: 26, y: 44, width: 118, height: 150),
-                                      cornerRadius: 16), with: .color(Color.blue.opacity(0.5)))
-                        ctx.stroke(Path(roundedRect: CGRect(x: 26, y: 44, width: 118, height: 150),
-                                          cornerRadius: 16), with: .color(Color.blue.opacity(0.9)), lineWidth: 2.4)
-                        SimDraw.label(&ctx, "蓝色钴玻璃", at: CGPoint(x: 85, y: 214), size: 11)
-                    }
-                    SimDraw.label(&ctx, "\(data[element].0) · \(data[element].2)",
-                                  at: CGPoint(x: cx, y: 26), color: hexColor(data[element].1), size: 17)
+            ZStack(alignment: .top) {
+                VirtualScene3DView(sceneID: "flame-\(element)-\(cobalt)", kind: .flame,
+                                   params: VirtualSceneParams(
+                                       intensity: intensity,
+                                       colorHex: (element == 1 && !cobalt) ? 0xFACC15 : data[element].1,
+                                       flag: cobalt))
+                VStack(spacing: 3) {
+                    Text("\(data[element].0) · \(data[element].2)")
+                        .font(.headline).foregroundStyle(hexColor(data[element].1))
                     if element == 1 && !cobalt {
-                        SimDraw.label(&ctx, "钠黄光干扰：请打开钴玻璃", at: CGPoint(x: cx, y: 50),
-                                      color: Theme.amber, size: 12)
+                        Text("钠黄光干扰：请打开钴玻璃")
+                            .font(.caption.weight(.bold)).foregroundStyle(Theme.amber)
                     }
-                }
+                }.padding(.top, 10).allowsHitTesting(false)
             }
         } controls: {
             ScrollView(.horizontal, showsIndicators: false) {
@@ -826,43 +703,18 @@ struct ColloidSimView: View {
                             "激光笔照射：胶体出现光亮通路（丁达尔效应），溶液无此现象。",
                             "加入电解质中和胶粒电荷，胶体聚沉产生沉淀。",
                             "胶粒带电可电泳；渗析可提纯胶体（半透膜）。"]) {
-            TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { tl in
-                let t = tl.date.timeIntervalSinceReferenceDate
-                Canvas { ctx, size in
-                    let center = CGPoint(x: size.width * 0.56, y: size.height * 0.56)
-                    SimDraw.beaker(&ctx, center: center, w: 215, h: 225,
-                                   liquid: Color.brown.opacity(0.75), fill: 0.86)
-                    SimDraw.label(&ctx, "Fe(OH)₃ 胶体", at: CGPoint(x: center.x, y: 302), size: 12)
-                    // 激光笔
-                    ctx.fill(Path(roundedRect: CGRect(x: 18, y: center.y - 13, width: 74, height: 26),
-                                  cornerRadius: 9), with: .color(Color(white: 0.25)))
-                    SimDraw.label(&ctx, "激光", at: CGPoint(x: 55, y: center.y), size: 11)
-                    if laser {
-                        var beam = Path()
-                        beam.move(to: CGPoint(x: 92, y: center.y))
-                        beam.addLine(to: CGPoint(x: center.x + 150, y: center.y - 6))
-                        ctx.stroke(beam, with: .color(Color.red.opacity(0.22 + beamBrightness * 0.4)),
-                                   lineWidth: 15)
-                        ctx.stroke(beam, with: .color(Color.red.opacity(0.35 + beamBrightness * 0.65)),
-                                   lineWidth: 3.2)
-                    }
-                    // 胶粒布朗运动 + 聚沉
-                    let settle = min(electrolyte / 10, 1)
-                    for i in 0..<30 {
-                        let r1 = SimDraw.frac(sin(Double(i) * 127.1) * 43758.5)
-                        let r2 = SimDraw.frac(sin(Double(i) * 311.7) * 12543.2)
-                        let x = center.x + (r1 - 0.5) * 175 + sin(t * 1.7 + Double(i) * 2.1) * (5 - settle * 4)
-                        let y0 = center.y - 82 + r2 * 160 + cos(t * 1.3 + Double(i)) * 4
-                        let y = y0 + settle * (center.y + 92 - y0) * 0.82
-                        let r = 2.5 + min(particleSize, 120) / 22 + settle * 3
-                        ctx.fill(Path(ellipseIn: CGRect(x: x - r, y: y - r, width: r * 2, height: r * 2)),
-                                 with: .color(Color.orange.opacity(0.92)))
-                    }
-                    SimDraw.label(&ctx, systemType, at: CGPoint(x: center.x, y: 26),
-                                  color: Theme.amber, size: 15)
-                    SimDraw.label(&ctx, beamBrightness > 0.35 ? "丁达尔效应明显 ✓" : "光路不明显",
-                                  at: CGPoint(x: center.x, y: 50), color: Theme.mint, size: 12)
-                }
+            ZStack(alignment: .top) {
+                VirtualScene3DView(sceneID: "colloid", kind: .colloid,
+                                   params: VirtualSceneParams(
+                                       progress: min(electrolyte / 10, 1),
+                                       intensity: beamBrightness,
+                                       flag: laser,
+                                       value: particleSize))
+                VStack(spacing: 3) {
+                    Text(systemType).font(.headline).foregroundStyle(Theme.amber)
+                    Text(beamBrightness > 0.35 ? "丁达尔效应明显 ✓" : "光路不明显")
+                        .font(.caption.weight(.bold)).foregroundStyle(Theme.mint)
+                }.padding(.top, 10).allowsHitTesting(false)
             }
         } controls: {
             ParamSlider(title: "分散质粒径", value: $particleSize, range: 0.2...180,

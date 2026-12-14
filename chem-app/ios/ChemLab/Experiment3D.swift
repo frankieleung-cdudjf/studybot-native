@@ -1,9 +1,9 @@
 import SwiftUI
 
-// MARK: - 全部实验 3D 装置引擎
+// MARK: - 全部实验真 3D 装置（SceneKit / PBR）
 // 111 条实验逐条配置（Experiment3DCatalog）+ 按 chem-data.json 的 apparatus 逐件建模：
-// 每件仪器/药品都生成真实三维形体（车削回转体/盒体/管路/电极…），自由视角旋转缩放，
-// 步骤动画高亮当前仪器，现象粒子（气泡/沉淀/晶体/火花/光束/电子离子流…）随进度演化。
+// 渲染层见 True3DEngine / Apparatus3D / SceneControllers3D（双壁玻璃、液体弯月面、
+// 刻度环、活塞夹持、火焰与现象粒子、步骤高亮、自由视角）。本文件保留配置与页面 UI。
 
 struct ExperimentSceneConfig {
     var template: String; var phenomenon: String
@@ -30,7 +30,7 @@ func apparatusKind(_ name: String) -> ApparatusKind {
     if n.contains("冷凝管") { return .condenser }
     if n.contains("分液漏斗") { return .sepFunnel }
     if n.contains("漏斗") { return .funnel }
-    if n.contains("集气瓶") { return .gasJar }
+    if n.contains("集气瓶") || n.contains("干燥器") { return .gasJar }
     if n.contains("试管") || n.contains("U形管") || n.contains("燃烧管") || n.contains("吸收管") || n.contains("量气管") { return .testTube }
     if n.contains("烧杯") || n.contains("水槽") || n.contains("层析缸") { return .beaker }
     if n.contains("酒精灯") || n.contains("喷灯") || n.contains("光源") || n.contains("激光") { return .lamp }
@@ -39,18 +39,18 @@ func apparatusKind(_ name: String) -> ApparatusKind {
     if n.contains("坩埚") { return .crucible }
     if n.contains("蒸发皿") { return .dish }
     if n.contains("温度计") || n.contains("密度计") { return .thermometer }
-    if n.contains("pH计") || n.contains("电流表") || n.contains("电压表") || n.contains("量热计") || n.contains("电解器") || n.contains("演示器") || n.contains("蓄电池") || n.contains("发生器") { return .meter }
+    if n.contains("pH计") || n.contains("电流表") || n.contains("电压表") || n.contains("量热计") || n.contains("电解器") || n.contains("演示器") || n.contains("蓄电池") || n.contains("发生器") || n.contains("搅拌器") { return .meter }
     if n.contains("滴管") || n.contains("移液管") || n.contains("量筒") || n.contains("毛细管") || n.contains("注射器") { return .dropper }
     if n.contains("电解槽") || n.contains("平衡球") || n.contains("平衡体系") { return .cell }
     if n.contains("电极") || n.contains("锌片") || n.contains("铜片") || n.contains("铁片") || n.contains("铜板") || n.contains("粗铜") || n.contains("铂丝") || n.contains("铁丝") || n.contains("铜丝") || n.contains("镁条") || n.contains("铁钉") { return .electrode }
     if n.contains("电源") || n.contains("充电器") || n.contains("风扇") { return .power }
-    if n.contains("导管") || n.contains("导线") { return .tube }
+    if n.contains("导管") || n.contains("导线") || n.contains("盐桥") { return .tube }
     if n.contains("水浴") || n.contains("热水") || n.contains("冰水") { return .waterBath }
     if n.contains("研钵") { return .mortar }
     if n.contains("资料") || n.contains("图表") || n.contains("流程图") || n.contains("数据") || n.contains("卡片") || n.contains("纸笔") || n.contains("谱图") || n.contains("比色卡") || n.contains("试纸") || n.contains("滤纸") || n.contains("纱布") || n.contains("棉花") { return .card }
     if n.contains("模型") || n.contains("球棍") || n.contains("气球") || n.contains("晶胞") { return .modelBalls }
     if n.contains("镊子") || n.contains("小刀") || n.contains("玻璃棒") || n.contains("搅拌棒") || n.contains("坩埚钳") || n.contains("砂纸") || n.contains("铅笔") || n.contains("木条") || n.contains("泥三角") || n.contains("沸石") || n.contains("碎瓷片") || n.contains("干燥剂") || n.contains("布条") || n.contains("钴玻璃") { return .tool }
-    if n.contains("粉") || n.contains("固体") || n.contains("晶体") || n.contains("颗粒") || n.contains("锌粒") || n.contains("大理石") || n.contains("电石") || n.contains("海带") || n.contains("沙") || n.contains("样品") || n.contains("铝片") || n.contains("铜片") { return .solidPile }
+    if n.contains("粉") || n.contains("固体") || n.contains("晶体") || n.contains("颗粒") || n.contains("锌粒") || n.contains("大理石") || n.contains("电石") || n.contains("海带") || n.contains("沙") || n.contains("样品") || n.contains("铝片") || n.contains("铜片") || n.contains("催化剂") || n.contains("沉淀") { return .solidPile }
     return .bottle
 }
 
@@ -88,498 +88,13 @@ func buildSceneComponents(_ item: Experiment) -> [SceneComponent] {
     return comps
 }
 
-// MARK: 三维面片构建器
-
-struct Face3 { var pts: [Vec3]; var hex: UInt32; var alpha: Double; var strokeAlpha: Double = 0.25 }
-
-struct SceneBuilder {
-    var faces: [Face3] = []
-    mutating func lathe(center: Vec3, profile: [(Double, Double)], hex: UInt32, alpha: Double, seg: Int = 22) {
-        for s in 0..<seg {
-            let a0 = Double(s) / Double(seg) * 2 * .pi
-            let a1 = Double(s + 1) / Double(seg) * 2 * .pi
-            for i in 0..<(profile.count - 1) {
-                let (r0, y0) = profile[i]; let (r1, y1) = profile[i + 1]
-                let pts = [
-                    Vec3(x: center.x + r0 * cos(a0), y: center.y + y0, z: center.z + r0 * sin(a0)),
-                    Vec3(x: center.x + r1 * cos(a0), y: center.y + y1, z: center.z + r1 * sin(a0)),
-                    Vec3(x: center.x + r1 * cos(a1), y: center.y + y1, z: center.z + r1 * sin(a1)),
-                    Vec3(x: center.x + r0 * cos(a1), y: center.y + y0, z: center.z + r0 * sin(a1)),
-                ]
-                faces.append(Face3(pts: pts, hex: hex, alpha: alpha))
-            }
-        }
-    }
-    mutating func box(center: Vec3, size: Vec3, hex: UInt32, alpha: Double) {
-        let dx = size.x / 2, dy = size.y / 2, dz = size.z / 2
-        let c = [Vec3(x:-dx,y:-dy,z:-dz),Vec3(x:dx,y:-dy,z:-dz),Vec3(x:dx,y:dy,z:-dz),Vec3(x:-dx,y:dy,z:-dz),
-                 Vec3(x:-dx,y:-dy,z:dz),Vec3(x:dx,y:-dy,z:dz),Vec3(x:dx,y:dy,z:dz),Vec3(x:-dx,y:dy,z:dz)]
-            .map { $0 + center }
-        for idx in [[0,1,2,3],[5,4,7,6],[4,0,3,7],[1,5,6,2],[3,2,6,7],[4,5,1,0]] {
-            faces.append(Face3(pts: idx.map { c[$0] }, hex: hex, alpha: alpha))
-        }
-    }
-    mutating func cylinderBetween(_ a: Vec3, _ b: Vec3, r: Double, hex: UInt32, alpha: Double, seg: Int = 14) {
-        let axis = (b - a).normalized
-        let ref = abs(axis.y) > 0.9 ? Vec3(x: 1, y: 0, z: 0) : Vec3(x: 0, y: 1, z: 0)
-        let u = axis.cross(ref).normalized
-        let v = axis.cross(u).normalized
-        for s in 0..<seg {
-            let a0 = Double(s) / Double(seg) * 2 * .pi
-            let a1 = Double(s + 1) / Double(seg) * 2 * .pi
-            func pt(_ base: Vec3, _ ang: Double) -> Vec3 {
-                base + u * (r * cos(ang)) + v * (r * sin(ang))
-            }
-            faces.append(Face3(pts: [pt(a, a0), pt(b, a0), pt(b, a1), pt(a, a1)], hex: hex, alpha: alpha))
-        }
-    }
-    mutating func sphere(center: Vec3, r: Double, hex: UInt32, alpha: Double) {
-        var profile: [(Double, Double)] = []
-        for i in 0...10 {
-            let t = Double(i) / 10 * .pi
-            profile.append((max(r * sin(t), 0.001), -r * cos(t)))
-        }
-        lathe(center: center, profile: profile, hex: hex, alpha: alpha, seg: 20)
-    }
-    mutating func tubePath(_ points: [Vec3], r: Double, hex: UInt32, alpha: Double) {
-        for i in 0..<(points.count - 1) {
-            cylinderBetween(points[i], points[i + 1], r: r, hex: hex, alpha: alpha, seg: 12)
-            sphere(center: points[i + 1], r: r, hex: hex, alpha: alpha)
-        }
-    }
-}
-
-let glassHex: UInt32 = 0xBFEFFF
-let metalHex: UInt32 = 0x9FB3C8
-let darkHex: UInt32 = 0x1E3A44
-
-extension SceneBuilder {
-    /// 单件仪器建模（细节：刻度环、磨口、瓶塞、夹持、弯月面、标签带、电极板、导线…)
-    mutating func apparatus(_ comp: SceneComponent, liquidHex: UInt32, fill: Double, time: Double, heating: Bool) {
-        let p = comp.pos; let s = comp.scale
-        func prof(_ pts: [(Double, Double)]) -> [(Double, Double)] { pts.map { ($0.0 * s, $0.1 * s) } }
-        func liquid(radius: Double, baseY: Double, height: Double) {
-            let h = max(height * fill, 0.02)
-            lathe(center: Vec3(x: p.x, y: p.y + baseY * s, z: p.z),
-                  profile: prof([(0.01, 0), (radius, 0), (radius, h / s), (0.01, h / s)]),
-                  hex: liquidHex, alpha: 0.82)
-            // 弯月面高光环
-            lathe(center: Vec3(x: p.x, y: p.y + (baseY + h / s) * s, z: p.z),
-                  profile: prof([(radius * 0.92, 0), (radius, 0.035)]), hex: 0xFFFFFF, alpha: 0.5)
-        }
-        func graduations(radius: Double, y0: Double, y1: Double, count: Int) {
-            for i in 0...count {
-                let y = y0 + (y1 - y0) * Double(i) / Double(count)
-                lathe(center: Vec3(x: p.x, y: p.y + y * s, z: p.z),
-                      profile: prof([(radius, 0), (radius * 1.02, 0.018)]), hex: 0xFFFFFF, alpha: 0.55, seg: 22)
-            }
-        }
-        switch comp.kind {
-        case .beaker, .gasJar:
-            lathe(center: p, profile: prof([(0.01,0),(0.62,0),(0.66,0.06),(0.66,1.25),(0.70,1.32)]), hex: glassHex, alpha: 0.30)
-            liquid(radius: 0.60, baseY: 0.05, height: 0.95 * s)
-            graduations(radius: 0.665, y0: 0.3, y1: 1.15, count: 5)
-            if comp.kind == .gasJar { // 毛玻璃盖片
-                box(center: Vec3(x: p.x, y: p.y + 1.38 * s, z: p.z), size: Vec3(x: 1.5*s, y: 0.06*s, z: 1.5*s), hex: 0xE2E8F0, alpha: 0.75)
-            }
-        case .testTube:
-            lathe(center: p, profile: prof([(0.01,0.02),(0.22,0.05),(0.30,0.22),(0.30,1.55),(0.34,1.62)]), hex: glassHex, alpha: 0.30)
-            liquid(radius: 0.26, baseY: 0.10, height: 0.85 * s)
-        case .conical:
-            lathe(center: p, profile: prof([(0.01,0),(0.68,0),(0.70,0.08),(0.30,1.05),(0.30,1.45),(0.34,1.52)]), hex: glassHex, alpha: 0.30)
-            liquid(radius: 0.58, baseY: 0.05, height: 0.55 * s)
-            graduations(radius: 0.55, y0: 0.25, y1: 0.75, count: 3)
-        case .roundFlask, .distillFlask:
-            sphere(center: Vec3(x: p.x, y: p.y + 0.68 * s, z: p.z), r: 0.68 * s, hex: glassHex, alpha: 0.28)
-            lathe(center: Vec3(x: p.x, y: p.y + 1.15 * s, z: p.z),
-                  profile: prof([(0.24,0),(0.24,0.75),(0.28,0.82)]), hex: glassHex, alpha: 0.32)
-            liquid(radius: 0.52, baseY: 0.12, height: 0.55 * s)
-            // 磨口塞
-            lathe(center: Vec3(x: p.x, y: p.y + 1.88 * s, z: p.z),
-                  profile: prof([(0.20,0),(0.26,0.16),(0.30,0.22)]), hex: 0xF59E0B, alpha: 0.9)
-            if comp.kind == .distillFlask { // 蒸馏支管
-                tubePath([Vec3(x: p.x + 0.22*s, y: p.y + 1.55*s, z: p.z),
-                          Vec3(x: p.x + 0.85*s, y: p.y + 1.25*s, z: p.z),
-                          Vec3(x: p.x + 1.15*s, y: p.y + 0.85*s, z: p.z)], r: 0.11 * s, hex: glassHex, alpha: 0.4)
-            }
-        case .volumetric:
-            sphere(center: Vec3(x: p.x, y: p.y + 0.55 * s, z: p.z), r: 0.60 * s, hex: glassHex, alpha: 0.28)
-            lathe(center: Vec3(x: p.x, y: p.y + 0.95 * s, z: p.z),
-                  profile: prof([(0.17,0),(0.17,1.25),(0.21,1.32)]), hex: glassHex, alpha: 0.32)
-            liquid(radius: 0.48, baseY: 0.08, height: 0.75 * s)
-            graduations(radius: 0.175, y0: 1.95, y1: 1.95, count: 0) // 刻度线（定容标线）
-            lathe(center: Vec3(x: p.x, y: p.y + 2.28 * s, z: p.z),
-                  profile: prof([(0.14,0),(0.20,0.14)]), hex: 0x14B8A6, alpha: 0.95)
-        case .burette:
-            lathe(center: p, profile: prof([(0.02,0),(0.05,0.28),(0.13,0.42),(0.13,2.35),(0.16,2.42)]), hex: glassHex, alpha: 0.34)
-            liquid(radius: 0.10, baseY: 0.45, height: 1.55 * s)
-            graduations(radius: 0.135, y0: 0.6, y1: 2.25, count: 9)
-            box(center: Vec3(x: p.x + 0.20*s, y: p.y + 0.38*s, z: p.z),
-                size: Vec3(x: 0.34*s, y: 0.10*s, z: 0.12*s), hex: 0xF59E0B, alpha: 0.95) // 活塞
-        case .funnel, .sepFunnel:
-            if comp.kind == .sepFunnel {
-                sphere(center: Vec3(x: p.x, y: p.y + 1.05 * s, z: p.z), r: 0.48 * s, hex: glassHex, alpha: 0.30)
-                liquid(radius: 0.38, baseY: 0.70, height: 0.45 * s)
-                lathe(center: Vec3(x: p.x, y: p.y + 1.45 * s, z: p.z),
-                      profile: prof([(0.15,0),(0.15,0.35),(0.19,0.42)]), hex: glassHex, alpha: 0.34)
-            } else {
-                lathe(center: Vec3(x: p.x, y: p.y + 0.55 * s, z: p.z),
-                      profile: prof([(0.10,0),(0.62,0.75),(0.66,0.82)]), hex: glassHex, alpha: 0.32)
-                // 滤纸锥
-                lathe(center: Vec3(x: p.x, y: p.y + 0.62 * s, z: p.z),
-                      profile: prof([(0.08,0),(0.52,0.62)]), hex: 0xFFFFFF, alpha: 0.85)
-            }
-            cylinderBetween(Vec3(x: p.x, y: p.y, z: p.z), Vec3(x: p.x, y: p.y + 0.62 * s, z: p.z),
-                            r: 0.07 * s, hex: glassHex, alpha: 0.45)
-            box(center: Vec3(x: p.x + 0.16*s, y: p.y + 0.55*s, z: p.z),
-                size: Vec3(x: 0.28*s, y: 0.09*s, z: 0.11*s), hex: 0x14B8A6, alpha: 0.95)
-        case .bottle:
-            lathe(center: p, profile: prof([(0.01,0),(0.42,0),(0.45,0.08),(0.45,0.95),(0.20,1.18),(0.20,1.42),(0.24,1.48)]),
-                  hex: glassHex, alpha: 0.34)
-            liquid(radius: 0.40, baseY: 0.05, height: 0.70 * s)
-            lathe(center: Vec3(x: p.x, y: p.y + 0.42 * s, z: p.z),
-                  profile: prof([(0.46,0),(0.46,0.38)]), hex: 0xFFFFFF, alpha: 0.88) // 标签带
-            lathe(center: Vec3(x: p.x, y: p.y + 1.42 * s, z: p.z),
-                  profile: prof([(0.22,0),(0.24,0.18)]), hex: 0x0F766E, alpha: 0.95) // 瓶盖
-        case .condenser:
-            let a = Vec3(x: p.x - 0.75*s, y: p.y + 1.55*s, z: p.z)
-            let b = Vec3(x: p.x + 0.85*s, y: p.y + 0.45*s, z: p.z)
-            cylinderBetween(a, b, r: 0.30 * s, hex: glassHex, alpha: 0.30, seg: 18)
-            cylinderBetween(a, b, r: 0.13 * s, hex: 0x7DD3FC, alpha: 0.55, seg: 14) // 内管
-            cylinderBetween(Vec3(x: p.x + 0.55*s, y: p.y + 0.62*s, z: p.z),
-                            Vec3(x: p.x + 0.55*s, y: p.y + 0.05*s, z: p.z), r: 0.08*s, hex: glassHex, alpha: 0.5) // 进水口
-            cylinderBetween(Vec3(x: p.x - 0.45*s, y: p.y + 1.42*s, z: p.z),
-                            Vec3(x: p.x - 0.45*s, y: p.y + 1.95*s, z: p.z), r: 0.08*s, hex: glassHex, alpha: 0.5) // 出水口
-        case .lamp:
-            lathe(center: p, profile: prof([(0.01,0),(0.48,0),(0.52,0.10),(0.38,0.55),(0.20,0.68),(0.20,0.82)]),
-                  hex: 0x38BDF8, alpha: 0.55)
-            cylinderBetween(Vec3(x: p.x, y: p.y + 0.78*s, z: p.z), Vec3(x: p.x, y: p.y + 0.98*s, z: p.z),
-                            r: 0.07*s, hex: 0x334155, alpha: 1)
-            if heating {
-                let flick = 1 + 0.14 * sin(time * 11 + Double(comp.id))
-                lathe(center: Vec3(x: p.x, y: p.y + 0.95*s, z: p.z),
-                      profile: prof([(0.20,0),(0.24,0.28*flick),(0.10,0.72*flick),(0.01,1.02*flick)]),
-                      hex: 0xF97316, alpha: 0.78)
-                lathe(center: Vec3(x: p.x, y: p.y + 0.95*s, z: p.z),
-                      profile: prof([(0.11,0),(0.13,0.22*flick),(0.04,0.52*flick),(0.01,0.70*flick)]),
-                      hex: 0xFDE68A, alpha: 0.9)
-                lathe(center: Vec3(x: p.x, y: p.y + 0.95*s, z: p.z),
-                      profile: prof([(0.05,0),(0.05,0.18*flick),(0.01,0.30*flick)]),
-                      hex: 0x38BDF8, alpha: 0.9)
-            }
-        case .stand:
-            box(center: Vec3(x: p.x, y: p.y + 0.06*s, z: p.z), size: Vec3(x: 1.15*s, y: 0.12*s, z: 0.72*s), hex: darkHex, alpha: 1)
-            cylinderBetween(Vec3(x: p.x - 0.42*s, y: p.y, z: p.z), Vec3(x: p.x - 0.42*s, y: p.y + 2.35*s, z: p.z),
-                            r: 0.055*s, hex: metalHex, alpha: 1)
-            cylinderBetween(Vec3(x: p.x - 0.42*s, y: p.y + 1.85*s, z: p.z), Vec3(x: p.x + 0.55*s, y: p.y + 1.85*s, z: p.z),
-                            r: 0.045*s, hex: metalHex, alpha: 1) // 夹持横杆
-            lathe(center: Vec3(x: p.x + 0.55*s, y: p.y + 1.82*s, z: p.z),
-                  profile: prof([(0.34,0),(0.36,0.07)]), hex: metalHex, alpha: 0.9) // 铁圈
-            box(center: Vec3(x: p.x - 0.42*s, y: p.y + 1.85*s, z: p.z), size: Vec3(x: 0.20*s, y: 0.20*s, z: 0.20*s), hex: 0xF59E0B, alpha: 1)
-        case .balance:
-            box(center: Vec3(x: p.x, y: p.y + 0.28*s, z: p.z), size: Vec3(x: 1.25*s, y: 0.56*s, z: 0.95*s), hex: 0xE2E8F0, alpha: 1)
-            lathe(center: Vec3(x: p.x - 0.25*s, y: p.y + 0.58*s, z: p.z),
-                  profile: prof([(0.38,0),(0.40,0.08)]), hex: metalHex, alpha: 1)
-            box(center: Vec3(x: p.x + 0.34*s, y: p.y + 0.34*s, z: p.z + 0.49*s),
-                size: Vec3(x: 0.42*s, y: 0.22*s, z: 0.03*s), hex: 0x0F766E, alpha: 1) // 显示屏
-        case .crucible:
-            lathe(center: p, profile: prof([(0.01,0),(0.34,0),(0.46,0.55),(0.50,0.62)]), hex: 0xF8FAFC, alpha: 0.95)
-            lathe(center: Vec3(x: p.x, y: p.y + 0.60*s, z: p.z),
-                  profile: prof([(0.50,0),(0.52,0.08),(0.20,0.16)]), hex: 0xE2E8F0, alpha: 0.95)
-            if heating { sphere(center: Vec3(x: p.x, y: p.y + 0.30*s, z: p.z), r: 0.30*s, hex: 0xF97316, alpha: 0.45) }
-        case .dish:
-            lathe(center: p, profile: prof([(0.01,0),(0.42,0),(0.72,0.34),(0.76,0.40)]), hex: 0xF8FAFC, alpha: 0.92)
-            liquid(radius: 0.55, baseY: 0.06, height: 0.20 * s)
-        case .thermometer:
-            cylinderBetween(Vec3(x: p.x, y: p.y + 0.15*s, z: p.z), Vec3(x: p.x, y: p.y + 1.95*s, z: p.z),
-                            r: 0.07*s, hex: glassHex, alpha: 0.5)
-            sphere(center: Vec3(x: p.x, y: p.y + 0.14*s, z: p.z), r: 0.13*s, hex: 0xDC2626, alpha: 0.95)
-            cylinderBetween(Vec3(x: p.x, y: p.y + 0.15*s, z: p.z), Vec3(x: p.x, y: p.y + (0.6 + fill)*s, z: p.z),
-                            r: 0.03*s, hex: 0xDC2626, alpha: 1)
-            graduations(radius: 0.075, y0: 0.5, y1: 1.8, count: 7)
-        case .meter:
-            box(center: Vec3(x: p.x, y: p.y + 0.55*s, z: p.z), size: Vec3(x: 1.05*s, y: 1.10*s, z: 0.62*s), hex: 0x164E63, alpha: 1)
-            box(center: Vec3(x: p.x, y: p.y + 0.78*s, z: p.z + 0.33*s),
-                size: Vec3(x: 0.72*s, y: 0.42*s, z: 0.03*s), hex: 0xA5F3FC, alpha: 1)
-            cylinderBetween(Vec3(x: p.x + 0.30*s, y: p.y + 0.55*s, z: p.z + 0.33*s),
-                            Vec3(x: p.x + 0.30*s, y: p.y + 0.10*s, z: p.z + 0.33*s), r: 0.035*s, hex: 0xF59E0B, alpha: 1)
-        case .dropper:
-            cylinderBetween(Vec3(x: p.x, y: p.y + 0.05*s, z: p.z), Vec3(x: p.x, y: p.y + 1.45*s, z: p.z),
-                            r: 0.06*s, hex: glassHex, alpha: 0.5)
-            sphere(center: Vec3(x: p.x, y: p.y + 1.62*s, z: p.z), r: 0.20*s, hex: 0xDC2626, alpha: 0.9)
-            liquid(radius: 0.045, baseY: 0.15, height: 0.8 * s)
-        case .cell:
-            box(center: Vec3(x: p.x, y: p.y + 0.62*s, z: p.z), size: Vec3(x: 1.45*s, y: 1.24*s, z: 0.95*s), hex: glassHex, alpha: 0.28)
-            box(center: Vec3(x: p.x, y: p.y + 0.42*s, z: p.z), size: Vec3(x: 1.32*s, y: 0.78*s, z: 0.82*s), hex: liquidHex, alpha: 0.75)
-            box(center: Vec3(x: p.x - 0.42*s, y: p.y + 0.95*s, z: p.z), size: Vec3(x: 0.14*s, y: 1.15*s, z: 0.62*s), hex: 0x94A3B8, alpha: 1)
-            box(center: Vec3(x: p.x + 0.42*s, y: p.y + 0.95*s, z: p.z), size: Vec3(x: 0.14*s, y: 1.15*s, z: 0.62*s), hex: 0xD97706, alpha: 1)
-        case .electrode:
-            box(center: Vec3(x: p.x, y: p.y + 0.75*s, z: p.z), size: Vec3(x: 0.42*s, y: 1.50*s, z: 0.10*s),
-                hex: comp.name.contains("铜") ? 0xD97706 : (comp.name.contains("锌") ? 0x94A3B8 : 0x475569), alpha: 1)
-        case .power:
-            box(center: Vec3(x: p.x, y: p.y + 0.42*s, z: p.z), size: Vec3(x: 1.15*s, y: 0.84*s, z: 0.72*s), hex: 0x1F2937, alpha: 1)
-            sphere(center: Vec3(x: p.x - 0.28*s, y: p.y + 0.92*s, z: p.z), r: 0.11*s, hex: 0xDC2626, alpha: 1)
-            sphere(center: Vec3(x: p.x + 0.28*s, y: p.y + 0.92*s, z: p.z), r: 0.11*s, hex: 0x111827, alpha: 1)
-        case .tube, .wire:
-            tubePath([Vec3(x: p.x - 0.65*s, y: p.y + 0.25*s, z: p.z),
-                      Vec3(x: p.x - 0.30*s, y: p.y + 1.05*s, z: p.z),
-                      Vec3(x: p.x + 0.35*s, y: p.y + 1.15*s, z: p.z),
-                      Vec3(x: p.x + 0.70*s, y: p.y + 0.35*s, z: p.z)],
-                     r: 0.075*s, hex: glassHex, alpha: 0.55)
-        case .waterBath:
-            lathe(center: p, profile: prof([(0.01,0),(0.78,0),(0.82,0.08),(0.82,0.85),(0.86,0.92)]), hex: metalHex, alpha: 0.85)
-            liquid(radius: 0.74, baseY: 0.08, height: 0.62 * s)
-            if heating {
-                for i in 0..<5 {
-                    let ph = (time * 0.35 + Double(i) * 0.21).truncatingRemainder(dividingBy: 1)
-                    sphere(center: Vec3(x: p.x + sin(Double(i) * 2.4) * 0.4*s, y: p.y + (0.95 + ph * 0.7)*s, z: p.z),
-                           r: (0.10 + ph * 0.12)*s, hex: 0xFFFFFF, alpha: 0.35 * (1 - ph))
-                }
-            }
-        case .mortar:
-            lathe(center: p, profile: prof([(0.01,0),(0.45,0),(0.68,0.42),(0.72,0.50)]), hex: 0xE2E8F0, alpha: 0.95)
-            cylinderBetween(Vec3(x: p.x + 0.15*s, y: p.y + 0.35*s, z: p.z),
-                            Vec3(x: p.x + 0.62*s, y: p.y + 1.05*s, z: p.z), r: 0.09*s, hex: 0xCBD5E1, alpha: 1)
-        case .card:
-            box(center: Vec3(x: p.x, y: p.y + 0.72*s, z: p.z), size: Vec3(x: 0.95*s, y: 1.35*s, z: 0.05*s), hex: 0xF8FAFC, alpha: 0.96)
-            for i in 0..<4 {
-                box(center: Vec3(x: p.x, y: p.y + (1.12 - Double(i) * 0.24)*s, z: p.z + 0.04*s),
-                    size: Vec3(x: 0.68*s, y: 0.07*s, z: 0.02*s), hex: 0x14B8A6, alpha: 0.9)
-            }
-        case .modelBalls:
-            let cols: [UInt32] = [0xDC2626, 0x2563EB, 0xF8FAFC, 0x334155, 0xFACC15]
-            let pts = [Vec3(x:0,y:0.75,z:0), Vec3(x:-0.55,y:0.35,z:0.25), Vec3(x:0.55,y:0.35,z:0.25),
-                       Vec3(x:0,y:0.35,z:-0.55), Vec3(x:0.35,y:1.15,z:-0.2)]
-            for (i, q) in pts.enumerated() {
-                sphere(center: p + q * s, r: 0.26*s, hex: cols[i % cols.count], alpha: 1)
-                if i > 0 { cylinderBetween(p + pts[0] * s, p + q * s, r: 0.05*s, hex: 0xE2E8F0, alpha: 1) }
-            }
-        case .tool:
-            cylinderBetween(Vec3(x: p.x - 0.5*s, y: p.y + 0.25*s, z: p.z),
-                            Vec3(x: p.x + 0.55*s, y: p.y + 1.05*s, z: p.z), r: 0.06*s, hex: metalHex, alpha: 1)
-            box(center: Vec3(x: p.x + 0.58*s, y: p.y + 1.08*s, z: p.z),
-                size: Vec3(x: 0.30*s, y: 0.16*s, z: 0.08*s), hex: 0xF59E0B, alpha: 1)
-        case .solidPile:
-            lathe(center: p, profile: prof([(0.62,0),(0.40,0.34),(0.12,0.62),(0.01,0.72)]), hex: liquidHex, alpha: 0.95)
-            for i in 0..<7 {
-                let ang = Double(i) * 2.4
-                sphere(center: Vec3(x: p.x + cos(ang) * 0.38*s, y: p.y + 0.16*s, z: p.z + sin(ang) * 0.38*s),
-                       r: 0.13*s, hex: liquidHex, alpha: 1)
-            }
-        }
-    }
-}
-
-// MARK: 实验 3D 场景画布
-
-struct ExperimentSceneCanvas: View {
-    var item: Experiment
-    var config: ExperimentSceneConfig
-    var yaw: Double; var pitch: Double; var zoom: Double
-    var progress: Double; var time: Double
-    var activeIndex: Int; var showLabels: Bool
-    var paramValue: Double; var amount: Double
-
-    var body: some View {
-        Canvas { ctx, size in
-            let comps = buildSceneComponents(item)
-            let proj = Projector(yaw: yaw, pitch: pitch,
-                                 scale: Double(min(size.width, size.height)) * 0.115 * zoom,
-                                 center: CGPoint(x: size.width / 2, y: size.height * 0.56))
-            var b = SceneBuilder()
-            // 实验台 + 背景网格墙
-            b.box(center: Vec3(x: 0, y: -1.62, z: 0), size: Vec3(x: 7.6, y: 0.22, z: 4.6), hex: 0x0B2E35, alpha: 1)
-            b.box(center: Vec3(x: 0, y: -1.48, z: 0), size: Vec3(x: 7.6, y: 0.06, z: 4.6), hex: 0x115E59, alpha: 0.9)
-            let heating = config.template == "heating" || config.template == "distillation"
-                || item.apparatus.contains(where: { $0.contains("酒精灯") || $0.contains("喷灯") })
-            let liquidHex = lerpHex(config.colorStart, config.colorEnd, progress)
-            for comp in comps {
-                let fill = comp.isMain ? 0.35 + 0.5 * progress : 0.55
-                b.apparatus(comp, liquidHex: comp.isMain ? liquidHex : config.colorStart,
-                            fill: fill, time: time, heating: heating && progress > 0.05)
-            }
-            // 连接管路：主反应器 → 右侧集气/接收装置（气体流动路径）
-            if let main = comps.first(where: { $0.isMain }) {
-                let target = comps.first(where: { $0.kind == .gasJar || $0.kind == .conical && !$0.isMain })
-                    ?? comps.last
-                if let t = target, t.id != main.id,
-                   ["gasPrep", "distillation", "extraction"].contains(config.template) {
-                    b.tubePath([Vec3(x: main.pos.x + 0.3, y: main.pos.y + 1.95, z: main.pos.z),
-                                Vec3(x: (main.pos.x + t.pos.x) / 2, y: main.pos.y + 2.45, z: (main.pos.z + t.pos.z) / 2),
-                                Vec3(x: t.pos.x, y: t.pos.y + 1.55, z: t.pos.z)],
-                               r: 0.07, hex: glassHex, alpha: 0.55)
-                }
-                // 电化学导线 + 电子流
-                if config.template == "galvanic" || config.template == "electrolysis" {
-                    b.tubePath([Vec3(x: main.pos.x - 0.55, y: main.pos.y + 1.75, z: main.pos.z),
-                                Vec3(x: main.pos.x, y: main.pos.y + 2.55, z: main.pos.z),
-                                Vec3(x: main.pos.x + 0.55, y: main.pos.y + 1.75, z: main.pos.z)],
-                               r: 0.045, hex: 0xF59E0B, alpha: 1)
-                }
-            }
-            // 深度排序绘制全部面片（光照：按面法向与光源方向明暗）
-            let light = Vec3(x: -0.45, y: 0.8, z: 0.65).normalized
-            let drawn = b.faces.map { face -> (pts: [CGPoint], depth: Double, hex: UInt32, alpha: Double, shade: Double) in
-                let ps = face.pts.map { proj.project($0) }
-                let depth = ps.map(\.depth).reduce(0, +) / Double(max(ps.count, 1))
-                var shade = 0.82
-                if face.pts.count >= 3 {
-                    let n = (face.pts[1] - face.pts[0]).cross(face.pts[2] - face.pts[0]).normalized
-                    shade = 0.62 + 0.55 * abs(n.dot(light))
-                }
-                return (ps.map(\.point), depth, face.hex, face.alpha, shade)
-            }.sorted { $0.depth < $1.depth }
-            for f in drawn {
-                var path = Path()
-                guard let first = f.pts.first else { continue }
-                path.move(to: first)
-                for pt in f.pts.dropFirst() { path.addLine(to: pt) }
-                path.closeSubpath()
-                let base = hexColor(f.hex)
-                ctx.fill(path, with: .color(base.opacity(f.alpha * min(f.shade, 1.12))))
-                ctx.stroke(path, with: .color(Color.white.opacity(0.10)), lineWidth: 0.6)
-            }
-            // 现象粒子层
-            drawPhenomenon(ctx: &ctx, proj: proj, comps: comps, liquidHex: liquidHex)
-            // 当前步骤仪器高亮环 + 标签（引线）
-            for comp in comps {
-                let basePt = proj.project(Vec3(x: comp.pos.x, y: comp.pos.y + 0.03, z: comp.pos.z)).point
-                if comp.id == activeIndex {
-                    let r = 52 * zoom * comp.scale
-                    ctx.stroke(Path(ellipseIn: CGRect(x: basePt.x - r, y: basePt.y - r * 0.28,
-                                                      width: r * 2, height: r * 0.56)),
-                               with: .color(Theme.amber), style: StrokeStyle(lineWidth: 2.6, dash: [7, 5]))
-                }
-                if showLabels {
-                    let top = proj.project(Vec3(x: comp.pos.x, y: comp.pos.y + 2.15 * comp.scale, z: comp.pos.z)).point
-                    var line = Path(); line.move(to: CGPoint(x: top.x, y: top.y + 12))
-                    line.addLine(to: CGPoint(x: basePt.x, y: basePt.y - 30 * comp.scale))
-                    ctx.stroke(line, with: .color(Theme.mint.opacity(0.45)), lineWidth: 1)
-                    ctx.draw(Text(comp.name)
-                                .font(.system(size: comp.id == activeIndex ? 12 : 10.5,
-                                              weight: comp.id == activeIndex ? .bold : .semibold))
-                                .foregroundStyle(comp.id == activeIndex ? Theme.amber : Color.white.opacity(0.92)),
-                             at: top, anchor: .center)
-                }
-            }
-        }
-    }
-
-    private func seeded(_ i: Int, _ salt: Double) -> Double {
-        let v = sin(Double(i) * 127.1 + salt * 311.7) * 43758.5453
-        return v - floor(v)
-    }
-
-    private func drawPhenomenon(ctx: inout GraphicsContext, proj: Projector,
-                                comps: [SceneComponent], liquidHex: UInt32) {
-        guard let main = comps.first(where: { $0.isMain }) else { return }
-        let intensity = 0.25 + 0.75 * progress
-        let count = Int(46 * intensity * (0.6 + amount / 30))
-        let cx = main.pos.x, cz = main.pos.z, baseY = main.pos.y
-        for i in 0..<max(count, 6) {
-            let r1 = seeded(i, 1), r2 = seeded(i, 2), r3 = seeded(i, 3)
-            let phase = (time * (0.25 + r3 * 0.4) + r1).truncatingRemainder(dividingBy: 1)
-            var pos = Vec3(x: cx + (r1 - 0.5) * 0.85, y: baseY + 0.25 + phase * 1.05, z: cz + (r2 - 0.5) * 0.7)
-            var radius = 3.5 + r3 * 4
-            var color = Color.white.opacity(0.75)
-            switch config.phenomenon {
-            case "bubbles":
-                radius = 2.5 + phase * 5; color = Color.white.opacity(0.85 - phase * 0.4)
-            case "precipitate":
-                pos.y = baseY + 1.25 - phase * 1.0
-                if phase > 0.85 { pos.y = baseY + 0.18 + r2 * 0.15 }
-                color = hexColor(config.colorEnd).opacity(0.95); radius = 3 + r3 * 3
-            case "crystals":
-                pos.y = baseY + 0.16 + r2 * 0.35 * progress
-                color = hexColor(config.colorEnd).opacity(0.95); radius = 3 + progress * 5 * r3
-            case "sparks":
-                let ang = r1 * 2 * .pi
-                pos = Vec3(x: cx + cos(ang) * phase * 1.5, y: baseY + 1.0 + phase * 1.3 - phase * phase * 1.6,
-                           z: cz + sin(ang) * phase * 1.1)
-                color = Color.orange.opacity(1 - phase); radius = 3.5 - phase * 2
-            case "smoke":
-                pos.y = baseY + 1.5 + phase * 1.5; radius = 7 + phase * 16
-                color = Color.white.opacity(0.30 * (1 - phase))
-            case "mirror":
-                pos = Vec3(x: cx + cos(r1 * 2 * .pi) * 0.42, y: baseY + 0.3 + r2 * 1.0, z: cz + 0.30)
-                color = Color(white: 0.95).opacity(0.9); radius = 3 + r3 * 3
-            case "layers":
-                pos.y = baseY + (i % 2 == 0 ? 0.35 + r2 * 0.3 : 0.85 + r2 * 0.3)
-                color = hexColor(i % 2 == 0 ? config.colorStart : config.colorEnd).opacity(0.9)
-            case "flameColor":
-                pos = Vec3(x: cx + (r1 - 0.5) * 0.5, y: baseY + 1.1 + phase * 1.1, z: cz)
-                color = hexColor(config.colorEnd).opacity(0.85 * (1 - phase)); radius = 6 + phase * 10
-            case "beam":
-                pos = Vec3(x: cx - 1.6 + phase * 3.2, y: baseY + 0.85 + (r2 - 0.5) * 0.18, z: cz + (r3 - 0.5) * 0.3)
-                color = Color.red.opacity(0.9); radius = 2.6
-            default: // colorChange 等：旋涡扩散
-                let ang = r1 * 2 * .pi + time * 0.9
-                pos = Vec3(x: cx + cos(ang) * (0.15 + r2 * 0.38), y: baseY + 0.3 + phase * 0.95,
-                           z: cz + sin(ang) * (0.15 + r2 * 0.3))
-                color = hexColor(liquidHex).opacity(0.95); radius = 3.5 + r3 * 3.5
-            }
-            let pt = proj.project(pos).point
-            ctx.fill(Path(ellipseIn: CGRect(x: pt.x - radius, y: pt.y - radius,
-                                            width: radius * 2, height: radius * 2)),
-                     with: .color(color))
-            if config.phenomenon == "crystals" {
-                ctx.stroke(Path(ellipseIn: CGRect(x: pt.x - radius, y: pt.y - radius,
-                                                  width: radius * 2, height: radius * 2)),
-                           with: .color(.white.opacity(0.7)), lineWidth: 0.8)
-            }
-        }
-        // 丁达尔光束
-        if config.phenomenon == "beam" {
-            let a = proj.project(Vec3(x: cx - 2.2, y: baseY + 0.9, z: cz)).point
-            let bpt = proj.project(Vec3(x: cx + 1.8, y: baseY + 0.8, z: cz)).point
-            var p = Path(); p.move(to: a); p.addLine(to: bpt)
-            ctx.stroke(p, with: .color(Color.red.opacity(0.55)), lineWidth: 7)
-            ctx.stroke(p, with: .color(Color.red.opacity(0.95)), lineWidth: 2.2)
-        }
-        // 电化学：电子沿导线、离子向两极迁移（带 +/− 标注）
-        if config.template == "galvanic" || config.template == "electrolysis" {
-            for i in 0..<10 {
-                let t = (time * 0.45 + Double(i) / 10).truncatingRemainder(dividingBy: 1)
-                let ang = .pi * (1 - t)
-                let pos = Vec3(x: cx + cos(ang) * 0.55, y: baseY + 1.78 + sin(ang) * 0.72, z: cz)
-                let pt = proj.project(pos).point
-                ctx.fill(Path(ellipseIn: CGRect(x: pt.x - 5, y: pt.y - 5, width: 10, height: 10)),
-                         with: .color(Theme.amber))
-                ctx.draw(Text("e⁻").font(.system(size: 8, weight: .bold)).foregroundStyle(.black),
-                         at: pt, anchor: .center)
-            }
-            for i in 0..<12 {
-                let t = (time * 0.3 + seeded(i, 7)).truncatingRemainder(dividingBy: 1)
-                let toLeft = i % 2 == 0
-                let x = cx + (toLeft ? (0.45 - t * 0.9) : (-0.45 + t * 0.9))
-                let pos = Vec3(x: x, y: baseY + 0.45 + seeded(i, 8) * 0.75, z: cz + (seeded(i, 9) - 0.5) * 0.5)
-                let pt = proj.project(pos).point
-                ctx.fill(Path(ellipseIn: CGRect(x: pt.x - 7, y: pt.y - 7, width: 14, height: 14)),
-                         with: .color(toLeft ? Color.blue.opacity(0.9) : Color.red.opacity(0.9)))
-                ctx.draw(Text(toLeft ? "+" : "−").font(.system(size: 10, weight: .bold)).foregroundStyle(.white),
-                         at: pt, anchor: .center)
-            }
-        }
-        // 气体分子沿导管
-        if config.template == "gasPrep" || config.template == "distillation" {
-            for i in 0..<9 {
-                let t = (time * 0.35 + Double(i) / 9).truncatingRemainder(dividingBy: 1)
-                let pos = Vec3(x: cx + 0.3 + t * 2.6, y: baseY + 2.0 + sin(t * .pi) * 0.45, z: cz)
-                let pt = proj.project(pos).point
-                ctx.fill(Path(ellipseIn: CGRect(x: pt.x - 4.5, y: pt.y - 4.5, width: 9, height: 9)),
-                         with: .color(hexColor(config.colorEnd).opacity(0.9)))
-            }
-        }
-    }
-}
-
 // MARK: 单个实验 3D 页（步骤动画 + 参数 + 实时读数）
 
 struct Experiment3DView: View {
     var item: Experiment
-    @State private var yaw = 0.55; @State private var pitch = 0.42
-    @State private var dragYaw = 0.55; @State private var dragPitch = 0.42
-    @State private var zoom = 1.0; @State private var baseZoom = 1.0
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var resetToken = 0
+    @State private var isActive = false
     @State private var step = 0
     @State private var playing = false
     @State private var progress = 0.15
@@ -623,50 +138,38 @@ struct Experiment3DView: View {
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
-                TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { tl in
-                    let t = tl.date.timeIntervalSinceReferenceDate
-                    ZStack(alignment: .topLeading) {
-                        ExperimentSceneCanvas(item: item, config: config,
-                                              yaw: yaw + (autoRotate ? t * 0.35 : 0), pitch: pitch,
-                                              zoom: zoom, progress: progress, time: t,
-                                              activeIndex: activeIndex, showLabels: showLabels,
-                                              paramValue: param, amount: amount)
-                            .frame(height: 400)
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(item.name).font(.headline).foregroundStyle(.white)
-                                .fixedSize(horizontal: false, vertical: true)
-                            Text("\(item.category) · 3D 装置（\(item.apparatus.count) 件仪器/药品逐件建模）")
-                                .font(.caption.weight(.semibold)).foregroundStyle(Theme.mint)
-                        }.padding(14)
-                        VStack {
+                ZStack(alignment: .topLeading) {
+                    ExperimentScene3DView(item: item, config: config,
+                                          progress: progress, activeIndex: activeIndex,
+                                          showLabels: showLabels, autoRotate: autoRotate,
+                                          amount: amount, paramValue: param,
+                                          resetToken: resetToken,
+                                          isActive: isActive && scenePhase == .active)
+                        .frame(height: 400)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(item.name).font(.headline).foregroundStyle(.white)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text("\(item.category) · 真 3D 装置（\(item.apparatus.count) 件仪器/药品逐件建模）· 拖动旋转 · 双指缩放")
+                            .font(.caption.weight(.semibold)).foregroundStyle(Theme.mint)
+                    }.padding(14).allowsHitTesting(false)
+                    VStack {
+                        Spacer()
+                        HStack {
+                            Label(config.particleLabel, systemImage: "atom")
+                                .font(.caption2.weight(.bold)).foregroundStyle(.white.opacity(0.9))
                             Spacer()
-                            HStack {
-                                Label(config.particleLabel, systemImage: "atom")
-                                    .font(.caption2.weight(.bold)).foregroundStyle(.white.opacity(0.9))
-                                Spacer()
-                                Text("步骤 \(step + 1)/\(steps.count)")
-                                    .font(.caption2.weight(.bold)).foregroundStyle(Theme.amber)
-                            }.padding(12)
-                        }
+                            Text("步骤 \(step + 1)/\(steps.count)")
+                                .font(.caption2.weight(.bold)).foregroundStyle(Theme.amber)
+                        }.padding(12).allowsHitTesting(false)
                     }
-                    .background(LinearGradient(colors: [Color(red: 0.01, green: 0.09, blue: 0.12),
-                                                        Color(red: 0.02, green: 0.20, blue: 0.22)],
-                                               startPoint: .topLeading, endPoint: .bottomTrailing),
-                                in: RoundedRectangle(cornerRadius: 26, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
-                        .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
-                    .contentShape(Rectangle())
-                    .gesture(DragGesture(minimumDistance: 2)
-                        .onChanged { v in
-                            autoRotate = false
-                            yaw = dragYaw + Double(v.translation.width) * 0.011
-                            pitch = min(max(dragPitch + Double(v.translation.height) * 0.009, -0.25), 1.25)
-                        }
-                        .onEnded { _ in dragYaw = yaw; dragPitch = pitch })
-                    .simultaneousGesture(MagnificationGesture()
-                        .onChanged { v in zoom = min(max(baseZoom * Double(v), 0.55), 2.8) }
-                        .onEnded { _ in baseZoom = zoom })
                 }
+                .background(LinearGradient(colors: [Color(red: 0.01, green: 0.09, blue: 0.12),
+                                                    Color(red: 0.02, green: 0.20, blue: 0.22)],
+                                           startPoint: .topLeading, endPoint: .bottomTrailing),
+                            in: RoundedRectangle(cornerRadius: 26, style: .continuous))
+                .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
+                    .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
 
                 // 步骤引导
                 VStack(alignment: .leading, spacing: 12) {
@@ -722,10 +225,7 @@ struct Experiment3DView: View {
                         toggleChip("仪器标注", $showLabels)
                         toggleChip("自动旋转", $autoRotate)
                         Button {
-                            withAnimation(.spring(response: 0.5, dampingFraction: 0.7)) {
-                                yaw = 0.55; dragYaw = 0.55; pitch = 0.42; dragPitch = 0.42
-                                zoom = 1; baseZoom = 1
-                            }
+                            resetToken += 1
                         } label: {
                             Text("复位视角").font(.caption.weight(.bold))
                                 .padding(.horizontal, 12).frame(minHeight: 44)
@@ -746,7 +246,11 @@ struct Experiment3DView: View {
         .pageBackground()
         .navigationTitle("3D 虚拟实验")
         .navigationBarTitleDisplayMode(.inline)
-        .onAppear { if param == 0 { param = config.paramDefault } }
+        .onAppear {
+            if param == 0 { param = config.paramDefault }
+            isActive = true
+        }
+        .onDisappear { isActive = false }
         .task(id: playing) {
             guard playing else { return }
             while playing && !Task.isCancelled {

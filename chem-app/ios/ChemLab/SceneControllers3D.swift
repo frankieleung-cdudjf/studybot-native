@@ -1,0 +1,1375 @@
+import SwiftUI
+import SceneKit
+import UIKit
+
+// MARK: - 场景控制器（实验 / 分子 / 虚拟实验共用真 3D 引擎）
+// 保留现有 UI/数据/API：Experiment3DView、MoleculeDetailView、VirtualLab 模拟页
+// 只把渲染层换成 SceneKit。离屏暂停渲染（isPlaying=false），几何/材质缓存复用。
+
+class ChemSceneController: NSObject, SCNSceneRendererDelegate {
+    let stage: Chem3D.Stage
+    var world: SCNNode { stage.world }
+    var cameraNode: SCNNode { stage.cameraNode }
+    var defaultAzimuth = 0.42
+    var defaultElevation = 0.34
+    var defaultDistance = 11.5
+    var autoRotate = false
+    var rotateNode: SCNNode?
+    private var lastTime: Double = 0
+    private var appliedZoom: Double?
+    private var appliedResetToken: Int?
+
+    init(worldOffsetY: Double = 0.25) {
+        stage = Chem3D.makeStage(worldOffsetY: worldOffsetY)
+        super.init()
+        rotateNode = stage.world
+    }
+    func placeDefaultCamera() {
+        Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
+                           elevation: defaultElevation, distance: defaultDistance)
+    }
+    /// 缩放滑杆（值变化时才动相机，不与双指缩放打架）+ 复位视角
+    func applyCamera(zoom: Double, resetToken: Int) {
+        if appliedResetToken != resetToken {
+            let first = appliedResetToken == nil
+            appliedResetToken = resetToken
+            appliedZoom = zoom
+            if !first {
+                Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
+                                   elevation: defaultElevation,
+                                   distance: defaultDistance / max(zoom, 0.2),
+                                   animated: true)
+                return
+            }
+        }
+        if appliedZoom != zoom {
+            appliedZoom = zoom
+            let p = cameraNode.position
+            let dist = sqrt(Double(p.x * p.x + p.y * p.y + p.z * p.z))
+            let azimuth = atan2(Double(p.x), Double(p.z))
+            let elevation = asin(min(max(Double(p.y) / max(dist, 0.001), -1), 1))
+            Chem3D.placeCamera(cameraNode, azimuth: azimuth, elevation: elevation,
+                               distance: defaultDistance / max(zoom, 0.2))
+        }
+    }
+    func renderer(_ renderer: SCNSceneRenderer, updateAtTime time: TimeInterval) {
+        let dt = lastTime == 0 ? 0 : min(time - lastTime, 0.1)
+        lastTime = time
+        if autoRotate, let node = rotateNode {
+            node.eulerAngles.y += Float(dt * 0.45)
+        }
+        tick(time: time, dt: dt)
+    }
+    func tick(time: Double, dt: Double) {}
+}
+
+/// 实验台布景：台面（bench 贴图）+ 背景墙 + 试剂架 + 窗光板 + 地面
+func addLabSet(to world: SCNNode, benchWidth: Double = 9.2) {
+    // 背景墙（渐变 + 网格贴图）
+    let wallTex = LabelKit.texture("lab-wall", size: CGSize(width: 1024, height: 576)) { ctx, size in
+        let colors = [uiColor(0x0A3038).cgColor, uiColor(0x04161C).cgColor] as CFArray
+        if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                                 colors: colors, locations: [0, 1]) {
+            ctx.drawLinearGradient(grad, start: .zero,
+                                   end: CGPoint(x: 0, y: size.height), options: [])
+        }
+        ctx.setStrokeColor(UIColor.white.withAlphaComponent(0.05).cgColor)
+        ctx.setLineWidth(1.5)
+        for i in 0...16 {
+            ctx.move(to: CGPoint(x: CGFloat(i) * 64, y: 0))
+            ctx.addLine(to: CGPoint(x: CGFloat(i) * 64, y: size.height))
+        }
+        for i in 0...9 {
+            ctx.move(to: CGPoint(x: 0, y: CGFloat(i) * 64))
+            ctx.addLine(to: CGPoint(x: size.width, y: CGFloat(i) * 64))
+        }
+        ctx.strokePath()
+    }
+    let wallMat = SCNMaterial()
+    wallMat.lightingModel = .physicallyBased
+    wallMat.diffuse.contents = wallTex
+    wallMat.roughness.contents = 0.95
+    let wall = NodeKit.node(GeoCache.plane(19, 10.5), wallMat,
+                            at: Vec3(x: 0, y: 1.4, z: -3.6), castShadow: false)
+    world.addChildNode(wall)
+    // 窗光板（解释主光方向）
+    let panelMat = Chem3D.clone(Chem3D.colorMaterial(0xDFF6FF, roughness: 1, emissive: 0.85))
+    let panel = NodeKit.node(GeoCache.plane(2.7, 3.6), panelMat,
+                             at: Vec3(x: -5.1, y: 1.9, z: -3.5), castShadow: false)
+    world.addChildNode(panel)
+    let frameMat = Chem3D.clone(Chem3D.material("cast_iron"))
+    for (size, pos) in [(Vec3(x: 2.86, y: 0.10, z: 0.06), Vec3(x: -5.1, y: 3.74, z: -3.48)),
+                        (Vec3(x: 2.86, y: 0.10, z: 0.06), Vec3(x: -5.1, y: 0.06, z: -3.48)),
+                        (Vec3(x: 0.10, y: 3.76, z: 0.06), Vec3(x: -6.48, y: 1.9, z: -3.48)),
+                        (Vec3(x: 0.10, y: 3.76, z: 0.06), Vec3(x: -3.72, y: 1.9, z: -3.48)),
+                        (Vec3(x: 0.06, y: 3.6, z: 0.05), Vec3(x: -5.1, y: 1.9, z: -3.48))] {
+        world.addChildNode(NodeKit.node(GeoCache.box(size.x, size.y, size.z),
+                                        frameMat, at: pos, castShadow: false))
+    }
+    // 地面
+    let floor = NodeKit.node(GeoCache.plane(34, 22),
+                             Chem3D.clone(Chem3D.colorMaterial(0x0A2A30, roughness: 0.92)),
+                             at: Vec3(x: 0, y: -1.72, z: 2), castShadow: false)
+    floor.eulerAngles = v3(-.pi / 2, 0, 0)
+    world.addChildNode(floor)
+    // 实验台
+    let benchMat = Chem3D.clone(Chem3D.material("bench"))
+    for prop in [benchMat.diffuse, benchMat.normal, benchMat.roughness, benchMat.metalness] {
+        prop.contentsTransform = SCNMatrix4MakeScale(4, 2, 1)
+    }
+    world.addChildNode(NodeKit.node(
+        GeoCache.box(benchWidth, 0.26, 5.0, chamfer: 0.04), benchMat,
+        at: Vec3(x: 0, y: -1.58, z: 0)))
+    let stripMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.tealHex, roughness: 0.4,
+                                                     emissive: 0.9))
+    world.addChildNode(NodeKit.node(
+        GeoCache.box(benchWidth, 0.045, 0.045), stripMat,
+        at: Vec3(x: 0, y: -1.50, z: 2.51), castShadow: false))
+    let legMat = Chem3D.clone(Chem3D.material("cast_iron"))
+    for sx in [-1.0, 1.0] {
+        world.addChildNode(NodeKit.node(
+            GeoCache.box(0.28, 1.5, 4.2), legMat,
+            at: Vec3(x: sx * (benchWidth / 2 - 0.5), y: -2.42, z: 0)))
+    }
+    // 背景试剂架（纵深）
+    let shelfMat = Chem3D.clone(Chem3D.material("brushed_steel"))
+    world.addChildNode(NodeKit.node(GeoCache.box(7.6, 0.09, 0.85), shelfMat,
+                                    at: Vec3(x: 0.9, y: 1.78, z: -2.95), castShadow: false))
+    let bottleProfile: [(Double, Double)] = [(0.001, 0), (0.30, 0), (0.34, 0.06),
+                                             (0.34, 0.72), (0.16, 0.92), (0.16, 1.12),
+                                             (0.19, 1.18)]
+    let tints: [UInt32] = [0x2563EB, 0x92400E, 0x0F766E, 0x7C3AED, 0xD97706, 0x38BDF8, 0xEC4899]
+    for i in 0..<7 {
+        let tint = Chem3D.clone(Chem3D.material("glass"))
+        tint.diffuse.contents = uiColor(tints[i])
+        tint.transparency = 0.45
+        let bottle = NodeKit.node(GeoCache.lathe(profile: bottleProfile, segments: 36),
+                                  tint, at: Vec3(x: -2.2 + Double(i) * 1.05, y: 1.83, z: -2.95),
+                                  castShadow: false)
+        let s = 0.85 + Double(i % 3) * 0.16
+        bottle.scale = v3(s, s, s)
+        world.addChildNode(bottle)
+        let cap = NodeKit.node(GeoCache.cylinder(radius: 0.17, height: 0.14, radial: 24),
+                               Chem3D.clone(Chem3D.material("teal_plastic")),
+                               at: Vec3(x: -2.2 + Double(i) * 1.05, y: 1.83 + 1.22 * s, z: -2.95),
+                               castShadow: false)
+        cap.scale = v3(s, s, s)
+        world.addChildNode(cap)
+    }
+}
+
+// MARK: - 实验场景控制器
+
+final class ExperimentSceneController: ChemSceneController {
+    let item: Experiment
+    let config: ExperimentSceneConfig
+    private let content = SCNNode()
+    private var builds: [ComponentBuild] = []
+    private var labels: [(SCNNode, Int, String)] = []
+    private var highlightRing: SCNNode!
+    private var ringMaterial: SCNMaterial!
+    private var phenomenonSystems: [(SCNParticleSystem, CGFloat)] = []
+    private var phenomenonColorSystems: [SCNParticleSystem] = []
+    private var electrons: [SCNNode] = []
+    private var ions: [(SCNNode, Bool, Double, Double)] = []
+    private var gasMolecules: [SCNNode] = []
+    private var gasPath: [Vec3] = []
+    private var beamNode: SCNNode?
+    private var sparkLight: SCNNode?
+    private var progress = 0.15
+    private var activeIndex = -1
+    private var amount = 15.0
+    private var heating: Bool {
+        config.template == "heating" || config.template == "distillation"
+            || config.template == "flame"
+            || item.apparatus.contains(where: { $0.contains("酒精灯") || $0.contains("喷灯") })
+    }
+    private var mainBuild: ComponentBuild? { builds.first(where: { $0.comp.isMain }) }
+
+    init(item: Experiment, config: ExperimentSceneConfig) {
+        self.item = item
+        self.config = config
+        super.init(worldOffsetY: 0.25)
+        defaultAzimuth = 0.42
+        defaultElevation = 0.34
+        defaultDistance = 11.6
+        build()
+        placeDefaultCamera()
+    }
+
+    private func build() {
+        addLabSet(to: world)
+        world.addChildNode(content)
+        rotateNode = content
+        let comps = buildSceneComponents(item)
+        let liquidHex = lerpHex(config.colorStart, config.colorEnd, progress)
+        for comp in comps {
+            let b = ApparatusFactory.build(
+                comp, liquidHex: comp.isMain ? liquidHex : config.colorStart,
+                heating: heating)
+            content.addChildNode(b.root)
+            builds.append(b)
+            let label = LabelKit.plateNode(comp.name, active: false, height: 0.30)
+            label.position = v3(comp.pos.x,
+                                comp.pos.y + (b.height + 0.34) * comp.scale,
+                                comp.pos.z)
+            content.addChildNode(label)
+            labels.append((label, comp.id, comp.name))
+        }
+        // 步骤高亮环
+        ringMaterial = Chem3D.clone(Chem3D.colorMaterial(Chem3D.amberHex, roughness: 0.4,
+                                                         alpha: 0.9, emissive: 1.2))
+        ringMaterial.blendMode = .alpha
+        ringMaterial.writesToDepthBuffer = false
+        highlightRing = NodeKit.node(GeoCache.torus(ring: 1, pipe: 0.035), ringMaterial,
+                                     at: Vec3(x: 0, y: -1.42, z: 0), castShadow: false)
+        highlightRing.eulerAngles = v3(.pi / 2, 0, 0)
+        highlightRing.renderingOrder = 30
+        content.addChildNode(highlightRing)
+        buildConnections(comps: comps)
+        buildPhenomenon()
+        buildElectroFlow()
+    }
+
+    private func buildConnections(comps: [SceneComponent]) {
+        guard let main = comps.first(where: { $0.isMain }) else { return }
+        let glassMat = Chem3D.clone(Chem3D.material("glass"))
+        if ["gasPrep", "distillation", "extraction"].contains(config.template) {
+            let target = comps.first(where: { ($0.kind == .gasJar || $0.kind == .conical) && !$0.isMain })
+                ?? comps.last
+            if let t = target, t.id != main.id {
+                let start = Vec3(x: main.pos.x + 0.25, y: main.pos.y + 2.0 * main.scale, z: main.pos.z)
+                let mid = Vec3(x: (main.pos.x + t.pos.x) / 2,
+                               y: main.pos.y + 2.65 * main.scale,
+                               z: (main.pos.z + t.pos.z) / 2)
+                let end = Vec3(x: t.pos.x, y: t.pos.y + 1.35 * t.scale, z: t.pos.z)
+                let path = [start, mid, end]
+                let tube = NodeKit.node(GeoCache.tube(points: path, radius: 0.07, radial: 36),
+                                        glassMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+                content.addChildNode(tube)
+                gasPath = GeoCache.catmullRom(path, perSegment: 16)
+                for _ in 0..<9 {
+                    let s = NodeKit.node(GeoCache.sphere(radius: 0.075, segments: 24),
+                                         Chem3D.clone(Chem3D.colorMaterial(
+                                            config.colorEnd, roughness: 0.3, emissive: 0.7)),
+                                         at: start, castShadow: false)
+                    content.addChildNode(s)
+                    gasMolecules.append(s)
+                }
+            }
+        }
+        if config.template == "galvanic" || config.template == "electrolysis" {
+            let wireMat = Chem3D.clone(Chem3D.material("copper"))
+            let y = main.pos.y + 2.35 * main.scale
+            let path = [Vec3(x: main.pos.x - 0.56, y: y, z: main.pos.z),
+                        Vec3(x: main.pos.x, y: y + 0.62, z: main.pos.z),
+                        Vec3(x: main.pos.x + 0.56, y: y, z: main.pos.z)]
+            content.addChildNode(NodeKit.node(
+                GeoCache.tube(points: path, radius: 0.038, radial: 24),
+                wireMat, at: Vec3(x: 0, y: 0, z: 0)))
+        }
+    }
+
+    private func buildPhenomenon() {
+        guard let main = mainBuild else { return }
+        let c = main.comp
+        let center = Vec3(x: c.pos.x, y: c.pos.y + 0.62 * c.scale, z: c.pos.z)
+        func emitter(at pos: Vec3, _ spec: ParticleKit.Spec, colored: Bool = false) {
+            let system = ParticleKit.system(spec)
+            let node = SCNNode()
+            node.position = v3(pos)
+            node.addParticleSystem(system)
+            content.addChildNode(node)
+            phenomenonSystems.append((system, spec.birthRate))
+            if colored { phenomenonColorSystems.append(system) }
+        }
+        var spec = ParticleKit.Spec()
+        switch config.phenomenon {
+        case "bubbles":
+            spec.birthRate = 85; spec.lifeSpan = 1.25; spec.velocity = 0.85
+            spec.velocityVariation = 0.35; spec.spreading = 14
+            spec.acceleration = SCNVector3(0, 0.55, 0)
+            spec.size = 0.085; spec.sizeVariation = 0.045
+            spec.color = UIColor.white.withAlphaComponent(0.9)
+            spec.image = ParticleKit.bubble(); spec.emitterRadius = 0.42 * c.scale
+            emitter(at: Vec3(x: center.x, y: c.pos.y + 0.28 * c.scale, z: center.z), spec)
+        case "precipitate":
+            spec.birthRate = 70; spec.lifeSpan = 1.7; spec.velocity = 0.12
+            spec.direction = SCNVector3(0, -1, 0); spec.spreading = 30
+            spec.acceleration = SCNVector3(0, -0.55, 0)
+            spec.size = 0.07; spec.sizeVariation = 0.035
+            spec.color = uiColor(config.colorEnd, alpha: 0.95)
+            spec.emitterRadius = 0.45 * c.scale
+            emitter(at: Vec3(x: center.x, y: c.pos.y + 1.05 * c.scale, z: center.z), spec, colored: true)
+        case "crystals":
+            spec.birthRate = 42; spec.lifeSpan = 2.2; spec.velocity = 0.10
+            spec.direction = SCNVector3(0, -1, 0); spec.spreading = 36
+            spec.acceleration = SCNVector3(0, -0.28, 0)
+            spec.size = 0.085; spec.sizeVariation = 0.04
+            spec.color = uiColor(config.colorEnd, alpha: 0.95)
+            spec.image = ParticleKit.crystal(); spec.blend = .additive
+            spec.angularVelocity = 70; spec.emitterRadius = 0.45 * c.scale
+            emitter(at: Vec3(x: center.x, y: c.pos.y + 0.95 * c.scale, z: center.z), spec, colored: true)
+        case "sparks":
+            spec.birthRate = 130; spec.lifeSpan = 0.95; spec.velocity = 2.1
+            spec.velocityVariation = 0.8; spec.spreading = 62
+            spec.acceleration = SCNVector3(0, -3.4, 0)
+            spec.size = 0.075; spec.sizeVariation = 0.03
+            spec.color = uiColor(0xFFB020, alpha: 0.98)
+            spec.image = ParticleKit.spark(); spec.blend = .additive
+            spec.emitterRadius = 0.22 * c.scale
+            emitter(at: Vec3(x: center.x, y: c.pos.y + 0.95 * c.scale, z: center.z), spec)
+            let light = SCNLight()
+            light.type = .omni; light.intensity = 18
+            light.color = uiColor(0xFF9A3C)
+            light.attenuationStartDistance = 0.4; light.attenuationEndDistance = 7
+            let node = SCNNode()
+            node.light = light
+            node.position = v3(center.x, c.pos.y + 1.1 * c.scale, center.z)
+            content.addChildNode(node)
+            sparkLight = node
+        case "smoke":
+            spec.birthRate = 34; spec.lifeSpan = 2.8; spec.velocity = 0.75
+            spec.velocityVariation = 0.25; spec.spreading = 20
+            spec.acceleration = SCNVector3(0.12, 0.35, 0)
+            spec.size = 0.34; spec.sizeVariation = 0.16
+            spec.color = UIColor.white.withAlphaComponent(0.22)
+            spec.emitterRadius = 0.34 * c.scale
+            emitter(at: Vec3(x: center.x, y: c.pos.y + 1.35 * c.scale, z: center.z), spec)
+        case "mirror":
+            spec.birthRate = 36; spec.lifeSpan = 2.4; spec.velocity = 0.06
+            spec.spreading = 90; spec.size = 0.06; spec.sizeVariation = 0.03
+            spec.color = uiColor(0xF1F5F9, alpha: 0.95)
+            spec.image = ParticleKit.spark(); spec.blend = .additive
+            spec.emitterRadius = 0.40 * c.scale
+            emitter(at: center, spec)
+        case "layers":
+            for hex in [config.colorStart, config.colorEnd] {
+                var s = ParticleKit.Spec()
+                s.birthRate = 34; s.lifeSpan = 2.6; s.velocity = 0.10
+                s.spreading = 80; s.size = 0.075; s.sizeVariation = 0.03
+                s.color = uiColor(hex, alpha: 0.92); s.emitterRadius = 0.42 * c.scale
+                emitter(at: Vec3(x: center.x,
+                                 y: c.pos.y + (hex == config.colorStart ? 0.42 : 0.95) * c.scale,
+                                 z: center.z), s)
+            }
+        case "flameColor":
+            spec.birthRate = 120; spec.lifeSpan = 0.85; spec.velocity = 1.5
+            spec.velocityVariation = 0.4; spec.spreading = 16
+            spec.acceleration = SCNVector3(0, 0.8, 0)
+            spec.size = 0.24; spec.sizeVariation = 0.10
+            spec.color = uiColor(config.colorEnd, alpha: 0.85)
+            spec.blend = .additive; spec.emitterRadius = 0.26 * c.scale
+            emitter(at: Vec3(x: center.x, y: c.pos.y + 1.15 * c.scale, z: center.z), spec, colored: true)
+        case "beam":
+            spec.birthRate = 90; spec.lifeSpan = 1.5; spec.velocity = 2.4
+            spec.velocityVariation = 0.15
+            spec.direction = SCNVector3(1, 0, 0); spec.spreading = 5
+            spec.size = 0.05; spec.sizeVariation = 0.02
+            spec.color = uiColor(0xEF4444, alpha: 0.95)
+            spec.blend = .additive; spec.emitterRadius = 0.10
+            emitter(at: Vec3(x: center.x - 1.9, y: center.y + 0.25, z: center.z), spec)
+            let beamMat = Chem3D.clone(Chem3D.colorMaterial(0xEF4444, roughness: 1,
+                                                            alpha: 0.30, emissive: 1.4))
+            beamMat.blendMode = .additive
+            beamMat.writesToDepthBuffer = false
+            let beam = NodeKit.cylinderBetween(
+                Vec3(x: center.x - 2.1, y: center.y + 0.25, z: center.z),
+                Vec3(x: center.x + 1.9, y: center.y + 0.18, z: center.z),
+                radius: 0.055, mat: beamMat)
+            beam.castsShadow = false
+            beam.renderingOrder = 16
+            content.addChildNode(beam)
+            beamNode = beam
+        default:  // colorChange 等：反应粒子旋涡扩散
+            spec.birthRate = 62; spec.lifeSpan = 2.0; spec.velocity = 0.22
+            spec.spreading = 95; spec.size = 0.08; spec.sizeVariation = 0.04
+            spec.color = uiColor(liquidHexNow, alpha: 0.95)
+            spec.emitterRadius = 0.44 * c.scale
+            emitter(at: center, spec, colored: true)
+        }
+    }
+    private var liquidHexNow: UInt32 { lerpHex(config.colorStart, config.colorEnd, progress) }
+
+    private func buildElectroFlow() {
+        guard config.template == "galvanic" || config.template == "electrolysis",
+              let main = mainBuild else { return }
+        let c = main.comp
+        for _ in 0..<10 {
+            let group = SCNNode()
+            let ball = NodeKit.node(GeoCache.sphere(radius: 0.085, segments: 28),
+                                    Chem3D.clone(Chem3D.colorMaterial(
+                                        Chem3D.amberHex, roughness: 0.3, emissive: 0.9)),
+                                    at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+            group.addChildNode(ball)
+            let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
+            tag.position = v3(0, 0.17, 0)
+            group.addChildNode(tag)
+            group.position = v3(c.pos.x, c.pos.y + 2.6, c.pos.z)
+            content.addChildNode(group)
+            electrons.append(group)
+        }
+        for i in 0..<12 {
+            let toLeft = i % 2 == 0
+            let group = SCNNode()
+            let ball = NodeKit.node(GeoCache.sphere(radius: 0.105, segments: 28),
+                                    Chem3D.clone(Chem3D.colorMaterial(
+                                        toLeft ? 0x2563EB : 0xDC2626,
+                                        roughness: 0.3, emissive: 0.45)),
+                                    at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+            group.addChildNode(ball)
+            let tag = LabelKit.plateNode(toLeft ? "+" : "−", active: false, height: 0.15)
+            tag.position = v3(0, 0.19, 0)
+            group.addChildNode(tag)
+            content.addChildNode(group)
+            ions.append((group, toLeft, Double(i) / 12, 0.35 + Double(i % 4) * 0.24))
+        }
+    }
+
+    // MARK: 状态应用（SwiftUI updateUIView， 主线程）
+    func apply(progress: Double, activeIndex: Int, showLabels: Bool,
+               amount: Double, paramValue: Double) {
+        self.progress = progress
+        self.amount = amount
+        let liquidHex = liquidHexNow
+        for b in builds {
+            let isMain = b.comp.isMain
+            if let liquid = b.liquids.first {
+                if isMain {
+                    liquid.setColor(liquidHex)
+                    if b.comp.kind == .burette {
+                        liquid.setFill(0.88 - 0.58 * progress)
+                    } else if config.template == "titration" {
+                        liquid.setFill(0.42 + 0.38 * progress)
+                    } else {
+                        liquid.setFill(0.35 + 0.50 * progress)
+                    }
+                }
+            }
+            if let gas = b.gasLiquid {
+                gas.setColor(config.colorEnd)
+                gas.setFill(config.template == "gasPrep" ? progress : 0.25 * progress)
+            }
+            if let mirror = b.mirrorMaterial {
+                mirror.transparency = config.phenomenon == "mirror"
+                    ? CGFloat(0.15 + 0.75 * progress) : 0
+            }
+            if let sediment = b.sediment {
+                let s = 0.35 + 0.85 * progress
+                sediment.scale = v3(s, s, s)
+            }
+            if let deposit = b.deposit {
+                deposit.scale = v3(1, 0.15 + 0.85 * progress, 1)
+            }
+            if let column = b.column {
+                let top = 0.55 + 1.25 * progress
+                column.scale = v3(1, max(top - 0.18, 0.1) / 1.0, 1)
+                column.position = v3(-0.02, 0.18 + (top - 0.18) / 2, 0)
+            }
+            if let flame = b.flame {
+                let on = heating && progress > 0.04
+                flame.setIntensity(on ? 0.55 + 0.65 * progress : 0)
+                flame.setTint(config.phenomenon == "flameColor" ? config.colorEnd : nil)
+            }
+            for (system, base, tag) in b.particles {
+                switch tag {
+                case "steam": system.birthRate = heating ? base * CGFloat(0.3 + progress) : 0
+                case "drip": system.birthRate = base * CGFloat(0.25 + 0.95 * progress)
+                default: system.birthRate = base
+                }
+            }
+        }
+        let intensity = (0.25 + 0.75 * progress) * (0.6 + amount / 30)
+        for (system, base) in phenomenonSystems {
+            system.birthRate = base * CGFloat(min(max(intensity, 0.05), 1.8))
+        }
+        for system in phenomenonColorSystems {
+            system.particleColor = uiColor(
+                config.phenomenon == "precipitate" || config.phenomenon == "crystals"
+                    ? config.colorEnd : liquidHex, alpha: 0.95)
+        }
+        if let beam = beamNode {
+            beam.opacity = CGFloat(0.35 + 0.65 * progress)
+        }
+        // 标签显隐 + 步骤高亮切换
+        for (label, _, _) in labels { label.isHidden = !showLabels }
+        if activeIndex != self.activeIndex {
+            if builds.indices.contains(self.activeIndex) {
+                for (mat, _) in builds[self.activeIndex].materials {
+                    mat.emissive.intensity = 0
+                }
+            }
+            self.activeIndex = activeIndex
+            for (label, id, name) in labels {
+                if let geo = label.geometry {
+                    geo.materials = [LabelKit.plateMaterial(name, active: id == activeIndex)]
+                }
+            }
+            if builds.indices.contains(activeIndex) {
+                let comp = builds[activeIndex].comp
+                highlightRing.position = v3(comp.pos.x, -1.42, comp.pos.z)
+                let r = 0.98 * comp.scale
+                highlightRing.scale = v3(r, r, r)
+                for (mat, _) in builds[activeIndex].materials {
+                    mat.emissive.contents = uiColor(Chem3D.amberHex)
+                }
+            }
+        }
+    }
+
+    override func tick(time: Double, dt: Double) {
+        // 步骤高亮 emissive 脉冲 + 高亮环呼吸
+        if builds.indices.contains(activeIndex) {
+            let pulse = 0.30 + 0.24 * sin(time * 4.2)
+            for (mat, weight) in builds[activeIndex].materials {
+                mat.emissive.intensity = CGFloat(pulse * weight)
+            }
+            let comp = builds[activeIndex].comp
+            let r = 0.98 * comp.scale * (1 + 0.045 * sin(time * 4.2))
+            highlightRing.scale = v3(r, r, r)
+            ringMaterial.transparency = CGFloat(0.72 + 0.28 * sin(time * 4.2))
+        }
+        for b in builds {
+            b.flame?.flicker(time: time, phase: Double(b.comp.id) * 1.7)
+            if let drop = b.drop {
+                let phase = (time * 0.65 + Double(b.comp.id) * 0.37)
+                    .truncatingRemainder(dividingBy: 1)
+                drop.position.y = Float(0.24 - phase * 0.42)
+                let s = 0.7 + 0.5 * sin(phase * .pi)
+                drop.scale = v3(0.8 * s, 1.25 * s, 0.8 * s)
+                drop.isHidden = progress < 0.03
+            }
+            if let liquid = b.liquids.first, b.comp.isMain {
+                liquid.node.eulerAngles = v3(0.008 * sin(time * 2.1), 0,
+                                             0.008 * cos(time * 1.7))
+            }
+        }
+        if let light = sparkLight?.light {
+            light.intensity = CGFloat(10 + 22 * progress * (0.7 + 0.3 * sin(time * 17)))
+        }
+        // 电子沿导线、离子向两极迁移
+        if let main = mainBuild, !electrons.isEmpty {
+            let c = main.comp
+            let y = c.pos.y + 2.35 * c.scale
+            for (i, e) in electrons.enumerated() {
+                let t = (time * 0.42 + Double(i) / Double(electrons.count))
+                    .truncatingRemainder(dividingBy: 1)
+                let angle = Double.pi * (1 - t)
+                e.position = v3(c.pos.x + cos(angle) * 0.56,
+                                y + sin(angle) * 0.62, c.pos.z)
+            }
+            for (node, toLeft, offset, level) in ions {
+                let t = (time * 0.26 + offset).truncatingRemainder(dividingBy: 1)
+                let x = c.pos.x + (toLeft ? (0.42 - t * 0.84) : (-0.42 + t * 0.84)) * c.scale
+                node.position = v3(x, c.pos.y + level * c.scale, c.pos.z + 0.18)
+            }
+        }
+        // 气体分子沿导管
+        if gasPath.count > 2 {
+            for (i, molecule) in gasMolecules.enumerated() {
+                let t = (time * 0.30 + Double(i) / Double(gasMolecules.count))
+                    .truncatingRemainder(dividingBy: 1)
+                let idx = min(Int(t * Double(gasPath.count - 1)), gasPath.count - 1)
+                molecule.position = v3(gasPath[idx])
+                molecule.isHidden = progress < 0.03
+            }
+        }
+    }
+}
+
+// MARK: - 分子 / 晶体场景控制器
+
+final class MoleculeSceneController: ChemSceneController {
+    let model: MoleculeModel
+    private let group = SCNNode()
+    private var atomSpheres: [SCNNode] = []
+    private var atomMaterials: [SCNMaterial] = []
+    private var atomLabels: [SCNNode] = []
+    private var bondNodes: [(SCNNode, Double)] = []   // (节点, 键长)
+    private var bondGroup = SCNNode()
+    private var selectionRing: SCNNode!
+    private var mode: MoleculeRenderMode = .ballStick
+    private var selected: Int?
+
+    init(model: MoleculeModel) {
+        self.model = model
+        super.init(worldOffsetY: 0)
+        let extent = max(model.atoms.map { $0.pos.length }.max() ?? 1, 0.8)
+        defaultAzimuth = 0.7
+        defaultElevation = 0.42
+        defaultDistance = extent * 3.35 + 2.1
+        rotateNode = group
+        build(extent: extent)
+        placeDefaultCamera()
+    }
+
+    private func atomRadius(_ el: String, mode: MoleculeRenderMode) -> Double {
+        let base = ElementStyle.radius(el)
+        switch mode {
+        case .ballStick: return base * 0.62
+        case .spaceFill: return base * 1.52
+        case .stick: return 0.15 + base * 0.06
+        }
+    }
+    private func bondRadius(_ mode: MoleculeRenderMode) -> Double {
+        mode == .stick ? 0.125 : 0.082
+    }
+
+    private func build(extent: Double) {
+        // 展示台面（bench 贴图圆台 + 光环）
+        let groundY = -(extent + 0.82)
+        let benchMat = Chem3D.clone(Chem3D.material("bench"))
+        for prop in [benchMat.diffuse, benchMat.normal, benchMat.roughness, benchMat.metalness] {
+            prop.contentsTransform = SCNMatrix4MakeScale(3, 3, 1)
+        }
+        let disc = NodeKit.node(GeoCache.cylinder(radius: extent + 1.25, height: 0.16, radial: 72),
+                                benchMat, at: Vec3(x: 0, y: groundY, z: 0), castShadow: false)
+        world.addChildNode(disc)
+        for (r, alpha) in [(extent + 0.55, 0.55), (extent + 0.95, 0.30)] {
+            let ringMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.mintHex, roughness: 0.4,
+                                                            alpha: CGFloat(alpha), emissive: 0.8))
+            ringMat.blendMode = .alpha
+            ringMat.writesToDepthBuffer = false
+            let ring = NodeKit.node(GeoCache.torus(ring: r, pipe: 0.022), ringMat,
+                                    at: Vec3(x: 0, y: groundY + 0.09, z: 0), castShadow: false)
+            ring.eulerAngles = v3(.pi / 2, 0, 0)
+            world.addChildNode(ring)
+        }
+        world.addChildNode(group)
+        // 晶胞棱边
+        if model.isCrystal {
+            let ex = (model.atoms.map { abs($0.x) }.max() ?? 1) + 0.14
+            let ey = (model.atoms.map { abs($0.y) }.max() ?? 1) + 0.14
+            let ez = (model.atoms.map { abs($0.z) }.max() ?? 1) + 0.14
+            let corners = [Vec3(x: -ex, y: -ey, z: -ez), Vec3(x: ex, y: -ey, z: -ez),
+                           Vec3(x: ex, y: ey, z: -ez), Vec3(x: -ex, y: ey, z: -ez),
+                           Vec3(x: -ex, y: -ey, z: ez), Vec3(x: ex, y: -ey, z: ez),
+                           Vec3(x: ex, y: ey, z: ez), Vec3(x: -ex, y: ey, z: ez)]
+            let edges = [(0, 1), (1, 2), (2, 3), (3, 0), (4, 5), (5, 6), (6, 7), (7, 4),
+                         (0, 4), (1, 5), (2, 6), (3, 7)]
+            let edgeMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.mintHex, roughness: 0.4,
+                                                            alpha: 0.75, emissive: 0.55))
+            edgeMat.blendMode = .alpha
+            for (a, b) in edges {
+                let edge = NodeKit.cylinderBetween(corners[a], corners[b],
+                                                   radius: 0.02, mat: edgeMat, radial: 16)
+                edge.castsShadow = false
+                group.addChildNode(edge)
+            }
+        }
+        // 化学键（半键着色：每半段用所属原子颜色；双/三键平行偏移）
+        group.addChildNode(bondGroup)
+        var bondMats: [String: SCNMaterial] = [:]
+        func bondMat(_ el: String) -> SCNMaterial {
+            if let m = bondMats[el] { return m }
+            let m = Chem3D.clone(Chem3D.colorMaterial(ElementStyle.hex(el),
+                                                      roughness: 0.34, metalness: 0.25))
+            bondMats[el] = m
+            return m
+        }
+        for bond in model.bonds {
+            guard model.atoms.indices.contains(bond.a),
+                  model.atoms.indices.contains(bond.b) else { continue }
+            let a = model.atoms[bond.a], b = model.atoms[bond.b]
+            let pa = a.pos, pb = b.pos
+            let axis = (pb - pa).normalized
+            let ref = abs(axis.y) > 0.9 ? Vec3(x: 1, y: 0, z: 0) : Vec3(x: 0, y: 1, z: 0)
+            let perp = axis.cross(ref).normalized
+            let offsets: [Double] = bond.order == 1 ? [0]
+                : (bond.order == 2 ? [-0.11, 0.11] : [-0.15, 0, 0.15])
+            let mid = (pa + pb) * 0.5
+            for off in offsets {
+                let shift = perp * off
+                for (from, to, el) in [(pa + shift, mid + shift, a.el),
+                                       (mid + shift, pb + shift, b.el)] {
+                    let node = NodeKit.cylinderBetween(from, to,
+                                                       radius: bondRadius(mode),
+                                                       mat: bondMat(el), radial: 36)
+                    bondGroup.addChildNode(node)
+                    bondNodes.append((node, (to - from).length))
+                }
+            }
+        }
+        // 原子球（PBR + 清漆高光；金属元素高金属度）
+        let metals: Set<String> = ["Na", "Cs", "Ca", "Zn", "Cu", "Fe", "Mg", "Si"]
+        for (i, atom) in model.atoms.enumerated() {
+            let mat = Chem3D.clone(Chem3D.colorMaterial(
+                ElementStyle.hex(atom.el), roughness: 0.30,
+                metalness: metals.contains(atom.el) ? 0.88 : 0.05))
+            mat.clearCoat.contents = 0.65
+            mat.clearCoatRoughness.contents = 0.22
+            mat.emissive.contents = uiColor(ElementStyle.hex(atom.el))
+            mat.emissive.intensity = 0.05
+            let r = atomRadius(atom.el, mode: mode)
+            let sphere = NodeKit.node(GeoCache.unitSphere(), mat, at: atom.pos,
+                                      name: "atom-\(i)")
+            sphere.scale = v3(r, r, r)
+            group.addChildNode(sphere)
+            atomSpheres.append(sphere)
+            atomMaterials.append(mat)
+            let label = LabelKit.plateNode(atom.el, active: false, height: 0.24)
+            label.position = v3(atom.x, atom.y + r + 0.20, atom.z)
+            label.name = "atomlabel-\(i)"
+            group.addChildNode(label)
+            atomLabels.append(label)
+        }
+        // 选中光环
+        let ringMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.amberHex, roughness: 0.4,
+                                                        alpha: 0.95, emissive: 1.3))
+        ringMat.blendMode = .alpha
+        ringMat.writesToDepthBuffer = false
+        selectionRing = NodeKit.node(GeoCache.torus(ring: 1, pipe: 0.045), ringMat,
+                                     at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+        selectionRing.constraints = [SCNBillboardConstraint()]
+        selectionRing.renderingOrder = 32
+        selectionRing.isHidden = true
+        group.addChildNode(selectionRing)
+    }
+
+    func apply(mode: MoleculeRenderMode, showLabels: Bool, showBonds: Bool,
+               selected: Int?) {
+        if mode != self.mode {
+            self.mode = mode
+            for (i, atom) in model.atoms.enumerated() {
+                let r = atomRadius(atom.el, mode: mode)
+                atomSpheres[i].runAction(.scale(to: CGFloat(r), duration: 0.45))
+                let target = v3(atom.x, atom.y + r + 0.20, atom.z)
+                atomLabels[i].runAction(.move(to: target, duration: 0.45))
+            }
+            for (node, len) in bondNodes {
+                let r = bondRadius(mode)
+                node.scale = v3(r, len, r)
+            }
+        }
+        bondGroup.isHidden = !showBonds || mode == .spaceFill
+        for label in atomLabels { label.isHidden = !showLabels }
+        if selected != self.selected {
+            self.selected = selected
+            for (i, mat) in atomMaterials.enumerated() {
+                if i == selected {
+                    mat.emissive.contents = uiColor(Chem3D.amberHex)
+                    mat.emissive.intensity = 0.55
+                } else {
+                    mat.emissive.contents = uiColor(ElementStyle.hex(model.atoms[i].el))
+                    mat.emissive.intensity = 0.05
+                }
+            }
+            if let s = selected, model.atoms.indices.contains(s) {
+                let atom = model.atoms[s]
+                selectionRing.position = v3(atom.pos)
+                let r = atomRadius(atom.el, mode: mode) + 0.17
+                selectionRing.scale = v3(r, r, r)
+                selectionRing.isHidden = false
+            } else {
+                selectionRing.isHidden = true
+            }
+        }
+    }
+
+    override func tick(time: Double, dt: Double) {
+        if let s = selected, model.atoms.indices.contains(s), !selectionRing.isHidden {
+            let base = atomRadius(model.atoms[s].el, mode: mode) + 0.17
+            let r = base * (1 + 0.07 * sin(time * 4.5))
+            selectionRing.scale = v3(r, r, r)
+        }
+    }
+
+    /// 点选原子（hitTest 真 3D 球体）
+    func pickAtom(at point: CGPoint, in view: SCNView) -> Int? {
+        let hits = view.hitTest(point, options: [
+            SCNHitTestOption.rootNode: group,
+            SCNHitTestOption.ignoreHiddenNodes: true,
+        ])
+        for hit in hits {
+            var node: SCNNode? = hit.node
+            while let n = node {
+                if let name = n.name, name.hasPrefix("atom-"),
+                   let idx = Int(name.dropFirst(5)) {
+                    return idx
+                }
+                node = n.parent
+            }
+        }
+        return nil
+    }
+}
+
+// MARK: - 虚拟实验场景（共用仪器工厂的专用布景）
+
+enum VirtualSceneKind: String {
+    case galvanic, electrolysis, gas, flame, colloid
+}
+struct VirtualSceneParams: Equatable {
+    var progress: Double = 0.4
+    var intensity: Double = 0.7
+    var colorHex: UInt32 = 0x14B8A6
+    var secondaryHex: UInt32 = 0x0EA5E9
+    var flag: Bool = false
+    var value: Double = 0
+}
+
+final class VirtualSceneController: ChemSceneController {
+    let kind: VirtualSceneKind
+    private let content = SCNNode()
+    private var builds: [ComponentBuild] = []
+    private var electrons: [SCNNode] = []
+    private var ions: [(SCNNode, Bool, Double, Double)] = []
+    private var gasMolecules: [SCNNode] = []
+    private var gasPath: [Vec3] = []
+    private var beamNode: SCNNode?
+    private var beamMaterial: SCNMaterial?
+    private var depositNode: SCNNode?
+    private var sedimentNode: SCNNode?
+    private var bubbleSystems: [(SCNParticleSystem, CGFloat)] = []
+    private var params = VirtualSceneParams()
+    private var labels: [SCNNode] = []
+
+    init(kind: VirtualSceneKind, params: VirtualSceneParams) {
+        self.kind = kind
+        self.params = params
+        super.init(worldOffsetY: 0.30)
+        defaultAzimuth = 0.38
+        defaultElevation = 0.32
+        defaultDistance = 9.4
+        addLabSet(to: world, benchWidth: 8.4)
+        world.addChildNode(content)
+        rotateNode = content
+        switch kind {
+        case .galvanic: buildGalvanic()
+        case .electrolysis: buildElectrolysis()
+        case .gas: buildGas()
+        case .flame: buildFlame()
+        case .colloid: buildColloid()
+        }
+        placeDefaultCamera()
+        apply(params)
+    }
+
+    private func addComp(id: Int, name: String, kind: ApparatusKind,
+                         x: Double, z: Double = 0.1, scale: Double = 1.3,
+                         isMain: Bool = false, liquidHex: UInt32,
+                         heating: Bool = false, label: Bool = true) -> ComponentBuild {
+        let comp = SceneComponent(id: id, name: name, kind: kind,
+                                  pos: Vec3(x: x, y: -1.45, z: z), scale: scale,
+                                  isMain: isMain)
+        let b = ApparatusFactory.build(comp, liquidHex: liquidHex, heating: heating)
+        content.addChildNode(b.root)
+        builds.append(b)
+        if label {
+            let node = LabelKit.plateNode(name, active: false, height: 0.30)
+            node.position = v3(x, -1.45 + (b.height + 0.34) * scale, z)
+            content.addChildNode(node)
+            labels.append(node)
+        }
+        return b
+    }
+    private func addLabel(_ text: String, at pos: Vec3, active: Bool = false) {
+        let node = LabelKit.plateNode(text, active: active, height: 0.28)
+        node.position = v3(pos)
+        content.addChildNode(node)
+        labels.append(node)
+    }
+    private func bubbles(at pos: Vec3, rate: CGFloat, radius: Double,
+                         hex: UInt32 = 0xFFFFFF) {
+        var spec = ParticleKit.Spec()
+        spec.birthRate = rate; spec.lifeSpan = 1.2; spec.velocity = 0.9
+        spec.velocityVariation = 0.35; spec.spreading = 14
+        spec.acceleration = SCNVector3(0, 0.6, 0)
+        spec.size = 0.085; spec.sizeVariation = 0.045
+        spec.color = uiColor(hex, alpha: 0.9)
+        spec.image = ParticleKit.bubble(); spec.emitterRadius = radius
+        let system = ParticleKit.system(spec)
+        let node = SCNNode()
+        node.position = v3(pos)
+        node.addParticleSystem(system)
+        content.addChildNode(node)
+        bubbleSystems.append((system, rate))
+    }
+    private func electronFlow(count: Int = 9) {
+        for _ in 0..<count {
+            let group = SCNNode()
+            group.addChildNode(NodeKit.node(
+                GeoCache.sphere(radius: 0.085, segments: 28),
+                Chem3D.clone(Chem3D.colorMaterial(Chem3D.amberHex, roughness: 0.3,
+                                                  emissive: 0.9)),
+                at: Vec3(x: 0, y: 0, z: 0), castShadow: false))
+            let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
+            tag.position = v3(0, 0.17, 0)
+            group.addChildNode(tag)
+            content.addChildNode(group)
+            electrons.append(group)
+        }
+    }
+    private func ionFlow(centerX: Double, baseY: Double, span: Double) {
+        for i in 0..<12 {
+            let toLeft = i % 2 == 0
+            let group = SCNNode()
+            group.addChildNode(NodeKit.node(
+                GeoCache.sphere(radius: 0.105, segments: 28),
+                Chem3D.clone(Chem3D.colorMaterial(toLeft ? 0x2563EB : 0xDC2626,
+                                                  roughness: 0.3, emissive: 0.45)),
+                at: Vec3(x: 0, y: 0, z: 0), castShadow: false))
+            let tag = LabelKit.plateNode(toLeft ? "+" : "−", active: false, height: 0.15)
+            tag.position = v3(0, 0.19, 0)
+            group.addChildNode(tag)
+            content.addChildNode(group)
+            ions.append((group, toLeft, Double(i) / 12, 0.35 + Double(i % 4) * 0.26))
+        }
+        _ = centerX; _ = baseY; _ = span
+    }
+
+    private func buildGalvanic() {
+        let left = addComp(id: 0, name: "ZnSO₄ 溶液", kind: .beaker, x: -1.75,
+                           scale: 1.32, isMain: true, liquidHex: 0xCBD5E1)
+        let right = addComp(id: 1, name: "CuSO₄ 溶液", kind: .beaker, x: 1.75,
+                            scale: 1.32, liquidHex: 0x2563EB)
+        left.liquids.first?.setFill(0.78, force: true)
+        right.liquids.first?.setFill(0.78, force: true)
+        // 锌片 / 铜片
+        let zincMat = Chem3D.clone(Chem3D.material("zinc"))
+        let copperMat = Chem3D.clone(Chem3D.material("copper"))
+        content.addChildNode(NodeKit.node(GeoCache.box(0.16, 2.05, 0.72), zincMat,
+                                        at: Vec3(x: -1.75, y: -0.05, z: 0.1)))
+        content.addChildNode(NodeKit.node(GeoCache.box(0.16, 2.05, 0.72), copperMat,
+                                        at: Vec3(x: 1.75, y: -0.05, z: 0.1)))
+        let deposit = NodeKit.node(GeoCache.box(0.06, 1.25, 0.66),
+                                   Chem3D.clone(Chem3D.colorMaterial(
+                                       0xD97706, roughness: 0.55, metalness: 0.85)),
+                                   at: Vec3(x: 1.64, y: -0.55, z: 0.1))
+        deposit.scale = v3(1, 0.2, 1)
+        content.addChildNode(deposit)
+        depositNode = deposit
+        addLabel("Zn 负极", at: Vec3(x: -1.75, y: 1.28, z: 0.1), active: true)
+        addLabel("Cu 正极", at: Vec3(x: 1.75, y: 1.28, z: 0.1), active: true)
+        // 盐桥
+        let glassMat = Chem3D.clone(Chem3D.material("glass"))
+        let bridge = [Vec3(x: -1.15, y: -0.75, z: -0.25), Vec3(x: -1.15, y: 0.95, z: -0.25),
+                      Vec3(x: 0, y: 1.25, z: -0.25), Vec3(x: 1.15, y: 0.95, z: -0.25),
+                      Vec3(x: 1.15, y: -0.75, z: -0.25)]
+        content.addChildNode(NodeKit.node(GeoCache.tube(points: bridge, radius: 0.11, radial: 36),
+                                        glassMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false))
+        content.addChildNode(NodeKit.node(GeoCache.tube(points: bridge, radius: 0.082, radial: 28),
+                                        Chem3D.clone(Chem3D.colorMaterial(
+                                            0xF9A8D4, roughness: 0.35, alpha: 0.9)),
+                                        at: Vec3(x: 0, y: 0, z: 0), castShadow: false))
+        addLabel("盐桥 KCl", at: Vec3(x: 0, y: 1.62, z: -0.25))
+        // 外电路导线 + 电流表
+        let wire = [Vec3(x: -1.75, y: 1.0, z: 0.1), Vec3(x: -1.75, y: 1.85, z: 0.1),
+                    Vec3(x: 1.75, y: 1.85, z: 0.1), Vec3(x: 1.75, y: 1.0, z: 0.1)]
+        content.addChildNode(NodeKit.node(GeoCache.tube(points: wire, radius: 0.038, radial: 24),
+                                        copperMat, at: Vec3(x: 0, y: 0, z: 0)))
+        gasPath = GeoCache.catmullRom(wire, perSegment: 18)
+        electronFlow()
+        bubbles(at: Vec3(x: -1.75, y: -1.05, z: 0.35), rate: 26, radius: 0.45, hex: 0xE2E8F0)
+        bubbles(at: Vec3(x: 1.75, y: -1.05, z: 0.35), rate: 26, radius: 0.45, hex: 0x60A5FA)
+    }
+
+    private func buildElectrolysis() {
+        let cell = addComp(id: 0, name: "电解槽", kind: .cell, x: -0.55,
+                           scale: 1.42, isMain: true, liquidHex: params.colorHex)
+        cell.liquids.first?.setFill(0.74, force: true)
+        let power = addComp(id: 1, name: "直流电源", kind: .power, x: 2.35, z: -0.55,
+                            scale: 1.15, liquidHex: params.colorHex)
+        _ = power
+        let wireMat = Chem3D.clone(Chem3D.material("copper"))
+        let leftTop = Vec3(x: -0.55 - 0.64, y: 1.22, z: 0.1)
+        let rightTop = Vec3(x: -0.55 + 0.64, y: 1.22, z: 0.1)
+        content.addChildNode(NodeKit.node(GeoCache.tube(
+            points: [leftTop, Vec3(x: -1.6, y: 2.0, z: -0.1), Vec3(x: 1.4, y: 2.05, z: -0.4),
+                     Vec3(x: 2.0, y: 0.95, z: -0.35)], radius: 0.038, radial: 24),
+            wireMat, at: Vec3(x: 0, y: 0, z: 0)))
+        content.addChildNode(NodeKit.node(GeoCache.tube(
+            points: [rightTop, Vec3(x: 0.7, y: 1.95, z: -0.15), Vec3(x: 2.3, y: 1.15, z: -0.4)],
+            radius: 0.038, radial: 24),
+            Chem3D.clone(Chem3D.colorMaterial(0xDC2626, roughness: 0.8)),
+            at: Vec3(x: 0, y: 0, z: 0)))
+        addLabel("阴极（−）", at: Vec3(x: leftTop.x, y: 1.62, z: 0.1), active: true)
+        addLabel("阳极（+）", at: Vec3(x: rightTop.x, y: 1.62, z: 0.1), active: true)
+        bubbles(at: Vec3(x: leftTop.x, y: -0.95, z: 0.35), rate: 55, radius: 0.30)
+        bubbles(at: Vec3(x: rightTop.x, y: -0.95, z: 0.35), rate: 55, radius: 0.30,
+                hex: params.value == 0 ? 0xA3E635 : 0xFFFFFF)
+        ionFlow(centerX: -0.55, baseY: -1.45, span: 0.64)
+        depositNode = cell.deposit
+    }
+
+    private func buildGas() {
+        let flask = addComp(id: 0, name: "发生装置", kind: .conical, x: -1.95,
+                            scale: 1.38, isMain: true, liquidHex: 0x14B8A6)
+        flask.liquids.first?.setFill(0.72, force: true)
+        let jar = addComp(id: 1, name: "集气瓶", kind: .gasJar, x: 1.85,
+                          scale: 1.38, liquidHex: params.colorHex)
+        jar.liquids.first?.setFill(0.06, force: true)
+        let glassMat = Chem3D.clone(Chem3D.material("glass"))
+        let path = [Vec3(x: -1.95, y: 0.85, z: 0.1), Vec3(x: -0.6, y: 1.75, z: 0.05),
+                    Vec3(x: 0.9, y: 1.65, z: 0.05), Vec3(x: 1.85, y: 0.55, z: 0.1)]
+        content.addChildNode(NodeKit.node(GeoCache.tube(points: path, radius: 0.075, radial: 36),
+                                        glassMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false))
+        gasPath = GeoCache.catmullRom(path, perSegment: 18)
+        for _ in 0..<9 {
+            let s = NodeKit.node(GeoCache.sphere(radius: 0.08, segments: 24),
+                                 Chem3D.clone(Chem3D.colorMaterial(
+                                     params.colorHex, roughness: 0.3, emissive: 0.7)),
+                                 at: path[0], castShadow: false)
+            content.addChildNode(s)
+            gasMolecules.append(s)
+        }
+        bubbles(at: Vec3(x: -1.95, y: -1.05, z: 0.35), rate: 70, radius: 0.5)
+    }
+
+    private func buildFlame() {
+        let lamp = addComp(id: 0, name: "酒精灯", kind: .lamp, x: -0.35,
+                           scale: 1.65, isMain: true, liquidHex: 0x38BDF8,
+                           heating: true)
+        lamp.flame?.setTint(params.colorHex)
+        // 铂丝蘸盐斜伸入外焰
+        let steelMat = Chem3D.clone(Chem3D.material("brushed_steel"))
+        content.addChildNode(NodeKit.cylinderBetween(
+            Vec3(x: 1.85, y: 1.15, z: 0.35), Vec3(x: 0.05, y: 0.62, z: 0.12),
+            radius: 0.028, mat: steelMat))
+        let bead = NodeKit.node(GeoCache.sphere(radius: 0.11, segments: 32),
+                                Chem3D.clone(Chem3D.colorMaterial(
+                                    params.colorHex, roughness: 0.3, emissive: 1.1)),
+                                at: Vec3(x: 0.0, y: 0.60, z: 0.12), castShadow: false)
+        content.addChildNode(bead)
+        let loop = NodeKit.node(GeoCache.torus(ring: 0.13, pipe: 0.028), steelMat,
+                                at: Vec3(x: -0.08, y: 0.58, z: 0.12))
+        loop.eulerAngles = v3(0.5, 0.3, 0)
+        content.addChildNode(loop)
+        content.addChildNode(NodeKit.cylinderBetween(
+            Vec3(x: 1.85, y: 1.15, z: 0.35), Vec3(x: 2.45, y: 1.38, z: 0.45),
+            radius: 0.07, mat: Chem3D.clone(Chem3D.material("wood"))))
+        addLabel("铂丝", at: Vec3(x: 1.55, y: 1.55, z: 0.35))
+        if params.flag {
+            let plate = NodeKit.node(GeoCache.box(1.15, 1.45, 0.05, chamfer: 0.03),
+                                     Chem3D.clone(Chem3D.colorMaterial(
+                                         0x1D4ED8, roughness: 0.08, alpha: 0.5)),
+                                     at: Vec3(x: -2.35, y: 0.35, z: 0.85), castShadow: false)
+            plate.eulerAngles = v3(-0.08, 0.35, 0)
+            content.addChildNode(plate)
+            addLabel("蓝色钴玻璃", at: Vec3(x: -2.35, y: 1.45, z: 0.85), active: true)
+        }
+        _ = addComp(id: 1, name: "待测盐溶液", kind: .bottle, x: 2.55, z: -0.55,
+                    scale: 1.05, liquidHex: params.colorHex)
+    }
+
+    private func buildColloid() {
+        let beaker = addComp(id: 0, name: "Fe(OH)₃ 胶体", kind: .beaker, x: 0.55,
+                             scale: 1.62, isMain: true, liquidHex: 0x92400E)
+        beaker.liquids.first?.setFill(0.84, force: true)
+        beaker.liquids.first?.setColor(0x92400E, alpha: 0.72)
+        _ = addComp(id: 1, name: "激光笔", kind: .lamp, x: -2.35, z: 0.1,
+                    scale: 1.25, liquidHex: 0xEF4444, label: true)
+        // 激光光束（丁达尔通路）
+        beamMaterial = Chem3D.clone(Chem3D.colorMaterial(0xEF4444, roughness: 1,
+                                                         alpha: 0.4, emissive: 1.5))
+        beamMaterial?.blendMode = .additive
+        beamMaterial?.writesToDepthBuffer = false
+        let beam = NodeKit.cylinderBetween(Vec3(x: -1.38, y: -0.72, z: 0.1),
+                                           Vec3(x: 2.35, y: -0.80, z: 0.1),
+                                           radius: 0.06, mat: beamMaterial!)
+        beam.castsShadow = false
+        beam.renderingOrder = 16
+        content.addChildNode(beam)
+        beamNode = beam
+        // 胶粒布朗运动
+        var spec = ParticleKit.Spec()
+        spec.birthRate = 46; spec.lifeSpan = 3.2; spec.velocity = 0.14
+        spec.velocityVariation = 0.10; spec.spreading = 180
+        spec.size = 0.075; spec.sizeVariation = 0.03
+        spec.color = uiColor(0xF59E0B, alpha: 0.92)
+        spec.emitterRadius = 0.78
+        let system = ParticleKit.system(spec)
+        let node = SCNNode()
+        node.position = v3(0.55, -0.55, 0.1)
+        node.addParticleSystem(system)
+        content.addChildNode(node)
+        bubbleSystems.append((system, 46))
+        // 聚沉沉淀层
+        let sediment = NodeKit.node(GeoCache.cylinder(radius: 0.88, height: 0.30, radial: 56),
+                                    Chem3D.clone(Chem3D.colorMaterial(
+                                        0x78350F, roughness: 0.95)),
+                                    at: Vec3(x: 0.55, y: -1.28, z: 0.1))
+        sediment.scale = v3(1, 0.05, 1)
+        content.addChildNode(sediment)
+        sedimentNode = sediment
+    }
+
+    func apply(_ newParams: VirtualSceneParams) {
+        params = newParams
+        switch kind {
+        case .galvanic:
+            if builds.count > 1 {
+                builds[1].liquids.first?.setColor(
+                    lerpHex(0x2563EB, 0x93C5FD, params.progress), alpha: 0.88)
+            }
+            depositNode?.scale = v3(1, 0.2 + 0.8 * params.progress, 1)
+            for (system, base) in bubbleSystems {
+                system.birthRate = base * CGFloat(0.4 + params.intensity)
+            }
+        case .electrolysis:
+            for (system, base) in bubbleSystems {
+                system.birthRate = base * CGFloat(params.intensity * 1.6)
+            }
+            if let cell = builds.first {
+                cell.liquids.first?.setColor(params.colorHex, alpha: 0.78)
+                if let deposit = cell.deposit {
+                    deposit.scale = v3(1, params.value == 0
+                                       ? 0.15 + 0.85 * params.progress : 0.05, 1)
+                }
+            }
+        case .gas:
+            if builds.count > 1, let gas = builds[1].gasLiquid {
+                gas.setColor(params.colorHex)
+                gas.setFill(params.progress)
+            }
+            for (system, base) in bubbleSystems {
+                system.birthRate = base * CGFloat(0.25 + params.intensity * 1.5)
+            }
+        case .flame:
+            if let flame = builds.first?.flame {
+                flame.setIntensity(0.35 + params.intensity * 1.15)
+                flame.setTint(params.colorHex)
+            }
+        case .colloid:
+            beamNode?.isHidden = !params.flag
+            beamNode?.opacity = CGFloat(0.15 + 0.85 * params.intensity)
+            sedimentNode?.scale = v3(1, 0.05 + 0.95 * params.progress, 1)
+            if let beaker = builds.first {
+                beaker.liquids.first?.setColor(0x92400E,
+                                               alpha: CGFloat(0.72 - 0.38 * params.progress))
+            }
+            for (system, base) in bubbleSystems {
+                system.birthRate = base * CGFloat(1.1 - 0.8 * params.progress)
+                system.particleSize = CGFloat(0.045 + params.value / 1600)
+            }
+        }
+    }
+
+    override func tick(time: Double, dt: Double) {
+        for b in builds {
+            b.flame?.flicker(time: time, phase: Double(b.comp.id) * 2.3)
+        }
+        // 电子沿外电路
+        if gasPath.count > 2, !electrons.isEmpty {
+            for (i, e) in electrons.enumerated() {
+                let t = (time * 0.34 + Double(i) / Double(electrons.count))
+                    .truncatingRemainder(dividingBy: 1)
+                let idx = min(Int(t * Double(gasPath.count - 1)), gasPath.count - 1)
+                e.position = v3(gasPath[idx])
+            }
+        }
+        // 气体分子沿导管
+        if gasPath.count > 2, !gasMolecules.isEmpty {
+            for (i, molecule) in gasMolecules.enumerated() {
+                let t = (time * (0.16 + params.intensity * 0.35)
+                         + Double(i) / Double(gasMolecules.count))
+                    .truncatingRemainder(dividingBy: 1)
+                let idx = min(Int(t * Double(gasPath.count - 1)), gasPath.count - 1)
+                molecule.position = v3(gasPath[idx])
+            }
+        }
+        // 离子迁移（电解池）
+        for (node, toLeft, offset, level) in ions {
+            let t = (time * 0.26 + offset).truncatingRemainder(dividingBy: 1)
+            let x = -0.55 + (toLeft ? (0.55 - t * 1.1) : (-0.55 + t * 1.1))
+            node.position = v3(x, -1.45 + level * 1.42, 0.42)
+        }
+        if let beam = beamNode, !beam.isHidden {
+            beam.opacity = CGFloat((0.15 + 0.85 * params.intensity)
+                                   * (0.92 + 0.08 * sin(time * 9)))
+        }
+    }
+}
+
+// MARK: - SwiftUI 封装（SCNView + allowsCameraControl + 离屏暂停）
+
+final class ChemViewCoordinator: NSObject {
+    var experiment: ExperimentSceneController?
+    var molecule: MoleculeSceneController?
+    var virtual: VirtualSceneController?
+    var virtualID: String?
+    var onSelectAtom: ((Int?) -> Void)?
+    weak var sceneView: SCNView?
+
+    @objc func handleTap(_ gesture: UITapGestureRecognizer) {
+        guard let view = sceneView, let controller = molecule else { return }
+        let point = gesture.location(in: view)
+        if let idx = controller.pickAtom(at: point, in: view) {
+            onSelectAtom?(idx)
+        }
+    }
+}
+
+private func makeSceneView(controller: ChemSceneController, interactive: Bool,
+                           antialiasing: SCNAntialiasingMode = .multisampling4X) -> SCNView {
+    let view = SCNView()
+    Chem3D.configure(view, stage: controller.stage, interactive: interactive,
+                     antialiasing: antialiasing)
+    view.delegate = controller
+    return view
+}
+private func attach(_ view: SCNView, controller: ChemSceneController, interactive: Bool,
+                    antialiasing: SCNAntialiasingMode = .multisampling4X) {
+    Chem3D.configure(view, stage: controller.stage, interactive: interactive,
+                     antialiasing: antialiasing)
+    view.delegate = controller
+}
+private func setPlaying(_ view: SCNView, active: Bool, continuous: Bool = true) {
+    view.isPlaying = active
+    view.rendersContinuously = active && continuous
+}
+
+/// 实验真 3D 场景（入口签名与原 ExperimentSceneCanvas 对应参数保持一致语义）
+struct ExperimentScene3DView: UIViewRepresentable {
+    var item: Experiment
+    var config: ExperimentSceneConfig
+    var progress: Double
+    var activeIndex: Int
+    var showLabels: Bool
+    var autoRotate: Bool
+    var amount: Double
+    var paramValue: Double
+    var resetToken: Int
+    var isActive: Bool
+
+    func makeCoordinator() -> ChemViewCoordinator { ChemViewCoordinator() }
+
+    func makeUIView(context: Context) -> SCNView {
+        let controller = ExperimentSceneController(item: item, config: config)
+        context.coordinator.experiment = controller
+        let view = makeSceneView(controller: controller, interactive: true)
+        context.coordinator.sceneView = view
+        return view
+    }
+    func updateUIView(_ view: SCNView, context: Context) {
+        var controller = context.coordinator.experiment
+        if controller == nil || controller?.item.id != item.id {
+            controller = ExperimentSceneController(item: item, config: config)
+            context.coordinator.experiment = controller
+            attach(view, controller: controller!, interactive: true)
+        }
+        guard let controller else { return }
+        controller.autoRotate = autoRotate
+        controller.apply(progress: progress, activeIndex: activeIndex,
+                         showLabels: showLabels, amount: amount, paramValue: paramValue)
+        controller.applyCamera(zoom: 1, resetToken: resetToken)
+        setPlaying(view, active: isActive)
+    }
+    static func dismantleUIView(_ view: SCNView, coordinator: ChemViewCoordinator) {
+        view.isPlaying = false
+        view.rendersContinuously = false
+        view.delegate = nil
+    }
+}
+
+/// 分子/晶体真 3D 场景（详情交互 + 网格缩略图共用，缩略图静态渲染省电）
+struct MoleculeScene3DView: UIViewRepresentable {
+    var model: MoleculeModel
+    var mode: MoleculeRenderMode
+    var showLabels: Bool
+    var showBonds: Bool
+    var selected: Int?
+    var autoRotate: Bool
+    var zoom: Double
+    var resetToken: Int
+    var isActive: Bool
+    var interactive: Bool = true
+    var onSelectAtom: ((Int?) -> Void)? = nil
+
+    func makeCoordinator() -> ChemViewCoordinator { ChemViewCoordinator() }
+
+    func makeUIView(context: Context) -> SCNView {
+        let controller = MoleculeSceneController(model: model)
+        context.coordinator.molecule = controller
+        context.coordinator.onSelectAtom = onSelectAtom
+        let view = makeSceneView(controller: controller, interactive: interactive,
+                                 antialiasing: interactive ? .multisampling4X
+                                                           : .multisampling2X)
+        context.coordinator.sceneView = view
+        if interactive {
+            let tap = UITapGestureRecognizer(target: context.coordinator,
+                                             action: #selector(ChemViewCoordinator.handleTap(_:)))
+            tap.cancelsTouchesInView = false
+            view.addGestureRecognizer(tap)
+        }
+        return view
+    }
+    func updateUIView(_ view: SCNView, context: Context) {
+        context.coordinator.onSelectAtom = onSelectAtom
+        var controller = context.coordinator.molecule
+        if controller == nil || controller?.model.id != model.id {
+            controller = MoleculeSceneController(model: model)
+            context.coordinator.molecule = controller
+            attach(view, controller: controller!, interactive: interactive,
+                   antialiasing: interactive ? .multisampling4X : .multisampling2X)
+        }
+        guard let controller else { return }
+        controller.autoRotate = autoRotate && interactive
+        controller.apply(mode: mode, showLabels: showLabels, showBonds: showBonds,
+                         selected: selected)
+        controller.applyCamera(zoom: zoom, resetToken: resetToken)
+        if interactive {
+            setPlaying(view, active: isActive)
+        } else {
+            // 缩略图：渲染一帧后停住（不连续渲染，29 个模型网格不吃 GPU）
+            view.rendersContinuously = false
+            view.isPlaying = true
+            view.setNeedsDisplay()
+        }
+    }
+    static func dismantleUIView(_ view: SCNView, coordinator: ChemViewCoordinator) {
+        view.isPlaying = false
+        view.rendersContinuously = false
+        view.delegate = nil
+    }
+}
+
+/// 虚拟实验真 3D 场景（id 变化时重建布景，参数连续变化只更新状态；离屏/后台暂停）
+struct VirtualScene3DView: View {
+    var sceneID: String
+    var kind: VirtualSceneKind
+    var params: VirtualSceneParams
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var isActive = false
+    var body: some View {
+        VirtualScene3DRepresentable(sceneID: sceneID, kind: kind, params: params,
+                                    isActive: isActive && scenePhase == .active)
+            .onAppear { isActive = true }
+            .onDisappear { isActive = false }
+    }
+}
+
+private struct VirtualScene3DRepresentable: UIViewRepresentable {
+    var sceneID: String
+    var kind: VirtualSceneKind
+    var params: VirtualSceneParams
+    var isActive: Bool = true
+
+    func makeCoordinator() -> ChemViewCoordinator { ChemViewCoordinator() }
+
+    func makeUIView(context: Context) -> SCNView {
+        let controller = VirtualSceneController(kind: kind, params: params)
+        context.coordinator.virtual = controller
+        context.coordinator.virtualID = sceneID
+        let view = makeSceneView(controller: controller, interactive: true)
+        context.coordinator.sceneView = view
+        return view
+    }
+    func updateUIView(_ view: SCNView, context: Context) {
+        var controller = context.coordinator.virtual
+        if controller == nil || context.coordinator.virtualID != sceneID {
+            controller = VirtualSceneController(kind: kind, params: params)
+            context.coordinator.virtual = controller
+            context.coordinator.virtualID = sceneID
+            attach(view, controller: controller!, interactive: true)
+        }
+        guard let controller else { return }
+        controller.apply(params)
+        setPlaying(view, active: isActive)
+    }
+    static func dismantleUIView(_ view: SCNView, coordinator: ChemViewCoordinator) {
+        view.isPlaying = false
+        view.rendersContinuously = false
+        view.delegate = nil
+    }
+}

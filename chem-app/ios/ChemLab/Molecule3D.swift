@@ -1,7 +1,7 @@
 
 import SwiftUI
 
-// MARK: - 3D 基础（分子/晶体与实验装置共用：真三维坐标 → 透视投影 → 深度排序绘制）
+// MARK: - 3D 基础（分子/晶体与实验装置共用真三维坐标；渲染见 SceneControllers3D 的 SceneKit 真 3D）
 
 struct Vec3 {
     var x: Double; var y: Double; var z: Double
@@ -13,21 +13,6 @@ struct Vec3 {
     func dot(_ o: Vec3) -> Double { x * o.x + y * o.y + z * o.z }
     func cross(_ o: Vec3) -> Vec3 {
         Vec3(x: y * o.z - z * o.y, y: z * o.x - x * o.z, z: x * o.y - y * o.x)
-    }
-}
-
-struct Projector {
-    var yaw: Double; var pitch: Double; var scale: Double; var center: CGPoint
-    /// 旋转（偏航/俯仰）+ 弱透视投影，返回屏幕点与深度（越大越靠前）
-    func project(_ p: Vec3) -> (point: CGPoint, depth: Double) {
-        let cy = cos(yaw), sy = sin(yaw), cp = cos(pitch), sp = sin(pitch)
-        let x1 = p.x * cy + p.z * sy
-        let z1 = -p.x * sy + p.z * cy
-        let y2 = p.y * cp - z1 * sp
-        let z2 = p.y * sp + z1 * cp
-        let persp = 1.0 / (1.0 + max(-0.6, -z2) * 0.06)
-        return (CGPoint(x: center.x + x1 * scale * persp,
-                        y: center.y - y2 * scale * persp), z2)
     }
 }
 
@@ -103,10 +88,14 @@ struct MoleculeLabView: View {
                     ForEach(Array(filtered.enumerated()), id: \.element.id) { index, m in
                         NavigationLink { MoleculeDetailView(model: m) } label: {
                             VStack(alignment: .leading, spacing: 6) {
-                                MoleculeCanvas(model: m, mode: .ballStick, yaw: 0.7, pitch: 0.45,
-                                               zoom: 1, autoAngle: 0, showLabels: false,
-                                               showBonds: true, selected: nil)
+                                MoleculeScene3DView(model: m, mode: .ballStick,
+                                                    showLabels: false, showBonds: true,
+                                                    selected: nil, autoRotate: false,
+                                                    zoom: 1, resetToken: 0, isActive: false,
+                                                    interactive: false)
                                     .frame(height: 118)
+                                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                                    .allowsHitTesting(false)
                                     .background(Theme.background, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                                 Text(m.formula).font(.headline).foregroundStyle(Theme.teal)
                                 Text(m.name).font(.subheadline.weight(.semibold))
@@ -136,10 +125,11 @@ enum MoleculeRenderMode: String, CaseIterable { case ballStick = "球棍模型",
 
 struct MoleculeDetailView: View {
     var model: MoleculeModel
+    @Environment(\.scenePhase) private var scenePhase
     @State private var mode: MoleculeRenderMode = .ballStick
-    @State private var yaw = 0.7; @State private var pitch = 0.45
-    @State private var dragYaw = 0.7; @State private var dragPitch = 0.45
-    @State private var zoom = 1.0; @State private var baseZoom = 1.0
+    @State private var zoom = 1.0
+    @State private var resetToken = 0
+    @State private var isActive = false
     @State private var autoRotate = true
     @State private var showLabels = true
     @State private var showBonds = true
@@ -148,50 +138,43 @@ struct MoleculeDetailView: View {
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
-                TimelineView(.animation(minimumInterval: 1.0 / 30.0, paused: !autoRotate)) { tl in
-                    let t = tl.date.timeIntervalSinceReferenceDate
-                    ZStack(alignment: .topLeading) {
-                        MoleculeCanvas(model: model, mode: mode,
-                                       yaw: yaw + (autoRotate ? t * 0.45 : 0), pitch: pitch,
-                                       zoom: zoom, autoAngle: 0, showLabels: showLabels,
-                                       showBonds: showBonds, selected: selected)
-                            .frame(height: 360)
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(model.formula).font(.title2.bold()).foregroundStyle(.white)
-                            Text("\(model.name) · \(model.geometry)").font(.footnote.weight(.semibold))
-                                .foregroundStyle(.white.opacity(0.85))
-                        }.padding(16)
-                        VStack {
+                ZStack(alignment: .topLeading) {
+                    MoleculeScene3DView(model: model, mode: mode,
+                                        showLabels: showLabels, showBonds: showBonds,
+                                        selected: selected, autoRotate: autoRotate,
+                                        zoom: zoom, resetToken: resetToken,
+                                        isActive: isActive && scenePhase == .active,
+                                        interactive: true,
+                                        onSelectAtom: { idx in
+                                            withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
+                                                selected = idx
+                                            }
+                                        })
+                        .frame(height: 360)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(model.formula).font(.title2.bold()).foregroundStyle(.white)
+                        Text("\(model.name) · \(model.geometry) · 真 3D").font(.footnote.weight(.semibold))
+                            .foregroundStyle(.white.opacity(0.85))
+                    }.padding(16).allowsHitTesting(false)
+                    VStack {
+                        Spacer()
+                        HStack {
+                            Label("拖动旋转 · 双指缩放 · 点原子查看", systemImage: "rotate.3d")
+                                .font(.caption2.weight(.semibold)).foregroundStyle(.white.opacity(0.8))
                             Spacer()
-                            HStack {
-                                Label("拖动旋转 · 双指缩放 · 点原子查看", systemImage: "rotate.3d")
-                                    .font(.caption2.weight(.semibold)).foregroundStyle(.white.opacity(0.8))
-                                Spacer()
-                                Text("\(model.atoms.count) 原子 · \(model.bonds.count) 键")
-                                    .font(.caption2.weight(.bold)).foregroundStyle(Theme.mint)
-                            }.padding(14)
-                        }
+                            Text("\(model.atoms.count) 原子 · \(model.bonds.count) 键")
+                                .font(.caption2.weight(.bold)).foregroundStyle(Theme.mint)
+                        }.padding(14).allowsHitTesting(false)
                     }
-                    .background(
-                        LinearGradient(colors: [Color(red: 0.01, green: 0.10, blue: 0.13),
-                                                Color(red: 0.02, green: 0.22, blue: 0.24)],
-                                       startPoint: .topLeading, endPoint: .bottomTrailing),
-                        in: RoundedRectangle(cornerRadius: 26, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
-                        .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
-                    .contentShape(Rectangle())
-                    .gesture(DragGesture(minimumDistance: 2)
-                        .onChanged { v in
-                            autoRotate = false
-                            yaw = dragYaw + Double(v.translation.width) * 0.012
-                            pitch = min(max(dragPitch + Double(v.translation.height) * 0.010, -1.35), 1.35)
-                        }
-                        .onEnded { _ in dragYaw = yaw; dragPitch = pitch })
-                    .simultaneousGesture(MagnificationGesture()
-                        .onChanged { v in zoom = min(max(baseZoom * Double(v), 0.45), 3.2) }
-                        .onEnded { _ in baseZoom = zoom })
-                    .onTapGesture { location in pickAtom(at: location) }
                 }
+                .background(
+                    LinearGradient(colors: [Color(red: 0.01, green: 0.10, blue: 0.13),
+                                            Color(red: 0.02, green: 0.22, blue: 0.24)],
+                                   startPoint: .topLeading, endPoint: .bottomTrailing),
+                    in: RoundedRectangle(cornerRadius: 26, style: .continuous))
+                .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
+                    .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
                 Picker("显示模式", selection: $mode) {
                     ForEach(MoleculeRenderMode.allCases, id: \.self) { Text($0.rawValue).tag($0) }
                 }
@@ -202,7 +185,6 @@ struct MoleculeDetailView: View {
                     HStack {
                         Label("缩放", systemImage: "magnifyingglass").font(.subheadline.weight(.semibold))
                         Slider(value: $zoom, in: 0.45...3.2).tint(Theme.teal)
-                            .onChange(of: zoom) { _, v in baseZoom = v }
                         Text(String(format: "%.1f×", zoom)).font(.caption.monospacedDigit())
                             .frame(width: 42, alignment: .trailing)
                     }
@@ -211,10 +193,7 @@ struct MoleculeDetailView: View {
                         toggleChip("元素标注", "textformat", $showLabels)
                         toggleChip("显示化学键", "link", $showBonds)
                         Button {
-                            withAnimation(.spring(response: 0.5, dampingFraction: 0.7)) {
-                                yaw = 0.7; dragYaw = 0.7; pitch = 0.45; dragPitch = 0.45
-                                zoom = 1; baseZoom = 1; selected = nil
-                            }
+                            zoom = 1; selected = nil; resetToken += 1
                         } label: {
                             Label("复位视角", systemImage: "scope").font(.caption.weight(.bold))
                                 .padding(.horizontal, 12).frame(minHeight: 44)
@@ -251,7 +230,7 @@ struct MoleculeDetailView: View {
                     readoutRow("模型类别", model.category + (model.isCrystal ? " · 显示晶胞棱边" : ""))
                     Text(model.note).font(.body).lineSpacing(4)
                         .fixedSize(horizontal: false, vertical: true)
-                    Text("图例：球面高光示光照方向；双键/三键以平行双线/三线表示；空间填充按范德华半径示意原子真实占位。")
+                    Text("图例：真 3D 球体/圆柱 PBR 渲染，环境反射与阴影实时计算；双键/三键以平行双棍/三棍表示，半键颜色对应所属原子；空间填充按范德华半径示意原子真实占位。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }.chemCard()
             }
@@ -261,6 +240,8 @@ struct MoleculeDetailView: View {
         .pageBackground()
         .navigationTitle(model.name)
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear { isActive = true }
+        .onDisappear { isActive = false }
     }
 
     private func fmt(_ v: Double) -> String { String(format: "%.2f", v) }
@@ -280,115 +261,7 @@ struct MoleculeDetailView: View {
                 .overlay(Capsule().stroke(Theme.cardStroke, lineWidth: 1))
         }.buttonStyle(PressableStyle(scale: 0.92))
     }
-    /// 点选：把当前投影下最近的原子选中（与画布同投影参数，近似画布尺寸 360 高）
-    private func pickAtom(at location: CGPoint) {
-        // 画布宽度未知时以点选位置为中心做相对匹配：用固定参考尺寸投影再缩放比对
-        let size = CGSize(width: 360, height: 360)
-        let proj = MoleculeCanvas.projector(model: model, size: size, yaw: yaw, pitch: pitch, zoom: zoom)
-        var best: (Int, Double)? = nil
-        for (i, a) in model.atoms.enumerated() {
-            let p = proj.project(a.pos).point
-            let d = hypot(Double(p.x - location.x), Double(p.y - location.y))
-            if best == nil || d < best!.1 { best = (i, d) }
-        }
-        if let b = best, b.1 < 90 { withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) { selected = b.0 } }
-    }
 }
-
-struct MoleculeCanvas: View {
-    var model: MoleculeModel; var mode: MoleculeRenderMode
-    var yaw: Double; var pitch: Double; var zoom: Double; var autoAngle: Double
-    var showLabels: Bool; var showBonds: Bool; var selected: Int?
-
-    static func projector(model: MoleculeModel, size: CGSize, yaw: Double, pitch: Double, zoom: Double) -> Projector {
-        let extent = max(model.atoms.map { max(abs($0.x), abs($0.y), abs($0.z)) }.max() ?? 1, 0.6)
-        let scale = Double(min(size.width, size.height)) * 0.36 / extent * zoom
-        return Projector(yaw: yaw, pitch: pitch, scale: scale,
-                         center: CGPoint(x: size.width / 2, y: size.height / 2))
-    }
-
-    var body: some View {
-        Canvas { ctx, size in
-            let proj = Self.projector(model: model, size: size, yaw: yaw, pitch: pitch, zoom: zoom)
-            // 地面投影椭圆 + 网格（空间感）
-            let groundY = size.height * 0.88
-            ctx.fill(Path(ellipseIn: CGRect(x: size.width * 0.18, y: groundY - 14,
-                                            width: size.width * 0.64, height: 28)),
-                     with: .color(.black.opacity(0.35)))
-            for i in 0...6 {
-                let x = size.width * (0.14 + 0.12 * Double(i))
-                var p = Path(); p.move(to: CGPoint(x: x, y: groundY - 16)); p.addLine(to: CGPoint(x: x - 18, y: groundY + 16))
-                ctx.stroke(p, with: .color(Theme.teal.opacity(0.13)), lineWidth: 1)
-            }
-            // 晶胞棱边
-            if model.isCrystal {
-                let e = 1.08
-                let corners = [Vec3(x:-e,y:-e,z:-e),Vec3(x:e,y:-e,z:-e),Vec3(x:e,y:e,z:-e),Vec3(x:-e,y:e,z:-e),
-                               Vec3(x:-e,y:-e,z:e),Vec3(x:e,y:-e,z:e),Vec3(x:e,y:e,z:e),Vec3(x:-e,y:e,z:e)]
-                let edges = [(0,1),(1,2),(2,3),(3,0),(4,5),(5,6),(6,7),(7,4),(0,4),(1,5),(2,6),(3,7)]
-                for (a, b) in edges {
-                    var p = Path()
-                    p.move(to: proj.project(corners[a]).point)
-                    p.addLine(to: proj.project(corners[b]).point)
-                    ctx.stroke(p, with: .color(Theme.mint.opacity(0.55)),
-                               style: StrokeStyle(lineWidth: 1.4, dash: [5, 4]))
-                }
-            }
-            let projected = model.atoms.map { proj.project($0.pos) }
-            // 化学键（按深度排序，双/三键平行偏移，圆柱高光）
-            if showBonds && mode != .spaceFill {
-                let sortedBonds = model.bonds.sorted {
-                    (projected[$0.a].depth + projected[$0.b].depth) < (projected[$1.a].depth + projected[$1.b].depth)
-                }
-                for bond in sortedBonds {
-                    let pa = projected[bond.a].point, pb = projected[bond.b].point
-                    let dx = pb.x - pa.x, dy = pb.y - pa.y
-                    let len = max(hypot(dx, dy), 1)
-                    let nx = -dy / len, ny = dx / len
-                    let offsets: [Double] = bond.order == 1 ? [0] : (bond.order == 2 ? [-3.2, 3.2] : [-4.4, 0, 4.4])
-                    for off in offsets {
-                        var p = Path()
-                        p.move(to: CGPoint(x: pa.x + nx * off, y: pa.y + ny * off))
-                        p.addLine(to: CGPoint(x: pb.x + nx * off, y: pb.y + ny * off))
-                        ctx.stroke(p, with: .color(Color(white: 0.82).opacity(0.92)),
-                                   style: StrokeStyle(lineWidth: mode == .stick ? 5 : 4.2, lineCap: .round))
-                        var hi = Path()
-                        hi.move(to: CGPoint(x: pa.x + nx * (off - 1.1), y: pa.y + ny * (off - 1.1)))
-                        hi.addLine(to: CGPoint(x: pb.x + nx * (off - 1.1), y: pb.y + ny * (off - 1.1)))
-                        ctx.stroke(hi, with: .color(.white.opacity(0.55)), lineWidth: 1.2)
-                    }
-                }
-            }
-            // 原子球（深度排序 + 径向高光 + 描边 + 选中光环）
-            let order = model.atoms.indices.sorted { projected[$0].depth < projected[$1].depth }
-            for i in order {
-                let a = model.atoms[i]
-                let base = ElementStyle.radius(a.el)
-                let r: Double = mode == .spaceFill ? base * 34 * zoom
-                    : (mode == .stick ? 7 * zoom : base * 21 * zoom)
-                let c = projected[i].point
-                let rect = CGRect(x: c.x - r, y: c.y - r, width: r * 2, height: r * 2)
-                let col = hexColor(ElementStyle.hex(a.el))
-                ctx.fill(Path(ellipseIn: rect),
-                         with: .radialGradient(Gradient(colors: [.white.opacity(0.95), col, col.opacity(0.55)]),
-                                               center: CGPoint(x: c.x - r * 0.38, y: c.y - r * 0.42),
-                                               startRadius: 1, endRadius: r * 1.55))
-                ctx.stroke(Path(ellipseIn: rect), with: .color(.black.opacity(0.35)), lineWidth: 0.8)
-                if selected == i {
-                    ctx.stroke(Path(ellipseIn: rect.insetBy(dx: -6, dy: -6)),
-                               with: .color(Theme.amber), style: StrokeStyle(lineWidth: 2.4, dash: [6, 4]))
-                }
-                if showLabels && r > 11 {
-                    let dark = ["H", "S", "F"].contains(a.el)
-                    ctx.draw(Text(a.el).font(.system(size: min(15, r * 0.85), weight: .bold))
-                                .foregroundStyle(dark ? Color.black : Color.white),
-                             at: c, anchor: .center)
-                }
-            }
-        }
-    }
-}
-
 
 // 分子/晶体 3D 模型数据（原创坐标建模，键长为示意比例）
 enum MoleculeCatalog {

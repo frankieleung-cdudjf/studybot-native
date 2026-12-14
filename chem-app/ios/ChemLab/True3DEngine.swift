@@ -1,0 +1,799 @@
+import SwiftUI
+import SceneKit
+import UIKit
+
+// MARK: - 化境真 3D 引擎（SceneKit / PBR）
+// 实验装置、分子/晶体、虚拟实验共用：
+//  · SCNView + allowsCameraControl 自由视角/缩放，multisampling4X 抗锯齿
+//  · SCNCamera wantsHDR + bloom/vignetting 色调映射，方向光 shadow map 阴影
+//  · scene.lightingEnvironment IBL 环境光（Textures3D/environment_lab.png，缺失回退）
+//  · PBR 材质（lightingModel = .physicallyBased）：albedo/normal/roughness/metalness
+//    贴图约定 Resources/Textures3D/<name>_albedo.png 等，缺失时回退纯色参数不崩溃
+//  · 回转体（lathe）72 段、管路沿路径扫掠、几何/材质/贴图缓存复用
+//  · SCNParticleSystem 现象粒子（火焰/气泡/沉淀/火花/烟雾/光束…）
+
+// MARK: 基础换算
+
+func uiColor(_ hex: UInt32, alpha: CGFloat = 1) -> UIColor {
+    UIColor(red: CGFloat((hex >> 16) & 0xFF) / 255,
+            green: CGFloat((hex >> 8) & 0xFF) / 255,
+            blue: CGFloat(hex & 0xFF) / 255, alpha: alpha)
+}
+func v3(_ x: Double, _ y: Double, _ z: Double) -> SCNVector3 {
+    SCNVector3(Float(x), Float(y), Float(z))
+}
+func v3(_ p: Vec3) -> SCNVector3 { v3(p.x, p.y, p.z) }
+extension Vec3 {
+    init(_ v: SCNVector3) { self.init(x: Double(v.x), y: Double(v.y), z: Double(v.z)) }
+    static func + (a: Vec3, b: SCNVector3) -> Vec3 { a + Vec3(b) }
+}
+
+enum Chem3D {
+    static let amberHex: UInt32 = 0xF59E0B
+    static let mintHex: UInt32 = 0x5EEAD4
+    static let tealHex: UInt32 = 0x14B8A6
+    static let deepHex: UInt32 = 0x06222A
+
+    // MARK: 贴图加载（Bundle/Textures3D 文件夹引用，兼容平铺与 Resources 子目录）
+    private static var imageCache: [String: UIImage?] = [:]
+    static func textureImage(_ fileName: String) -> UIImage? {
+        if let cached = imageCache[fileName] { return cached }
+        let base = (fileName as NSString).deletingPathExtension
+        let ext = (fileName as NSString).pathExtension
+        var found: UIImage? = nil
+        for sub in ["Textures3D", "Resources/Textures3D", nil] as [String?] {
+            if let url = Bundle.main.url(forResource: base, withExtension: ext, subdirectory: sub),
+               let img = UIImage(contentsOfFile: url.path) {
+                found = img; break
+            }
+        }
+        if found == nil { found = UIImage(named: fileName) }
+        imageCache[fileName] = found
+        return found
+    }
+    static var environmentImage: UIImage? { textureImage("environment_lab.png") }
+
+    // MARK: PBR 材质库
+    /// 命名材质模板（贴图缺失 → 纯色 + 物理参数回退）。返回的是缓存模板，
+    /// 使用方须 copy() 后再改 emissive/transparency 等实例属性。
+    private static var materialCache: [String: SCNMaterial] = [:]
+    static func material(_ name: String) -> SCNMaterial {
+        if let m = materialCache[name] { return m }
+        let spec: (hex: UInt32, roughness: CGFloat, metalness: CGFloat, alpha: CGFloat)
+        switch name {
+        case "bench":         spec = (0x173F46, 0.52, 0.0, 1)
+        case "brushed_steel": spec = (0xB9C6D2, 0.34, 0.92, 1)
+        case "cast_iron":     spec = (0x2C333A, 0.62, 0.78, 1)
+        case "glass":         spec = (0xD9F2FF, 0.06, 0.0, 1)
+        case "rubber":        spec = (0x23272D, 0.92, 0.0, 1)
+        case "ceramic":       spec = (0xF4F6F8, 0.24, 0.0, 1)
+        case "cork":          spec = (0xC69A68, 0.95, 0.0, 1)
+        case "copper":        spec = (0xB87333, 0.30, 1.0, 1)
+        case "zinc":          spec = (0x9AA7B4, 0.46, 0.90, 1)
+        case "teal_plastic":  spec = (0x0F766E, 0.42, 0.0, 1)
+        case "paper_label":   spec = (0xF7F3E8, 0.86, 0.0, 1)
+        case "wood":          spec = (0x9A6B43, 0.72, 0.0, 1)
+        default:              spec = (0x94A3B8, 0.5, 0.0, 1)
+        }
+        let m = SCNMaterial()
+        m.name = name
+        m.lightingModel = .physicallyBased
+        if let albedo = textureImage("\(name)_albedo.png") {
+            m.diffuse.contents = albedo
+        } else {
+            m.diffuse.contents = uiColor(spec.hex, alpha: spec.alpha)
+        }
+        if let normal = textureImage("\(name)_normal.png") {
+            m.normal.contents = normal
+            m.normal.intensity = 0.85
+        }
+        if let rough = textureImage("\(name)_roughness.png") {
+            m.roughness.contents = rough
+        } else {
+            m.roughness.contents = spec.roughness
+        }
+        if let metal = textureImage("\(name)_metalness.png") {
+            m.metalness.contents = metal
+        } else {
+            m.metalness.contents = spec.metalness
+        }
+        for prop in [m.diffuse, m.normal, m.roughness, m.metalness] {
+            prop.wrapS = .repeat; prop.wrapT = .repeat
+            prop.mipFilter = .linear
+            prop.minificationFilter = .linear
+            prop.magnificationFilter = .linear
+        }
+        if name == "glass" {
+            // 双壁玻璃：低粗糙 PBR + 透明度 + 环境反射近似折射/菲涅尔
+            m.transparency = 0.16
+            m.blendMode = .alpha
+            m.isDoubleSided = true
+            m.writesToDepthBuffer = false
+            m.fresnelExponent = 2.0
+            if let env = environmentImage {
+                m.reflective.contents = env
+                m.reflective.intensity = 0.55
+            }
+            m.clearCoat.contents = 1.0
+            m.clearCoatRoughness.contents = 0.06
+        }
+        if name == "ceramic" || name == "teal_plastic" {
+            m.clearCoat.contents = 0.55
+            m.clearCoatRoughness.contents = 0.28
+        }
+        materialCache[name] = m
+        return m
+    }
+
+    /// 纯色 PBR 材质模板（按参数缓存，使用方 copy 后改实例属性）
+    static func colorMaterial(_ hex: UInt32, roughness: CGFloat = 0.45,
+                              metalness: CGFloat = 0.0, alpha: CGFloat = 1,
+                              emissive: CGFloat = 0) -> SCNMaterial {
+        let key = "c\(hex)-\(roughness)-\(metalness)-\(alpha)-\(emissive)"
+        if let m = materialCache[key] { return m }
+        let m = SCNMaterial()
+        m.lightingModel = .physicallyBased
+        m.diffuse.contents = uiColor(hex, alpha: alpha)
+        m.roughness.contents = roughness
+        m.metalness.contents = metalness
+        if alpha < 1 { m.blendMode = .alpha }
+        if emissive > 0 {
+            m.emissive.contents = uiColor(hex)
+            m.emissive.intensity = emissive
+        }
+        materialCache[key] = m
+        return m
+    }
+
+    /// 液体材质（每件仪器独立实例：颜色/液面随进度动画）
+    static func liquidMaterial(_ hex: UInt32, alpha: CGFloat = 0.86) -> SCNMaterial {
+        let m = SCNMaterial()
+        m.lightingModel = .physicallyBased
+        m.diffuse.contents = uiColor(hex, alpha: alpha)
+        m.roughness.contents = 0.08
+        m.metalness.contents = 0.0
+        m.transparency = alpha
+        m.blendMode = .alpha
+        m.emissive.contents = uiColor(hex)
+        m.emissive.intensity = 0.10
+        m.clearCoat.contents = 0.8
+        m.clearCoatRoughness.contents = 0.1
+        return m
+    }
+
+    static func clone(_ m: SCNMaterial) -> SCNMaterial {
+        (m.copy() as? SCNMaterial) ?? m
+    }
+
+    // MARK: 场景骨架（相机 / 灯光 / 阴影 / IBL / HDR）
+    struct Stage {
+        var scene: SCNScene
+        var world: SCNNode          // 内容根（兴趣中心对齐原点，供 orbit 旋转）
+        var cameraNode: SCNNode
+        var keyLight: SCNNode
+    }
+
+    static func makeStage(worldOffsetY: Double = 0.25,
+                          backgroundHex: UInt32 = deepHex) -> Stage {
+        let scene = SCNScene()
+        if let env = environmentImage {
+            scene.lightingEnvironment.contents = env
+            scene.lightingEnvironment.intensity = 0.62
+            scene.background.contents = env
+        } else {
+            scene.background.contents = uiColor(backgroundHex)
+        }
+        let world = SCNNode()
+        world.position = v3(0, worldOffsetY, 0)
+        scene.rootNode.addChildNode(world)
+
+        // 相机：HDR + bloom + 暗角（tonemapping 近似）
+        let camera = SCNCamera()
+        camera.fieldOfView = 40
+        camera.zNear = 0.1
+        camera.zFar = 80
+        camera.wantsHDR = true
+        camera.exposureOffset = 0.05
+        camera.minimumExposure = -0.6
+        camera.maximumExposure = 1.4
+        camera.bloomIntensity = 0.32
+        camera.bloomThreshold = 0.82
+        camera.bloomBlurRadius = 7
+        camera.vignettingIntensity = 0.28
+        camera.vignettingPower = 0.55
+        let cameraNode = SCNNode()
+        cameraNode.camera = camera
+        cameraNode.position = v3(4.4, 3.4, 10.4)
+        cameraNode.look(at: SCNVector3(0, 0, 0))
+        scene.rootNode.addChildNode(cameraNode)
+
+        // 主光：方向光 + shadow map
+        let key = SCNLight()
+        key.type = .directional
+        key.intensity = 1250
+        key.color = uiColor(0xFFF2E0)
+        key.castsShadow = true
+        key.shadowMode = .deferred
+        key.shadowMapSize = CGSize(width: 2048, height: 2048)
+        key.shadowRadius = 4
+        key.shadowBias = 0.004
+        key.shadowSampleCount = 16
+        key.shadowColor = UIColor(white: 0, alpha: 0.42)
+        key.orthographicScale = 6.0
+        key.zNear = 1
+        key.zFar = 40
+        let keyNode = SCNNode()
+        keyNode.light = key
+        keyNode.position = v3(6.5, 9.5, 6.0)
+        keyNode.look(at: SCNVector3(0, -0.4, 0))
+        scene.rootNode.addChildNode(keyNode)
+
+        // 补光（冷色，无阴影）+ 轮廓光
+        let fill = SCNLight()
+        fill.type = .directional
+        fill.intensity = 340
+        fill.color = uiColor(0xBFE8FF)
+        let fillNode = SCNNode()
+        fillNode.light = fill
+        fillNode.position = v3(-7, 3.5, 4.5)
+        fillNode.look(at: SCNVector3(0, 0, 0))
+        scene.rootNode.addChildNode(fillNode)
+
+        let rim = SCNLight()
+        rim.type = .directional
+        rim.intensity = 520
+        rim.color = uiColor(0x9FF5E2)
+        let rimNode = SCNNode()
+        rimNode.light = rim
+        rimNode.position = v3(-2.5, 5.5, -8)
+        rimNode.look(at: SCNVector3(0, 0.4, 0))
+        scene.rootNode.addChildNode(rimNode)
+
+        // 无环境图时用弱环境光兜底，避免 PBR 全黑
+        if environmentImage == nil {
+            let amb = SCNLight()
+            amb.type = .ambient
+            amb.intensity = 260
+            amb.color = uiColor(0xCFE8EC)
+            let ambNode = SCNNode()
+            ambNode.light = amb
+            scene.rootNode.addChildNode(ambNode)
+        }
+        return Stage(scene: scene, world: world, cameraNode: cameraNode, keyLight: keyNode)
+    }
+
+    static func configure(_ view: SCNView, stage: Stage, interactive: Bool,
+                          antialiasing: SCNAntialiasingMode = .multisampling4X) {
+        view.scene = stage.scene
+        view.pointOfView = stage.cameraNode
+        view.allowsCameraControl = interactive
+        view.autoenablesDefaultLighting = false
+        view.antialiasingMode = antialiasing
+        view.isJitteringEnabled = false
+        view.backgroundColor = uiColor(deepHex)
+        view.preferredFramesPerSecond = 60
+        view.showsStatistics = false
+        if interactive {
+            view.defaultCameraController.interactionMode = .orbitTurntable
+            view.defaultCameraController.inertiaEnabled = true
+        }
+    }
+
+    /// 球面坐标放置相机并朝向原点（初始视角/复位/缩放滑杆）
+    static func placeCamera(_ node: SCNNode, azimuth: Double, elevation: Double,
+                            distance: Double, animated: Bool = false) {
+        let x = distance * cos(elevation) * sin(azimuth)
+        let y = distance * sin(elevation)
+        let z = distance * cos(elevation) * cos(azimuth)
+        let apply = {
+            node.position = v3(x, y, z)
+            node.look(at: SCNVector3(0, 0, 0))
+        }
+        if animated {
+            SCNTransaction.begin()
+            SCNTransaction.animationDuration = 0.55
+            SCNTransaction.animationTimingFunction =
+                CAMediaTimingFunction(name: .easeInEaseOut)
+            apply()
+            SCNTransaction.commit()
+        } else { apply() }
+    }
+}
+
+// MARK: - 几何缓存与构建器
+
+enum GeoCache {
+    private static var cache: [String: SCNGeometry] = [:]
+    static func get(_ key: String, _ make: () -> SCNGeometry) -> SCNGeometry {
+        if let g = cache[key] { return g }
+        let g = make()
+        cache[key] = g
+        return g
+    }
+    /// 共享几何 + 独立材质：浅拷贝几何（共享顶点源）后挂材质
+    static func withMaterial(_ geo: SCNGeometry, _ mat: SCNMaterial) -> SCNGeometry {
+        let g = (geo.copy() as? SCNGeometry) ?? geo
+        g.materials = [mat]
+        return g
+    }
+
+    static func sphere(radius: Double, segments: Int = 48) -> SCNGeometry {
+        get("sph\(radius)-\(segments)") {
+            let s = SCNSphere(radius: CGFloat(radius))
+            s.segmentCount = segments
+            s.isGeodesic = false
+            return s
+        }
+    }
+    static func unitSphere(segments: Int = 56) -> SCNGeometry { sphere(radius: 1, segments: segments) }
+    static func cylinder(radius: Double, height: Double, radial: Int = 72) -> SCNGeometry {
+        get("cyl\(radius)-\(height)-\(radial)") {
+            let c = SCNCylinder(radius: CGFloat(radius), height: CGFloat(height))
+            c.radialSegmentCount = radial
+            c.heightSegmentCount = 1
+            return c
+        }
+    }
+    static func cone(top: Double, bottom: Double, height: Double, radial: Int = 72) -> SCNGeometry {
+        get("cone\(top)-\(bottom)-\(height)-\(radial)") {
+            let c = SCNCone(topRadius: CGFloat(top), bottomRadius: CGFloat(bottom),
+                            height: CGFloat(height))
+            c.radialSegmentCount = radial
+            c.heightSegmentCount = 1
+            return c
+        }
+    }
+    static func box(_ w: Double, _ h: Double, _ d: Double, chamfer: Double = 0.02) -> SCNGeometry {
+        let ch = min(chamfer, min(w, min(h, d)) * 0.22)
+        return get("box\(w)-\(h)-\(d)-\(ch)") {
+            let b = SCNBox(width: CGFloat(w), height: CGFloat(h), length: CGFloat(d),
+                           chamferRadius: CGFloat(ch))
+            b.widthSegmentCount = 1; b.heightSegmentCount = 1; b.lengthSegmentCount = 1
+            return b
+        }
+    }
+    static func torus(ring: Double, pipe: Double, ringSeg: Int = 72, pipeSeg: Int = 20) -> SCNGeometry {
+        get("tor\(ring)-\(pipe)-\(ringSeg)-\(pipeSeg)") {
+            let t = SCNTorus(ringRadius: CGFloat(ring), pipeRadius: CGFloat(pipe))
+            t.ringSegmentCount = ringSeg
+            t.pipeSegmentCount = pipeSeg
+            return t
+        }
+    }
+    static func capsule(radius: Double, height: Double) -> SCNGeometry {
+        get("cap\(radius)-\(height)") {
+            let c = SCNCapsule(capRadius: CGFloat(radius), height: CGFloat(height))
+            c.radialSegmentCount = 48
+            c.heightSegmentCount = 12
+            c.capSegmentCount = 24
+            return c
+        }
+    }
+    static func plane(_ w: Double, _ h: Double) -> SCNGeometry {
+        get("pln\(w)-\(h)") { SCNPlane(width: CGFloat(w), height: CGFloat(h)) }
+    }
+
+    /// 回转体：profile 为 (半径, 高度) 截面折线（按截面环绕方向给出，
+    /// 法线取 (dy, -dr) 使外壁/内壁/底面朝向正确），默认 72 段。
+    static func lathe(profile: [(Double, Double)], segments: Int = 72) -> SCNGeometry {
+        let key = "lat\(segments)|" + profile.map { "\($0.0),\($0.1)" }.joined(separator: ";")
+        return get(key) {
+            let n = profile.count
+            // 截面法线（相邻段平均）
+            var profNormals: [(Double, Double)] = []
+            for i in 0..<n {
+                var nx = 0.0, ny = 0.0
+                if i > 0 {
+                    let dr = profile[i].0 - profile[i - 1].0
+                    let dy = profile[i].1 - profile[i - 1].1
+                    let l = max(hypot(dr, dy), 1e-9); nx += dy / l; ny += -dr / l
+                }
+                if i < n - 1 {
+                    let dr = profile[i + 1].0 - profile[i].0
+                    let dy = profile[i + 1].1 - profile[i].1
+                    let l = max(hypot(dr, dy), 1e-9); nx += dy / l; ny += -dr / l
+                }
+                let l = max(hypot(nx, ny), 1e-9)
+                profNormals.append((nx / l, ny / l))
+            }
+            var vCoord: [Double] = [0]
+            var total = 0.0
+            for i in 1..<n {
+                total += hypot(profile[i].0 - profile[i - 1].0, profile[i].1 - profile[i - 1].1)
+                vCoord.append(total)
+            }
+            let vScale = total > 1e-9 ? 1.0 / total : 1
+            var vertices: [SCNVector3] = []
+            var normals: [SCNVector3] = []
+            var uvs: [CGPoint] = []
+            vertices.reserveCapacity((segments + 1) * n)
+            for s in 0...segments {
+                let a = Double(s) / Double(segments) * 2 * .pi
+                let ca = cos(a), sa = sin(a)
+                for i in 0..<n {
+                    let (r, y) = profile[i]
+                    vertices.append(v3(r * ca, y, r * sa))
+                    let (nr, ny) = profNormals[i]
+                    normals.append(v3(nr * ca, ny, nr * sa))
+                    uvs.append(CGPoint(x: CGFloat(Double(s) / Double(segments) * 4),
+                                       y: CGFloat(vCoord[i] * vScale * 2)))
+                }
+            }
+            var indices: [UInt32] = []
+            indices.reserveCapacity(segments * (n - 1) * 6)
+            for s in 0..<segments {
+                for i in 0..<(n - 1) {
+                    let a = UInt32(s * n + i), b = UInt32((s + 1) * n + i)
+                    let c = UInt32(s * n + i + 1), d = UInt32((s + 1) * n + i + 1)
+                    indices.append(contentsOf: [a, c, b, b, c, d])
+                }
+            }
+            let geo = SCNGeometry(
+                sources: [SCNGeometrySource(vertices: vertices),
+                          SCNGeometrySource(normals: normals),
+                          SCNGeometrySource(textureCoordinates: uvs)],
+                elements: [SCNGeometryElement(indices: indices, primitiveType: .triangles)])
+            return geo
+        }
+    }
+
+    /// 沿折线路径扫掠圆管（平行移动标架，Catmull-Rom 平滑可选）
+    static func tube(points: [Vec3], radius: Double, radial: Int = 36,
+                     smooth: Bool = true) -> SCNGeometry {
+        let key = "tub\(radius)-\(radial)-\(smooth)|" +
+            points.map { "\($0.x),\($0.y),\($0.z)" }.joined(separator: ";")
+        return get(key) {
+            let path = smooth && points.count > 2 ? catmullRom(points, perSegment: 10) : points
+            let m = path.count
+            var tangents: [Vec3] = []
+            for i in 0..<m {
+                let a = path[max(i - 1, 0)], b = path[min(i + 1, m - 1)]
+                tangents.append((b - a).normalized)
+            }
+            var normal = abs(tangents[0].y) > 0.9 ? Vec3(x: 1, y: 0, z: 0) : Vec3(x: 0, y: 1, z: 0)
+            normal = (normal - tangents[0] * normal.dot(tangents[0])).normalized
+            var vertices: [SCNVector3] = []
+            var normals: [SCNVector3] = []
+            var uvs: [CGPoint] = []
+            for i in 0..<m {
+                let t = tangents[i]
+                normal = (normal - t * normal.dot(t)).normalized
+                let binormal = t.cross(normal).normalized
+                for s in 0...radial {
+                    let a = Double(s) / Double(radial) * 2 * .pi
+                    let dir = normal * cos(a) + binormal * sin(a)
+                    vertices.append(v3(path[i] + dir * radius))
+                    normals.append(v3(dir))
+                    uvs.append(CGPoint(x: CGFloat(Double(s) / Double(radial) * 2),
+                                       y: CGFloat(Double(i) / Double(max(m - 1, 1)) * 3)))
+                }
+            }
+            var indices: [UInt32] = []
+            let ring = radial + 1
+            for i in 0..<(m - 1) {
+                for s in 0..<radial {
+                    let a = UInt32(i * ring + s), b = UInt32(i * ring + s + 1)
+                    let c = UInt32((i + 1) * ring + s), d = UInt32((i + 1) * ring + s + 1)
+                    indices.append(contentsOf: [a, c, b, b, c, d])
+                }
+            }
+            return SCNGeometry(
+                sources: [SCNGeometrySource(vertices: vertices),
+                          SCNGeometrySource(normals: normals),
+                          SCNGeometrySource(textureCoordinates: uvs)],
+                elements: [SCNGeometryElement(indices: indices, primitiveType: .triangles)])
+        }
+    }
+
+    static func catmullRom(_ pts: [Vec3], perSegment: Int) -> [Vec3] {
+        guard pts.count > 2 else { return pts }
+        var out: [Vec3] = []
+        for i in 0..<(pts.count - 1) {
+            let p0 = pts[max(i - 1, 0)], p1 = pts[i], p2 = pts[i + 1]
+            let p3 = pts[min(i + 2, pts.count - 1)]
+            for j in 0..<perSegment {
+                let t = Double(j) / Double(perSegment)
+                let t2 = t * t, t3 = t2 * t
+                func f(_ a: Double, _ b: Double, _ c: Double, _ d: Double) -> Double {
+                    0.5 * ((2 * b) + (-a + c) * t + (2 * a - 5 * b + 4 * c - d) * t2
+                           + (-a + 3 * b - 3 * c + d) * t3)
+                }
+                out.append(Vec3(x: f(p0.x, p1.x, p2.x, p3.x),
+                                y: f(p0.y, p1.y, p2.y, p3.y),
+                                z: f(p0.z, p1.z, p2.z, p3.z)))
+            }
+        }
+        out.append(pts[pts.count - 1])
+        return out
+    }
+}
+
+// MARK: - 节点构建小工具
+
+enum NodeKit {
+    static func node(_ geo: SCNGeometry, _ mat: SCNMaterial, at pos: Vec3,
+                     name: String? = nil, castShadow: Bool = true) -> SCNNode {
+        let n = SCNNode(geometry: GeoCache.withMaterial(geo, mat))
+        n.position = v3(pos)
+        n.name = name
+        n.castsShadow = castShadow
+        return n
+    }
+    /// 两点间圆柱（单位圆柱缩放 + 四元数定向）
+    static func cylinderBetween(_ a: Vec3, _ b: Vec3, radius: Double,
+                                mat: SCNMaterial, radial: Int = 48) -> SCNNode {
+        let dir = b - a
+        let len = max(dir.length, 1e-6)
+        let n = node(GeoCache.cylinder(radius: 1, height: 1, radial: radial), mat,
+                     at: (a + b) * 0.5)
+        n.scale = v3(radius, len, radius)
+        n.orientation = quaternion(from: Vec3(x: 0, y: 1, z: 0), to: dir.normalized)
+        return n
+    }
+    static func quaternion(from: Vec3, to: Vec3) -> SCNQuaternion {
+        let d = min(max(from.dot(to), -1), 1)
+        if d > 0.99999 { return SCNQuaternion(0, 0, 0, 1) }
+        if d < -0.99999 {
+            let axis = abs(from.x) < 0.9 ? Vec3(x: 1, y: 0, z: 0) : Vec3(x: 0, y: 0, z: 1)
+            let a = from.cross(axis).normalized
+            return SCNQuaternion(Float(a.x), Float(a.y), Float(a.z), 0)
+        }
+        let axis = from.cross(to).normalized
+        let half = acos(d) / 2
+        let s = sin(half)
+        return SCNQuaternion(Float(axis.x * s), Float(axis.y * s), Float(axis.z * s),
+                             Float(cos(half)))
+    }
+    /// 刻度环（长刻度更粗更亮）
+    static func graduationRing(radius: Double, y: Double, major: Bool,
+                               mat: SCNMaterial) -> SCNNode {
+        let ring = node(GeoCache.torus(ring: radius, pipe: major ? 0.011 : 0.007,
+                                       ringSeg: 72, pipeSeg: 8),
+                        mat, at: Vec3(x: 0, y: y, z: 0), castShadow: false)
+        ring.eulerAngles = v3(.pi / 2, 0, 0)
+        return ring
+    }
+}
+
+// MARK: - 文字贴图 / 标签牌
+
+enum LabelKit {
+    private static var cache: [String: (UIImage, Double)] = [:]
+
+    /// 渲染圆角标签牌贴图，返回 (图片, 宽高比)
+    static func plate(_ text: String, active: Bool) -> (UIImage, Double) {
+        let key = "plate|\(text)|\(active)"
+        if let hit = cache[key] { return hit }
+        let font = UIFont.systemFont(ofSize: 34, weight: .bold)
+        let attrs: [NSAttributedString.Key: Any] = [.font: font]
+        let textSize = (text as NSString).size(withAttributes: attrs)
+        let w = ceil(textSize.width) + 44, h: CGFloat = 62
+        let img = render(CGSize(width: w, height: h)) { _ in
+            let rect = CGRect(x: 2, y: 2, width: w - 4, height: h - 4)
+            let path = UIBezierPath(roundedRect: rect, cornerRadius: 18)
+            uiColor(active ? 0x3A2A08 : 0x04222A, alpha: 0.86).setFill()
+            path.fill()
+            (active ? uiColor(Chem3D.amberHex) : uiColor(Chem3D.mintHex, alpha: 0.75)).setStroke()
+            path.lineWidth = active ? 3.4 : 2.2
+            path.stroke()
+            let drawAttrs: [NSAttributedString.Key: Any] = [
+                .font: font,
+                .foregroundColor: active ? uiColor(0xFFE1A8) : UIColor.white,
+            ]
+            let ts = (text as NSString).size(withAttributes: drawAttrs)
+            (text as NSString).draw(at: CGPoint(x: (w - ts.width) / 2, y: (h - ts.height) / 2),
+                                    withAttributes: drawAttrs)
+        }
+        let result = (img, Double(w / h))
+        cache[key] = result
+        return result
+    }
+
+    /// 通用贴图渲染（缓存）
+    static func texture(_ key: String, size: CGSize,
+                        draw: @escaping (CGContext, CGSize) -> Void) -> UIImage {
+        if let hit = cache[key] { return hit.0 }
+        let img = render(size, draw: draw)
+        cache[key] = (img, Double(size.width / size.height))
+        return img
+    }
+    static func render(_ size: CGSize,
+                       draw: @escaping (CGContext) -> Void) -> UIImage {
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 2
+        format.opaque = false
+        return UIGraphicsImageRenderer(size: size, format: format).image { ctx in
+            draw(ctx.cgContext)
+        }
+    }
+    static func render(_ size: CGSize,
+                       draw: @escaping (CGContext, CGSize) -> Void) -> UIImage {
+        render(size) { draw($0, size) }
+    }
+
+    /// 朝向相机的标签牌节点（billboard）
+    static func plateNode(_ text: String, active: Bool, height: Double = 0.30) -> SCNNode {
+        let (img, aspect) = plate(text, active: active)
+        let w = min(height * aspect, 2.1)
+        let h = w / aspect
+        let mat = SCNMaterial()
+        mat.lightingModel = .constant
+        mat.diffuse.contents = img
+        mat.transparency = 0.96
+        mat.blendMode = .alpha
+        mat.isDoubleSided = true
+        mat.writesToDepthBuffer = false
+        let n = NodeKit.node(GeoCache.plane(w, h), mat, at: Vec3(x: 0, y: 0, z: 0),
+                             castShadow: false)
+        n.constraints = [SCNBillboardConstraint()]
+        n.renderingOrder = 40
+        return n
+    }
+    static func plateMaterial(_ text: String, active: Bool) -> SCNMaterial {
+        let (img, _) = plate(text, active: active)
+        let mat = SCNMaterial()
+        mat.lightingModel = .constant
+        mat.diffuse.contents = img
+        mat.transparency = 0.96
+        mat.blendMode = .alpha
+        mat.isDoubleSided = true
+        mat.writesToDepthBuffer = false
+        return mat
+    }
+}
+
+// MARK: - 粒子系统工厂
+
+enum ParticleKit {
+    private static var dotImage: UIImage?
+    private static var bubbleImage: UIImage?
+    private static var sparkImage: UIImage?
+    private static var crystalImage: UIImage?
+
+    static func softDot() -> UIImage {
+        if let i = dotImage { return i }
+        let img = LabelKit.render(CGSize(width: 64, height: 64)) { ctx, size in
+            let colors = [UIColor.white.cgColor,
+                          UIColor.white.withAlphaComponent(0).cgColor] as CFArray
+            if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                                     colors: colors, locations: [0, 1]) {
+                ctx.drawRadialGradient(grad, startCenter: CGPoint(x: 32, y: 32),
+                                       startRadius: 0,
+                                       endCenter: CGPoint(x: 32, y: 32), endRadius: 32,
+                                       options: [])
+            }
+            _ = size
+        }
+        dotImage = img
+        return img
+    }
+    static func bubble() -> UIImage {
+        if let i = bubbleImage { return i }
+        let img = LabelKit.render(CGSize(width: 64, height: 64)) { ctx, _ in
+            ctx.setStrokeColor(UIColor.white.withAlphaComponent(0.95).cgColor)
+            ctx.setLineWidth(4)
+            ctx.strokeEllipse(in: CGRect(x: 6, y: 6, width: 52, height: 52))
+            ctx.setFillColor(UIColor.white.withAlphaComponent(0.9).cgColor)
+            ctx.fillEllipse(in: CGRect(x: 16, y: 13, width: 13, height: 9))
+            ctx.setFillColor(UIColor.white.withAlphaComponent(0.16).cgColor)
+            ctx.fillEllipse(in: CGRect(x: 8, y: 8, width: 48, height: 48))
+        }
+        bubbleImage = img
+        return img
+    }
+    static func spark() -> UIImage {
+        if let i = sparkImage { return i }
+        let img = LabelKit.render(CGSize(width: 64, height: 64)) { ctx, _ in
+            ctx.setStrokeColor(UIColor.white.cgColor)
+            ctx.setLineCap(.round)
+            for (w, a) in [(7.0, 0.35), (3.0, 1.0)] as [(CGFloat, CGFloat)] {
+                ctx.setLineWidth(w)
+                ctx.setStrokeColor(UIColor.white.withAlphaComponent(a).cgColor)
+                ctx.move(to: CGPoint(x: 32, y: 4)); ctx.addLine(to: CGPoint(x: 32, y: 60))
+                ctx.move(to: CGPoint(x: 4, y: 32)); ctx.addLine(to: CGPoint(x: 60, y: 32))
+                ctx.strokePath()
+            }
+        }
+        sparkImage = img
+        return img
+    }
+    static func crystal() -> UIImage {
+        if let i = crystalImage { return i }
+        let img = LabelKit.render(CGSize(width: 64, height: 64)) { ctx, _ in
+            let p = CGMutablePath()
+            p.move(to: CGPoint(x: 32, y: 4)); p.addLine(to: CGPoint(x: 54, y: 32))
+            p.addLine(to: CGPoint(x: 32, y: 60)); p.addLine(to: CGPoint(x: 10, y: 32))
+            p.closeSubpath()
+            ctx.addPath(p)
+            ctx.setFillColor(UIColor.white.withAlphaComponent(0.92).cgColor)
+            ctx.fillPath()
+            ctx.move(to: CGPoint(x: 32, y: 4)); ctx.addLine(to: CGPoint(x: 32, y: 60))
+            ctx.move(to: CGPoint(x: 10, y: 32)); ctx.addLine(to: CGPoint(x: 54, y: 32))
+            ctx.setStrokeColor(UIColor.white.withAlphaComponent(0.65).cgColor)
+            ctx.setLineWidth(2.4)
+            ctx.strokePath()
+        }
+        crystalImage = img
+        return img
+    }
+
+    struct Spec {
+        var birthRate: CGFloat = 40
+        var lifeSpan: CGFloat = 1.6
+        var velocity: CGFloat = 0.7
+        var velocityVariation: CGFloat = 0.25
+        var direction: SCNVector3 = SCNVector3(0, 1, 0)
+        var spreading: CGFloat = 18
+        var acceleration: SCNVector3 = SCNVector3(0, 0, 0)
+        var damping: CGFloat = 0.1
+        var size: CGFloat = 0.09
+        var sizeVariation: CGFloat = 0.04
+        var color: UIColor = .white
+        var colorVariation: SCNVector4 = SCNVector4(0, 0, 0, 0.25)
+        var image: UIImage? = nil
+        var blend: SCNBlendMode = .alpha
+        var emitterRadius: Double = 0.3
+        var angularVelocity: CGFloat = 0
+    }
+
+    static func system(_ spec: Spec) -> SCNParticleSystem {
+        let ps = SCNParticleSystem()
+        ps.birthRate = spec.birthRate
+        ps.particleLifeSpan = spec.lifeSpan
+        ps.particleLifeSpanVariation = spec.lifeSpan * 0.45
+        ps.particleVelocity = spec.velocity
+        ps.velocityVariation = spec.velocityVariation
+        ps.emissionDirection = spec.direction
+        ps.spreadingAngle = spec.spreading
+        ps.acceleration = spec.acceleration
+        ps.dampingFactor = spec.damping
+        ps.particleSize = spec.size
+        ps.particleSizeVariation = spec.sizeVariation
+        ps.particleColor = spec.color
+        ps.particleColorVariation = spec.colorVariation
+        ps.particleImage = spec.image ?? softDot()
+        ps.blendMode = spec.blend
+        ps.isAffectedByGravity = false
+        ps.isLightingEnabled = false
+        ps.particleAngularVelocity = spec.angularVelocity
+        ps.particleAngleVariation = 180
+        if spec.emitterRadius > 0.001 {
+            ps.emitterShape = GeoCache.sphere(radius: spec.emitterRadius, segments: 16)
+            ps.birthLocation = .volume
+        }
+        ps.warmupDuration = TimeInterval(spec.lifeSpan)
+        return ps
+    }
+
+    /// 酒精灯火焰：外焰粒子 + 内焰粒子（颜色可被焰色试验覆盖）
+    static func flame(scale: Double, tintHex: UInt32? = nil)
+        -> (outer: SCNParticleSystem, inner: SCNParticleSystem) {
+        var outer = Spec()
+        outer.birthRate = 150
+        outer.lifeSpan = 0.62
+        outer.velocity = CGFloat(1.55 * scale)
+        outer.velocityVariation = 0.35
+        outer.spreading = 13
+        outer.acceleration = SCNVector3(0, Float(0.7 * scale), 0)
+        outer.size = CGFloat(0.30 * scale)
+        outer.sizeVariation = CGFloat(0.11 * scale)
+        outer.color = tintHex.map { uiColor($0, alpha: 0.82) } ?? uiColor(0xF97316, alpha: 0.80)
+        outer.colorVariation = SCNVector4(0.06, 0.10, 0.02, 0.3)
+        outer.blend = .additive
+        outer.emitterRadius = 0.10 * scale
+        var inner = Spec()
+        inner.birthRate = 110
+        inner.lifeSpan = 0.42
+        inner.velocity = CGFloat(1.15 * scale)
+        inner.velocityVariation = 0.22
+        inner.spreading = 9
+        inner.acceleration = SCNVector3(0, Float(0.5 * scale), 0)
+        inner.size = CGFloat(0.17 * scale)
+        inner.sizeVariation = CGFloat(0.06 * scale)
+        inner.color = tintHex.map { uiColor($0, alpha: 0.95) } ?? uiColor(0xFDE68A, alpha: 0.92)
+        inner.colorVariation = SCNVector4(0.04, 0.06, 0.10, 0.25)
+        inner.blend = .additive
+        inner.emitterRadius = 0.055 * scale
+        return (system(outer), system(inner))
+    }
+}

@@ -8,6 +8,9 @@
 
 数据文件 ChemLab/Resources/chem-data.json 为 chem-app/shared/chem-data.json
 的副本（主线合入前同步），作为 flat bundle resource 打包。
+真 3D PBR 贴图目录 ChemLab/Resources/Textures3D/ 以文件夹引用打包
+（整目录拷入 Bundle/Textures3D/，命名约定见该目录 README.txt；
+贴图缺失时材质回退纯色，不崩溃）。
 """
 import hashlib
 import os
@@ -24,9 +27,11 @@ SWIFT_FILES = [
     "ReactionsView.swift", "FormulasView.swift", "CalculatorView.swift",
     "PeriodicTableView.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
     "Molecule3D.swift", "Experiment3D.swift", "VirtualLab.swift",
+    "True3DEngine.swift", "Apparatus3D.swift", "SceneControllers3D.swift",
     "ChemCalculators.swift", "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift",
 ]
 RESOURCE_FILES = ["chem-data.json"]  # 位于 ChemLab/Resources/
+TEXTURES_DIR = "Textures3D"  # ChemLab/Resources/Textures3D/ 文件夹引用（PBR 贴图）
 
 
 def uid(key: str) -> str:
@@ -55,6 +60,8 @@ swift_builds = {f: uid("build:swift:" + f) for f in SWIFT_FILES}
 res_refs = {f: uid("ref:res:" + f) for f in RESOURCE_FILES}
 res_builds = {f: uid("build:res:" + f) for f in RESOURCE_FILES}
 
+P_TEXTURES = uid("ref:Textures3D")
+P_TEXTURES_BUILD = uid("build:Textures3D")
 P_INFO = uid("ref:Info.plist")
 P_ASSETS = uid("ref:Assets.xcassets")
 P_ASSETS_BUILD = uid("build:Assets.xcassets")
@@ -74,6 +81,8 @@ for f in ["Info.plist", "LaunchScreen.storyboard"]:
         missing.append(f)
 if not os.path.isdir(os.path.join(APP, "Assets.xcassets")):
     missing.append("Assets.xcassets")
+if not os.path.isdir(os.path.join(RES, TEXTURES_DIR)):
+    missing.append("Resources/" + TEXTURES_DIR)
 if missing:
     print("MISSING:", missing)
     sys.exit(1)
@@ -98,6 +107,7 @@ for f in SWIFT_FILES:
 for f in RESOURCE_FILES:
     out.append(buildfile(res_builds[f], res_refs[f]))
 out.append(buildfile(P_ASSETS_BUILD, P_ASSETS))
+out.append(buildfile(P_TEXTURES_BUILD, P_TEXTURES))
 out.append(buildfile(P_LAUNCH_BUILD, P_LAUNCH))
 
 # PBXFileReference
@@ -111,6 +121,9 @@ out.append(fileref(P_LAUNCH, "LaunchScreen.storyboard",
 out.append(f"\t\t{P_ASSETS} = {{isa = PBXFileReference; "
            f"lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; "
            f"path = Assets.xcassets; sourceTree = \"<group>\"; }};\n")
+out.append(f"\t\t{P_TEXTURES} = {{isa = PBXFileReference; "
+           f"lastKnownFileType = folder; name = {TEXTURES_DIR}; "
+           f"path = {TEXTURES_DIR}; sourceTree = \"<group>\"; }};\n")
 out.append(f"\t\t{P_APP_REF} = {{isa = PBXFileReference; "
            f"explicitFileType = wrapper.application; includeInIndex = 0; "
            f"path = ChemLab.app; sourceTree = BUILT_PRODUCTS_DIR; }};\n")
@@ -131,7 +144,8 @@ app_children = ",\n".join(
     + [f"\t\t\t\t{P_INFO}", f"\t\t\t\t{P_LAUNCH}",
        f"\t\t\t\t{P_ASSETS}", f"\t\t\t\t{P_RES_GROUP}"]
 )
-res_children = ",\n".join(f"\t\t\t\t{res_refs[f]}" for f in RESOURCE_FILES)
+res_children = ",\n".join([f"\t\t\t\t{res_refs[f]}" for f in RESOURCE_FILES]
+                           + [f"\t\t\t\t{P_TEXTURES}"])
 out.append(f"""\t\t{P_MAIN_GROUP} = {{
 \t\t\tisa = PBXGroup;
 \t\t\tchildren = (
@@ -221,7 +235,8 @@ out.append(f"""\t\t{P_PROJECT} = {{
 # PBXResourcesBuildPhase
 res_files = ",\n".join(
     [f"\t\t\t\t{res_builds[f]}" for f in RESOURCE_FILES]
-    + [f"\t\t\t\t{P_ASSETS_BUILD}", f"\t\t\t\t{P_LAUNCH_BUILD}"]
+    + [f"\t\t\t\t{P_TEXTURES_BUILD}", f"\t\t\t\t{P_ASSETS_BUILD}",
+       f"\t\t\t\t{P_LAUNCH_BUILD}"]
 )
 out.append(f"""\t\t{P_RESOURCES} = {{
 \t\t\tisa = PBXResourcesBuildPhase;
