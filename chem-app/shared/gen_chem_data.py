@@ -4473,8 +4473,23 @@ def main():
     reactions, rejected = build_reactions()
     formulas = build_formulas()
     knowledge = build_knowledge()
+    # ---- v2 数据扩充层(chem_enrichment / chem_topics,新增字段向后兼容) ----
+    sys.path.insert(0, HERE)
+    import chem_enrichment as _enrich
+    import chem_topics as _topics
+    from collections import Counter as _Counter
+    enrich_stats = _Counter()
+    reactions, _rx_stats = _enrich.enrich_reactions(reactions)
+    enrich_stats.update(_rx_stats)
+    _enrich.enrich_compounds(compounds, reactions, enrich_stats)
+    _enrich.enrich_experiments(experiments, enrich_stats)
+    _enrich.enrich_elements(elements, enrich_stats)
+    substance_center = _enrich.enrich_metadata(compounds, experiments, reactions,
+                                               knowledge, enrich_stats)
+    topics = _topics.build_topics()
     data = OrderedDict(compounds=compounds, experiments=experiments, reactions=reactions,
-                       formulas=formulas, elements=elements, knowledge=knowledge)
+                       formulas=formulas, elements=elements, knowledge=knowledge,
+                       topics=topics, substanceCenter=substance_center)
     # ---- 校验 ----
     errors = []
     assert len(elements) == 118 and [e["z"] for e in elements] == list(range(1, 119))
@@ -4502,8 +4517,8 @@ def main():
     }
     for table, fields in schema.items():
         for x in data[table]:
-            if list(x.keys()) != fields:
-                errors.append(f"{table} 字段不符 {x.get('id')} {list(x.keys())}")
+            if list(x.keys())[:len(fields)] != fields:
+                errors.append(f"{table} 旧字段不符 {x.get('id')} {list(x.keys())}")
             for f in fields:
                 v = x[f]
                 if isinstance(v, str) and f != "condition" and not v.strip():
@@ -4550,6 +4565,20 @@ def main():
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
+    # 同步双端数据副本(与 shared 保持 MD5 一致)
+    import hashlib, shutil
+    _md5 = hashlib.md5(open(OUT, "rb").read()).hexdigest()
+    for _rel in ("../android/app/src/main/assets/chem-data.json",
+                 "../ios/ChemLab/Resources/chem-data.json"):
+        _dst = os.path.normpath(os.path.join(HERE, _rel))
+        if os.path.isdir(os.path.dirname(_dst)):
+            shutil.copyfile(OUT, _dst)
+            assert hashlib.md5(open(_dst, "rb").read()).hexdigest() == _md5, f"副本同步失败 {_dst}"
+            print(f"副本同步: {_dst} MD5={_md5}")
+    print(f"v2扩充统计: {dict(enrich_stats)}")
+    print(f"topics: {len(topics)}个专题, "
+          f"{sum(len(t['sections']) for t in topics)}节, "
+          f"{sum(len(sec['cards']) for t in topics for sec in t['sections'])}卡")
     size = os.path.getsize(OUT)
     from collections import Counter
     print("=== 《化境ChemX》chem-data.json 生成报告 ===")
