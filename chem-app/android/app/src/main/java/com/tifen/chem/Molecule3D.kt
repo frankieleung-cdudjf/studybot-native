@@ -48,6 +48,22 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.Image
+import androidx.compose.runtime.produceState
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.IntSize
+import com.tifen.chem.gl3d.GlCamera
+import com.tifen.chem.gl3d.GlSceneView
+import com.tifen.chem.gl3d.MoleculeThumbnails
+import com.tifen.chem.gl3d.buildMoleculeScene
+import com.tifen.chem.gl3d.effectiveDistance
+import com.tifen.chem.gl3d.moleculeExtent
+import com.tifen.chem.gl3d.pickAtom
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import kotlin.math.abs
 import kotlin.math.cos
 import kotlin.math.hypot
@@ -147,84 +163,52 @@ enum class MoleculeRenderMode(val label: String) {
     BALL_STICK("球棍模型"), SPACE_FILL("空间填充"), STICK("棍状模型")
 }
 
+/**
+ * 分子真 3D 画布（OpenGL ES 3.0 PBR 渲染，见 gl3d 包）。
+ * 入口签名与旧 Canvas 版一致；球棍/空间填充/棍状、晶胞棱边、选中高亮壳、元素标签。
+ */
 @Composable
 fun MoleculeCanvas(
     model: MoleculeModel, mode: MoleculeRenderMode, yaw: Float, pitch: Float,
     zoom: Float, showLabels: Boolean, showBonds: Boolean, selected: Int?,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier, panTarget: Vec3 = Vec3(0f, 0f, 0f),
+    onRotate: ((Float, Float) -> Unit)? = null,
+    onZoom: ((Float) -> Unit)? = null,
+    onPan: ((Float, Float) -> Unit)? = null,
+    onTap: ((androidx.compose.ui.geometry.Offset) -> Unit)? = null
 ) {
-    val measurer = rememberTextMeasurer()
-    Canvas(modifier) {
-        val extent = max(model.atoms.maxOf { max(abs(it.x), max(abs(it.y), abs(it.z))) }, 0.6f)
-        val scale = min(size.width, size.height) * 0.36f / extent * zoom
-        val proj = Projector(yaw, pitch, scale, Offset(size.width / 2, size.height / 2))
-        // 地面投影 + 网格
-        drawOval(Color.Black.copy(alpha = 0.35f),
-            topLeft = Offset(size.width * 0.18f, size.height * 0.88f - 14f),
-            size = Size(size.width * 0.64f, 28f))
-        for (i in 0..6) {
-            val x = size.width * (0.14f + 0.12f * i)
-            drawLine(Palette.Teal.copy(alpha = 0.13f),
-                Offset(x, size.height * 0.88f - 16f), Offset(x - 18f, size.height * 0.88f + 16f), 1f)
-        }
-        if (model.isCrystal) {
-            val e = 1.08f
-            val corners = listOf(
-                Vec3(-e,-e,-e), Vec3(e,-e,-e), Vec3(e,e,-e), Vec3(-e,e,-e),
-                Vec3(-e,-e,e), Vec3(e,-e,e), Vec3(e,e,e), Vec3(-e,e,e))
-            val edges = listOf(0 to 1, 1 to 2, 2 to 3, 3 to 0, 4 to 5, 5 to 6, 6 to 7, 7 to 4,
-                0 to 4, 1 to 5, 2 to 6, 3 to 7)
-            for ((a, b) in edges) {
-                drawLine(Palette.Mint.copy(alpha = 0.55f),
-                    proj.project(corners[a]).first, proj.project(corners[b]).first,
-                    strokeWidth = 1.4f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(5f, 4f)))
-            }
-        }
-        val projected = model.atoms.map { proj.project(it.pos) }
-        if (showBonds && mode != MoleculeRenderMode.SPACE_FILL) {
-            val sorted = model.bonds.sortedBy { projected[it.a].second + projected[it.b].second }
-            for (bond in sorted) {
-                val pa = projected[bond.a].first; val pb = projected[bond.b].first
-                val dx = pb.x - pa.x; val dy = pb.y - pa.y
-                val len = max(hypot(dx, dy), 1f)
-                val nx = -dy / len; val ny = dx / len
-                val offsets = when (bond.order) { 1 -> listOf(0f); 2 -> listOf(-3.2f, 3.2f); else -> listOf(-4.4f, 0f, 4.4f) }
-                for (off in offsets) {
-                    drawLine(Color.White.copy(alpha = 0.88f),
-                        Offset(pa.x + nx * off, pa.y + ny * off),
-                        Offset(pb.x + nx * off, pb.y + ny * off),
-                        strokeWidth = if (mode == MoleculeRenderMode.STICK) 5f else 4.2f)
-                }
-            }
-        }
-        val order = model.atoms.indices.sortedBy { projected[it].second }
-        for (i in order) {
-            val a = model.atoms[i]
-            val base = ElementStyle.radius(a.el)
-            val r = when (mode) {
-                MoleculeRenderMode.SPACE_FILL -> base * 34f * zoom
-                MoleculeRenderMode.STICK -> 7f * zoom
-                else -> base * 21f * zoom
-            }
-            val c = projected[i].first
-            val col = hexColor(ElementStyle.hex(a.el))
-            drawCircle(
-                brush = Brush.radialGradient(
-                    colors = listOf(Color.White.copy(alpha = 0.95f), col, col.copy(alpha = 0.55f)),
-                    center = Offset(c.x - r * 0.38f, c.y - r * 0.42f), radius = r * 1.55f),
-                radius = r, center = c)
-            drawCircle(Color.Black.copy(alpha = 0.35f), radius = r, center = c, style = Stroke(0.8f))
-            if (selected == i) {
-                drawCircle(Palette.Amber, radius = r + 6f, center = c,
-                    style = Stroke(2.4f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 4f))))
-            }
-            if (showLabels && r > 11f) {
-                val dark = a.el in listOf("H", "S", "F")
-                val layout = measurer.measure(a.el, TextStyle(
-                    color = if (dark) Color.Black else Color.White,
-                    fontSize = min(15f, r * 0.85f).sp, fontWeight = FontWeight.Bold))
-                drawText(layout, topLeft = Offset(c.x - layout.size.width / 2, c.y - layout.size.height / 2))
-            }
+    val scene = remember(model.id, mode, showBonds) { buildMoleculeScene(model, mode, showBonds) }
+    val extent = moleculeExtent(model)
+    val time = rememberAnimTime(true)
+    GlSceneView(
+        scene = scene,
+        yaw = yaw, pitch = pitch,
+        distance = (extent * 3.4f + 1.7f) / zoom.coerceIn(0.4f, 3.4f),
+        target = Vec3(panTarget.x, -extent * 0.10f + panTarget.y, panTarget.z),
+        time = time, progress = 0.65f, amount = 15f,
+        activeIndex = selected ?: -1, showLabels = showLabels,
+        liquidHex = 0x14B8A6, heating = false,
+        modifier = modifier, fitWidth = extent * 2.7f + 0.7f,
+        onRotate = onRotate, onZoom = onZoom, onPan = onPan, onTap = onTap
+    )
+}
+
+/** 列表缩略图：离屏真 3D 渲染一帧并缓存，避免列表内多个 GLSurfaceView */
+@Composable
+fun MoleculeThumbnail(model: MoleculeModel, modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    val bitmap by produceState<android.graphics.Bitmap?>(null, model.id) {
+        value = withContext(Dispatchers.IO) { MoleculeThumbnails.get(context, model) }
+    }
+    val bmp = bitmap
+    if (bmp != null) {
+        Image(
+            bitmap = bmp.asImageBitmap(), contentDescription = model.name,
+            modifier = modifier, contentScale = ContentScale.Crop
+        )
+    } else {
+        Box(modifier.background(Palette.Bg), contentAlignment = Alignment.Center) {
+            Text(model.formula, color = Palette.Teal, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
         }
     }
 }
@@ -251,7 +235,7 @@ fun MoleculeLabScreen(navigate: (Route) -> Unit) {
                 Column {
                     Text("分子 / 晶体 3D 模型库", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.height(4.dp))
-                    Text("${MoleculeCatalog.all.size} 个高中重要模型 · 拖动旋转 · 双指缩放 · 球棍/空间填充切换 · 点选原子看电负性",
+                    Text("${MoleculeCatalog.all.size} 个高中重要模型 · 真 3D PBR 渲染 · 拖动旋转 · 双指缩放平移 · 球棍/空间填充切换 · 点选原子看电负性",
                         color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
                 }
             }
@@ -268,9 +252,7 @@ fun MoleculeLabScreen(navigate: (Route) -> Unit) {
                             Column {
                                 Box(Modifier.fillMaxWidth().height(118.dp)
                                     .clip(RoundedCornerShape(16.dp)).background(Palette.Bg)) {
-                                    MoleculeCanvas(m, MoleculeRenderMode.BALL_STICK, 0.7f, 0.45f, 1f,
-                                        showLabels = false, showBonds = true, selected = null,
-                                        modifier = Modifier.fillMaxSize())
+                                    MoleculeThumbnail(m, Modifier.fillMaxSize())
                                 }
                                 Spacer(Modifier.height(8.dp))
                                 Text(m.formula, color = Palette.Teal, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
@@ -302,7 +284,10 @@ fun MoleculeDetailScreen(id: String) {
     var showLabels by remember { mutableStateOf(true) }
     var showBonds by remember { mutableStateOf(true) }
     var selected by remember { mutableStateOf<Int?>(null) }
+    var panTarget by remember { mutableStateOf(Vec3(0f, 0f, 0f)) }
+    var viewSize by remember { mutableStateOf(IntSize.Zero) }
     val time = rememberAnimTime(autoRotate)
+    val effectiveYaw = yaw + if (autoRotate) time * 0.45f else 0f
 
     LazyColumn(
         Modifier.fillMaxSize(),
@@ -313,31 +298,39 @@ fun MoleculeDetailScreen(id: String) {
             Box(
                 Modifier.fillMaxWidth().height(360.dp).clip(RoundedCornerShape(26.dp))
                     .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
-                    .pointerInput(Unit) {
-                        detectTransformGestures { _, pan, zoomChange, _ ->
-                            autoRotate = false
-                            yaw += pan.x * 0.012f
-                            pitch = (pitch + pan.y * 0.010f).coerceIn(-1.35f, 1.35f)
-                            zoom = (zoom * zoomChange).coerceIn(0.45f, 3.2f)
-                        }
-                    }
-                    .pointerInput(model.id) {
-                        detectTapGestures { offset ->
-                            val extent = max(model.atoms.maxOf { max(abs(it.x), max(abs(it.y), abs(it.z))) }, 0.6f)
-                            val scale = min(size.width, size.height) * 0.36f / extent * zoom
-                            val proj = Projector(yaw, pitch, scale, Offset(size.width / 2f, size.height / 2f))
-                            var best: Pair<Int, Float>? = null
-                            model.atoms.forEachIndexed { i, a ->
-                                val p = proj.project(a.pos).first
-                                val d = hypot(p.x - offset.x, p.y - offset.y)
-                                if (best == null || d < best!!.second) best = i to d
-                            }
-                            if (best != null && best!!.second < 110f) selected = best!!.first
-                        }
-                    }
+                    .onSizeChanged { viewSize = it }
             ) {
-                MoleculeCanvas(model, mode, yaw + if (autoRotate) time * 0.45f else 0f, pitch, zoom,
-                    showLabels, showBonds, selected, Modifier.fillMaxSize())
+                MoleculeCanvas(model, mode, effectiveYaw, pitch, zoom,
+                    showLabels, showBonds, selected, Modifier.fillMaxSize(), panTarget,
+                    onRotate = { dx, dy ->
+                        if (autoRotate) { yaw = effectiveYaw; autoRotate = false }
+                        yaw += dx * 0.012f
+                        pitch = (pitch + dy * 0.010f).coerceIn(-1.35f, 1.35f)
+                    },
+                    onZoom = { factor -> zoom = (zoom * factor).coerceIn(0.45f, 3.2f) },
+                    onPan = { dx, dy ->
+                        val cam = GlCamera(effectiveYaw, pitch, 8f)
+                        val k = 0.006f / zoom
+                        panTarget = panTarget - cam.right() * (dx * k) + cam.up() * (dy * k)
+                    },
+                    onTap = { offset ->
+                        if (viewSize.width > 0 && viewSize.height > 0) {
+                            val extent = moleculeExtent(model)
+                            val picked = pickAtom(
+                                model, mode, effectiveYaw, pitch,
+                                effectiveDistance(
+                                    (extent * 3.4f + 1.7f) / zoom,
+                                    extent * 2.7f + 0.7f,
+                                    viewSize.width.toFloat() / viewSize.height
+                                ),
+                                Vec3(panTarget.x, -extent * 0.10f + panTarget.y, panTarget.z),
+                                ndcX = offset.x / viewSize.width * 2f - 1f,
+                                ndcY = 1f - offset.y / viewSize.height * 2f,
+                                aspect = viewSize.width.toFloat() / viewSize.height
+                            )
+                            if (picked != null) selected = picked
+                        }
+                    })
                 Column(Modifier.padding(16.dp)) {
                     Text(model.formula, color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.ExtraBold)
                     Text("${model.name} · ${model.geometry}", color = Color.White.copy(alpha = 0.85f), fontSize = 13.sp)
@@ -383,6 +376,7 @@ fun MoleculeDetailScreen(id: String) {
                         ToggleChip("显示化学键", showBonds) { showBonds = !showBonds }
                         ToggleChip("复位视角", false) {
                             yaw = 0.7f; pitch = 0.45f; zoom = 1f; selected = null
+                            panTarget = Vec3(0f, 0f, 0f)
                         }
                     }
                 }
@@ -421,7 +415,7 @@ fun MoleculeDetailScreen(id: String) {
                     ReadoutRow("杂化方式", model.hybrid)
                     ReadoutRow("模型类别", model.category + if (model.isCrystal) " · 显示晶胞棱边" else "")
                     Text(model.note, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 22.sp)
-                    Text("图例：球面高光示光照方向；双键/三键以平行双线/三线表示；空间填充按范德华半径示意原子真实占位。",
+                    Text("图例：真 3D PBR 渲染（环境反射+阴影）；双键/三键以平行双柱/三柱表示；空间填充按范德华半径示意原子真实占位。",
                         color = Palette.Faint, fontSize = 13.sp, lineHeight = 19.sp)
                 }
             }
