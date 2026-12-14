@@ -1,0 +1,2641 @@
+{
+  "name": "chem-true3d-assets",
+  "title": "化境ChemX 真 3D 资产库",
+  "generator": "generate_assets.py",
+  "seed": 20261214,
+  "conventions": {
+    "texture_size_px": 2048,
+    "normal_space": "tangent-space OpenGL Y+ (from heightfield)",
+    "roughness_metalness_channels": "single-channel grayscale (L)",
+    "model_units": "meters",
+    "model_up_axis": "Y",
+    "lathe_segments": "96-128",
+    "glassware": "double-wall profile with wall thickness + rolled/ground rim"
+  },
+  "textures": [
+    {
+      "name": "bench",
+      "cn_name": "深色实验台石材",
+      "usage": "实验台面/桌面大面，耐酸碱环氧树脂石材质感",
+      "normal_strength": 450,
+      "maps": {
+        "albedo": {
+          "file": "textures/bench_albedo.png",
+          "bytes": 3038879,
+          "mode": "RGB",
+          "mean": 0.1146,
+          "std": 0.0277
+        },
+        "normal": {
+          "file": "textures/bench_normal.png",
+          "bytes": 5019020,
+          "mode": "RGB",
+          "mean": 0.6634,
+          "std": 0.238
+        },
+        "roughness": {
+          "file": "textures/bench_roughness.png",
+          "bytes": 555602,
+          "mode": "L",
+          "mean": 0.4783,
+          "std": 0.0419
+        }
+      }
+    },
+    {
+      "name": "brushed_steel",
+      "cn_name": "拉丝不锈钢",
+      "usage": "铁架台杆、夹具、天平梁柱、金属件",
+      "normal_strength": 610,
+      "maps": {
+        "albedo": {
+          "file": "textures/brushed_steel_albedo.png",
+          "bytes": 2528116,
+          "mode": "RGB",
+          "mean": 0.5342,
+          "std": 0.0306
+        },
+        "normal": {
+          "file": "textures/brushed_steel_normal.png",
+          "bytes": 1144163,
+          "mode": "RGB",
+          "mean": 0.6647,
+          "std": 0.2371
+        },
+        "roughness": {
+          "file": "textures/brushed_steel_roughness.png",
+          "bytes": 303004,
+          "mode": "L",
+          "mean": 0.4278,
+          "std": 0.0395
+        },
+        "metalness": {
+          "file": "textures/brushed_steel_metalness.png",
+          "bytes": 71578,
+          "mode": "L",
+          "mean": 0.9517,
+          "std": 0.0167
+        }
+      }
+    },
+    {
+      "name": "cast_iron",
+      "cn_name": "铸铁",
+      "usage": "铁架台底座、铁圈、重型支架",
+      "normal_strength": 310,
+      "maps": {
+        "albedo": {
+          "file": "textures/cast_iron_albedo.png",
+          "bytes": 2859470,
+          "mode": "RGB",
+          "mean": 0.1824,
+          "std": 0.0196
+        },
+        "normal": {
+          "file": "textures/cast_iron_normal.png",
+          "bytes": 6044291,
+          "mode": "RGB",
+          "mean": 0.6583,
+          "std": 0.2414
+        },
+        "roughness": {
+          "file": "textures/cast_iron_roughness.png",
+          "bytes": 1348610,
+          "mode": "L",
+          "mean": 0.7513,
+          "std": 0.0502
+        },
+        "metalness": {
+          "file": "textures/cast_iron_metalness.png",
+          "bytes": 823816,
+          "mode": "L",
+          "mean": 0.8861,
+          "std": 0.0625
+        }
+      }
+    },
+    {
+      "name": "glass",
+      "cn_name": "玻璃",
+      "usage": "全部玻璃器皿（配合透明/折射材质，albedo 近白）",
+      "normal_strength": 460,
+      "maps": {
+        "albedo": {
+          "file": "textures/glass_albedo.png",
+          "bytes": 2426491,
+          "mode": "RGB",
+          "mean": 0.9733,
+          "std": 0.0114
+        },
+        "normal": {
+          "file": "textures/glass_normal.png",
+          "bytes": 1173091,
+          "mode": "RGB",
+          "mean": 0.6661,
+          "std": 0.2361
+        },
+        "roughness": {
+          "file": "textures/glass_roughness.png",
+          "bytes": 365834,
+          "mode": "L",
+          "mean": 0.0739,
+          "std": 0.0189
+        }
+      }
+    },
+    {
+      "name": "rubber",
+      "cn_name": "橡胶",
+      "usage": "胶头滴管胶帽、塞子、垫脚、软管",
+      "normal_strength": 275,
+      "maps": {
+        "albedo": {
+          "file": "textures/rubber_albedo.png",
+          "bytes": 3113523,
+          "mode": "RGB",
+          "mean": 0.0901,
+          "std": 0.0117
+        },
+        "normal": {
+          "file": "textures/rubber_normal.png",
+          "bytes": 8472614,
+          "mode": "RGB",
+          "mean": 0.6604,
+          "std": 0.24
+        },
+        "roughness": {
+          "file": "textures/rubber_roughness.png",
+          "bytes": 1099287,
+          "mode": "L",
+          "mean": 0.8759,
+          "std": 0.0195
+        }
+      }
+    },
+    {
+      "name": "ceramic",
+      "cn_name": "陶瓷釉面",
+      "usage": "坩埚、蒸发皿、研钵、燃烧匙",
+      "normal_strength": 1980,
+      "maps": {
+        "albedo": {
+          "file": "textures/ceramic_albedo.png",
+          "bytes": 2741888,
+          "mode": "RGB",
+          "mean": 0.9266,
+          "std": 0.0188
+        },
+        "normal": {
+          "file": "textures/ceramic_normal.png",
+          "bytes": 3543309,
+          "mode": "RGB",
+          "mean": 0.6655,
+          "std": 0.2365
+        },
+        "roughness": {
+          "file": "textures/ceramic_roughness.png",
+          "bytes": 878946,
+          "mode": "L",
+          "mean": 0.1982,
+          "std": 0.0443
+        }
+      }
+    },
+    {
+      "name": "cork",
+      "cn_name": "软木",
+      "usage": "瓶塞、圆底烧瓶垫圈、夹子衬垫",
+      "normal_strength": 180,
+      "maps": {
+        "albedo": {
+          "file": "textures/cork_albedo.png",
+          "bytes": 4488907,
+          "mode": "RGB",
+          "mean": 0.421,
+          "std": 0.1347
+        },
+        "normal": {
+          "file": "textures/cork_normal.png",
+          "bytes": 5869352,
+          "mode": "RGB",
+          "mean": 0.6598,
+          "std": 0.2404
+        },
+        "roughness": {
+          "file": "textures/cork_roughness.png",
+          "bytes": 990476,
+          "mode": "L",
+          "mean": 0.9291,
+          "std": 0.0268
+        }
+      }
+    },
+    {
+      "name": "copper",
+      "cn_name": "铜",
+      "usage": "铜电极、导线、酒精灯灯芯座、铜片",
+      "normal_strength": 940,
+      "maps": {
+        "albedo": {
+          "file": "textures/copper_albedo.png",
+          "bytes": 2653100,
+          "mode": "RGB",
+          "mean": 0.3939,
+          "std": 0.196
+        },
+        "normal": {
+          "file": "textures/copper_normal.png",
+          "bytes": 1441123,
+          "mode": "RGB",
+          "mean": 0.6647,
+          "std": 0.2371
+        },
+        "roughness": {
+          "file": "textures/copper_roughness.png",
+          "bytes": 377521,
+          "mode": "L",
+          "mean": 0.4051,
+          "std": 0.0524
+        },
+        "metalness": {
+          "file": "textures/copper_metalness.png",
+          "bytes": 266511,
+          "mode": "L",
+          "mean": 0.9444,
+          "std": 0.0719
+        }
+      }
+    },
+    {
+      "name": "zinc",
+      "cn_name": "锌",
+      "usage": "锌电极、锌粒/锌片（结晶锌花）",
+      "normal_strength": 320,
+      "maps": {
+        "albedo": {
+          "file": "textures/zinc_albedo.png",
+          "bytes": 3824581,
+          "mode": "RGB",
+          "mean": 0.5662,
+          "std": 0.0803
+        },
+        "normal": {
+          "file": "textures/zinc_normal.png",
+          "bytes": 3378385,
+          "mode": "RGB",
+          "mean": 0.6633,
+          "std": 0.238
+        },
+        "roughness": {
+          "file": "textures/zinc_roughness.png",
+          "bytes": 409993,
+          "mode": "L",
+          "mean": 0.5369,
+          "std": 0.071
+        },
+        "metalness": {
+          "file": "textures/zinc_metalness.png",
+          "bytes": 289249,
+          "mode": "L",
+          "mean": 0.8974,
+          "std": 0.0899
+        }
+      }
+    },
+    {
+      "name": "teal_plastic",
+      "cn_name": "青色塑料",
+      "usage": "活塞手柄、试剂瓶盖、塑料夹具、洗瓶",
+      "normal_strength": 860,
+      "maps": {
+        "albedo": {
+          "file": "textures/teal_plastic_albedo.png",
+          "bytes": 2868642,
+          "mode": "RGB",
+          "mean": 0.2604,
+          "std": 0.1689
+        },
+        "normal": {
+          "file": "textures/teal_plastic_normal.png",
+          "bytes": 5772784,
+          "mode": "RGB",
+          "mean": 0.6646,
+          "std": 0.2371
+        },
+        "roughness": {
+          "file": "textures/teal_plastic_roughness.png",
+          "bytes": 1319005,
+          "mode": "L",
+          "mean": 0.4044,
+          "std": 0.0303
+        }
+      }
+    },
+    {
+      "name": "paper_label",
+      "cn_name": "纸标签",
+      "usage": "试剂瓶标签、温度计刻度背板（UV 整面 0..1）",
+      "normal_strength": 730,
+      "maps": {
+        "albedo": {
+          "file": "textures/paper_label_albedo.png",
+          "bytes": 3154520,
+          "mode": "RGB",
+          "mean": 0.8522,
+          "std": 0.1061
+        },
+        "normal": {
+          "file": "textures/paper_label_normal.png",
+          "bytes": 3785547,
+          "mode": "RGB",
+          "mean": 0.6652,
+          "std": 0.2367
+        },
+        "roughness": {
+          "file": "textures/paper_label_roughness.png",
+          "bytes": 868876,
+          "mode": "L",
+          "mean": 0.8806,
+          "std": 0.0275
+        }
+      }
+    },
+    {
+      "name": "wood",
+      "cn_name": "木材",
+      "usage": "天平台座、试管架、木垫块",
+      "normal_strength": 435,
+      "maps": {
+        "albedo": {
+          "file": "textures/wood_albedo.png",
+          "bytes": 3252086,
+          "mode": "RGB",
+          "mean": 0.3271,
+          "std": 0.1263
+        },
+        "normal": {
+          "file": "textures/wood_normal.png",
+          "bytes": 2736814,
+          "mode": "RGB",
+          "mean": 0.6631,
+          "std": 0.2382
+        },
+        "roughness": {
+          "file": "textures/wood_roughness.png",
+          "bytes": 690864,
+          "mode": "L",
+          "mean": 0.675,
+          "std": 0.0963
+        }
+      }
+    }
+  ],
+  "environment": {
+    "file": "environment_lab.png",
+    "bytes": 2163849,
+    "width": 2048,
+    "height": 1024,
+    "mode": "RGB",
+    "usage": "等距柱状环境图，供 IBL/反射探针：左侧窗光主光源、顶灯阵列、深色台面反射带、通风柜与试剂架；左右接缝已羽化可环绕"
+  },
+  "ibl": {
+    "slot": "scene_environment",
+    "file": "environment_lab.png",
+    "projection": "equirectangular",
+    "width": 2048,
+    "height": 1024
+  },
+  "runtime_materials": {
+    "bench": {
+      "texture_set": "bench",
+      "maps": {
+        "albedo": "textures/bench_albedo.png",
+        "normal": "textures/bench_normal.png",
+        "roughness": "textures/bench_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "brushed_steel": {
+      "texture_set": "brushed_steel",
+      "maps": {
+        "albedo": "textures/brushed_steel_albedo.png",
+        "normal": "textures/brushed_steel_normal.png",
+        "roughness": "textures/brushed_steel_roughness.png",
+        "metalness": "textures/brushed_steel_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 1.0,
+      "roughness_multiplier": 1.0
+    },
+    "cast_iron": {
+      "texture_set": "cast_iron",
+      "maps": {
+        "albedo": "textures/cast_iron_albedo.png",
+        "normal": "textures/cast_iron_normal.png",
+        "roughness": "textures/cast_iron_roughness.png",
+        "metalness": "textures/cast_iron_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 1.0,
+      "roughness_multiplier": 1.0
+    },
+    "glass": {
+      "texture_set": "glass",
+      "maps": {
+        "albedo": "textures/glass_albedo.png",
+        "normal": "textures/glass_normal.png",
+        "roughness": "textures/glass_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 0.22,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0,
+      "transmission": 0.92,
+      "ior": 1.5,
+      "thickness_m": 0.002
+    },
+    "frosted_glass": {
+      "texture_set": "glass",
+      "maps": {
+        "albedo": "textures/glass_albedo.png",
+        "normal": "textures/glass_normal.png",
+        "roughness": "textures/glass_roughness.png"
+      },
+      "base_color_factor": [
+        0.96,
+        0.98,
+        0.98
+      ],
+      "opacity": 0.48,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 6.0,
+      "transmission": 0.55,
+      "ior": 1.5,
+      "thickness_m": 0.002
+    },
+    "amber_glass": {
+      "texture_set": "glass",
+      "maps": {
+        "albedo": "textures/glass_albedo.png",
+        "normal": "textures/glass_normal.png",
+        "roughness": "textures/glass_roughness.png"
+      },
+      "base_color_factor": [
+        0.42,
+        0.2,
+        0.045
+      ],
+      "opacity": 0.38,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.4,
+      "transmission": 0.72,
+      "ior": 1.5,
+      "thickness_m": 0.004
+    },
+    "rubber": {
+      "texture_set": "rubber",
+      "maps": {
+        "albedo": "textures/rubber_albedo.png",
+        "normal": "textures/rubber_normal.png",
+        "roughness": "textures/rubber_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "ceramic": {
+      "texture_set": "ceramic",
+      "maps": {
+        "albedo": "textures/ceramic_albedo.png",
+        "normal": "textures/ceramic_normal.png",
+        "roughness": "textures/ceramic_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "cork": {
+      "texture_set": "cork",
+      "maps": {
+        "albedo": "textures/cork_albedo.png",
+        "normal": "textures/cork_normal.png",
+        "roughness": "textures/cork_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "copper": {
+      "texture_set": "copper",
+      "maps": {
+        "albedo": "textures/copper_albedo.png",
+        "normal": "textures/copper_normal.png",
+        "roughness": "textures/copper_roughness.png",
+        "metalness": "textures/copper_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 1.0,
+      "roughness_multiplier": 1.0
+    },
+    "zinc": {
+      "texture_set": "zinc",
+      "maps": {
+        "albedo": "textures/zinc_albedo.png",
+        "normal": "textures/zinc_normal.png",
+        "roughness": "textures/zinc_roughness.png",
+        "metalness": "textures/zinc_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 1.0,
+      "roughness_multiplier": 1.0
+    },
+    "teal_plastic": {
+      "texture_set": "teal_plastic",
+      "maps": {
+        "albedo": "textures/teal_plastic_albedo.png",
+        "normal": "textures/teal_plastic_normal.png",
+        "roughness": "textures/teal_plastic_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "paper_label": {
+      "texture_set": "paper_label",
+      "maps": {
+        "albedo": "textures/paper_label_albedo.png",
+        "normal": "textures/paper_label_normal.png",
+        "roughness": "textures/paper_label_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "wood": {
+      "texture_set": "wood",
+      "maps": {
+        "albedo": "textures/wood_albedo.png",
+        "normal": "textures/wood_normal.png",
+        "roughness": "textures/wood_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0
+    },
+    "liquid_blue": {
+      "texture_set": "glass",
+      "maps": {
+        "albedo": "textures/glass_albedo.png",
+        "normal": "textures/glass_normal.png",
+        "roughness": "textures/glass_roughness.png"
+      },
+      "base_color_factor": [
+        0.1,
+        0.34,
+        0.78
+      ],
+      "opacity": 0.58,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.6,
+      "transmission": 0.65,
+      "ior": 1.33
+    },
+    "liquid_amber": {
+      "texture_set": "glass",
+      "maps": {
+        "albedo": "textures/glass_albedo.png",
+        "normal": "textures/glass_normal.png",
+        "roughness": "textures/glass_roughness.png"
+      },
+      "base_color_factor": [
+        0.72,
+        0.42,
+        0.1
+      ],
+      "opacity": 0.62,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.6,
+      "transmission": 0.6,
+      "ior": 1.36
+    },
+    "dark_marking": {
+      "texture_set": "rubber",
+      "maps": {
+        "albedo": "textures/rubber_albedo.png",
+        "normal": "textures/rubber_normal.png",
+        "roughness": "textures/rubber_roughness.png"
+      },
+      "base_color_factor": [
+        0.55,
+        0.55,
+        0.58
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 0.8
+    },
+    "mercury_red": {
+      "texture_set": "glass",
+      "maps": {
+        "albedo": "textures/glass_albedo.png",
+        "normal": "textures/glass_normal.png",
+        "roughness": "textures/glass_roughness.png"
+      },
+      "base_color_factor": [
+        0.78,
+        0.05,
+        0.045
+      ],
+      "opacity": 0.92,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 2.0
+    }
+  },
+  "models": [
+    {
+      "name": "beaker",
+      "cn_name": "烧杯",
+      "file": "models/beaker.obj",
+      "bytes": 460282,
+      "description": "250 mL 双壁玻璃烧杯：壁厚 1.6 mm、卷边口、导流嘴、正面弧形刻度",
+      "usage": "配制/加热溶液；glass 材质 + dark_marking 刻度",
+      "parts": [
+        "double_wall_body",
+        "graduation_ticks",
+        "frosted_label_patch"
+      ],
+      "vertices": 2929,
+      "uvs": 2929,
+      "normals": 2929,
+      "faces": 5400,
+      "groups": [
+        "double_wall_body",
+        "frosted_label_patch",
+        "graduation_ticks"
+      ],
+      "materials": [
+        "dark_marking",
+        "frosted_glass",
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 6.686e-05,
+      "bbox_min_m": [
+        -0.042,
+        0.0,
+        -0.042
+      ],
+      "bbox_max_m": [
+        0.049,
+        0.105,
+        0.04245
+      ],
+      "bbox_size_m": [
+        0.091,
+        0.105,
+        0.08445
+      ]
+    },
+    {
+      "name": "test_tube",
+      "cn_name": "试管",
+      "file": "models/test_tube.obj",
+      "bytes": 640931,
+      "description": "圆底双壁试管：半球底、外翻卷边口",
+      "usage": "少量试剂反应/加热；glass 材质",
+      "parts": [
+        "double_wall_body"
+      ],
+      "vertices": 3872,
+      "uvs": 3872,
+      "normals": 3872,
+      "faces": 7680,
+      "groups": [
+        "double_wall_body"
+      ],
+      "materials": [
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 1.227e-05,
+      "bbox_min_m": [
+        -0.0121,
+        0.0,
+        -0.0121
+      ],
+      "bbox_max_m": [
+        0.0121,
+        0.1486,
+        0.0121
+      ],
+      "bbox_size_m": [
+        0.0242,
+        0.1486,
+        0.0242
+      ]
+    },
+    {
+      "name": "conical_flask",
+      "cn_name": "锥形瓶",
+      "file": "models/conical_flask.obj",
+      "bytes": 1420759,
+      "description": "250 mL 锥形瓶：锥体双壁、圆肩过渡、直颈卷边、刻度",
+      "usage": "滴定/振荡反应；glass 材质",
+      "parts": [
+        "double_wall_body",
+        "graduation_ticks"
+      ],
+      "vertices": 8504,
+      "uvs": 8504,
+      "normals": 8504,
+      "faces": 16632,
+      "groups": [
+        "double_wall_body",
+        "graduation_ticks"
+      ],
+      "materials": [
+        "dark_marking",
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 6.718e-05,
+      "bbox_min_m": [
+        -0.042,
+        0.0,
+        -0.042
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.1456,
+        0.042
+      ],
+      "bbox_size_m": [
+        0.084,
+        0.1456,
+        0.084
+      ]
+    },
+    {
+      "name": "round_flask",
+      "cn_name": "圆底烧瓶",
+      "file": "models/round_flask.obj",
+      "bytes": 2004207,
+      "description": "球体双壁圆底烧瓶 + 直颈磨口 + 软木垫圈",
+      "usage": "加热回流/蒸馏；glass + cork 垫圈",
+      "parts": [
+        "double_wall_body",
+        "cork_support_ring",
+        "ground_joint_band"
+      ],
+      "vertices": 11807,
+      "uvs": 11807,
+      "normals": 11807,
+      "faces": 22976,
+      "groups": [
+        "cork_support_ring",
+        "double_wall_body",
+        "ground_joint_band"
+      ],
+      "materials": [
+        "cork",
+        "frosted_glass",
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00011945,
+      "bbox_min_m": [
+        -0.04998,
+        0.001,
+        -0.04998
+      ],
+      "bbox_max_m": [
+        0.04998,
+        0.1556,
+        0.04998
+      ],
+      "bbox_size_m": [
+        0.09996,
+        0.1546,
+        0.09996
+      ]
+    },
+    {
+      "name": "volumetric_flask",
+      "cn_name": "容量瓶",
+      "file": "models/volumetric_flask.obj",
+      "bytes": 1637375,
+      "description": "平底梨形瓶体、细长颈、颈部标线环、磨口玻璃塞",
+      "usage": "配制准确浓度溶液；glass + frosted_glass 塞",
+      "parts": [
+        "double_wall_body",
+        "calibration_ring",
+        "ground_glass_stopper"
+      ],
+      "vertices": 9777,
+      "uvs": 9777,
+      "normals": 9777,
+      "faces": 19136,
+      "groups": [
+        "calibration_ring",
+        "double_wall_body",
+        "ground_glass_stopper"
+      ],
+      "materials": [
+        "dark_marking",
+        "frosted_glass",
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 7.224e-05,
+      "bbox_min_m": [
+        -0.03911,
+        0.0,
+        -0.03911
+      ],
+      "bbox_max_m": [
+        0.03911,
+        0.187,
+        0.03911
+      ],
+      "bbox_size_m": [
+        0.07821,
+        0.187,
+        0.07821
+      ]
+    },
+    {
+      "name": "burette",
+      "cn_name": "滴定管",
+      "file": "models/burette.obj",
+      "bytes": 7471178,
+      "description": "50 mL 酸式滴定管：长管双壁、51 道刻度环几何、活塞、尖嘴、上口喇叭",
+      "usage": "滴定量取液体；glass + teal_plastic 活塞手柄",
+      "parts": [
+        "double_wall_tube",
+        "graduation_rings",
+        "graduation_long_ticks",
+        "stopcock_barrel",
+        "stopcock_plug",
+        "stopcock_plug_tail",
+        "stopcock_handle"
+      ],
+      "vertices": 44117,
+      "uvs": 44117,
+      "normals": 44117,
+      "faces": 75636,
+      "groups": [
+        "double_wall_tube",
+        "graduation_long_ticks",
+        "graduation_rings",
+        "stopcock_barrel",
+        "stopcock_handle",
+        "stopcock_plug",
+        "stopcock_plug_tail"
+      ],
+      "materials": [
+        "dark_marking",
+        "frosted_glass",
+        "glass",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 4.962e-05,
+      "bbox_min_m": [
+        -0.0142,
+        0.0,
+        -0.014
+      ],
+      "bbox_max_m": [
+        0.0297,
+        0.61019,
+        0.014
+      ],
+      "bbox_size_m": [
+        0.0439,
+        0.61019,
+        0.02799
+      ]
+    },
+    {
+      "name": "funnel",
+      "cn_name": "漏斗",
+      "file": "models/funnel.obj",
+      "bytes": 1204154,
+      "description": "60 度锥形漏斗：双壁锥体、卷边、长颈管、内壁导流棱",
+      "usage": "过滤/转移液体；glass 材质",
+      "parts": [
+        "double_wall_cone_and_stem",
+        "inner_ribs"
+      ],
+      "vertices": 7493,
+      "uvs": 7493,
+      "normals": 7493,
+      "faces": 13696,
+      "groups": [
+        "double_wall_cone_and_stem",
+        "inner_ribs"
+      ],
+      "materials": [
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 1.478e-05,
+      "bbox_min_m": [
+        -0.04763,
+        0.0,
+        -0.04763
+      ],
+      "bbox_max_m": [
+        0.04763,
+        0.1456,
+        0.04763
+      ],
+      "bbox_size_m": [
+        0.09525,
+        0.1456,
+        0.09525
+      ]
+    },
+    {
+      "name": "sep_funnel",
+      "cn_name": "分液漏斗",
+      "file": "models/sep_funnel.obj",
+      "bytes": 2763565,
+      "description": "梨形分液漏斗：双壁球体、上口磨口塞、下活塞与尖嘴管",
+      "usage": "萃取分液；glass + frosted_glass + teal_plastic",
+      "parts": [
+        "double_wall_pear_body",
+        "stopcock_barrel",
+        "stopcock_plug",
+        "stopcock_plug_tail",
+        "stopcock_handle",
+        "ground_glass_stopper"
+      ],
+      "vertices": 16082,
+      "uvs": 16082,
+      "normals": 16082,
+      "faces": 30668,
+      "groups": [
+        "double_wall_pear_body",
+        "ground_glass_stopper",
+        "stopcock_barrel",
+        "stopcock_handle",
+        "stopcock_plug",
+        "stopcock_plug_tail"
+      ],
+      "materials": [
+        "frosted_glass",
+        "glass",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 8.767e-05,
+      "bbox_min_m": [
+        -0.03882,
+        0.0,
+        -0.03882
+      ],
+      "bbox_max_m": [
+        0.03882,
+        0.239,
+        0.03882
+      ],
+      "bbox_size_m": [
+        0.07763,
+        0.239,
+        0.07763
+      ]
+    },
+    {
+      "name": "gas_jar",
+      "cn_name": "集气瓶",
+      "file": "models/gas_jar.obj",
+      "bytes": 903152,
+      "description": "厚壁集气瓶：磨口瓶口、毛玻璃盖片带提钮、底座环",
+      "usage": "收集/贮存气体；glass + frosted_glass 盖",
+      "parts": [
+        "thick_double_wall_body",
+        "ground_rim_band",
+        "ground_glass_lid_with_knob",
+        "base_ring"
+      ],
+      "vertices": 5551,
+      "uvs": 5551,
+      "normals": 5551,
+      "faces": 10496,
+      "groups": [
+        "base_ring",
+        "ground_glass_lid_with_knob",
+        "ground_rim_band",
+        "thick_double_wall_body"
+      ],
+      "materials": [
+        "frosted_glass",
+        "glass"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00026383,
+      "bbox_min_m": [
+        -0.046,
+        0.0,
+        -0.046
+      ],
+      "bbox_max_m": [
+        0.046,
+        0.206,
+        0.046
+      ],
+      "bbox_size_m": [
+        0.092,
+        0.206,
+        0.092
+      ]
+    },
+    {
+      "name": "reagent_bottle",
+      "cn_name": "试剂瓶",
+      "file": "models/reagent_bottle.obj",
+      "bytes": 1202699,
+      "description": "棕色细口试剂瓶：圆肩、磨口塞、正面纸标签弧面片",
+      "usage": "贮存试剂；amber_glass + paper_label",
+      "parts": [
+        "double_wall_body",
+        "ground_glass_stopper",
+        "curved_paper_label"
+      ],
+      "vertices": 7194,
+      "uvs": 7194,
+      "normals": 7194,
+      "faces": 14152,
+      "groups": [
+        "curved_paper_label",
+        "double_wall_body",
+        "ground_glass_stopper"
+      ],
+      "materials": [
+        "amber_glass",
+        "frosted_glass",
+        "paper_label"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00010465,
+      "bbox_min_m": [
+        -0.03452,
+        0.0,
+        -0.03452
+      ],
+      "bbox_max_m": [
+        0.03452,
+        0.153,
+        0.0349
+      ],
+      "bbox_size_m": [
+        0.06905,
+        0.153,
+        0.06942
+      ]
+    },
+    {
+      "name": "condenser",
+      "cn_name": "冷凝管",
+      "file": "models/condenser.obj",
+      "bytes": 1159401,
+      "description": "直形冷凝管：内管贯通、外套管双壁、上下斜支管带宝塔纹、磨口接头、冷却水层",
+      "usage": "蒸馏冷凝；glass + liquid_blue 冷却水",
+      "parts": [
+        "inner_tube",
+        "outer_jacket_double_wall",
+        "cooling_water_layer",
+        "lower_hose_barb",
+        "lower_hose_barb_ribs",
+        "upper_hose_barb",
+        "upper_hose_barb_ribs",
+        "ground_joint_top",
+        "ground_joint_bottom"
+      ],
+      "vertices": 7994,
+      "uvs": 7994,
+      "normals": 7994,
+      "faces": 11904,
+      "groups": [
+        "cooling_water_layer",
+        "ground_joint_bottom",
+        "ground_joint_top",
+        "inner_tube",
+        "lower_hose_barb",
+        "lower_hose_barb_ribs",
+        "outer_jacket_double_wall",
+        "upper_hose_barb",
+        "upper_hose_barb_ribs"
+      ],
+      "materials": [
+        "frosted_glass",
+        "glass",
+        "liquid_blue"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.0003667,
+      "bbox_min_m": [
+        -0.0639,
+        0.0,
+        -0.0235
+      ],
+      "bbox_max_m": [
+        0.0639,
+        0.3802,
+        0.0235
+      ],
+      "bbox_size_m": [
+        0.12779,
+        0.3802,
+        0.047
+      ]
+    },
+    {
+      "name": "alcohol_lamp",
+      "cn_name": "酒精灯",
+      "file": "models/alcohol_lamp.obj",
+      "bytes": 2261848,
+      "description": "玻璃灯体带燃料液面、铜灯芯座、棉灯芯焦头、旁置玻璃灯帽",
+      "usage": "加热热源；glass + copper + rubber(焦头)",
+      "parts": [
+        "double_wall_reservoir",
+        "fuel_liquid",
+        "wick_holder",
+        "wick_holder_rim",
+        "cotton_wick",
+        "charred_wick_tip",
+        "glass_cap_beside"
+      ],
+      "vertices": 13435,
+      "uvs": 13435,
+      "normals": 13435,
+      "faces": 25280,
+      "groups": [
+        "charred_wick_tip",
+        "cotton_wick",
+        "double_wall_reservoir",
+        "fuel_liquid",
+        "glass_cap_beside",
+        "wick_holder",
+        "wick_holder_rim"
+      ],
+      "materials": [
+        "copper",
+        "glass",
+        "liquid_amber",
+        "paper_label",
+        "rubber"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00021302,
+      "bbox_min_m": [
+        -0.03728,
+        0.0,
+        -0.03728
+      ],
+      "bbox_max_m": [
+        0.113,
+        0.106,
+        0.043
+      ],
+      "bbox_size_m": [
+        0.15029,
+        0.106,
+        0.08028
+      ]
+    },
+    {
+      "name": "stand",
+      "cn_name": "铁架台",
+      "file": "models/stand.obj",
+      "bytes": 1990126,
+      "description": "实验台面石材板（可隐藏分组）+ 铸铁底座（叠层）+ 不锈钢杆 + 铁圈 + 双爪夹（螺杆螺纹/翼形旋钮/软木衬垫）",
+      "usage": "固定/支撑加热装置；bench + cast_iron + brushed_steel + cork",
+      "parts": [
+        "bench_top_slab",
+        "cast_iron_base",
+        "cast_iron_base_step",
+        "rubber_feet",
+        "vertical_rod",
+        "rod_top_cap",
+        "rod_socket",
+        "iron_ring",
+        "iron_ring_arm",
+        "bosshead_ring",
+        "bosshead_screw",
+        "bosshead_wing_knob",
+        "bosshead_clamp",
+        "clamp_arm",
+        "clamp_jaw_fixed",
+        "clamp_jaw_fixed_cork_pad",
+        "clamp_jaw_moving",
+        "clamp_jaw_moving_cork_pad",
+        "clamp_screw_shaft",
+        "clamp_screw_thread",
+        "clamp_knob",
+        "clamp_knob_ribs"
+      ],
+      "vertices": 12935,
+      "uvs": 12935,
+      "normals": 12935,
+      "faces": 20296,
+      "groups": [
+        "bench_top_slab",
+        "bosshead_clamp",
+        "bosshead_ring",
+        "bosshead_screw",
+        "bosshead_wing_knob",
+        "cast_iron_base",
+        "cast_iron_base_step",
+        "clamp_arm",
+        "clamp_jaw_fixed",
+        "clamp_jaw_fixed_cork_pad",
+        "clamp_jaw_moving",
+        "clamp_jaw_moving_cork_pad",
+        "clamp_knob",
+        "clamp_knob_ribs",
+        "clamp_screw_shaft",
+        "clamp_screw_thread",
+        "iron_ring",
+        "iron_ring_arm",
+        "rod_socket",
+        "rod_top_cap",
+        "rubber_feet",
+        "vertical_rod"
+      ],
+      "materials": [
+        "bench",
+        "brushed_steel",
+        "cast_iron",
+        "cork",
+        "rubber",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00255929,
+      "bbox_min_m": [
+        -0.155,
+        -0.026,
+        -0.105
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.6295,
+        0.105
+      ],
+      "bbox_size_m": [
+        0.31,
+        0.6555,
+        0.21
+      ]
+    },
+    {
+      "name": "crucible",
+      "cn_name": "坩埚",
+      "file": "models/crucible.obj",
+      "bytes": 1311264,
+      "description": "陶瓷坩埚：厚壁锥杯、釉面带、旁置带提钮坩埚盖",
+      "usage": "高温灼烧固体；ceramic 材质",
+      "parts": [
+        "thick_wall_cup",
+        "glaze_band",
+        "lid_with_knob_beside"
+      ],
+      "vertices": 7873,
+      "uvs": 7873,
+      "normals": 7873,
+      "faces": 15360,
+      "groups": [
+        "glaze_band",
+        "lid_with_knob_beside",
+        "thick_wall_cup"
+      ],
+      "materials": [
+        "ceramic",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 8.258e-05,
+      "bbox_min_m": [
+        -0.0324,
+        0.0,
+        -0.0324
+      ],
+      "bbox_max_m": [
+        0.112,
+        0.0564,
+        0.044
+      ],
+      "bbox_size_m": [
+        0.1444,
+        0.0564,
+        0.0764
+      ]
+    },
+    {
+      "name": "evaporating_dish",
+      "cn_name": "蒸发皿",
+      "file": "models/evaporating_dish.obj",
+      "bytes": 1213705,
+      "description": "浅口陶瓷蒸发皿：双壁弧面、导流嘴、底足环",
+      "usage": "蒸发浓缩溶液；ceramic 材质",
+      "parts": [
+        "double_wall_dish"
+      ],
+      "vertices": 7226,
+      "uvs": 7226,
+      "normals": 7226,
+      "faces": 14336,
+      "groups": [
+        "double_wall_dish"
+      ],
+      "materials": [
+        "ceramic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 9.166e-05,
+      "bbox_min_m": [
+        -0.05945,
+        0.0,
+        -0.05945
+      ],
+      "bbox_max_m": [
+        0.06445,
+        0.0424,
+        0.05945
+      ],
+      "bbox_size_m": [
+        0.1239,
+        0.0424,
+        0.1189
+      ]
+    },
+    {
+      "name": "thermometer",
+      "cn_name": "温度计",
+      "file": "models/thermometer.obj",
+      "bytes": 1765204,
+      "description": "红液温度计：玻璃杆、感温泡、红色液柱、纸刻度背板与刻度齿、顶部挂环",
+      "usage": "测温；glass + mercury_red + paper_label",
+      "parts": [
+        "bulb",
+        "red_liquid_bulb",
+        "glass_stem_double_wall",
+        "scale_backing_strip",
+        "red_liquid_column",
+        "capillary_above_column",
+        "scale_ticks",
+        "hanging_ring"
+      ],
+      "vertices": 10963,
+      "uvs": 10963,
+      "normals": 10963,
+      "faces": 19584,
+      "groups": [
+        "bulb",
+        "capillary_above_column",
+        "glass_stem_double_wall",
+        "hanging_ring",
+        "red_liquid_bulb",
+        "red_liquid_column",
+        "scale_backing_strip",
+        "scale_ticks"
+      ],
+      "materials": [
+        "dark_marking",
+        "glass",
+        "mercury_red",
+        "paper_label"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 2.778e-05,
+      "bbox_min_m": [
+        -0.0091,
+        0.0,
+        -0.0085
+      ],
+      "bbox_max_m": [
+        0.0091,
+        0.3211,
+        0.0085
+      ],
+      "bbox_size_m": [
+        0.0182,
+        0.3211,
+        0.017
+      ]
+    },
+    {
+      "name": "dropper",
+      "cn_name": "胶头滴管",
+      "file": "models/dropper.obj",
+      "bytes": 2037866,
+      "description": "玻璃滴管：锥形尖嘴双壁、管内液柱、橡胶胶帽带防滑棱",
+      "usage": "移取少量液体；glass + rubber",
+      "parts": [
+        "double_wall_pipette",
+        "liquid_column",
+        "rubber_bulb",
+        "bulb_grip_rings",
+        "hanging_droplet"
+      ],
+      "vertices": 12044,
+      "uvs": 12044,
+      "normals": 12044,
+      "faces": 23104,
+      "groups": [
+        "bulb_grip_rings",
+        "double_wall_pipette",
+        "hanging_droplet",
+        "liquid_column",
+        "rubber_bulb"
+      ],
+      "materials": [
+        "glass",
+        "liquid_blue",
+        "rubber"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 2.374e-05,
+      "bbox_min_m": [
+        -0.0137,
+        -0.0067,
+        -0.0137
+      ],
+      "bbox_max_m": [
+        0.0137,
+        0.177,
+        0.0137
+      ],
+      "bbox_size_m": [
+        0.0274,
+        0.1837,
+        0.0274
+      ]
+    },
+    {
+      "name": "mortar",
+      "cn_name": "研钵",
+      "file": "models/mortar.obj",
+      "bytes": 2193697,
+      "description": "陶瓷研钵：厚壁碗、底足、导流嘴；旁置斜放研杵（杵头+柄）",
+      "usage": "研磨固体；ceramic 材质",
+      "parts": [
+        "thick_wall_bowl",
+        "glaze_band",
+        "pestle_beside"
+      ],
+      "vertices": 12775,
+      "uvs": 12775,
+      "normals": 12775,
+      "faces": 25088,
+      "groups": [
+        "glaze_band",
+        "pestle_beside",
+        "thick_wall_bowl"
+      ],
+      "materials": [
+        "ceramic",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00030712,
+      "bbox_min_m": [
+        -0.063,
+        0.0,
+        -0.063
+      ],
+      "bbox_max_m": [
+        0.19633,
+        0.0674,
+        0.063
+      ],
+      "bbox_size_m": [
+        0.25933,
+        0.0674,
+        0.126
+      ]
+    },
+    {
+      "name": "balance",
+      "cn_name": "托盘天平",
+      "file": "models/balance.obj",
+      "bytes": 5554008,
+      "description": "托盘天平：木底座、钢立柱、横梁、指针刻度盘、双盘三链悬挂、调平螺脚、砝码组",
+      "usage": "称量；wood + brushed_steel + cast_iron",
+      "parts": [
+        "wooden_base",
+        "wooden_base_step",
+        "leveling_feet",
+        "leveling_foot_pads",
+        "pillar",
+        "pillar_socket",
+        "pillar_top_knob",
+        "beam",
+        "beam_scale_ticks",
+        "balance_nuts",
+        "knife_edges",
+        "pointer",
+        "pointer_scale_plate",
+        "pointer_scale_ticks",
+        "weighing_pans",
+        "pan_chains",
+        "pan_chain_rings",
+        "calibration_weights",
+        "calibration_weight_knobs"
+      ],
+      "vertices": 33674,
+      "uvs": 33674,
+      "normals": 33674,
+      "faces": 54956,
+      "groups": [
+        "balance_nuts",
+        "beam",
+        "beam_scale_ticks",
+        "calibration_weight_knobs",
+        "calibration_weights",
+        "knife_edges",
+        "leveling_feet",
+        "leveling_foot_pads",
+        "pan_chain_rings",
+        "pan_chains",
+        "pillar",
+        "pillar_socket",
+        "pillar_top_knob",
+        "pointer",
+        "pointer_scale_plate",
+        "pointer_scale_ticks",
+        "weighing_pans",
+        "wooden_base",
+        "wooden_base_step"
+      ],
+      "materials": [
+        "brushed_steel",
+        "cast_iron",
+        "copper",
+        "dark_marking",
+        "paper_label",
+        "rubber",
+        "wood"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00202502,
+      "bbox_min_m": [
+        -0.21771,
+        0.0,
+        -0.075
+      ],
+      "bbox_max_m": [
+        0.21771,
+        0.317,
+        0.075
+      ],
+      "bbox_size_m": [
+        0.43541,
+        0.317,
+        0.15
+      ]
+    },
+    {
+      "name": "cell",
+      "cn_name": "原电池",
+      "file": "models/cell.obj",
+      "bytes": 1437180,
+      "description": "铜锌原电池：玻璃槽、电解液、锌片/铜片电极、盐桥 U 形管带棉塞、导线与接线柱",
+      "usage": "电化学演示；glass + zinc + copper + liquid_blue",
+      "parts": [
+        "glass_vessel_double_wall",
+        "electrolyte",
+        "zinc_electrode",
+        "zinc_electrode_foot",
+        "zinc_electrode_terminal_post",
+        "zinc_electrode_terminal_cap",
+        "copper_electrode",
+        "copper_electrode_foot",
+        "copper_electrode_terminal_post",
+        "copper_electrode_terminal_cap",
+        "salt_bridge_u_tube",
+        "salt_bridge_gel",
+        "salt_bridge_cotton_plugs",
+        "external_wire",
+        "load_resistor",
+        "load_leads"
+      ],
+      "vertices": 9492,
+      "uvs": 9492,
+      "normals": 9492,
+      "faces": 15340,
+      "groups": [
+        "copper_electrode",
+        "copper_electrode_foot",
+        "copper_electrode_terminal_cap",
+        "copper_electrode_terminal_post",
+        "electrolyte",
+        "external_wire",
+        "glass_vessel_double_wall",
+        "load_leads",
+        "load_resistor",
+        "salt_bridge_cotton_plugs",
+        "salt_bridge_gel",
+        "salt_bridge_u_tube",
+        "zinc_electrode",
+        "zinc_electrode_foot",
+        "zinc_electrode_terminal_cap",
+        "zinc_electrode_terminal_post"
+      ],
+      "materials": [
+        "brushed_steel",
+        "copper",
+        "glass",
+        "liquid_amber",
+        "liquid_blue",
+        "mercury_red",
+        "paper_label",
+        "teal_plastic",
+        "zinc"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.0009558,
+      "bbox_min_m": [
+        -0.058,
+        0.0,
+        -0.058
+      ],
+      "bbox_max_m": [
+        0.058,
+        0.21734,
+        0.058
+      ],
+      "bbox_size_m": [
+        0.116,
+        0.21734,
+        0.116
+      ]
+    }
+  ],
+  "preview": {
+    "file": "contact-sheet.png",
+    "bytes": 1707178,
+    "width": 2560,
+    "height": 2060,
+    "usage": "预览拼图（贴图/环境/模型），非运行时资产"
+  },
+  "verification": {
+    "texture_checks": [
+      {
+        "file": "textures/bench_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0278,
+        "ok": true
+      },
+      {
+        "file": "textures/bench_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2381,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.99
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/bench_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0419,
+        "ok": true
+      },
+      {
+        "file": "textures/brushed_steel_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0306,
+        "ok": true
+      },
+      {
+        "file": "textures/brushed_steel_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2372,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.994
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/brushed_steel_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0395,
+        "ok": true
+      },
+      {
+        "file": "textures/brushed_steel_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.017,
+        "ok": true
+      },
+      {
+        "file": "textures/cast_iron_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0196,
+        "ok": true
+      },
+      {
+        "file": "textures/cast_iron_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2415,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.975
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/cast_iron_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0502,
+        "ok": true
+      },
+      {
+        "file": "textures/cast_iron_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0628,
+        "ok": true
+      },
+      {
+        "file": "textures/glass_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0115,
+        "ok": true
+      },
+      {
+        "file": "textures/glass_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2361,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.998
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/glass_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.019,
+        "ok": true
+      },
+      {
+        "file": "textures/rubber_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0117,
+        "ok": true
+      },
+      {
+        "file": "textures/rubber_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2401,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.981
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/rubber_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0195,
+        "ok": true
+      },
+      {
+        "file": "textures/ceramic_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0188,
+        "ok": true
+      },
+      {
+        "file": "textures/ceramic_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2366,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.997
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/ceramic_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0443,
+        "ok": true
+      },
+      {
+        "file": "textures/cork_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.1348,
+        "ok": true
+      },
+      {
+        "file": "textures/cork_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2404,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.98
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/cork_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0269,
+        "ok": true
+      },
+      {
+        "file": "textures/copper_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.196,
+        "ok": true
+      },
+      {
+        "file": "textures/copper_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2372,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.994
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/copper_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0524,
+        "ok": true
+      },
+      {
+        "file": "textures/copper_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.072,
+        "ok": true
+      },
+      {
+        "file": "textures/zinc_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.0803,
+        "ok": true
+      },
+      {
+        "file": "textures/zinc_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2381,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.99
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/zinc_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.071,
+        "ok": true
+      },
+      {
+        "file": "textures/zinc_metalness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0895,
+        "ok": true
+      },
+      {
+        "file": "textures/teal_plastic_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.169,
+        "ok": true
+      },
+      {
+        "file": "textures/teal_plastic_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2372,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.994
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/teal_plastic_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0303,
+        "ok": true
+      },
+      {
+        "file": "textures/paper_label_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.1061,
+        "ok": true
+      },
+      {
+        "file": "textures/paper_label_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2369,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.996
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/paper_label_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0275,
+        "ok": true
+      },
+      {
+        "file": "textures/wood_albedo.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.1263,
+        "ok": true
+      },
+      {
+        "file": "textures/wood_normal.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "std": 0.2382,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.989
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/wood_roughness.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "std": 0.0963,
+        "ok": true
+      }
+    ],
+    "texture_maps_checked": 40,
+    "all_textures_ok": true,
+    "environment_seam_mean_abs_diff": 0.0,
+    "models_checked": 20,
+    "all_models_parse_ok": true,
+    "materials_used_by_models": [
+      "amber_glass",
+      "bench",
+      "brushed_steel",
+      "cast_iron",
+      "ceramic",
+      "copper",
+      "cork",
+      "dark_marking",
+      "frosted_glass",
+      "glass",
+      "liquid_amber",
+      "liquid_blue",
+      "mercury_red",
+      "paper_label",
+      "rubber",
+      "teal_plastic",
+      "wood",
+      "zinc"
+    ],
+    "texture_sets_referenced_by_models": [
+      "bench",
+      "brushed_steel",
+      "cast_iron",
+      "ceramic",
+      "copper",
+      "cork",
+      "glass",
+      "paper_label",
+      "rubber",
+      "teal_plastic",
+      "wood",
+      "zinc"
+    ],
+    "texture_sets_unreferenced": []
+  },
+  "totals": {
+    "materials": 12,
+    "texture_maps": 40,
+    "texture_bytes": 95989868,
+    "models": 20,
+    "model_vertices": 245737,
+    "model_faces": 441720,
+    "model_bytes": 40632601,
+    "environment_bytes": 2163849,
+    "preview_bytes": 1707178,
+    "total_bytes_all_files": 140668441,
+    "file_count_excluding_manifest": 65
+  },
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 7570,
+      "sha256": "f85160fcf7c4638bdc1992ac94001d19c76359866f4e83c1e70092a811b59cdb"
+    },
+    {
+      "file": "contact-sheet.png",
+      "bytes": 1707178,
+      "sha256": "42846317c5f34a89833af38025ca014a067c19a81c5f5e9c93f61cbf6bb72691"
+    },
+    {
+      "file": "environment_lab.png",
+      "bytes": 2163849,
+      "sha256": "dd4bed3466095c866be6fd47e076536e3d4e578ec971a8542736bdb504d866c3"
+    },
+    {
+      "file": "generate_assets.py",
+      "bytes": 99046,
+      "sha256": "bcf3e441ce653cef25b64c9f4660c05b6a412798c03e4712ebb8b17e6697261e"
+    },
+    {
+      "file": "models/alcohol_lamp.obj",
+      "bytes": 2261848,
+      "sha256": "efc4a53956a1129008a0814d72ff68009cf366ac680b4a658ea8247e295b15fe"
+    },
+    {
+      "file": "models/balance.obj",
+      "bytes": 5554008,
+      "sha256": "d6b3e4151226026ba17a917845e76c50213f4c92f69817841c03205577845f25"
+    },
+    {
+      "file": "models/beaker.obj",
+      "bytes": 460282,
+      "sha256": "61f7ed7ac5d7e10effe46d3a50685099553c3d687888ee23cbf56039e0a8bfe9"
+    },
+    {
+      "file": "models/burette.obj",
+      "bytes": 7471178,
+      "sha256": "988bbc2e87cb232a85948aaaa5c16ac0eabbbcd866dc3a8b1699cbef50f2f231"
+    },
+    {
+      "file": "models/cell.obj",
+      "bytes": 1437180,
+      "sha256": "bf0544b9865cfcc942aeaebf1f805b3932c5ca85a4bbc6702537338f0432e77f"
+    },
+    {
+      "file": "models/condenser.obj",
+      "bytes": 1159401,
+      "sha256": "cbb68140b6aadc231649a5c09a06985230fd4a6d7fd13ff71be8282f123a598c"
+    },
+    {
+      "file": "models/conical_flask.obj",
+      "bytes": 1420759,
+      "sha256": "532c09d516db8334fd9a6eccae3b33a77767631cb6b793697fb46d0e206db9d2"
+    },
+    {
+      "file": "models/crucible.obj",
+      "bytes": 1311264,
+      "sha256": "4dc2bce024be3476c27fba014da5089998c7b7a64fadd4d3b8b0ce0dcad8b0e7"
+    },
+    {
+      "file": "models/dropper.obj",
+      "bytes": 2037866,
+      "sha256": "ec4bd68fc07c9105b28b52887df0596036ac690417fa87c1d93784d688f0acd3"
+    },
+    {
+      "file": "models/evaporating_dish.obj",
+      "bytes": 1213705,
+      "sha256": "bcb674f34e8f0e3f0757f7f7c29cc2aa24b950995e8d99c496fe032da8315799"
+    },
+    {
+      "file": "models/funnel.obj",
+      "bytes": 1204154,
+      "sha256": "d52fa0e8a32e379198d02121cf58d2f53a9e371451cc03c854125740cba6c7b9"
+    },
+    {
+      "file": "models/gas_jar.obj",
+      "bytes": 903152,
+      "sha256": "f05beb0df47a25c3294f5ab8501a98c0c2194b6eafd17cd08abf927fce49b8a8"
+    },
+    {
+      "file": "models/materials.mtl",
+      "bytes": 4188,
+      "sha256": "198c163898664c7bbc74845c2ff513fc297d7defcdef5e8487bca7d593264f81"
+    },
+    {
+      "file": "models/mortar.obj",
+      "bytes": 2193697,
+      "sha256": "cb0d2557a358a0fa2fe6dfe5e42dd044b8b932cba18a002f06a6f8c094104b3e"
+    },
+    {
+      "file": "models/reagent_bottle.obj",
+      "bytes": 1202699,
+      "sha256": "efc5739ec4ce8eec53c460a6fb74f3c462f613fa09a1451b75ffd150a83ec254"
+    },
+    {
+      "file": "models/round_flask.obj",
+      "bytes": 2004207,
+      "sha256": "b5d68ddcdc2433f27efec5aabe7037015091e874b77481b2bf80440274fcd07c"
+    },
+    {
+      "file": "models/sep_funnel.obj",
+      "bytes": 2763565,
+      "sha256": "1e9007ea1cf0b0f3e652a450be16b004965419c34fbb2bcfe16ac58bfd0fa595"
+    },
+    {
+      "file": "models/stand.obj",
+      "bytes": 1990126,
+      "sha256": "202823651f505500c118b8639ed753ceedd685054f0e1f3ef517717bd26bf46f"
+    },
+    {
+      "file": "models/test_tube.obj",
+      "bytes": 640931,
+      "sha256": "f4f1fb3ce7420f27683398d441285c3e33f665b9db02c7023431cb00567b826e"
+    },
+    {
+      "file": "models/thermometer.obj",
+      "bytes": 1765204,
+      "sha256": "b7546c2dac1d903ee2af758aae151c7f0b5f18509641d8b29718c2b0478bfe15"
+    },
+    {
+      "file": "models/volumetric_flask.obj",
+      "bytes": 1637375,
+      "sha256": "998f533f6b3c25d6e9a318b2c257734bc2ab999b16b9740cb6614da412935fa5"
+    },
+    {
+      "file": "textures/bench_albedo.png",
+      "bytes": 3038879,
+      "sha256": "a62d19f5b12bd0d7ae53c2ae1929c84c5dc3c268a06c2a62d5088da78c9a9e18"
+    },
+    {
+      "file": "textures/bench_normal.png",
+      "bytes": 5019020,
+      "sha256": "4e43cd7669920a9a22f36ef357cc51e886f7a85881b35d84df3feedd70d08447"
+    },
+    {
+      "file": "textures/bench_roughness.png",
+      "bytes": 555602,
+      "sha256": "eb696143127ff7b1aef7f06f648c611ec41803c4da5e94d6e520786189799f58"
+    },
+    {
+      "file": "textures/brushed_steel_albedo.png",
+      "bytes": 2528116,
+      "sha256": "7508acd512f8fd2ed10a6df3a55f3c44d652a1fad3cb75770bb5f8a8dcc572b3"
+    },
+    {
+      "file": "textures/brushed_steel_metalness.png",
+      "bytes": 71578,
+      "sha256": "86cc686ba86a9396eb0afb58383a58d8bd24abcdd1e7f7ef0a84b2a700997402"
+    },
+    {
+      "file": "textures/brushed_steel_normal.png",
+      "bytes": 1144163,
+      "sha256": "8300e015b06cfcc0da121197e0997d6e3a9df894cfda0375af40c15010238e5a"
+    },
+    {
+      "file": "textures/brushed_steel_roughness.png",
+      "bytes": 303004,
+      "sha256": "c5b6c951c7f8c1dd1465915d6e873901a0b6b07dfa226c6d306e8a4ebfcd5d3d"
+    },
+    {
+      "file": "textures/cast_iron_albedo.png",
+      "bytes": 2859470,
+      "sha256": "39f8a1b2f30c04c89ed2830d37ab69dc70107fcef3e4d08a149db2d73c341e4c"
+    },
+    {
+      "file": "textures/cast_iron_metalness.png",
+      "bytes": 823816,
+      "sha256": "fdd71ad7cebcbb86816d77a446645a650bdca9b8d3698bb95206a676d51ffc22"
+    },
+    {
+      "file": "textures/cast_iron_normal.png",
+      "bytes": 6044291,
+      "sha256": "fd12b0c20721fd74dc71d86468fa3388ad63655e7be492490dde0507d7105762"
+    },
+    {
+      "file": "textures/cast_iron_roughness.png",
+      "bytes": 1348610,
+      "sha256": "8ccd154abff5f3f6beaed6015ceeaf44e4c6e225b907b06a59aef9c8614bd9ff"
+    },
+    {
+      "file": "textures/ceramic_albedo.png",
+      "bytes": 2741888,
+      "sha256": "65c65c22e8330159df1aa6e8dc50d2bcdf0e54d8c79e8165e0ff803c96975a57"
+    },
+    {
+      "file": "textures/ceramic_normal.png",
+      "bytes": 3543309,
+      "sha256": "136ed20d0eb244ecd710d7b4052ba62fdf0c60eba1345cb3aa48f0cecd6a6cf3"
+    },
+    {
+      "file": "textures/ceramic_roughness.png",
+      "bytes": 878946,
+      "sha256": "2c23ce0cb24897a58fec98270a48e1f9d06dc6d476e5c01c7e32081f4d1da7f2"
+    },
+    {
+      "file": "textures/copper_albedo.png",
+      "bytes": 2653100,
+      "sha256": "9d521c33d1769e60b4d081e4c7e8a95bb86e5613a414472c24b06212b1c5006e"
+    },
+    {
+      "file": "textures/copper_metalness.png",
+      "bytes": 266511,
+      "sha256": "80010480fb0aad3de1775db5ceed5352a59cf80c1577e4e0ed4ecab675f43e88"
+    },
+    {
+      "file": "textures/copper_normal.png",
+      "bytes": 1441123,
+      "sha256": "1e759fbec90061312d22dce8d9a19df100b05d251c7b1d7d4789f6f0a3e2c21d"
+    },
+    {
+      "file": "textures/copper_roughness.png",
+      "bytes": 377521,
+      "sha256": "2582ad55464ba8a5004644ad8e26f94e99fac181a6b71a2288c5715e6903c1e6"
+    },
+    {
+      "file": "textures/cork_albedo.png",
+      "bytes": 4488907,
+      "sha256": "def2a9d52f6e901d809c10879a2e678f3547b6d3352a88c9dc9f966a64dfa482"
+    },
+    {
+      "file": "textures/cork_normal.png",
+      "bytes": 5869352,
+      "sha256": "fb2e67e87613b1b257c608e5ff8f2597a33a01cc0848b489052d51585d7221cf"
+    },
+    {
+      "file": "textures/cork_roughness.png",
+      "bytes": 990476,
+      "sha256": "077e1988f4a7aaecbc14fa829f14b1c752f51ec92849800e482697a8e727818d"
+    },
+    {
+      "file": "textures/glass_albedo.png",
+      "bytes": 2426491,
+      "sha256": "fb3b462cddf595c77599f2e088f08d04559382db3073cb72f560db4dfde7c4cd"
+    },
+    {
+      "file": "textures/glass_normal.png",
+      "bytes": 1173091,
+      "sha256": "37bfc963ac55f95778552c67e3e2eae4b761e95df8b84f63fc032a52a8ce3fe8"
+    },
+    {
+      "file": "textures/glass_roughness.png",
+      "bytes": 365834,
+      "sha256": "fd1315e96f7f0e27b13515fd46ab64f6b2a7c23abef4dd48023b5d7deffbec4d"
+    },
+    {
+      "file": "textures/paper_label_albedo.png",
+      "bytes": 3154520,
+      "sha256": "e65efb4433fc043dc8455c3890131c580f1ee76e64de41cbaa99fbdfb48e6bc3"
+    },
+    {
+      "file": "textures/paper_label_normal.png",
+      "bytes": 3785547,
+      "sha256": "8116efe9887b86edb447233b9ca07bb1ed72302d759d468151948d88f2124d5d"
+    },
+    {
+      "file": "textures/paper_label_roughness.png",
+      "bytes": 868876,
+      "sha256": "d623165de96f1fe88df33cdd324a151453b3f35b33e9adef57372b6cbc37a7ae"
+    },
+    {
+      "file": "textures/rubber_albedo.png",
+      "bytes": 3113523,
+      "sha256": "53a0890f14e35539dc16be765c40ec2c4e0014ff0895913dc80ef96e6e639258"
+    },
+    {
+      "file": "textures/rubber_normal.png",
+      "bytes": 8472614,
+      "sha256": "b715f0a5716ad8bc9bf19701d87137930c258768935505994f1e54aa661d5096"
+    },
+    {
+      "file": "textures/rubber_roughness.png",
+      "bytes": 1099287,
+      "sha256": "b31e909d20a5e679db1d40f8405b0e5a5c1a3bd175984bbcf19893ce6cff047f"
+    },
+    {
+      "file": "textures/teal_plastic_albedo.png",
+      "bytes": 2868642,
+      "sha256": "7857282bd9edcbc8583d56c28254377d3010d68ac8f9de605a04a650b307f32d"
+    },
+    {
+      "file": "textures/teal_plastic_normal.png",
+      "bytes": 5772784,
+      "sha256": "723ee94d857c8516f236af6b74179ab0ee03307ecbc961b68bf2384a8cf948d4"
+    },
+    {
+      "file": "textures/teal_plastic_roughness.png",
+      "bytes": 1319005,
+      "sha256": "37442afee4e157378f14111cc81b663e605716e3e71cd576c39d97a751b89711"
+    },
+    {
+      "file": "textures/wood_albedo.png",
+      "bytes": 3252086,
+      "sha256": "11ee269fa00b8fa6098b0425142588047b3ab0477aef0d9ffcf3770560ecd82a"
+    },
+    {
+      "file": "textures/wood_normal.png",
+      "bytes": 2736814,
+      "sha256": "cb4fe9419dbb24629214f517f82297b23a4e2aadd9f018816d5f81075f907493"
+    },
+    {
+      "file": "textures/wood_roughness.png",
+      "bytes": 690864,
+      "sha256": "1812cd1840d4eb9bfe0e9e66c0e052b4c920c210a6f30303cc11b2397e759258"
+    },
+    {
+      "file": "textures/zinc_albedo.png",
+      "bytes": 3824581,
+      "sha256": "ae10b016e729fab420da50149a0f816b1980c04734b3a7c9ff7e81730541cc4b"
+    },
+    {
+      "file": "textures/zinc_metalness.png",
+      "bytes": 289249,
+      "sha256": "96b224ed908a94e3b911d8e5d1a8fda1263f811d16994f74c1c171a210a63f8b"
+    },
+    {
+      "file": "textures/zinc_normal.png",
+      "bytes": 3378385,
+      "sha256": "0fcc914fd6a00978c9df3726ef63e90f1f847edb7ca2682664aa9ffb94424601"
+    },
+    {
+      "file": "textures/zinc_roughness.png",
+      "bytes": 409993,
+      "sha256": "241d4f8e4638a17313dcee3b9105665bd4130b7ba9661ff1023662358d89bce9"
+    }
+  ]
+}
