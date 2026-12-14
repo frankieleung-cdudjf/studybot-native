@@ -233,7 +233,7 @@ class ApparatusBuilder(
         val b = MeshBuilder()
         for (i in 0..count) {
             val y = if (count == 0) y0 else y0 + (y1 - y0) * i / count
-            b.torus(Vec3(0f, y, 0f), radius, 0.006f, seg = 72, tubeSeg = 8)
+            b.torus(Vec3(0f, y, 0f), radius, 0.006f, segIn = 72, tubeSegIn = 8)
             if (i % 2 == 0) {
                 b.box(Vec3(0f, y, radius + 0.004f), Vec3(0.16f, 0.012f, 0.008f))
             }
@@ -253,7 +253,7 @@ class ApparatusBuilder(
                 }, Mats.tealPlastic(), Mat.compose(ty = y))
                 val ridges = MeshBuilder()
                 for (i in 0 until 3) {
-                    ridges.torus(Vec3(0f, y + 0.04f + i * 0.055f, 0f), r + 0.004f, 0.008f, seg = 48, tubeSeg = 8)
+                    ridges.torus(Vec3(0f, y + 0.04f + i * 0.055f, 0f), r + 0.004f, 0.008f, segIn = 48, tubeSegIn = 8)
                 }
                 add(ridges.build(), Mats.tealPlastic())
             }
@@ -358,7 +358,7 @@ private fun buildObjApparatus(
                 val a = i * 2f * PI.toFloat() / 3f + 0.5f
                 legs.cylinderBetween(
                     Vec3(cos(a) * 0.44f, 0.34f, sin(a) * 0.44f),
-                    Vec3(cos(a) * 0.58f, 0f, sin(a) * 0.58f), 0.035f, seg = 16
+                    Vec3(cos(a) * 0.58f, 0f, sin(a) * 0.58f), 0.035f, segIn = 16
                 )
             }
             b.add(legs.build(), Mats.castIron())
@@ -372,7 +372,7 @@ private fun buildObjApparatus(
                     ), 0.10f)
                 }, Mats.glass(0.3f), sortBias = -0.3f)
                 b.add(b.mesh {
-                    cylinderBetween(Vec3(0f, 1.62f, 0f), Vec3(0f, 2.68f, 0f), 0.042f, seg = 24)
+                    cylinderBetween(Vec3(0f, 1.62f, 0f), Vec3(0f, 2.68f, 0f), 0.042f, segIn = 24)
                 }, Mats.glass(0.35f), sortBias = -0.3f)
                 b.add(b.mesh { sphere(Vec3(0f, 1.60f, 0f), 0.07f, 24, 16) },
                     Mats.liquid(0xDC2626, 0.95f), sortBias = 0.2f)
@@ -430,10 +430,10 @@ private fun buildObjApparatus(
             b.labelPatch(0.348f, 0.34f, 0.42f)
             if (comp.name.contains("洗气瓶")) {
                 b.add(b.mesh {
-                    tubePath(listOf(Vec3(-0.12f, 2.10f, 0f), Vec3(-0.12f, 0.28f, 0f)), 0.052f, seg = 20)
+                    tubePath(listOf(Vec3(-0.12f, 2.10f, 0f), Vec3(-0.12f, 0.28f, 0f)), 0.052f, segIn = 20)
                     tubePath(listOf(
                         Vec3(0.14f, 1.35f, 0f), Vec3(0.14f, 1.98f, 0f), Vec3(0.55f, 2.05f, 0f)
-                    ), 0.052f, seg = 20)
+                    ), 0.052f, segIn = 20)
                 }, Mats.glass(0.35f), sortBias = -0.3f)
             }
         }
@@ -460,7 +460,7 @@ private fun buildObjApparatus(
                 fun flameCone(r: Float, h: Float, hex: Int, alpha: Float, intensity: Float): DrawItem {
                     val mat = GlMaterial.emissiveOf(hex, intensity, alpha = alpha, transparent = true)
                     return b.add(b.mesh {
-                        lathe(listOf(r to 0f, r * 1.08f to h * 0.30f, r * 0.45f to h * 0.78f, 0.008f to h), seg = 48)
+                        lathe(listOf(r to 0f, r * 1.08f to h * 0.30f, r * 0.45f to h * 0.78f, 0.008f to h), segIn = 48)
                     }, mat, Mat.compose(ty = flameBaseY), tag = "flame", sortBias = -0.5f,
                         sortLocal = Vec3(0f, flameBaseY + h / 2, 0f))
                 }
@@ -496,7 +496,7 @@ private fun buildObjApparatus(
                 val a = i * 2f * PI.toFloat() / 3f + 0.5f
                 legs.cylinderBetween(
                     Vec3(cos(a) * 0.34f, 0.48f, sin(a) * 0.34f),
-                    Vec3(cos(a) * 0.52f, 0f, sin(a) * 0.52f), 0.035f, seg = 16
+                    Vec3(cos(a) * 0.52f, 0f, sin(a) * 0.52f), 0.035f, segIn = 16
                 )
             }
             b.add(legs.build(), Mats.castIron())
@@ -527,7 +527,7 @@ private fun buildObjApparatus(
         }
         ApparatusKind.THERMOMETER -> {
             val column = b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 1.55f, 0f), 0.022f, seg = 16)
+                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 1.55f, 0f), 0.022f, segIn = 16)
             }, GlMaterial.ofHex(0xDC2626, roughness = 0.3f),
                 Mat.compose(ty = 0.16f, rotZDeg = 4f), tag = "column", sortBias = 0.2f)
             val baseMatrix = b.base
@@ -586,7 +586,7 @@ fun buildApparatus(
             // 烧杯嘴（小三角导流口近似）
             if (comp.kind == ApparatusKind.BEAKER) {
                 b.add(b.mesh {
-                    lathe(listOf(0.02f to 0f, 0.14f to 0.10f, 0.20f to 0.16f), seg = 36)
+                    lathe(listOf(0.02f to 0f, 0.14f to 0.10f, 0.20f to 0.16f), segIn = 36)
                 }, Mats.glass(0.3f), Mat.compose(tx = 0.62f, ty = 1.22f, rotZDeg = -38f), sortBias = -0.35f)
                 b.graduations(0.668f, 0.32f, 1.12f, 5)
                 b.labelPatch(0.668f, 0.42f, 0.42f)
@@ -639,7 +639,7 @@ fun buildApparatus(
                         Vec3(1.05f, 1.02f, 0f), Vec3(1.18f, 0.72f, 0f)
                     ), 0.105f)
                 }, Mats.glass(0.3f), sortBias = -0.3f)
-                b.add(b.mesh { torus(Vec3(0f, 0f, 0f), 0.115f, 0.02f, seg = 36, tubeSeg = 10) },
+                b.add(b.mesh { torus(Vec3(0f, 0f, 0f), 0.115f, 0.02f, segIn = 36, tubeSegIn = 10) },
                     Mats.frostedGlass(), Mat.compose(tx = 1.16f, ty = 0.78f, rotZDeg = 18f), sortBias = -0.3f)
             } else {
                 b.stopper(1.96f, 0.24f, "frosted")
@@ -748,31 +748,31 @@ fun buildApparatus(
             }
             // 内管
             tilted(b.mesh {
-                lathe(listOf(0.115f to -0.95f, 0.115f to 0.95f), seg = 48)
+                lathe(listOf(0.115f to -0.95f, 0.115f to 0.95f), segIn = 48)
             }, Mats.glass(0.28f), -0.2f)
             // 冷却水环隙
             tilted(b.mesh {
-                lathe(listOf(0.135f to -0.62f, 0.255f to -0.62f, 0.255f to 0.62f, 0.135f to 0.62f), seg = 48)
+                lathe(listOf(0.135f to -0.62f, 0.255f to -0.62f, 0.255f to 0.62f, 0.135f to 0.62f), segIn = 48)
             }, Mats.liquid(0x38BDF8, 0.4f), 0.2f)
             // 外套管双壁
             tilted(b.mesh {
-                lathe(listOf(0.16f to -0.72f, 0.29f to -0.64f, 0.29f to 0.64f, 0.16f to 0.72f), seg = 56)
+                lathe(listOf(0.16f to -0.72f, 0.29f to -0.64f, 0.29f to 0.64f, 0.16f to 0.72f), segIn = 56)
             }, Mats.glass(0.15f), -0.35f)
             tilted(b.mesh {
                 lathe(listOf(0.145f to -0.70f, 0.265f to -0.62f, 0.265f to 0.62f, 0.145f to 0.70f),
-                    seg = 56, flip = true)
+                    segIn = 56, flip = true)
             }, Mats.glass(0.12f), -0.18f)
             // 磨口接头
             tilted(b.mesh {
-                lathe(listOf(0.13f to 0.72f, 0.16f to 0.86f, 0.16f to 0.98f), seg = 40)
+                lathe(listOf(0.13f to 0.72f, 0.16f to 0.86f, 0.16f to 0.98f), segIn = 40)
             }, Mats.frostedGlass(), -0.3f)
             tilted(b.mesh {
-                lathe(listOf(0.10f to -0.98f, 0.13f to -0.84f, 0.13f to -0.72f), seg = 40)
+                lathe(listOf(0.10f to -0.98f, 0.13f to -0.84f, 0.13f to -0.72f), segIn = 40)
             }, Mats.frostedGlass(), -0.3f)
             // 进出水支管 + 宝塔头 ridges（在倾斜坐标系内近似竖直）
             for ((sy, dir) in listOf(-0.48f to -1f, 0.48f to 1f)) {
                 tilted(b.mesh {
-                    cylinderBetween(Vec3(0.24f, sy, 0f), Vec3(0.52f, sy + dir * 0.30f, 0f), 0.065f, seg = 28)
+                    cylinderBetween(Vec3(0.24f, sy, 0f), Vec3(0.52f, sy + dir * 0.30f, 0f), 0.065f, segIn = 28)
                 }, Mats.glass(0.35f), -0.3f)
                 val ridges = MeshBuilder()
                 for (i in 0 until 3) {
@@ -796,14 +796,14 @@ fun buildApparatus(
                 lathe(listOf(0.20f to 0.74f, 0.23f to 0.80f, 0.23f to 0.92f, 0.19f to 0.97f))
             }, Mats.brass())
             b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0.92f, 0f), Vec3(0f, 1.06f, 0f), 0.065f, seg = 24)
+                cylinderBetween(Vec3(0f, 0.92f, 0f), Vec3(0f, 1.06f, 0f), 0.065f, segIn = 24)
             }, Mats.rubber(0x4A3728))
             if (heating) {
                 val flameBaseY = 1.04f
                 fun flameCone(r: Float, h: Float, hex: Int, alpha: Float, intensity: Float): DrawItem {
                     val mat = GlMaterial.emissiveOf(hex, intensity, alpha = alpha, transparent = true)
                     return b.add(b.mesh {
-                        lathe(listOf(r to 0f, r * 1.08f to h * 0.30f, r * 0.45f to h * 0.78f, 0.008f to h), seg = 48)
+                        lathe(listOf(r to 0f, r * 1.08f to h * 0.30f, r * 0.45f to h * 0.78f, 0.008f to h), segIn = 48)
                     }, mat, Mat.compose(ty = flameBaseY), tag = "flame", sortBias = -0.5f,
                         sortLocal = Vec3(0f, flameBaseY + h / 2, 0f))
                 }
@@ -846,7 +846,7 @@ fun buildApparatus(
                 roundedBox(Vec3(-0.45f, 1.88f, 0f), Vec3(0.22f, 0.22f, 0.22f), exponent = 4f)
             }, Mats.castIron())
             b.add(b.mesh {
-                cylinderBetween(Vec3(-0.45f, 1.88f, 0.10f), Vec3(-0.45f, 1.88f, 0.30f), 0.04f, seg = 20)
+                cylinderBetween(Vec3(-0.45f, 1.88f, 0.10f), Vec3(-0.45f, 1.88f, 0.30f), 0.04f, segIn = 20)
             }, Mats.steel())
             b.add(b.mesh {
                 roundedBox(Vec3(-0.45f, 1.88f, 0.36f), Vec3(0.30f, 0.09f, 0.06f), exponent = 4f)
@@ -868,7 +868,7 @@ fun buildApparatus(
                 box(Vec3(0.48f, 1.15f, -0.09f), Vec3(0.42f, 0.07f, 0.10f))
             }, Mats.steel())
             b.add(b.mesh {
-                cylinderBetween(Vec3(0.30f, 1.15f, 0.16f), Vec3(0.30f, 1.15f, 0.34f), 0.038f, seg = 20)
+                cylinderBetween(Vec3(0.30f, 1.15f, 0.16f), Vec3(0.30f, 1.15f, 0.34f), 0.038f, segIn = 20)
             }, Mats.steel())
             b.add(b.mesh {
                 roundedBox(Vec3(0.30f, 1.15f, 0.40f), Vec3(0.26f, 0.08f, 0.06f), exponent = 4f)
@@ -879,7 +879,7 @@ fun buildApparatus(
                 roundedBox(Vec3(0f, 0.30f, 0f), Vec3(1.30f, 0.60f, 0.98f), exponent = 5f)
             }, Mats.ceramic())
             b.add(b.mesh {
-                cylinderBetween(Vec3(-0.28f, 0.60f, 0f), Vec3(-0.28f, 0.74f, 0f), 0.07f, seg = 24)
+                cylinderBetween(Vec3(-0.28f, 0.60f, 0f), Vec3(-0.28f, 0.74f, 0f), 0.07f, segIn = 24)
             }, Mats.steel())
             b.add(b.mesh {
                 lathe(listOf(0.01f to 0f, 0.36f to 0f, 0.42f to 0.07f, 0.44f to 0.10f))
@@ -895,7 +895,7 @@ fun buildApparatus(
             for (i in 0 until 3) {
                 buttons.cylinderBetween(
                     Vec3(0.16f + i * 0.18f, 0.14f, 0.48f), Vec3(0.16f + i * 0.18f, 0.14f, 0.54f),
-                    0.045f, seg = 20
+                    0.045f, segIn = 20
                 )
             }
             b.add(buttons.build(), Mats.tealPlastic())
@@ -908,7 +908,7 @@ fun buildApparatus(
                 val a = i * 2f * PI.toFloat() / 3f + 0.5f
                 legs.cylinderBetween(
                     Vec3(cos(a) * 0.52f, 0f, sin(a) * 0.52f),
-                    Vec3(cos(a) * 0.40f, 0.36f, sin(a) * 0.40f), 0.035f, seg = 16
+                    Vec3(cos(a) * 0.40f, 0.36f, sin(a) * 0.40f), 0.035f, segIn = 16
                 )
             }
             b.add(legs.build(), Mats.castIron())
@@ -954,19 +954,19 @@ fun buildApparatus(
             }
             b.add(ticks.build(), GlMaterial.ofHex(0x334155, roughness = 0.6f))
             b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0.10f, 0f), Vec3(0f, 2.05f, 0f), 0.065f, seg = 28)
+                cylinderBetween(Vec3(0f, 0.10f, 0f), Vec3(0f, 2.05f, 0f), 0.065f, segIn = 28)
             }, Mats.glass(0.3f), sortBias = -0.3f)
             b.add(b.mesh { sphere(Vec3(0f, 0.13f, 0f), 0.13f, 36, 24) },
                 Mats.liquid(0xDC2626, 0.95f), sortBias = 0.2f)
             val column = b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 1.55f, 0f), 0.028f, seg = 16)
+                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 1.55f, 0f), 0.028f, segIn = 16)
             }, GlMaterial.ofHex(0xDC2626, roughness = 0.3f), Mat.compose(ty = 0.16f), tag = "column")
             val baseMatrix = b.base
             b.dynamics.add { st ->
                 val h = 0.25f + 0.7f * st.progress
                 column.model = Mat.multiply(baseMatrix, Mat.compose(ty = 0.16f, sy = h))
             }
-            b.add(b.mesh { torus(Vec3(0f, 2.08f, 0f), 0.07f, 0.02f, seg = 28, tubeSeg = 10) },
+            b.add(b.mesh { torus(Vec3(0f, 2.08f, 0f), 0.07f, 0.02f, segIn = 28, tubeSegIn = 10) },
                 Mats.glass(0.4f), sortBias = -0.3f)
         }
         ApparatusKind.METER -> {
@@ -975,10 +975,10 @@ fun buildApparatus(
             }, Mats.tealPlastic())
             // 表盘
             b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0.82f, 0.30f), Vec3(0f, 0.82f, 0.36f), 0.34f, seg = 48)
+                cylinderBetween(Vec3(0f, 0.82f, 0.30f), Vec3(0f, 0.82f, 0.36f), 0.34f, segIn = 48)
             }, Mats.whitePlastic())
             b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0.82f, 0.355f), Vec3(0f, 0.82f, 0.375f), 0.315f, seg = 48)
+                cylinderBetween(Vec3(0f, 0.82f, 0.355f), Vec3(0f, 0.82f, 0.375f), 0.315f, segIn = 48)
             }, Mats.paperLabel())
             val dialTicks = MeshBuilder()
             for (i in 0..10) {
@@ -1002,13 +1002,13 @@ fun buildApparatus(
             }
             // 接线柱 + 旋钮
             b.add(b.mesh {
-                cylinderBetween(Vec3(-0.30f, 0.22f, 0.30f), Vec3(-0.30f, 0.22f, 0.46f), 0.06f, seg = 24)
+                cylinderBetween(Vec3(-0.30f, 0.22f, 0.30f), Vec3(-0.30f, 0.22f, 0.46f), 0.06f, segIn = 24)
             }, GlMaterial.ofHex(0xDC2626, roughness = 0.4f))
             b.add(b.mesh {
-                cylinderBetween(Vec3(0.30f, 0.22f, 0.30f), Vec3(0.30f, 0.22f, 0.46f), 0.06f, seg = 24)
+                cylinderBetween(Vec3(0.30f, 0.22f, 0.30f), Vec3(0.30f, 0.22f, 0.46f), 0.06f, segIn = 24)
             }, Mats.rubber())
             b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0.22f, 0.30f), Vec3(0f, 0.22f, 0.44f), 0.10f, seg = 28)
+                cylinderBetween(Vec3(0f, 0.22f, 0.30f), Vec3(0f, 0.22f, 0.44f), 0.10f, segIn = 28)
             }, Mats.rubber(0x3A3F47))
         }
         ApparatusKind.DROPPER -> {
@@ -1020,11 +1020,11 @@ fun buildApparatus(
                 b.add(b.mesh { ellipsoid(Vec3(0f, 1.95f, 0f), 0.16f, 0.22f, 0.16f) }, Mats.rubber(0xB91C1C))
             } else {
                 b.add(b.mesh {
-                    lathe(listOf(0.012f to 0f, 0.05f to 0.16f, 0.075f to 0.42f, 0.075f to 1.30f, 0.095f to 1.38f), seg = 40)
+                    lathe(listOf(0.012f to 0f, 0.05f to 0.16f, 0.075f to 0.42f, 0.075f to 1.30f, 0.095f to 1.38f), segIn = 40)
                 }, Mats.glass(0.28f), sortBias = -0.3f)
                 b.liquidCylinder(0.05f, 0.20f, 0.72f, liquidHex, isMain, alpha = 0.9f)
                 b.add(b.mesh { ellipsoid(Vec3(0f, 1.58f, 0f), 0.20f, 0.26f, 0.20f) }, Mats.rubber(0xB91C1C))
-                b.add(b.mesh { torus(Vec3(0f, 1.36f, 0f), 0.10f, 0.025f, seg = 32, tubeSeg = 10) }, Mats.rubber())
+                b.add(b.mesh { torus(Vec3(0f, 1.36f, 0f), 0.10f, 0.025f, segIn = 32, tubeSegIn = 10) }, Mats.rubber())
             }
             b.scene.emitters.add(ParticleEmitter(
                 ParticleKind.DRIPS, b.world(Vec3(0f, 0.02f, 0f)), count = 5,
@@ -1072,13 +1072,13 @@ fun buildApparatus(
                 tubePath(listOf(
                     Vec3(-0.20f, 0.55f, -0.28f), Vec3(-0.20f, 1.55f, -0.28f),
                     Vec3(0.20f, 1.55f, -0.28f), Vec3(0.20f, 0.55f, -0.28f)
-                ), 0.075f, seg = 24)
+                ), 0.075f, segIn = 24)
             }, Mats.glass(0.3f), sortBias = -0.3f)
             b.add(b.mesh {
                 tubePath(listOf(
                     Vec3(-0.20f, 0.62f, -0.28f), Vec3(-0.20f, 1.50f, -0.28f),
                     Vec3(0.20f, 1.50f, -0.28f), Vec3(0.20f, 0.62f, -0.28f)
-                ), 0.052f, seg = 20)
+                ), 0.052f, segIn = 20)
             }, Mats.liquid(0xFDE68A, 0.75f), sortBias = 0.2f)
         }
         ApparatusKind.ELECTRODE -> {
@@ -1094,16 +1094,16 @@ fun buildApparatus(
                     tubePath(listOf(
                         Vec3(-0.1f, 1.55f, 0f), Vec3(0f, 1.05f, 0f),
                         Vec3(0.05f, 0.55f, 0.05f), Vec3(0f, 0.12f, 0f)
-                    ), 0.045f, seg = 20)
+                    ), 0.045f, segIn = 20)
                 }, mat)
                 b.add(b.mesh {
-                    cylinderBetween(Vec3(-0.1f, 1.55f, 0f), Vec3(-0.16f, 1.85f, 0f), 0.07f, seg = 16)
+                    cylinderBetween(Vec3(-0.1f, 1.55f, 0f), Vec3(-0.16f, 1.85f, 0f), 0.07f, segIn = 16)
                 }, Mats.wood())
             } else {
                 b.add(b.mesh {
                     roundedBox(Vec3(0f, 0.78f, 0f), Vec3(0.46f, 1.56f, 0.09f), exponent = 6f)
                 }, mat)
-                b.add(b.mesh { torus(Vec3(0f, 1.62f, 0f), 0.09f, 0.028f, seg = 28, tubeSeg = 10) }, mat)
+                b.add(b.mesh { torus(Vec3(0f, 1.62f, 0f), 0.09f, 0.028f, segIn = 28, tubeSegIn = 10) }, mat)
             }
         }
         ApparatusKind.POWER -> {
@@ -1117,10 +1117,10 @@ fun buildApparatus(
                 roundedBox(Vec3(0f, 0.62f, 0.41f), Vec3(0.62f, 0.25f, 0.015f), exponent = 5f)
             }, GlMaterial.emissiveOf(0xFBBF24, 0.85f))
             b.add(b.mesh {
-                cylinderBetween(Vec3(-0.32f, 0.88f, 0f), Vec3(-0.32f, 1.06f, 0f), 0.07f, seg = 24)
+                cylinderBetween(Vec3(-0.32f, 0.88f, 0f), Vec3(-0.32f, 1.06f, 0f), 0.07f, segIn = 24)
             }, GlMaterial.ofHex(0xDC2626, roughness = 0.4f))
             b.add(b.mesh {
-                cylinderBetween(Vec3(0.32f, 0.88f, 0f), Vec3(0.32f, 1.06f, 0f), 0.07f, seg = 24)
+                cylinderBetween(Vec3(0.32f, 0.88f, 0f), Vec3(0.32f, 1.06f, 0f), 0.07f, segIn = 24)
             }, Mats.rubber())
             b.add(b.mesh { sphere(Vec3(0f, 0.24f, 0.40f), 0.045f, 20, 14) },
                 GlMaterial.emissiveOf(0x22C55E, 1.6f))
@@ -1133,14 +1133,14 @@ fun buildApparatus(
                 tubePath(listOf(
                     Vec3(-0.72f, 0.18f, 0f), Vec3(-0.45f, 0.95f, 0f),
                     Vec3(0.05f, 1.22f, 0f), Vec3(0.55f, 0.95f, 0f), Vec3(0.78f, 0.28f, 0f)
-                ), 0.082f, seg = 28)
+                ), 0.082f, segIn = 28)
             }, Mats.glass(0.32f), sortBias = -0.3f)
             // 橡胶连接段
             b.add(b.mesh {
-                tubePath(listOf(Vec3(-0.72f, 0.18f, 0f), Vec3(-0.62f, 0.48f, 0f)), 0.105f, seg = 24)
+                tubePath(listOf(Vec3(-0.72f, 0.18f, 0f), Vec3(-0.62f, 0.48f, 0f)), 0.105f, segIn = 24)
             }, Mats.rubber(0x7C2D12))
             b.add(b.mesh {
-                tubePath(listOf(Vec3(0.70f, 0.52f, 0f), Vec3(0.78f, 0.28f, 0f)), 0.105f, seg = 24)
+                tubePath(listOf(Vec3(0.70f, 0.52f, 0f), Vec3(0.78f, 0.28f, 0f)), 0.105f, segIn = 24)
             }, Mats.rubber(0x7C2D12))
         }
         ApparatusKind.WATER_BATH -> {
@@ -1153,8 +1153,8 @@ fun buildApparatus(
             b.add(b.mesh { torus(Vec3(0f, 0.90f, 0f), 0.86f, 0.035f) }, Mats.steel())
             // 双耳把手
             b.add(b.mesh {
-                tubePath(listOf(Vec3(-0.84f, 0.72f, 0f), Vec3(-1.08f, 0.82f, 0f), Vec3(-0.84f, 0.92f, 0f)), 0.04f, seg = 16)
-                tubePath(listOf(Vec3(0.84f, 0.72f, 0f), Vec3(1.08f, 0.82f, 0f), Vec3(0.84f, 0.92f, 0f)), 0.04f, seg = 16)
+                tubePath(listOf(Vec3(-0.84f, 0.72f, 0f), Vec3(-1.08f, 0.82f, 0f), Vec3(-0.84f, 0.92f, 0f)), 0.04f, segIn = 16)
+                tubePath(listOf(Vec3(0.84f, 0.72f, 0f), Vec3(1.08f, 0.82f, 0f), Vec3(0.84f, 0.92f, 0f)), 0.04f, segIn = 16)
             }, Mats.darkMetal())
             b.liquidCylinder(0.76f, 0.08f, 0.62f, 0x38BDF8, false, alpha = 0.5f)
             // 内置小烧杯
@@ -1181,7 +1181,7 @@ fun buildApparatus(
             }, GlMaterial.ofHex(liquidHex, roughness = 0.95f))
             // 研杵
             b.add(b.mesh {
-                tubePath(listOf(Vec3(0.12f, 0.38f, 0f), Vec3(0.42f, 0.85f, 0f), Vec3(0.62f, 1.18f, 0f)), 0.085f, seg = 24)
+                tubePath(listOf(Vec3(0.12f, 0.38f, 0f), Vec3(0.42f, 0.85f, 0f), Vec3(0.62f, 1.18f, 0f)), 0.085f, segIn = 24)
             }, Mats.ceramic(0xEDE6DA))
             b.add(b.mesh { sphere(Vec3(0.64f, 1.22f, 0f), 0.11f, 28, 20) }, Mats.ceramic(0xEDE6DA))
         }
@@ -1212,14 +1212,14 @@ fun buildApparatus(
                 Vec3(0f, 0.42f, -0.58f), Vec3(0.38f, 1.28f, -0.22f)
             )
             val bonds = MeshBuilder()
-            for (i in 1 until pts.size) bonds.cylinderBetween(pts[0], pts[i], 0.05f, seg = 20)
+            for (i in 1 until pts.size) bonds.cylinderBetween(pts[0], pts[i], 0.05f, segIn = 20)
             b.add(bonds.build(), Mats.whitePlastic())
             pts.forEachIndexed { i, q ->
                 b.add(b.mesh { sphere(q, 0.27f, 48, 32) },
                     GlMaterial.ofHex(cols[i % cols.size], roughness = 0.3f))
             }
             b.add(b.mesh {
-                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 0.30f, 0f), 0.05f, seg = 16)
+                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 0.30f, 0f), 0.05f, segIn = 16)
                 lathe(listOf(0.01f to 0f, 0.42f to 0f, 0.46f to 0.07f))
             }, Mats.darkMetal())
         }
@@ -1227,8 +1227,8 @@ fun buildApparatus(
             when {
                 comp.name.contains("钳") || comp.name.contains("镊子") -> {
                     b.add(b.mesh {
-                        tubePath(listOf(Vec3(-0.55f, 0.15f, 0.10f), Vec3(0f, 0.75f, 0.05f), Vec3(0.52f, 1.30f, 0.02f)), 0.045f, seg = 16)
-                        tubePath(listOf(Vec3(-0.55f, 0.15f, -0.10f), Vec3(0f, 0.75f, -0.05f), Vec3(0.52f, 1.30f, -0.02f)), 0.045f, seg = 16)
+                        tubePath(listOf(Vec3(-0.55f, 0.15f, 0.10f), Vec3(0f, 0.75f, 0.05f), Vec3(0.52f, 1.30f, 0.02f)), 0.045f, segIn = 16)
+                        tubePath(listOf(Vec3(-0.55f, 0.15f, -0.10f), Vec3(0f, 0.75f, -0.05f), Vec3(0.52f, 1.30f, -0.02f)), 0.045f, segIn = 16)
                     }, Mats.steel())
                     b.add(b.mesh { sphere(Vec3(0f, 0.75f, 0f), 0.075f, 20, 14) }, Mats.darkMetal())
                     b.add(b.mesh {
@@ -1237,7 +1237,7 @@ fun buildApparatus(
                 }
                 comp.name.contains("玻璃棒") || comp.name.contains("搅拌") -> {
                     b.add(b.mesh {
-                        cylinderBetween(Vec3(-0.55f, 0.12f, 0f), Vec3(0.55f, 1.25f, 0f), 0.045f, seg = 24)
+                        cylinderBetween(Vec3(-0.55f, 0.12f, 0f), Vec3(0.55f, 1.25f, 0f), 0.045f, segIn = 24)
                     }, Mats.glass(0.4f), sortBias = -0.3f)
                     b.add(b.mesh { sphere(Vec3(0.57f, 1.28f, 0f), 0.06f, 20, 14) }, Mats.glass(0.45f), sortBias = -0.3f)
                 }
@@ -1248,17 +1248,17 @@ fun buildApparatus(
                         val a = i * 2f * PI.toFloat() / 3f
                         wires.cylinderBetween(
                             Vec3(cos(a) * 0.45f, 0.55f, sin(a) * 0.45f),
-                            Vec3(cos(a) * 0.62f, 0.08f, sin(a) * 0.62f), 0.03f, seg = 12
+                            Vec3(cos(a) * 0.62f, 0.08f, sin(a) * 0.62f), 0.03f, segIn = 12
                         )
                     }
                     b.add(wires.build(), Mats.steel())
                 }
                 else -> {
                     b.add(b.mesh {
-                        tubePath(listOf(Vec3(-0.52f, 0.18f, 0f), Vec3(0.1f, 0.80f, 0f), Vec3(0.55f, 1.22f, 0f)), 0.055f, seg = 20)
+                        tubePath(listOf(Vec3(-0.52f, 0.18f, 0f), Vec3(0.1f, 0.80f, 0f), Vec3(0.55f, 1.22f, 0f)), 0.055f, segIn = 20)
                     }, Mats.steel())
                     b.add(b.mesh {
-                        cylinderBetween(Vec3(-0.62f, 0.08f, 0f), Vec3(-0.40f, 0.32f, 0f), 0.09f, seg = 20)
+                        cylinderBetween(Vec3(-0.62f, 0.08f, 0f), Vec3(-0.40f, 0.32f, 0f), 0.09f, segIn = 20)
                     }, Mats.wood())
                 }
             }
@@ -1293,7 +1293,7 @@ private fun buildLabEnvironment(scene: GlScene) {
         scene.add(mesh, mat.copy(), model, -1, "", Vec3(0f, -1f, 0f))
     }
     // 地面（深色微反光，承接阴影）
-    add(MeshBuilder().apply { disc(Vec3(0f, -2.75f, 0f), 16f, seg = 72) }.build(),
+    add(MeshBuilder().apply { disc(Vec3(0f, -2.75f, 0f), 16f, segIn = 72) }.build(),
         GlMaterial.ofHex(0x0D1B22, roughness = 0.32f, metalness = 0.15f))
     // 实验台：台面（bench 贴图）+ 柜体 + 抽屉缝
     add(MeshBuilder().apply {
@@ -1306,7 +1306,7 @@ private fun buildLabEnvironment(scene: GlScene) {
     for (i in 0 until 4) {
         val x = -3.0f + i * 2.0f
         drawers.box(Vec3(x, -2.18f, 2.42f), Vec3(1.8f, 0.74f, 0.04f))
-        drawers.cylinderBetween(Vec3(x - 0.3f, -2.05f, 2.48f), Vec3(x + 0.3f, -2.05f, 2.48f), 0.03f, seg = 14)
+        drawers.cylinderBetween(Vec3(x - 0.3f, -2.05f, 2.48f), Vec3(x + 0.3f, -2.05f, 2.48f), 0.03f, segIn = 14)
     }
     add(drawers.build(), GlMaterial.ofHex(0x1B4750, roughness = 0.5f, metalness = 0.3f))
     // 背景试剂架：两层搁板 + 一排试剂瓶（虚化背景层，不抢主体）
@@ -1328,14 +1328,14 @@ private fun buildLabEnvironment(scene: GlScene) {
                 r * 0.45f to h * 0.86f, r * 0.45f to h, r * 0.55f to h * 1.04f
             )
             val item = scene.add(
-                MeshBuilder().apply { lathe(profile, seg = 36) }.build(),
+                MeshBuilder().apply { lathe(profile, segIn = 36) }.build(),
                 Mats.glass(0.35f).copy(), Mat.compose(tx = x, ty = shelfY, tz = shelfZ),
                 -1, "", Vec3(x, shelfY + 0.5f, shelfZ)
             )
             item.sortBias = 0.6f
             scene.add(
                 MeshBuilder().apply {
-                    lathe(listOf(r * 0.9f to 0f, r * 0.92f to h * 0.45f, 0.01f to h * 0.47f), seg = 28)
+                    lathe(listOf(r * 0.9f to 0f, r * 0.92f to h * 0.45f, 0.01f to h * 0.47f), segIn = 28)
                 }.build(),
                 Mats.liquid(bottleColors[(i + row * 3) % bottleColors.size], 0.8f).copy(),
                 Mat.compose(tx = x, ty = shelfY + 0.04f, tz = shelfZ),
@@ -1344,7 +1344,7 @@ private fun buildLabEnvironment(scene: GlScene) {
             scene.add(
                 MeshBuilder().apply {
                     cylinderPatch(Vec3(0f, h * 0.18f, 0f), r * 1.07f, h * 0.34f,
-                        (PI / 2 - 0.9).toFloat(), 1.8f, seg = 20)
+                        (PI / 2 - 0.9).toFloat(), 1.8f, segIn = 20)
                 }.build(),
                 Mats.paperLabel().copy(), Mat.compose(tx = x, ty = shelfY, tz = shelfZ),
                 -1, "", Vec3(x, shelfY + 0.4f, shelfZ)
@@ -1404,7 +1404,7 @@ fun buildExperimentScene(
                 MeshBuilder().apply {
                     tubePath(listOf(
                         Vec3(main.pos.x + 0.25f, mainTop.y, main.pos.z), mid, end
-                    ), 0.07f, seg = 24)
+                    ), 0.07f, segIn = 24)
                 }.build(),
                 Mats.glass(0.32f).copy(), Mat.identity(), main.id, "",
                 Vec3(mid.x, mid.y, mid.z)
@@ -1423,11 +1423,11 @@ fun buildExperimentScene(
             val right = Vec3(main.pos.x + 0.55f, main.pos.y + 1.85f, main.pos.z)
             val wireTop = Vec3(main.pos.x, main.pos.y + 2.65f, main.pos.z)
             scene.add(MeshBuilder().apply {
-                tubePath(listOf(left, Vec3(main.pos.x - 0.3f, wireTop.y, main.pos.z), wireTop), 0.035f, seg = 16)
+                tubePath(listOf(left, Vec3(main.pos.x - 0.3f, wireTop.y, main.pos.z), wireTop), 0.035f, segIn = 16)
             }.build(), GlMaterial.ofHex(0x1F2937, roughness = 0.55f).copy(),
                 Mat.identity(), main.id, "", wireTop)
             scene.add(MeshBuilder().apply {
-                tubePath(listOf(wireTop, Vec3(main.pos.x + 0.3f, wireTop.y, main.pos.z), right), 0.035f, seg = 16)
+                tubePath(listOf(wireTop, Vec3(main.pos.x + 0.3f, wireTop.y, main.pos.z), right), 0.035f, segIn = 16)
             }.build(), GlMaterial.ofHex(0xDC2626, roughness = 0.55f).copy(),
                 Mat.identity(), main.id, "", wireTop)
             // 小灯泡（原电池）/ 电源指示
@@ -1488,7 +1488,7 @@ fun buildExperimentScene(
             val beamItem = scene.add(MeshBuilder().apply {
                 cylinderBetween(
                     Vec3(origin.x - 2.1f, origin.y + 0.58f, origin.z),
-                    Vec3(origin.x + 2.0f, origin.y + 0.46f, origin.z), 0.09f, seg = 24
+                    Vec3(origin.x + 2.0f, origin.y + 0.46f, origin.z), 0.09f, segIn = 24
                 )
             }.build(), GlMaterial.emissiveOf(0xEF4444, 1.1f, alpha = 0.35f, transparent = true).copy(),
                 Mat.identity(), main.id, "beam", origin)
@@ -1499,7 +1499,7 @@ fun buildExperimentScene(
 
     // 步骤高亮环（地面，移动到当前仪器）
     val ring = scene.add(MeshBuilder().apply {
-        torus(Vec3(0f, 0f, 0f), 0.85f, 0.035f, seg = 72, tubeSeg = 12)
+        torus(Vec3(0f, 0f, 0f), 0.85f, 0.035f, segIn = 72, tubeSegIn = 12)
     }.build(), GlMaterial.emissiveOf(0xFBBF24, 1.6f).copy(),
         Mat.compose(ty = -1.44f), -1, "highlightRing", Vec3(0f, -1.44f, 0f))
     ring.material.castShadow = false

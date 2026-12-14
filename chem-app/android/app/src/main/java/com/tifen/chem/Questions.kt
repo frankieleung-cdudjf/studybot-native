@@ -237,7 +237,14 @@ fun QuestionCard(question: ChemQuestion, index: Int) {
                         Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
                             .background(bg)
                             .border(1.2.dp, border, RoundedCornerShape(14.dp))
-                            .clickable { if (selected < 0) { selected = i; expanded = true } }
+                            .clickable {
+                                if (selected < 0) {
+                                    selected = i; expanded = true
+                                    ProgressStore.recordAnswer(
+                                        question.id, i == question.answerIndex
+                                    )
+                                }
+                            }
                             .padding(horizontal = 14.dp, vertical = 12.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
@@ -272,6 +279,7 @@ fun QuestionCard(question: ChemQuestion, index: Int) {
             } else {
                 ToggleChip(if (expanded) "收起分步解答" else "展开分步解答", expanded) {
                     expanded = !expanded
+                    if (expanded) ProgressStore.recordViewedSolution(question.id)
                 }
             }
             if (expanded) {
@@ -337,7 +345,8 @@ fun QuestionBankScreen() {
     Column(Modifier.fillMaxSize()) {
         ScreenHeader("题库 · 例题精练",
             "共 ${all.size} 题（选择 ${all.count { it.isChoice }} · 解答 ${all.count { !it.isChoice }}）" +
-                if (ChemData.questions.isEmpty()) " · 内置精选，题库文件带入后自动扩充" else "")
+                " · 已答 ${ProgressStore.attemptedCount} 题 · 答对 ${ProgressStore.correctCount} 题" +
+                if (ChemData.questions.isEmpty()) " · 内置精选" else "")
         Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜题干 / 物质 / 考点，如 氯气 / 平衡")
         }

@@ -210,6 +210,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
                     ToggleChip("计算公式", false) { navigate(Route.Formulas) }
                     ToggleChip("实验方法", false) { navigate(Route.Experiments) }
                     ToggleChip("我的收藏", false) { navigate(Route.Favorites) }
+                    ToggleChip("设置 · 画质/备份", false) { navigate(Route.Settings) }
                 }
             }
         }

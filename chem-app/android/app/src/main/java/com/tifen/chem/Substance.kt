@@ -185,6 +185,10 @@ fun ReactionRow(r: Reaction, navigate: (Route) -> Unit) {
         corner = 18, contentPadding = PaddingValues(14.dp)) {
         Column {
             EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 15f)
+            Spacer(Modifier.height(3.dp))
+            IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+            Spacer(Modifier.height(6.dp))
+            Reaction3DChip(r.equation, r.condition, r.category, r.type, navigate)
             if (r.description.isNotBlank()) {
                 Spacer(Modifier.height(3.dp))
                 Text(subFormula(r.description), color = Palette.Muted, fontSize = 13.sp,
@@ -293,6 +297,10 @@ fun SubstanceDetailScreen(key: String, navigate: (Route) -> Unit) {
                         ) {
                             Column {
                                 EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 15f)
+                                Spacer(Modifier.height(3.dp))
+                                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                                Spacer(Modifier.height(6.dp))
+                                Reaction3DChip(r.equation, r.condition, navigate = navigate)
                                 if (r.note.isNotBlank()) {
                                     Spacer(Modifier.height(3.dp))
                                     Text(subFormula(r.note), color = Palette.Muted, fontSize = 13.sp,
@@ -522,6 +530,23 @@ fun ReactionDetailScreen(equation: String, condition: String, navigate: (Route) 
         }
         item {
             PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text("离子方程式", color = Palette.Mint, fontSize = 16.sp,
+                        fontWeight = FontWeight.ExtraBold)
+                    IonicEquationBlock(
+                        equation, condition, matched?.ionicEquation ?: "", compact = false
+                    )
+                }
+            }
+        }
+        item {
+            Reaction3DEntryCard(
+                equation, condition,
+                matched?.category ?: "", matched?.type ?: "", navigate
+            )
+        }
+        item {
+            PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text("配平检验 · 物质的量之比", color = Palette.Mint, fontSize = 16.sp,
                         fontWeight = FontWeight.ExtraBold, maxLines = 1,
@@ -597,20 +622,11 @@ fun ReactionDetailScreen(equation: String, condition: String, navigate: (Route) 
         }
         val phenomenon = matched?.phenomenon?.ifBlank { matched.description }
             ?: matched?.description ?: ""
-        if (phenomenon.isNotBlank() || matched?.ionicEquation?.isNotBlank() == true ||
-            matched?.examPoints?.isNotEmpty() == true
-        ) {
+        if (phenomenon.isNotBlank() || matched?.examPoints?.isNotEmpty() == true) {
             item {
                 PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
                     Column {
                         if (phenomenon.isNotBlank()) InfoBlock("现象与说明", subFormula(phenomenon))
-                        if (matched?.ionicEquation?.isNotBlank() == true) {
-                            Text("离子方程式", color = Palette.Mint, fontSize = 14.sp,
-                                fontWeight = FontWeight.Bold)
-                            Spacer(Modifier.height(4.dp))
-                            IonicEquationText(matched.ionicEquation, Modifier.fillMaxWidth(), fontSize = 15f)
-                            Spacer(Modifier.height(6.dp))
-                        }
                         if (matched?.examPoints?.isNotEmpty() == true) {
                             BulletBlock("高考考点", matched.examPoints.map { subFormula(it) })
                         }

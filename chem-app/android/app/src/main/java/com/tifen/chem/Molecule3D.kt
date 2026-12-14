@@ -182,7 +182,11 @@ fun MoleculeCanvas(
     onPan: ((Float, Float) -> Unit)? = null,
     onTap: ((androidx.compose.ui.geometry.Offset) -> Unit)? = null
 ) {
-    val scene = remember(model.id, mode, showBonds) { buildMoleculeScene(model, mode, showBonds) }
+    val preset = AppSettings.effectivePreset()
+    val scene = remember(model.id, mode, showBonds, preset) {
+        com.tifen.chem.gl3d.MeshLod.factor = preset.lodFactor
+        buildMoleculeScene(model, mode, showBonds)
+    }
     val extent = moleculeExtent(model)
     val time = rememberAnimTime(true)
     GlSceneView(

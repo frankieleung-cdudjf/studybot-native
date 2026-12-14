@@ -176,7 +176,11 @@ fun ExperimentSceneCanvas(
     onPan: ((Float, Float) -> Unit)? = null
 ) {
     val assets = LocalContext.current.assets
-    val scene = remember(item.id) { buildExperimentScene(item, config, assets) }
+    val preset = AppSettings.effectivePreset()
+    val scene = remember(item.id, preset) {
+        com.tifen.chem.gl3d.MeshLod.factor = preset.lodFactor
+        buildExperimentScene(item, config, assets)
+    }
     val heating = config.template in listOf("heating", "distillation", "flame") ||
         item.apparatus.any { it.contains("酒精灯") || it.contains("喷灯") }
     GlSceneView(

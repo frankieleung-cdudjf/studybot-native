@@ -268,6 +268,7 @@ fun TopicHubScreen(navigate: (Route) -> Unit) {
                                 if (dataTopic != null) TagChip("含数据专题", Color(0xFF60A5FA))
                             }
                         }
+                        FavStar(topic.id in Favorites.topics) { Favorites.toggleTopic(topic.id) }
                         Text("›", color = Palette.Faint, fontSize = 24.sp)
                     }
                 }
@@ -288,6 +289,7 @@ fun TopicHubScreen(navigate: (Route) -> Unit) {
                                     lineHeight = 19.sp, maxLines = 2)
                             }
                         }
+                        FavStar(topic.id in Favorites.topics) { Favorites.toggleTopic(topic.id) }
                         Text("›", color = Palette.Faint, fontSize = 24.sp)
                     }
                 }
@@ -316,24 +318,27 @@ fun TopicDetailScreen(id: String, navigate: (Route) -> Unit) {
         item {
             Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp))
                 .background(Palette.HeroGradient).padding(18.dp)) {
-                Column {
-                    Text(title, color = Color.White, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold,
-                        maxLines = 2, lineHeight = 28.sp)
-                    if (subtitle.isNotBlank()) {
-                        Spacer(Modifier.height(4.dp))
-                        Text(subtitle, color = Color.White.copy(alpha = 0.92f),
-                            fontSize = 13.sp, lineHeight = 19.sp)
+                Row(verticalAlignment = Alignment.Top) {
+                    Column(Modifier.weight(1f)) {
+                        Text(title, color = Color.White, fontSize = 21.sp,
+                            fontWeight = FontWeight.ExtraBold, maxLines = 2, lineHeight = 28.sp)
+                        if (subtitle.isNotBlank()) {
+                            Spacer(Modifier.height(4.dp))
+                            Text(subtitle, color = Color.White.copy(alpha = 0.92f),
+                                fontSize = 13.sp, lineHeight = 19.sp)
+                        }
                     }
+                    FavStar(id in Favorites.topics) { Favorites.toggleTopic(id) }
                 }
             }
         }
         // 数据专题 sections 通用渲染（有则在前）
         dataTopic?.sections?.forEach { section ->
-            item { TopicSectionCard(section) }
+            item { TopicSectionCard(section, navigate) }
         }
         // 内置精选 sections
         builtin?.sections?.forEach { section ->
-            item { TopicSectionCard(section) }
+            item { TopicSectionCard(section, navigate) }
         }
         // 互动工具
         item {
@@ -358,7 +363,7 @@ fun TopicDetailScreen(id: String, navigate: (Route) -> Unit) {
 }
 
 @Composable
-private fun TopicSectionCard(section: TopicSection) {
+private fun TopicSectionCard(section: TopicSection, navigate: ((Route) -> Unit)? = null) {
     PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
         Column {
             if (section.heading.isNotBlank()) {
@@ -376,8 +381,11 @@ private fun TopicSectionCard(section: TopicSection) {
             section.equations.forEach { r ->
                 Spacer(Modifier.height(6.dp))
                 EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
-                if (r.ionicEquation.isNotBlank()) {
-                    IonicEquationText(r.ionicEquation, Modifier.fillMaxWidth(), fontSize = 14f)
+                Spacer(Modifier.height(3.dp))
+                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                if (navigate != null) {
+                    Spacer(Modifier.height(6.dp))
+                    Reaction3DChip(r.equation, r.condition, navigate = navigate)
                 }
                 if (r.note.isNotBlank()) {
                     Text(subFormula(r.note), color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
@@ -634,6 +642,8 @@ private fun OrganicTool(navigate: (Route) -> Unit) {
             }
         }
         EquationText(group.second, condition, Modifier.fillMaxWidth(), fontSize = 15f)
+        IonicEquationBlock(group.second, condition, compact = true)
+        Reaction3DChip(group.second, condition, navigate = navigate)
         Text(group.third, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
         LinkChips(listOf(
             "苯 3D" to Route.MoleculeDetail("benzene"),

@@ -180,7 +180,7 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                 }
             }
         }
-        item { ExperimentEquationCard(e) }
+        item { ExperimentEquationCard(e, navigate = navigate) }
         item {
             PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
                 Column {
@@ -228,7 +228,10 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
  * 数据字段优先，缺失时用精选兜底（ExperimentEquations.kt）；纯物理实验明确说明无反应。
  */
 @Composable
-fun ExperimentEquationCard(e: Experiment, progress: Float? = null) {
+fun ExperimentEquationCard(
+    e: Experiment, progress: Float? = null,
+    navigate: ((Route) -> Unit)? = null
+) {
     val info = androidx.compose.runtime.remember(e.id, e.equations.size) {
         experimentEquationInfo(e)
     }
@@ -239,17 +242,16 @@ fun ExperimentEquationCard(e: Experiment, progress: Float? = null) {
                 overflow = TextOverflow.Ellipsis)
             Spacer(Modifier.height(8.dp))
             if (info.equations.isEmpty()) {
-                Text("本实验无化学方程式（物理过程/观察类）", color = Palette.Muted, fontSize = 14.sp)
+                Text("本实验无化学方程式（物理过程/观察类），亦无离子方程式。",
+                    color = Palette.Muted, fontSize = 14.sp)
             } else {
                 info.equations.forEachIndexed { i, r ->
                     if (i > 0) Spacer(Modifier.height(4.dp))
                     EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
-                    if (r.ionicEquation.isNotBlank()) {
-                        Row(verticalAlignment = Alignment.Top) {
-                            Text("离子：", color = Palette.Faint, fontSize = 13.sp,
-                                maxLines = 1, softWrap = false)
-                            IonicEquationText(r.ionicEquation, Modifier.weight(1f), fontSize = 14f)
-                        }
+                    IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                    if (navigate != null) {
+                        Spacer(Modifier.height(6.dp))
+                        Reaction3DChip(r.equation, r.condition, navigate = navigate)
                     }
                     if (r.note.isNotBlank()) {
                         Text(subFormula(r.note), color = Palette.Muted, fontSize = 13.sp,
@@ -257,8 +259,13 @@ fun ExperimentEquationCard(e: Experiment, progress: Float? = null) {
                     }
                 }
             }
+            // 精选离子式中与逐条推导重复的不再重复展示
+            val derivedIonics = info.equations.map {
+                ionicInfo(it.equation, it.condition, it.ionicEquation).equation
+            }.toSet()
             val ionics = info.ionicEquations.filter { ion ->
-                info.equations.none { it.ionicEquation == ion }
+                ion !in derivedIonics &&
+                    info.equations.none { it.ionicEquation == ion }
             }
             if (ionics.isNotEmpty()) {
                 Spacer(Modifier.height(8.dp))

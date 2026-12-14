@@ -61,7 +61,7 @@ fun buildMoleculeScene(
                 if (i % 2 == 1) continue
                 val t0 = i.toFloat() / dashes; val t1 = (i + 1).toFloat() / dashes
                 edgeMesh.cylinderBetween(
-                    pa + (pb - pa) * t0, pa + (pb - pa) * t1, 0.016f, seg = 10, caps = false
+                    pa + (pb - pa) * t0, pa + (pb - pa) * t1, 0.016f, segIn = 10, caps = false
                 )
             }
         }
@@ -89,7 +89,7 @@ fun buildMoleculeScene(
             }
             val r = if (bond.order == 1) bondR else bondR * 0.72f
             for (off in offsets) {
-                bondMesh.cylinderBetween(pa + side * off, pb + side * off, r, seg = 28)
+                bondMesh.cylinderBetween(pa + side * off, pb + side * off, r, segIn = 28)
             }
         }
         scene.add(
@@ -185,7 +185,12 @@ fun pickAtom(
 
 /** 分子缩略图缓存：离屏真 3D 渲染一帧，列表复用 */
 object MoleculeThumbnails {
-    private val cache = LruCache<String, Bitmap>(40)
+    private val cache = LruCache<String, Bitmap>(24)
+
+    fun clear() {
+        cache.evictAll()
+        GlOffscreen.release()
+    }
 
     fun get(context: Context, model: MoleculeModel): Bitmap? {
         cache.get(model.id)?.let { return it }

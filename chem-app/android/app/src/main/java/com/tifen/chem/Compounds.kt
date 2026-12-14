@@ -184,15 +184,17 @@ private fun DetailSection(title: String, accent: androidx.compose.ui.graphics.Co
 }
 
 @Composable
-private fun ReactionEntry(r: CompoundReaction, showNote: Boolean = true) {
+private fun ReactionEntry(
+    r: CompoundReaction, showNote: Boolean = true,
+    navigate: ((Route) -> Unit)? = null
+) {
     Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
         EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
-        if (r.ionicEquation.isNotBlank()) {
-            Spacer(Modifier.height(3.dp))
-            Row(verticalAlignment = Alignment.Top) {
-                Text("离子：", color = Palette.Faint, fontSize = 13.sp, maxLines = 1, softWrap = false)
-                IonicEquationText(r.ionicEquation, Modifier.weight(1f), fontSize = 14f)
-            }
+        Spacer(Modifier.height(3.dp))
+        IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+        if (navigate != null) {
+            Spacer(Modifier.height(6.dp))
+            Reaction3DChip(r.equation, r.condition, navigate = navigate)
         }
         if (showNote && r.note.isNotBlank()) {
             Spacer(Modifier.height(2.dp))
@@ -292,7 +294,7 @@ fun CompoundDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                             Box(Modifier.fillMaxWidth().height(1.dp)
                                 .androidx.compose.foundation.background(Palette.Stroke))
                         }
-                        ReactionEntry(r)
+                        ReactionEntry(r, navigate = navigate)
                     }
                     Text("条件写在等号上方，加热为 △，与课本写法一致。",
                         color = Palette.Faint, fontSize = 12.sp)
@@ -308,7 +310,7 @@ fun CompoundDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                     }
                     if (prepReactions.isNotEmpty()) {
                         Text("反应库中生成该物质的反应：", color = Palette.Muted, fontSize = 13.sp)
-                        prepReactions.forEach { ReactionEntry(it) }
+                        prepReactions.forEach { ReactionEntry(it, navigate = navigate) }
                     }
                 }
             }

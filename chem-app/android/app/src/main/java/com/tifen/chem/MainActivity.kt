@@ -77,6 +77,7 @@ sealed interface Route {
     data class SubstanceDetail(val key: String) : Route
     data class ReactionDetail(val equation: String, val condition: String) : Route
     data object QuestionBank : Route
+    data object Settings : Route
     data class MoleculeDetail(val id: String) : Route
     data class VirtualSim(val id: String) : Route
     data class Experiment3D(val id: String) : Route
@@ -101,6 +102,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         ChemData.load(this)
         Favorites.init(this)
+        ProgressStore.init(this)
+        AppSettings.init(this)
         setContent {
             MaterialTheme(colorScheme = ChemColorScheme) {
                 Surface(Modifier.fillMaxSize(), color = Palette.Bg) {
@@ -117,6 +120,8 @@ fun ChemApp() {
     LaunchedEffect(Unit) {
         ChemData.load(context)
         Favorites.init(context)
+        ProgressStore.init(context)
+        AppSettings.init(context)
     }
     // 简单导航栈：底部 Tab 切换重置栈，详情页压栈
     val stack = remember { mutableStateListOf<Route>(Route.Home) }
@@ -141,7 +146,8 @@ fun ChemApp() {
         Route.MoleculeLab, Route.VirtualLab, Route.Experiment3DHub,
         is Route.MoleculeDetail, is Route.VirtualSim, is Route.Experiment3D -> Route.Experiments
         Route.TopicHub, is Route.TopicDetail, Route.Reactions, is Route.ReactionDetail,
-        Route.QuestionBank, Route.Calculator, Route.Formulas, Route.Knowledge -> Route.Home
+        Route.QuestionBank, Route.Calculator, Route.Formulas, Route.Knowledge,
+        Route.Settings -> Route.Home
         else -> if (isTabRoot) current else Route.Home
     }
 
@@ -204,6 +210,7 @@ fun ChemApp() {
                     is Route.SubstanceDetail -> SubstanceDetailScreen(route.key, navigate)
                     is Route.ReactionDetail -> ReactionDetailScreen(route.equation, route.condition, navigate)
                     Route.QuestionBank -> QuestionBankScreen()
+                    Route.Settings -> SettingsScreen(navigate)
                     is Route.TopicDetail -> TopicDetailScreen(route.id, navigate)
                     is Route.MoleculeDetail -> MoleculeDetailScreen(route.id)
                     is Route.VirtualSim -> VirtualSimScreen(route.id)
@@ -231,6 +238,7 @@ private fun routeTitle(route: Route): String = when (route) {
     is Route.SubstanceDetail -> "物质中心"
     is Route.ReactionDetail -> "反应详情"
     Route.QuestionBank -> "题库"
+    Route.Settings -> "设置"
     is Route.TopicDetail -> "专题精讲"
     is Route.MoleculeDetail -> "3D 模型详情"
     is Route.VirtualSim -> "虚拟实验模拟"

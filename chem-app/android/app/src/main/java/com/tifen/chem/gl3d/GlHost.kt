@@ -10,6 +10,7 @@ import android.graphics.PointF
 import android.opengl.GLSurfaceView
 import android.view.MotionEvent
 import android.view.View
+import android.view.Choreographer
 import android.view.ViewOutlineProvider
 import android.util.Log
 import androidx.compose.runtime.Composable
@@ -24,6 +25,7 @@ import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
+import com.tifen.chem.AppSettings
 import com.tifen.chem.Vec3
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -34,10 +36,13 @@ import javax.microedition.khronos.egl.EGLDisplay
 import javax.microedition.khronos.opengles.GL10
 import kotlin.math.hypot
 
-/** MSAA EGL 配置选择器：优先 4× MSAA + RGBA8 + 深度 24，不可用逐级回退 */
-class MsaaConfigChooser : GLSurfaceView.EGLConfigChooser {
+/** MSAA EGL 配置选择器：按画质预设选采样数（省电 0/均衡 2/精细 4），不可用逐级回退 */
+class MsaaConfigChooser(
+    private val preferredSamples: Int = AppSettings.effectivePreset().msaaSamples
+) : GLSurfaceView.EGLConfigChooser {
     override fun chooseConfig(egl: EGL10, display: EGLDisplay): EGLConfig {
-        for (samples in intArrayOf(4, 2, 0)) {
+        val candidates = intArrayOf(preferredSamples, 2, 0).distinct().toIntArray()
+        for (samples in candidates) {
             val attribs = intArrayOf(
                 EGL10.EGL_RED_SIZE, 8, EGL10.EGL_GREEN_SIZE, 8,
                 EGL10.EGL_BLUE_SIZE, 8, EGL10.EGL_ALPHA_SIZE, 8,
@@ -65,6 +70,22 @@ class MsaaConfigChooser : GLSurfaceView.EGLConfigChooser {
  * 并禁止父级 LazyColumn 拦截拖动。
  */
 class GlSurfaceView(context: Context) : GLSurfaceView(context) {
+    /** 渲染分辨率缩放（画质预设）：表面按比例缩小，系统放大显示，大幅降填充率发热 */
+    var renderScale: Float = AppSettings.effectivePreset().renderScale
+    private var lastFixedW = 0
+    private var lastFixedH = 0
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+        if (w <= 0 || h <= 0) return
+        val fw = maxOf(1, (w * renderScale).toInt())
+        val fh = maxOf(1, (h * renderScale).toInt())
+        if (fw != lastFixedW || fh != lastFixedH) {
+            lastFixedW = fw; lastFixedH = fh
+            holder.setFixedSize(fw, fh)
+        }
+    }
+
     var onRotate: ((Float, Float) -> Unit)? = null
     var onZoom: ((Float) -> Unit)? = null
     var onPan: ((Float, Float) -> Unit)? = null
@@ -76,6 +97,8 @@ class GlSurfaceView(context: Context) : GLSurfaceView(context) {
     private var maxPointers = 0
 
     override fun onTouchEvent(event: MotionEvent): Boolean {
+        // 交互即时补帧（不等待帧率节流周期），静止时仍受上限约束
+        if (event.actionMasked == MotionEvent.ACTION_MOVE) requestRender()
         when (event.actionMasked) {
             MotionEvent.ACTION_DOWN -> {
                 parent?.requestDisallowInterceptTouchEvent(true)
@@ -173,6 +196,13 @@ class GlSceneRenderer(context: Context) : GLSurfaceView.Renderer {
         engine?.resize(width, height)
     }
 
+    /** GL 线程释放引擎资源（宿主 dispose 时经 queueEvent 调用） */
+    fun release() {
+        engine?.release()
+        engine = null
+        pendingScene = null
+    }
+
     override fun onDrawFrame(gl: GL10?) {
         val e = engine ?: return
         if (sceneDirty) {
@@ -206,24 +236,66 @@ fun GlSceneView(
     onTap: ((Offset) -> Unit)? = null
 ) {
     val context = LocalContext.current
-    val renderer = remember { GlSceneRenderer(context) }
+    // 画质变化时重建表面（MSAA/渲染缩放/纹理档位随之生效）
+    val preset = AppSettings.effectivePreset()
+    val renderer = remember(preset) { GlSceneRenderer(context) }
     val lifecycleOwner = LocalLifecycleOwner.current
-    var surfaceView by androidx.compose.runtime.remember {
+    var surfaceView by androidx.compose.runtime.remember(preset) {
         androidx.compose.runtime.mutableStateOf<GlSurfaceView?>(null)
     }
+    var resumed by androidx.compose.runtime.remember {
+        androidx.compose.runtime.mutableStateOf(true)
+    }
 
-    DisposableEffect(lifecycleOwner) {
+    DisposableEffect(lifecycleOwner, preset, renderer) {
         val observer = LifecycleEventObserver { _, event ->
             when (event) {
-                Lifecycle.Event.ON_PAUSE -> surfaceView?.onPause()
-                Lifecycle.Event.ON_RESUME -> surfaceView?.onResume()
+                Lifecycle.Event.ON_PAUSE -> { resumed = false; surfaceView?.onPause() }
+                Lifecycle.Event.ON_RESUME -> { resumed = true; surfaceView?.onResume() }
                 else -> Unit
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
-        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+        onDispose {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+            // 离开 3D 页：在 GL 线程释放网格/纹理/阴影，防显存叠加闪退
+            surfaceView?.queueEvent { renderer.release() }
+            surfaceView?.onPause()
+        }
     }
 
+    // 帧率上限（lane7）：WHEN_DIRTY + Choreographer 节流，替代旧版 CONTINUOUSLY
+    // 无上限渲染（120Hz 屏满帧跑 PBR+阴影是发烫主因）。过热时自动再降帧。
+    DisposableEffect(surfaceView, resumed, preset, AppSettings.fpsCapOverride,
+        AppSettings.lowPowerMode, AppSettings.thermalAutoDegrade) {
+        val view = surfaceView
+        if (view == null || !resumed) {
+            onDispose { }
+        } else {
+            val choreographer = Choreographer.getInstance()
+            var lastFrameNs = 0L
+            var stopped = false
+            lateinit var callback: Choreographer.FrameCallback
+            callback = Choreographer.FrameCallback { frameTimeNs ->
+                if (stopped) return@FrameCallback
+                val cap = AppSettings.fpsCapWithThermal(context).coerceAtLeast(10)
+                val intervalNs = 1_000_000_000L / cap
+                if (frameTimeNs - lastFrameNs >= intervalNs) {
+                    lastFrameNs = frameTimeNs
+                    view.requestRender()
+                }
+                choreographer.postFrameCallback(callback)
+            }
+            choreographer.postFrameCallback(callback)
+            onDispose {
+                stopped = true
+                choreographer.removeFrameCallback(callback)
+            }
+        }
+    }
+
+    // key(preset)：画质切换时强制重建 GLSurfaceView（MSAA/渲染缩放随之生效）
+    androidx.compose.runtime.key(preset) {
     AndroidView(
         modifier = modifier,
         factory = { ctx ->
@@ -237,11 +309,14 @@ fun GlSceneView(
                 }
                 clipToOutline = true
                 setEGLContextClientVersion(3)
-                setEGLConfigChooser(MsaaConfigChooser())
+                setEGLConfigChooser(MsaaConfigChooser(preset.msaaSamples))
                 preserveEGLContextOnPause = true
+                renderScale = preset.renderScale
                 setRenderer(renderer)
-                renderMode = GLSurfaceView.RENDERMODE_CONTINUOUSLY
+                // 按需渲染 + 宿主帧率节流（见上），不再无上限连续渲染
+                renderMode = GLSurfaceView.RENDERMODE_WHEN_DIRTY
                 surfaceView = this
+                requestRender()
             }
         },
         update = { view ->
@@ -259,8 +334,12 @@ fun GlSceneView(
             renderer.time = time; renderer.progress = progress; renderer.amount = amount
             renderer.activeIndex = activeIndex; renderer.showLabels = showLabels
             renderer.liquidHex = liquidHex; renderer.heating = heating
+            // 注意：不在此 requestRender——time 每帧变化会触发重组，
+            // 若在此请求渲染将绕过帧率上限；渲染由 Choreographer 节流统一驱动，
+            // 触摸交互在 GlSurfaceView.onTouchEvent 中即时补帧。
         }
     )
+    }
 }
 
 /**
@@ -321,6 +400,29 @@ object GlOffscreen {
         } catch (ex: Exception) {
             Log.e("ChemGl3D", "offscreen future failed", ex)
             null
+        }
+    }
+
+    /** 释放离屏引擎与 EGL 上下文（设置页清理缓存时调用，异步执行）。 */
+    fun release() {
+        executor.execute {
+            try {
+                engine?.release()
+                engine = null
+                if (eglDisplay != null) {
+                    EGL14.eglMakeCurrent(
+                        eglDisplay, EGL14.EGL_NO_SURFACE, EGL14.EGL_NO_SURFACE,
+                        EGL14.EGL_NO_CONTEXT
+                    )
+                    eglSurface?.let { EGL14.eglDestroySurface(eglDisplay, it) }
+                    eglContext?.let { EGL14.eglDestroyContext(eglDisplay, it) }
+                    EGL14.eglTerminate(eglDisplay)
+                }
+            } catch (ex: Exception) {
+                Log.w("ChemGl3D", "offscreen release failed", ex)
+            }
+            eglDisplay = null; eglContext = null; eglSurface = null
+            surfaceW = 0; surfaceH = 0
         }
     }
 

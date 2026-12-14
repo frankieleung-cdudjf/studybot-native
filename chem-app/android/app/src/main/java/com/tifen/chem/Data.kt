@@ -415,13 +415,14 @@ val FALLBACK_MASSES: Map<String, Double> = mapOf(
     "Hg" to 200.592, "Pb" to 207.2, "Bi" to 208.980, "U" to 238.029
 )
 
-/** 收藏：四类（化合物/实验/方程式/公式），SharedPreferences 持久化。 */
+/** 收藏：五类（实验/方程式/化合物/专题/公式），SharedPreferences 持久化。 */
 object Favorites {
     private const val PREFS = "chem_favorites"
     var compounds by mutableStateOf<Set<String>>(emptySet()); private set
     var experiments by mutableStateOf<Set<String>>(emptySet()); private set
     var reactions by mutableStateOf<Set<String>>(emptySet()); private set
     var formulas by mutableStateOf<Set<String>>(emptySet()); private set
+    var topics by mutableStateOf<Set<String>>(emptySet()); private set
     private var appContext: Context? = null
 
     fun init(context: Context) {
@@ -431,6 +432,7 @@ object Favorites {
         experiments = prefs.getStringSet("experiments", emptySet())?.toSet() ?: emptySet()
         reactions = prefs.getStringSet("reactions", emptySet())?.toSet() ?: emptySet()
         formulas = prefs.getStringSet("formulas", emptySet())?.toSet() ?: emptySet()
+        topics = prefs.getStringSet("topics", emptySet())?.toSet() ?: emptySet()
     }
 
     private fun persist(key: String, value: Set<String>) {
@@ -445,8 +447,32 @@ object Favorites {
     fun toggleExperiment(id: String) { experiments = toggle(experiments, id); persist("experiments", experiments) }
     fun toggleReaction(id: String) { reactions = toggle(reactions, id); persist("reactions", reactions) }
     fun toggleFormula(id: String) { formulas = toggle(formulas, id); persist("formulas", formulas) }
+    fun toggleTopic(id: String) { topics = toggle(topics, id); persist("topics", topics) }
 
-    fun totalCount(): Int = compounds.size + experiments.size + reactions.size + formulas.size
+    fun totalCount(): Int =
+        compounds.size + experiments.size + reactions.size + formulas.size + topics.size
+
+    /** JSON 备份导入合并：各分类取并集去重（不丢现有收藏）。返回新增条数。 */
+    fun mergeFrom(
+        compoundsIn: Set<String>, experimentsIn: Set<String>, reactionsIn: Set<String>,
+        formulasIn: Set<String>, topicsIn: Set<String>
+    ): Int {
+        val before = totalCount()
+        compounds = compounds + compoundsIn; persist("compounds", compounds)
+        experiments = experiments + experimentsIn; persist("experiments", experiments)
+        reactions = reactions + reactionsIn; persist("reactions", reactions)
+        formulas = formulas + formulasIn; persist("formulas", formulas)
+        topics = topics + topicsIn; persist("topics", topics)
+        return totalCount() - before
+    }
+
+    /** 清空全部收藏（设置页危险操作，需二次确认后调用）。 */
+    fun clearAll() {
+        compounds = emptySet(); experiments = emptySet(); reactions = emptySet()
+        formulas = emptySet(); topics = emptySet()
+        listOf("compounds", "experiments", "reactions", "formulas", "topics")
+            .forEach { persist(it, emptySet()) }
+    }
 }
 
 /** 化学式下标排版：字母/右括号后的数字转下标，如 H2O→H₂O、Ca(OH)2→Ca(OH)₂；计量数（空格后）保持原样。 */

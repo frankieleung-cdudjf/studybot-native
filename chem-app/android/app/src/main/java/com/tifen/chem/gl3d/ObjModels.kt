@@ -110,9 +110,22 @@ object ObjCatalog {
 
 object ObjModelCache {
     private const val TAG = "ChemObj3D"
-    private val cache = HashMap<String, ObjModel?>()
+    // 解析缓存 LRU 上限（lane7）：20 件 OBJ 全缓存几何内存大，只保留最近 8 件，
+    // 淘汰后下次用到重新解析（解析结果可复现，不影响正确性）。
+    private const val MAX_CACHED = 8
+    private val cache = LinkedHashMap<String, ObjModel?>(16, 0.75f, true)
+
+    @Synchronized
+    fun clear() {
+        cache.clear()
+        Log.i(TAG, "OBJ cache cleared")
+    }
+
+    @Synchronized
+    fun cachedCount(): Int = cache.size
 
     /** 加载并缓存（共享几何）；失败返回 null 并缓存失败结果避免重复解析 */
+    @Synchronized
     fun load(assets: AssetManager?, file: String): ObjModel? {
         if (assets == null) return null
         if (cache.containsKey(file)) return cache[file]
@@ -127,6 +140,11 @@ object ObjModelCache {
                 "h=${model.heightM}m")
         }
         cache[file] = model
+        while (cache.size > MAX_CACHED) {
+            val eldest = cache.keys.firstOrNull { it != file } ?: break
+            cache.remove(eldest)
+            Log.i(TAG, "OBJ cache LRU evict $eldest (size=${cache.size})")
+        }
         return model
     }
 

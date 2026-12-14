@@ -50,14 +50,11 @@ fun ReactionCard(r: Reaction, navigate: (Route) -> Unit = {}) {
                 Spacer(Modifier.height(8.dp))
                 // 课本规范：条件在等号上方（加热=△），不再另起一行重复写条件
                 EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 17f)
-                if (r.ionicEquation.isNotBlank()) {
-                    Spacer(Modifier.height(4.dp))
-                    Row(verticalAlignment = Alignment.Top) {
-                        Text("离子：", color = Palette.Faint, fontSize = 13.sp,
-                            maxLines = 1, softWrap = false)
-                        IonicEquationText(r.ionicEquation, Modifier.weight(1f), fontSize = 14f)
-                    }
-                }
+                // 离子式全覆盖：适用必有，无离子注明原因
+                Spacer(Modifier.height(4.dp))
+                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                Spacer(Modifier.height(8.dp))
+                Reaction3DChip(r.equation, r.condition, r.category, r.type, navigate)
                 if (r.description.isNotBlank()) {
                     Spacer(Modifier.height(5.dp))
                     Text(r.description, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
@@ -95,7 +92,7 @@ fun ReactionsScreen(navigate: (Route) -> Unit = {}) {
         }
     }
     Column(Modifier.fillMaxSize()) {
-        ScreenHeader("反应方程式", "共 ${ChemData.reactions.size} 条 · 当前 ${filtered.size} 条 · 点卡片看配平/ΔH/例题")
+        ScreenHeader("反应方程式", "共 ${ChemData.reactions.size} 条 · 当前 ${filtered.size} 条 · 离子式全覆盖 · 每条可进精细 3D")
         Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜方程式 / 物质 / 描述")
         }
@@ -404,18 +401,62 @@ private fun KnowledgePointBody(point: KnowledgePoint) {
     }
 }
 
-// ---------- 收藏 ----------
+// ---------- 收藏：实验 / 方程式 / 化合物 / 专题 / 公式分类 ----------
 
 @Composable
 fun FavoritesScreen(navigate: (Route) -> Unit) {
-    val tabs = listOf("化合物", "实验", "方程式", "公式")
-    var tab by remember { mutableStateOf(tabs[0]) }
+    val tabs = listOf(
+        "实验 ${Favorites.experiments.size}",
+        "方程式 ${Favorites.reactions.size}",
+        "化合物 ${Favorites.compounds.size}",
+        "专题 ${Favorites.topics.size}",
+        "公式 ${Favorites.formulas.size}"
+    )
+    var tabIndex by remember { mutableStateOf(0) }
     Column(Modifier.fillMaxSize()) {
-        ScreenHeader("我的收藏", "共 ${Favorites.totalCount()} 条 · 本地保存")
-        CategoryCapsules(tabs, tab, { tab = it })
+        ScreenHeader(
+            "我的收藏",
+            "共 ${Favorites.totalCount()} 条 · 本地保存 · 设置页可 JSON 导出/导入合并"
+        )
+        CategoryCapsules(tabs, tabs[tabIndex.coerceIn(0, tabs.lastIndex)]) { selected ->
+            tabIndex = tabs.indexOf(selected).coerceAtLeast(0)
+        }
         Spacer(Modifier.height(12.dp))
-        when (tab) {
-            "化合物" -> {
+        when (tabIndex) {
+            0 -> {
+                val list = ChemData.experiments.filter { it.id in Favorites.experiments }
+                if (list.isEmpty()) EmptyState("还没有收藏实验，去实验页点星标吧")
+                else LazyColumn(
+                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    itemsIndexed(list, key = { _, e -> e.id }) { i, e ->
+                        StaggeredIn(i) {
+                            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                ExperimentRow(e) { navigate(Route.ExperimentDetail(e.id)) }
+                                ToggleChip("▶ 3D · ${e.name}", false) {
+                                    navigate(Route.Experiment3D(e.id))
+                                }
+                            }
+                        }
+                    }
+                    item { Spacer(Modifier.height(32.dp)) }
+                }
+            }
+            1 -> {
+                val list = ChemData.reactions.filter { it.id in Favorites.reactions }
+                if (list.isEmpty()) EmptyState("还没有收藏方程式，去反应方程式页点星标吧")
+                else LazyColumn(
+                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    itemsIndexed(list, key = { _, r -> r.id }) { i, r ->
+                        StaggeredIn(i) { ReactionCard(r, navigate) }
+                    }
+                    item { Spacer(Modifier.height(32.dp)) }
+                }
+            }
+            2 -> {
                 val list = ChemData.compounds.filter { it.id in Favorites.compounds }
                 if (list.isEmpty()) EmptyState("还没有收藏化合物，去化合物页点星标吧")
                 else LazyColumn(
@@ -428,35 +469,42 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
                     item { Spacer(Modifier.height(32.dp)) }
                 }
             }
-            "实验" -> {
-                val list = ChemData.experiments.filter { it.id in Favorites.experiments }
-                if (list.isEmpty()) EmptyState("还没有收藏实验，去实验页点星标吧")
+            3 -> {
+                val allTopics = (BuiltinTopics.all + ChemData.topics)
+                    .distinctBy { it.id }
+                val list = allTopics.filter { it.id in Favorites.topics }
+                if (list.isEmpty()) EmptyState("还没有收藏专题，去专题精讲页点星标吧")
                 else LazyColumn(
                     contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    itemsIndexed(list, key = { _, e -> e.id }) { i, e ->
-                        StaggeredIn(i) { ExperimentRow(e) { navigate(Route.ExperimentDetail(e.id)) } }
-                    }
-                    item { Spacer(Modifier.height(32.dp)) }
-                }
-            }
-            "方程式" -> {
-                val list = ChemData.reactions.filter { it.id in Favorites.reactions }
-                if (list.isEmpty()) EmptyState("还没有收藏方程式")
-                else LazyColumn(
-                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    itemsIndexed(list, key = { _, r -> r.id }) { i, r ->
-                        StaggeredIn(i) { ReactionCard(r, navigate) }
+                    itemsIndexed(list, key = { _, t -> t.id }) { i, topic ->
+                        StaggeredIn(i) {
+                            PressableCard(
+                                onClick = { navigate(Route.TopicDetail(topic.id)) },
+                                corner = 20, contentPadding = PaddingValues(16.dp)
+                            ) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Column(Modifier.weight(1f)) {
+                                        Text(topic.title, color = Palette.TextMain,
+                                            fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                        if (topic.subtitle.isNotBlank()) {
+                                            Spacer(Modifier.height(3.dp))
+                                            Text(topic.subtitle, color = Palette.Muted,
+                                                fontSize = 13.sp, lineHeight = 18.sp, maxLines = 2)
+                                        }
+                                    }
+                                    FavStar(true) { Favorites.toggleTopic(topic.id) }
+                                }
+                            }
+                        }
                     }
                     item { Spacer(Modifier.height(32.dp)) }
                 }
             }
             else -> {
                 val list = ChemData.formulas.filter { it.id in Favorites.formulas }
-                if (list.isEmpty()) EmptyState("还没有收藏公式")
+                if (list.isEmpty()) EmptyState("还没有收藏公式，去计算公式页点星标吧")
                 else LazyColumn(
                     contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp)

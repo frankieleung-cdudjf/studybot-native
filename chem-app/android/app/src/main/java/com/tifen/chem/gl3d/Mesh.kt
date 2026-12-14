@@ -20,6 +20,25 @@ class MeshData(val vertices: FloatArray, val indices: IntArray) {
     companion object { const val STRIDE = 12 }
 }
 
+/**
+ * 程序化网格 LOD（lane7 防发烫）：场景构建前由画质预设设置 factor，
+ * 各图元分段数按 factor 缩放（下限保证轮廓不破面）。OBJ 模型为共享缓存几何不重建，
+ * 靠纹理/粒子/阴影/帧率分档控制开销。
+ */
+object MeshLod {
+    @Volatile var factor: Float = 0.7f
+    fun seg(base: Int): Int {
+        if (factor >= 0.99f) return base
+        val minSeg = when {
+            base >= 48 -> 20
+            base >= 28 -> 14
+            base >= 16 -> 10
+            else -> 6
+        }
+        return max(minSeg, (base * factor).toInt())
+    }
+}
+
 class MeshBuilder {
     private val verts = ArrayList<Float>(4096)
     private val idx = ArrayList<Int>(8192)
@@ -45,9 +64,10 @@ class MeshBuilder {
      * flip=true 生成内壁（法线朝内、绕序反转），用于玻璃双壁。
      */
     fun lathe(
-        profile: List<Pair<Float, Float>>, seg: Int = 72, flip: Boolean = false,
+        profile: List<Pair<Float, Float>>, segIn: Int = 72, flip: Boolean = false,
         uvRepeatU: Float = 1f, center: Vec3 = Vec3(0f, 0f, 0f)
     ): MeshBuilder {
+        val seg = MeshLod.seg(segIn)
         if (profile.size < 2) return this
         // 每个轮廓点的平滑法线（r-y 平面内）
         val normals = profile.indices.map { i ->
@@ -91,7 +111,8 @@ class MeshBuilder {
         return this
     }
 
-    fun sphere(center: Vec3, r: Float, widthSeg: Int = 64, heightSeg: Int = 40): MeshBuilder {
+    fun sphere(center: Vec3, r: Float, widthSegIn: Int = 64, heightSegIn: Int = 40): MeshBuilder {
+        val widthSeg = MeshLod.seg(widthSegIn); val heightSeg = MeshLod.seg(heightSegIn)
         val grid = Array(heightSeg + 1) { IntArray(widthSeg + 1) }
         for (iy in 0..heightSeg) {
             val phi = iy.toFloat() / heightSeg * PI.toFloat() // 0..π 自上而下
@@ -113,7 +134,8 @@ class MeshBuilder {
     }
 
     /** 椭球（火焰、橡胶球、旋钮等） */
-    fun ellipsoid(center: Vec3, rx: Float, ry: Float, rz: Float, widthSeg: Int = 48, heightSeg: Int = 32): MeshBuilder {
+    fun ellipsoid(center: Vec3, rx: Float, ry: Float, rz: Float, widthSegIn: Int = 48, heightSegIn: Int = 32): MeshBuilder {
+        val widthSeg = MeshLod.seg(widthSegIn); val heightSeg = MeshLod.seg(heightSegIn)
         val grid = Array(heightSeg + 1) { IntArray(widthSeg + 1) }
         for (iy in 0..heightSeg) {
             val phi = iy.toFloat() / heightSeg * PI.toFloat()
@@ -165,7 +187,8 @@ class MeshBuilder {
     /**
      * 圆角盒（超椭球近似，指数越高越方）：实验台面、铁架台底座、仪器外壳。
      */
-    fun roundedBox(center: Vec3, size: Vec3, exponent: Float = 5f, widthSeg: Int = 56, heightSeg: Int = 36): MeshBuilder {
+    fun roundedBox(center: Vec3, size: Vec3, exponent: Float = 5f, widthSegIn: Int = 56, heightSegIn: Int = 36): MeshBuilder {
+        val widthSeg = MeshLod.seg(widthSegIn); val heightSeg = MeshLod.seg(heightSegIn)
         val a = size.x / 2; val b = size.y / 2; val c = size.z / 2
         val e = 2f / exponent
         fun spow(x: Float): Float = (if (x < 0) -1f else 1f) * abs(x).pow(e)
@@ -195,7 +218,8 @@ class MeshBuilder {
     }
 
     /** 两点间圆柱（导管、键、支杆），可选端盖 */
-    fun cylinderBetween(a: Vec3, b: Vec3, r: Float, seg: Int = 36, caps: Boolean = true, uvRepeatU: Float = 1f): MeshBuilder {
+    fun cylinderBetween(a: Vec3, b: Vec3, r: Float, segIn: Int = 36, caps: Boolean = true, uvRepeatU: Float = 1f): MeshBuilder {
+        val seg = MeshLod.seg(segIn)
         val axis = (b - a)
         val len = max(axis.length, 1e-6f)
         val dir = axis * (1f / len)
@@ -232,7 +256,8 @@ class MeshBuilder {
     }
 
     /** 水平圆盘（液面、秤盘、地面），法线朝上 */
-    fun disc(center: Vec3, r: Float, seg: Int = 72, flip: Boolean = false): MeshBuilder {
+    fun disc(center: Vec3, r: Float, segIn: Int = 72, flip: Boolean = false): MeshBuilder {
+        val seg = MeshLod.seg(segIn)
         val n = Vec3(0f, if (flip) -1f else 1f, 0f)
         val cId = v(center, n, 0.5f, 0.5f, Vec3(1f, 0f, 0f))
         val ring = IntArray(seg + 1)
@@ -248,7 +273,8 @@ class MeshBuilder {
     }
 
     /** 水平圆环面（刻度环、铁圈、瓶口卷边、弯月面边缘） */
-    fun torus(center: Vec3, ringR: Float, tubeR: Float, seg: Int = 72, tubeSeg: Int = 18): MeshBuilder {
+    fun torus(center: Vec3, ringR: Float, tubeR: Float, segIn: Int = 72, tubeSegIn: Int = 18): MeshBuilder {
+        val seg = MeshLod.seg(segIn); val tubeSeg = MeshLod.seg(tubeSegIn)
         val grid = Array(seg + 1) { IntArray(tubeSeg + 1) }
         for (s in 0..seg) {
             val a = s.toFloat() / seg * 2f * PI.toFloat()
@@ -270,7 +296,8 @@ class MeshBuilder {
     /**
      * 沿 Catmull-Rom 样条扫掠的管（导管、导线、盐桥），平行移动标架避免扭转。
      */
-    fun tubePath(points: List<Vec3>, r: Float, seg: Int = 28, samplesPerSpan: Int = 16, caps: Boolean = true): MeshBuilder {
+    fun tubePath(points: List<Vec3>, r: Float, segIn: Int = 28, samplesPerSpanIn: Int = 16, caps: Boolean = true): MeshBuilder {
+        val seg = MeshLod.seg(segIn); val samplesPerSpan = MeshLod.seg(samplesPerSpanIn)
         if (points.size < 2) return this
         val pts = ArrayList<Vec3>()
         val ext = listOf(points.first()) + points + listOf(points.last())
@@ -329,7 +356,8 @@ class MeshBuilder {
     }
 
     /** 圆柱面贴片（瓶身标签），theta 为弧度范围，绕 Y 轴 */
-    fun cylinderPatch(center: Vec3, r: Float, height: Float, thetaStart: Float, thetaLength: Float, seg: Int = 36): MeshBuilder {
+    fun cylinderPatch(center: Vec3, r: Float, height: Float, thetaStart: Float, thetaLength: Float, segIn: Int = 36): MeshBuilder {
+        val seg = MeshLod.seg(segIn)
         val bottom = IntArray(seg + 1); val top = IntArray(seg + 1)
         for (s in 0..seg) {
             val a = thetaStart + thetaLength * s / seg

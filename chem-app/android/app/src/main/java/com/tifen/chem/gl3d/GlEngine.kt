@@ -10,6 +10,8 @@ import android.opengl.GLES30
 import android.opengl.GLUtils
 import android.opengl.Matrix
 import android.util.Log
+import com.tifen.chem.AppSettings
+import com.tifen.chem.QualityPreset
 import com.tifen.chem.Vec3
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -33,8 +35,13 @@ class TextureSet(val albedo: Int, val normal: Int, val roughness: Int, val metal
  * 与 environment_lab.png。资产由另一条线生成、协调者拷入；缺失时回退纯色/程序化环境，
  * 保证任何阶段都不崩溃、不黑屏。albedo 与环境图按 sRGB 解码，其余线性。
  */
-class TextureStore(private val context: Context) {
-    private val sets = HashMap<String, TextureSet>()
+class TextureStore(
+    private val context: Context,
+    private val preset: QualityPreset = AppSettings.effectivePreset()
+) {
+    // 按需加载 + LRU 淘汰（lane7）：旧版启动即载入全部 12 套 2048² PBR 贴图，
+    // 显存/内存占用极大是发烫闪退主因；现只载当前场景用到的材质套并按画质降采样。
+    private val sets = LinkedHashMap<String, TextureSet>(16, 0.75f, true)
     private var fallbackAlbedo = 0
     private var fallbackNormal = 0
     private var fallbackWhite = 0
@@ -54,35 +61,77 @@ class TextureStore(private val context: Context) {
         fallbackAlbedo = solidTexture(255, 255, 255, 255, srgb = true)
         fallbackNormal = solidTexture(128, 128, 255, 255, srgb = false)
         fallbackWhite = solidTexture(255, 255, 255, 255, srgb = false)
-        for (name in KNOWN_SETS) {
-            val albedo = loadAsset("textures3d/${name}_albedo.png", srgb = true)
-            val normal = loadAsset("textures3d/${name}_normal.png", srgb = false)
-            val rough = loadAsset("textures3d/${name}_roughness.png", srgb = false)
-            val metal = loadAsset("textures3d/${name}_metalness.png", srgb = false)
-            if (albedo != 0) loadedSets.add(name) else missingSets.add(name)
-            sets[name] = TextureSet(
-                if (albedo != 0) albedo else fallbackAlbedo,
-                if (normal != 0) normal else fallbackNormal,
-                if (rough != 0) rough else fallbackWhite,
-                if (metal != 0) metal else fallbackWhite
-            )
-        }
+        // 环境图单独载入（背景/IBL 每帧都用），同样按画质降采样
         val env = loadAsset("textures3d/environment_lab.png", srgb = true, clampV = true)
         if (env != 0) {
             envTexture = env; envFromAsset = true
         } else {
             envTexture = proceduralEnvironment()
         }
-        Log.i(TAG, "textures loaded=$loadedSets missing=$missingSets envFromAsset=$envFromAsset")
+        Log.i(TAG, "textures lazy preset=${preset.label} max=${preset.textureMaxSize} envFromAsset=$envFromAsset")
     }
 
-    fun set(name: String?): TextureSet =
-        if (name == null) TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
-        else sets[name] ?: TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
+    /** 按需取材质套：首次用到才解码上传；超过缓存上限淘汰最久未用套并释放显存。 */
+    fun set(name: String?): TextureSet {
+        if (name == null || name !in KNOWN_SETS) {
+            return TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
+        }
+        sets[name]?.let { return it }
+        val albedo = loadAsset("textures3d/${name}_albedo.png", srgb = true)
+        val normal = loadAsset("textures3d/${name}_normal.png", srgb = false)
+        val rough = loadAsset("textures3d/${name}_roughness.png", srgb = false)
+        val metal = loadAsset("textures3d/${name}_metalness.png", srgb = false)
+        if (albedo != 0) loadedSets.add(name) else missingSets.add(name)
+        val set = TextureSet(
+            if (albedo != 0) albedo else fallbackAlbedo,
+            if (normal != 0) normal else fallbackNormal,
+            if (rough != 0) rough else fallbackWhite,
+            if (metal != 0) metal else fallbackWhite
+        )
+        sets[name] = set
+        while (sets.size > preset.textureCacheSets) {
+            val eldestKey = sets.keys.firstOrNull { it != name } ?: break
+            val evicted = sets.remove(eldestKey) ?: break
+            deleteTextureSet(evicted)
+            Log.i(TAG, "texture LRU evict $eldestKey (cache=${sets.size})")
+        }
+        return set
+    }
+
+    private fun deleteTextureSet(set: TextureSet) {
+        val ids = intArrayOf(set.albedo, set.normal, set.roughness, set.metalness)
+            .filter { it != 0 && it != fallbackAlbedo && it != fallbackNormal && it != fallbackWhite }
+            .distinct().toIntArray()
+        if (ids.isNotEmpty()) GLES30.glDeleteTextures(ids.size, ids, 0)
+    }
+
+    /** 释放全部纹理（离开 3D 页/上下文销毁前在 GL 线程调用）。 */
+    fun release() {
+        for (set in sets.values) deleteTextureSet(set)
+        sets.clear()
+        val rest = intArrayOf(fallbackAlbedo, fallbackNormal, fallbackWhite, envTexture)
+            .filter { it != 0 }.distinct().toIntArray()
+        if (rest.isNotEmpty()) GLES30.glDeleteTextures(rest.size, rest, 0)
+        fallbackAlbedo = 0; fallbackNormal = 0; fallbackWhite = 0; envTexture = 0
+    }
 
     private fun loadAsset(path: String, srgb: Boolean, clampV: Boolean = false): Int {
+        // 先读尺寸再按画质上限降采样解码，避免 2048² 原图整张进内存
         val bitmap = try {
-            context.assets.open(path).use { BitmapFactory.decodeStream(it) }
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            context.assets.open(path).use { BitmapFactory.decodeStream(it, null, bounds) }
+            var sample = 1
+            var w = bounds.outWidth; var h = bounds.outHeight
+            while (w / 2 >= preset.textureMaxSize || h / 2 >= preset.textureMaxSize) {
+                // 只要任一边降采样后仍不小于上限就继续，避免过度缩小
+                if (max(w, h) / 2 < preset.textureMaxSize) break
+                sample *= 2; w /= 2; h /= 2
+            }
+            val opts = BitmapFactory.Options().apply {
+                inSampleSize = sample
+                inPreferredConfig = Bitmap.Config.ARGB_8888
+            }
+            context.assets.open(path).use { BitmapFactory.decodeStream(it, null, opts) }
         } catch (e: Exception) {
             null
         } ?: return 0
@@ -168,7 +217,7 @@ class TextureStore(private val context: Context) {
         if (ext.contains("GL_EXT_texture_filter_anisotropic")) {
             val maxAniso = FloatArray(1)
             GLES30.glGetFloatv(0x84FF, maxAniso, 0) // GL_MAX_TEXTURE_MAX_ANISOTROPY_EXT
-            GLES30.glTexParameterf(GLES30.GL_TEXTURE_2D, 0x84FE, min(8f, maxAniso[0]))
+            GLES30.glTexParameterf(GLES30.GL_TEXTURE_2D, 0x84FE, min(preset.anisotropy, maxAniso[0]))
         }
     }
 }
@@ -218,10 +267,14 @@ class GlEngine(private val context: Context) {
     private lateinit var labelProg: Program
     private lateinit var lineProg: Program
 
+    /** 本引擎实例的画质（创建时锁定，切换画质后新开 3D 页生效） */
+    val preset: QualityPreset = AppSettings.effectivePreset()
     private val gpuMeshes = HashMap<MeshData, GpuMesh>()
     private var shadowFbo = 0
     private var shadowTex = 0
-    private val shadowSize = 2048
+    private val shadowSize = preset.shadowSize
+    private var frameCounter = 0L
+    private var shadowDirty = true
 
     private var particleVao = 0
     private var particleVbo = 0
@@ -246,7 +299,8 @@ class GlEngine(private val context: Context) {
     private var initialized = false
 
     fun init() {
-        textures = TextureStore(context)
+        MeshLod.factor = preset.lodFactor
+        textures = TextureStore(context, preset)
         textures.init()
         pbr = compileProgram(GlShaders.PBR_VERT, GlShaders.PBR_FRAG, "pbr")
         depthProg = compileProgram(GlShaders.DEPTH_VERT, GlShaders.DEPTH_FRAG, "depth")
@@ -281,6 +335,36 @@ class GlEngine(private val context: Context) {
             }
         }
         scene = newScene
+        shadowDirty = true
+    }
+
+    /**
+     * 释放全部 GPU 资源（网格/标签纹理/阴影/缓冲/纹理套），GL 线程调用。
+     * 离开 3D 页时由宿主排队执行，防止多场景叠加占满显存导致闪退。
+     */
+    fun release() {
+        if (!initialized) return
+        for (gpu in gpuMeshes.values) {
+            GLES30.glDeleteVertexArrays(1, intArrayOf(gpu.vao), 0)
+            GLES30.glDeleteBuffers(2, intArrayOf(gpu.vbo, gpu.ebo), 0)
+        }
+        gpuMeshes.clear()
+        val labelIds = labelTextures.values.map { it.first }.filter { it != 0 }.toIntArray()
+        if (labelIds.isNotEmpty()) GLES30.glDeleteTextures(labelIds.size, labelIds, 0)
+        labelTextures.clear()
+        if (shadowTex != 0) GLES30.glDeleteTextures(1, intArrayOf(shadowTex), 0)
+        if (shadowFbo != 0) GLES30.glDeleteFramebuffers(1, intArrayOf(shadowFbo), 0)
+        shadowTex = 0; shadowFbo = 0
+        val vaos = intArrayOf(particleVao, labelVao, lineVao, bgVao).filter { it != 0 }.toIntArray()
+        if (vaos.isNotEmpty()) GLES30.glDeleteVertexArrays(vaos.size, vaos, 0)
+        val vbos = intArrayOf(particleVbo, labelVbo, lineVbo).filter { it != 0 }.toIntArray()
+        if (vbos.isNotEmpty()) GLES30.glDeleteBuffers(vbos.size, vbos, 0)
+        particleVao = 0; labelVao = 0; lineVao = 0; bgVao = 0
+        particleVbo = 0; labelVbo = 0; lineVbo = 0
+        if (::textures.isInitialized) textures.release()
+        scene = null
+        initialized = false
+        Log.i(TAG, "GL engine released preset=${preset.label}")
     }
 
     private fun createShadowMap() {
@@ -419,7 +503,13 @@ class GlEngine(private val context: Context) {
         val r = sc.shadowRadius
         Matrix.orthoM(lightProj, 0, -r, r, -r, r, 2f, 30f)
         val lightVP = Mat.multiply(lightProj, lightView)
-        renderShadow(sc, lightVP)
+        // 阴影隔帧更新（省电档 4 帧一次）：静态/慢动画下阴影变化肉眼难辨，
+        // 却省下整遍深度渲染，是降发热的关键一刀；换场景时强制刷新。
+        frameCounter++
+        if (shadowDirty || frameCounter % preset.shadowEveryFrames == 0L) {
+            renderShadow(sc, lightVP)
+            shadowDirty = false
+        }
 
         // ---- 主画面 ----
         GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0)
@@ -627,7 +717,7 @@ class GlEngine(private val context: Context) {
     private fun putParticle(
         count: Int, pos: Vec3, hex: Int, alpha: Float, size: Float, kind: Float
     ): Int {
-        if (count >= maxParticles) return count
+        if (count >= min(maxParticles, preset.particleBudget)) return count
         val c = hexToLinear(hex)
         val o = count * 9
         particleData[o] = pos.x; particleData[o + 1] = pos.y; particleData[o + 2] = pos.z
@@ -821,6 +911,13 @@ class GlEngine(private val context: Context) {
         GLES30.glGenerateMipmap(GLES30.GL_TEXTURE_2D)
         bmp.recycle()
         val result = ids[0] to (w.toFloat() / h)
+        // 标签纹理缓存封顶，防长时间浏览多场景无限增长
+        if (labelTextures.size >= 160) {
+            val evictIds = labelTextures.values.take(40).map { it.first }.toIntArray()
+            GLES30.glDeleteTextures(evictIds.size, evictIds, 0)
+            val evictKeys = labelTextures.keys.take(40)
+            evictKeys.forEach { labelTextures.remove(it) }
+        }
         labelTextures[key] = result
         return result
     }
