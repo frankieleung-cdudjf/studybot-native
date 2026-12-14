@@ -486,6 +486,9 @@ struct ManifestPack: Decodable, Identifiable, Hashable {
     var file: String?
     var bytes: Int?
     var downloadUrl: String?
+    /// v11：true = 题包已随 App 内置（Resources/exercise-packs/<id>.json），
+    /// 直接打开不走下载；旧 manifest 无此字段为 nil，按未内置处理。
+    var bundled: Bool? = nil
 }
 
 // MARK: - 统一练习题（向量库 + 结构化真题共用一套作答 UI）

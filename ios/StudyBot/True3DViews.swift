@@ -924,6 +924,49 @@ struct True3DDisplayBar: View {
 
 // MARK: - SceneKit 视图
 
+/// v11 渲染质量分档（治全屏发热闪退）：旧默认 120fps + MSAA 4x + 2048 阴影
+/// 16 采样 + HDR 全开，ProMotion 全屏长时间渲染必然热降频甚至被系统杀。
+/// 现默认档 60fps + MSAA 2x + 1024 阴影 8 采样；热状态 serious/critical、
+/// 低电量模式、内存警告时自动降档（帧率/MSAA/阴影/HDR/粒子出生率），
+/// 状态恢复后自动升回。视觉差异主要在边缘锯齿与阴影柔和度，可接受。
+enum True3DRenderQuality {
+    case high    // nominal/fair 且非低电量
+    case medium  // 低电量，或 fair 且低电量
+    case low     // thermal serious
+    case minimal // thermal critical 或收到内存警告
+
+    var fps: Int {
+        switch self { case .high: return 60; case .medium, .low: return 30; case .minimal: return 20 }
+    }
+    var antialiasing: SCNAntialiasingMode {
+        switch self { case .high: return .multisampling2X; default: return .none }
+    }
+    var shadowMapSize: CGFloat {
+        switch self { case .high, .medium: return 1024; case .low: return 512; case .minimal: return 512 }
+    }
+    var shadowSampleCount: Int {
+        switch self { case .high: return 8; case .medium: return 4; case .low: return 2; case .minimal: return 1 }
+    }
+    var castsShadow: Bool { self != .minimal }
+    var wantsHDR: Bool { self == .high }
+    /// 粒子出生率缩放（相对场景构建时的原始 birthRate）
+    var particleScale: CGFloat {
+        switch self { case .high: return 1; case .medium: return 0.6; case .low: return 0.35; case .minimal: return 0.15 }
+    }
+
+    static func current(memoryDegraded: Bool) -> True3DRenderQuality {
+        if memoryDegraded { return .minimal }
+        switch ProcessInfo.processInfo.thermalState {
+        case .critical: return .minimal
+        case .serious: return .low
+        case .fair, .nominal:
+            return ProcessInfo.processInfo.isLowPowerModeEnabled ? .medium : .high
+        @unknown default:
+            return ProcessInfo.processInfo.isLowPowerModeEnabled ? .medium : .high
+        }
+    }
+}
+
 struct True3DSceneView: UIViewRepresentable {
     var model: DemoModel
     @Binding var params: [String: Double]
@@ -956,9 +999,10 @@ struct True3DSceneView: UIViewRepresentable {
         let view = SCNView()
         view.allowsCameraControl = true
         view.autoenablesDefaultLighting = false
-        // B0：MSAA 4x + 120Hz（ProMotion）+ 持续渲染（相机惯性/播放跟手）
-        view.antialiasingMode = .multisampling4X
-        view.preferredFramesPerSecond = 120
+        // v11：默认 60fps + MSAA 2x（旧 120fps+4x 是发热闪退主因），
+        // 具体档位由 Coordinator.applyQuality 按热状态/低电量动态调整。
+        view.antialiasingMode = .multisampling2X
+        view.preferredFramesPerSecond = 60
         view.rendersContinuously = true
         view.backgroundColor = UIColor(red: 0.06, green: 0.11, blue: 0.14, alpha: 1) // 演示空间舞台色 #101c24
         view.scene = SCNScene()
@@ -975,8 +1019,8 @@ struct True3DSceneView: UIViewRepresentable {
         key.castsShadow = true
         key.shadowMode = .deferred
         key.shadowRadius = 4
-        key.shadowSampleCount = 16
-        key.shadowMapSize = CGSize(width: 2048, height: 2048)
+        key.shadowSampleCount = 8
+        key.shadowMapSize = CGSize(width: 1024, height: 1024)
         key.shadowColor = UIColor(white: 0, alpha: 0.45)
         key.shadowBias = 0.5
         key.orthographicScale = 7
@@ -996,7 +1040,7 @@ struct True3DSceneView: UIViewRepresentable {
         // 双指缩放 + 双指拖动平移，用户可从任意角度看全过程）
         let cam = SCNNode(); cam.camera = SCNCamera()
         cam.camera?.fieldOfView = 42
-        cam.camera?.wantsHDR = true // B0：发光轨迹不过曝
+        cam.camera?.wantsHDR = true // 高档开（发光轨迹不过曝）；降档时关，见 applyQuality
         cam.camera?.zNear = 0.1; cam.camera?.zFar = 100
         let defCam = Self.defaultCamera(for: model.data.scene ?? "")
         cam.position = defCam.position
@@ -1012,11 +1056,32 @@ struct True3DSceneView: UIViewRepresentable {
         distConstraint.maximumDistance = 26
         cam.constraints = [distConstraint]
         context.coordinator.cameraAnchor = anchor
+        context.coordinator.keyLight = key
+        context.coordinator.attach(to: view)
         return view
+    }
+
+    /// v11：视图消失即暂停渲染并释放场景（旧版只靠 SwiftUI 卸载，
+    /// 全屏退出/切 Tab 后 SceneKit 资源与持续渲染可能残留继续发热）。
+    static func dismantleUIView(_ view: SCNView, coordinator: Coordinator) {
+        coordinator.detach()
+        view.isPlaying = false
+        view.rendersContinuously = false
+        view.delegate = nil
+        view.scene = nil
     }
 
     func updateUIView(_ view: SCNView, context: Context) {
         guard let scene = view.scene else { return }
+        // v11：输入签名未变时跳过整场景重建。旧版父视图任何 @State 变化
+        // （面板展开、读数刷新等）都会把整个场景拆了重搭，CPU/GPU 双烧；
+        // 播放时 progress 每 0.05s 变一次是必要重建，其余一律跳过。
+        let signature = buildSignature()
+        if context.coordinator.lastBuildSignature == signature {
+            context.coordinator.applyQuality()
+            return
+        }
+        context.coordinator.lastBuildSignature = signature
         context.coordinator.content?.removeFromParentNode()
         context.coordinator.edgeNodes = []
         let (content, center) = buildContent()
@@ -1049,6 +1114,18 @@ struct True3DSceneView: UIViewRepresentable {
                 context.coordinator.edgeNodes.append((node: node, mid: node.position))
             }
         }
+        // 新内容入场后按当前档位缩放粒子出生率等（降档状态跨重建保持）
+        context.coordinator.applyQuality()
+    }
+
+    private func buildSignature() -> String {
+        let paramPart = params.keys.sorted()
+            .map { "\($0)=\(params[$0] ?? 0)" }.joined(separator: ",")
+        return [model.id, model.data.scene ?? "", paramPart,
+                String(progress), String(playing),
+                String(flags.coords), String(flags.letters),
+                String(flags.numbers), String(flags.pure),
+                String(resetNonce)].joined(separator: "|")
     }
 
     private func p(_ k: String, _ def: Double) -> Double { params[k] ?? def }
@@ -5811,6 +5888,84 @@ struct True3DSceneView: UIViewRepresentable {
         var cameraAnchor: SCNNode? // B0 距离约束锚点
         var sceneKey = ""
         var lastResetNonce = 0
+        // v11 质量分档与生命周期
+        weak var scnView: SCNView?
+        var keyLight: SCNLight?
+        var lastBuildSignature = ""
+        private var memoryDegraded = false
+        private var observers: [NSObjectProtocol] = []
+        /// 粒子系统原始 birthRate（按对象记账，降档缩放不叠乘）
+        private var particleBaseRates: [ObjectIdentifier: CGFloat] = [:]
+
+        func attach(to view: SCNView) {
+            scnView = view
+            let center = NotificationCenter.default
+            let qualityChanged: (Notification) -> Void = { [weak self] _ in
+                DispatchQueue.main.async { self?.applyQuality() }
+            }
+            observers.append(center.addObserver(
+                forName: ProcessInfo.thermalStateDidChangeNotification,
+                object: nil, queue: .main, using: qualityChanged))
+            observers.append(center.addObserver(
+                forName: Notification.Name.NSProcessInfoPowerStateDidChange,
+                object: nil, queue: .main, using: qualityChanged))
+            // 切后台暂停渲染（回前台由 applyQuality 恢复）；内存警告降到最低档
+            observers.append(center.addObserver(
+                forName: UIApplication.didEnterBackgroundNotification,
+                object: nil, queue: .main) { [weak self] _ in
+                self?.scnView?.isPlaying = false
+                self?.scnView?.rendersContinuously = false
+            })
+            observers.append(center.addObserver(
+                forName: UIApplication.willEnterForegroundNotification,
+                object: nil, queue: .main, using: qualityChanged))
+            observers.append(center.addObserver(
+                forName: UIApplication.didReceiveMemoryWarningNotification,
+                object: nil, queue: .main) { [weak self] _ in
+                self?.memoryDegraded = true
+                self?.applyQuality()
+            })
+            applyQuality()
+        }
+
+        func detach() {
+            for token in observers { NotificationCenter.default.removeObserver(token) }
+            observers = []
+            content = nil
+            edgeNodes = []
+            particleBaseRates = [:]
+            scnView = nil
+        }
+
+        /// 按热状态/低电量/内存警告应用当前档位；前台才恢复持续渲染。
+        func applyQuality() {
+            guard let view = scnView else { return }
+            let quality = True3DRenderQuality.current(memoryDegraded: memoryDegraded)
+            view.preferredFramesPerSecond = quality.fps
+            view.antialiasingMode = quality.antialiasing
+            if let key = keyLight {
+                key.castsShadow = quality.castsShadow
+                key.shadowMapSize = CGSize(width: quality.shadowMapSize,
+                                           height: quality.shadowMapSize)
+                key.shadowSampleCount = quality.shadowSampleCount
+            }
+            cameraNode?.camera?.wantsHDR = quality.wantsHDR
+            // 粒子出生率按档缩放（原始值记账，避免反复降档叠乘到 0）
+            view.scene?.rootNode.enumerateChildNodes { node, _ in
+                guard let systems = node.particleSystems else { return }
+                for system in systems {
+                    let id = ObjectIdentifier(system)
+                    if particleBaseRates[id] == nil {
+                        particleBaseRates[id] = system.birthRate
+                    }
+                    system.birthRate = (particleBaseRates[id] ?? system.birthRate)
+                        * quality.particleScale
+                }
+            }
+            let active = UIApplication.shared.applicationState == .active
+            view.rendersContinuously = active
+            view.isPlaying = active
+        }
         /// （棱节点，棱中点相对立体中心的位置）：虚实判定用
         var edgeNodes: [(node: SCNNode, mid: SCNVector3)] = []
         var solidCenter = SCNVector3(0, 0.7, 0)

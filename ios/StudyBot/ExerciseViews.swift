@@ -1,4 +1,7 @@
-// StudyBot v9 — 习题：向量库内置可做 + 按需下载包（道数均界面动态计数：向量库取 vector-bank.json 实测，按需下载取 manifest downloadable 各包 count 求和）。
+// StudyBot v11 — 习题：向量库 119 + 15 个题库包 8996 道全部随包内置
+// （Resources/exercise-packs/，共 9115 道离线可做）。旧版按需下载后打不开
+// （下载/解析链路脆弱），v11 根治为内置，下载仅作内置文件缺失时的兜底。
+// 道数界面动态计数：向量库取 vector-bank.json 实测，题库包取 manifest 求和。
 // 作答：单选点选 / 多选 / 判断 / 填空输入 / 解答自评；判分、完整解析折叠展开、
 // 收藏与错题写入本地（“我的”可查可展开）。
 
@@ -33,12 +36,12 @@ struct ExercisesView: View {
                         SBStatCard(title: "内置题库", value: store.vectorQuestions.count, unit: "道",
                                    icon: "books.vertical.fill", tint: .blue,
                                    subtitle: "已随包离线，可直接做")
-                        SBStatCard(title: "按需下载", value: downloadableCount, unit: "道",
-                                   icon: "arrow.down.circle.fill", tint: .indigo,
-                                   subtitle: "\(store.manifest?.downloadable.count ?? 0) 个题库包")
+                        SBStatCard(title: "题库包", value: downloadableCount, unit: "道",
+                                   icon: "shippingbox.fill", tint: .indigo,
+                                   subtitle: "\(store.manifest?.downloadable.count ?? 0) 个包 · 已随包内置")
                     }
                     .sbAppear()
-                    SBProportionBar(label: "内置占比（内置 / 全部可做）",
+                    SBProportionBar(label: "向量库占比（向量库 / 全部可做）",
                                     value: store.vectorQuestions.count,
                                     total: max(1, store.vectorQuestions.count + downloadableCount),
                                     tint: .blue)
@@ -62,7 +65,7 @@ let group = vectorChapters[idx]
                         }
                     }
                 }
-                Section(header: SBSectionHeader(title: "按需下载", subtitle: "共 \(downloadableCount) 道 · GitHub raw")) {
+                Section(header: SBSectionHeader(title: "题库包", subtitle: "共 \(downloadableCount) 道 · 已随包内置，离线直接打开")) {
                     if let manifest = store.manifest {
                         ForEach(manifest.downloadable) { pack in
                             DownloadablePackRow(pack: pack)
@@ -72,7 +75,7 @@ let group = vectorChapters[idx]
                     }
                 }
                 Section(header: SBSectionHeader(title: "说明")) {
-                    Text("其余 \(downloadableCount) 道按 manifest 从 GitHub raw 按需下载到本地后可做；下载管理见“我的 → 下载管理”。18 道第九章三电荷题未动，等用户定夺。")
+                    Text("全部 \(store.vectorQuestions.count + downloadableCount) 道（向量库 \(store.vectorQuestions.count) + 题库包 \(downloadableCount)）已随 App 内置，无需下载、离线可做。18 道第九章三电荷题未动，等用户定夺。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
@@ -100,6 +103,12 @@ struct DownloadablePackRow: View {
     var pack: ManifestPack
     @EnvironmentObject private var downloads: DownloadManager
 
+    /// v11：manifest 标 bundled 且 Bundle 内确有文件 → 直接打开，不走下载。
+    /// 旧版已下载的坏包文件不再被读（内置优先），不影响打开。
+    var isBundled: Bool {
+        pack.bundled == true && BundledPackStore.url(id: pack.id) != nil
+    }
+
     var body: some View {
         let downloaded = downloads.isDownloaded(id: pack.id)
         let state = downloads.states[pack.id]
@@ -117,10 +126,19 @@ struct DownloadablePackRow: View {
                             SBChip(text: chapter, tint: .purple)
                         }
                         SBChip(text: "\(pack.count ?? 0) 道", systemImage: "list.number", tint: .teal)
+                        if isBundled {
+                            SBChip(text: "已内置", systemImage: "checkmark.circle.fill", tint: .green)
+                        }
                     }
                 }
                 Spacer()
-                if downloaded {
+                if isBundled {
+                    NavigationLink(destination: DownloadedPackQuestionsView(pack: pack).hideFloatingTabBarOnDetail()) {
+                        Text("打开").font(.subheadline)
+                    }
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
+                    .frame(minHeight: 44)
+                } else if downloaded {
                     NavigationLink(destination: DownloadedPackQuestionsView(pack: pack).hideFloatingTabBarOnDetail()) {
                         Text("打开").font(.subheadline)
                     }
@@ -160,12 +178,14 @@ struct DownloadablePackRow: View {
     }
 }
 
-/// 已下载题库包的题目解析（包格式与向量库同形；解析失败时友好提示，不崩溃）。
+/// 题库包题目解析（v11：优先读随包内置 exercise-packs/<id>.json，
+/// 已下载文件仅兜底；解析在后台线程做，大包 1608 题不卡主线程）。
 struct DownloadedPackQuestionsView: View {
     var pack: ManifestPack
     @EnvironmentObject private var downloads: DownloadManager
     @State private var questions: [PracticeQuestion] = []
     @State private var parseError: String?
+    @State private var isLoading = true
 
     var body: some View {
         Group {
@@ -182,38 +202,66 @@ struct DownloadedPackQuestionsView: View {
                         .frame(minHeight: 44)
                     }
                 }
-            } else if questions.isEmpty {
-                LoadingView(text: "正在解析题库包…")
+            } else if isLoading {
+                LoadingView(text: "正在解析题库包（\(pack.count ?? 0) 道）…")
             } else {
                 QuestionListView(title: pack.title, questions: questions)
             }
         }
         .background(GlassBackground())
         .navigationTitle(pack.title)
-        .onAppear(perform: load)
+        .task { await load() }
     }
 
-    private func load() {
-        guard let record = downloads.record(id: pack.id) else {
+    @MainActor
+    private func load() async {
+        guard questions.isEmpty, parseError == nil else { isLoading = false; return }
+        // 候选文件顺序：随包内置 → 已下载兜底。旧坏包排在内置之后，永不遮挡。
+        var candidates: [URL] = []
+        if let bundled = BundledPackStore.url(id: pack.id) { candidates.append(bundled) }
+        if let record = downloads.record(id: pack.id) {
+            candidates.append(downloads.localURL(for: record))
+        }
+        guard !candidates.isEmpty else {
+            isLoading = false
             parseError = "题库包文件不在本地（可能被清理），点下方重新下载即可。"
             return
         }
-        let url = downloads.localURL(for: record)
-        guard let data = try? Data(contentsOf: url) else {
-            parseError = "题库包文件读取失败，请重新下载。"
-            return
+        // 后台线程读文件+解析（最大包约 6MB / 1608 题），主线程只接结果
+        let parsed = await Task.detached(priority: .userInitiated) {
+            BundledPackStore.parse(candidates: candidates)
+        }.value
+        isLoading = false
+        if let parsed, !parsed.isEmpty {
+            questions = parsed
+        } else {
+            parseError = "题库包格式无法解析（非标准题目数组），请重新下载或联系维护者。"
         }
-        // 先按向量库同形解析，再按通用结构解析
-        if let list = try? JSONDecoder().decode([VectorQuestion].self, from: data), !list.isEmpty {
-            questions = list.map { PracticeQuestion(vector: $0) }
-            return
+    }
+}
+
+/// v11 随包内置题库包定位与解析（Resources/exercise-packs/<id>.json）。
+enum BundledPackStore {
+    static func url(id: String) -> URL? {
+        Bundle.main.url(forResource: id, withExtension: "json",
+                        subdirectory: "exercise-packs")
+    }
+
+    /// 依次尝试候选文件；先按向量库同形解析，再按通用结构解析。
+    /// 空数组（如旧 chitoh 0 题包 "[]")视为失败继续试下一个，不无限转圈。
+    static func parse(candidates: [URL]) -> [PracticeQuestion]? {
+        for url in candidates {
+            guard let data = try? Data(contentsOf: url) else { continue }
+            if let list = try? JSONDecoder().decode([VectorQuestion].self, from: data),
+               !list.isEmpty {
+                return list.map { PracticeQuestion(vector: $0) }
+            }
+            if let list = try? JSONDecoder().decode([PackQuestion].self, from: data) {
+                let mapped = list.compactMap { $0.asPractice }
+                if !mapped.isEmpty { return mapped }
+            }
         }
-        // v10：空数组（如旧 chitoh 0 题包 "[]")落 parseError，不再无限转圈。
-        if let list = try? JSONDecoder().decode([PackQuestion].self, from: data) {
-            questions = list.compactMap { $0.asPractice }
-            if !questions.isEmpty { return }
-        }
-        parseError = "题库包格式无法解析（非标准题目数组），请重新下载或联系维护者。"
+        return nil
     }
 }
 
@@ -226,19 +274,30 @@ struct PackQuestion: Decodable {
     var options: [String]?
     var answer: String?
     var analysis: String?
+    /// v11：题图 SVG（15 包中 2721 题带图，旧版丢弃导致图依赖题无图）
+    var figure: String?
+    var figureNote: String?
+    var source: String?
 
     var asPractice: PracticeQuestion? {
         guard let stem, !stem.isEmpty else { return nil }
         return PracticeQuestion(id: id ?? UUID().uuidString, no: nil, subject: subject ?? "",
                                 chapter: chapter ?? "", type: type ?? "单选", stem: stem,
                                 options: options ?? [], answer: answer ?? "",
-                                analysis: analysis ?? "", score: 0, tags: [], source: nil)
+                                analysis: analysis ?? "", score: 0, tags: [],
+                                source: source, figure: figure, figureNote: figureNote)
     }
 }
 
 struct QuestionListView: View {
     var title: String
     var questions: [PracticeQuestion]
+    /// v11 分页：首屏 100 题，点「加载更多」逐页追加。最大包 1608 题，
+    /// 一次全量建行（每行含公式渲染）会卡死/闪退；小列表不受影响。
+    @State private var visibleCount = 100
+    private var visibleQuestions: [PracticeQuestion] {
+        Array(questions.prefix(visibleCount))
+    }
 
     var body: some View {
         List {
@@ -248,6 +307,9 @@ struct QuestionListView: View {
                            tint: .blue, selected: true)
                     SBChip(text: "客观 \(questions.filter { $0.isObjective }.count) 题", tint: .teal)
                     SBChip(text: "主观 \(questions.filter { !$0.isObjective }.count) 题", tint: .orange)
+                    if visibleCount < questions.count {
+                        SBChip(text: "已显示 \(visibleQuestions.count)/\(questions.count)", tint: .purple)
+                    }
                     Spacer(minLength: 0)
                 }
                 .padding(12)
@@ -256,7 +318,7 @@ struct QuestionListView: View {
             .listRowBackground(Color.clear)
             .listRowSeparator(.hidden)
             .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 2, trailing: 16))
-            ForEach(questions) { q in
+            ForEach(visibleQuestions) { q in
                 NavigationLink(destination: QuestionPracticeView(question: q)) {
                     HStack(alignment: .top, spacing: 12) {
                         SBIconTile(systemImage: "questionmark.circle.fill", tint: .blue, size: 34)
@@ -283,6 +345,21 @@ struct QuestionListView: View {
                 .listRowBackground(Color.clear)
                 .listRowSeparator(.hidden)
                 .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+            }
+            if visibleCount < questions.count {
+                Section {
+                    Button {
+                        visibleCount = min(visibleCount + 100, questions.count)
+                    } label: {
+                        Label("加载更多（还剩 \(questions.count - visibleCount) 题）",
+                              systemImage: "chevron.down.circle.fill")
+                            .frame(maxWidth: .infinity, minHeight: 48)
+                    }
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
+                    .listRowBackground(Color.clear)
+                    .listRowSeparator(.hidden)
+                    .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 16, trailing: 16))
+                }
             }
         }
         .listStyle(.plain)

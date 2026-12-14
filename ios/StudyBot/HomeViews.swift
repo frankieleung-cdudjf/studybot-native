@@ -14,8 +14,9 @@ struct HomeView: View {
     @EnvironmentObject private var store: DataStore
     @EnvironmentObject private var favorites: FavoritesStore
     @State private var query = ""
-    @State private var showPhotoSolve = false
-    @State private var photoSource: PhotoSource = .library
+    /// v11：单状态驱动拍照解题 sheet。旧版 photoSource + showPhotoSolve
+    /// 双状态同帧改，sheet 内容可能读到旧 source——点「拍照」却弹相册。
+    @State private var photoSolveSource: PhotoSource?
     @State private var showExamList = false
     @State private var showStats = false
     @FocusState private var searchFocused: Bool
@@ -118,8 +119,9 @@ struct HomeView: View {
             .floatingTabClearance()
             .background(GlassBackground())
             .toolbar(.hidden, for: .navigationBar)
-            .sheet(isPresented: $showPhotoSolve) {
-                PhotoSolveView(source: photoSource)
+            .sheet(item: $photoSolveSource) { source in
+                PhotoSolveView(source: source)
+                    .id(source.id)
             }
             .sheet(isPresented: $showExamList) {
                 ExamListView()
@@ -158,10 +160,10 @@ struct HomeView: View {
             .accessibilityLabel("StudyBot")
             Spacer()
             Menu {
-                Button { photoSource = .camera; showPhotoSolve = true } label: {
+                Button { photoSolveSource = .camera } label: {
                     Label("拍照", systemImage: "camera.fill")
                 }
-                Button { photoSource = .library; showPhotoSolve = true } label: {
+                Button { photoSolveSource = .library } label: {
                     Label("相册", systemImage: "photo.fill")
                 }
             } label: {
@@ -441,10 +443,10 @@ struct HomeView: View {
             }
 
             Menu {
-                Button { photoSource = .camera; showPhotoSolve = true } label: {
+                Button { photoSolveSource = .camera } label: {
                     Label("拍照", systemImage: "camera.fill")
                 }
-                Button { photoSource = .library; showPhotoSolve = true } label: {
+                Button { photoSolveSource = .library } label: {
                     Label("相册", systemImage: "photo.fill")
                 }
             } label: {
@@ -1114,7 +1116,11 @@ struct FormulaSearchView: View {
 // R5 旧版无加载态、无重试、无结果页。现为完整状态机：未配 Key / 就绪 /
 //    解题中（防重复点击）/ 报错可重试 / 结果按答题卡标准分段呈现。
 
-enum PhotoSource { case camera, library }
+/// v11：Identifiable 供 sheet(item:) 单状态驱动，杜绝双状态竞态。
+enum PhotoSource: String, Identifiable {
+    case camera, library
+    var id: String { rawValue }
+}
 
 /// 一条追问及其解答（结果页下方展示，原解答不被覆盖）
 struct PhotoFollowUpItem: Identifiable {
@@ -1133,8 +1139,9 @@ struct PhotoSolveView: View {
     @State private var pendingImage: UIImage?
     /// 框选页展示的正向图（已纠方向+压长边，裁剪坐标与解题图一致）
     @State private var cropSourceImage: UIImage?
-    @State private var pickerSource: PhotoSource
-    @State private var showPicker = false
+    /// v11：当前要弹的选择器来源（nil = 不弹），sheet(item:) 单状态驱动；
+    /// 旧版 pickerSource + showPicker 双状态，「再拍一页」会沿用旧来源变相册。
+    @State private var activePicker: PhotoSource?
     @State private var didPresentPicker = false
     @State private var cameraDenied = false
     @State private var cameraUnavailable = false
@@ -1150,7 +1157,6 @@ struct PhotoSolveView: View {
 
     init(source: PhotoSource) {
         self.source = source
-        _pickerSource = State(initialValue: source)
     }
 
     private var hasKey: Bool {
@@ -1197,15 +1203,18 @@ struct PhotoSolveView: View {
                 // 只弹一次选择器：取消后视图再次出现不再重弹（修 R2）。
                 guard !didPresentPicker else { return }
                 didPresentPicker = true
-                presentPicker()
+                presentPicker(source: source)
             }
-            .sheet(isPresented: $showPicker) {
-                if pickerSource == .library {
-                    PhotoPickerView(image: $pendingImage, message: $statusMessage)
-                } else {
-                    CameraPickerView(image: $pendingImage, denied: $cameraDenied,
-                                     message: $statusMessage)
+            .sheet(item: $activePicker) { picker in
+                Group {
+                    if picker == .library {
+                        PhotoPickerView(image: $pendingImage, message: $statusMessage)
+                    } else {
+                        CameraPickerView(image: $pendingImage, denied: $cameraDenied,
+                                         message: $statusMessage)
+                    }
                 }
+                .id(picker.id)
             }
             .alert("无法使用相机", isPresented: $cameraDenied) {
                 Button("去设置开启") {
@@ -1219,8 +1228,7 @@ struct PhotoSolveView: View {
             }
             .alert("此设备没有相机", isPresented: $cameraUnavailable) {
                 Button("改用相册") {
-                    pickerSource = .library
-                    showPicker = true
+                    presentPicker(source: .library)
                 }
                 Button("取消", role: .cancel) {}
             } message: {
@@ -1324,7 +1332,8 @@ struct PhotoSolveView: View {
                 // 结果页底部：再拍一页（主）+ 问问题
                 HStack(spacing: 12) {
                     Button {
-                        presentPicker()
+                        // v11：再拍一页强制相机，不沿用上次来源（旧版选过相册就变相册）
+                        presentPicker(source: .camera)
                     } label: {
                         Label("再拍一页", systemImage: "camera.fill")
                             .frame(maxWidth: .infinity, minHeight: 48)
@@ -1356,10 +1365,25 @@ struct PhotoSolveView: View {
                     .frame(maxWidth: .infinity, minHeight: 48)
                     .buttonStyle(GlassProminentButtonStyle())
                     .disabled(image == nil || isSolving || !hasKey)
-                    Button("重新选择照片") { presentPicker() }
-                        .frame(maxWidth: .infinity, minHeight: 44)
+                    // v11：重新选择明确给拍照/相册两入口，不猜上次来源
+                    HStack(spacing: 12) {
+                        Button {
+                            presentPicker(source: .camera)
+                        } label: {
+                            Label("拍照", systemImage: "camera.fill")
+                                .frame(maxWidth: .infinity, minHeight: 44)
+                        }
                         .buttonStyle(.bordered)
                         .disabled(isSolving)
+                        Button {
+                            presentPicker(source: .library)
+                        } label: {
+                            Label("相册", systemImage: "photo.fill")
+                                .frame(maxWidth: .infinity, minHeight: 44)
+                        }
+                        .buttonStyle(.bordered)
+                        .disabled(isSolving)
+                    }
                 }
             }
         }
@@ -1423,8 +1447,10 @@ struct PhotoSolveView: View {
         .presentationDetents([.medium, .large])
     }
 
-    private func presentPicker() {
-        if pickerSource == .camera {
+    /// v11：来源显式传参，单状态 activePicker 驱动 sheet(item:)；
+    /// 相机不可用/无权限提示保留，取消后 activePicker 自动回 nil 可重选。
+    private func presentPicker(source: PhotoSource) {
+        if source == .camera {
             guard UIImagePickerController.isSourceTypeAvailable(.camera) else {
                 cameraUnavailable = true
                 return
@@ -1432,11 +1458,11 @@ struct PhotoSolveView: View {
             // 权限提前申请：无权限不弹相机，直接提示去设置
             CameraPickerView.requestAccess { granted in
                 Task { @MainActor in
-                    if granted { showPicker = true } else { cameraDenied = true }
+                    if granted { activePicker = .camera } else { cameraDenied = true }
                 }
             }
         } else {
-            showPicker = true
+            activePicker = .library
         }
     }
 
