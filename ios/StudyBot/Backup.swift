@@ -328,7 +328,7 @@ enum BackupEngine {
         var local = ""
         if !d.localQuestions.isEmpty {
             let items = d.localQuestions.map { q in
-                "{\"id\":\(esc(q.id)),\"subject\":\(esc(q.subject)),\"type\":\(esc(q.type)),\"stem\":\(esc(q.stem)),\"options\":\(strArray(q.options)),\"answer\":\(esc(q.answer)),\"analysis\":\(esc(q.analysis)),\"score\":\(String(format: \"%.2f\", q.score)),\"tags\":\(strArray(q.tags)),\"checkpointTags\":\(strArray(q.checkpointTags)),\"ingestedAtEpochMs\":\(q.ingestedAtEpochMs),\"selfMadeAnswer\":\(q.selfMadeAnswer),\"figureNote\":\(esc(q.figureNote ?? \"\")),\"matchExcluded\":\(q.matchExcluded)}"
+                "{\"id\":\(esc(q.id)),\"subject\":\(esc(q.subject)),\"type\":\(esc(q.type)),\"stem\":\(esc(q.stem)),\"options\":\(strArray(q.options)),\"answer\":\(esc(q.answer)),\"analysis\":\(esc(q.analysis)),\"score\":\(String(format: \"%.2f\", q.score)),\"tags\":\(strArray(q.tags)),\"checkpointTags\":\(strArray(q.checkpointTags)),\"ingestedAtEpochMs\":\(q.ingestedAtEpochMs),\"selfMadeAnswer\":\(q.selfMadeAnswer),\"figureNote\":\(esc(q.figureNote ?? String())),\"matchExcluded\":\(q.matchExcluded)}"
             }.joined(separator: ",")
             local = ",\"localQuestions\":[\(items)]"
         }
