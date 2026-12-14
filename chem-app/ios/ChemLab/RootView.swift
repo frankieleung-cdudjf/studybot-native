@@ -19,6 +19,9 @@ struct RootView: View {
                     .navigationDestination(for: Experiment.self) {
                         ExperimentDetailView(item: $0)
                     }
+                    .navigationDestination(for: Reaction.self) {
+                        ReactionDetailView(item: $0)
+                    }
             }
             .tabItem { Label("化合物", systemImage: "flask.fill") }
             .tag(1)
@@ -26,6 +29,12 @@ struct RootView: View {
                 ExperimentsView()
                     .navigationDestination(for: Experiment.self) {
                         ExperimentDetailView(item: $0)
+                    }
+                    .navigationDestination(for: Compound.self) {
+                        CompoundDetailView(item: $0)
+                    }
+                    .navigationDestination(for: Reaction.self) {
+                        ReactionDetailView(item: $0)
                     }
             }
             .tabItem { Label("实验", systemImage: "testtube.2") }
@@ -38,6 +47,9 @@ struct RootView: View {
                     .navigationDestination(for: Experiment.self) {
                         ExperimentDetailView(item: $0)
                     }
+                    .navigationDestination(for: Reaction.self) {
+                        ReactionDetailView(item: $0)
+                    }
             }
                 .tabItem { Label("周期表", systemImage: "square.grid.3x3.fill") }
                 .tag(3)
@@ -48,6 +60,9 @@ struct RootView: View {
                     }
                     .navigationDestination(for: Experiment.self) {
                         ExperimentDetailView(item: $0)
+                    }
+                    .navigationDestination(for: Reaction.self) {
+                        ReactionDetailView(item: $0)
                     }
             }
             .tabItem { Label("收藏", systemImage: "star.fill") }

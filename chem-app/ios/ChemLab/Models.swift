@@ -144,6 +144,8 @@ struct Compound: Identifiable, Hashable, Decodable {
     var safety: String = ""
     var commonReactions: [EquationItem] = []
     var ionicReactions: [EquationItem] = []
+    /// 俗名/别名（数据可选；缺失时用 SubstanceAliases 内置俗名表兜底）
+    var aliases: [String] = []
 
     enum CodingKeys: String, CodingKey {
         case id, name, formula, english, category, molarMass
@@ -155,6 +157,7 @@ struct Compound: Identifiable, Hashable, Decodable {
         case safety, safetyNotes
         case commonReactions, reactions, reactionEquations, equations
         case ionicReactions, ionicEquations, ionic
+        case aliases, commonNames, nicknames, alias
     }
 
     init(from decoder: Decoder) throws {
@@ -178,6 +181,21 @@ struct Compound: Identifiable, Hashable, Decodable {
         safety = c.flexibleText(anyOf: [.safety, .safetyNotes])
         commonReactions = c.equationItems(anyOf: [.commonReactions, .reactions, .reactionEquations, .equations])
         ionicReactions = c.equationItems(anyOf: [.ionicReactions, .ionicEquations, .ionic])
+        aliases = []
+        for key in [CodingKeys.aliases, .commonNames, .nicknames, .alias] {
+            if let list = (try? c.decodeIfPresent([String].self, forKey: key)) ?? nil,
+               !list.isEmpty {
+                aliases = list; break
+            }
+            let single = c.flexibleText(key)
+            if !single.isEmpty {
+                aliases = single.components(
+                    separatedBy: CharacterSet(charactersIn: "、，,；;"))
+                    .map { $0.trimmingCharacters(in: .whitespaces) }
+                    .filter { !$0.isEmpty }
+                break
+            }
+        }
     }
 }
 
@@ -206,6 +224,22 @@ struct Experiment: Identifiable, Hashable, Decodable {
         case steps, phenomena, conclusion, errors, safety, examPoints
         case equations, reactionEquations, equation, reactions
         case ionicEquations, ionicEquation, ionic
+    }
+
+    init(id: String, name: String, category: String, level: Int = 1,
+         purpose: String = "", principle: String = "",
+         apparatus: [String] = [], steps: [String] = [],
+         phenomena: String = "", conclusion: String = "",
+         errors: String = "", safety: String = "",
+         examPoints: [String] = [],
+         equations: [EquationItem] = [], ionicEquations: [EquationItem] = []) {
+        self.id = id; self.name = name; self.category = category
+        self.level = level; self.purpose = purpose; self.principle = principle
+        self.apparatus = apparatus; self.steps = steps
+        self.phenomena = phenomena; self.conclusion = conclusion
+        self.errors = errors; self.safety = safety
+        self.examPoints = examPoints
+        self.equations = equations; self.ionicEquations = ionicEquations
     }
 
     init(from decoder: Decoder) throws {
@@ -240,10 +274,26 @@ struct Reaction: Identifiable, Hashable, Decodable {
     var examPoints: [String]
     var ionicEquation: String = ""
     var phenomenon: String = ""
+    /// 焓变文本（如 "-571.6 kJ·mol⁻¹"）与吸放热标注，数据可选；
+    /// 缺失时反应详情页用精选热化学数据/定性判断兜底，不编造数值。
+    var deltaH: String = ""
+    var heatType: String = ""
+
+    init(id: String, category: String, type: String, equation: String,
+         condition: String, description: String, examPoints: [String],
+         ionicEquation: String = "", phenomenon: String = "",
+         deltaH: String = "", heatType: String = "") {
+        self.id = id; self.category = category; self.type = type
+        self.equation = equation; self.condition = condition
+        self.description = description; self.examPoints = examPoints
+        self.ionicEquation = ionicEquation; self.phenomenon = phenomenon
+        self.deltaH = deltaH; self.heatType = heatType
+    }
 
     enum CodingKeys: String, CodingKey {
         case id, category, type, equation, condition, description, examPoints
         case ionicEquation, ionic, phenomenon, phenomena
+        case deltaH, enthalpyChange, heat, heatType, exothermic
     }
 
     init(from decoder: Decoder) throws {
@@ -257,6 +307,8 @@ struct Reaction: Identifiable, Hashable, Decodable {
         examPoints = c.strings(.examPoints)
         ionicEquation = c.flexibleText(anyOf: [.ionicEquation, .ionic])
         phenomenon = c.flexibleText(anyOf: [.phenomenon, .phenomena])
+        deltaH = c.flexibleText(anyOf: [.deltaH, .enthalpyChange, .heat])
+        heatType = c.flexibleText(anyOf: [.heatType, .exothermic])
     }
 }
 

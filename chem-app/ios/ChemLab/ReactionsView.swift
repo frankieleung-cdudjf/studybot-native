@@ -38,24 +38,32 @@ struct ReactionsView: View {
     }
 
     private var filtered: [Reaction] {
-        store.data.reactions.filter { item in
+        // 俗名/物质命中只算一次（预计算化学式键集合），避免逐条反应重复全表搜索
+        let hitKeys: Set<String> = query.isEmpty ? [] : Set(
+            SubstanceSearch.search(query, in: store.data.compounds, limit: 3)
+                .filter { $0.score >= 84 }
+                .flatMap { SubstanceAliases.formulaKeys(for: $0.compound) })
+        return store.data.reactions.filter { item in
             inScope(item)
                 && (category == "全部" || item.category == category)
                 && (type == "全部" || item.type == type)
-                && DataStore.matches(query, in: [item.equation, item.description,
+                && (DataStore.matches(query, in: [item.equation, item.description,
                                                  item.type, item.category, item.condition])
+                    || (!hitKeys.isEmpty
+                        && !EquationResolver.species(in: item.equation)
+                            .isDisjoint(with: hitKeys)))
         }
     }
 
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
-                CapsuleSearchField(placeholder: "搜方程式 / 物质，如 Fe、酯化", text: $query)
+                CapsuleSearchField(placeholder: "搜方程式 / 物质 / 俗名，如 Fe、纯碱、酯化", text: $query)
                 ChipRow(options: ["全部", "无机", "有机"], selection: $scope)
                 ChipRow(options: categories, selection: $category)
                 ChipRow(options: types, selection: $type)
                 HStack {
-                    Text("共 \(filtered.count) 条方程式 · 条件在等号上方")
+                    Text("共 \(filtered.count) 条方程式 · 条件在等号上方 · 点开看详情与例题")
                         .font(.footnote).foregroundStyle(.secondary)
                     Spacer()
                     if !query.isEmpty || scope != "全部" || category != "全部" || type != "全部" {
@@ -78,8 +86,11 @@ struct ReactionsView: View {
                             : "换个关键词或筛选条件试试。")
                 } else {
                     ForEach(Array(filtered.enumerated()), id: \.element.id) { index, item in
-                        ReactionCard(item: item)
-                            .staggered(index)
+                        NavigationLink(value: item) {
+                            ReactionCard(item: item)
+                        }
+                        .buttonStyle(PressableStyle(scale: 0.98))
+                        .staggered(index)
                     }
                 }
             }
@@ -116,13 +127,7 @@ struct ReactionCard: View {
                     store.toggleReaction(item.id)
                 }
             }
-            if !item.ionicEquation.isEmpty {
-                HStack(spacing: 8) {
-                    TagChip(text: "离子方程式")
-                    EquationText(item: EquationItem(equation: item.ionicEquation),
-                                 fontSize: 16)
-                }
-            }
+            IonicInlineView(result: IonicEquationResolver.resolve(item))
             HStack(spacing: 8) {
                 if !item.category.isEmpty { TagChip(text: item.category) }
                 if !item.type.isEmpty {
@@ -136,6 +141,13 @@ struct ReactionCard: View {
                     .foregroundStyle(.secondary)
                     .lineSpacing(3)
                     .fixedSize(horizontal: false, vertical: true)
+            }
+            HStack(spacing: 4) {
+                Spacer()
+                Text("反应详情：离子式 · 系数比 · 吸放热 · 3D · 例题")
+                    .font(.caption.weight(.bold)).foregroundStyle(Theme.teal)
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.bold)).foregroundStyle(.secondary)
             }
             if !item.examPoints.isEmpty {
                 Divider()

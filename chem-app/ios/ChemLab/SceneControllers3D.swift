@@ -1246,6 +1246,10 @@ struct ExperimentScene3DView: UIViewRepresentable {
         view.isPlaying = false
         view.rendersContinuously = false
         view.delegate = nil
+        view.scene = nil
+        view.pointOfView = nil
+        coordinator.experiment = nil
+        coordinator.sceneView = nil
     }
 }
 
@@ -1308,6 +1312,11 @@ struct MoleculeScene3DView: UIViewRepresentable {
         view.isPlaying = false
         view.rendersContinuously = false
         view.delegate = nil
+        view.scene = nil
+        view.pointOfView = nil
+        coordinator.molecule = nil
+        coordinator.onSelectAtom = nil
+        coordinator.sceneView = nil
     }
 }
 
@@ -1358,5 +1367,10 @@ private struct VirtualScene3DRepresentable: UIViewRepresentable {
         view.isPlaying = false
         view.rendersContinuously = false
         view.delegate = nil
+        view.scene = nil
+        view.pointOfView = nil
+        coordinator.virtual = nil
+        coordinator.virtualID = nil
+        coordinator.sceneView = nil
     }
 }

@@ -182,6 +182,7 @@ struct ExperimentDetailView: View {
         .bottomTabClearance()
         .navigationTitle("实验详情")
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear { ProgressStore.shared.markViewedExperiment(item.id) }
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 StarButton(isFavorite: store.isFavExperiment(item.id)) {

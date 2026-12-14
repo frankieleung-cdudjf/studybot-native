@@ -92,6 +92,8 @@ func buildSceneComponents(_ item: Experiment) -> [SceneComponent] {
 
 struct Experiment3DView: View {
     var item: Experiment
+    /// 反应 3D 场景等合成实验的配置覆盖（nil 时用 111 实验目录配置）
+    var configOverride: ExperimentSceneConfig? = nil
     @EnvironmentObject private var store: DataStore
     @Environment(\.scenePhase) private var scenePhase
     @State private var resetToken = 0
@@ -107,7 +109,7 @@ struct Experiment3DView: View {
     @State private var fullscreen = false
 
     private var config: ExperimentSceneConfig {
-        Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
+        configOverride ?? Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
             template: "testTube", phenomenon: "colorChange", colorStart: 0x14B8A6, colorEnd: 0x0EA5E9,
             particleLabel: "反应粒子", paramName: "温度", paramUnit: "℃",
             paramMin: 20, paramMax: 100, paramDefault: 40)

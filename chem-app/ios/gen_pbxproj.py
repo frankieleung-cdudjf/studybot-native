@@ -34,8 +34,17 @@ SWIFT_FILES = [
     "SceneControllers3D.swift",
     "ChemCalculators.swift", "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift",
     "ChemEquations.swift", "TopicsView.swift",
+    "SubstanceCenter.swift", "Questions.swift",
+    "IonicEquations.swift", "SettingsProgress.swift",
 ]
 RESOURCE_FILES = ["chem-data.json", "calc-topics.json"]  # 位于 ChemLab/Resources/
+# 题库文件由并行 lane 产出：合并带入 Resources 后重跑本脚本即自动注册打包；
+# 文件缺失时不注册（App 内置精选例题兜底），不阻断工程生成。
+OPTIONAL_RESOURCE_FILES = ["chem-questions.json"]
+RESOURCE_FILES = RESOURCE_FILES + [
+    f for f in OPTIONAL_RESOURCE_FILES
+    if os.path.exists(os.path.join(RES, f))
+]
 TEXTURES_DIR = "Textures3D"  # ChemLab/Resources/Textures3D/ 文件夹引用（PBR 贴图）
 MODELS_DIR = "Models3D"  # ChemLab/Resources/Models3D/ 文件夹引用（OBJ 模型）
 

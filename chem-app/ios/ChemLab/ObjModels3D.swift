@@ -89,6 +89,7 @@ struct ObjTemplate {
 
 enum ObjModelStore {
     private static var cache: [String: ObjTemplate?] = [:]
+    static func clearCache() { cache.removeAll() }
 
     static func bundleURL(_ file: String) -> URL? {
         let base = (file as NSString).deletingPathExtension
@@ -121,6 +122,7 @@ enum ObjModelStore {
         } else {
             NSLog("[ChemObj3D] OBJ load failed %@", file)
         }
+        if cache.count > 48 { cache.removeAll() }
         cache[key] = result
         return result
     }

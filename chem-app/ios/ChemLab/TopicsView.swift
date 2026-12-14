@@ -246,6 +246,13 @@ struct BuiltinTopicDetailView: View {
         .bottomTabClearance()
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                StarButton(isFavorite: store.isFavTopic("builtin:" + topic.id)) {
+                    store.toggleTopic("builtin:" + topic.id)
+                }
+            }
+        }
     }
 
     private var hero: some View {
@@ -348,6 +355,7 @@ struct BuiltinTopicDetailView: View {
 // MARK: lane1 通用专题渲染
 
 struct DataTopicDetailView: View {
+    @EnvironmentObject private var store: DataStore
     var topic: ChemTopic
     var body: some View {
         ScrollView {
@@ -370,6 +378,13 @@ struct DataTopicDetailView: View {
         .bottomTabClearance()
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                StarButton(isFavorite: store.isFavTopic("data:" + topic.id)) {
+                    store.toggleTopic("data:" + topic.id)
+                }
+            }
+        }
     }
 }
 
@@ -883,6 +898,13 @@ struct CalcTopicDetailView: View {
         .bottomTabClearance()
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                StarButton(isFavorite: store.isFavTopic("calc:" + topic.id)) {
+                    store.toggleTopic("calc:" + topic.id)
+                }
+            }
+        }
     }
 
     private var hero: some View {

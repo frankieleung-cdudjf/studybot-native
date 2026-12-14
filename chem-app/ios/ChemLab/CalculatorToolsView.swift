@@ -80,6 +80,19 @@ struct CalculatorView: View {
                 header.staggered(0)
                 CapsuleSearchField(placeholder: "搜工具：配平、pH、滴定、晶胞…", text: $query)
                     .staggered(1)
+                VStack(spacing: 12) {
+                    NavigationLink { FormulasView() } label: {
+                        toolRow(title: "计算公式速查",
+                                subtitle: "物质的量、浓度、平衡、电化学公式",
+                                icon: "function", index: 2)
+                    }.buttonStyle(PressableStyle(scale: 0.98))
+                    NavigationLink { CalcTopicsListView() } label: {
+                        toolRow(title: "计算专题",
+                                subtitle: "\(CalcTopicsStore.shared.topics.count) 个专题：晶胞、K 与 Ksp、守恒法…",
+                                icon: "list.bullet.clipboard.fill", index: 4)
+                    }.buttonStyle(PressableStyle(scale: 0.98))
+                }
+                .staggered(1)
                 if showMolar {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionTitle(title: "基础")

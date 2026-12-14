@@ -20,7 +20,19 @@ enum EquationParser {
         var reversible: Bool
     }
 
+    private static var parseCache: [String: Parsed] = [:]
+    static func clearParseCache() { parseCache.removeAll() }
+
     static func parse(equation raw: String, condition given: String = "") -> Parsed {
+        let cacheKey = raw + "|" + given
+        if let cached = parseCache[cacheKey] { return cached }
+        let result = parseUncached(equation: raw, condition: given)
+        if parseCache.count > 1024 { parseCache.removeAll() }
+        parseCache[cacheKey] = result
+        return result
+    }
+
+    private static func parseUncached(equation raw: String, condition given: String = "") -> Parsed {
         var text = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         for tail in ["。", "；", ";"] where text.hasSuffix(tail) { text.removeLast() }
         var condition = given.trimmingCharacters(in: .whitespaces)
@@ -182,6 +194,11 @@ struct EquationListSection: View {
                                     .foregroundStyle(.secondary).lineSpacing(3)
                                     .fixedSize(horizontal: false, vertical: true)
                             }
+                        }
+                        if !item.kind.contains("离子"), !item.kind.contains("电极") {
+                            IonicInlineView(result: IonicEquationResolver.resolve(
+                                equation: item.equation, condition: item.condition,
+                                type: item.kind))
                         }
                     }
                     .padding(12)

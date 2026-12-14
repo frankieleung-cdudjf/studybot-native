@@ -34,6 +34,10 @@
 		AB67E16D5D298DCA2B663A4A = {isa = PBXBuildFile; fileRef = EF5DCC5443B80982EE3B9F44; };
 		14F1A073E3AB9FED71F18C3C = {isa = PBXBuildFile; fileRef = E5952C5E64123017B93C8986; };
 		A230222E34AA48491827F239 = {isa = PBXBuildFile; fileRef = 1EAE1C77BF1D8D5843CE90A3; };
+		A3655FFA25A865780C3F55D2 = {isa = PBXBuildFile; fileRef = 3E09A27D769420F96DAF4AC9; };
+		E9E776FB8589D110476B3F74 = {isa = PBXBuildFile; fileRef = 4CAD2E38220037F5303C249E; };
+		92AD69A22148C2783F589629 = {isa = PBXBuildFile; fileRef = 7A8500F11398B20DBC849FD8; };
+		0EAD6824ADCC804314076120 = {isa = PBXBuildFile; fileRef = DC702DA1494423F65B98B26E; };
 		F1F2DE812BC8C7441F1948A3 = {isa = PBXBuildFile; fileRef = 2EE9278DC28926A8A6C8B178; };
 		711FE4CE244449A61D4AE884 = {isa = PBXBuildFile; fileRef = A059BE8A5C36168A4E1C4E95; };
 		1E502299B44BE687F2251315 = {isa = PBXBuildFile; fileRef = 4289C7042C9411EB5EBF9D36; };
@@ -69,6 +73,10 @@
 		EF5DCC5443B80982EE3B9F44 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorToolsView.swift; path = CalculatorToolsView.swift; sourceTree = "<group>"; };
 		E5952C5E64123017B93C8986 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemEquations.swift; path = ChemEquations.swift; sourceTree = "<group>"; };
 		1EAE1C77BF1D8D5843CE90A3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TopicsView.swift; path = TopicsView.swift; sourceTree = "<group>"; };
+		3E09A27D769420F96DAF4AC9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubstanceCenter.swift; path = SubstanceCenter.swift; sourceTree = "<group>"; };
+		4CAD2E38220037F5303C249E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Questions.swift; path = Questions.swift; sourceTree = "<group>"; };
+		7A8500F11398B20DBC849FD8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = IonicEquations.swift; path = IonicEquations.swift; sourceTree = "<group>"; };
+		DC702DA1494423F65B98B26E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsProgress.swift; path = SettingsProgress.swift; sourceTree = "<group>"; };
 		2EE9278DC28926A8A6C8B178 = {isa = PBXFileReference; lastKnownFileType = text.json; name = chem-data.json; path = chem-data.json; sourceTree = "<group>"; };
 		A059BE8A5C36168A4E1C4E95 = {isa = PBXFileReference; lastKnownFileType = text.json; name = calc-topics.json; path = calc-topics.json; sourceTree = "<group>"; };
 		7E47CCBB5EC10BDDB8E1A368 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -132,6 +140,10 @@
 				EF5DCC5443B80982EE3B9F44,
 				E5952C5E64123017B93C8986,
 				1EAE1C77BF1D8D5843CE90A3,
+				3E09A27D769420F96DAF4AC9,
+				4CAD2E38220037F5303C249E,
+				7A8500F11398B20DBC849FD8,
+				DC702DA1494423F65B98B26E,
 				7E47CCBB5EC10BDDB8E1A368,
 				36E97B29421E4BC828A2B044,
 				4289C7042C9411EB5EBF9D36,
@@ -243,6 +255,10 @@
 				AB67E16D5D298DCA2B663A4A,
 				14F1A073E3AB9FED71F18C3C,
 				A230222E34AA48491827F239,
+				A3655FFA25A865780C3F55D2,
+				E9E776FB8589D110476B3F74,
+				92AD69A22148C2783F589629,
+				0EAD6824ADCC804314076120,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

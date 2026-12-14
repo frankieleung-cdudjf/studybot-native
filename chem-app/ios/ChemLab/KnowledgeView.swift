@@ -234,6 +234,8 @@ struct KnowledgeView: View {
 
 struct KnowledgePointDetailView: View {
     var point: KnowledgePoint
+    var book: String = ""
+    var chapter: String = ""
 
     var body: some View {
         ScrollView {
@@ -246,6 +248,13 @@ struct KnowledgePointDetailView: View {
                         .font(.title2.bold())
                         .foregroundStyle(.white)
                         .fixedSize(horizontal: false, vertical: true)
+                    if !book.isEmpty || !chapter.isEmpty {
+                        Text([book, chapter].filter { !$0.isEmpty }
+                                .joined(separator: " · "))
+                            .font(.footnote)
+                            .foregroundStyle(.white.opacity(0.88))
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
                 .padding(20)
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -264,6 +273,13 @@ struct KnowledgePointDetailView: View {
                                    title: "这个考点的内容待补充",
                                    message: "数据文件更新后，这里会显示概览与核心要点。")
                 }
+
+                QuestionSectionView(
+                    subtitle: "按考点「\(point.name)」匹配 · 选择题点选判对错，解答题分步展开",
+                    questions: QuestionStore.shared.forCheckpoint(
+                        name: point.name, chapter: chapter),
+                    generalFallback: QuestionStore.shared.general())
+                    .staggered(3)
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
@@ -272,5 +288,6 @@ struct KnowledgePointDetailView: View {
         .bottomTabClearance()
         .navigationTitle("考点详情")
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear { ProgressStore.shared.markViewedCheckpoint(point.name) }
     }
 }

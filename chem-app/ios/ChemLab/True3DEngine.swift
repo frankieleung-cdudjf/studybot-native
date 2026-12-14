@@ -37,7 +37,10 @@ enum Chem3D {
     // MARK: 贴图加载（Bundle/Textures3D 文件夹引用，兼容平铺与 Resources 子目录）
     private static var imageCache: [String: UIImage?] = [:]
     static func textureImage(_ fileName: String) -> UIImage? {
-        if let cached = imageCache[fileName] { return cached }
+        // 缓存键含降采样档位，切换画质后自动按新档位重建
+        let maxDim = RenderSettings.shared.textureMaxDimension
+        let key = "\(fileName)@\(Int(maxDim))"
+        if let cached = imageCache[key] { return cached }
         let base = (fileName as NSString).deletingPathExtension
         let ext = (fileName as NSString).pathExtension
         var found: UIImage? = nil
@@ -48,8 +51,36 @@ enum Chem3D {
             }
         }
         if found == nil { found = UIImage(named: fileName) }
-        imageCache[fileName] = found
+        if let img = found { found = downsample(img, maxDimension: maxDim) }
+        if imageCache.count > 64 { imageCache.removeAll() }
+        imageCache[key] = found
         return found
+    }
+
+    /// 纹理降采样：长边超过档位上限时等比缩小，降显存与发热
+    static func downsample(_ image: UIImage, maxDimension: CGFloat) -> UIImage {
+        let size = image.size
+        let longest = max(size.width, size.height) * image.scale
+        guard longest > maxDimension, longest > 0 else { return image }
+        let ratio = maxDimension / longest
+        let target = CGSize(width: max(size.width * ratio, 1),
+                            height: max(size.height * ratio, 1))
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        format.opaque = false
+        return UIGraphicsImageRenderer(size: target, format: format).image { _ in
+            image.draw(in: CGRect(origin: .zero, size: target))
+        }
+    }
+
+    /// 释放全部模型/解析缓存（设置页手动、内存警告、切换画质时调用）
+    static func clearAllCaches() {
+        imageCache.removeAll()
+        materialCache.removeAll()
+        GeoCache.clear()
+        LabelKit.clearCache()
+        ObjModelStore.clearCache()
+        EquationParser.clearParseCache()
     }
     static var environmentImage: UIImage? { textureImage("environment_lab.png") }
 
@@ -225,11 +256,11 @@ enum Chem3D {
         camera.fieldOfView = 40
         camera.zNear = 0.1
         camera.zFar = 80
-        camera.wantsHDR = true
+        camera.wantsHDR = RenderSettings.shared.hdrEnabled
         camera.exposureOffset = 0.05
         camera.minimumExposure = -0.6
         camera.maximumExposure = 1.4
-        camera.bloomIntensity = 0.32
+        camera.bloomIntensity = RenderSettings.shared.hdrEnabled ? 0.32 : 0
         camera.bloomThreshold = 0.82
         camera.bloomBlurRadius = 7
         camera.vignettingIntensity = 0.28
@@ -245,12 +276,13 @@ enum Chem3D {
         key.type = .directional
         key.intensity = 1250
         key.color = uiColor(0xFFF2E0)
-        key.castsShadow = true
+        key.castsShadow = RenderSettings.shared.effectiveShadows
         key.shadowMode = .deferred
-        key.shadowMapSize = CGSize(width: 2048, height: 2048)
+        let shadowSize = RenderSettings.shared.shadowMapSize
+        key.shadowMapSize = CGSize(width: shadowSize, height: shadowSize)
         key.shadowRadius = 4
         key.shadowBias = 0.004
-        key.shadowSampleCount = 16
+        key.shadowSampleCount = RenderSettings.shared.effectiveLOD >= 2 ? 16 : 8
         key.shadowColor = UIColor(white: 0, alpha: 0.42)
         key.orthographicScale = 6.0
         key.zNear = 1
@@ -301,10 +333,12 @@ enum Chem3D {
         view.pointOfView = stage.cameraNode
         view.allowsCameraControl = interactive
         view.autoenablesDefaultLighting = false
-        view.antialiasingMode = antialiasing
+        let aaCap = RenderSettings.shared.antialiasingCap
+        view.antialiasingMode = aaCap >= 4 ? antialiasing
+            : (aaCap >= 2 ? .multisampling2X : .none)
         view.isJitteringEnabled = false
         view.backgroundColor = uiColor(deepHex)
-        view.preferredFramesPerSecond = 60
+        view.preferredFramesPerSecond = RenderSettings.shared.effectiveFPS
         view.showsStatistics = false
         if interactive {
             view.defaultCameraController.interactionMode = .orbitTurntable
@@ -337,9 +371,16 @@ enum Chem3D {
 
 enum GeoCache {
     private static var cache: [String: SCNGeometry] = [:]
+    static func clear() { cache.removeAll() }
+    /// LOD：按画质档缩放几何段数（低档大幅减面，防发烫）
+    static func lodSegments(_ base: Int, minimum: Int = 10) -> Int {
+        max(minimum, Int((Double(base) * RenderSettings.shared.segmentScale)
+            .rounded()))
+    }
     static func get(_ key: String, _ make: () -> SCNGeometry) -> SCNGeometry {
         if let g = cache[key] { return g }
         let g = make()
+        if cache.count > 512 { cache.removeAll() }
         cache[key] = g
         return g
     }
@@ -351,27 +392,30 @@ enum GeoCache {
     }
 
     static func sphere(radius: Double, segments: Int = 48) -> SCNGeometry {
-        get("sph\(radius)-\(segments)") {
+        let seg = lodSegments(segments)
+        return get("sph\(radius)-\(seg)") {
             let s = SCNSphere(radius: CGFloat(radius))
-            s.segmentCount = segments
+            s.segmentCount = seg
             s.isGeodesic = false
             return s
         }
     }
     static func unitSphere(segments: Int = 56) -> SCNGeometry { sphere(radius: 1, segments: segments) }
     static func cylinder(radius: Double, height: Double, radial: Int = 72) -> SCNGeometry {
-        get("cyl\(radius)-\(height)-\(radial)") {
+        let seg = lodSegments(radial)
+        return get("cyl\(radius)-\(height)-\(seg)") {
             let c = SCNCylinder(radius: CGFloat(radius), height: CGFloat(height))
-            c.radialSegmentCount = radial
+            c.radialSegmentCount = seg
             c.heightSegmentCount = 1
             return c
         }
     }
     static func cone(top: Double, bottom: Double, height: Double, radial: Int = 72) -> SCNGeometry {
-        get("cone\(top)-\(bottom)-\(height)-\(radial)") {
+        let seg = lodSegments(radial)
+        return get("cone\(top)-\(bottom)-\(height)-\(seg)") {
             let c = SCNCone(topRadius: CGFloat(top), bottomRadius: CGFloat(bottom),
                             height: CGFloat(height))
-            c.radialSegmentCount = radial
+            c.radialSegmentCount = seg
             c.heightSegmentCount = 1
             return c
         }
@@ -386,19 +430,21 @@ enum GeoCache {
         }
     }
     static func torus(ring: Double, pipe: Double, ringSeg: Int = 72, pipeSeg: Int = 20) -> SCNGeometry {
-        get("tor\(ring)-\(pipe)-\(ringSeg)-\(pipeSeg)") {
+        let rSeg = lodSegments(ringSeg), pSeg = lodSegments(pipeSeg, minimum: 6)
+        return get("tor\(ring)-\(pipe)-\(rSeg)-\(pSeg)") {
             let t = SCNTorus(ringRadius: CGFloat(ring), pipeRadius: CGFloat(pipe))
-            t.ringSegmentCount = ringSeg
-            t.pipeSegmentCount = pipeSeg
+            t.ringSegmentCount = rSeg
+            t.pipeSegmentCount = pSeg
             return t
         }
     }
     static func capsule(radius: Double, height: Double) -> SCNGeometry {
-        get("cap\(radius)-\(height)") {
+        let seg = lodSegments(48)
+        return get("cap\(radius)-\(height)-\(seg)") {
             let c = SCNCapsule(capRadius: CGFloat(radius), height: CGFloat(height))
-            c.radialSegmentCount = 48
-            c.heightSegmentCount = 12
-            c.capSegmentCount = 24
+            c.radialSegmentCount = seg
+            c.heightSegmentCount = lodSegments(12, minimum: 4)
+            c.capSegmentCount = lodSegments(24, minimum: 8)
             return c
         }
     }
@@ -409,6 +455,7 @@ enum GeoCache {
     /// 回转体：profile 为 (半径, 高度) 截面折线（按截面环绕方向给出，
     /// 法线取 (dy, -dr) 使外壁/内壁/底面朝向正确），默认 72 段。
     static func lathe(profile: [(Double, Double)], segments: Int = 72) -> SCNGeometry {
+        let segments = lodSegments(segments, minimum: 16)
         let key = "lat\(segments)|" + profile.map { "\($0.0),\($0.1)" }.joined(separator: ";")
         return get(key) {
             let n = profile.count
@@ -473,6 +520,7 @@ enum GeoCache {
     /// 沿折线路径扫掠圆管（平行移动标架，Catmull-Rom 平滑可选）
     static func tube(points: [Vec3], radius: Double, radial: Int = 36,
                      smooth: Bool = true) -> SCNGeometry {
+        let radial = lodSegments(radial, minimum: 10)
         let key = "tub\(radius)-\(radial)-\(smooth)|" +
             points.map { "\($0.x),\($0.y),\($0.z)" }.joined(separator: ";")
         return get(key) {
@@ -592,6 +640,7 @@ enum NodeKit {
 
 enum LabelKit {
     private static var cache: [String: (UIImage, Double)] = [:]
+    static func clearCache() { cache.removeAll() }
 
     /// 渲染圆角标签牌贴图，返回 (图片, 宽高比)
     static func plate(_ text: String, active: Bool) -> (UIImage, Double) {
@@ -618,6 +667,7 @@ enum LabelKit {
                                     withAttributes: drawAttrs)
         }
         let result = (img, Double(w / h))
+        if cache.count > 256 { cache.removeAll() }
         cache[key] = result
         return result
     }
@@ -772,6 +822,7 @@ enum ParticleKit {
     static func system(_ spec: Spec) -> SCNParticleSystem {
         let ps = SCNParticleSystem()
         ps.birthRate = spec.birthRate
+            * CGFloat(RenderSettings.shared.particleScale)
         ps.particleLifeSpan = spec.lifeSpan
         ps.particleLifeSpanVariation = spec.lifeSpan * 0.45
         ps.particleVelocity = spec.velocity
