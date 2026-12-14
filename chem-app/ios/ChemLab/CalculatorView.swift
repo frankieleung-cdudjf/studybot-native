@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct CalculatorView: View {
+struct MolarCalculatorView: View {
     @EnvironmentObject private var store: DataStore
     @State private var input = ""
     @State private var result: MolarResult?

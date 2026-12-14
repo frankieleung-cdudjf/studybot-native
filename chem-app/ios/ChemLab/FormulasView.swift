@@ -72,11 +72,8 @@ struct FormulaCard: View {
                 }
             }
 
-            Text(item.expression)
-                .font(.title3.bold())
-                .foregroundStyle(Theme.teal)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
+            ChemText(text: item.expression, size: 20, weight: .bold,
+                     color: Theme.teal, alignment: .center)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 14)
                 .padding(.horizontal, 10)
@@ -90,30 +87,26 @@ struct FormulaCard: View {
                             Circle().fill(Theme.teal)
                                 .frame(width: 6, height: 6)
                                 .padding(.top, 7)
-                            Text(variable)
-                                .font(.subheadline)
-                                .lineSpacing(3)
-                                .fixedSize(horizontal: false, vertical: true)
+                            ChemText(text: variable, size: 15)
                         }
                     }
                 }
             }
 
             if !item.note.isEmpty {
-                Label(item.note, systemImage: "exclamationmark.circle")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-                    .lineSpacing(3)
-                    .fixedSize(horizontal: false, vertical: true)
+                HStack(alignment: .top, spacing: 6) {
+                    Image(systemName: "exclamationmark.circle")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                        .padding(.top, 2)
+                    ChemText(text: item.note, size: 13, color: .secondary)
+                }
             }
 
             if !item.example.isEmpty {
                 VStack(alignment: .leading, spacing: 4) {
                     Text("例题").font(.caption.weight(.bold)).foregroundStyle(Theme.teal)
-                    Text(item.example)
-                        .font(.subheadline)
-                        .lineSpacing(3)
-                        .fixedSize(horizontal: false, vertical: true)
+                    ChemText(text: item.example, size: 15)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(12)

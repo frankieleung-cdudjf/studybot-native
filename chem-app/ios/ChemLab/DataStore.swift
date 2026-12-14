@@ -148,6 +148,10 @@ final class DataStore: ObservableObject {
     }
 
     static func normalize(_ s: String) -> String {
-        FormulaParser.normalize(s).lowercased()
+        // 剥离横杠分数标记，搜 "mM" 或分子分母文本都能命中 \frac{m}{M}
+        let stripped = s.replacingOccurrences(of: "\\frac", with: "")
+            .replacingOccurrences(of: "{", with: "")
+            .replacingOccurrences(of: "}", with: "")
+        return FormulaParser.normalize(stripped).lowercased()
     }
 }

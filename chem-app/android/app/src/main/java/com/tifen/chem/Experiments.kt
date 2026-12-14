@@ -69,6 +69,43 @@ fun ExperimentsScreen(navigate: (Route) -> Unit) {
     Column(Modifier.fillMaxSize()) {
         ScreenHeader("实验方法", "共 ${ChemData.experiments.size} 个 · 当前 ${filtered.size} 个")
         Box(Modifier.padding(horizontal = 20.dp)) {
+            PressableCard(onClick = { navigate(Route.Experiment3DHub) }, corner = 22,
+                brush = Palette.HeroGradient, contentPadding = PaddingValues(16.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("全部实验 3D 装置（${Experiment3DCatalog.coveredCount}/${ChemData.experiments.size}）",
+                            color = androidx.compose.ui.graphics.Color.White, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)
+                        Spacer(Modifier.height(4.dp))
+                        Text("逐件仪器建模 · 自由视角 · 步骤动画 · 现象粒子 · 参数可调",
+                            color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.9f), fontSize = 12.sp)
+                    }
+                    Text("›", color = androidx.compose.ui.graphics.Color.White, fontSize = 24.sp)
+                }
+            }
+        }
+        Spacer(Modifier.height(12.dp))
+        Row(Modifier.padding(horizontal = 20.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            Box(Modifier.weight(1f)) {
+                PressableCard(onClick = { navigate(Route.MoleculeLab) }, corner = 20,
+                    brush = androidx.compose.ui.graphics.Brush.linearGradient(
+                        listOf(androidx.compose.ui.graphics.Color(0xFF16A34A), androidx.compose.ui.graphics.Color(0xFF4ADE80))),
+                    contentPadding = PaddingValues(14.dp)) {
+                    Text("分子晶体 3D", color = androidx.compose.ui.graphics.Color.White,
+                        fontSize = 15.sp, fontWeight = FontWeight.ExtraBold)
+                }
+            }
+            Box(Modifier.weight(1f)) {
+                PressableCard(onClick = { navigate(Route.VirtualLab) }, corner = 20,
+                    brush = androidx.compose.ui.graphics.Brush.linearGradient(
+                        listOf(androidx.compose.ui.graphics.Color(0xFF7C3AED), androidx.compose.ui.graphics.Color(0xFFC084FC))),
+                    contentPadding = PaddingValues(14.dp)) {
+                    Text("虚拟实验模拟", color = androidx.compose.ui.graphics.Color.White,
+                        fontSize = 15.sp, fontWeight = FontWeight.ExtraBold)
+                }
+            }
+        }
+        Spacer(Modifier.height(12.dp))
+        Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜实验名称 / 目的")
         }
         Spacer(Modifier.height(12.dp))
@@ -94,7 +131,7 @@ fun ExperimentsScreen(navigate: (Route) -> Unit) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun ExperimentDetailScreen(id: String) {
+fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
     val e = ChemData.experiments.firstOrNull { it.id == id }
     if (e == null) {
         EmptyState("未找到该实验")
@@ -125,6 +162,21 @@ fun ExperimentDetailScreen(id: String) {
                         }
                     }
                     FavStar(e.id in Favorites.experiments, { Favorites.toggleExperiment(e.id) })
+                }
+            }
+        }
+        item {
+            PressableCard(onClick = { navigate(Route.Experiment3D(e.id)) }, corner = 22,
+                brush = Palette.HeroGradient, contentPadding = PaddingValues(16.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("打开本实验 3D 装置", color = androidx.compose.ui.graphics.Color.White,
+                            fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
+                        Spacer(Modifier.height(4.dp))
+                        Text("${e.apparatus.size} 件仪器逐件建模 · ${e.steps.size} 步动画 · 参数可调",
+                            color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.9f), fontSize = 12.sp)
+                    }
+                    Text("▶", color = androidx.compose.ui.graphics.Color.White, fontSize = 22.sp)
                 }
             }
         }

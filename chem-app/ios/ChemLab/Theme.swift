@@ -275,10 +275,7 @@ struct DetailSection: View {
                 Label(title, systemImage: icon)
                     .font(.headline)
                     .foregroundStyle(Theme.teal)
-                Text(text)
-                    .font(.body)
-                    .lineSpacing(4)
-                    .fixedSize(horizontal: false, vertical: true)
+                ChemText(text: text, size: 17)
             }
             .chemCard()
         }
@@ -304,10 +301,7 @@ struct BulletSection: View {
                             .fill(Theme.heroGradient)
                             .frame(width: 7, height: 7)
                             .padding(.top, 7)
-                        Text(subscriptFormulas ? subscriptedFormula(item) : item)
-                            .font(.body)
-                            .lineSpacing(4)
-                            .fixedSize(horizontal: false, vertical: true)
+                        ChemText(text: subscriptFormulas ? subscriptedFormula(item) : item, size: 17)
                     }
                 }
             }
@@ -349,4 +343,199 @@ func formatMass(_ value: Double) -> String {
     if value <= 0 { return "—" }
     if value == value.rounded() { return String(format: "%.0f", value) }
     return String(format: "%.2f", value)
+}
+
+// MARK: - 横杠分数文本（解析 \frac{分子}{分母}，手写式上下排版，禁用斜杠）
+
+/// 数据中分数统一写作 \frac{分子}{分母}。本组件递归解析并以横线分数排版：
+/// 分子在上、分母在下、横线宽度只覆盖分子分母较宽者并居中紧凑。
+/// 无分数标记时退化为普通 Text，保留原生换行。
+struct ChemText: View {
+    var text: String
+    var size: CGFloat = 17
+    var weight: Font.Weight = .regular
+    var color: Color = .primary
+    var alignment: HorizontalAlignment = .leading
+
+    var body: some View {
+        if text.contains("\\frac{") {
+            ChemFlowLayout(alignment: alignment, spacing: 2, lineSpacing: 4) {
+                ForEach(Array(ChemToken.flatten(text).enumerated()), id: \.offset) { _, token in
+                    ChemTokenView(token: token, size: size, weight: weight, color: color)
+                }
+            }
+        } else {
+            Text(text)
+                .font(.system(size: size, weight: weight))
+                .foregroundStyle(color)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+}
+
+indirect enum ChemToken {
+    case text(String)
+    case frac([ChemToken], [ChemToken])
+
+    /// 解析并把纯文本切成短片段，便于流式换行（中文按标点/长度切分）。
+    static func flatten(_ s: String) -> [ChemToken] {
+        parse(Array(s)).flatMap { token -> [ChemToken] in
+            if case .text(let t) = token { return chunk(t).map { .text($0) } }
+            return [token]
+        }
+    }
+
+    private static func chunk(_ t: String) -> [String] {
+        var out: [String] = []
+        var cur = ""
+        for ch in t {
+            cur.append(ch)
+            if "，。；：、,. ;:".contains(ch) || cur.count >= 12 {
+                out.append(cur); cur = ""
+            }
+        }
+        if !cur.isEmpty { out.append(cur) }
+        return out
+    }
+
+    private static func parse(_ chars: [Character]) -> [ChemToken] {
+        var i = 0
+        func parseUntilBrace() -> [ChemToken] {
+            var tokens: [ChemToken] = []
+            var buf = ""
+            func flush() { if !buf.isEmpty { tokens.append(.text(buf)); buf = "" } }
+            while i < chars.count {
+                if chars[i] == "}" { i += 1; break }
+                if i + 6 < chars.count, String(chars[i..<(i + 6)]) == "\\frac{" {
+                    flush()
+                    i += 6
+                    let num = parseUntilBrace()
+                    var den: [ChemToken] = []
+                    if i < chars.count, chars[i] == "{" {
+                        i += 1
+                        den = parseUntilBrace()
+                    }
+                    tokens.append(.frac(num, den))
+                } else {
+                    buf.append(chars[i]); i += 1
+                }
+            }
+            flush()
+            return tokens
+        }
+        return parseUntilBrace()
+    }
+}
+
+struct ChemTokenView: View {
+    var token: ChemToken
+    var size: CGFloat
+    var weight: Font.Weight
+    var color: Color
+    @State private var barWidth: CGFloat = 0
+
+    var body: some View {
+        switch token {
+        case .text(let t):
+            Text(t)
+                .font(.system(size: size, weight: weight))
+                .foregroundStyle(color)
+                .fixedSize()
+        case .frac(let num, let den):
+            VStack(alignment: .center, spacing: 2) {
+                ChemInlineTokens(tokens: num, size: size * 0.82, weight: weight, color: color)
+                    .background(GeometryReader { g in
+                        Color.clear.preference(key: ChemWidthKey.self, value: g.size.width)
+                    })
+                Rectangle()
+                    .fill(color)
+                    .frame(width: max(barWidth, 8), height: max(1.2, size * 0.07))
+                ChemInlineTokens(tokens: den, size: size * 0.82, weight: weight, color: color)
+                    .background(GeometryReader { g in
+                        Color.clear.preference(key: ChemWidthKey.self, value: g.size.width)
+                    })
+            }
+            .padding(.horizontal, 2)
+            .onPreferenceChange(ChemWidthKey.self) { barWidth = $0 }
+        }
+    }
+}
+
+private struct ChemWidthKey: PreferenceKey {
+    static var defaultValue: CGFloat = 0
+    static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) {
+        value = max(value, nextValue())
+    }
+}
+
+struct ChemInlineTokens: View {
+    var tokens: [ChemToken]
+    var size: CGFloat
+    var weight: Font.Weight
+    var color: Color
+
+    var body: some View {
+        HStack(alignment: .center, spacing: 1) {
+            ForEach(Array(tokens.enumerated()), id: \.offset) { _, token in
+                ChemTokenView(token: token, size: size, weight: weight, color: color)
+            }
+        }
+        .fixedSize()
+    }
+}
+
+/// 简单流式布局：按行排布、超宽换行，行内垂直居中（分数与文字基线协调）。
+struct ChemFlowLayout: Layout {
+    var alignment: HorizontalAlignment = .leading
+    var spacing: CGFloat = 2
+    var lineSpacing: CGFloat = 4
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let maxWidth = proposal.width ?? .infinity
+        let rows = arrange(subviews: subviews, maxWidth: maxWidth)
+        let width = rows.map(\.width).max() ?? 0
+        let height = rows.reduce(0) { $0 + $1.height } + lineSpacing * CGFloat(max(rows.count - 1, 0))
+        return CGSize(width: min(width, maxWidth), height: height)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        let rows = arrange(subviews: subviews, maxWidth: bounds.width)
+        var y = bounds.minY
+        for row in rows {
+            var x = bounds.minX
+            if alignment == .center { x += (bounds.width - row.width) / 2 }
+            for item in row.items {
+                let size = item.size
+                item.view.place(at: CGPoint(x: x, y: y + (row.height - size.height) / 2),
+                                proposal: ProposedViewSize(size))
+                x += size.width + spacing
+            }
+            y += row.height + lineSpacing
+        }
+    }
+
+    private struct Row {
+        var items: [(view: LayoutSubview, size: CGSize)] = []
+        var width: CGFloat = 0
+        var height: CGFloat = 0
+    }
+
+    private func arrange(subviews: Subviews, maxWidth: CGFloat) -> [Row] {
+        var rows: [Row] = []
+        var row = Row()
+        for sub in subviews {
+            let size = sub.sizeThatFits(.unspecified)
+            let extra = row.items.isEmpty ? size.width : spacing + size.width
+            if !row.items.isEmpty, row.width + extra > maxWidth {
+                rows.append(row)
+                row = Row()
+            }
+            if !row.items.isEmpty { row.width += spacing }
+            row.items.append((sub, size))
+            row.width += size.width
+            row.height = max(row.height, size.height)
+        }
+        if !row.items.isEmpty { rows.append(row) }
+        return rows
+    }
 }

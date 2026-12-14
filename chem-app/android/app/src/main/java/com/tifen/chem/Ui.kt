@@ -10,6 +10,10 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -289,7 +293,7 @@ fun InfoBlock(title: String, body: String) {
     Column(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
         Text(title, color = Palette.Mint, fontSize = 14.sp, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(4.dp))
-        Text(body, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 23.sp)
+        ChemText(body, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 23.sp)
     }
 }
 
@@ -305,7 +309,7 @@ fun BulletBlock(title: String, items: List<String>, numbered: Boolean = false) {
                     if (numbered) "${i + 1}. " else "• ",
                     color = Palette.Teal, fontSize = 15.sp, fontWeight = FontWeight.Bold
                 )
-                Text(item, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 23.sp)
+                ChemText(item, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 23.sp, modifier = Modifier.weight(1f))
             }
         }
     }
@@ -342,5 +346,119 @@ fun ScreenHeader(title: String, subtitle: String? = null) {
             Spacer(Modifier.height(2.dp))
             Text(subtitle, color = Palette.Muted, fontSize = 14.sp)
         }
+    }
+}
+
+// ---------- 横杠分数文本（解析 \frac{分子}{分母}，手写式上下排版，禁用斜杠） ----------
+
+sealed interface ChemToken {
+    data class Txt(val s: String) : ChemToken
+    data class Frac(val num: List<ChemToken>, val den: List<ChemToken>) : ChemToken
+}
+
+object ChemTextParser {
+    fun parse(s: String): List<ChemToken> {
+        var i = 0
+        fun parseUntilBrace(): List<ChemToken> {
+            val tokens = mutableListOf<ChemToken>()
+            val buf = StringBuilder()
+            fun flush() { if (buf.isNotEmpty()) { tokens += ChemToken.Txt(buf.toString()); buf.clear() } }
+            while (i < s.length) {
+                when {
+                    s[i] == '}' -> { i++; break }
+                    s.startsWith("\\frac{", i) -> {
+                        flush(); i += 6
+                        val num = parseUntilBrace()
+                        var den: List<ChemToken> = emptyList()
+                        if (i < s.length && s[i] == '{') { i++; den = parseUntilBrace() }
+                        tokens += ChemToken.Frac(num, den)
+                    }
+                    else -> { buf.append(s[i]); i++ }
+                }
+            }
+            flush()
+            return tokens
+        }
+        return parseUntilBrace()
+    }
+
+    /** 纯文本切短片段便于流式换行。 */
+    fun flatten(s: String): List<ChemToken> = parse(s).flatMap { t ->
+        if (t is ChemToken.Txt) chunk(t.s).map { ChemToken.Txt(it) } else listOf(t)
+    }
+
+    private fun chunk(t: String): List<String> {
+        val out = mutableListOf<String>(); val cur = StringBuilder()
+        for (ch in t) {
+            cur.append(ch)
+            if (ch in "，。；：、,. ;:" || cur.length >= 12) { out += cur.toString(); cur.clear() }
+        }
+        if (cur.isNotEmpty()) out += cur.toString()
+        return out
+    }
+
+    /** 搜索归一化：剥离分数标记。 */
+    fun stripMarkup(s: String): String =
+        s.replace("\\frac", "").replace("{", "").replace("}", "")
+}
+
+/**
+ * 横杠分数文本：分子在上、分母在下、横线只覆盖分子分母较宽者。
+ * 无分数标记时退化为普通 Text。
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun ChemText(
+    text: String,
+    color: Color = Palette.TextMain,
+    fontSize: androidx.compose.ui.unit.TextUnit = 15.sp,
+    fontWeight: FontWeight = FontWeight.Normal,
+    lineHeight: androidx.compose.ui.unit.TextUnit = (fontSize.value * 1.45f).sp,
+    modifier: Modifier = Modifier,
+    centered: Boolean = false
+) {
+    if (!text.contains("\\frac{")) {
+        Text(text, color = color, fontSize = fontSize, fontWeight = fontWeight,
+            lineHeight = lineHeight, modifier = modifier)
+        return
+    }
+    val tokens = remember(text) { ChemTextParser.flatten(text) }
+    FlowRow(
+        modifier = modifier,
+        horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,
+        verticalArrangement = Arrangement.Center
+    ) {
+        tokens.forEach { ChemTokenView(it, color, fontSize, fontWeight) }
+    }
+}
+
+@Composable
+private fun ChemTokenView(
+    token: ChemToken, color: Color,
+    fontSize: androidx.compose.ui.unit.TextUnit, fontWeight: FontWeight
+) {
+    when (token) {
+        is ChemToken.Txt -> Text(token.s, color = color, fontSize = fontSize, fontWeight = fontWeight)
+        is ChemToken.Frac -> {
+            val sub = (fontSize.value * 0.82f).sp
+            Column(
+                Modifier.width(IntrinsicSize.Max).padding(horizontal = 2.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                ChemInlineTokens(token.num, color, sub, fontWeight)
+                Box(Modifier.fillMaxWidth().height(1.4.dp).background(color))
+                ChemInlineTokens(token.den, color, sub, fontWeight)
+            }
+        }
+    }
+}
+
+@Composable
+private fun ChemInlineTokens(
+    tokens: List<ChemToken>, color: Color,
+    fontSize: androidx.compose.ui.unit.TextUnit, fontWeight: FontWeight
+) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        tokens.forEach { ChemTokenView(it, color, fontSize, fontWeight) }
     }
 }

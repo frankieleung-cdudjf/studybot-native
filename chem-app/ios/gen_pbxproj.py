@@ -23,6 +23,8 @@ SWIFT_FILES = [
     "HomeView.swift", "CompoundsView.swift", "ExperimentsView.swift",
     "ReactionsView.swift", "FormulasView.swift", "CalculatorView.swift",
     "PeriodicTableView.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
+    "Molecule3D.swift", "Experiment3D.swift", "VirtualLab.swift",
+    "ChemCalculators.swift", "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift",
 ]
 RESOURCE_FILES = ["chem-data.json"]  # 位于 ChemLab/Resources/
 

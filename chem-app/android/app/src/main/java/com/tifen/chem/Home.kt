@@ -68,12 +68,16 @@ fun HomeScreen(navigate: (Route) -> Unit) {
             listOf(Color(0xFF2563EB), Color(0xFF38BDF8)), Route.Experiments),
         GridEntry("反应方程式", "${ChemData.reactions.size} 条方程式", Icons.Filled.CompareArrows,
             listOf(Color(0xFF7C3AED), Color(0xFFC084FC)), Route.Reactions),
-        GridEntry("摩尔质量计算", "输入化学式即算", Icons.Filled.Calculate,
+        GridEntry("计算工具箱", "18 个工具 · 带步骤", Icons.Filled.Calculate,
             listOf(Color(0xFFD97706), Color(0xFFFBBF24)), Route.Calculator),
         GridEntry("元素周期表", "${ChemData.elements.size} 种元素", Icons.Filled.GridView,
             listOf(Color(0xFFDB2777), Color(0xFFF472B6)), Route.Periodic),
         GridEntry("我的收藏", "${Favorites.totalCount()} 条收藏", Icons.Filled.Favorite,
-            listOf(Color(0xFFDC2626), Color(0xFFF87171)), Route.Favorites)
+            listOf(Color(0xFFDC2626), Color(0xFFF87171)), Route.Favorites),
+        GridEntry("分子晶体3D", "${MoleculeCatalog.all.size} 个模型", Icons.Filled.Science,
+            listOf(Color(0xFF0D9488), Color(0xFF5EEAD4)), Route.MoleculeLab),
+        GridEntry("虚拟实验", "8 模拟 + 111 实验3D", Icons.Outlined.Biotech,
+            listOf(Color(0xFF7C3AED), Color(0xFFC084FC)), Route.VirtualLab)
     )
 
     LazyColumn(

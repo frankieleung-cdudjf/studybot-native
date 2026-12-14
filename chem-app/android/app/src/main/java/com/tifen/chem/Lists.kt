@@ -133,22 +133,29 @@ fun FormulaCard(f: ChemFormula) {
                     Modifier.fillMaxWidth()
                         .padding(vertical = 2.dp)
                 ) {
-                    Text(f.expression, color = Palette.Mint, fontSize = 18.sp,
-                        fontWeight = FontWeight.ExtraBold, lineHeight = 26.sp)
+                    ChemText(f.expression, color = Palette.Mint, fontSize = 19.sp,
+                        fontWeight = FontWeight.ExtraBold, lineHeight = 28.sp, centered = true,
+                        modifier = Modifier.fillMaxWidth())
                 }
                 if (f.variables.isNotEmpty()) {
                     Spacer(Modifier.height(6.dp))
                     f.variables.forEach {
-                        Text("• $it", color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
+                        Row { Text("• ", color = Palette.Muted, fontSize = 13.sp)
+                            ChemText(it, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp,
+                                modifier = Modifier.weight(1f)) }
                     }
                 }
                 if (f.note.isNotBlank()) {
                     Spacer(Modifier.height(6.dp))
-                    Text("注意：${f.note}", color = Palette.Amber, fontSize = 13.sp, lineHeight = 19.sp)
+                    Row { Text("注意：", color = Palette.Amber, fontSize = 13.sp)
+                        ChemText(f.note, color = Palette.Amber, fontSize = 13.sp, lineHeight = 19.sp,
+                            modifier = Modifier.weight(1f)) }
                 }
                 if (f.example.isNotBlank()) {
                     Spacer(Modifier.height(6.dp))
-                    Text("例：${f.example}", color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
+                    Row { Text("例：", color = Palette.Muted, fontSize = 13.sp)
+                        ChemText(f.example, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp,
+                            modifier = Modifier.weight(1f)) }
                 }
             }
             FavStar(f.id in Favorites.formulas, { Favorites.toggleFormula(f.id) })
@@ -167,7 +174,7 @@ fun FormulasScreen() {
         ChemData.formulas.filter { f ->
             (category == "全部" || f.category == category) &&
                 (query.isBlank() || f.name.contains(query, true) ||
-                    f.expression.contains(query, true) || f.category.contains(query, true))
+                    ChemTextParser.stripMarkup(f.expression).contains(ChemTextParser.stripMarkup(query), true) || f.category.contains(query, true))
         }
     }
     Column(Modifier.fillMaxSize()) {
@@ -346,14 +353,16 @@ fun KnowledgeScreen() {
                                                         ) {
                                                             Column(Modifier.padding(top = 8.dp)) {
                                                                 if (point.summary.isNotBlank()) {
-                                                                    Text(point.summary, color = Palette.TextMain,
+                                                                    ChemText(point.summary, color = Palette.TextMain,
                                                                         fontSize = 14.sp, lineHeight = 21.sp)
                                                                 }
                                                                 point.keyPoints.forEach {
-                                                                    Text("• ${subFormula(it)}",
-                                                                        color = Palette.Muted, fontSize = 13.sp,
-                                                                        lineHeight = 20.sp,
-                                                                        modifier = Modifier.padding(top = 3.dp))
+                                                                    Row(Modifier.padding(top = 3.dp)) {
+                                                                        Text("• ", color = Palette.Muted, fontSize = 13.sp)
+                                                                        ChemText(subFormula(it), color = Palette.Muted,
+                                                                            fontSize = 13.sp, lineHeight = 20.sp,
+                                                                            modifier = Modifier.weight(1f))
+                                                                    }
                                                                 }
                                                             }
                                                         }
@@ -379,11 +388,14 @@ private fun KnowledgePointBody(point: KnowledgePoint) {
         Text(point.name, color = Palette.Mint, fontSize = 16.sp, fontWeight = FontWeight.Bold)
         if (point.summary.isNotBlank()) {
             Spacer(Modifier.height(5.dp))
-            Text(point.summary, color = Palette.TextMain, fontSize = 14.sp, lineHeight = 21.sp)
+            ChemText(point.summary, color = Palette.TextMain, fontSize = 14.sp, lineHeight = 21.sp)
         }
         point.keyPoints.forEach {
-            Text("• ${subFormula(it)}", color = Palette.Muted, fontSize = 13.sp,
-                lineHeight = 20.sp, modifier = Modifier.padding(top = 3.dp))
+            Row(Modifier.padding(top = 3.dp)) {
+                Text("• ", color = Palette.Muted, fontSize = 13.sp)
+                ChemText(subFormula(it), color = Palette.Muted, fontSize = 13.sp,
+                    lineHeight = 20.sp, modifier = Modifier.weight(1f))
+            }
         }
     }
 }

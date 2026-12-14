@@ -161,7 +161,7 @@ fun calculateMolarMass(input: String): CalcResult {
 }
 
 @Composable
-fun CalculatorScreen() {
+fun MolarCalculatorScreen() {
     var input by remember { mutableStateOf("CuSO4·5H2O") }
     val result = remember(input) {
         if (input.isBlank()) null else calculateMolarMass(input)

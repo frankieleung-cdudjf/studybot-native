@@ -19,10 +19,11 @@ struct HomeView: View {
                 header.staggered(0)
                 searchSection.staggered(1)
                 gridSection.staggered(2)
-                formulaBanner.staggered(3)
-                knowledgeBanner.staggered(4)
-                if !commonCompounds.isEmpty { compoundsSection.staggered(5) }
-                if !commonExperiments.isEmpty { experimentsSection.staggered(6) }
+                lab3DBanner.staggered(3)
+                formulaBanner.staggered(4)
+                knowledgeBanner.staggered(5)
+                if !commonCompounds.isEmpty { compoundsSection.staggered(6) }
+                if !commonExperiments.isEmpty { experimentsSection.staggered(7) }
                 if let loadError = store.loadError {
                     Text(loadError)
                         .font(.footnote)
@@ -77,6 +78,7 @@ struct HomeView: View {
                 statChip("\(store.data.compounds.count) 种化合物")
                 statChip("\(store.data.experiments.count) 个实验")
                 statChip("\(store.data.reactions.count) 条方程式")
+                statChip("\(Experiment3DCatalog.coveredCount) 个实验 3D")
             }
         }
         .padding(20)
@@ -132,7 +134,7 @@ struct HomeView: View {
                 gridTile(title: "化合物查询", icon: "flask.fill", index: 0) { CompoundsView() }
                 gridTile(title: "实验方法", icon: "testtube.2", index: 1) { ExperimentsView() }
                 gridTile(title: "反应方程式", icon: "arrow.left.arrow.right", index: 2) { ReactionsView() }
-                gridTile(title: "摩尔质量计算", icon: "scalemass.fill", index: 3) { CalculatorView() }
+                gridTile(title: "计算工具箱", icon: "function", index: 3) { CalculatorView() }
                 gridTile(title: "元素周期表", icon: "square.grid.3x3.fill", index: 4) { PeriodicTableView() }
                 gridTile(title: "我的收藏", icon: "star.fill", index: 5) { FavoritesView() }
             }
@@ -171,6 +173,21 @@ struct HomeView: View {
     }
 
     // MARK: 横幅
+
+    private var lab3DBanner: some View {
+        VStack(spacing: 12) {
+            NavigationLink { MoleculeLabView() } label: {
+                banner(title: "分子 / 晶体 3D 模型",
+                       subtitle: "\(MoleculeCatalog.all.count) 个模型 · 旋转缩放 · 球棍/空间填充 · 点原子看电负性",
+                       icon: "atom", gradient: Theme.tileGradient(0))
+            }.buttonStyle(PressableStyle(scale: 0.97))
+            NavigationLink { VirtualLabView() } label: {
+                banner(title: "虚拟实验 · 全量 3D 装置",
+                       subtitle: "8 个交互模拟 + 111 条课本实验逐条 3D 建模，步骤动画与粒子现象",
+                       icon: "cube.transparent.fill", gradient: Theme.tileGradient(1))
+            }.buttonStyle(PressableStyle(scale: 0.97))
+        }
+    }
 
     private var formulaBanner: some View {
         NavigationLink {

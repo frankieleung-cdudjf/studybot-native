@@ -68,6 +68,12 @@ sealed interface Route {
     data object Calculator : Route
     data object Formulas : Route
     data object Knowledge : Route
+    data object MoleculeLab : Route
+    data object VirtualLab : Route
+    data object Experiment3DHub : Route
+    data class MoleculeDetail(val id: String) : Route
+    data class VirtualSim(val id: String) : Route
+    data class Experiment3D(val id: String) : Route
     data class CompoundDetail(val id: String) : Route
     data class ExperimentDetail(val id: String) : Route
     data class ElementDetail(val z: Int) : Route
@@ -126,6 +132,8 @@ fun ChemApp() {
         is Route.CompoundDetail -> Route.Compounds
         is Route.ExperimentDetail -> Route.Experiments
         is Route.ElementDetail -> Route.Periodic
+        Route.MoleculeLab, Route.VirtualLab, Route.Experiment3DHub,
+        is Route.MoleculeDetail, is Route.VirtualSim, is Route.Experiment3D -> Route.Experiments
         else -> if (isTabRoot) current else Route.Home
     }
 
@@ -178,8 +186,14 @@ fun ChemApp() {
                     Route.Calculator -> CalculatorScreen()
                     Route.Formulas -> FormulasScreen()
                     Route.Knowledge -> KnowledgeScreen()
+                    Route.MoleculeLab -> MoleculeLabScreen(navigate)
+                    Route.VirtualLab -> VirtualLabScreen(navigate)
+                    Route.Experiment3DHub -> Experiment3DHubScreen(navigate)
+                    is Route.MoleculeDetail -> MoleculeDetailScreen(route.id)
+                    is Route.VirtualSim -> VirtualSimScreen(route.id)
+                    is Route.Experiment3D -> Experiment3DScreen(route.id)
                     is Route.CompoundDetail -> CompoundDetailScreen(route.id)
-                    is Route.ExperimentDetail -> ExperimentDetailScreen(route.id)
+                    is Route.ExperimentDetail -> ExperimentDetailScreen(route.id, navigate)
                     is Route.ElementDetail -> ElementDetailScreen(route.z, navigate)
                 }
             }
@@ -190,9 +204,15 @@ fun ChemApp() {
 
 private fun routeTitle(route: Route): String = when (route) {
     Route.Reactions -> "反应方程式"
-    Route.Calculator -> "摩尔质量计算"
+    Route.Calculator -> "计算工具箱"
     Route.Formulas -> "计算公式"
     Route.Knowledge -> "知识点"
+    Route.MoleculeLab -> "分子晶体 3D"
+    Route.VirtualLab -> "虚拟实验"
+    Route.Experiment3DHub -> "实验 3D 全量"
+    is Route.MoleculeDetail -> "3D 模型详情"
+    is Route.VirtualSim -> "虚拟实验模拟"
+    is Route.Experiment3D -> "3D 虚拟实验"
     is Route.CompoundDetail -> "化合物详情"
     is Route.ExperimentDetail -> "实验详情"
     is Route.ElementDetail -> "元素详情"

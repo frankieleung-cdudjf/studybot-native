@@ -22,6 +22,38 @@ struct ExperimentsView: View {
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
+                NavigationLink { Experiment3DHubView() } label: {
+                    HStack(spacing: 14) {
+                        Image(systemName: "cube.transparent.fill").font(.title2).foregroundStyle(.white)
+                            .frame(width: 54, height: 54)
+                            .background(.white.opacity(0.22), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("全部实验 3D 装置（\(Experiment3DCatalog.coveredCount)/\(store.data.experiments.count)）")
+                                .font(.headline).foregroundStyle(.white)
+                            Text("逐件仪器建模 · 自由视角 · 步骤动画 · 现象粒子 · 参数可调")
+                                .font(.footnote).foregroundStyle(.white.opacity(0.88))
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right").foregroundStyle(.white.opacity(0.85))
+                    }
+                    .padding(16).frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Theme.heroGradient, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+                    .contentShape(Rectangle())
+                }.buttonStyle(PressableStyle(scale: 0.97))
+                HStack(spacing: 12) {
+                    NavigationLink { MoleculeLabView() } label: {
+                        Label("分子晶体 3D", systemImage: "atom")
+                            .font(.subheadline.weight(.bold)).foregroundStyle(.white)
+                            .frame(maxWidth: .infinity, minHeight: 48)
+                            .background(Theme.tileGradient(5), in: Capsule())
+                    }.buttonStyle(PressableStyle(scale: 0.95))
+                    NavigationLink { VirtualLabView() } label: {
+                        Label("虚拟实验模拟", systemImage: "flask.fill")
+                            .font(.subheadline.weight(.bold)).foregroundStyle(.white)
+                            .frame(maxWidth: .infinity, minHeight: 48)
+                            .background(Theme.tileGradient(2), in: Capsule())
+                    }.buttonStyle(PressableStyle(scale: 0.95))
+                }
                 CapsuleSearchField(placeholder: "搜实验名称，如 酸碱中和滴定", text: $query)
                 ChipRow(options: categories, selection: $category)
                 Text("共 \(filtered.count) 个实验")
@@ -95,6 +127,23 @@ struct ExperimentDetailView: View {
         ScrollView {
             LazyVStack(spacing: 14) {
                 hero.staggered(0)
+                NavigationLink { Experiment3DView(item: item) } label: {
+                    HStack(spacing: 14) {
+                        Image(systemName: "cube.transparent.fill").font(.title2).foregroundStyle(.white)
+                            .frame(width: 54, height: 54)
+                            .background(.white.opacity(0.22), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("打开本实验 3D 装置").font(.headline).foregroundStyle(.white)
+                            Text("\(item.apparatus.count) 件仪器逐件建模 · \(item.steps.count) 步动画 · 参数可调")
+                                .font(.footnote).foregroundStyle(.white.opacity(0.88))
+                        }
+                        Spacer()
+                        Image(systemName: "play.circle.fill").font(.title2).foregroundStyle(.white)
+                    }
+                    .padding(16).frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Theme.heroGradient, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+                    .contentShape(Rectangle())
+                }.buttonStyle(PressableStyle(scale: 0.97)).staggered(1)
                 DetailSection(title: "实验目的", icon: "scope", text: item.purpose).staggered(1)
                 DetailSection(title: "实验原理", icon: "lightbulb", text: item.principle).staggered(2)
                 apparatusSection.staggered(3)
