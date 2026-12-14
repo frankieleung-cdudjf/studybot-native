@@ -71,6 +71,7 @@ struct VirtualLabView: View {
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("虚拟实验")
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -100,10 +101,14 @@ struct VirtualSimDetailView: View {
 // MARK: 通用组件
 
 struct SimScaffold<CanvasContent: View, Controls: View>: View {
-    var title: String; var subtitle: String; var steps: [String]
+    var title: String; var subtitle: String
+    var equations: [EquationItem] = []
+    var phenomenon: String = ""
+    var steps: [String]
     @ViewBuilder var canvas: () -> CanvasContent
     @ViewBuilder var controls: () -> Controls
     @State private var step = 0
+    @State private var fullscreen = false
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
@@ -113,7 +118,18 @@ struct SimScaffold<CanvasContent: View, Controls: View>: View {
                 }
                 .padding(18).frame(maxWidth: .infinity, alignment: .leading)
                 .background(Theme.heroGradient, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
-                canvas()
+                ZStack(alignment: .topTrailing) {
+                    canvas()
+                    Button { fullscreen = true } label: {
+                        Image(systemName: "arrow.up.left.and.arrow.down.right")
+                            .font(.subheadline.weight(.bold)).foregroundStyle(.white)
+                            .frame(width: 48, height: 48)
+                            .background(.black.opacity(0.4), in: Circle())
+                            .contentShape(Circle())
+                    }
+                    .accessibilityLabel("全屏横屏演示")
+                    .padding(10)
+                }
                     .frame(height: 320)
                     .background(LinearGradient(colors: [Color(red: 0.01, green: 0.09, blue: 0.12),
                                                         Color(red: 0.02, green: 0.20, blue: 0.22)],
@@ -122,6 +138,13 @@ struct SimScaffold<CanvasContent: View, Controls: View>: View {
                     .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
                         .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
                     .clipped()
+                // 图示下方：完整方程式 + 离子/电极方程式 + 现象对应
+                EquationListSection(title: "反应方程式", items: equations,
+                                    emptyNote: equations.isEmpty && !phenomenon.isEmpty
+                                        ? phenomenon : nil)
+                if !equations.isEmpty && !phenomenon.isEmpty {
+                    DetailSection(title: "现象对应", icon: "eye", text: phenomenon)
+                }
                 VStack(alignment: .leading, spacing: 12) {
                     Label("参数调节 · 实时读数", systemImage: "slider.horizontal.3")
                         .font(.headline).foregroundStyle(Theme.teal)
@@ -155,38 +178,50 @@ struct SimScaffold<CanvasContent: View, Controls: View>: View {
             }
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
+        .bottomTabClearance()
+        .fullScreenCover(isPresented: $fullscreen) {
+            ZStack(alignment: .topTrailing) {
+                Color.black.ignoresSafeArea()
+                canvas().ignoresSafeArea()
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(title).font(.headline).foregroundStyle(.white)
+                    Text("步骤 \(step + 1)/\(steps.count)：\(steps[min(step, steps.count - 1)])")
+                        .font(.subheadline).foregroundStyle(Theme.mint)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(14)
+                .background(.black.opacity(0.45),
+                            in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding()
+                .allowsHitTesting(false)
+                Button { fullscreen = false } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.title).foregroundStyle(.white)
+                        .frame(width: 52, height: 52).contentShape(Circle())
+                }
+                .accessibilityLabel("退出全屏")
+                .padding()
+            }
+            .onAppear { Orientation.request(.landscape) }
+            .onDisappear { Orientation.request(.portrait) }
+        }
     }
 }
 
+/// 参数滑杆（统一清晰版式：标题/数值一行，滑杆整行）
 struct ParamSlider: View {
     var title: String; @Binding var value: Double
     var range: ClosedRange<Double>; var text: String
     var body: some View {
-        HStack(spacing: 10) {
-            Text(title).font(.subheadline.weight(.semibold)).frame(width: 112, alignment: .leading)
-            Slider(value: $value, in: range).tint(Theme.teal)
-            Text(text).font(.caption.monospacedDigit().weight(.bold))
-                .frame(width: 88, alignment: .trailing)
-        }
+        ParamSliderRow(title: title, value: $value, range: range, valueText: text)
     }
 }
 
+/// 实时读数（同名去重 + 自适应网格）
 struct ReadoutChips: View {
     var items: [(String, String)]
-    var body: some View {
-        HStack(spacing: 10) {
-            ForEach(Array(items.enumerated()), id: \.offset) { _, item in
-                VStack(spacing: 3) {
-                    Text(item.1).font(.subheadline.bold()).foregroundStyle(Theme.teal)
-                        .lineLimit(1).minimumScaleFactor(0.7)
-                    Text(item.0).font(.caption2).foregroundStyle(.secondary).lineLimit(1)
-                }
-                .frame(maxWidth: .infinity).padding(.vertical, 10)
-                .background(Theme.teal.opacity(0.10),
-                            in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-            }
-        }
-    }
+    var body: some View { ReadoutGrid(items: items) }
 }
 
 /// 画布小工具：烧杯/试管/气泡/粒子
@@ -264,6 +299,12 @@ struct TitrationSimView: View {
     var body: some View {
         SimScaffold(title: "酸碱滴定曲线",
                     subtitle: "25.00 mL 酸 + NaOH 滴定 · 酚酞指示剂 · 观察突跃范围",
+                    equations: weakAcid
+                        ? [EquationItem(equation: "CH₃COOH + NaOH = CH₃COONa + H₂O", note: "酚酞由无色变浅粉红且半分钟不褪色", kind: "化学方程式"),
+                           EquationItem(equation: "CH₃COOH + OH⁻ = CH₃COO⁻ + H₂O", kind: "离子方程式")]
+                        : [EquationItem(equation: "HCl + NaOH = NaCl + H₂O", note: "酚酞由无色变浅粉红且半分钟不褪色", kind: "化学方程式"),
+                           EquationItem(equation: "H⁺ + OH⁻ = H₂O", kind: "离子方程式")],
+                    phenomenon: "滴加 NaOH 时 pH 缓慢上升，化学计量点附近出现突跃；弱酸滴定突跃范围较小、计量点 pH > 7。",
                     steps: ["酸式/碱式滴定管润洗、装液、排气泡、调零读数。",
                             "锥形瓶中加 25.00 mL 待测酸与 2 滴酚酞，瓶下垫白纸。",
                             "左手控制活塞逐滴加入 NaOH，右手摇瓶，近终点半滴操作。",
@@ -370,6 +411,8 @@ struct EquilibriumSimView: View {
     var body: some View {
         SimScaffold(title: "化学平衡移动",
                     subtitle: "N₂ + 3H₂ ⇌ 2NH₃（ΔH<0）· 勒夏特列原理",
+                    equations: [EquationItem(equation: "N₂ + 3H₂ ⇌ 2NH₃", condition: "高温高压催化剂", note: "正反应放热、气体体积减小", kind: "化学方程式")],
+                    phenomenon: "升温平衡逆向移动、N₂ 转化率降低；加压平衡正向移动、转化率升高；催化剂只加快到达平衡，不改变转化率。",
                     steps: ["观察平衡时各组分粒子数与转化率。",
                             "升高温度：平衡向吸热方向（逆反应）移动，氨产率降低但速率加快。",
                             "增大压强：平衡向气体分子数减小方向（正反应）移动。",
@@ -430,6 +473,11 @@ struct GalvanicSimView: View {
     var body: some View {
         SimScaffold(title: "原电池（锌铜）",
                     subtitle: "Zn + Cu²⁺ = Zn²⁺ + Cu · 盐桥 · 能斯特方程",
+                    equations: [EquationItem(equation: "Zn + CuSO₄ = ZnSO₄ + Cu", note: "锌片溶解，铜片析出红色铜，电流表偏转", kind: "化学方程式"),
+                                EquationItem(equation: "Zn - 2e⁻ = Zn²⁺", note: "负极（氧化）", kind: "电极反应"),
+                                EquationItem(equation: "Cu²⁺ + 2e⁻ = Cu", note: "正极（还原）", kind: "电极反应"),
+                                EquationItem(equation: "Zn + Cu²⁺ = Zn²⁺ + Cu", kind: "离子方程式")],
+                    phenomenon: "电子经导线由锌极流向铜极，盐桥中阳离子移向正极区、阴离子移向负极区，保持电荷平衡。",
                     steps: ["锌片（负极）失电子：Zn − 2e⁻ = Zn²⁺，锌片逐渐溶解。",
                             "电子经外电路流向铜片（正极）：Cu²⁺ + 2e⁻ = Cu，铜片增重。",
                             "盐桥中 K⁺ 移向正极区、NO₃⁻ 移向负极区，保持电中性。",
@@ -474,6 +522,18 @@ struct ElectrolysisSimView: View {
     var body: some View {
         SimScaffold(title: "电解池",
                     subtitle: "惰性电极电解 · 放电顺序 · 法拉第定律",
+                    equations: kind == 0
+                        ? [EquationItem(equation: "CuCl₂ = Cu + Cl₂↑", condition: "通电", note: "阴极红色铜，阳极黄绿色气体", kind: "化学方程式"),
+                           EquationItem(equation: "Cu²⁺ + 2e⁻ = Cu", note: "阴极", kind: "电极反应"),
+                           EquationItem(equation: "2Cl⁻ - 2e⁻ = Cl₂↑", note: "阳极", kind: "电极反应")]
+                        : (kind == 1
+                           ? [EquationItem(equation: "2NaCl + 2H₂O = 2NaOH + H₂↑ + Cl₂↑", condition: "通电", note: "阴极区酚酞变红，阳极黄绿色气体", kind: "化学方程式"),
+                              EquationItem(equation: "2H⁺ + 2e⁻ = H₂↑", note: "阴极", kind: "电极反应"),
+                              EquationItem(equation: "2Cl⁻ - 2e⁻ = Cl₂↑", note: "阳极", kind: "电极反应")]
+                           : [EquationItem(equation: "2H₂O = 2H₂↑ + O₂↑", condition: "通电", note: "阴极与阳极气体体积比约 2∶1", kind: "化学方程式"),
+                              EquationItem(equation: "2H⁺ + 2e⁻ = H₂↑", note: "阴极", kind: "电极反应"),
+                              EquationItem(equation: "4OH⁻ - 4e⁻ = O₂↑ + 2H₂O", note: "阳极", kind: "电极反应")]),
+                    phenomenon: "阳离子移向阴极得电子（还原），阴离子移向阳极失电子（氧化）；析出量由电荷量 Q = It 与电子守恒决定。",
                     steps: ["接通直流电源，阳离子移向阴极、阴离子移向阳极。",
                             "阴极得电子（还原），阳极失电子（氧化）——与原电池电极名称别混淆。",
                             "按放电顺序判断产物：阳极 S²⁻>I⁻>Br⁻>Cl⁻>OH⁻；阴极 Ag⁺>Cu²⁺>H⁺>Zn²⁺…",
@@ -523,6 +583,17 @@ struct GasSimView: View {
     var body: some View {
         SimScaffold(title: "气体收集",
                     subtitle: "按密度与溶解性选收集方法 · 验满与尾气处理",
+                    equations: gas == 0
+                        ? [EquationItem(equation: "2H₂O₂ = 2H₂O + O₂↑", condition: "催化剂", note: "带火星木条复燃验满", kind: "化学方程式")]
+                        : (gas == 1
+                           ? [EquationItem(equation: "Zn + H₂SO₄ = ZnSO₄ + H₂↑", note: "点燃前须验纯", kind: "化学方程式"),
+                              EquationItem(equation: "Zn + 2H⁺ = Zn²⁺ + H₂↑", kind: "离子方程式")]
+                           : (gas == 2
+                              ? [EquationItem(equation: "CaCO₃ + 2HCl = CaCl₂ + H₂O + CO₂↑", note: "澄清石灰水变浑浊", kind: "化学方程式"),
+                                 EquationItem(equation: "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑", kind: "离子方程式")]
+                              : [EquationItem(equation: "MnO₂ + 4HCl(浓) = MnCl₂ + Cl₂↑ + 2H₂O", condition: "加热", note: "黄绿色气体，尾气用 NaOH 吸收", kind: "化学方程式"),
+                                 EquationItem(equation: "MnO₂ + 4H⁺ + 2Cl⁻ = Mn²⁺ + Cl₂↑ + 2H₂O", condition: "加热", kind: "离子方程式")])),
+                    phenomenon: "密度比空气大且不与空气反应的气体用向上排空气法；难溶于水的气体可用排水法；有毒气体必须尾气吸收。",
                     steps: ["先查装置气密性，再装药品；固体加热时试管口略向下倾斜。",
                             "导管伸入集气瓶底部，排尽空气；排水法待气泡连续均匀再收集。",
                             "验满：O₂ 带火星木条、CO₂ 燃着木条、Cl₂ 湿润淀粉碘化钾试纸。",
@@ -568,6 +639,8 @@ struct FlameSimView: View {
     var body: some View {
         SimScaffold(title: "焰色试验",
                     subtitle: "金属元素特征焰色 · 钾的紫色须透过蓝色钴玻璃",
+                    equations: [],
+                    phenomenon: "焰色试验是物理变化（金属元素电子跃迁发光），无化学方程式：钠黄色、钾紫色（透过蓝色钴玻璃）、钙砖红色、铜绿色。",
                     steps: ["铂丝（或铁丝）蘸稀盐酸在火焰上灼烧至无色。",
                             "蘸取待测盐溶液，在酒精灯外焰灼烧，观察火焰颜色。",
                             "检验钾元素时透过蓝色钴玻璃滤去钠的黄光干扰。",
@@ -625,6 +698,9 @@ struct RateSimView: View {
     var body: some View {
         SimScaffold(title: "反应速率",
                     subtitle: "Zn + H₂SO₄ 产气曲线 · 温度/浓度/催化剂",
+                    equations: [EquationItem(equation: "Zn + H₂SO₄ = ZnSO₄ + H₂↑", note: "锌粒表面产生气泡，曲线斜率即速率", kind: "化学方程式"),
+                                EquationItem(equation: "Zn + 2H⁺ = Zn²⁺ + H₂↑", kind: "离子方程式")],
+                    phenomenon: "温度越高、硫酸浓度越大，产气曲线越陡；加入 CuSO₄ 形成原电池加快反应；气体总量由锌与酸的量决定。",
                     steps: ["相同锌粒分别加入不同浓度硫酸，记录气体体积随时间变化。",
                             "曲线斜率即瞬时速率；温度每升高 10 ℃，速率约增大 2~4 倍。",
                             "增大浓度、增大接触面积、使用催化剂均加快反应。",
@@ -699,6 +775,9 @@ struct ColloidSimView: View {
     var body: some View {
         SimScaffold(title: "胶体与丁达尔效应",
                     subtitle: "Fe(OH)₃ 胶体 · 激光光路 · 电解质聚沉",
+                    equations: [EquationItem(equation: "FeCl₃ + 3H₂O = Fe(OH)₃(胶体) + 3HCl", condition: "加热", note: "红褐色胶体，激光照射出现光亮通路", kind: "化学方程式"),
+                                EquationItem(equation: "Fe³⁺ + 3H₂O = Fe(OH)₃(胶体) + 3H⁺", condition: "加热", kind: "离子方程式")],
+                    phenomenon: "胶粒直径 1~100 nm 产生丁达尔效应；加入电解质中和胶粒电荷发生聚沉；溶液无丁达尔效应，浊液不透光。",
                     steps: ["向沸水中逐滴加入饱和 FeCl₃ 溶液，继续煮沸至红褐色，制得 Fe(OH)₃ 胶体。",
                             "激光笔照射：胶体出现光亮通路（丁达尔效应），溶液无此现象。",
                             "加入电解质中和胶粒电荷，胶体聚沉产生沉淀。",

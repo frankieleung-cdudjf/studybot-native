@@ -27,6 +27,7 @@ struct MolarCalculatorView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("摩尔质量计算")
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {

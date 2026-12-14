@@ -25,6 +25,7 @@ struct AboutView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("关于")
         .navigationBarTitleDisplayMode(.inline)
     }

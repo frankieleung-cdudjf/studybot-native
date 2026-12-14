@@ -116,6 +116,7 @@ struct MoleculeLabView: View {
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("分子晶体 3D")
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -134,6 +135,7 @@ struct MoleculeDetailView: View {
     @State private var showLabels = true
     @State private var showBonds = true
     @State private var selected: Int? = nil
+    @State private var fullscreen = false
 
     var body: some View {
         ScrollView {
@@ -176,9 +178,13 @@ struct MoleculeDetailView: View {
                 .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
                     .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
                 Picker("显示模式", selection: $mode) {
-                    ForEach(MoleculeRenderMode.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                    Text("球棍").tag(MoleculeRenderMode.ballStick)
+                    Text("空间填充").tag(MoleculeRenderMode.spaceFill)
+                    Text("棍状").tag(MoleculeRenderMode.stick)
                 }
                 .pickerStyle(.segmented)
+                .frame(minHeight: 48)
+                .accessibilityLabel("模型显示模式：球棍、空间填充或棍状")
                 .animation(.spring(response: 0.4, dampingFraction: 0.8), value: mode)
 
                 VStack(spacing: 12) {
@@ -188,18 +194,21 @@ struct MoleculeDetailView: View {
                         Text(String(format: "%.1f×", zoom)).font(.caption.monospacedDigit())
                             .frame(width: 42, alignment: .trailing)
                     }
-                    HStack(spacing: 10) {
-                        toggleChip("自动旋转", "arrow.triangle.2.circlepath", $autoRotate)
-                        toggleChip("元素标注", "textformat", $showLabels)
-                        toggleChip("显示化学键", "link", $showBonds)
-                        Button {
+                    ControlChipGrid {
+                        ControlChip(title: "自动旋转", icon: "arrow.triangle.2.circlepath",
+                                    isOn: autoRotate) { autoRotate.toggle() }
+                        ControlChip(title: "元素标注", icon: "textformat",
+                                    isOn: showLabels) { showLabels.toggle() }
+                        ControlChip(title: "显示化学键", icon: "link",
+                                    isOn: showBonds) { showBonds.toggle() }
+                        ControlChip(title: "复位视角", icon: "scope") {
                             zoom = 1; selected = nil; resetToken += 1
-                        } label: {
-                            Label("复位视角", systemImage: "scope").font(.caption.weight(.bold))
-                                .padding(.horizontal, 12).frame(minHeight: 44)
-                                .background(Theme.card, in: Capsule())
-                                .overlay(Capsule().stroke(Theme.cardStroke, lineWidth: 1))
-                        }.buttonStyle(PressableStyle(scale: 0.92))
+                        }
+                        ControlChip(title: "全屏横屏", icon: "arrow.up.left.and.arrow.down.right") {
+                            fullscreen = true
+                        }
+                        ControlChip(title: "清除选中", icon: "xmark.circle",
+                                    isOn: selected == nil) { selected = nil }
                     }
                 }.chemCard()
 
@@ -221,6 +230,7 @@ struct MoleculeDetailView: View {
                     .transition(.opacity.combined(with: .move(edge: .bottom)))
                 }
 
+                atomPickerCard
                 VStack(alignment: .leading, spacing: 10) {
                     Label("结构要点（高考）", systemImage: "target")
                         .font(.headline).foregroundStyle(Theme.teal)
@@ -238,8 +248,10 @@ struct MoleculeDetailView: View {
             .animation(.spring(response: 0.45, dampingFraction: 0.82), value: selected)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle(model.name)
         .navigationBarTitleDisplayMode(.inline)
+        .fullScreenCover(isPresented: $fullscreen) { fullscreenView }
         .onAppear { isActive = true }
         .onDisappear { isActive = false }
     }
@@ -249,17 +261,79 @@ struct MoleculeDetailView: View {
         HStack { Text(k).font(.subheadline).foregroundStyle(.secondary)
             Spacer(); Text(v).font(.subheadline.weight(.bold)) }
     }
-    private func toggleChip(_ title: String, _ icon: String, _ binding: Binding<Bool>) -> some View {
-        Button {
-            withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) { binding.wrappedValue.toggle() }
-        } label: {
-            Label(title, systemImage: icon).font(.caption.weight(.bold))
-                .foregroundStyle(binding.wrappedValue ? Color.white : Color.primary)
-                .padding(.horizontal, 10).frame(minHeight: 44)
-                .background(binding.wrappedValue ? AnyShapeStyle(Theme.heroGradient) : AnyShapeStyle(Theme.card),
-                            in: Capsule())
-                .overlay(Capsule().stroke(Theme.cardStroke, lineWidth: 1))
-        }.buttonStyle(PressableStyle(scale: 0.92))
+    /// 原子点选（不依赖 3D 点按精度）+ 元素图例
+    private var atomPickerCard: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Label("点选原子", systemImage: "hand.tap")
+                .font(.headline).foregroundStyle(Theme.teal)
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 76), spacing: 8)], spacing: 8) {
+                ForEach(Array(model.atoms.enumerated()), id: \.offset) { i, atom in
+                    Button {
+                        withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
+                            selected = selected == i ? nil : i
+                        }
+                    } label: {
+                        HStack(spacing: 6) {
+                            Circle().fill(hexColor(ElementStyle.hex(atom.el)))
+                                .frame(width: 18, height: 18)
+                                .overlay(Circle().stroke(Theme.cardStroke, lineWidth: 1))
+                            Text("\(atom.el)\(i + 1)")
+                                .font(.subheadline.weight(.bold))
+                                .lineLimit(1)
+                        }
+                        .foregroundStyle(selected == i ? Color.white : Color.primary)
+                        .frame(maxWidth: .infinity, minHeight: 48)
+                        .background(selected == i ? AnyShapeStyle(Theme.heroGradient)
+                                    : AnyShapeStyle(Theme.teal.opacity(0.10)),
+                                    in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                        .contentShape(Rectangle())
+                    }.buttonStyle(PressableStyle(scale: 0.93))
+                }
+            }
+            Text("图例颜色按元素区分（CPK 配色）：\(legendText)")
+                .font(.footnote).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }.chemCard()
+    }
+
+    private var legendText: String {
+        var seen: [String] = []
+        for atom in model.atoms where !seen.contains(atom.el) { seen.append(atom.el) }
+        return seen.map { "\($0) \(ElementStyle.cn($0))" }.joined(separator: "、")
+    }
+
+    private var fullscreenView: some View {
+        ZStack(alignment: .topTrailing) {
+            Color.black.ignoresSafeArea()
+            MoleculeScene3DView(model: model, mode: mode,
+                                showLabels: showLabels, showBonds: showBonds,
+                                selected: selected, autoRotate: autoRotate,
+                                zoom: zoom, resetToken: resetToken,
+                                isActive: scenePhase == .active,
+                                interactive: true,
+                                onSelectAtom: { idx in selected = idx })
+                .ignoresSafeArea()
+            VStack(alignment: .leading, spacing: 4) {
+                Text("\(model.formula) \(model.name)").font(.headline).foregroundStyle(.white)
+                Text("\(model.geometry) · 键角 \(model.angle) · 拖动旋转、双指缩放、点原子查看")
+                    .font(.subheadline).foregroundStyle(Theme.mint)
+            }
+            .padding(14)
+            .background(.black.opacity(0.45),
+                        in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding()
+            .allowsHitTesting(false)
+            Button { fullscreen = false } label: {
+                Image(systemName: "xmark.circle.fill")
+                    .font(.title).foregroundStyle(.white)
+                    .frame(width: 52, height: 52).contentShape(Circle())
+            }
+            .accessibilityLabel("退出全屏")
+            .padding()
+        }
+        .onAppear { Orientation.request(.landscape) }
+        .onDisappear { Orientation.request(.portrait) }
     }
 }
 

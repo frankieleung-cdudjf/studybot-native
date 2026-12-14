@@ -92,6 +92,7 @@ func buildSceneComponents(_ item: Experiment) -> [SceneComponent] {
 
 struct Experiment3DView: View {
     var item: Experiment
+    @EnvironmentObject private var store: DataStore
     @Environment(\.scenePhase) private var scenePhase
     @State private var resetToken = 0
     @State private var isActive = false
@@ -103,6 +104,7 @@ struct Experiment3DView: View {
     @State private var param: Double = 0
     @State private var amount = 15.0
     @State private var speed = 1.0
+    @State private var fullscreen = false
 
     private var config: ExperimentSceneConfig {
         Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
@@ -115,127 +117,69 @@ struct Experiment3DView: View {
         let n = max(item.apparatus.count, 1)
         return min(n - 1, step * n / max(steps.count, 1))
     }
+    private var activeApparatus: String {
+        item.apparatus.indices.contains(activeIndex) ? item.apparatus[activeIndex] : "主反应器"
+    }
+    /// 主参数是否已是「用量/浓度」类——是则第二滑杆改控制反应进程，杜绝同名重复
+    private var paramIsAmountLike: Bool {
+        ["用量", "浓度", "体积", "质量", "滴加"].contains { config.paramName.contains($0) }
+    }
+    private var paramNorm: Double {
+        let span = max(config.paramMax - config.paramMin, 0.0001)
+        return min(max((param - config.paramMin) / span, 0), 1)
+    }
     private var relativeRate: Double {
-        let tempFactor = config.paramUnit == "℃" ? pow(2.0, (param - 25) / 10) : 1 + param
-        return tempFactor * (0.5 + amount / 20)
+        let tempFactor = config.paramUnit == "℃"
+            ? pow(2.0, (param - 25) / 10)
+            : 0.55 + 1.15 * paramNorm
+        return tempFactor * (0.55 + amount / 30)
     }
     private var templateReadout: (String, String) {
         switch config.template {
         case "titration":
             let ph = param < 20 ? 1.5 + param / 20 * 4 : (param < 21 ? 7.0 : 9 + (param - 21) / 19 * 3.5)
             return ("溶液 pH（估算）", String(format: "%.2f", ph))
-        case "galvanic": return ("电动势 E（估算）", String(format: "%.2f V", 0.76 + 0.35 * progress))
-        case "electrolysis": return ("析出量（相对）", String(format: "%.2f g", param * progress * amount / 10))
-        case "gasPrep": return ("收集气体（估算）", String(format: "%.0f mL", 280 * progress * (0.5 + amount / 30)))
-        case "equilibrium": return ("平衡移动", progress < 0.4 ? "正向进行中" : (progress < 0.85 ? "接近平衡" : "已达新平衡"))
-        case "rate": return ("相对速率", String(format: "%.1f×", relativeRate))
-        case "calorimetry": return ("温度变化 ΔT", String(format: "%.1f ℃", progress * amount * 0.42))
-        case "flame": return ("焰色", item.phenomena.isEmpty ? "观察火焰颜色" : "见现象说明")
-        default: return ("反应进度", "\(Int(progress * 100))%")
+        case "galvanic":
+            return ("电动势 E（估算）", String(format: "%.2f V", 0.76 + 0.35 * progress * (0.7 + 0.3 * paramNorm)))
+        case "electrolysis":
+            return ("析出量（相对）", String(format: "%.2f g", param * progress * amount / 100))
+        case "gasPrep":
+            return ("收集气体（估算）", String(format: "%.0f mL", 280 * progress * (0.5 + amount / 30)))
+        case "equilibrium":
+            return ("平衡状态", progress < 0.4 ? "正向进行中" : (progress < 0.85 ? "接近平衡" : "已达新平衡"))
+        case "rate":
+            return ("相对速率", String(format: "%.1f×", relativeRate))
+        case "calorimetry":
+            return ("温度变化 ΔT", String(format: "%.1f ℃", progress * amount * 0.42))
+        case "flame":
+            return ("焰色观察", "见现象说明")
+        default:
+            return ("现象强度", "\(Int(min(progress * (0.6 + 0.4 * paramNorm), 1) * 100))%")
         }
+    }
+    /// 读数去重：同名只出现一次（ReadoutGrid 内部再兜底去重）
+    private var readouts: [(String, String)] {
+        [templateReadout,
+         ("相对速率", String(format: "%.1f×", relativeRate)),
+         ("反应进度", "\(Int(progress * 100))%"),
+         ("当前仪器", activeApparatus)]
+    }
+    private var equations: ExperimentEquations {
+        ExperimentEquationResolver.resolve(item, store: store)
     }
 
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
-                ZStack(alignment: .topLeading) {
-                    ExperimentScene3DView(item: item, config: config,
-                                          progress: progress, activeIndex: activeIndex,
-                                          showLabels: showLabels, autoRotate: autoRotate,
-                                          amount: amount, paramValue: param,
-                                          resetToken: resetToken,
-                                          isActive: isActive && scenePhase == .active)
-                        .frame(height: 400)
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(item.name).font(.headline).foregroundStyle(.white)
-                            .fixedSize(horizontal: false, vertical: true)
-                        Text("\(item.category) · 真 3D 装置（\(item.apparatus.count) 件仪器/药品逐件建模）· 拖动旋转 · 双指缩放")
-                            .font(.caption.weight(.semibold)).foregroundStyle(Theme.mint)
-                    }.padding(14).allowsHitTesting(false)
-                    VStack {
-                        Spacer()
-                        HStack {
-                            Label(config.particleLabel, systemImage: "atom")
-                                .font(.caption2.weight(.bold)).foregroundStyle(.white.opacity(0.9))
-                            Spacer()
-                            Text("步骤 \(step + 1)/\(steps.count)")
-                                .font(.caption2.weight(.bold)).foregroundStyle(Theme.amber)
-                        }.padding(12).allowsHitTesting(false)
-                    }
-                }
-                .background(LinearGradient(colors: [Color(red: 0.01, green: 0.09, blue: 0.12),
-                                                    Color(red: 0.02, green: 0.20, blue: 0.22)],
-                                           startPoint: .topLeading, endPoint: .bottomTrailing),
-                            in: RoundedRectangle(cornerRadius: 26, style: .continuous))
-                .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
-                    .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
-
-                // 步骤引导
-                VStack(alignment: .leading, spacing: 12) {
-                    HStack {
-                        Label("步骤引导", systemImage: "list.number")
-                            .font(.headline).foregroundStyle(Theme.teal)
-                        Spacer()
-                        Button {
-                            withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) { playing.toggle() }
-                        } label: {
-                            Label(playing ? "暂停动画" : "播放步骤动画",
-                                  systemImage: playing ? "pause.fill" : "play.fill")
-                                .font(.caption.weight(.bold)).foregroundStyle(.white)
-                                .padding(.horizontal, 14).frame(minHeight: 44)
-                                .background(Theme.heroGradient, in: Capsule())
-                        }.buttonStyle(PressableStyle(scale: 0.93))
-                    }
-                    Text("\(step + 1). \(steps[min(step, steps.count - 1)])")
-                        .font(.body.weight(.semibold)).lineSpacing(4)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .transition(.opacity)
-                    HStack(spacing: 10) {
-                        stepButton("上一步", "chevron.left") {
-                            step = max(0, step - 1); syncProgress()
-                        }
-                        Slider(value: Binding(get: { Double(step) },
-                                              set: { step = Int($0.rounded()); syncProgress() }),
-                               in: 0...Double(max(steps.count - 1, 1)), step: 1).tint(Theme.teal)
-                        stepButton("下一步", "chevron.right") {
-                            step = min(steps.count - 1, step + 1); syncProgress()
-                        }
-                    }
-                    ProgressView(value: progress).tint(Theme.teal)
-                }.chemCard()
-
-                // 参数与读数
-                VStack(alignment: .leading, spacing: 12) {
-                    Label("参数调节 · 实时读数", systemImage: "slider.horizontal.3")
-                        .font(.headline).foregroundStyle(Theme.teal)
-                    sliderRow(config.paramName, value: $param,
-                              range: config.paramMin...config.paramMax,
-                              text: String(format: "%.1f %@", param, config.paramUnit))
-                    sliderRow("试剂用量 / 浓度", value: $amount, range: 1...30,
-                              text: String(format: "%.0f mL·相对", amount))
-                    sliderRow("动画速度", value: $speed, range: 0.3...2.5,
-                              text: String(format: "%.1f×", speed))
-                    HStack(spacing: 10) {
-                        readoutChip(templateReadout.0, templateReadout.1)
-                        readoutChip("相对速率", String(format: "%.1f×", relativeRate))
-                        readoutChip("反应进度", "\(Int(progress * 100))%")
-                    }
-                    HStack(spacing: 10) {
-                        toggleChip("仪器标注", $showLabels)
-                        toggleChip("自动旋转", $autoRotate)
-                        Button {
-                            resetToken += 1
-                        } label: {
-                            Text("复位视角").font(.caption.weight(.bold))
-                                .padding(.horizontal, 12).frame(minHeight: 44)
-                                .background(Theme.card, in: Capsule())
-                                .overlay(Capsule().stroke(Theme.cardStroke, lineWidth: 1))
-                        }.buttonStyle(PressableStyle(scale: 0.92))
-                    }
-                }.chemCard()
-
-                DetailSection(title: "实验现象（粒子/颜色标注对应）", icon: "eye", text: item.phenomena)
+                sceneCard
+                // 图示下方：完整方程式 + 离子方程式 + 现象对应
+                EquationListSection(title: "反应方程式", items: equations.chemical,
+                                    emptyNote: equations.physicalNote)
+                EquationListSection(title: "离子 / 电极方程式", icon: "plusminus.circle",
+                                    items: equations.ionic)
+                stepsCard
+                parameterCard
+                DetailSection(title: "实验现象（与方程式对应）", icon: "eye", text: item.phenomena)
                 DetailSection(title: "实验原理", icon: "lightbulb", text: item.principle)
                 BulletSection(title: "高考考点", icon: "target", items: item.examPoints)
                 DetailSection(title: "安全提示", icon: "shield.lefthalf.filled", text: item.safety)
@@ -244,6 +188,7 @@ struct Experiment3DView: View {
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: step)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("3D 虚拟实验")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
@@ -251,6 +196,7 @@ struct Experiment3DView: View {
             isActive = true
         }
         .onDisappear { isActive = false }
+        .fullScreenCover(isPresented: $fullscreen) { fullscreenView }
         .task(id: playing) {
             guard playing else { return }
             while playing && !Task.isCancelled {
@@ -267,47 +213,191 @@ struct Experiment3DView: View {
         }
     }
 
+    private var sceneCard: some View {
+        ZStack(alignment: .topLeading) {
+            ExperimentScene3DView(item: item, config: config,
+                                  progress: progress, activeIndex: activeIndex,
+                                  showLabels: showLabels, autoRotate: autoRotate,
+                                  amount: amount, paramValue: param,
+                                  resetToken: resetToken,
+                                  isActive: isActive && scenePhase == .active && !fullscreen)
+                .frame(height: 400)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(item.name).font(.headline).foregroundStyle(.white)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("\(item.category) · \(item.apparatus.count) 件仪器逐件建模 · 拖动旋转 · 双指缩放")
+                    .font(.caption.weight(.semibold)).foregroundStyle(Theme.mint)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(14)
+            .background(.black.opacity(0.35),
+                        in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .padding(10)
+            .allowsHitTesting(false)
+            VStack {
+                Spacer()
+                HStack {
+                    Label(config.particleLabel, systemImage: "atom")
+                        .font(.caption2.weight(.bold)).foregroundStyle(.white.opacity(0.92))
+                        .lineLimit(1).minimumScaleFactor(0.8)
+                    Spacer()
+                    Text("步骤 \(step + 1)/\(steps.count) · \(activeApparatus)")
+                        .font(.caption2.weight(.bold)).foregroundStyle(Theme.amber)
+                        .lineLimit(1)
+                }
+                .padding(.horizontal, 12).padding(.vertical, 8)
+                .background(.black.opacity(0.35),
+                            in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                .padding(10)
+                .allowsHitTesting(false)
+            }
+        }
+        .background(LinearGradient(colors: [Color(red: 0.01, green: 0.09, blue: 0.12),
+                                            Color(red: 0.02, green: 0.20, blue: 0.22)],
+                                   startPoint: .topLeading, endPoint: .bottomTrailing),
+                    in: RoundedRectangle(cornerRadius: 26, style: .continuous))
+        .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
+            .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
+    }
+
+    private var stepsCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                Label("步骤引导（与 3D 高亮同步）", systemImage: "list.number")
+                    .font(.headline).foregroundStyle(Theme.teal)
+                Spacer()
+                Button {
+                    withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
+                        if !playing, step >= steps.count - 1, progress >= 1 {
+                            step = 0; syncProgress()
+                        }
+                        playing.toggle()
+                    }
+                } label: {
+                    Label(playing ? "暂停" : "播放动画",
+                          systemImage: playing ? "pause.fill" : "play.fill")
+                        .font(.subheadline.weight(.bold)).foregroundStyle(.white)
+                        .padding(.horizontal, 16).frame(minHeight: 48)
+                        .background(Theme.heroGradient, in: Capsule())
+                }.buttonStyle(PressableStyle(scale: 0.93))
+            }
+            ForEach(Array(steps.enumerated()), id: \.offset) { i, text in
+                Button {
+                    withAnimation(.spring(response: 0.42, dampingFraction: 0.78)) {
+                        step = i; syncProgress()
+                    }
+                } label: {
+                    HStack(alignment: .top, spacing: 12) {
+                        Text("\(i + 1)").font(.subheadline.bold()).foregroundStyle(.white)
+                            .frame(width: 30, height: 30)
+                            .background(i == step ? AnyShapeStyle(Theme.heroGradient)
+                                        : AnyShapeStyle(Color.secondary.opacity(0.45)), in: Circle())
+                            .scaleEffect(i == step ? 1.12 : 1)
+                        Text(text)
+                            .font(.body.weight(i == step ? .semibold : .regular))
+                            .foregroundStyle(.primary).lineSpacing(4)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                    .padding(10)
+                    .frame(minHeight: 52)
+                    .background(i == step ? Theme.teal.opacity(0.13) : Color.clear,
+                                in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .stroke(i == step ? Theme.teal.opacity(0.45) : Color.clear, lineWidth: 1))
+                    .contentShape(Rectangle())
+                }.buttonStyle(PressableStyle(scale: 0.98))
+            }
+            HStack(spacing: 10) {
+                ControlChip(title: "上一步", icon: "chevron.left") {
+                    step = max(0, step - 1); syncProgress()
+                }
+                ControlChip(title: "下一步", icon: "chevron.right") {
+                    step = min(steps.count - 1, step + 1); syncProgress()
+                }
+            }
+            ProgressView(value: progress).tint(Theme.teal)
+                .accessibilityLabel("反应进度 \(Int(progress * 100))%")
+        }.chemCard()
+    }
+
+    private var parameterCard: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Label("参数调节 · 实时读数", systemImage: "slider.horizontal.3")
+                .font(.headline).foregroundStyle(Theme.teal)
+            ParamSliderRow(title: config.paramName, value: $param,
+                           range: config.paramMin...config.paramMax,
+                           valueText: String(format: "%.1f %@", param, config.paramUnit))
+            if paramIsAmountLike {
+                // 主参数已是试剂用量/浓度：第二滑杆控制反应进程，不再同名重复
+                ParamSliderRow(title: "反应进程", value: progressBinding,
+                               range: 0...100,
+                               valueText: "\(Int(progress * 100))%")
+            } else {
+                ParamSliderRow(title: "试剂用量", value: $amount, range: 1...30,
+                               valueText: String(format: "%.0f mL", amount))
+            }
+            ParamSliderRow(title: "动画速度", value: $speed, range: 0.3...2.5,
+                           valueText: String(format: "%.1f×", speed))
+            ReadoutGrid(items: readouts)
+            ControlChipGrid {
+                ControlChip(title: "仪器标注", icon: "textformat", isOn: showLabels) {
+                    showLabels.toggle()
+                }
+                ControlChip(title: "自动旋转", icon: "arrow.triangle.2.circlepath",
+                            isOn: autoRotate) { autoRotate.toggle() }
+                ControlChip(title: "复位视角", icon: "scope") { resetToken += 1 }
+                ControlChip(title: "全屏横屏", icon: "arrow.up.left.and.arrow.down.right") {
+                    fullscreen = true
+                }
+            }
+        }.chemCard()
+    }
+
+    private var progressBinding: Binding<Double> {
+        Binding(get: { progress * 100 },
+                set: { progress = min(max($0 / 100, 0), 1) })
+    }
+
+    private var fullscreenView: some View {
+        ZStack(alignment: .topTrailing) {
+            Color.black.ignoresSafeArea()
+            ExperimentScene3DView(item: item, config: config,
+                                  progress: progress, activeIndex: activeIndex,
+                                  showLabels: showLabels, autoRotate: autoRotate,
+                                  amount: amount, paramValue: param,
+                                  resetToken: resetToken,
+                                  isActive: scenePhase == .active)
+                .ignoresSafeArea()
+            VStack(alignment: .leading, spacing: 4) {
+                Text(item.name).font(.headline).foregroundStyle(.white)
+                Text("步骤 \(step + 1)/\(steps.count)：\(steps[min(step, steps.count - 1)])")
+                    .font(.subheadline).foregroundStyle(Theme.mint)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(14)
+            .background(.black.opacity(0.45),
+                        in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding()
+            .allowsHitTesting(false)
+            Button {
+                fullscreen = false
+            } label: {
+                Image(systemName: "xmark.circle.fill")
+                    .font(.title).foregroundStyle(.white)
+                    .frame(width: 52, height: 52).contentShape(Circle())
+            }
+            .accessibilityLabel("退出全屏")
+            .padding()
+        }
+        .onAppear { Orientation.request(.landscape) }
+        .onDisappear { Orientation.request(.portrait) }
+    }
+
     private func syncProgress() {
         progress = steps.count <= 1 ? 0.6 : 0.12 + 0.83 * Double(step) / Double(steps.count - 1)
-    }
-    private func stepButton(_ title: String, _ icon: String, action: @escaping () -> Void) -> some View {
-        Button {
-            withAnimation(.spring(response: 0.4, dampingFraction: 0.75)) { action() }
-        } label: {
-            Label(title, systemImage: icon).font(.caption.weight(.bold))
-                .padding(.horizontal, 10).frame(minHeight: 44)
-                .background(Theme.teal.opacity(0.14), in: Capsule())
-        }.buttonStyle(PressableStyle(scale: 0.92))
-    }
-    private func sliderRow(_ title: String, value: Binding<Double>,
-                           range: ClosedRange<Double>, text: String) -> some View {
-        HStack(spacing: 10) {
-            Text(title).font(.subheadline.weight(.semibold)).frame(width: 108, alignment: .leading)
-            Slider(value: value, in: range).tint(Theme.teal)
-            Text(text).font(.caption.monospacedDigit().weight(.bold))
-                .frame(width: 86, alignment: .trailing)
-        }
-    }
-    private func readoutChip(_ k: String, _ v: String) -> some View {
-        VStack(spacing: 3) {
-            Text(v).font(.subheadline.bold()).foregroundStyle(Theme.teal).lineLimit(1)
-                .minimumScaleFactor(0.75)
-            Text(k).font(.caption2).foregroundStyle(.secondary).lineLimit(1)
-        }
-        .frame(maxWidth: .infinity).padding(.vertical, 10)
-        .background(Theme.teal.opacity(0.10), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-    }
-    private func toggleChip(_ title: String, _ binding: Binding<Bool>) -> some View {
-        Button {
-            withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) { binding.wrappedValue.toggle() }
-        } label: {
-            Text(title).font(.caption.weight(.bold))
-                .foregroundStyle(binding.wrappedValue ? Color.white : Color.primary)
-                .padding(.horizontal, 12).frame(minHeight: 44)
-                .background(binding.wrappedValue ? AnyShapeStyle(Theme.heroGradient) : AnyShapeStyle(Theme.card),
-                            in: Capsule())
-                .overlay(Capsule().stroke(Theme.cardStroke, lineWidth: 1))
-        }.buttonStyle(PressableStyle(scale: 0.92))
     }
 }
 
@@ -370,6 +460,7 @@ struct Experiment3DHubView: View {
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("实验 3D 全量")
         .navigationBarTitleDisplayMode(.inline)
     }

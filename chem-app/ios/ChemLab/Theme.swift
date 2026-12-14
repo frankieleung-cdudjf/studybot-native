@@ -86,7 +86,18 @@ extension View {
     }
 
     func pageBackground() -> some View {
-        self.background(Theme.background.ignoresSafeArea())
+        self
+            .background(Theme.background.ignoresSafeArea())
+            // 导航栏毛玻璃底衬：滚动内容不再与标题栏文字重叠
+            .toolbarBackground(.ultraThinMaterial, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+    }
+
+    /// 底部 Tab 栏上方留白：最后一张卡片不被悬浮 Tab 栏遮挡
+    func bottomTabClearance(_ height: CGFloat = 30) -> some View {
+        self.safeAreaInset(edge: .bottom, spacing: 0) {
+            Color.clear.frame(height: height)
+        }
     }
 }
 
@@ -353,6 +364,8 @@ func formatMass(_ value: Double) -> String {
 struct ChemText: View {
     var text: String
     var size: CGFloat = 17
+    @ScaledMetric(relativeTo: .body) private var scale: CGFloat = 1
+    private var scaledSize: CGFloat { min(size * scale, size * 1.6) }
     var weight: Font.Weight = .regular
     var color: Color = .primary
     var alignment: HorizontalAlignment = .leading
@@ -361,12 +374,12 @@ struct ChemText: View {
         if text.contains("\\frac{") {
             ChemFlowLayout(alignment: alignment, spacing: 2, lineSpacing: 4) {
                 ForEach(Array(ChemToken.flatten(text).enumerated()), id: \.offset) { _, token in
-                    ChemTokenView(token: token, size: size, weight: weight, color: color)
+                    ChemTokenView(token: token, size: scaledSize, weight: weight, color: color)
                 }
             }
         } else {
             Text(text)
-                .font(.system(size: size, weight: weight))
+                .font(.system(size: scaledSize, weight: weight))
                 .foregroundStyle(color)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -477,7 +490,7 @@ struct ChemInlineTokens: View {
     var body: some View {
         HStack(alignment: .center, spacing: 1) {
             ForEach(Array(tokens.enumerated()), id: \.offset) { _, token in
-                ChemTokenView(token: token, size: size, weight: weight, color: color)
+                ChemTokenView(token: token, size: scaledSize, weight: weight, color: color)
             }
         }
         .fixedSize()
@@ -537,5 +550,131 @@ struct ChemFlowLayout: Layout {
         }
         if !row.items.isEmpty { rows.append(row) }
         return rows
+    }
+}
+
+// MARK: - 清晰化通用控件（去挤压 / 去重 / 44pt / Dynamic Type）
+
+/// 横屏全屏请求（全屏演示用；退出时恢复竖屏）
+enum Orientation {
+    static func request(_ mask: UIInterfaceOrientationMask) {
+        guard let scene = UIApplication.shared.connectedScenes
+            .compactMap({ $0 as? UIWindowScene }).first else { return }
+        scene.requestGeometryUpdate(.iOS(interfaceOrientations: mask))
+    }
+}
+
+/// 控制按钮胶囊：等宽网格排布，文字不挤压、不乱排，热区 ≥44pt
+struct ControlChip: View {
+    var title: String
+    var icon: String? = nil
+    var isOn: Bool = false
+    var action: () -> Void
+    var body: some View {
+        Button {
+            withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) { action() }
+        } label: {
+            HStack(spacing: 6) {
+                if let icon { Image(systemName: icon) }
+                Text(title).lineLimit(1).minimumScaleFactor(0.85)
+            }
+            .font(.subheadline.weight(.bold))
+            .foregroundStyle(isOn ? Color.white : Color.primary)
+            .frame(maxWidth: .infinity, minHeight: 48)
+            .padding(.horizontal, 8)
+            .background(isOn ? AnyShapeStyle(Theme.heroGradient) : AnyShapeStyle(Theme.card),
+                        in: Capsule())
+            .overlay(Capsule().stroke(isOn ? Color.clear : Theme.cardStroke, lineWidth: 1))
+            .contentShape(Capsule())
+        }
+        .buttonStyle(PressableStyle(scale: 0.94))
+        .accessibilityLabel(title)
+        .accessibilityAddTraits(isOn ? [.isSelected] : [])
+    }
+}
+
+/// 控制按钮网格：每行两列（窄屏/大字体自动换行），杜绝横向挤压
+struct ControlChipGrid<Content: View>: View {
+    @ViewBuilder var content: () -> Content
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 10),
+                            GridItem(.flexible(), spacing: 10)], spacing: 10) {
+            content()
+        }
+    }
+}
+
+/// 参数滑杆行：标题与数值在上一行、滑杆整行在下，标签永不重复挤压
+struct ParamSliderRow: View {
+    var title: String
+    @Binding var value: Double
+    var range: ClosedRange<Double>
+    var valueText: String
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(title).font(.subheadline.weight(.semibold))
+                    .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 8)
+                Text(valueText)
+                    .font(.subheadline.monospacedDigit().weight(.bold))
+                    .foregroundStyle(Theme.teal)
+                    .lineLimit(1)
+            }
+            Slider(value: $value, in: range)
+                .tint(Theme.teal)
+                .frame(minHeight: 36)
+                .accessibilityLabel(title)
+                .accessibilityValue(valueText)
+        }
+    }
+}
+
+/// 实时读数网格：同名读数自动去重（只保留第一张），自适应列宽
+struct ReadoutGrid: View {
+    var items: [(String, String)]
+    private var deduped: [(String, String)] {
+        var seen = Set<String>(); var out: [(String, String)] = []
+        for item in items where !seen.contains(item.0) {
+            seen.insert(item.0); out.append(item)
+        }
+        return out
+    }
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 10)], spacing: 10) {
+            ForEach(Array(deduped.enumerated()), id: \.offset) { _, item in
+                VStack(spacing: 3) {
+                    Text(item.1)
+                        .font(.headline.monospacedDigit())
+                        .foregroundStyle(Theme.teal)
+                        .lineLimit(1).minimumScaleFactor(0.7)
+                    Text(item.0)
+                        .font(.caption).foregroundStyle(.secondary)
+                        .lineLimit(1).minimumScaleFactor(0.8)
+                }
+                .frame(maxWidth: .infinity, minHeight: 58)
+                .padding(.horizontal, 6)
+                .background(Theme.teal.opacity(0.10),
+                            in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .accessibilityElement(children: .combine)
+                .accessibilityLabel("\(item.0) \(item.1)")
+            }
+        }
+    }
+}
+
+/// 键值信息行（详情页速览）
+struct InfoRow: View {
+    var label: String
+    var value: String
+    var body: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            Text(label).font(.subheadline).foregroundStyle(.secondary)
+            Spacer(minLength: 8)
+            Text(value).font(.subheadline.weight(.semibold))
+                .multilineTextAlignment(.trailing)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(minHeight: 36)
     }
 }

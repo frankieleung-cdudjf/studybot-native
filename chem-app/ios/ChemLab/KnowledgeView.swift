@@ -62,6 +62,7 @@ struct KnowledgeView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("知识点手册")
         .navigationDestination(for: KnowledgePoint.self) { point in
             KnowledgePointDetailView(point: point)
@@ -268,6 +269,7 @@ struct KnowledgePointDetailView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("考点详情")
         .navigationBarTitleDisplayMode(.inline)
     }

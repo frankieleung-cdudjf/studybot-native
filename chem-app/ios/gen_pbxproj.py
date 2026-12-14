@@ -33,8 +33,9 @@ SWIFT_FILES = [
     "True3DEngine.swift", "Apparatus3D.swift", "ObjModels3D.swift",
     "SceneControllers3D.swift",
     "ChemCalculators.swift", "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift",
+    "ChemEquations.swift", "TopicsView.swift",
 ]
-RESOURCE_FILES = ["chem-data.json"]  # 位于 ChemLab/Resources/
+RESOURCE_FILES = ["chem-data.json", "calc-topics.json"]  # 位于 ChemLab/Resources/
 TEXTURES_DIR = "Textures3D"  # ChemLab/Resources/Textures3D/ 文件夹引用（PBR 贴图）
 MODELS_DIR = "Models3D"  # ChemLab/Resources/Models3D/ 文件夹引用（OBJ 模型）
 

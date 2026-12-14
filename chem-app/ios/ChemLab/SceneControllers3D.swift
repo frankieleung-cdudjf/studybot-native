@@ -616,25 +616,12 @@ final class MoleculeSceneController: ChemSceneController {
     }
 
     private func build(extent: Double) {
-        // 展示台面（bench 贴图圆台 + 光环）
-        let groundY = -(extent + 0.82)
-        let benchMat = Chem3D.clone(Chem3D.material("bench"))
-        for prop in [benchMat.diffuse, benchMat.normal, benchMat.roughness, benchMat.metalness] {
-            prop.contentsTransform = SCNMatrix4MakeScale(3, 3, 1)
-        }
-        let disc = NodeKit.node(GeoCache.cylinder(radius: extent + 1.25, height: 0.16, radial: 72),
-                                benchMat, at: Vec3(x: 0, y: groundY, z: 0), castShadow: false)
+        // 展示台面：低矮哑光深色圆台（无发光光环，避免青色弧线与地面球体观感）
+        let groundY = -(extent + 1.05)
+        let discMat = Chem3D.clone(Chem3D.colorMaterial(0x10262B, roughness: 0.95))
+        let disc = NodeKit.node(GeoCache.cylinder(radius: extent + 0.85, height: 0.07, radial: 72),
+                                discMat, at: Vec3(x: 0, y: groundY, z: 0), castShadow: false)
         world.addChildNode(disc)
-        for (r, alpha) in [(extent + 0.55, 0.55), (extent + 0.95, 0.30)] {
-            let ringMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.mintHex, roughness: 0.4,
-                                                            alpha: CGFloat(alpha), emissive: 0.8))
-            ringMat.blendMode = .alpha
-            ringMat.writesToDepthBuffer = false
-            let ring = NodeKit.node(GeoCache.torus(ring: r, pipe: 0.022), ringMat,
-                                    at: Vec3(x: 0, y: groundY + 0.09, z: 0), castShadow: false)
-            ring.eulerAngles = v3(.pi / 2, 0, 0)
-            world.addChildNode(ring)
-        }
         world.addChildNode(group)
         // 晶胞棱边
         if model.isCrystal {
@@ -647,8 +634,8 @@ final class MoleculeSceneController: ChemSceneController {
                            Vec3(x: ex, y: ey, z: ez), Vec3(x: -ex, y: ey, z: ez)]
             let edges = [(0, 1), (1, 2), (2, 3), (3, 0), (4, 5), (5, 6), (6, 7), (7, 4),
                          (0, 4), (1, 5), (2, 6), (3, 7)]
-            let edgeMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.mintHex, roughness: 0.4,
-                                                            alpha: 0.75, emissive: 0.55))
+            let edgeMat = Chem3D.clone(Chem3D.colorMaterial(0x7DD3CE, roughness: 0.6,
+                                                            alpha: 0.55, emissive: 0.12))
             edgeMat.blendMode = .alpha
             for (a, b) in edges {
                 let edge = NodeKit.cylinderBetween(corners[a], corners[b],

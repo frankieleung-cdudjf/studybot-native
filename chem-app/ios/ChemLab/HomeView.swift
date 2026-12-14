@@ -19,11 +19,12 @@ struct HomeView: View {
                 header.staggered(0)
                 searchSection.staggered(1)
                 gridSection.staggered(2)
-                lab3DBanner.staggered(3)
-                formulaBanner.staggered(4)
-                knowledgeBanner.staggered(5)
-                if !commonCompounds.isEmpty { compoundsSection.staggered(6) }
-                if !commonExperiments.isEmpty { experimentsSection.staggered(7) }
+                topicsSection.staggered(3)
+                lab3DBanner.staggered(4)
+                formulaBanner.staggered(5)
+                knowledgeBanner.staggered(6)
+                if !commonCompounds.isEmpty { compoundsSection.staggered(7) }
+                if !commonExperiments.isEmpty { experimentsSection.staggered(8) }
                 if let loadError = store.loadError {
                     Text(loadError)
                         .font(.footnote)
@@ -35,6 +36,7 @@ struct HomeView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("化境ChemX")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -74,11 +76,13 @@ struct HomeView: View {
                     .font(.system(size: 44))
                     .foregroundStyle(.white.opacity(0.35))
             }
-            HStack(spacing: 8) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 8)],
+                      alignment: .leading, spacing: 8) {
                 statChip("\(store.data.compounds.count) 种化合物")
                 statChip("\(store.data.experiments.count) 个实验")
                 statChip("\(store.data.reactions.count) 条方程式")
                 statChip("\(Experiment3DCatalog.coveredCount) 个实验 3D")
+                statChip("\(CalcTopicsStore.shared.topics.count) 个计算专题")
             }
         }
         .padding(20)
@@ -92,8 +96,66 @@ struct HomeView: View {
         Text(text)
             .font(.caption.weight(.bold))
             .foregroundStyle(.white)
-            .padding(.horizontal, 10).padding(.vertical, 6)
+            .lineLimit(1).minimumScaleFactor(0.8)
+            .frame(maxWidth: .infinity, minHeight: 34)
+            .padding(.horizontal, 8)
             .background(.white.opacity(0.22), in: Capsule())
+    }
+
+    // MARK: 专题入口
+
+    private var topicsSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                SectionTitle(title: "专题精讲",
+                             subtitle: "价电子 · 晶体金刚石 · 平衡 · 有机 · 复杂计算")
+                NavigationLink { TopicsHubView() } label: {
+                    Text("全部专题")
+                        .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.teal)
+                        .frame(minWidth: 72, minHeight: 44)
+                }.buttonStyle(PressableStyle(scale: 0.92))
+            }
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12),
+                                GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                ForEach(Array(BuiltinTopics.all.enumerated()), id: \.element.id) { index, topic in
+                    NavigationLink { BuiltinTopicDetailView(topic: topic) } label: {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Image(systemName: topic.icon)
+                                .font(.title3).foregroundStyle(.white)
+                                .frame(width: 46, height: 46)
+                                .background(Theme.tileGradient(topic.gradientIndex),
+                                            in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            Text(topic.title).font(.headline).foregroundStyle(.primary)
+                                .fixedSize(horizontal: false, vertical: true)
+                            Text(topic.subtitle).font(.footnote).foregroundStyle(.secondary)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 132, alignment: .topLeading)
+                        .chemCard(padding: 14)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.95))
+                    .staggered(index)
+                }
+                NavigationLink { CalcTopicsListView() } label: {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Image(systemName: "list.bullet.clipboard.fill")
+                            .font(.title3).foregroundStyle(.white)
+                            .frame(width: 46, height: 46)
+                            .background(Theme.tileGradient(4),
+                                        in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                        Text("计算专题目录").font(.headline).foregroundStyle(.primary)
+                        Text("\(CalcTopicsStore.shared.topics.count) 个专题：晶胞、K 与 Ksp、守恒法、差量法…")
+                            .font(.footnote).foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 132, alignment: .topLeading)
+                    .chemCard(padding: 14)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(PressableStyle(scale: 0.95))
+            }
+        }
     }
 
     // MARK: 顶部搜索（回车直达结果列表）

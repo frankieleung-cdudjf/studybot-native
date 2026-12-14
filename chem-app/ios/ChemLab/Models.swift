@@ -12,9 +12,13 @@ struct ChemData: Decodable {
     var formulas: [ChemFormula] = []
     var elements: [ElementItem] = []
     var knowledge: [KnowledgeChapter] = []
+    /// 专题节（lane1 并行扩充，可能以 topics / specialTopics / topicSections /
+    /// featuredTopics / specials 任一键名出现；缺失时为空，UI 用内置精选兜底）
+    var topics: [ChemTopic] = []
 
     enum CodingKeys: String, CodingKey {
         case compounds, experiments, reactions, formulas, elements, knowledge
+        case topics, specialTopics, topicSections, featuredTopics, specials
     }
 
     init() {}
@@ -27,6 +31,15 @@ struct ChemData: Decodable {
         formulas = (try? c.decodeIfPresent([ChemFormula].self, forKey: .formulas)) ?? nil ?? []
         elements = (try? c.decodeIfPresent([ElementItem].self, forKey: .elements)) ?? nil ?? []
         knowledge = (try? c.decodeIfPresent([KnowledgeChapter].self, forKey: .knowledge)) ?? nil ?? []
+        var mergedTopics: [ChemTopic] = []
+        for key in [CodingKeys.topics, .specialTopics, .topicSections, .featuredTopics, .specials] {
+            if let list = (try? c.decodeIfPresent([ChemTopic].self, forKey: key)) ?? nil {
+                for t in list where !mergedTopics.contains(where: { $0.id == t.id }) {
+                    mergedTopics.append(t)
+                }
+            }
+        }
+        topics = mergedTopics
     }
 }
 
@@ -48,6 +61,64 @@ private extension KeyedDecodingContainer {
         if let v = (try? decodeIfPresent(Double.self, forKey: key)) ?? nil { return Int(v) }
         return 0
     }
+    /// 文本字段容错：String 或 [String]（以「；」拼接）都可解
+    func flexibleText(_ key: Key) -> String {
+        if let v = (try? decodeIfPresent(String.self, forKey: key)) ?? nil,
+           !v.trimmingCharacters(in: .whitespaces).isEmpty { return v }
+        if let list = (try? decodeIfPresent([String].self, forKey: key)) ?? nil {
+            return list.filter { !$0.isEmpty }.joined(separator: "；")
+        }
+        return ""
+    }
+    /// 多别名文本：按顺序取第一个非空
+    func flexibleText(anyOf keys: [Key]) -> String {
+        for k in keys {
+            let v = flexibleText(k)
+            if !v.isEmpty { return v }
+        }
+        return ""
+    }
+    /// 方程式列表容错：[String] 或 [{equation, condition, description/type/phenomenon}]
+    func equationItems(anyOf keys: [Key]) -> [EquationItem] {
+        for k in keys {
+            if let list = (try? decodeIfPresent([EquationItem].self, forKey: k)) ?? nil,
+               !list.isEmpty { return list }
+            if let single = (try? decodeIfPresent(String.self, forKey: k)) ?? nil,
+               !single.trimmingCharacters(in: .whitespaces).isEmpty {
+                return [EquationItem(equation: single)]
+            }
+        }
+        return []
+    }
+}
+
+/// 一条方程式（化学 / 离子 / 电极），条件单独成字段，渲染时置于等号上方。
+struct EquationItem: Identifiable, Hashable, Decodable {
+    var equation: String
+    var condition: String = ""
+    var note: String = ""          // 现象 / 说明
+    var kind: String = ""          // 化学方程式 / 离子方程式 / 电极反应 …
+    var id: String { kind + "|" + equation + "|" + condition }
+
+    init(equation: String, condition: String = "", note: String = "", kind: String = "") {
+        self.equation = equation; self.condition = condition
+        self.note = note; self.kind = kind
+    }
+
+    enum CodingKeys: String, CodingKey {
+        case equation, condition, note, kind, type, description, phenomenon, text, formula
+    }
+    init(from decoder: Decoder) throws {
+        if let single = try? decoder.singleValueContainer(),
+           let s = try? single.decode(String.self) {
+            equation = s; return
+        }
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        equation = c.flexibleText(anyOf: [.equation, .text, .formula])
+        condition = c.flexibleText(.condition)
+        note = c.flexibleText(anyOf: [.note, .description, .phenomenon])
+        kind = c.flexibleText(anyOf: [.kind, .type])
+    }
 }
 
 // MARK: 化合物
@@ -65,10 +136,25 @@ struct Compound: Identifiable, Hashable, Decodable {
     var hazards: String
     var examPoints: [String]
     var relatedReactions: [String]
+    // lane1 扩充字段（全部可选，缺失时 UI 用现有字段兜底分区展示）
+    var physicalProperties: String = ""
+    var chemicalProperties: String = ""
+    var preparation: String = ""
+    var testMethod: String = ""
+    var safety: String = ""
+    var commonReactions: [EquationItem] = []
+    var ionicReactions: [EquationItem] = []
 
     enum CodingKeys: String, CodingKey {
         case id, name, formula, english, category, molarMass
         case appearance, properties, uses, hazards, examPoints, relatedReactions
+        case physicalProperties, physical, physicsProperties
+        case chemicalProperties, chemical
+        case preparation, prepare, synthesis, labPreparation
+        case testMethod, detection, identification, test
+        case safety, safetyNotes
+        case commonReactions, reactions, reactionEquations, equations
+        case ionicReactions, ionicEquations, ionic
     }
 
     init(from decoder: Decoder) throws {
@@ -85,6 +171,13 @@ struct Compound: Identifiable, Hashable, Decodable {
         hazards = c.string(.hazards)
         examPoints = c.strings(.examPoints)
         relatedReactions = c.strings(.relatedReactions)
+        physicalProperties = c.flexibleText(anyOf: [.physicalProperties, .physical, .physicsProperties])
+        chemicalProperties = c.flexibleText(anyOf: [.chemicalProperties, .chemical])
+        preparation = c.flexibleText(anyOf: [.preparation, .prepare, .synthesis, .labPreparation])
+        testMethod = c.flexibleText(anyOf: [.testMethod, .detection, .identification, .test])
+        safety = c.flexibleText(anyOf: [.safety, .safetyNotes])
+        commonReactions = c.equationItems(anyOf: [.commonReactions, .reactions, .reactionEquations, .equations])
+        ionicReactions = c.equationItems(anyOf: [.ionicReactions, .ionicEquations, .ionic])
     }
 }
 
@@ -104,10 +197,15 @@ struct Experiment: Identifiable, Hashable, Decodable {
     var errors: String
     var safety: String
     var examPoints: [String]
+    // lane1 扩充字段（可选；缺失时 UI 用精选规则 + reactions 匹配兜底）
+    var equations: [EquationItem] = []
+    var ionicEquations: [EquationItem] = []
 
     enum CodingKeys: String, CodingKey {
         case id, name, category, level, purpose, principle, apparatus
         case steps, phenomena, conclusion, errors, safety, examPoints
+        case equations, reactionEquations, equation, reactions
+        case ionicEquations, ionicEquation, ionic
     }
 
     init(from decoder: Decoder) throws {
@@ -125,6 +223,8 @@ struct Experiment: Identifiable, Hashable, Decodable {
         errors = c.string(.errors)
         safety = c.string(.safety)
         examPoints = c.strings(.examPoints)
+        equations = c.equationItems(anyOf: [.equations, .reactionEquations, .equation, .reactions])
+        ionicEquations = c.equationItems(anyOf: [.ionicEquations, .ionicEquation, .ionic])
     }
 }
 
@@ -138,9 +238,12 @@ struct Reaction: Identifiable, Hashable, Decodable {
     var condition: String
     var description: String
     var examPoints: [String]
+    var ionicEquation: String = ""
+    var phenomenon: String = ""
 
     enum CodingKeys: String, CodingKey {
         case id, category, type, equation, condition, description, examPoints
+        case ionicEquation, ionic, phenomenon, phenomena
     }
 
     init(from decoder: Decoder) throws {
@@ -152,6 +255,8 @@ struct Reaction: Identifiable, Hashable, Decodable {
         condition = c.string(.condition)
         description = c.string(.description)
         examPoints = c.strings(.examPoints)
+        ionicEquation = c.flexibleText(anyOf: [.ionicEquation, .ionic])
+        phenomenon = c.flexibleText(anyOf: [.phenomenon, .phenomena])
     }
 }
 
@@ -195,12 +300,16 @@ struct ElementItem: Identifiable, Hashable, Decodable {
     var category: String
     var electronConfig: String
     var properties: String
+    var valenceElectrons: Int = 0
+    var valenceDistribution: String = ""
+    var commonValence: String = ""
 
     var id: Int { z }
 
     enum CodingKeys: String, CodingKey {
         case z, symbol, name, english, mass, group, period
         case category, electronConfig, properties
+        case valenceElectrons, valenceDistribution, electronShells, commonValence, valence
     }
 
     init(z: Int, symbol: String, name: String, english: String, mass: Double,
@@ -224,6 +333,9 @@ struct ElementItem: Identifiable, Hashable, Decodable {
         category = c.string(.category)
         electronConfig = c.string(.electronConfig)
         properties = c.string(.properties)
+        valenceElectrons = c.int(.valenceElectrons)
+        valenceDistribution = c.flexibleText(anyOf: [.valenceDistribution, .electronShells])
+        commonValence = c.flexibleText(anyOf: [.commonValence, .valence])
     }
 }
 
@@ -260,5 +372,66 @@ struct KnowledgePoint: Identifiable, Hashable, Decodable {
         name = c.string(.name)
         summary = c.string(.summary)
         keyPoints = c.strings(.keyPoints)
+    }
+}
+
+// MARK: 专题（lane1 新数据节通用渲染；字段全部容错）
+
+struct ChemTopic: Identifiable, Hashable, Decodable {
+    var id: String
+    var title: String
+    var subtitle: String = ""
+    var icon: String = ""
+    var summary: String = ""
+    var points: [String] = []
+    var sections: [ChemTopicSection] = []
+    var equations: [EquationItem] = []
+
+    enum CodingKeys: String, CodingKey {
+        case id, title, name, subtitle, icon, summary, description
+        case points, keyPoints, sections, chapters, equations, reactions
+    }
+    init(id: String, title: String, subtitle: String = "", icon: String = "",
+         summary: String = "", points: [String] = [],
+         sections: [ChemTopicSection] = [], equations: [EquationItem] = []) {
+        self.id = id; self.title = title; self.subtitle = subtitle
+        self.icon = icon; self.summary = summary; self.points = points
+        self.sections = sections; self.equations = equations
+    }
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        title = c.flexibleText(anyOf: [.title, .name])
+        let rawID = c.flexibleText(.id)
+        id = rawID.isEmpty ? title : rawID
+        subtitle = c.flexibleText(.subtitle)
+        icon = c.flexibleText(.icon)
+        summary = c.flexibleText(anyOf: [.summary, .description])
+        points = c.strings(.points).isEmpty ? c.strings(.keyPoints) : c.strings(.points)
+        sections = (try? c.decodeIfPresent([ChemTopicSection].self, forKey: .sections)) ?? nil
+            ?? (try? c.decodeIfPresent([ChemTopicSection].self, forKey: .chapters)) ?? nil ?? []
+        equations = c.equationItems(anyOf: [.equations, .reactions])
+    }
+}
+
+struct ChemTopicSection: Identifiable, Hashable, Decodable {
+    var title: String
+    var body: String = ""
+    var points: [String] = []
+    var equations: [EquationItem] = []
+    var id: String { title + "|" + String(body.prefix(24)) }
+
+    enum CodingKeys: String, CodingKey {
+        case title, name, body, text, summary, content, points, keyPoints, equations, reactions
+    }
+    init(title: String, body: String = "", points: [String] = [],
+         equations: [EquationItem] = []) {
+        self.title = title; self.body = body; self.points = points; self.equations = equations
+    }
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        title = c.flexibleText(anyOf: [.title, .name])
+        body = c.flexibleText(anyOf: [.body, .text, .summary, .content])
+        points = c.strings(.points).isEmpty ? c.strings(.keyPoints) : c.strings(.points)
+        equations = c.equationItems(anyOf: [.equations, .reactions])
     }
 }

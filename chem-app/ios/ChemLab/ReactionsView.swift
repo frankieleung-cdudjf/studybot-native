@@ -2,7 +2,8 @@ import SwiftUI
 
 struct ReactionsView: View {
     @EnvironmentObject private var store: DataStore
-    @State private var query = ""
+    @State private var query: String
+    init(initialQuery: String = "") { _query = State(initialValue: initialQuery) }
     @State private var scope = "全部"      // 全部 / 无机 / 有机
     @State private var category = "全部"
     @State private var type = "全部"
@@ -53,10 +54,20 @@ struct ReactionsView: View {
                 ChipRow(options: ["全部", "无机", "有机"], selection: $scope)
                 ChipRow(options: categories, selection: $category)
                 ChipRow(options: types, selection: $type)
-                Text("共 \(filtered.count) 条方程式")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-                    .frame(maxWidth: .infinity, alignment: .leading)
+                HStack {
+                    Text("共 \(filtered.count) 条方程式 · 条件在等号上方")
+                        .font(.footnote).foregroundStyle(.secondary)
+                    Spacer()
+                    if !query.isEmpty || scope != "全部" || category != "全部" || type != "全部" {
+                        Button("清除筛选") {
+                            withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+                                query = ""; scope = "全部"; category = "全部"; type = "全部"
+                            }
+                        }
+                        .font(.footnote.weight(.bold)).foregroundStyle(Theme.teal)
+                        .frame(minHeight: 44)
+                    }
+                }
 
                 if filtered.isEmpty {
                     EmptyStateView(
@@ -77,7 +88,9 @@ struct ReactionsView: View {
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: filtered.map(\.id))
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("反应方程式")
+        .navigationBarTitleDisplayMode(.inline)
         .onChange(of: scope) { _, _ in
             if !categories.contains(category) { category = "全部" }
             if !types.contains(type) { type = "全部" }
@@ -95,13 +108,19 @@ struct ReactionCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .top, spacing: 8) {
-                Text(subscriptedFormula(item.equation))
-                    .font(.title3.bold())
-                    .lineSpacing(4)
-                    .fixedSize(horizontal: false, vertical: true)
+                EquationText(item: EquationItem(equation: item.equation,
+                                                condition: item.condition),
+                             fontSize: 19)
                 Spacer(minLength: 4)
                 StarButton(isFavorite: store.isFavReaction(item.id)) {
                     store.toggleReaction(item.id)
+                }
+            }
+            if !item.ionicEquation.isEmpty {
+                HStack(spacing: 8) {
+                    TagChip(text: "离子方程式")
+                    EquationText(item: EquationItem(equation: item.ionicEquation),
+                                 fontSize: 16)
                 }
             }
             HStack(spacing: 8) {
@@ -110,12 +129,9 @@ struct ReactionCard: View {
                     TagChip(text: item.type,
                             tint: Color(red: 0.55, green: 0.30, blue: 0.95))
                 }
-                if !item.condition.isEmpty {
-                    TagChip(text: "条件：\(item.condition)", tint: Theme.amber)
-                }
             }
-            if !item.description.isEmpty {
-                Text(item.description)
+            if !item.description.isEmpty || !item.phenomenon.isEmpty {
+                Text(item.phenomenon.isEmpty ? item.description : item.phenomenon)
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .lineSpacing(3)

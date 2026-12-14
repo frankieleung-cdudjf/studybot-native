@@ -121,6 +121,7 @@ struct CalculatorView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("计算工具箱")
     }
 
@@ -225,6 +226,7 @@ struct CalcToolScreen: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle(spec.title)
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {

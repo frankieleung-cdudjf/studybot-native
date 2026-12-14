@@ -83,7 +83,9 @@ struct ExperimentsView: View {
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: filtered.map(\.id))
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("实验方法")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
@@ -123,6 +125,22 @@ struct ExperimentDetailView: View {
     @EnvironmentObject private var store: DataStore
     var item: Experiment
 
+    private var equations: ExperimentEquations {
+        ExperimentEquationResolver.resolve(item, store: store)
+    }
+
+    /// 图示（3D 入口）下方：完整方程式 + 离子方程式 + 现象对应
+    @ViewBuilder
+    private var equationSections: some View {
+        EquationListSection(title: "反应方程式", items: equations.chemical,
+                            emptyNote: equations.physicalNote)
+        EquationListSection(title: "离子 / 电极方程式", icon: "plusminus.circle",
+                            items: equations.ionic)
+        if !equations.chemical.isEmpty || !equations.ionic.isEmpty {
+            DetailSection(title: "现象对应", icon: "eye", text: item.phenomena)
+        }
+    }
+
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
@@ -144,11 +162,14 @@ struct ExperimentDetailView: View {
                     .background(Theme.heroGradient, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
                     .contentShape(Rectangle())
                 }.buttonStyle(PressableStyle(scale: 0.97)).staggered(1)
+                equationSections.staggered(2)
                 DetailSection(title: "实验目的", icon: "scope", text: item.purpose).staggered(1)
                 DetailSection(title: "实验原理", icon: "lightbulb", text: item.principle).staggered(2)
                 apparatusSection.staggered(3)
                 stepsSection.staggered(4)
-                DetailSection(title: "实验现象", icon: "eye", text: item.phenomena).staggered(5)
+                if equations.chemical.isEmpty && equations.ionic.isEmpty {
+                    DetailSection(title: "实验现象", icon: "eye", text: item.phenomena).staggered(5)
+                }
                 DetailSection(title: "实验结论", icon: "checkmark.seal", text: item.conclusion).staggered(6)
                 DetailSection(title: "误差分析", icon: "chart.line.uptrend.xyaxis", text: item.errors).staggered(7)
                 DetailSection(title: "安全提示", icon: "shield.lefthalf.filled", text: item.safety).staggered(8)
@@ -158,6 +179,7 @@ struct ExperimentDetailView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("实验详情")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

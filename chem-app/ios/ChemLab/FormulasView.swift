@@ -49,6 +49,7 @@ struct FormulasView: View {
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: filtered.map(\.id))
         }
         .pageBackground()
+        .bottomTabClearance()
         .navigationTitle("计算公式")
     }
 }
