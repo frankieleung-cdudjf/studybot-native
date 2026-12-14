@@ -192,6 +192,8 @@ struct DemoDetailView: View {
     @State private var cameraResetNonce = 0
     /// 3D 全屏（横屏）呈现开关：全屏只有模型视角+参数菜单栏
     @State private var showFullscreen = false
+    /// v11 播放节流计数：热/低电量时隔 tick 推进（重建减半，时长不变）
+    @State private var playTick = 0
     // B0 面板外壳（INVENTORY §1.1）：横屏/iPad 右侧参数面板，竖屏底部面板
     @Environment(\.horizontalSizeClass) private var hSizeClass
     @Environment(\.verticalSizeClass) private var vSizeClass
@@ -309,10 +311,18 @@ struct DemoDetailView: View {
         // 进程滑杆、场景、实时读数、步骤高亮全部随 progress 同步变化。
         .onReceive(Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()) { _ in
             guard playing else { return }
+            // v11：每次 tick 都整场景重建；thermal serious/critical 或低电量时
+            // 隔一 tick 推进且步长翻倍——重建频率 20Hz→10Hz，播放总时长不变。
+            playTick += 1
+            let degraded = ProcessInfo.processInfo.isLowPowerModeEnabled
+                || ProcessInfo.processInfo.thermalState == .serious
+                || ProcessInfo.processInfo.thermalState == .critical
+            if degraded && playTick % 2 == 1 { return }
+            let tickSeconds = degraded ? 0.10 : 0.05
             if model.data.scene == "groove3d" {
                 let tl = True3D.grooveTimeline(v0: params["v0"] ?? 8, m: params["m"] ?? 1,
                                                M: params["M"] ?? 3, Rg: params["Rg"] ?? 1)
-                let next = progress + 0.05 / tl.duration
+                let next = progress + tickSeconds / tl.duration
                 if next >= 1 {
                     progress = 1
                     playing = false
@@ -320,7 +330,7 @@ struct DemoDetailView: View {
                     progress = next
                 }
             } else {
-                let next = progress + 0.05 / 8.0
+                let next = progress + tickSeconds / 8.0
                 progress = next >= 1 ? next - 1 : next
             }
         }

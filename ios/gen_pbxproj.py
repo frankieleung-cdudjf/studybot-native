@@ -26,7 +26,7 @@ SWIFT_FILES = [
 ]
 TOP_JSON = ["review-catalog.json", "papers-index.json", "formulas.json",
             "question-manifest.json", "vector-bank.json"]
-FOLDER_REFS = ["demo-packs", "papers-structured", "mock-papers"]
+FOLDER_REFS = ["demo-packs", "papers-structured", "mock-papers", "exercise-packs"]
 
 
 def uid(key: str) -> str:
