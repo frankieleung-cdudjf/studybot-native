@@ -1,0 +1,587 @@
+{
+ "answerNote": "原卷未附答案，全部题目为独立求解自做的参考答案。无跳过题目。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-dx9-math-2026-g2down-practice",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$x^2=-2py$中$2p=8$，$p=4$，准线为$y=\\frac{p}{2}=2$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-01",
+   "no": "1",
+   "options": [
+    "A. $x=-2$",
+    "B. $y=-2$",
+    "C. $x=2$",
+    "D. $y=2$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "抛物线$x^2=-8y$的准线方程为",
+   "subject": "数学",
+   "tags": [
+    "抛物线准线",
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "公比$q$满足$q^3=\\frac{a_6}{a_3}=-2$，$a_9=a_6q^3=4\\cdot(-2)=-8$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-02",
+   "no": "2",
+   "options": [
+    "A. $-8$",
+    "B. $-6$",
+    "C. $6$",
+    "D. $8$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "在等比数列$\\{a_n\\}$中，$a_3=-2$，$a_6=4$，则$a_9=$",
+   "subject": "数学",
+   "tags": [
+    "等比数列通项",
+    "等比数列的通项公式",
+    "等比数列的性质",
+    "等比中项"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$x^2$的系数为$C_n^2=\\frac{n(n-1)}{2}=15$，解得$n=6$（$n=-5$舍去），选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数",
+    "组合与组合数公式"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-03",
+   "no": "3",
+   "options": [
+    "A. $4$",
+    "B. $5$",
+    "C. $6$",
+    "D. $7$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "设$n\\in\\mathbf{N}^*$，$(1+x)^n$的展开式中$x^2$的系数为15，则$n=$",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "展开式系数",
+    "二项展开式的通项",
+    "组合数公式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$P$为$BC_1$的中点，以$A$为起点，$\\overrightarrow{AP}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC_1})=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AA_1})$，故$\\overrightarrow{A_1P}=\\overrightarrow{AP}-\\overrightarrow{AA_1}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC}-\\overrightarrow{AA_1})$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底",
+    "向量的加法与减法（三角形法则、平行四边形法则）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 360\" width=\"520\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"90\" y1=\"260\" x2=\"230\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"320\" x2=\"330\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"250\" x2=\"90\" y2=\"260\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"160\" y1=\"90\" x2=\"300\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"300\" y1=\"150\" x2=\"400\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"400\" y1=\"80\" x2=\"160\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"260\" x2=\"160\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"320\" x2=\"300\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"250\" x2=\"400\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"320\" x2=\"400\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"150\" x2=\"330\" y2=\"250\" stroke=\"black\" stroke-width=\"1.6\"/><circle cx=\"315\" cy=\"200\" r=\"4\" fill=\"black\"/><text x=\"65\" y=\"265\" font-size=\"20\">A</text><text x=\"228\" y=\"345\" font-size=\"20\">B</text><text x=\"338\" y=\"258\" font-size=\"20\">C</text><text x=\"128\" y=\"88\" font-size=\"20\">A₁</text><text x=\"272\" y=\"148\" font-size=\"20\">B₁</text><text x=\"408\" y=\"82\" font-size=\"20\">C₁</text><text x=\"322\" y=\"198\" font-size=\"20\">P</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 360\" width=\"520\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"90\" y1=\"260\" x2=\"230\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"320\" x2=\"330\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"250\" x2=\"90\" y2=\"260\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"160\" y1=\"90\" x2=\"300\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"300\" y1=\"150\" x2=\"400\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"400\" y1=\"80\" x2=\"160\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"260\" x2=\"160\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"320\" x2=\"300\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"250\" x2=\"400\" y2=\"80\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"320\" x2=\"400\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"150\" x2=\"330\" y2=\"250\" stroke=\"black\" stroke-width=\"1.6\"/><circle cx=\"315\" cy=\"200\" r=\"4\" fill=\"black\"/><text x=\"65\" y=\"265\" font-size=\"20\">A</text><text x=\"228\" y=\"345\" font-size=\"20\">B</text><text x=\"338\" y=\"258\" font-size=\"20\">C</text><text x=\"128\" y=\"88\" font-size=\"20\">A₁</text><text x=\"272\" y=\"148\" font-size=\"20\">B₁</text><text x=\"408\" y=\"82\" font-size=\"20\">C₁</text><text x=\"322\" y=\"198\" font-size=\"20\">P</text></svg>",
+   "id": "mock-dx9-math-2026-g2down-practice-04",
+   "no": "4",
+   "options": [
+    "A. $\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AA_1})$",
+    "B. $\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC}-\\overrightarrow{AA_1})$",
+    "C. $\\frac{1}{2}(\\overrightarrow{AB}-\\overrightarrow{AC}+\\overrightarrow{AA_1})$",
+    "D. $\\frac{1}{2}(\\overrightarrow{AA_1}+\\overrightarrow{AC}-\\overrightarrow{AB})$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "如图，在三棱柱$ABC-A_1B_1C_1$中，$BC_1$与$B_1C$的交点为$P$，则$\\overrightarrow{A_1P}=$",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "三棱柱",
+    "中点向量",
+    "空间向量的线性运算",
+    "空间向量基本定理",
+    "中点向量公式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "正态分布关于$x=2$对称，$P(X<1)=\\frac{1-0.6}{2}=0.2$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正态曲线与正态分布",
+    "正态分布的概率计算",
+    "正态分布的均值、方差与 3σ 原则"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-05",
+   "no": "5",
+   "options": [
+    "A. $0.1$",
+    "B. $0.2$",
+    "C. $0.3$",
+    "D. $0.4$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知随机变量$X\\sim N(2,\\sigma^2)$，且$P(1<X<3)=0.6$，则$P(X<1)=$",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "对称性",
+    "正态曲线的性质",
+    "随机变量的分布列"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "教师甲从周二、周三中选一天有2种，其余2名教师排列有$2!$种，3名学生排列有$3!$种，共$2\\cdot2\\cdot6=24$种，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "特殊元素与特殊位置（优先法）",
+    "排列与排列数公式",
+    "分步乘法计数原理"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-06",
+   "no": "6",
+   "options": [
+    "A. $12$种",
+    "B. $18$种",
+    "C. $24$种",
+    "D. $30$种"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "三所友好学校的师生分别在周一、周二和周三来校访问。现有3名教师和3名学生作为志愿者负责接待，每天安排教师和学生各1人，每人安排一天，其中教师甲不能安排在周一，则不同的安排方法共有",
+   "subject": "数学",
+   "tags": [
+    "排列",
+    "特殊元素优先",
+    "排列与组合",
+    "分步乘法计数原理",
+    "排列的应用"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A(a,0)$，$B(0,b)$，直线$AB$的方程为$\\frac{x}{a}+\\frac{y}{b}=1$，原点到它的距离为$\\frac{ab}{\\sqrt{a^2+b^2}}$，等于圆半径$\\sqrt{\\frac{2ab}{5}}$。平方整理得$5ab=2(a^2+b^2)$，即$2\\left(\\frac{a}{b}\\right)^2-5\\cdot\\frac{a}{b}+2=0$，由$a>b$得$\\frac{a}{b}=2$，离心率$e=\\sqrt{1-\\frac{b^2}{a^2}}=\\frac{\\sqrt{3}}{2}$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "离心率的求值与范围问题",
+    "圆的切线问题",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-07",
+   "no": "7",
+   "options": [
+    "A. $\\frac{\\sqrt{3}}{2}$",
+    "B. $\\frac{\\sqrt{6}}{3}$",
+    "C. $\\frac{\\sqrt{3}}{3}$",
+    "D. $\\frac{1}{2}$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "设椭圆$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$的右顶点为$A$，上顶点为$B$，若直线$AB$与圆$O:x^2+y^2=\\frac{2}{5}ab$相切，则该椭圆的离心率为",
+   "subject": "数学",
+   "tags": [
+    "椭圆离心率",
+    "直线与圆相切",
+    "椭圆的几何性质",
+    "直线与圆的位置关系",
+    "点到直线的距离"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f'(x)=\\mathrm{e}^{x+a}-3$，$f$在$x=\\ln3-a$处取最小值$3-3(\\ln3-a)+b\\geqslant0$，得$a+\\frac{b}{3}\\geqslant\\ln3-1$。而$f\\left(\\frac{b}{3}\\right)=\\mathrm{e}^{a+\\frac{b}{3}}-b+b=\\mathrm{e}^{a+\\frac{b}{3}}\\geqslant\\mathrm{e}^{\\ln3-1}=\\frac{3}{\\mathrm{e}}$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "恒成立与能成立问题的导数处理初步",
+    "含参极值、最值问题",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-08",
+   "no": "8",
+   "options": [
+    "A. $\\mathrm{e}^3$",
+    "B. $3\\mathrm{e}$",
+    "C. $\\frac{\\mathrm{e}}{3}$",
+    "D. $\\frac{3}{\\mathrm{e}}$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知函数$f(x)=\\mathrm{e}^{x+a}-3x+b$，若$f(x)\\geqslant0$对$x\\in\\mathbf{R}$恒成立，则$f\\left(\\frac{b}{3}\\right)$的最小值为",
+   "subject": "数学",
+   "tags": [
+    "导数与恒成立",
+    "最值",
+    "利用导数研究函数的极值与最值",
+    "导数与恒成立问题",
+    "指数函数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(-x)=-x+\\sin x=-f(x)$，A正确；$f(x+2\\pi)=x+2\\pi-\\sin x$，$f(x)+f(2\\pi)=x-\\sin x+2\\pi$，B正确；$f'(x)=1-\\cos x\\geqslant0$，$f$单调递增，只有一个零点0，C错误；$x>1$时$x>2-x$，由单调递增得$f(x)>f(2-x)$，D正确。选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "导数与单调性的关系",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-09",
+   "no": "9",
+   "options": [
+    "A. $f(x)$是奇函数",
+    "B. $f(x+2\\pi)=f(x)+f(2\\pi)$",
+    "C. $f(x)$恰有3个零点",
+    "D. $\\forall x>1$，$f(x)>f(2-x)$"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 6,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知函数$f(x)=x-\\sin x$，则",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性",
+    "零点",
+    "函数的奇偶性",
+    "利用导数研究函数的单调性",
+    "函数的零点"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "既近视又超时者占$20\\%\\cdot50\\%=10\\%$，A错误；近视但不超时者占$40\\%-10\\%=30\\%$，B正确；近视者中不超时者占$\\frac{30\\%}{40\\%}=75\\%$，C正确；不近视者占60%，其中超时者占全体$20\\%-10\\%=10\\%$，比例为$\\frac{10\\%}{60\\%}=\\frac{1}{6}\\ne20\\%$，D错误。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "概率的乘法公式",
+    "随机事件的关系与运算"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-10",
+   "no": "10",
+   "options": [
+    "A. 既近视又每天使用电子产品的时间超过1 h的学生有15%",
+    "B. 近视但每天使用电子产品的时间不超过1 h的学生有30%",
+    "C. 近视的学生中每天使用电子产品的时间不超过1 h的有75%",
+    "D. 不近视的学生中每天使用电子产品的时间超过1 h的有20%"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 6,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "长时间使用电子产品会一定程度影响视力。据调查，某校学生有40%的人近视，而该校有20%的学生每天使用电子产品的时间超过1 h，这些人的近视率为50%。则该校",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "百分比",
+    "古典概型",
+    "事件的交与并"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$\\frac{1}{a_{n+1}}=\\frac{(n+1)^2}{a_{n+1}}-\\frac{n^2}{a_n}$得$\\frac{n^2+2n}{a_{n+1}}=\\frac{n^2}{a_n}$，即$\\frac{a_{n+1}}{a_n}=\\frac{n+2}{n}=1+\\frac{2}{n}$，随$n$增大而减小，B错误。累乘得$a_n=\\frac{n(n+1)}{2}$，$a_3=6$，A正确；$a_{n+1}-a_n=n+1$，是等差数列，C正确；$a_{6n}+\\cdots+a_{6n+9}$共10项，直接求和：$a_{6n}+\\cdots+a_{6n+9}=180n^2+300n+165=15(12n^2+20n+11)$，能被15整除，D正确。选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "等差数列的判定与证明",
+    "公式法与分组求和"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-11",
+   "no": "11",
+   "options": [
+    "A. $6$是数列$\\{a_n\\}$中的项",
+    "B. $\\left\\{\\frac{a_{n+1}}{a_n}\\right\\}$是递增数列",
+    "C. $\\{a_{n+1}-a_n\\}$是等差数列",
+    "D. $a_{6n}+a_{6n+1}+\\cdots+a_{6n+9}$能被15整除"
+   ],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 6,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知数列$\\{a_n\\}$满足$\\frac{1}{a_1}+\\frac{1}{a_2}+\\cdots+\\frac{1}{a_n}=\\frac{n^2}{a_n}(n\\in\\mathbf{N}^*)$，且$a_1=1$，则",
+   "subject": "数学",
+   "tags": [
+    "数列递推",
+    "累乘法",
+    "整除",
+    "数列的递推公式",
+    "累乘法求通项",
+    "等差数列的判定"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f'(x)=3x^2-3$，$f$在$[0,1]$上递减、$[1,2]$上递增，最小值$f(1)=-2$。",
+   "answer": "$-2$",
+   "checkpointTags": [
+    "函数的最大值与最小值",
+    "极值的概念与求法",
+    "求函数的单调区间"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "函数$f(x)=x^3-3x(0\\leqslant x\\leqslant2)$的最小值为______。",
+   "subject": "数学",
+   "tags": [
+    "导数与最值",
+    "闭区间最值",
+    "利用导数研究函数的极值与最值",
+    "导数的运算",
+    "函数的单调性"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$S_{15}=15a_8$；$a_4+a_6+a_k=3a_8+(4+6+k-24)d=3a_8+(k-14)d$，故$15a_8=15a_8+5(k-14)d$，由$d\\ne0$得$k=14$。",
+   "answer": "$14$",
+   "checkpointTags": [
+    "等差数列的前 n 项和公式",
+    "等差中项与等差数列的性质",
+    "等差数列的定义与通项公式"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "在等差数列$\\{a_n\\}$中，公差$d\\ne0$，前$n$项和为$S_n$，若$S_{15}=5(a_4+a_6+a_k)$，则$k=$______。",
+   "subject": "数学",
+   "tags": [
+    "等差数列性质",
+    "前n项和",
+    "等差数列的前n项和",
+    "等差数列的性质",
+    "等差数列的通项公式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$X$服从二项分布，设每次事件$A$发生的概率为$p$，则$np=2.4$，$np(1-p)=1.92$，得$1-p=0.8$，$p=0.2$，$n=12$。$e_k=kC_{12}^{k}\\cdot0.2^k\\cdot0.8^{12-k}=2.4P(Y=k-1)$，其中$Y$服从参数为11和0.2的二项分布，其概率在$k-1=2$时最大，故$k=3$。",
+   "answer": "$12$；$3$",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "分布列及其性质"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 5,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "设$X$表示$n$次独立重复试验中随机事件$A$发生的次数。已知$E(X)=2.4$，$D(X)=1.92$，则$n=$______；变量$e_k=k\\cdot P(X=k)$表示$X=k$对$E(X)$的贡献值，当$e_k$最大时，$k=$______。",
+   "subject": "数学",
+   "tags": [
+    "二项分布",
+    "期望与方差",
+    "离散型随机变量的数学期望",
+    "离散型随机变量的方差"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设正方形边长为1，以$A$为原点、$AB$，$AD$及与两平面都垂直的方向为坐标轴建系：$A(0,0,0)$，$B(1,0,0)$，$C(1,1,0)$，$D(0,1,0)$，$F(0,0,1)$，$E(1,0,1)$。则$M\\left(\\frac{1}{2},\\frac{1}{2},0\\right)$，$N\\left(\\frac{1}{2},0,\\frac{1}{2}\\right)$，$\\overrightarrow{MN}=\\left(0,-\\frac{1}{2},\\frac{1}{2}\\right)$。（1）平面$BCE$为$x=1$的平面，其法向量可取$(1,0,0)$，与$\\overrightarrow{MN}$的数量积为0，且$M$不在平面$BCE$内，故$MN\\parallel$平面$BCE$。（2）平面$MNA$的法向量设为$\\boldsymbol{n}_1=(x,y,z)$，由$\\boldsymbol{n}_1\\cdot\\overrightarrow{AM}=0$，$\\boldsymbol{n}_1\\cdot\\overrightarrow{AN}=0$可取$\\boldsymbol{n}_1=(1,-1,-1)$；平面$MNB$的法向量由与$\\overrightarrow{MN}$、$\\overrightarrow{MB}=\\left(\\frac{1}{2},-\\frac{1}{2},0\\right)$的数量积为0可取$\\boldsymbol{n}_2=(1,1,1)$。两平面夹角的余弦值为$\\frac{|\\boldsymbol{n}_1\\cdot\\boldsymbol{n}_2|}{|\\boldsymbol{n}_1||\\boldsymbol{n}_2|}=\\frac{|1-1-1|}{3}=\\frac{1}{3}$。",
+   "answer": "（1）见解析；（2）$\\frac{1}{3}$",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "平面与平面垂直的判定与性质",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 380\" width=\"540\" height=\"380\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"110\" y1=\"320\" x2=\"250\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"250\" y1=\"220\" x2=\"250\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"250\" y1=\"70\" x2=\"110\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"170\" x2=\"110\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"250\" y1=\"220\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"430\" y1=\"220\" x2=\"290\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"290\" y1=\"320\" x2=\"110\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"320\" x2=\"250\" y2=\"70\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"70\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"220\" x2=\"290\" y2=\"320\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"195\" x2=\"270\" y2=\"270\" stroke=\"black\" stroke-width=\"2.2\"/><line x1=\"110\" y1=\"320\" x2=\"180\" y2=\"195\" stroke=\"black\" stroke-width=\"1.2\"/><circle cx=\"180\" cy=\"195\" r=\"4\" fill=\"black\"/><circle cx=\"270\" cy=\"270\" r=\"4\" fill=\"black\"/><text x=\"88\" y=\"345\" font-size=\"20\">A</text><text x=\"252\" y=\"215\" font-size=\"20\">B</text><text x=\"252\" y=\"62\" font-size=\"20\">C</text><text x=\"82\" y=\"172\" font-size=\"20\">D</text><text x=\"438\" y=\"225\" font-size=\"20\">E</text><text x=\"292\" y=\"345\" font-size=\"20\">F</text><text x=\"150\" y=\"195\" font-size=\"20\">M</text><text x=\"276\" y=\"292\" font-size=\"20\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 380\" width=\"540\" height=\"380\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"110\" y1=\"320\" x2=\"250\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"250\" y1=\"220\" x2=\"250\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"250\" y1=\"70\" x2=\"110\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"170\" x2=\"110\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"250\" y1=\"220\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"430\" y1=\"220\" x2=\"290\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"290\" y1=\"320\" x2=\"110\" y2=\"320\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"320\" x2=\"250\" y2=\"70\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"70\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"220\" x2=\"290\" y2=\"320\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"195\" x2=\"270\" y2=\"270\" stroke=\"black\" stroke-width=\"2.2\"/><line x1=\"110\" y1=\"320\" x2=\"180\" y2=\"195\" stroke=\"black\" stroke-width=\"1.2\"/><circle cx=\"180\" cy=\"195\" r=\"4\" fill=\"black\"/><circle cx=\"270\" cy=\"270\" r=\"4\" fill=\"black\"/><text x=\"88\" y=\"345\" font-size=\"20\">A</text><text x=\"252\" y=\"215\" font-size=\"20\">B</text><text x=\"252\" y=\"62\" font-size=\"20\">C</text><text x=\"82\" y=\"172\" font-size=\"20\">D</text><text x=\"438\" y=\"225\" font-size=\"20\">E</text><text x=\"292\" y=\"345\" font-size=\"20\">F</text><text x=\"150\" y=\"195\" font-size=\"20\">M</text><text x=\"276\" y=\"292\" font-size=\"20\">N</text></svg>",
+   "id": "mock-dx9-math-2026-g2down-practice-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 13,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "如图，两个正方形$ABCD$，$ABEF$所在平面互相垂直，$M$，$N$分别是$AC$和$BF$的中点。（1）证明：$MN\\parallel$平面$BCE$；（2）求平面$MNA$与平面$MNB$夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "线面平行",
+    "二面角",
+    "空间向量",
+    "直线与平面平行的判定",
+    "平面与平面垂直的判定与性质",
+    "用空间向量求二面角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设$\\{a_n\\}$公差为$d$，$\\{b_n\\}$公比为$q$。由$S_2=a_2$得$1+q=1+d$，即$q=d$；由$S_3=a_4$得$1+q+q^2=1+3d=1+3q$，即$q^2-2q=0$，由$q\\ne0$得$q=2$，$d=2$。故$a_n=2n-1$，$b_n=2^{n-1}$。（2）$\\frac{a_n}{b_n}=\\frac{2n-1}{2^{n-1}}$，错位相减得$T_n=6-\\frac{2n+3}{2^{n-1}}<6$，且$T_n$随$n$增大趋于6。$T_n<\\lambda$恒成立须$\\lambda\\geqslant6$，整数$\\lambda$的最小值为6。",
+   "answer": "（1）$a_n=2n-1$，$b_n=2^{n-1}$；（2）$6$",
+   "checkpointTags": [
+    "错位相减法",
+    "等差与等比的综合问题",
+    "数列与不等式（放缩证明）"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 15,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知$\\{a_n\\}$是等差数列，$\\{b_n\\}$是等比数列，$a_1=b_1=1$。设$\\{b_n\\}$的前$n$项和为$S_n$，且$S_2=a_2$，$S_3=a_4$。（1）求$\\{a_n\\}$和$\\{b_n\\}$的通项公式；（2）若数列$\\left\\{\\frac{a_n}{b_n}\\right\\}$的前$n$项和$T_n<\\lambda$对任意$n\\in\\mathbf{N}^*$都成立，求整数$\\lambda$的最小值。",
+   "subject": "数学",
+   "tags": [
+    "等差等比数列",
+    "错位相减法",
+    "恒成立",
+    "等差数列的通项公式",
+    "等比数列的通项公式",
+    "错位相减法求和"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$\\frac{b}{a}=\\sqrt{3}$，$a^2+b^2=16$，得$a=2$，$b=2\\sqrt{3}$，方程为$\\frac{x^2}{4}-\\frac{y^2}{12}=1$。（2）$A(-2,0)$，$|PA|=|PF|$说明$P$在$AF$的垂直平分线$x=1$上，又$P$在$l$上，得$P(1,\\sqrt{3})$。①外接圆圆心在$x=1$上，设为$(1,t)$，由到$A$与到$P$的距离相等得$9+t^2=(\\sqrt{3}-t)^2$，解得$t=-\\sqrt{3}$，半径平方为12，方程为$(x-1)^2+(y+\\sqrt{3})^2=12$。②直线$AP$的方程为$y=\\frac{x+2}{\\sqrt{3}}$，代入双曲线得$2x^2-x-10=0$，即$(x+2)(2x-5)=0$，另一交点$B\\left(\\frac{5}{2},\\frac{3\\sqrt{3}}{2}\\right)$。$\\overrightarrow{BA}=\\left(-\\frac{9}{2},-\\frac{3\\sqrt{3}}{2}\\right)$，$\\overrightarrow{BF}=\\left(\\frac{3}{2},-\\frac{3\\sqrt{3}}{2}\\right)$，数量积为$-\\frac{27}{4}+\\frac{27}{4}=0$，故$\\angle ABF=90^\\circ$。",
+   "answer": "（1）$\\frac{x^2}{4}-\\frac{y^2}{12}=1$；（2）①$(x-1)^2+(y+\\sqrt{3})^2=12$；②$90^\\circ$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "由性质求双曲线方程",
+    "求圆的方程（待定系数与几何法）"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 15,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$的右焦点为$F(4,0)$，一条渐近线为$l:y=\\sqrt{3}x$。（1）求$C$的方程；（2）设$C$的左顶点为$A$，点$P$在$l$上，且$|PA|=|PF|$。①求$\\triangle APF$的外接圆的标准方程；②设直线$AP$与$C$交于另一点$B$，求$\\angle ABF$的大小。",
+   "subject": "数学",
+   "tags": [
+    "双曲线方程",
+    "渐近线",
+    "外接圆",
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质",
+    "直线与圆锥曲线的位置关系"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）2个新球的位置从5个位置中选2个共$C_5^2=10$种，相邻有4种，不相邻概率为$\\frac{10-4}{10}=\\frac{3}{5}$。（2）$X$可取0，1，2：$P(X=0)=\\frac{C_3^2}{C_5^2}=\\frac{3}{10}$，$P(X=1)=\\frac{2\\cdot3}{C_5^2}=\\frac{3}{5}$，$P(X=2)=\\frac{1}{C_5^2}=\\frac{1}{10}$，分布列为$X=0,1,2$时概率依次为$\\frac{3}{10},\\frac{3}{5},\\frac{1}{10}$，$E(X)=0\\cdot\\frac{3}{10}+1\\cdot\\frac{3}{5}+2\\cdot\\frac{1}{10}=\\frac{4}{5}$。（3）按第一次取出的新球数分类：取0个（概率$\\frac{3}{10}$）时剩2个新球，第二次不把2个全取走的概率为$1-\\frac{1}{10}=\\frac{9}{10}$；取1个（概率$\\frac{3}{5}$）时剩1个新球，第二次避开它的概率为$\\frac{C_4^2}{C_5^2}=\\frac{3}{5}$；取2个时新球已用完。所求概率为$\\frac{3}{10}\\cdot\\frac{9}{10}+\\frac{3}{5}\\cdot\\frac{3}{5}=\\frac{27}{100}+\\frac{36}{100}=\\frac{63}{100}$。",
+   "answer": "（1）$\\frac{3}{5}$；（2）分布列见解析，$E(X)=\\frac{4}{5}$；（3）$\\frac{63}{100}$",
+   "checkpointTags": [
+    "古典概型的常见模型（摸球、骰子、抽取）",
+    "分布列的综合应用",
+    "全概率公式"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 17,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "盒中现有5个乒乓球，其中2个是新球，另外3个是旧球。每次训练时从盒中随机取出2个球使用，训练结束后将球全部放回盒中，新球使用后即为旧球。（1）第一次训练前5个乒乓球随机排成一列，求2个新球不相邻的概率；（2）设第一次训练时取出新球的个数为$X$，求随机变量$X$的分布列和数学期望；（3）求第二次训练结束后，盒中至少还有1个新球的概率。",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "分布列",
+    "全概率",
+    "离散型随机变量的分布列",
+    "离散型随机变量的数学期望"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "定义域为$x>0$，$f'(x)=\\ln x+1-2ax$。（1）$f(1)=b-a$，$f'(1)=1-2a$，切线方程为$y-(b-a)=(1-2a)(x-1)$，在$y$轴上的截距为$b-a-(1-2a)=a+b-1$。由$a+b-1=a$得$b=1$。（2）$x+f(x)<1$即$x+x\\ln x-ax^2<0$，除以$x>0$得$a>\\frac{1+\\ln x}{x}$对$x>0$恒成立。记$g(x)=\\frac{1+\\ln x}{x}$，$g'(x)=-\\frac{\\ln x}{x^2}$，$g$在$x=1$处取最大值1，故$a>1$。（3）$f(x)=x\\ln x-ax^2+1$。$a\\leqslant0$时$x\\to+\\infty$时$f(x)\\to+\\infty$，无最大值。$a>0$时$f'(x)=\\ln x+1-2ax$，$f''(x)=\\frac{1}{x}-2a$，$f'$先增后减，最大值$f'\\left(\\frac{1}{2a}\\right)=-\\ln(2a)$。$x\\to0^+$时$f(x)\\to1$但取不到，$x\\to+\\infty$时$f(x)\\to-\\infty$，故最大值存在当且仅当$f$有局部极大值点$x_2$且$f(x_2)\\geqslant1$。极值点处$\\ln x_2+1=2ax_2$，$f(x_2)=ax_2^2-x_2+1\\geqslant1$等价于$ax_2\\geqslant1$，即$x_2\\geqslant\\frac{1}{a}$；由$f'$在$x>\\frac{1}{2a}$时递减，这等价于$f'\\left(\\frac{1}{a}\\right)=-\\ln a-1\\geqslant0$，即$a\\leqslant\\frac{1}{\\mathrm{e}}$。此时$-\\ln(2a)>0$保证两个极值点存在。故$0<a\\leqslant\\frac{1}{\\mathrm{e}}$。",
+   "answer": "（1）$b=1$；（2）$a>1$；（3）$0<a\\leqslant\\frac{1}{\\mathrm{e}}$",
+   "checkpointTags": [
+    "切线问题（在点处、过点、公切线）",
+    "恒成立与能成立问题的导数处理初步",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-dx9-math-2026-g2down-practice-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx9-math-2026-g2down-practice",
+   "province": "全国",
+   "score": 17,
+   "source": "2024级高二下学期定时练习数学",
+   "stem": "已知函数$f(x)=x\\ln x-ax^2+b$，曲线$y=f(x)$在点$(1,f(1))$处的切线为$l$，已知$l$在$y$轴上的截距为$a$。（1）求$b$的值；（2）若$x+f(x)<1$恒成立，求$a$的取值范围；（3）若函数$f(x)$存在最大值，求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数与切线",
+    "恒成立",
+    "最大值存在性",
+    "导数的几何意义与切线",
+    "导数与恒成立问题",
+    "利用导数研究函数的极值与最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

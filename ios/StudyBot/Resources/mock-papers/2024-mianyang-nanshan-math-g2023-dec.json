@@ -1,0 +1,614 @@
+{
+ "answerNote": "原卷未附答案，全部19题自做并复核（第14题枚举复核、第19题弦长公式复核），无跳过。第19题(2)原题未明示C2长轴方向，按与C1同向理解并已在题干标注。",
+ "paper": {
+  "duration": 120,
+  "id": "2024-mianyang-nanshan-math-g2023-dec",
+  "province": "四川",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "新型元件寿命需做试验测定；其余用观测或抽样调查。无原答案，自做。",
+   "answer": "B",
+   "checkpointTags": [
+    "获取数据的基本途径",
+    "抽样方法的选择与辨析",
+    "简单随机抽样（抽签法、随机数法）"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-01",
+   "no": "1",
+   "options": [
+    "A. 某城市元旦前后的气温",
+    "B. 某种新型电路元件使用寿命的测定",
+    "C. 电视台想知道某一个节目的收视率",
+    "D. 高中生日平均上网时间"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "研究下列问题，一般通过试验获取数据的是（）",
+   "subject": "数学",
+   "tags": [
+    "数据获取",
+    "试验",
+    "抽样调查",
+    "全面调查与抽样调查",
+    "简单随机抽样",
+    "分层随机抽样"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "斜率$k=\\sqrt{3}=\\tan60^{\\circ}$，倾斜角在$[0^{\\circ},180^{\\circ})$内为$60^{\\circ}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围",
+    "直线方程的五种形式"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-02",
+   "no": "2",
+   "options": [
+    "A. $30^{\\circ}$",
+    "B. $60^{\\circ}$",
+    "C. $120^{\\circ}$",
+    "D. $150^{\\circ}$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "直线$\\sqrt{3}x-y-1=0$的倾斜角为（）",
+   "subject": "数学",
+   "tags": [
+    "直线斜率",
+    "倾斜角",
+    "正切",
+    "直线的倾斜角与斜率",
+    "直线方程的点斜式与斜截式",
+    "两条直线的平行与垂直"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$a=4,b=1$，渐近线$y=\\pm\\frac{b}{a}x=\\pm\\frac{x}{4}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-03",
+   "no": "3",
+   "options": [
+    "A. $y=\\pm4x$",
+    "B. $y=\\pm\\frac{x}{4}$",
+    "C. $y=\\pm\\frac{x}{16}$",
+    "D. $y=\\pm16x$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "双曲线$C:\\frac{x^{2}}{16}-y^{2}=1$的渐近线方程为（）",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线",
+    "标准方程",
+    "双曲线的标准方程",
+    "双曲线的简单几何性质",
+    "双曲线的渐近线与离心率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "平行需$a^{2}-4=0$，即$a=\\pm2$；两值下两直线均不重合，故都成立。",
+   "answer": "A",
+   "checkpointTags": [
+    "两条直线平行与垂直的斜率关系",
+    "直线方程的五种形式",
+    "直线方程的选择与求法"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-04",
+   "no": "4",
+   "options": [
+    "A. $\\pm2$",
+    "B. $2$",
+    "C. $-2$",
+    "D. $\\pm\\sqrt{2}$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "已知直线$ax+2y-2=0$与直线$2x+ay+3=0$平行，则$a=$（）",
+   "subject": "数学",
+   "tags": [
+    "两直线平行",
+    "参数",
+    "不重合",
+    "两条直线的平行与垂直",
+    "直线的一般式方程",
+    "两条直线的交点坐标"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$P(A)=\\frac{1}{8},P(B)=P(C)=\\frac{3}{8}$，和为$\\frac{7}{8}$；$A$的对立事件还含三个反面，故C错。$P(A\\cup B)=\\frac{1}{2},P(B\\cup C)=\\frac{3}{4}$，交为$B$概率$\\frac{3}{8}$，乘积相等，D对。",
+   "answer": "C",
+   "checkpointTags": [
+    "互斥事件与对立事件",
+    "古典概型的特征与计算公式",
+    "独立事件概率的计算"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-05",
+   "no": "5",
+   "options": [
+    "A. 事件$A$、$B$和$C$两两互斥",
+    "B. $P(A)+P(B)+P(C)=\\frac{7}{8}$",
+    "C. 事件$A$与事件$B\\cup C$是对立事件",
+    "D. 事件$A\\cup B$与$B\\cup C$相互独立"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "抛掷三枚硬币，若记“出现三个正面”、“两个正面一个反面”和“两个反面一个正面”分别为事件$A$、$B$和$C$，则下列说法错误的是（）",
+   "subject": "数学",
+   "tags": [
+    "互斥事件",
+    "对立事件",
+    "独立事件",
+    "事件的相互独立性",
+    "互斥事件与对立事件",
+    "古典概型"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "以$A$为原点，$\\overrightarrow{AO}=\\frac{1}{3}(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AP})$，$\\overrightarrow{AF}=\\frac{1}{4}(\\overrightarrow{AB}+\\overrightarrow{AC})$。设$G$在$AO,PF$上比较系数得$\\overrightarrow{AG}=\\frac{1}{5}(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AP})$。三向量模为2,2,3，两两数量积为1,2,2，故$|AG|^{2}=\\frac{27}{25}$，$AG=\\frac{3\\sqrt{3}}{5}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量的数量积",
+    "空间向量基本定理与基底"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"260\" y1=\"30\" x2=\"90\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"30\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"30\" x2=\"300\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"240\" x2=\"300\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"290\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"240\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"240\" x2=\"365\" y2=\"255\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"260\" y1=\"30\" x2=\"215\" y2=\"248\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"240\" x2=\"300\" y2=\"160\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"260\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"75\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"305\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"450\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"375\" y=\"275\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"205\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">F</text><text x=\"315\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"225\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">G</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"260\" y1=\"30\" x2=\"90\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"30\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"30\" x2=\"300\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"240\" x2=\"300\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"290\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"240\" x2=\"430\" y2=\"220\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"240\" x2=\"365\" y2=\"255\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"260\" y1=\"30\" x2=\"215\" y2=\"248\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"240\" x2=\"300\" y2=\"160\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"260\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"75\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"305\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"450\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"375\" y=\"275\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"205\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">F</text><text x=\"315\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"225\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">G</text></svg>",
+   "id": "2024-mianyang-nanshan-math-g2023-dec-06",
+   "no": "6",
+   "options": [
+    "A. $\\frac{4}{5}$",
+    "B. $1$",
+    "C. $\\frac{5}{4}$",
+    "D. $\\frac{3\\sqrt{3}}{5}$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "如图，在三棱锥$P-ABC$中，$AB=AC=2$，$AP=3$，$\\cos\\angle BAP=\\cos\\angle CAP=\\frac{1}{3}$，$\\cos\\angle BAC=\\frac{1}{4}$，$E$为$BC$的中点，$F$为$AE$的中点，$O$为$\\triangle BCP$的重心，$AO$与$PF$相交于点$G$，则$AG$的长为（）",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "重心",
+    "数量积",
+    "空间向量的数量积运算",
+    "空间向量的线性运算",
+    "空间向量基本定理"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$A$在$S,F$之间且$|AS|$为$|SF|$的三分之一，得$x_{A}=\\frac{p}{6}$，进而直线斜率为$-\\sqrt{3}$，$B$的横坐标为$\\frac{3p}{2}$，$|FB|=2p$；$T$在准线上求得$|TS|=p$，比值为2。",
+   "answer": "B",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "焦点弦与焦半径公式"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-07",
+   "no": "7",
+   "options": [
+    "A. $\\frac{2}{5}$",
+    "B. $2$",
+    "C. $\\frac{7}{2}$",
+    "D. $3$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "已知抛物线$C:y^{2}=2px(p>0)$的焦点为$F$，过焦点的直线与抛物线分别交于$A$、$B$两点，与$y$轴的正半轴交于点$S$，与准线$l$交于点$T$，且$|FA|=2|AS|$，则$\\frac{|FB|}{|TS|}=$（）",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦",
+    "准线",
+    "抛物线的标准方程",
+    "抛物线的简单几何性质",
+    "直线与抛物线的位置关系"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "母线长3，$\\cos\\alpha=\\frac{\\sqrt{5}}{3}$。建系得平面$ABE$方程$z=-\\sqrt{5}x$（取$CD$为$x$轴），轴与平面所成角满足$\\cos\\beta=\\sqrt{\\frac{5}{6}}$，故$e=\\frac{\\sqrt{6}}{2}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "离心率的求值与范围问题",
+    "直线与平面所成的角",
+    "空间直角坐标系与点的坐标"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><ellipse cx=\"260\" cy=\"250\" rx=\"170\" ry=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"45\" x2=\"90\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"45\" x2=\"430\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"45\" x2=\"260\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"250\" x2=\"430\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"260\" y1=\"208\" x2=\"260\" y2=\"292\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"185\" y1=\"125\" x2=\"260\" y2=\"208\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"185\" y1=\"125\" x2=\"260\" y2=\"292\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">S</text><text x=\"75\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"445\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"260\" y=\"315\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"275\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"165\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"275\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><ellipse cx=\"260\" cy=\"250\" rx=\"170\" ry=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"45\" x2=\"90\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"45\" x2=\"430\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"260\" y1=\"45\" x2=\"260\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"250\" x2=\"430\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"260\" y1=\"208\" x2=\"260\" y2=\"292\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"185\" y1=\"125\" x2=\"260\" y2=\"208\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"185\" y1=\"125\" x2=\"260\" y2=\"292\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"35\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">S</text><text x=\"75\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"445\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"260\" y=\"315\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"275\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"165\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"275\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text></svg>",
+   "id": "2024-mianyang-nanshan-math-g2023-dec-08",
+   "no": "8",
+   "options": [
+    "A. $\\frac{\\sqrt{3}}{2}$",
+    "B. $\\frac{\\sqrt{5}}{2}$",
+    "C. $\\frac{\\sqrt{15}}{3}$",
+    "D. $\\frac{\\sqrt{6}}{2}$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "古希腊数学家阿波罗尼斯采用平面切割圆锥面的方法研究圆锥曲线。设圆锥轴截面的顶角为$2\\alpha$，平面$\\Gamma$与圆锥的轴所成角为$\\beta$，截得曲线的离心率为$e=\\frac{\\cos\\beta}{\\cos\\alpha}$。在底面半径为2、高为$\\sqrt{5}$的圆锥$SO$中，$AB$、$CD$是底面圆$O$上互相垂直的直径，$E$是母线$SC$上一点，$CE=2ES$，平面$ABE$截该圆锥面所得曲线的离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "离心率",
+    "线面角",
+    "圆锥曲线的离心率",
+    "直线与平面所成的角",
+    "空间直角坐标系"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "甲中位数8.9，乙中位数8.6，A对；极差甲1.2、乙2.1，B错；第75百分位数甲9.2、乙8.7，C错；甲数据更集中，方差更小，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "百分位数的概念与求法",
+    "极差、方差与标准差"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"285\" x2=\"490\" y2=\"285\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"285\" x2=\"60\" y2=\"25\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">评委编号</text><text x=\"35\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">分数</text><polyline points=\"135,174.5 200,72.49999999999991 265,140.49999999999997 330,81.00000000000006 395,106.49999999999994 460,106.49999999999994\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"135\" y=\"168.5\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.1</text><text x=\"200\" y=\"66.49999999999991\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">9.3</text><text x=\"265\" y=\"134.49999999999997\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.5</text><text x=\"330\" y=\"75.00000000000006\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">9.2</text><text x=\"395\" y=\"100.49999999999994\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.9</text><text x=\"460\" y=\"100.49999999999994\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.9</text><polyline points=\"135,268.0 200,89.50000000000003 265,157.49999999999994 330,132.00000000000003 395,123.50000000000006 460,132.00000000000003\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"135\" y=\"262.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">7.0</text><text x=\"200\" y=\"83.50000000000003\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">9.1</text><text x=\"265\" y=\"151.49999999999994\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.3</text><text x=\"330\" y=\"126.00000000000003\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.6</text><text x=\"395\" y=\"117.50000000000006\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.7</text><text x=\"460\" y=\"126.00000000000003\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.6</text><text x=\"430\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">甲● 乙○</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"285\" x2=\"490\" y2=\"285\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"285\" x2=\"60\" y2=\"25\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"312\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">评委编号</text><text x=\"35\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">分数</text><polyline points=\"135,174.5 200,72.49999999999991 265,140.49999999999997 330,81.00000000000006 395,106.49999999999994 460,106.49999999999994\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"135\" y=\"168.5\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.1</text><text x=\"200\" y=\"66.49999999999991\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">9.3</text><text x=\"265\" y=\"134.49999999999997\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.5</text><text x=\"330\" y=\"75.00000000000006\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">9.2</text><text x=\"395\" y=\"100.49999999999994\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.9</text><text x=\"460\" y=\"100.49999999999994\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.9</text><polyline points=\"135,268.0 200,89.50000000000003 265,157.49999999999994 330,132.00000000000003 395,123.50000000000006 460,132.00000000000003\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"135\" y=\"262.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">7.0</text><text x=\"200\" y=\"83.50000000000003\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">9.1</text><text x=\"265\" y=\"151.49999999999994\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.3</text><text x=\"330\" y=\"126.00000000000003\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.6</text><text x=\"395\" y=\"117.50000000000006\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.7</text><text x=\"460\" y=\"126.00000000000003\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">8.6</text><text x=\"430\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">甲● 乙○</text></svg>",
+   "id": "2024-mianyang-nanshan-math-g2023-dec-09",
+   "no": "9",
+   "options": [
+    "A. 甲得分的中位数大于乙得分的中位数",
+    "B. 甲得分的极差大于乙得分的极差",
+    "C. 甲得分的第75百分位数小于乙得分的第75百分位数",
+    "D. 甲得分的方差大于乙得分的方差"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 6,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "某校举行交通安全知识主题演讲比赛，甲、乙两位同学演讲后，6位评委打分（满分10分）如图所示统计图：甲依次为8.1,9.3,8.5,9.2,8.9,8.9；乙依次为7.0,9.1,8.3,8.6,8.7,8.6。则（）",
+   "subject": "数学",
+   "tags": [
+    "中位数",
+    "极差",
+    "百分位数",
+    "方差",
+    "中位数与百分位数",
+    "极差与方差",
+    "用样本估计总体"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "A漏截距为0的直线$y=\\frac{3}{2}x$。B圆心距$\\sqrt{13}>3$，两圆相离，4条公切线。C由$\\angle APB=90^{\\circ}$得$|OP|=2\\sqrt{2}$，故$O$到$l$距离不超过$2\\sqrt{2}$，$|m|\\le4$。D设$AB$中点$H$，则$\\overrightarrow{MA}+\\overrightarrow{MB}=2\\overrightarrow{MH}$，$H$在以$CN$为直径的圆上，$|MH|$在$[4,6]$内，故范围$[8,12]$。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "直线方程的五种形式",
+    "圆与圆的位置关系",
+    "圆的切线问题"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-10",
+   "no": "10",
+   "options": [
+    "A. 已知直线$l$过点$P(2,3)$，且在$x$，$y$轴上截距相等，则直线$l$的方程为$x+y-5=0$",
+    "B. 已知圆$O:x^{2}+y^{2}=4$，圆$C:(x-2)^{2}+(y-3)^{2}=1$，则圆$O$和圆$C$有4条公切线",
+    "C. 若直线$l:x-y+m=0$上存在点$P$，过点$P$作圆$O:x^{2}+y^{2}=4$的切线$PA$，$PB$，切点分别为$A$，$B$，使得$\\angle APB$为直角，则实数$m$的取值范围为$[-4,4]$",
+    "D. 已知圆$C:(x-6)^{2}+y^{2}=9$，点$M$的坐标为$(2,4)$，过点$N(4,0)$作直线$l$交圆$C$于$A$，$B$两点，则$|\\overrightarrow{MA}+\\overrightarrow{MB}|$的取值范围是$[8,12]$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 6,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "下列结论中正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "直线截距",
+    "圆的公切线",
+    "切线长",
+    "弦中点",
+    "圆与圆的位置关系",
+    "直线与圆的位置关系",
+    "直线的截距式方程"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "A底面$AA_{1}D$面积2，高为2，体积$\\frac{4}{3}$。B建系计算夹角余弦，端点角$\\frac{\\pi}{3}$、中点角$\\frac{\\pi}{2}$。C由$PF$平行于平面$x+y+z=4$得$P(x,y,0)$满足$x+y=3$，$PF$最小$\\sqrt{6}$。D轨迹为顶面四分之一圆弧长$\\pi$加两侧面对角线$4\\sqrt{2}$，总长$\\pi+4\\sqrt{2}$。",
+   "answer": "AB",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "异面直线所成的角",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"110\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"230\" x2=\"300\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"70\" x2=\"110\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"190\" y1=\"160\" x2=\"380\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"160\" x2=\"380\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"190\" y2=\"160\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"300\" y1=\"230\" x2=\"380\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"70\" x2=\"380\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"190\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><text x=\"95\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"305\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"395\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"180\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"95\" y=\"65\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A₁</text><text x=\"305\" y=\"65\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B₁</text><text x=\"395\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C₁</text><text x=\"185\" y=\"15\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D₁</text><text x=\"345\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><circle cx=\"330\" cy=\"120\" r=\"4\" fill=\"black\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"110\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"230\" x2=\"300\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"70\" x2=\"110\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"190\" y1=\"160\" x2=\"380\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"160\" x2=\"380\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"190\" y2=\"160\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"300\" y1=\"230\" x2=\"380\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"70\" x2=\"380\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"190\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><text x=\"95\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"305\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"395\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"180\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"95\" y=\"65\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A₁</text><text x=\"305\" y=\"65\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B₁</text><text x=\"395\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C₁</text><text x=\"185\" y=\"15\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D₁</text><text x=\"345\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><circle cx=\"330\" cy=\"120\" r=\"4\" fill=\"black\"/></svg>",
+   "id": "2024-mianyang-nanshan-math-g2023-dec-11",
+   "no": "11",
+   "options": [
+    "A. 当$P$在平面$BCC_{1}B_{1}$上运动时，三棱锥$P-AA_{1}D$的体积为定值$\\frac{4}{3}$",
+    "B. 当$P$在线段$AC$上运动时，$D_{1}P$与$A_{1}C_{1}$所成角的取值范围是$\\left[\\frac{\\pi}{3},\\frac{\\pi}{2}\\right]$",
+    "C. 若$F$是$A_{1}B_{1}$的中点，当$P$在底面$ABCD$上运动，且满足$PF$平行于平面$B_{1}CD_{1}$时，$PF$长度的最小值是$\\sqrt{5}$",
+    "D. 使直线$AP$与平面$ABCD$所成的角为$45^{\\circ}$的点$P$的轨迹长度为$2\\pi+4\\sqrt{2}$"
+   ],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 6,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "如图，点$P$是棱长为2的正方体$ABCD-A_{1}B_{1}C_{1}D_{1}$的表面上一个动点，则（）",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "体积",
+    "异面直线角",
+    "轨迹",
+    "棱柱的体积",
+    "异面直线所成的角",
+    "直线与平面所成的角"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "化为$x^{2}=\\frac{1}{6}y$，$2p=\\frac{1}{6}$，焦点$\\left(0,\\frac{p}{2}\\right)=\\left(0,\\frac{1}{24}\\right)$。",
+   "answer": "$\\left(0,\\frac{1}{24}\\right)$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-12",
+   "no": "12",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "抛物线$y=6x^{2}$的焦点坐标为______。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点",
+    "标准方程",
+    "抛物线的标准方程",
+    "抛物线的简单几何性质",
+    "圆锥曲线的焦点"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "建系$P(0,p,0),Q(q,0,0)$，由$\\overrightarrow{PG}\\cdot\\overrightarrow{MQ}=0$得$p+q=2$；$|PQ|^{2}=p^{2}+q^{2}$最小时$p=q=1$，即$P=D,Q=B$。平面$PMG$法向量可取$(-1,2,1)$（由数量积方程组解出），距离为$\\frac{3}{\\sqrt{6}}=\\frac{\\sqrt{6}}{2}$。",
+   "answer": "$\\frac{\\sqrt{6}}{2}$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "法向量的求法",
+    "点到平面的距离"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-13",
+   "no": "13",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "已知正方体$ABCD-A_{1}B_{1}C_{1}D_{1}$的棱长为1，$M$为棱$A_{1}D_{1}$的中点，$G$为侧面$CDD_{1}C_{1}$的中心，点$P$，$Q$分别为直线$AD$，$AB$上的动点，且$PG\\perp MQ$，当$|PQ|$取得最小值时，点$Q$到平面$PMG$的距离为______。",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "空间向量",
+    "点面距离",
+    "空间向量的数量积运算",
+    "点到平面的距离",
+    "平面的法向量"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "共6场，每场3种结果，共$3^{6}=729$种等可能结果；按甲乙交手及各自对其余两队胜场分类计数，符合条件72种，概率$\\frac{72}{729}=\\frac{8}{81}$。",
+   "answer": "$\\frac{8}{81}$",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "分类加法计数原理",
+    "分步乘法计数原理"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-14",
+   "no": "14",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 5,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "在2024年欧洲杯某小组赛中，甲、乙、丙、丁四支队伍单循环比赛，每两队相遇且仅相遇一次，胜一场得3分、平一场得1分、负一场得0分。若每场比赛中两队胜、平、负的概率都为$\\frac{1}{3}$，则比赛结束时甲队胜两场且乙队胜一场的概率为______。",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "分类计数",
+    "单循环",
+    "分类加法计数原理",
+    "分步乘法计数原理"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "有序数对共25个。和为6有5个，概率$\\frac{1}{5}$。和为偶数：奇奇$3\\times3$加偶偶$2\\times2$共13个，甲胜$\\frac{13}{25}$，乙胜$\\frac{12}{25}$，不相等故不公平。",
+   "answer": "(1)$\\frac{1}{5}$；(2)甲胜概率$\\frac{13}{25}$，乙胜概率$\\frac{12}{25}$，不公平。",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）",
+    "概率的统计定义与游戏公平性"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-15",
+   "no": "15",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 13,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "口袋中有质地、大小完全相同的5个球，编号分别为1，2，3，4，5，甲先摸出一个球记下编号，放回后乙再摸一个球记下编号，如果两个编号的和为偶数算甲赢，否则算乙赢。(1)求甲赢且编号的和为6的事件发生的概率；(2)请用甲、乙获胜的概率说明这种游戏规则是否公平。",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "奇偶性",
+    "公平性",
+    "事件的概率",
+    "互斥事件的概率加法公式"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)切点$N$处两圆圆心与$N$共线，设$C_{1}$圆心$(0,b)$，半径$|b-2|$，过$M$列方程得$b=0$，半径2。(2)弦长$2\\sqrt{3}$、半径2得圆心到$l$距离1；竖直线$x=-1$合题，斜率存在时由距离公式得$k=\\frac{3}{4}$，方程$3x-4y-5=0$。",
+   "answer": "(1)$x^{2}+y^{2}=4$；(2)$x+1=0$或$3x-4y-5=0$。",
+   "checkpointTags": [
+    "圆的标准方程",
+    "圆与圆的位置关系",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-16",
+   "no": "16",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 15,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "已知圆$C:x^{2}+(y-5)^{2}=9$，圆$C_{1}$经过点$M(-1,-\\sqrt{3})$，且与圆$C$相切于点$N(0,2)$。(1)求圆$C_{1}$的标准方程；(2)已知直线$l$过点$Q(-1,-2)$，且被圆$C_{1}$截得的弦长为$2\\sqrt{3}$，求直线$l$的方程。",
+   "subject": "数学",
+   "tags": [
+    "圆的标准方程",
+    "相切",
+    "弦长",
+    "圆与圆的位置关系",
+    "直线与圆相交的弦长"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)各组频率和为1得$a=0.030$；不低于70分频率0.60、不低于90分频率0.05，12人中$12\\times\\frac{0.05}{0.60}=1$人。(2)组中值加权平均71.00；70分以下累计频率0.40，中位数在$[70,80)$内为$70+\\frac{0.10}{0.030}\\approx73.33$。(3)$1-\\frac{2}{5}\\times\\frac{1}{3}=\\frac{13}{15}$。",
+   "answer": "(1)$a=0.030$，1人；(2)平均数71.00，中位数73.33；(3)$\\frac{13}{15}$。",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "分层随机抽样",
+    "独立事件概率的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"275\" x2=\"500\" y2=\"275\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"275\" x2=\"60\" y2=\"25\" stroke=\"black\" stroke-width=\"2\"/><text x=\"280\" y=\"308\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">分数</text><text x=\"45\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">频率/组距</text><rect x=\"80\" y=\"205.0\" width=\"68\" height=\"70.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"80\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">40</text><text x=\"114\" y=\"195.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.010</text><rect x=\"148\" y=\"170.0\" width=\"68\" height=\"105.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"148\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">50</text><text x=\"182\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.015</text><rect x=\"216\" y=\"170.0\" width=\"68\" height=\"105.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"216\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">60</text><text x=\"250\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.015</text><rect x=\"284\" y=\"65.0\" width=\"68\" height=\"210.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"284\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">70</text><text x=\"318\" y=\"55.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">a</text><rect x=\"352\" y=\"100.0\" width=\"68\" height=\"175.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"352\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">80</text><text x=\"386\" y=\"90.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.025</text><rect x=\"420\" y=\"240.0\" width=\"68\" height=\"35.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"420\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">90</text><text x=\"454\" y=\"230.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.005</text><text x=\"488\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">100</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"275\" x2=\"500\" y2=\"275\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"275\" x2=\"60\" y2=\"25\" stroke=\"black\" stroke-width=\"2\"/><text x=\"280\" y=\"308\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">分数</text><text x=\"45\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">频率/组距</text><rect x=\"80\" y=\"205.0\" width=\"68\" height=\"70.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"80\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">40</text><text x=\"114\" y=\"195.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.010</text><rect x=\"148\" y=\"170.0\" width=\"68\" height=\"105.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"148\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">50</text><text x=\"182\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.015</text><rect x=\"216\" y=\"170.0\" width=\"68\" height=\"105.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"216\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">60</text><text x=\"250\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.015</text><rect x=\"284\" y=\"65.0\" width=\"68\" height=\"210.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"284\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">70</text><text x=\"318\" y=\"55.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">a</text><rect x=\"352\" y=\"100.0\" width=\"68\" height=\"175.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"352\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">80</text><text x=\"386\" y=\"90.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.025</text><rect x=\"420\" y=\"240.0\" width=\"68\" height=\"35.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"420\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">90</text><text x=\"454\" y=\"230.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">0.005</text><text x=\"488\" y=\"295\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">100</text></svg>",
+   "id": "2024-mianyang-nanshan-math-g2023-dec-17",
+   "no": "17",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 15,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "某校从所有学生中随机抽取200名，记录首轮竞赛成绩，频率分布直方图分组与频率除以组距为：$[40,50)$为0.010，$[50,60)$为0.015，$[60,70)$为0.015，$[70,80)$为$a$，$[80,90)$为0.025，$[90,100]$为0.005。(1)求$a$；若从成绩不低于70分的同学中按分层抽样抽取12人，求其中成绩不低于90分的人数；(2)用样本估计总体，估计平均数及中位数（保留两位小数）；(3)甲复赛获一等奖概率为$\\frac{3}{5}$，乙为$\\frac{2}{3}$，互不影响，求至少有一位获一等奖的概率。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "分层抽样",
+    "中位数",
+    "独立事件",
+    "分层随机抽样",
+    "事件的相互独立性"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)向量计算$\\overrightarrow{PQ}=\\frac{3}{4}\\overrightarrow{DC}-\\frac{1}{2}\\overrightarrow{DB}$，方向在平面$BCD$内且$P$不在该平面内，故平行。(2)$\\angle BCD=90^{\\circ}$，建系$C(0,0,0),B(\\sqrt{2},0,0),D(0,\\sqrt{2},0),A(0,\\sqrt{2},2)$，平面$PQM$法向量可取$(\\sqrt{2},-2\\sqrt{2},6)$，与$(0,0,1)$夹角余弦$\\frac{6}{\\sqrt{46}}=\\frac{3\\sqrt{46}}{23}$。(3)设$G=D+s\\overrightarrow{DB}+t\\overrightarrow{DA}$，$AB$平行于平面$QGM$给出$s+t=\\frac{1}{2}$；线面角最大等价$|QG|$最小，在该线段上求最小得$s=\\frac{5}{16},t=\\frac{3}{16}$，即所述位置。",
+   "answer": "(1)见解析；(2)$\\frac{3\\sqrt{46}}{23}$；(3)$G$在连接$AD$中点$M$与$BD$中点的线段上，且从$M$起按$5:3$分该线段，即$MG$与该线段后段之比为$5:3$。",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的向量求法",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"380\" y1=\"40\" x2=\"110\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"40\" x2=\"330\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"40\" x2=\"380\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"330\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"270\" x2=\"380\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"380\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"110\" y1=\"230\" x2=\"380\" y2=\"145\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"380\" y1=\"40\" x2=\"330\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"395\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"95\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"335\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"398\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"398\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"245\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"330\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">Q</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"380\" y1=\"40\" x2=\"110\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"40\" x2=\"330\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"380\" y1=\"40\" x2=\"380\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"330\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"270\" x2=\"380\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"380\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"110\" y1=\"230\" x2=\"380\" y2=\"145\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"380\" y1=\"40\" x2=\"330\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"395\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"95\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"335\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"398\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"398\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"245\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"330\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">Q</text></svg>",
+   "id": "2024-mianyang-nanshan-math-g2023-dec-18",
+   "no": "18",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 17,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "如图，在四面体$ABCD$中，$AD\\perp$平面$BCD$，$M$，$P$分别是线段$AD$，$BM$的中点，点$Q$在线段$AC$上，且$AQ=3QC$。(1)求证：$PQ$平行于平面$BCD$；(2)当$BC=DC=\\sqrt{2}$，$AD=BD=2$时，求平面$PQM$与平面$BCD$夹角的余弦值；(3)在(2)的条件下，若$G$为$\\triangle ABD$内的动点，$AB$平行于平面$QGM$且$QG$与平面$ABD$所成的角最大，试确定点$G$的位置。",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "二面角",
+    "线面角",
+    "空间向量",
+    "直线与平面平行的判定",
+    "二面角的平面角与余弦值",
+    "直线与平面所成的角"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)原椭圆$c=b=1$，相似椭圆满足$c'=b',a'^{2}=2b'^{2}$；长轴在$x$轴、$y$轴两种情形代入点分别得两方程。(2)$C_{2}:\\frac{x^{2}}{12}+\\frac{y^{2}}{9}=1$。①切线$y=kx+m$满足$m^{2}=4k^{2}+3$，弦长平方化为$\\frac{96(k^{2}+1)}{4k^{2}+3}$，随$|k|$增大由32减小趋于24，竖直切线时取24，故$|AB|$在$[2\\sqrt{6},4\\sqrt{2}]$内。②设$l:y=k(x+1)$，两椭圆交点纵坐标和相同，向量条件化为$5(y_{S}-y_{P})=9(y_{R}-y_{Q})$，用韦达定理得$k^{2}=\\frac{9}{16}$。注：原题未明示$C_{2}$长轴方向，按同向理解并在题干标注。",
+   "answer": "(1)$\\frac{x^{2}}{8}+\\frac{y^{2}}{4}=1$或$\\frac{x^{2}}{5}+\\frac{y^{2}}{10}=1$；(2)①$[2\\sqrt{6},4\\sqrt{2}]$；②存在，$y=\\frac{3}{4}(x+1)$或$y=-\\frac{3}{4}(x+1)$。",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与椭圆的位置关系初步",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "2024-mianyang-nanshan-math-g2023-dec-19",
+   "no": "19",
+   "options": [],
+   "paperId": "2024-mianyang-nanshan-math-g2023-dec",
+   "province": "四川",
+   "score": 17,
+   "source": "绵阳南山中学2024年秋季高2023级12月月考数学试题",
+   "stem": "由椭圆的两个焦点和短轴的一个顶点组成的三角形称为该椭圆的“特征三角形”。如果两个椭圆的特征三角形是相似三角形，则称这两个椭圆“相似”，并将特征三角形的相似比称为这两个椭圆的相似比。(1)求经过点$(2,\\sqrt{2})$，且与椭圆$\\frac{x^{2}}{2}+y^{2}=1$相似的椭圆方程。(2)已知椭圆$C_{1}:\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1$，椭圆$C_{2}$与椭圆$C_{1}$的相似比为$\\sqrt{3}$且长轴同在$x$轴上。①若直线$m$与椭圆$C_{1}$相切，且与椭圆$C_{2}$交于$A,B$两点，求$|AB|$的取值范围；②过点$(-1,0)$作斜率不为0的直线$l$与椭圆$C_{1}$交于$R,Q$两点（$R$在$Q$的上方），直线$l$与椭圆$C_{2}$交于$S,P$两点（$S$在$P$的上方）。是否存在直线$l$，使得$5\\overrightarrow{PS}+2\\overrightarrow{RS}=7\\overrightarrow{QS}$？若存在，求出直线$l$的方程。",
+   "subject": "数学",
+   "tags": [
+    "椭圆相似",
+    "切线",
+    "弦长范围",
+    "韦达定理",
+    "椭圆的标准方程",
+    "直线与椭圆的位置关系",
+    "椭圆的简单几何性质"
+   ],
+   "type": "解答",
+   "year": 2024
+  }
+ ]
+}

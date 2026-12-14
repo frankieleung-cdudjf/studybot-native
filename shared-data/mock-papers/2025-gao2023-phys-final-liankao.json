@@ -1,0 +1,507 @@
+{
+ "answerNote": "原卷未附答案，全部15题自做并复核，无跳过。第12题图像读数按原图网格读取，E=2.8V、r=1.9Ω、灯泡功率约0.18W。",
+ "paper": {
+  "duration": 75,
+  "id": "2025-gao2023-phys-final-liankao",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "切断电源避免待机耗电；白炽灯效率低、待机耗电、空调温度过低均费电。无原答案，自做。",
+   "answer": "A",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "能源的利用与可持续发展",
+    "能源利用效率的概念"
+   ],
+   "id": "2025-gao2023-phys-final-liankao-01",
+   "no": "1",
+   "options": [
+    "A. 台式电脑不使用时，切断显示器和主机的电源",
+    "B. 将LED灯更换为白炽灯",
+    "C. 使电视机长时间处于待机状态",
+    "D. 炎热的夏天在办公室使用空调时，将温度设置为$18^{\\circ}\\mathrm{C}$"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "现代社会倡导“绿色、低碳、节能”的新型生活方式。下列做法可节约用电的是（）",
+   "subject": "物理",
+   "tags": [
+    "节约用电",
+    "待机功耗",
+    "电功与电功率",
+    "焦耳定律",
+    "能源的开发与利用"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "甲为奥斯特实验。乙线圈磁通量始终为零；丙线圈未闭合无感应电流；丁两点磁场方向不同。",
+   "answer": "A",
+   "checkpointTags": [
+    "电流的磁效应与奥斯特实验",
+    "磁通量的定义 Φ=BS",
+    "感应电流产生的条件"
+   ],
+   "figureNote": "原图四幅情景图的关键结构已转述入题干。",
+   "id": "2025-gao2023-phys-final-liankao-02",
+   "matchExcluded": true,
+   "no": "2",
+   "options": [
+    "A. 如图甲，给直导线通电后，其正下方的小磁针会发生偏转",
+    "B. 如图乙，匀强磁场中的闭合线圈转动后，线圈中能产生感应电流",
+    "C. 如图丙，磁铁水平向右运动的过程中，线圈中能产生感应电流",
+    "D. 如图丁，$M$点与$N$点的磁感应强度相同"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "关于下列四种情景的说法正确的是：甲为通电直导线下方小磁针；乙为匀强磁场中闭合线圈绕与磁场方向平行的轴$OO'$转动；丙为磁铁向右靠近一个未闭合的线圈；丁为两个通电螺线管外$M$、$N$两点。",
+   "subject": "物理",
+   "tags": [
+    "奥斯特实验",
+    "磁通量",
+    "感应电流条件",
+    "电流的磁场",
+    "感应电流的产生条件"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$c$点导线磁场须向左抵消外场，故电流垂直纸面向外；导线在圆周上磁场大小均为$1\\ \\mathrm{T}$。$a$点两场同向右合为$2\\ \\mathrm{T}$；$b$点导线场向下、外场向右，合场$\\sqrt{2}\\ \\mathrm{T}$、方向右下$45^{\\circ}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "安培定则的应用",
+    "磁感应强度是矢量及其叠加",
+    "常见磁场的磁感线分布"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><circle cx=\"260\" cy=\"160\" r=\"95\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"6 5\"/><line x1=\"40\" y1=\"65\" x2=\"480\" y2=\"65\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40\" y1=\"255\" x2=\"480\" y2=\"255\" stroke=\"black\" stroke-width=\"2\"/><text x=\"490\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"260\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">c</text><text x=\"260\" y=\"280\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a</text><text x=\"150\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"375\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">d</text><text x=\"260\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text><circle cx=\"260\" cy=\"65\" r=\"4\" fill=\"black\"/><circle cx=\"260\" cy=\"255\" r=\"4\" fill=\"black\"/><circle cx=\"165\" cy=\"160\" r=\"4\" fill=\"black\"/><circle cx=\"355\" cy=\"160\" r=\"4\" fill=\"black\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><circle cx=\"260\" cy=\"160\" r=\"95\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"6 5\"/><line x1=\"40\" y1=\"65\" x2=\"480\" y2=\"65\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40\" y1=\"255\" x2=\"480\" y2=\"255\" stroke=\"black\" stroke-width=\"2\"/><text x=\"490\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"260\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">c</text><text x=\"260\" y=\"280\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a</text><text x=\"150\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"375\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">d</text><text x=\"260\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text><circle cx=\"260\" cy=\"65\" r=\"4\" fill=\"black\"/><circle cx=\"260\" cy=\"255\" r=\"4\" fill=\"black\"/><circle cx=\"165\" cy=\"160\" r=\"4\" fill=\"black\"/><circle cx=\"355\" cy=\"160\" r=\"4\" fill=\"black\"/></svg>",
+   "id": "2025-gao2023-phys-final-liankao-03",
+   "no": "3",
+   "options": [
+    "A. 直导线中电流方向垂直于纸面向里",
+    "B. $a$点的磁感应强度大小为0",
+    "C. $b$点的磁感应强度方向与$B$的方向成$45^{\\circ}$斜向右下方",
+    "D. $b$点的磁感应强度大小为$2\\ \\mathrm{T}$"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "如图，一根通电直导线垂直放在方向水平向右、磁感应强度大小为$B=1\\ \\mathrm{T}$的匀强磁场中，以导线为圆心的圆周上有$a$、$b$、$c$、$d$四个点，$ac$为竖直直径（$c$在上、$a$在下），$bd$为水平直径（$b$在左、$d$在右），直导线垂直于纸面，已知$c$点的磁感应强度大小为0。下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "磁场叠加",
+    "安培定则",
+    "直导线磁场",
+    "磁感应强度的叠加",
+    "磁感应强度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "甲多普勒频率先增大后减小；乙路程差为半波长奇数倍时干涉相消；丙频率增大波长减小衍射减弱；丁为共振。",
+   "answer": "B",
+   "checkpointTags": [
+    "多普勒效应现象",
+    "波的干涉现象与相干条件",
+    "波的衍射现象"
+   ],
+   "figureNote": "原图四幅情景图的关键结构已转述入题干。",
+   "id": "2025-gao2023-phys-final-liankao-04",
+   "matchExcluded": true,
+   "no": "4",
+   "options": [
+    "A. 如图甲，卫星经过跟踪站上空，跟踪站接收到的信号频率先减小后增大",
+    "B. 如图乙，波长为$\\lambda$的同一声波通过上下两通道后相遇的路程差应该为$\\frac{\\lambda}{2}$的奇数倍",
+    "C. 如图丙，孔的大小不变，使波源频率增大，能观察到更明显的衍射现象",
+    "D. 如图丁，手掌摩擦盆耳使得水花飞溅，是因为摩擦力较大"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "振动和波存在于我们生活的方方面面：甲为人造地球卫星经过地面跟踪站上空；乙为干涉型消声器结构；丙为波源$O$经小孔$AB$衍射（$CD$为挡板）；丁为手掌摩擦盆耳使水花飞溅。关于四种情景说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "多普勒效应",
+    "波的干涉",
+    "波的衍射",
+    "共振"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "电荷量$Q$不变，$U=\\frac{Q}{C}$。甲$S$减小、$C$减小、$U$增大；乙$d$增大、$C$减小、$U$增大；丙介电常数增大、$C$增大、$U$减小；丁拿走左板后右板电荷仍在，张角不为零。",
+   "answer": "A",
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "电容的定义式 C=Q/U 与比值定义法辨析"
+   ],
+   "figureNote": "原图四幅操作图的关键变化已转述入题干。",
+   "id": "2025-gao2023-phys-final-liankao-05",
+   "matchExcluded": true,
+   "no": "5",
+   "options": [
+    "A. 如图甲，将左极板向上移动一小段距离，静电计指针的张角变大",
+    "B. 如图乙，将左极板向左移动一小段距离，静电计指针的张角变小",
+    "C. 如图丙，向两极板间插入陶瓷片时，静电计指针的张角变大",
+    "D. 如图丁，将左极板拿走，静电计指针的张角变为零"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "如图为定性探究平行板电容器电容$C$与极板间距离$d$、正对面积$S$和电介质介电常数关系的装置：左极板接地，右极板与静电计相连且电荷量不变。甲将左极板上移减小正对面积，乙将左极板左移增大距离，丙插入陶瓷片，丁将左极板拿走。下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "平行板电容器",
+    "静电计",
+    "电容决定式",
+    "平行板电容器的电容",
+    "电容器的充放电",
+    "静电场中的电势差"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$P$向$b$滑动使$R_{3}$有效电阻减小，并联等效电阻减小，总电流增大，$V_{1}$、$V_{2}$示数均减小，$R_{2}$功率减小，电源总功率增大；$A$支路电流$I_{A}=\\frac{E}{R_{3}+(r+R_{1})(1+\\frac{R_{3}}{R_{2}})}$随$R_{3}$减小而增大。",
+   "answer": "C",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "并联分流公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"80\" y1=\"60\" x2=\"440\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"260\" x2=\"440\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"440\" y1=\"60\" x2=\"440\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"370\" y1=\"60\" x2=\"370\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">V₁</text><text x=\"155\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E,r</text><text x=\"180\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₁</text><text x=\"300\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"275\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₃</text><text x=\"325\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"390\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₂</text><text x=\"465\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">V₂</text><text x=\"325\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"325\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"80\" y1=\"60\" x2=\"440\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"260\" x2=\"440\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"440\" y1=\"60\" x2=\"440\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"370\" y1=\"60\" x2=\"370\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">V₁</text><text x=\"155\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E,r</text><text x=\"180\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₁</text><text x=\"300\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"275\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₃</text><text x=\"325\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"390\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₂</text><text x=\"465\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">V₂</text><text x=\"325\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"325\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a</text></svg>",
+   "id": "2025-gao2023-phys-final-liankao-06",
+   "no": "6",
+   "options": [
+    "A. 电压表$V_{1}$的示数变大",
+    "B. 定值电阻$R_{2}$的功率变大",
+    "C. 电流表$A$的示数变大",
+    "D. 电源的总功率变小"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "如图所示电路，电表均为理想电表：电源$E,r$与$R_{1}$串联后接并联支路，一支路为电流表$A$与滑动变阻器$R_{3}$（$b$端在上、$a$端在下，滑片$P$接下端导线，有效电阻为$bP$段），另一支路为定值电阻$R_{2}$；$V_{1}$测电源两端电压，$V_{2}$测$R_{2}$两端电压。当滑片$P$向$b$端滑动时，下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "闭合电路欧姆定律",
+    "动态电路",
+    "并联分流",
+    "闭合电路的欧姆定律",
+    "电路的动态分析",
+    "电功率"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$F=\\frac{qU}{d}$；$y=\\frac{1}{2}\\cdot\\frac{qU}{md}\\cdot\\left(\\frac{L}{v_{0}}\\right)^{2}=\\frac{qUL^{2}}{2mdv_{0}^{2}}$；$\\tan\\theta=\\frac{qUL}{mdv_{0}^{2}}$。总纵向偏移与$U$成正比，电压增大$50\\%$时纵向扩大$50\\%$，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导",
+    "偏转角 tanθ=qUL/(mdv₀²) 与速度反向延长线过水平位移中点",
+    "类平抛运动的分解方法"
+   ],
+   "figureNote": "原图甲板极性与墨滴轨迹、乙丙照片纵向比例已转述入题干与选项。",
+   "id": "2025-gao2023-phys-final-liankao-07",
+   "matchExcluded": true,
+   "no": "7",
+   "options": [
+    "A. 墨滴穿过电场的过程中受到的电场力大小为$F=qUd$",
+    "B. 墨滴穿过电场的过程中竖直方向的位移大小为$y=\\frac{qUL^{2}}{mdv_{0}^{2}}$",
+    "C. 墨滴穿出电场时速度与水平方向的夹角$\\theta$的正切值为$\\tan\\theta=\\frac{qUL}{2mdv_{0}^{2}}$",
+    "D. 某同学打印的照片如图乙所示，若仅将两板间的电压增大$50\\%$，则最终打印稿上出现的照片图样是丙，仅纵向扩大$50\\%$"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 4,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "喷墨打印机中，墨滴带负电后进入平行金属板（上板带正电、下板带负电），两板间电压为$U$、距离为$d$、板长为$L$，墨滴质量为$m$、电荷量为$q$（大小），以水平初速度$v_{0}$进入，板间为匀强电场，全程仅考虑电场力。下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "带电粒子偏转",
+    "类平抛运动",
+    "匀强电场",
+    "带电粒子在电场中的偏转",
+    "匀强电场的电场强度与电势差的关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$P$点振动方向判断波沿$x$轴负方向；波速$v=\\frac{\\lambda}{T}=\\frac{2.0}{0.8}=2.5\\ \\mathrm{m\\cdot s^{-1}}$。$1.2\\ \\mathrm{s}$为$1.5$个周期，路程$6$倍振幅即$1.2\\ \\mathrm{m}$；$t=1.2\\ \\mathrm{s}$比$0.4\\ \\mathrm{s}$晚一个周期，$Q$仍在波峰。",
+   "answer": "BD",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "波长、频率与波速",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"160\" x2=\"240\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"260\" x2=\"70\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M70 160 Q115 55 160 160 T250 160\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"160\" x2=\"490\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"260\" x2=\"320\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M320 160 Q365 55 410 160 T500 160\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"145\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">甲 y-x</text><text x=\"405\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">乙 y-t</text><text x=\"125\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">Q</text><text x=\"185\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"45\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">0.2</text><text x=\"295\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">0.2</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"160\" x2=\"240\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"260\" x2=\"70\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M70 160 Q115 55 160 160 T250 160\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"160\" x2=\"490\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"260\" x2=\"320\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M320 160 Q365 55 410 160 T500 160\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"145\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">甲 y-x</text><text x=\"405\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">乙 y-t</text><text x=\"125\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">Q</text><text x=\"185\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"45\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">0.2</text><text x=\"295\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">0.2</text></svg>",
+   "id": "2025-gao2023-phys-final-liankao-08",
+   "no": "8",
+   "options": [
+    "A. 该波沿$x$轴正方向传播",
+    "B. 该波的波速为$2.5\\ \\mathrm{m\\cdot s^{-1}}$",
+    "C. $0\\sim1.2\\ \\mathrm{s}$内，质点$Q$运动的路程为$0.8\\ \\mathrm{m}$",
+    "D. $t=1.2\\ \\mathrm{s}$时，质点$Q$位于波峰"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "一列简谐横波沿$x$轴传播，图甲为该波在$t=0.4\\ \\mathrm{s}$时的波形图（振幅$0.2\\ \\mathrm{m}$、波长$2.0\\ \\mathrm{m}$），质点$Q$的平衡位置位于$x=0.5\\ \\mathrm{m}$处且此时在波峰，图乙为平衡位置位于$x=1.0\\ \\mathrm{m}$处的质点$P$的振动图像（周期$0.8\\ \\mathrm{s}$，$t=0.4\\ \\mathrm{s}$时$P$经平衡位置向下运动）。下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "波速",
+    "振动图像",
+    "波形图",
+    "简谐横波的波长与周期",
+    "波的传播方向的判断",
+    "质点的振动路程"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "不转时$R_{M}=\\frac{E}{I_{1}}-r-R_{0}=0.5\\ \\Omega$。正常时电机电压$U=E-I_{2}(r+R_{0})=7\\ \\mathrm{V}$，输入功率$14\\ \\mathrm{W}$，发热$I_{2}^{2}R_{M}=2\\ \\mathrm{W}$，输出$12\\ \\mathrm{W}$。电源效率$1-\\frac{I_{2}r}{E}\\approx83.3\\%$。",
+   "answer": "AD",
+   "checkpointTags": [
+    "电动机模型",
+    "非纯电阻电路的能量关系",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"100\" y1=\"60\" x2=\"420\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"60\" x2=\"420\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"260\" x2=\"100\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"100\" y1=\"260\" x2=\"100\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"445\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"260\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₀</text><text x=\"70\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E,r</text><text x=\"70\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">S</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"100\" y1=\"60\" x2=\"420\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"60\" x2=\"420\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"260\" x2=\"100\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"100\" y1=\"260\" x2=\"100\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"445\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"260\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">R₀</text><text x=\"70\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E,r</text><text x=\"70\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">S</text></svg>",
+   "id": "2025-gao2023-phys-final-liankao-09",
+   "no": "9",
+   "options": [
+    "A. 电动机的内阻为$R_{M}=0.5\\ \\Omega$",
+    "B. 电动机正常工作时，电动机两端的电压为$U_{2}=2\\ \\mathrm{V}$",
+    "C. 电动机正常工作时，电动机的输出功率为$P_{出}=14\\ \\mathrm{W}$",
+    "D. 电动机正常工作时，电源的效率约为$\\eta=83.3\\%$"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "如图为一个直流电动机$M$的工作电路，电源电动势$E=12\\ \\mathrm{V}$、内阻$r=1.0\\ \\Omega$，定值电阻$R_{0}=1.5\\ \\Omega$，不计电流表内阻。闭合开关$S$后电动机不转动时电流表示数$I_{1}=4.0\\ \\mathrm{A}$；排除故障后电动机正常工作时电流表示数$I_{2}=2.0\\ \\mathrm{A}$。下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "电动机",
+    "非纯电阻电路",
+    "电源效率",
+    "电动机的工作原理与功率",
+    "闭合电路的欧姆定律",
+    "焦耳定律"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$C$点两电场力大小均为$\\frac{kQq}{d^{2}}$，水平分量抵消、竖直分量各为其一半向下，合力$\\frac{kQq}{d^{2}}$向下。拉力还须提供向心力，$T=mg+\\frac{kQq}{d^{2}}+\\frac{mv^{2}}{L}$，B错。由动能定理$mgL+qU_{MC}=\\frac{1}{2}mv^{2}$得C。$C$在中垂线上电势为零，故$\\varphi_{M}=U_{MC}$，D符号错误。",
+   "answer": "AC",
+   "checkpointTags": [
+    "场强叠加原理",
+    "电势差与静电力做功 UAB=WAB/q",
+    "竖直面圆周的动力学与能量综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"300\" y1=\"50\" x2=\"450\" y2=\"50\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"450\" y1=\"50\" x2=\"330\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"140\" x2=\"330\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"240\" x2=\"330\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"140\" x2=\"180\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><text x=\"285\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"465\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">M(+q)</text><text x=\"150\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A(+Q)</text><text x=\"150\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B(-Q)</text><text x=\"160\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"345\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"300\" y1=\"50\" x2=\"450\" y2=\"50\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"450\" y1=\"50\" x2=\"330\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"140\" x2=\"330\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"240\" x2=\"330\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"140\" x2=\"180\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><text x=\"285\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"465\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">M(+q)</text><text x=\"150\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A(+Q)</text><text x=\"150\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B(-Q)</text><text x=\"160\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"345\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text></svg>",
+   "id": "2025-gao2023-phys-final-liankao-10",
+   "no": "10",
+   "options": [
+    "A. 小球$E$在$C$点受到的电场力的合力方向竖直向下，大小为$F=\\frac{kQq}{d^{2}}$",
+    "B. 小球$E$在$C$点时对细线的拉力大小为$T=mg+\\frac{kQq}{d^{2}}$",
+    "C. 小球$A$、$B$所形成的电场中$M$点与$C$点的电势差为$U_{MC}=\\frac{mv^{2}-2mgL}{2q}$",
+    "D. 小球$A$、$B$所形成的电场中$M$点的电势为$\\varphi_{M}=\\frac{2mgL-mv^{2}}{2q}$"
+   ],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "如图，$A$、$B$是固定于同一条竖直线上的带电小球，$A$的电荷量为$+Q$、$B$的电荷量为$-Q$，$CD$是它们的中垂线，另一个带电小球$E$质量为$m$、电荷量为$+q$（$q\\ll Q$），被长为$L$的绝缘轻质细线悬挂于$O$点，$O$点在$C$点的正上方，$A$、$B$、$C$三点构成边长为$d$的等边三角形。现将小球$E$拉到$M$点，使细线恰好水平伸直且与$A$、$B$、$C$处于同一竖直面内，然后由静止释放，小球$E$沿圆弧轨迹运动到最低点$C$，速度大小为$v$。静电力常量为$k$，重力加速度为$g$，三球均可视为点电荷，$D$点的电势为零。下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "电场力叠加",
+    "圆周运动",
+    "电势差",
+    "动能定理",
+    "电场强度的叠加",
+    "电势差与电场力做功",
+    "竖直平面内的圆周运动"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "摆线应细、长、不可伸长，选B。回复力为重力沿切线方向分力；由$T=2\\pi\\sqrt{\\frac{l}{g}}$得$g=\\frac{4\\pi^{2}l}{T^{2}}$。",
+   "answer": "(1)B；(2)重力；$g=\\frac{4\\pi^{2}l}{T^{2}}$。",
+   "checkpointTags": [
+    "单摆模型与条件",
+    "单摆的周期公式",
+    "回复力的特点与来源"
+   ],
+   "id": "2025-gao2023-phys-final-liankao-11",
+   "no": "11",
+   "options": [],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "某学校研学爬山到达山顶后，小强想用单摆测重力加速度，可供选择的摆线有：A. $0.1\\ \\mathrm{m}$长的细线；B. $1.0\\ \\mathrm{m}$长的细线；C. $1.0\\ \\mathrm{m}$长的粗线；D. $1.0\\ \\mathrm{m}$长的橡皮绳。(1)摆线应选用______（填标号）。(2)单摆做简谐振动时，回复力是由摆球所受______（填“重力”或“拉力”）沿轨迹切线方向的分力提供。测出摆长为$l$、周期为$T$，则重力加速度大小的表达式为$g=$______。",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "测重力加速度",
+    "回复力",
+    "单摆的周期公式",
+    "用单摆测重力加速度",
+    "简谐运动的回复力"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)若$bb'$断则$aa'$间电压为零，若$cc'$断则$ab'$间电压为零，故$aa'$断。(2)$U=E-I(r+R_{0})$，截距$E=2.8\\ \\mathrm{V}$，斜率大小约$\\frac{1.8}{0.26}\\approx6.9\\ \\Omega$，减$R_{0}$得$r\\approx1.9\\ \\Omega$。(3)灯泡电压满足$U=E-I(R+r)\\approx2.8-10I$，与伏安曲线交点约$U=1.0\\ \\mathrm{V},I=0.18\\ \\mathrm{A}$，功率约$0.18\\ \\mathrm{W}$。",
+   "answer": "(1)$aa'$；(2)$E=2.8\\ \\mathrm{V}$，$r=1.9\\ \\Omega$；(3)约$0.18\\ \\mathrm{W}$。",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "用多用电表检测电路故障",
+    "小灯泡与定值电阻或电源组合时的工作点求法"
+   ],
+   "figureNote": "原图电路连接关系、U-I直线截距与斜率读数、灯泡伏安曲线关键点已转述入题干。",
+   "id": "2025-gao2023-phys-final-liankao-12",
+   "matchExcluded": true,
+   "no": "12",
+   "options": [],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 8,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "某课外小组测定一回收电池的电动势和内阻，给电池串联阻值$R_{0}=5.0\\ \\Omega$的定值电阻。电路中滑动变阻器$R_{P}$与电流表串联、电压表测$R_{P}$两端电压；导线$aa'$连接$R_{0}$与开关一端，$bb'$连接开关另一端与电流表端$b'$，$cc'$连接$R_{P}$左端$c$与电池一端$c'$。(1)按电路连接后发现$aa'$、$bb'$、$cc'$三条导线中有一条内部断开。闭合开关$S$，用多用电表电压挡先测量$ab'$间的电压，读数不为零，再测量$aa'$间的电压，读数仍不为零，则导线______（填“$aa'$”“$bb'$”或“$cc'$”）是断开的。(2)排除故障后得到多组$U$、$I$数据，$U$-$I$图像为直线，纵轴截距约$2.8\\ \\mathrm{V}$，在$I=260\\ \\mathrm{mA}$时$U$约$1.0\\ \\mathrm{V}$。由图像可得电动势$E=$______$\\mathrm{V}$，内阻$r=$______$\\Omega$（均保留2位有效数字）。(3)把小灯泡$L$和$R=8.1\\ \\Omega$的定值电阻与此电池串联，小灯泡伏安特性曲线在$U=1.0\\ \\mathrm{V}$时$I$约$175\\ \\mathrm{mA}$附近。闭合开关$S$，小灯泡的功率约为______$\\mathrm{W}$（保留2位小数）。",
+   "subject": "物理",
+   "tags": [
+    "测电动势和内阻",
+    "故障判断",
+    "U-I图像",
+    "伏安特性曲线",
+    "测定电源的电动势和内阻",
+    "闭合电路的欧姆定律",
+    "小灯泡的伏安特性曲线"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)最大位移$5\\ \\mathrm{cm}$为振幅；相邻同相位点间隔$2\\ \\mathrm{s}$为周期。(2)$10\\ \\mathrm{s}$为5个周期，位移与$t=0$相同为$-5\\ \\mathrm{cm}$；每周期路程$4$倍振幅即$20\\ \\mathrm{cm}$，共$100\\ \\mathrm{cm}=1.0\\ \\mathrm{m}$。",
+   "answer": "(1)振幅$5\\ \\mathrm{cm}$，周期$2\\ \\mathrm{s}$；(2)位移$-5\\ \\mathrm{cm}$，路程$1.0\\ \\mathrm{m}$。",
+   "checkpointTags": [
+    "振幅",
+    "周期与频率",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"170\" x2=\"460\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"140\" x2=\"460\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><text x=\"155\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><line x1=\"280\" y1=\"250\" x2=\"280\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"280\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M280 235 Q320 235 330 160 Q340 85 375 85 Q410 85 415 160 Q420 235 450 235\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"255\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"250\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">-5</text><text x=\"375\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"450\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"485\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"300\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">y/cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"170\" x2=\"460\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"140\" x2=\"460\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"230\" stroke=\"black\" stroke-width=\"2\"/><text x=\"155\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><line x1=\"280\" y1=\"250\" x2=\"280\" y2=\"40\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"280\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M280 235 Q320 235 330 160 Q340 85 375 85 Q410 85 415 160 Q420 235 450 235\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"255\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"250\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">-5</text><text x=\"375\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"450\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"485\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"300\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">y/cm</text></svg>",
+   "id": "2025-gao2023-phys-final-liankao-13",
+   "no": "13",
+   "options": [],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 10,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "某物理兴趣小组探究简谐运动规律。下端缠有铁丝的粗细均匀较长木棒漂浮在足够大水面中，把木棒向下缓慢按压一小段距离后释放，木棒在竖直方向上振动。某时刻开始计时，木棒上$A$点的振动图像为余弦型曲线：$t=0$时位移$-5\\ \\mathrm{cm}$，$t=1\\ \\mathrm{s}$时位移$+5\\ \\mathrm{cm}$，$t=2\\ \\mathrm{s}$时位移$-5\\ \\mathrm{cm}$，设竖直向上为正方向。求：(1)$A$点振动的振幅和周期；(2)$A$点在第$10\\ \\mathrm{s}$时的位移和$0\\sim10\\ \\mathrm{s}$内通过的路程。",
+   "subject": "物理",
+   "tags": [
+    "简谐运动",
+    "振幅",
+    "周期",
+    "路程",
+    "简谐运动的振幅与周期",
+    "简谐运动的位移图像",
+    "质点的振动路程"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)电流$I=\\frac{E}{r+R_{0}+R}=2\\ \\mathrm{A}$，板间电压等于$R$两端电压$IR=400\\ \\mathrm{V}$。(2)平衡$mg=\\frac{qU}{d}$，$q=\\frac{m_{1}gd}{U}=1.6\\times10^{-16}\\ \\mathrm{C}$。(3)断开$S_{2}$后无电流，板间电压为$E=500\\ \\mathrm{V}$，$q=\\frac{m_{2}gd}{E}=3.2\\times10^{-16}\\ \\mathrm{C}$。",
+   "answer": "(1)$400\\ \\mathrm{V}$；(2)$1.6\\times10^{-16}\\ \\mathrm{C}$；(3)$3.2\\times10^{-16}\\ \\mathrm{C}$。",
+   "checkpointTags": [
+    "带电液滴/小球在板间的平衡（密立根实验思想）",
+    "用 U=Ed 求匀强电场场强",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figureNote": "原图电路连接关系已转述入题干。",
+   "id": "2025-gao2023-phys-final-liankao-14",
+   "matchExcluded": true,
+   "no": "14",
+   "options": [],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 14,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "密立根油滴装置中，两平行金属板$A$（上）和$B$（下）相距$d=10\\ \\mathrm{cm}$，电源电动势$E=500\\ \\mathrm{V}$、内阻$r=10\\ \\Omega$，保护电阻$R_{0}=40\\ \\Omega$，电阻箱阻值$R=200\\ \\Omega$，$g=10\\ \\mathrm{m\\cdot s^{-2}}$。电路连接为：电源、$R_{0}$、$R$与开关$S_{2}$构成回路，$A$板接$R$上端，$B$板经开关$S_{1}$接$R$下端。现闭合$S_{1}$、$S_{2}$。(1)稳定后求$A$、$B$两板间电压；(2)质量$m_{1}=6.4\\times10^{-14}\\ \\mathrm{kg}$的油滴甲在两板中间静止，求其电荷量大小；(3)断开$S_{2}$稳定后，质量$m_{2}=1.6\\times10^{-13}\\ \\mathrm{kg}$的油滴乙在两板中间静止，求其电荷量大小。",
+   "subject": "物理",
+   "tags": [
+    "密立根油滴",
+    "匀强电场",
+    "闭合电路",
+    "带电粒子在电场中的平衡",
+    "匀强电场的电场强度与电势差的关系",
+    "闭合电路的欧姆定律"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$A$加速度为$a$，碰前速度$\\sqrt{2aL}$；弹性碰撞公式得碰后$A$速度$-\\frac{1}{2}\\sqrt{2aL}$、$B$速度$\\frac{1}{2}\\sqrt{2aL}$。(2)相对初速度$\\sqrt{2aL}$、相对加速度$-a$，最远距离$\\frac{2aL}{2a}=L$。(3)每次碰撞前后相对速度大小不变，$B$每次速度增量相同，第$n$次碰后$B$速度为$\\frac{n}{2}\\sqrt{2aL}$；第$N$次碰撞位置距$ab$为$(N^{2}-N+2)L$，小于$100L$得$N\\le10$，共10次。",
+   "answer": "(1)$A$、$B$速度大小均为$\\sqrt{\\frac{aL}{2}}$（$A$向左、$B$向右）；(2)$L$；(3)10次。",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论",
+    "多次碰撞与临界问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"80\" y1=\"50\" x2=\"80\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"460\" y1=\"50\" x2=\"460\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"80\" y1=\"90\" x2=\"440\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"150\" x2=\"440\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"210\" x2=\"440\" y2=\"210\" stroke=\"black\" stroke-width=\"2\"/><text x=\"70\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a</text><text x=\"70\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"470\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">c</text><text x=\"470\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">d</text><text x=\"270\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"150\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"200\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><circle cx=\"150\" cy=\"160\" r=\"9\" fill=\"black\"/><circle cx=\"200\" cy=\"160\" r=\"9\" fill=\"black\"/><text x=\"270\" y=\"300\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">100L</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"80\" y1=\"50\" x2=\"80\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"460\" y1=\"50\" x2=\"460\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"80\" y1=\"90\" x2=\"440\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"150\" x2=\"440\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"210\" x2=\"440\" y2=\"210\" stroke=\"black\" stroke-width=\"2\"/><text x=\"70\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a</text><text x=\"70\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"470\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">c</text><text x=\"470\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">d</text><text x=\"270\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"150\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"200\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><circle cx=\"150\" cy=\"160\" r=\"9\" fill=\"black\"/><circle cx=\"200\" cy=\"160\" r=\"9\" fill=\"black\"/><text x=\"270\" y=\"300\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">100L</text></svg>",
+   "id": "2025-gao2023-phys-final-liankao-15",
+   "no": "15",
+   "options": [],
+   "paperId": "2025-gao2023-phys-final-liankao",
+   "province": "全国",
+   "score": 16,
+   "source": "2024～2025学年度上期高2023级期末联考物理",
+   "stem": "光滑绝缘水平桌面位于以$ab$、$cd$为边界的水平向右匀强电场中，电场方向垂直于边界。两小球$A$和$B$位置连线与电场方向平行，质量分别为$m_{A}=m$、$m_{B}=3m$，$A$带电荷量$q(q>0)$，$B$不带电。初始时$A$距$ab$边界距离为$L$，两球间距离也为$L$，边界$ab$、$cd$间距离为$100L$，电场强度大小$E=\\frac{ma}{q}$。由静止释放$A$，$A$加速后与静止的$B$发生弹性碰撞，碰撞时无电荷转移、时间极短、均为弹性碰撞，两球均可视为质点。已知$1+2+\\cdots+n=\\frac{n(1+n)}{2}$。求：(1)第一次碰撞后$A$和$B$的速度大小；(2)第一次碰撞后到第二次碰撞前，$A$与$B$间的最远距离；(3)$B$在出边界$cd$之前，$A$与$B$碰撞的次数。",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "匀强电场",
+    "相对运动",
+    "数列求和",
+    "带电粒子在电场中的加速",
+    "相对运动与追及相遇"
+   ],
+   "type": "计算",
+   "year": 2025
+  }
+ ]
+}

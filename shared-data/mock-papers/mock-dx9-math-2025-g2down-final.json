@@ -1,0 +1,588 @@
+{
+ "answerNote": "原卷未附答案，全部题目为独立求解自做的参考答案；第18题按题给近似公式估算（第（1）问近似值约0.045，精确值约0.044；第（2）问取大于1的估算根）。无跳过题目。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-dx9-math-2025-g2down-final",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$A_{n}^{n}=n!$，原式$=40320-55\\cdot720-6\\cdot120=40320-39600-720=0$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "简单的排列问题",
+    "分步乘法计数原理"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-01",
+   "no": "1",
+   "options": [
+    "A. $0$",
+    "B. $56$",
+    "C. $1$",
+    "D. $42$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "$A_{8}^{8}-55A_{6}^{6}-6A_{5}^{5}=$",
+   "subject": "数学",
+   "tags": [
+    "排列数",
+    "阶乘",
+    "排列与组合",
+    "排列数公式",
+    "计数原理"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$E(3X+2)=3E(X)+2=3\\cdot3+2=11$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "离散型随机变量的均值（期望）",
+    "均值的性质与实际意义（决策问题）",
+    "随机变量与离散型随机变量"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-02",
+   "no": "2",
+   "options": [
+    "A. $3$",
+    "B. $9$",
+    "C. $11$",
+    "D. $27$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "若随机变量$X$的期望$E(X)=3$，则$E(3X+2)=$",
+   "subject": "数学",
+   "tags": [
+    "数学期望",
+    "期望的线性性质",
+    "离散型随机变量的数学期望",
+    "期望的性质",
+    "随机变量的分布列"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "第1次抽到代数题后剩2道代数题、2道几何题，第2次抽到几何题的概率为$\\frac{2}{4}=\\frac{1}{2}$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-03",
+   "no": "3",
+   "options": [
+    "A. $\\frac{1}{4}$",
+    "B. $\\frac{3}{10}$",
+    "C. $\\frac{1}{2}$",
+    "D. $\\frac{3}{5}$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "在5道试题中有3道代数题和2道几何题，每次从中随机抽出1道题，抽出的题不再放回，则在第1次抽到代数题的条件下，第2次抽到几何题的概率为",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "不放回抽样",
+    "古典概型",
+    "相互独立事件"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$S_{10}-S_8=a_9+a_{10}=0$，且$d<0$，故$a_9>0$、$a_{10}<0$，$S_n$在$n=9$时最大，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列前 n 项和的最值",
+    "等差数列的前 n 项和公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-04",
+   "no": "4",
+   "options": [
+    "A. $8$",
+    "B. $9$",
+    "C. $10$",
+    "D. $18$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知等差数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_1>0$，$d<0$，$S_8=S_{10}$，则$S_n$取最大值时$n$的值为",
+   "subject": "数学",
+   "tags": [
+    "等差数列前n项和",
+    "最值",
+    "等差数列的前n项和",
+    "等差数列的通项公式",
+    "数列的单调性"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "乙站中间3个位置之一有3种，甲从除排头和乙位置外的3个位置中选1个有3种，其余3人排列有$3!=6$种，共$3\\cdot3\\cdot6=54$种，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "特殊元素与特殊位置（优先法）",
+    "排列与排列数公式",
+    "分步乘法计数原理"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-05",
+   "no": "5",
+   "options": [
+    "A. $54$种",
+    "B. $48$种",
+    "C. $36$种",
+    "D. $42$种"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "5名同学排成一排，甲不站排头，乙不站两端，则不同的排列种数为",
+   "subject": "数学",
+   "tags": [
+    "排列",
+    "特殊位置优先",
+    "排列与组合",
+    "分步乘法计数原理",
+    "排列的应用"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=\\frac{1-\\ln x}{x^2}$，当$x>\\mathrm{e}$时$f'(x)<0$，$f$单调递减，故$f(a)>f(b)$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "导数的四则运算法则",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-06",
+   "no": "6",
+   "options": [
+    "A. $f(a)=f(b)$",
+    "B. $f(a)<f(b)$",
+    "C. $f(a)>f(b)$",
+    "D. $f(a)$，$f(b)$的大小关系不能确定"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知函数$f(x)=\\frac{\\ln x}{x}$，$\\mathrm{e}<a<b$，则",
+   "subject": "数学",
+   "tags": [
+    "导数与单调性",
+    "对数函数",
+    "利用导数研究函数的单调性",
+    "导数的运算",
+    "函数单调性的应用"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$x+\\frac{1}{x}+2=\\frac{(x+1)^2}{x}$，原式$=\\frac{(x+1)^{12}}{x^6}$，$x^3$的系数为$(x+1)^{12}$中$x^9$的系数$C_{12}^{9}=220$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数",
+    "三项展开式初步 *"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-07",
+   "no": "7",
+   "options": [
+    "A. $60$",
+    "B. $120$",
+    "C. $160$",
+    "D. $220$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "$(x+\\frac{1}{x}+2)^6$的展开式中$x^3$的系数为",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "展开式系数",
+    "二项展开式的通项",
+    "组合数公式"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=\\mathrm{e}^x-a$，$f$在$x=\\ln a$处取最小值$f(\\ln a)=a-a\\ln a-a=-a\\ln a$。两端$f(x)\\to+\\infty$，有唯一零点当且仅当最小值为0，即$\\ln a=0$，$a=1$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "利用导数研究函数的零点与方程的根",
+    "零点问题含参讨论",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-08",
+   "no": "8",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $1$",
+    "C. $\\frac{\\mathrm{e}}{2}$",
+    "D. $\\mathrm{e}$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知函数$f(x)=\\mathrm{e}^x-ax-a(a>0)$，若存在唯一的$x_0$使得$f(x_0)=0$，则$a$的值为",
+   "subject": "数学",
+   "tags": [
+    "导数与零点",
+    "唯一零点",
+    "利用导数研究函数的极值与最值",
+    "函数的零点",
+    "导数与方程根的个数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "A中两条件概率分母不同，一般不相等，错误；B中$P(AB)=P(A)P(B\\mid A)=P(A)P(B)$，正确；C由正态分布关于$x=2$对称，$P(X>4)=\\frac{1-0.4}{2}=0.3$，正确；D中设$P(Y=1)=p=E(Y)=\\frac{1}{2}$，$D(Y)=p(1-p)=\\frac{1}{4}$，$D(2Y)=4D(Y)=1$，正确。选BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "条件概率与独立性的辨析",
+    "正态分布的概率计算",
+    "两点分布"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-09",
+   "no": "9",
+   "options": [
+    "A. 假设$A$，$B$是两个事件，$P(A)>0$，$P(B)>0$，则$P(B\\mid A)=P(A\\mid B)$",
+    "B. 假设$A$，$B$是两个事件，$P(A)>0$，若$P(B\\mid A)=P(B)$，则事件$A$，$B$相互独立",
+    "C. 随机变量$X\\sim N(2,\\sigma^2)$，且$P(0\\leqslant X\\leqslant4)=0.4$，则$P(X>4)=0.3$",
+    "D. 随机变量$Y$服从两点分布，且$E(Y)=\\frac{1}{2}$，则$D(2Y)=1$"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "正态分布",
+    "两点分布",
+    "两点分布与二项分布"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$a_0=1$，A正确；令$x=1$得各项和为1，令$x=-1$得$a_0-a_1+\\cdots+a_8=3^8$，两式相加除以2得偶次项系数和为$\\frac{3^8+1}{2}$，B正确；二项式系数$C_8^4$最大，对应第5项，C正确；各项系数依次为$1,-16,112,-448,1120,-1792,1792,-1024,256$，最大的是第7项的1792，D错误。选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值",
+    "赋值法求系数和"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-10",
+   "no": "10",
+   "options": [
+    "A. $a_0=1$",
+    "B. $a_0+a_2+a_4+a_6+a_8=\\frac{3^8+1}{2}$",
+    "C. 展开式中二项式系数最大的项是第5项",
+    "D. 展开式中系数最大的项是第5项"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知$(1-2x)^8=a_0+a_1x+a_2x^2+\\cdots+a_8x^8$，则",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "赋值法",
+    "系数最大项",
+    "二项式系数的性质",
+    "赋值法求系数和"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "A：$\\ln(x+a)\\leqslant x+a-1\\leqslant x+1\\leqslant\\mathrm{e}^x$，且等号不能同时成立，故$f(x)<g(x)$，正确。B：$y=\\ln(x+a)-\\mathrm{e}^x$的二阶导数为$-\\frac{1}{(x+a)^2}-\\mathrm{e}^x<0$，图象上凸，两零点分居0两侧时$y(0)=\\ln a-1>0$，得$a>\\mathrm{e}>2$，正确。C：$a\\leqslant0$时$g(x)-a>0$恒成立而$f$变号，不合题意；$a>0$时$f$在$x=1-a$处变号，$g(x)-a$在$x=\\ln a$处变号，乘积恒非负须$1-a=\\ln a$，得$a=1$，正确。D：设公切线斜率为$m>0$，由$\\mathrm{e}^x$的切线截距$m(1-\\ln m)$与$\\ln x$的切线截距$-\\ln m-1$相等得$m+1=(m-1)\\ln m$，该方程在$(0,1)$与$(1,+\\infty)$各有一解，故有两条公切线，正确。选ABCD。",
+   "answer": "ABCD",
+   "checkpointTags": [
+    "恒成立与能成立问题的导数处理初步",
+    "利用导数研究函数的零点与方程的根",
+    "切线问题（在点处、过点、公切线）"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-11",
+   "no": "11",
+   "options": [
+    "A. 当$a\\leqslant2$时，$f(x)<g(x)$",
+    "B. 若函数$y=f(x)-g(x)$存在两个零点$x_1$，$x_2$，且$x_1<0<x_2$，则$a>2$",
+    "C. 若$f(x)[g(x)-a]\\geqslant0$恒成立，则$a=1$",
+    "D. 当$a=0$时，$f(x)$与$g(x)$存在两条公切线"
+   ],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 6,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "我国著名数学家华罗庚先生曾说：“数缺形时少直观，形缺数时难入微，数形结合百般好，隔裂分家万事休。”在数学的学习和研究中，常用函数的图象来研究函数的性质，解决相关的问题，已知函数$f(x)=\\ln(x+a)(a\\in\\mathbf{R})$，$g(x)=\\mathrm{e}^x$，则下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "指数对数函数",
+    "公切线",
+    "恒成立",
+    "指数函数与对数函数",
+    "导数的几何意义与切线",
+    "函数的零点"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=\\cos x+\\sin x$，$f'\\left(\\frac{\\pi}{2}\\right)=0+1=1$。",
+   "answer": "$1$",
+   "checkpointTags": [
+    "基本初等函数的导数公式",
+    "导数的四则运算法则",
+    "导数的概念与导函数"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知函数$f(x)=\\sin x-\\cos x$，则$f'\\left(\\frac{\\pi}{2}\\right)=$______。",
+   "subject": "数学",
+   "tags": [
+    "导数运算",
+    "三角函数求导",
+    "导数的运算",
+    "基本初等函数的导数",
+    "导数的概念"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$a_1=S_1=2a_1-1$得$a_1=1$；$n\\geqslant2$时$a_n=S_n-S_{n-1}=2a_n-2a_{n-1}$，得$a_n=2a_{n-1}$，故$a_n=2^{n-1}$，$S_n=2a_n-1=2^n-1$。",
+   "answer": "$2^n-1$",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知数列$\\{a_n\\}$的前$n$项和为$S_n$，若$S_n=2a_n-1$，则$S_n=$______。",
+   "subject": "数学",
+   "tags": [
+    "由前n项和求通项",
+    "等比数列",
+    "数列前n项和与通项的关系",
+    "等比数列的通项公式",
+    "等比数列的前n项和"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$a$共有$n-1$个错装的信封可选，每种之下有$a_{n-1}+a_{n-2}$种，故$a_n=(n-1)(a_{n-1}+a_{n-2})$。于是$a_4=3(a_3+a_2)=9$，$a_5=4(a_4+a_3)=44$。",
+   "answer": "$a_n=(n-1)(a_{n-1}+a_{n-2})$；$44$",
+   "checkpointTags": [
+    "排列组合综合应用题",
+    "分类加法计数原理",
+    "由递推公式求通项（累加、累乘、构造）初步"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 5,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "历史上有一个著名的“伯努利装错信笺问题”，它讲的是某人想邀请朋友来家中聚会，写好了$n$封请柬，需要装入$n$个写好友人名字的信封，结果因为粗心把请柬全部装错了信封，求装错的可能会有多少种的问题。瑞士著名数学家欧拉（Leonhard Euler，1707～1783）按一般情况给出解答：用$A$，$B$，$C$，$\\cdots$表示写着$n$位友人名字的信封，$a$，$b$，$c$，$\\cdots$表示$n$份对应的写好的请柬，把装错的情况总数记作$a_n$，假设把$a$错装进$B$里了，包含着这个错误的一切错装法分两类：第一类：$b$装入$A$里，这时每种错装的其余部分都与$A$，$B$，$a$，$b$无关，应有$a_{n-2}$种错装法；第二类：$b$装入$A$，$B$之外的一个信封，这时的装信工作实际是把（除$a$之外的）$n-1$份请柬$b$，$c$，$\\cdots$装入（除$B$以外的）$n-1$个信封$A$，$C$，$\\cdots$，显然这时装错的情况有$a_{n-1}$种。总之在$a$装入$B$的错误之下，共有错装法$a_{n-2}+a_{n-1}$种。$a$装入$C$，装入$D\\cdots$的$n-2$种错误之下，同样都有$a_{n-2}+a_{n-1}$种错装法，因此可得到$a_{n-2}$，$a_{n-1}$，$a_n$的关系式为______；通过枚举法，容易求出$a_1=0$，$a_2=1$，$a_3=2$，于是可以迅速用多种方法求出$a_5=$______。",
+   "subject": "数学",
+   "tags": [
+    "错排问题",
+    "递推关系",
+    "分类计数",
+    "排列与组合",
+    "分类加法计数原理",
+    "数列的递推公式"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）周长$2a+2c=6$，$\\frac{c}{a}=\\frac{1}{2}$，得$a=2$，$c=1$，$b^2=a^2-c^2=3$，方程为$\\frac{x^2}{4}+\\frac{y^2}{3}=1$。（2）$F_2(1,0)$。直线竖直时$A$，$B$为$\\left(1,\\pm\\frac{3}{2}\\right)$，$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=1-\\frac{9}{4}\\ne-2$。设$l:y=k(x-1)$，代入椭圆得$(3+4k^2)x^2-8k^2x+4k^2-12=0$，则$x_1+x_2=\\frac{8k^2}{3+4k^2}$，$x_1x_2=\\frac{4k^2-12}{3+4k^2}$，$y_1y_2=k^2(x_1-1)(x_2-1)=-\\frac{9k^2}{3+4k^2}$。由$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=x_1x_2+y_1y_2=\\frac{-5k^2-12}{3+4k^2}=-2$得$3k^2=6$，$k=\\pm\\sqrt{2}$，直线为$y=\\sqrt{2}(x-1)$或$y=-\\sqrt{2}(x-1)$。",
+   "answer": "（1）$\\frac{x^2}{4}+\\frac{y^2}{3}=1$；（2）$y=\\sqrt{2}(x-1)$或$y=-\\sqrt{2}(x-1)$",
+   "checkpointTags": [
+    "由性质求椭圆方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 13,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$的左、右焦点分别为$F_1$，$F_2$，$P$为椭圆$C$上一点，$\\triangle PF_1F_2$的周长为6，离心率$e=\\frac{1}{2}$。（1）求椭圆$C$的标准方程；（2）过点$F_2$的直线$l$与椭圆$C$交于$A$，$B$两点，若$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=-2$，求直线$l$的方程。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "直线与椭圆",
+    "向量数量积",
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质",
+    "直线与圆锥曲线的位置关系"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设公差为$d$，$a_4+a_8=2a_1+10d=26$得$d=2$，$a_n=2n+1$；设公比为$q$，$q+q^3=10$，即$(q-2)(q^2+2q+5)=0$，得$q=2$，$b_n=2^{n-1}$。（2）$16<2n+1<32$得$\\frac{15}{2}<n<\\frac{31}{2}$，$n=8,9,\\cdots,15$，共8项。（3）$\\{b_n\\}$中不超过31的项为$1,2,4,8,16$共5项，$\\{a_n\\}$的前15项为$3,5,\\cdots,31$，合起来恰为$\\{c_n\\}$的前20项。$S_{20}=\\frac{(3+31)\\cdot15}{2}+(1+2+4+8+16)=255+31=286$。",
+   "answer": "（1）$a_n=2n+1$，$b_n=2^{n-1}$；（2）8项；（3）$286$",
+   "checkpointTags": [
+    "等差与等比的综合问题",
+    "等差数列的前 n 项和公式",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 15,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知等差数列$\\{a_n\\}$满足：$a_1=3$，$a_4+a_8=26$，等比数列$\\{b_n\\}$满足：$b_1=1$，$b_2+b_4=10$。（1）求数列$\\{a_n\\}$和数列$\\{b_n\\}$的通项公式；（2）在区间$(2^4,2^5)$内，求数列$\\{a_n\\}$有多少项；（3）将数列$\\{a_n\\}$和数列$\\{b_n\\}$中的所有项按照从小到大的顺序组成一个新的数列$\\{c_n\\}$，设数列$\\{c_n\\}$的前$n$项和为$S_n$，求$S_{20}$。",
+   "subject": "数学",
+   "tags": [
+    "等差等比数列",
+    "合并数列求和",
+    "等差数列的通项公式",
+    "等比数列的通项公式",
+    "数列求和"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "设$AB=m$，以$A$为原点、$AD$，$AB$，$AP$所在直线为坐标轴建系，则$A(0,0,0)$，$B(0,m,0)$，$C(1,m,0)$，$D(3,0,0)$，$P(0,0,2)$。平面$PAC$的法向量可取$\\boldsymbol{n}_1=(m,-1,0)$（由$\\boldsymbol{n}_1\\cdot\\overrightarrow{AC}=0$，$\\boldsymbol{n}_1\\cdot\\overrightarrow{AP}=0$解得）；平面$PCD$的法向量设为$\\boldsymbol{n}_2=(x,y,z)$，由$\\boldsymbol{n}_2\\cdot\\overrightarrow{PC}=0$，$\\boldsymbol{n}_2\\cdot\\overrightarrow{PD}=0$可取$\\boldsymbol{n}_2=(2m,4,3m)$。两平面垂直得$\\boldsymbol{n}_1\\cdot\\boldsymbol{n}_2=2m^2-4=0$，$m=\\sqrt{2}$，即（2）$AB=\\sqrt{2}$。（1）此时$\\overrightarrow{CD}=(2,-\\sqrt{2},0)$，$\\overrightarrow{AC}=(1,\\sqrt{2},0)$，$\\overrightarrow{CD}\\cdot\\overrightarrow{AC}=2-2=0$，故$CD\\perp AC$；又$PA\\perp$底面得$CD\\perp PA$，$AC$与$PA$相交，故$CD\\perp$平面$PAC$。（3）平面$BCP$的法向量由与$\\overrightarrow{BC}=(1,0,0)$、$\\overrightarrow{BP}=(0,-\\sqrt{2},2)$的数量积为0解得可取$\\boldsymbol{u}=(0,\\sqrt{2},1)$；平面$CDP$的法向量由与$\\overrightarrow{CD}=(2,-\\sqrt{2},0)$、$\\overrightarrow{CP}=(-1,-\\sqrt{2},2)$的数量积为0解得可取$\\boldsymbol{v}=(2,2\\sqrt{2},3)$。$\\cos\\langle\\boldsymbol{u},\\boldsymbol{v}\\rangle=\\frac{0+4+3}{\\sqrt{3}\\cdot\\sqrt{21}}=\\frac{\\sqrt{7}}{3}$，故两平面夹角的余弦值为$\\frac{\\sqrt{7}}{3}$。",
+   "answer": "（1）见解析；（2）$\\sqrt{2}$；（3）$\\frac{\\sqrt{7}}{3}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面垂直的判定与性质",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 360\" width=\"520\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"150\" y1=\"300\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200\" y1=\"300\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"470\" y1=\"240\" x2=\"190\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"190\" y1=\"240\" x2=\"150\" y2=\"300\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"190\" y1=\"240\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"215\" y1=\"45\" x2=\"150\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"190\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><text x=\"205\" y=\"35\" font-size=\"20\">P</text><text x=\"168\" y=\"235\" font-size=\"20\">A</text><text x=\"132\" y=\"325\" font-size=\"20\">B</text><text x=\"198\" y=\"325\" font-size=\"20\">C</text><text x=\"478\" y=\"245\" font-size=\"20\">D</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 360\" width=\"520\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"150\" y1=\"300\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200\" y1=\"300\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"470\" y1=\"240\" x2=\"190\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"190\" y1=\"240\" x2=\"150\" y2=\"300\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"190\" y1=\"240\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"215\" y1=\"45\" x2=\"150\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"190\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><text x=\"205\" y=\"35\" font-size=\"20\">P</text><text x=\"168\" y=\"235\" font-size=\"20\">A</text><text x=\"132\" y=\"325\" font-size=\"20\">B</text><text x=\"198\" y=\"325\" font-size=\"20\">C</text><text x=\"478\" y=\"245\" font-size=\"20\">D</text></svg>",
+   "id": "mock-dx9-math-2025-g2down-final-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 15,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "如图，在四棱锥$P-ABCD$中，底面$ABCD$为直角梯形，$BC\\parallel AD$，$\\angle BAD=90^\\circ$，$AD=3$，$AP=2$，$BC=1$，$PA\\perp$底面$ABCD$，平面$PAC\\perp$平面$PCD$。（1）证明：$CD\\perp$平面$PAC$；（2）求$AB$的长；（3）求平面$BCP$与平面$CDP$所成夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "面面垂直",
+    "二面角",
+    "空间向量",
+    "直线与平面垂直的判定",
+    "平面与平面垂直的判定与性质",
+    "用空间向量求二面角"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "每个die合格的概率$p=0.991=1-0.009$，一组$k$个全合格的概率为$p^k\\approx1-0.009k$（题给近似）。（1）$k=5$时通过概率约$1-5\\cdot0.009=0.955$，不通过概率约$0.045$。（2）方案一$E(X)=10$。方案二一组用时：通过时$k+9$秒，不通过时$k+9+10k$秒，故每个die平均用时的期望$E(Y)=\\frac{k+9+10k(1-p^k)}{k}\\approx1+\\frac{9}{k}+0.09k$。令$E(Y)=10$得$0.09k^2-9k+9=0$，即$k^2-100k+100=0$，解得$k=50\\pm20\\sqrt{6}\\approx1.01$或$98.99$，分组检测取大于1的根，估算$k\\approx99$。（3）$E(Y)\\approx1+\\frac{9}{k}+0.09k\\geqslant1+2\\sqrt{\\frac{9}{k}\\cdot0.09k}=1+2\\cdot0.9=2.8$，当$\\frac{9}{k}=0.09k$即$k=10$时取等号。一块晶圆500个die，最少用时约$500\\cdot2.8=1400$秒。",
+   "answer": "（1）约$0.045$（按题给近似公式估算）；（2）$k\\approx99$（取大于1的估算根）；（3）$k=10$时用时最少，最少约$1400$秒",
+   "checkpointTags": [
+    "独立事件模型的应用题",
+    "离散型随机变量的均值（期望）",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 17,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "随着AI产业的兴起，国内的一些大型的AI模型需要大量图形计算芯片，加工一块晶圆需要若干die（裸片、管芯），由于工艺水平限制，加工出来的die并不是全都合格，需要对晶圆上的die进行检测，检测合格后方能切割和封装。已知某晶圆加工工厂加工的一块晶圆上共有500个die，每个die的合格率为99.1%，现有两种检测方案，方案一：对每个die逐一检测，检测一次需要10秒钟，一块晶圆就需要检测500次；方案二：将$k$个die串联成一组一起检测，检测一次需要$k+9$秒钟，若通过则该$k$个die全为合格品，若不通过则需要对该$k$个die逐一检测，每个die检测是否合格相互独立。（1）当$k=5$时，即5个die一组串联检测，求每组不通过检测的概率；（精确到小数点后三位）（2）设方案一和方案二中每个die的平均检测时间分别为$X$和$Y$，当$X$和$Y$的期望$E(X)$，$E(Y)$满足$E(X)=E(Y)$时，估算$k$的值；（3）估算当$k$为多少时，方案二检测一块晶圆用时最少，最少的时间成本是多少。参考公式与数据：当$-0.02<x<0$时，$(1+x)^n\\approx1+nx$；$\\sqrt{96}\\approx9.80$。",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "数学期望",
+    "基本不等式",
+    "分组检测",
+    "相互独立事件",
+    "离散型随机变量的数学期望",
+    "基本不等式求最值"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "记$u=x+\\ln x$，则$x\\mathrm{e}^x=\\mathrm{e}^{x+\\ln x}=\\mathrm{e}^u$，$f(x)=\\mathrm{e}^u-au$，且$u$随$x$单调递增、取遍全体实数。（1）$a=1$时$\\mathrm{e}^u-u\\geqslant1$（由$\\mathrm{e}^u\\geqslant u+1$），$u=0$时取等号且$u=0$可达到，故最小值为1。（2）$x\\geqslant1$时$u\\geqslant1$，需$\\mathrm{e}^u-au\\geqslant0$，即$a\\leqslant\\frac{\\mathrm{e}^u}{u}$对$u\\geqslant1$恒成立；$\\frac{\\mathrm{e}^u}{u}$在$u\\geqslant1$时单调递增，最小值为$\\mathrm{e}$，故$a\\leqslant\\mathrm{e}$。（3）零点对应$\\mathrm{e}^{u_i}=au_i$（$u_i=x_i+\\ln x_i$），需证$a(u_1+u_2)>2a$，即$u_1+u_2>2$。由$a>\\mathrm{e}$知$u_1\\in(0,1)$，$u_2>1$。记$h(u)=\\mathrm{e}^u-au$，只需证$h(2-u_1)<0$。由$a=\\frac{\\mathrm{e}^{u_1}}{u_1}$，$h(2-u_1)<0$等价于$\\mathrm{e}^{2-2u_1}<\\frac{2-u_1}{u_1}$；令$t=1-u_1\\in(0,1)$，即$\\mathrm{e}^{2t}<\\frac{1+t}{1-t}$，取对数后右边为$2\\left(t+\\frac{t^3}{3}+\\cdots\\right)>2t$，成立。故$u_2>2-u_1$，$u_1+u_2>2$，从而$x_1\\mathrm{e}^{x_1}+x_2\\mathrm{e}^{x_2}=a(u_1+u_2)>2a$。",
+   "answer": "（1）$1$；（2）$a\\leqslant\\mathrm{e}$；（3）见解析",
+   "checkpointTags": [
+    "恒成立与能成立问题的导数处理初步",
+    "含参极值、最值问题",
+    "利用导数研究函数的零点与方程的根"
+   ],
+   "id": "mock-dx9-math-2025-g2down-final-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx9-math-2025-g2down-final",
+   "province": "全国",
+   "score": 17,
+   "source": "2024～2025学年度下期高中2023级期末考试数学",
+   "stem": "已知函数$f(x)=x\\mathrm{e}^x-a(x+\\ln x)(x>0$，$a\\in\\mathbf{R})$。（1）当$a=1$时，求$f(x)$的最小值；（2）若$f(x)\\geqslant0$对任意$x\\geqslant1$恒成立，求$a$的取值范围；（3）当$a>\\mathrm{e}$时，设$f(x)$的两个零点为$x_1$，$x_2(x_1<x_2)$，证明：$x_1\\mathrm{e}^{x_1}+x_2\\mathrm{e}^{x_2}>2a$。",
+   "subject": "数学",
+   "tags": [
+    "导数与恒成立",
+    "换元",
+    "零点证明",
+    "利用导数研究函数的极值与最值",
+    "导数与恒成立问题",
+    "函数的零点"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}
