@@ -1,0 +1,169 @@
+{
+ "answerNote": "共6题全部完整录入；正文与 STSE 栏目未录。第3、5题原图已重绘为 figureSvg。答案独立验算：第5、6题参考提示代入的效率等数据与题干不符，已按题干更正，第6题第（2）问为估算，假设已明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-94-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "能量守恒说的是数量不变，能量耗散说的是品质降低；能源危机是可利用能源的危机，这正是节约能源的根本原因。",
+   "answer": "能量总量守恒，但转化和转移具有方向性：便于利用的高品质能量在利用中不断耗散为难以重新利用的低品质内能，可利用能源并非无限，且多数化石能源不可再生，还会带来环境污染。因此必须节约能源，保护环境，促进可持续发展。",
+   "checkpointTags": [
+    "能量守恒定律与能源、能量耗散 *",
+    "能源的利用与可持续发展",
+    "热力学第二定律的克劳修斯表述"
+   ],
+   "id": "mock-dx13-94-physics-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-94-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 94.txt 与 94.pdf，教材《能源与可持续发展》“练习与应用”第1题",
+   "stem": "有人说：“既然能量不会凭空产生，也不会凭空消灭，能量在转化和转移的过程中，其总量是保持不变的，那么，我们为什么还要节约能源？”请你用能量转化和转移的方向性来论述节约能源的必要性。",
+   "subject": "物理",
+   "tags": [
+    "能量耗散",
+    "方向性",
+    "节约能源"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "开放性观察题，关键是指出能量转化的起点形式与终点形式，并注意实际转化中常伴随内能耗散。",
+   "answer": "例如电饭锅把电能转化为内能，洗衣机把电能主要转化为机械能，煤气炉燃烧时把化学能转化为内能，电灯把电能转化为光能和内能。其他生活用品的正确例子均可。",
+   "checkpointTags": [
+    "能量转化与转移的分析题",
+    "功能关系的综合应用",
+    "能量守恒定律与能源、能量耗散 *"
+   ],
+   "id": "mock-dx13-94-physics-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-94-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "dx13-staging 94.txt 与 94.pdf，教材《能源与可持续发展》“练习与应用”第2题",
+   "stem": "生活中的许多用品都可以看作能量转化器，它们把能量从一种形式转化为另一种形式。请观察你家中的各种生活用品，分别指出它们工作时进行了哪些能量转化。",
+   "subject": "物理",
+   "tags": [
+    "能量转化",
+    "生活用品",
+    "开放题"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立验算：$v_0=\\frac{29.2}{3.6}\\ \\mathrm{m\\cdot s^{-1}}\\approx8.1\\ \\mathrm{m\\cdot s^{-1}}$。由机械能守恒 $\\frac{1}{2}mv_0^2=mgh+\\frac{1}{2}mv_t^2$，得 $v_t=\\sqrt{v_0^2-2gh}=\\sqrt{8.1^2-2\\times10\\times2}\\ \\mathrm{m\\cdot s^{-1}}\\approx5.1\\ \\mathrm{m\\cdot s^{-1}}$，为实数，故能冲上站台。",
+   "answer": "（1）能冲上站台，到达站台的速度约为 $5.1\\ \\mathrm{m\\cdot s^{-1}}$。（2）进站时把一部分动能转化为重力势能而减速，减少刹车造成的能量浪费；出站时重力势能再转化为动能帮助加速，从而节约能源。",
+   "checkpointTags": [
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "单个物体的机械能守恒计算",
+    "能源的利用与可持续发展"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"230\" viewBox=\"0 0 520 230\"><rect width=\"520\" height=\"230\" fill=\"white\"/><path d=\"M20 185 L170 185 L235 125 L390 125 L455 185 L505 185\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><rect x=\"245\" y=\"82\" width=\"150\" height=\"38\" rx=\"8\" fill=\"#bcd3e8\" stroke=\"black\"/><circle cx=\"275\" cy=\"128\" r=\"7\" fill=\"white\" stroke=\"black\"/><circle cx=\"365\" cy=\"128\" r=\"7\" fill=\"white\" stroke=\"black\"/><text x=\"285\" y=\"68\" font-size=\"15\">列车与站台</text><line x1=\"420\" y1=\"125\" x2=\"420\" y2=\"185\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"428\" y=\"160\" font-size=\"14\">h=2 m</text><text x=\"35\" y=\"212\" font-size=\"13\">进站上坡</text><text x=\"425\" y=\"212\" font-size=\"13\">出站下坡</text></svg>",
+   "figureNote": "原图12.4-6重绘：站台轨道高于途中轨道，进站上坡、出站下坡，高度差 h=2 m。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"230\" viewBox=\"0 0 520 230\"><rect width=\"520\" height=\"230\" fill=\"white\"/><path d=\"M20 185 L170 185 L235 125 L390 125 L455 185 L505 185\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><rect x=\"245\" y=\"82\" width=\"150\" height=\"38\" rx=\"8\" fill=\"#bcd3e8\" stroke=\"black\"/><circle cx=\"275\" cy=\"128\" r=\"7\" fill=\"white\" stroke=\"black\"/><circle cx=\"365\" cy=\"128\" r=\"7\" fill=\"white\" stroke=\"black\"/><text x=\"285\" y=\"68\" font-size=\"15\">列车与站台</text><line x1=\"420\" y1=\"125\" x2=\"420\" y2=\"185\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"428\" y=\"160\" font-size=\"14\">h=2 m</text><text x=\"35\" y=\"212\" font-size=\"13\">进站上坡</text><text x=\"425\" y=\"212\" font-size=\"13\">出站下坡</text></svg>",
+   "id": "mock-dx13-94-physics-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-94-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13-staging 94.txt 与 94.pdf，教材《能源与可持续发展》“练习与应用”第3题",
+   "stem": "图示是某工程师的轻轨车站设计方案，与站台前后连接的轨道都有一个小坡度，列车进站时要上坡，出站时要下坡。假设站台高度比途中轨道高出 $2\\ \\mathrm{m}$，列车在途中轨道进站前的速度为 $29.2\\ \\mathrm{km\\cdot h^{-1}}$。（1）此时切断电源，不考虑阻力，列车能否“冲”上站台？如果能，到达站台上的速度是多大？$g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$。（2）你认为工程师这样设计的意图是什么？",
+   "subject": "物理",
+   "tags": [
+    "轻轨站台",
+    "机械能守恒",
+    "节能设计"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "单位时间内通过截面的空气质量为 $\\rho Sv$，其动能为 $\\frac{1}{2}\\rho Sv^3$ 每秒，故 $P=\\eta\\cdot\\frac{1}{2}\\rho Sv^3=0.20\\times\\frac{1}{2}\\times1.3\\times400\\times14^3\\ \\mathrm{W}\\approx1.43\\times10^{5}\\ \\mathrm{W}$。",
+   "answer": "发电功率约为 $1.43\\times10^{5}\\ \\mathrm{W}$，即约 $143\\ \\mathrm{kW}$。",
+   "checkpointTags": [
+    "各种发电方式的能量转化链条",
+    "能源利用效率的概念",
+    "功率与平均功率"
+   ],
+   "id": "mock-dx13-94-physics-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx13-94-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 94.txt 与 94.pdf，教材《能源与可持续发展》“练习与应用”第4题",
+   "stem": "某地区的风速为 $14\\ \\mathrm{m\\cdot s^{-1}}$，空气的密度为 $1.3\\ \\mathrm{kg\\cdot m^{-3}}$。若使风力发电机转动的风通过的截面积为 $400\\ \\mathrm{m^2}$，且风能的 $20\\%$ 可转化为电能，则发电功率是多少？",
+   "subject": "物理",
+   "tags": [
+    "风力发电",
+    "发电功率",
+    "能量转化效率"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立验算：$Q=\\eta E_0St=0.40\\times700\\times2\\times4\\times3600\\ \\mathrm{J}=8.064\\times10^6\\ \\mathrm{J}$。源文件参考提示代入的效率与能量数值与题干不符，已按题干更正。",
+   "answer": "一天内最多能利用的太阳能约为 $8.1\\times10^6\\ \\mathrm{J}$。",
+   "checkpointTags": [
+    "能源的利用与可持续发展",
+    "能源利用效率的概念",
+    "能量转化与转移的分析题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"260\" viewBox=\"0 0 460 260\"><rect width=\"460\" height=\"260\" fill=\"white\"/><circle cx=\"70\" cy=\"48\" r=\"24\" fill=\"#ffd75e\" stroke=\"#d9a400\"/><g stroke=\"#d9a400\" stroke-width=\"2\"><line x1=\"105\" y1=\"65\" x2=\"190\" y2=\"125\"/><line x1=\"92\" y1=\"78\" x2=\"165\" y2=\"145\"/><line x1=\"118\" y1=\"52\" x2=\"220\" y2=\"110\"/></g><path d=\"M90 220 L370 220\" stroke=\"black\" stroke-width=\"4\"/><path d=\"M150 205 L330 105 L365 135 L185 232 Z\" fill=\"#7fb2d9\" stroke=\"black\"/><g stroke=\"#245b7a\"><line x1=\"185\" y1=\"188\" x2=\"365\" y2=\"118\"/><line x1=\"215\" y1=\"205\" x2=\"380\" y2=\"132\"/></g><rect x=\"300\" y=\"78\" width=\"95\" height=\"28\" rx=\"14\" fill=\"#d9e6ef\" stroke=\"black\"/><text x=\"315\" y=\"97\" font-size=\"13\">储水箱</text><text x=\"175\" y=\"252\" font-size=\"14\">屋顶太阳能热水器聚热面示意图</text></svg>",
+   "figureNote": "原图12.4-7为屋顶太阳能热水器照片，已重绘为聚热面与储水箱示意图；计算数据均在题干中。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"260\" viewBox=\"0 0 460 260\"><rect width=\"460\" height=\"260\" fill=\"white\"/><circle cx=\"70\" cy=\"48\" r=\"24\" fill=\"#ffd75e\" stroke=\"#d9a400\"/><g stroke=\"#d9a400\" stroke-width=\"2\"><line x1=\"105\" y1=\"65\" x2=\"190\" y2=\"125\"/><line x1=\"92\" y1=\"78\" x2=\"165\" y2=\"145\"/><line x1=\"118\" y1=\"52\" x2=\"220\" y2=\"110\"/></g><path d=\"M90 220 L370 220\" stroke=\"black\" stroke-width=\"4\"/><path d=\"M150 205 L330 105 L365 135 L185 232 Z\" fill=\"#7fb2d9\" stroke=\"black\"/><g stroke=\"#245b7a\"><line x1=\"185\" y1=\"188\" x2=\"365\" y2=\"118\"/><line x1=\"215\" y1=\"205\" x2=\"380\" y2=\"132\"/></g><rect x=\"300\" y=\"78\" width=\"95\" height=\"28\" rx=\"14\" fill=\"#d9e6ef\" stroke=\"black\"/><text x=\"315\" y=\"97\" font-size=\"13\">储水箱</text><text x=\"175\" y=\"252\" font-size=\"14\">屋顶太阳能热水器聚热面示意图</text></svg>",
+   "id": "mock-dx13-94-physics-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx13-94-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 94.txt 与 94.pdf，教材《能源与可持续发展》“练习与应用”第5题",
+   "stem": "图示是架在屋顶的太阳能热水器。已知单位时间内太阳垂直射到地面附近单位面积的能量 $E_0$ 为 $700\\ \\mathrm{J\\cdot m^{-2}\\cdot s^{-1}}$。一台热水器的聚热面积为 $2\\ \\mathrm{m^2}$，若每天相当于太阳直射热水器 $4\\ \\mathrm{h}$，太阳能的 $40\\%$ 可转化为水的内能，那么这个热水器一天内最多能利用的太阳能为多少？",
+   "subject": "物理",
+   "tags": [
+    "太阳能热水器",
+    "能量利用",
+    "转化效率"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立验算：（1）每秒水质量为 $\\rho Q$，$P=\\eta\\rho Qgh=0.90\\times1.0\\times10^{3}\\times1.0\\times10^{4}\\times10\\times100\\ \\mathrm{W}=9.0\\times10^9\\ \\mathrm{W}$。源文件参考提示按 $20\\%$ 代入与题干 $90\\%$ 不符，已更正。（2）可供户数 $\\frac{9.0\\times10^9}{500}=1.8\\times10^{7}$ 户，人口约 $3\\times1.8\\times10^{7}=5.4\\times10^{7}$，即约 $54$ 个百万人口城市。",
+   "answer": "（1）发电功率最大约为 $9.0\\times10^9\\ \\mathrm{W}$，即 $9.0\\times10^6\\ \\mathrm{kW}$。（2）按平均每户同时用电 $0.5\\ \\mathrm{kW}$、每户 $3$ 人估算，可满足约 $54$ 个百万人口城市的生活用电；估算结果随所取家庭用电功率假设而变。",
+   "checkpointTags": [
+    "我国能源结构与开发利用现状",
+    "各种发电方式的能量转化链条",
+    "能源利用效率的概念"
+   ],
+   "id": "mock-dx13-94-physics-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-dx13-94-physics",
+   "province": "全国",
+   "score": 25,
+   "source": "dx13-staging 94.txt 与 94.pdf，教材《能源与可持续发展》“练习与应用”第6题",
+   "stem": "三峡水电站是我国最大的水力发电站。三峡水库蓄水后，平均水位落差约为 $100\\ \\mathrm{m}$，用于发电的水流量约为 $1.0\\times10^{4}\\ \\mathrm{m^3\\cdot s^{-1}}$。如果通过水轮机以后水的动能忽略不计，水流减少的机械能有 $90\\%$ 转化为电能，$g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$。（1）按照以上数据估算，三峡发电站的发电功率最大是多少？（2）根据你对家庭生活用电的调查来估算，如果三峡电站全部用于城市生活用电，它可以满足多少个百万人口城市的生活用电？",
+   "subject": "物理",
+   "tags": [
+    "三峡水电站",
+    "水力发电",
+    "功率估算"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

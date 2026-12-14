@@ -1,0 +1,92 @@
+{
+ "answerNote": "来源为87.txt第二章第4节“练习与应用”第1至3题，答案采用文中参考解答并独立核对；正文演示思考、做一做未录。第3题第（2）问文中一处写B灯逐渐变亮、另一处写突然变亮，按电路独立分析应为突然变亮后逐渐变暗，本题采用后者。图题已重绘figureSvg。零题考点日光灯与镇流器在本节三题中均未直接出现，未硬凑打标。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-87-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "这是互感现象。A电流消失使铁芯磁通量减小，由楞次定律，B中感应电流的磁场方向与原磁场相同，延缓磁通量减小。B开路时无感应电流，铁芯磁场随A电流迅速消失。",
+   "answer": "（1）S断开后A中电流减小，穿过B的磁通量减小，闭合的B中产生感应电流，其磁场阻碍原磁场减小，铁芯磁场缓慢减弱，仍能吸住衔铁一小段时间。（2）B不闭合时只有感应电动势而无感应电流，不能阻碍磁场减小，延时效果消失，弹簧很快拉起衔铁。",
+   "checkpointTags": [
+    "互感现象",
+    "楞次定律的理解——增反减同",
+    "自感系数与磁场能量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\"><rect x=\"190\" y=\"80\" width=\"42\" height=\"190\" fill=\"#999\" stroke=\"#333\"/><path d=\"M178 105 h66 M178 125 h66 M178 145 h66 M178 205 h66 M178 225 h66 M178 245 h66\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M80 55 h210 M290 55 h55\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M185 55 v-18 M172 37 h26\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M80 55 v35 M80 180 h-35 M45 180 l18 28 M63 208 v45 h127\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M244 245 h55 v-35\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-size=\"17\">A</text><text x=\"240\" y=\"230\" font-size=\"17\">B</text><text x=\"196\" y=\"30\" font-size=\"17\">K</text><text x=\"300\" y=\"45\" font-size=\"17\">D</text><text x=\"352\" y=\"45\" font-size=\"17\">C</text><text x=\"25\" y=\"205\" font-size=\"17\">S</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\"><rect x=\"190\" y=\"80\" width=\"42\" height=\"190\" fill=\"#999\" stroke=\"#333\"/><path d=\"M178 105 h66 M178 125 h66 M178 145 h66 M178 205 h66 M178 225 h66 M178 245 h66\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M80 55 h210 M290 55 h55\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M185 55 v-18 M172 37 h26\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M80 55 v35 M80 180 h-35 M45 180 l18 28 M63 208 v45 h127\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M244 245 h55 v-35\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-size=\"17\">A</text><text x=\"240\" y=\"230\" font-size=\"17\">B</text><text x=\"196\" y=\"30\" font-size=\"17\">K</text><text x=\"300\" y=\"45\" font-size=\"17\">D</text><text x=\"352\" y=\"45\" font-size=\"17\">C</text><text x=\"25\" y=\"205\" font-size=\"17\">S</text></svg>",
+   "id": "mock-dx13-87-physics-q1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-87-physics",
+   "province": "全国",
+   "score": 35,
+   "source": "dx13教材87第二章第4节练习与应用第1题",
+   "stem": "如图是一种延时继电器的示意图。铁芯上有两个线圈A和B。线圈A跟电源连接，线圈B两端连在一起，构成一个闭合电路。在断开开关S的时候，弹簧K并不会立刻将衔铁D拉起而使触头C（连接工作电路）离开，而是过一小段时间后才执行这个动作。延时继电器就是因此而得名的。（1）请解释：当开关S断开后，为什么电磁铁还会继续吸住衔铁一小段时间？（2）如果线圈B不闭合，是否会对延时效果产生影响？为什么？",
+   "subject": "物理",
+   "tags": [
+    "延时继电器",
+    "互感",
+    "楞次定律"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "多用表欧姆挡测量时线圈中有电流并储存磁场能。断开瞬间电流变化率大，自感电动势$E=L\\frac{\\Delta I}{\\Delta t}$的量值可很大，线圈两端出现较高电压。放电结束后磁场能耗尽，不再有电击感。",
+   "answer": "表笔脱离时线圈电流迅速减小，发生自感，较大的自感系数产生较大的自感电动势，刘伟两手接通线圈两端而被电击；随后线圈放电完毕，再触摸便无感觉。",
+   "checkpointTags": [
+    "自感现象",
+    "通电自感与断电自感",
+    "自感系数与磁场能量"
+   ],
+   "id": "mock-dx13-87-physics-q2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-87-physics",
+   "province": "全国",
+   "score": 30,
+   "source": "dx13教材87第二章第4节练习与应用第2题",
+   "stem": "李辉用多用表的欧姆挡测量一个变压器线圈的电阻，以判断它是否断路。刘伟为了使李辉测量方便，没有注意操作的规范，用两手分别握住线圈裸露的两端让李辉测量。测量时表针摆过了一定角度，李辉由此确认线圈没有断路。正当李辉把多用表的表笔与被测线圈脱离时，刘伟突然惊叫起来，觉得有电击感。李辉很奇怪，用手摸摸线圈两端，没有什么感觉，再摸摸多用表的两支表笔，也没有什么感觉。这是什么原因？",
+   "subject": "物理",
+   "tags": [
+    "断电自感",
+    "电击",
+    "变压器线圈"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "闭合瞬间L中电流不能突变，电流主要经B，A与B串联发光；随后L中电流逐渐增大并分流，B两端电压减小而变暗，稳定后L近似短路B，A最亮。断开时A所在支路被切断而熄灭，L与B构成回路，L中原电流经B续流，B突然变亮，磁场能耗尽后逐渐变暗。",
+   "answer": "（1）A、B同时发光，随后A变得更亮，B逐渐变暗直至不亮。（2）A立即不亮，B突然变亮后逐渐变暗直至不亮。",
+   "checkpointTags": [
+    "通电自感与断电自感",
+    "自感现象",
+    "自感系数与磁场能量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 260\"><path d=\"M90 60 h70 M250 60 h55 M90 60 v110 M90 170 h215 M305 60 v110 M90 225 h120 M300 225 h-55\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M160 60 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 18 0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"197\" cy=\"170\" r=\"24\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M180 153 l34 34 M214 153 l-34 34\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"60\" r=\"25\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M313 43 l34 34 M347 43 l-34 34\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M355 60 h45 v165 h-100 M210 225 l35 -18 M150 200 v50 M165 212 v26\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"198\" y=\"35\" font-size=\"18\">L</text><text x=\"190\" y=\"140\" font-size=\"18\">B</text><text x=\"322\" y=\"30\" font-size=\"18\">A</text><text x=\"248\" y=\"245\" font-size=\"18\">S</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 260\"><path d=\"M90 60 h70 M250 60 h55 M90 60 v110 M90 170 h215 M305 60 v110 M90 225 h120 M300 225 h-55\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M160 60 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 18 0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"197\" cy=\"170\" r=\"24\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M180 153 l34 34 M214 153 l-34 34\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"60\" r=\"25\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M313 43 l34 34 M347 43 l-34 34\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M355 60 h45 v165 h-100 M210 225 l35 -18 M150 200 v50 M165 212 v26\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"198\" y=\"35\" font-size=\"18\">L</text><text x=\"190\" y=\"140\" font-size=\"18\">B</text><text x=\"322\" y=\"30\" font-size=\"18\">A</text><text x=\"248\" y=\"245\" font-size=\"18\">S</text></svg>",
+   "id": "mock-dx13-87-physics-q3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-87-physics",
+   "province": "全国",
+   "score": 35,
+   "source": "dx13教材87第二章第4节练习与应用第3题",
+   "stem": "如图所示，L是自感系数很大的线圈，但其自身的电阻几乎为0。A和B是两个相同的小灯泡。（1）当开关S由断开变为闭合时，A、B两个灯泡的亮度将如何变化？请作出解释。（2）当开关S由闭合变为断开时，A、B两个灯泡的亮度又将如何变化？请作出解释。",
+   "subject": "物理",
+   "tags": [
+    "通电自感",
+    "断电自感",
+    "灯泡亮度"
+   ],
+   "type": "简答题",
+   "year": 2026
+  }
+ ]
+}

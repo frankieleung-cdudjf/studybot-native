@@ -1,0 +1,142 @@
+{
+ "answerNote": "来源为83.txt教材第二章第四节“问题与思考”第1至5题，答案采用文中参考解答并逐题独立验算；正文自主活动（横梁四摆）为实验观察栏目，未作为正式习题录入。图题已重绘示意figureSvg。第5题独立验算：驱动频率等于固有频率1.25 Hz时，$v=10\\times1.25\\ \\mathrm{m\\cdot s^{-1}}=12.5\\ \\mathrm{m\\cdot s^{-1}}$。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-83-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "敲击后A以固有频率振动并发出声波。即使随后捂住A，声波仍对B形成周期性驱动；驱动频率等于B的固有频率，B发生共振并发出与A相同频率的声音。",
+   "answer": "还能听到。A、B完全相同，固有频率相同；A发出的声波使B发生共振，B以相同频率振动发声。",
+   "checkpointTags": [
+    "共振的条件与共振曲线",
+    "受迫振动",
+    "共振的利用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\"><rect x=\"55\" y=\"135\" width=\"80\" height=\"22\" fill=\"#d9b98a\" stroke=\"#333\"/><rect x=\"225\" y=\"135\" width=\"80\" height=\"22\" fill=\"#d9b98a\" stroke=\"#333\"/><path d=\"M80 45 v55 a15 15 0 0 0 30 0 V45 M95 115 v20\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M250 45 v55 a15 15 0 0 0 30 0 V45 M265 115 v20\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><text x=\"118\" y=\"105\" font-size=\"18\">A</text><text x=\"288\" y=\"105\" font-size=\"18\">B</text><text x=\"70\" y=\"175\" font-size=\"14\">共鸣箱</text><text x=\"240\" y=\"175\" font-size=\"14\">共鸣箱</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\"><rect x=\"55\" y=\"135\" width=\"80\" height=\"22\" fill=\"#d9b98a\" stroke=\"#333\"/><rect x=\"225\" y=\"135\" width=\"80\" height=\"22\" fill=\"#d9b98a\" stroke=\"#333\"/><path d=\"M80 45 v55 a15 15 0 0 0 30 0 V45 M95 115 v20\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M250 45 v55 a15 15 0 0 0 30 0 V45 M265 115 v20\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><text x=\"118\" y=\"105\" font-size=\"18\">A</text><text x=\"288\" y=\"105\" font-size=\"18\">B</text><text x=\"70\" y=\"175\" font-size=\"14\">共鸣箱</text><text x=\"240\" y=\"175\" font-size=\"14\">共鸣箱</text></svg>",
+   "id": "mock-dx13-83-physics-q1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-83-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13教材83第二章第四节问题与思考第1题",
+   "stem": "如图，A、B是两个完全相同的音叉，将它们的共鸣箱相对放置，敲击音叉A后迅速用手捂住它，使它停止振动。此时，是否还能听到音叉振动发出的声音？为什么？",
+   "subject": "物理",
+   "tags": [
+    "音叉",
+    "共振",
+    "固有频率"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "利用共振时应使驱动力频率接近或等于振动系统的固有频率；防止共振时应使驱动力频率远离固有频率，或改变系统固有频率并增加阻尼。文中参考解答列举了按节奏推秋千、船在周期性波浪下晃动幅度增大和乐器共鸣箱；机床防共振为正文给出的防止实例。",
+   "answer": "利用共振的实例有按节奏推秋千使摆幅增大、乐器共鸣箱、微波加热等；防止共振的实例有使机床运转的驱动频率远离机床及厂房结构的固有频率、车辆避开使车身共振的车速等。",
+   "checkpointTags": [
+    "共振的利用",
+    "共振的防止与三类振动辨析",
+    "共振的条件与共振曲线"
+   ],
+   "id": "mock-dx13-83-physics-q2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-83-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13教材83第二章第四节问题与思考第2题",
+   "stem": "说一说，生活中还有哪些利用和防止共振的实例。",
+   "subject": "物理",
+   "tags": [
+    "共振利用",
+    "共振防止",
+    "生活实例"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "摇柄每转动一周，驱动力完成一次周期性变化，摇柄转动频率等于驱动力频率。受迫振动稳定后的频率等于驱动力频率，与系统固有频率4 Hz无关，故摇柄转动频率为1 Hz。",
+   "answer": "1 Hz。",
+   "checkpointTags": [
+    "受迫振动",
+    "共振的条件与共振曲线",
+    "共振的防止与三类振动辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><path d=\"M70 30 h150 M70 30 v190 M220 30 v190 M45 220 h200\" stroke=\"#333\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"145\" cy=\"55\" r=\"16\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M145 71 v18 M132 89 l26 10 l-26 10 l26 10 l-26 10 l26 10 l-13 8\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"128\" y=\"147\" width=\"34\" height=\"28\" fill=\"#bbb\" stroke=\"#333\"/><path d=\"M220 55 h45 M265 55 l22 -12 v24 z\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"155\" y=\"95\" font-size=\"16\">O</text><text x=\"272\" y=\"42\" font-size=\"14\">摇柄</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><path d=\"M70 30 h150 M70 30 v190 M220 30 v190 M45 220 h200\" stroke=\"#333\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"145\" cy=\"55\" r=\"16\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M145 71 v18 M132 89 l26 10 l-26 10 l26 10 l-26 10 l26 10 l-13 8\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"128\" y=\"147\" width=\"34\" height=\"28\" fill=\"#bbb\" stroke=\"#333\"/><path d=\"M220 55 h45 M265 55 l22 -12 v24 z\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"155\" y=\"95\" font-size=\"16\">O</text><text x=\"272\" y=\"42\" font-size=\"14\">摇柄</text></svg>",
+   "id": "mock-dx13-83-physics-q3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-83-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13教材83第二章第四节问题与思考第3题",
+   "stem": "如图所示的装置，弹簧振子的固有频率是4 Hz。现匀速转动摇柄，给弹簧振子以周期性的驱动力。某同学分析得到弹簧振子振动达到稳定时的频率为1 Hz，由此推测摇柄转动的频率是多少。",
+   "subject": "物理",
+   "tags": [
+    "受迫振动频率",
+    "驱动力频率",
+    "摇柄"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "驱动力频率为60 Hz时振幅最大，为28.10 cm；频率继续增大到70 Hz时振幅明显减小。由共振曲线峰值位置可知固有频率接近60 Hz。",
+   "answer": "固有频率在50 Hz到70 Hz之间，接近60 Hz，约为60 Hz。",
+   "checkpointTags": [
+    "共振的条件与共振曲线",
+    "受迫振动",
+    "振动图像的分析与应用"
+   ],
+   "id": "mock-dx13-83-physics-q4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx13-83-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13教材83第二章第四节问题与思考第4题",
+   "stem": "下表记录了某受迫振动的振幅随驱动力频率变化的关系：驱动力频率依次为30 Hz、40 Hz、50 Hz、60 Hz、70 Hz、80 Hz时，受迫振动振幅依次为10.20 cm、16.80 cm、27.20 cm、28.10 cm、16.50 cm、8.30 cm。分析该振动系统的固有频率约为多少？",
+   "subject": "物理",
+   "tags": [
+    "共振曲线",
+    "振幅",
+    "固有频率"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "车辆经过相邻减速带的时间间隔为$\\frac{10\\ \\mathrm{m}}{v}$，驱动频率为$\\frac{v}{10\\ \\mathrm{m}}$。颠簸最厉害时发生共振，驱动频率等于汽车固有频率1.25 Hz，故$v=10\\times1.25\\ \\mathrm{m\\cdot s^{-1}}=12.5\\ \\mathrm{m\\cdot s^{-1}}=45\\ \\mathrm{km\\cdot h^{-1}}$。",
+   "answer": "$12.5\\ \\mathrm{m\\cdot s^{-1}}$，即45 km·h$^{-1}$。",
+   "checkpointTags": [
+    "共振的防止与三类振动辨析",
+    "共振的条件与共振曲线",
+    "受迫振动"
+   ],
+   "id": "mock-dx13-83-physics-q5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx13-83-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13教材83第二章第四节问题与思考第5题",
+   "stem": "在某些道路上安装了若干条突起于路面且与行驶方向垂直的减速带，当车辆经过减速带时会产生振动。假如减速带间距为10 m，汽车的固有频率为1.25 Hz，车辆以多大的速度行驶在此减速区时颠簸得最厉害？",
+   "subject": "物理",
+   "tags": [
+    "减速带",
+    "共振",
+    "车速"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

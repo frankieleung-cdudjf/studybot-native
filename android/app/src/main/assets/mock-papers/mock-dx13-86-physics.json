@@ -1,0 +1,92 @@
+{
+ "answerNote": "来源为86.txt第四章第4节“练习与应用”第1至3题，答案采用文中参考答案并独立验算；教学建议中的讨论问题未录。第3题测量头原图读数经PDF放大核对并转述为甲0.320 mm、乙13.370 mm，附figureNote且matchExcluded为true。独立验算得波长$6.52\\times10^{-7}\\ \\mathrm{m}$，与参考答案一致。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-86-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "相邻亮条纹中心间距$\\Delta x=\\frac{l}{d}\\lambda$。屏远离双缝时$l$增大，$\\Delta x$变大；其他条件不变时$\\Delta x$与$\\lambda$成正比，换红光后间距增大说明红光波长较长；双缝间距$d$由0.2 mm增至0.3 mm时，$\\Delta x$变小。",
+   "answer": "（1）距离变大；（2）红光波长较长；（3）距离变小。",
+   "checkpointTags": [
+    "条纹间距公式",
+    "条纹间距的影响因素",
+    "实验原理与装置"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\"><circle cx=\"55\" cy=\"100\" r=\"24\" fill=\"#fff3b0\" stroke=\"#333\"/><path d=\"M85 100 h390\" stroke=\"#c2185b\" stroke-width=\"2\"/><rect x=\"115\" y=\"65\" width=\"14\" height=\"70\" fill=\"#8ecae6\" stroke=\"#333\"/><path d=\"M190 55 v35 M190 110 v35\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M260 55 v30 M260 85 v30 M260 145 v0 M260 55 v90\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"475\" y=\"45\" width=\"18\" height=\"110\" fill=\"#ddd\" stroke=\"#333\"/><text x=\"28\" y=\"155\" font-size=\"15\">光源</text><text x=\"92\" y=\"155\" font-size=\"15\">滤光片</text><text x=\"172\" y=\"155\" font-size=\"15\">单缝</text><text x=\"242\" y=\"155\" font-size=\"15\">双缝</text><text x=\"448\" y=\"180\" font-size=\"15\">毛玻璃屏</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\"><circle cx=\"55\" cy=\"100\" r=\"24\" fill=\"#fff3b0\" stroke=\"#333\"/><path d=\"M85 100 h390\" stroke=\"#c2185b\" stroke-width=\"2\"/><rect x=\"115\" y=\"65\" width=\"14\" height=\"70\" fill=\"#8ecae6\" stroke=\"#333\"/><path d=\"M190 55 v35 M190 110 v35\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M260 55 v30 M260 85 v30 M260 145 v0 M260 55 v90\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"475\" y=\"45\" width=\"18\" height=\"110\" fill=\"#ddd\" stroke=\"#333\"/><text x=\"28\" y=\"155\" font-size=\"15\">光源</text><text x=\"92\" y=\"155\" font-size=\"15\">滤光片</text><text x=\"172\" y=\"155\" font-size=\"15\">单缝</text><text x=\"242\" y=\"155\" font-size=\"15\">双缝</text><text x=\"448\" y=\"180\" font-size=\"15\">毛玻璃屏</text></svg>",
+   "id": "mock-dx13-86-physics-q1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-86-physics",
+   "province": "全国",
+   "score": 30,
+   "source": "dx13教材86第四章第4节练习与应用第1题",
+   "stem": "用如图所示的实验装置观察双缝干涉图样，双缝之间的距离是0.2 mm，用的是绿色滤光片，从目镜中可以看到绿色干涉条纹。（1）如果把毛玻璃屏向远离双缝的方向移动，相邻两亮条纹中心的距离如何变化？（2）把绿色滤色片换成红色，相邻两个亮条纹中心的距离增大了。这说明哪种色光的波长较长？（3）如果改用间距为0.3 mm的双缝，相邻两个亮条纹中心的距离会有什么变化？",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉",
+    "条纹间距",
+    "红光"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "单个$\\Delta x$很小，分划板对准条纹中心和测量头读数的误差占比大。测出$n$条亮纹之间即$n-1$个间距的总距离$a$，再由$\\Delta x=\\frac{a}{n-1}$求平均，相当于多次测量取平均，可减小偶然误差。",
+   "answer": "测多个条纹间距再求平均，可减小偶然误差和读数误差对单个条纹间距的相对影响。",
+   "checkpointTags": [
+    "实验步骤",
+    "误差分析与故障排查",
+    "条纹间距的测量：测量头"
+   ],
+   "id": "mock-dx13-86-physics-q2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-86-physics",
+   "province": "全国",
+   "score": 30,
+   "source": "dx13教材86第四章第4节练习与应用第2题",
+   "stem": "在用双缝干涉测量光的波长的实验中，为什么不直接测$\\Delta x$，而要通过测$n$条条纹的间距求出$\\Delta x$？",
+   "subject": "物理",
+   "tags": [
+    "测量头",
+    "偶然误差",
+    "条纹间距"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "第1条到第6条亮纹之间有5个条纹间距，总距离$a=13.370\\ \\mathrm{mm}-0.320\\ \\mathrm{mm}=13.050\\ \\mathrm{mm}$，故$\\Delta x=\\frac{a}{5}=2.610\\ \\mathrm{mm}$。由$\\Delta x=\\frac{l}{d}\\lambda$得$\\lambda=\\frac{d\\Delta x}{l}=\\frac{0.3\\times10^{-3}\\times2.610\\times10^{-3}}{1.2}\\ \\mathrm{m}\\approx6.52\\times10^{-7}\\ \\mathrm{m}$。",
+   "answer": "$6.52\\times10^{-7}\\ \\mathrm{m}$。",
+   "checkpointTags": [
+    "条纹间距的测量：测量头",
+    "数据处理与波长计算",
+    "实验步骤"
+   ],
+   "figureNote": "原图为测量头手轮示数图，甲、乙读数已在题干中转述为0.320 mm和13.370 mm；因原图为螺旋刻度照片式图示，不重绘以免刻度失真。",
+   "id": "mock-dx13-86-physics-q3",
+   "matchExcluded": true,
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-86-physics",
+   "province": "全国",
+   "score": 40,
+   "source": "dx13教材86第四章第4节练习与应用第3题",
+   "stem": "某同学在用双缝干涉测量光的波长的实验中，已知两缝间的间距为0.3 mm，以某种单色光照射双缝时，在离双缝1.2 m远的屏上，用测量头测量条纹间的宽度：先将测量头的分划板中心刻线与某亮纹中心对齐，将该亮纹定为第1条亮纹，此时手轮示数由原图读得为0.320 mm；然后同方向转动测量头，使分划板中心刻线与第6条亮纹中心对齐，此时手轮示数由原图读得为13.370 mm。根据以上实验，测得的这种光的波长是多少？",
+   "subject": "物理",
+   "tags": [
+    "测量头读数",
+    "波长计算",
+    "双缝干涉"
+   ],
+   "type": "实验题",
+   "year": 2026
+  }
+ ]
+}

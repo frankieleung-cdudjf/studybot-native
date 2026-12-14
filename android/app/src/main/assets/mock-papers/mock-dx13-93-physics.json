@@ -1,0 +1,166 @@
+{
+ "answerNote": "原节末栏目为“问题与思考”，共6题全部完整录入；正文、示例与“大家谈”未录。第5题原图已重绘为 figureSvg，估算所用质量与间距假设已在解析中明示。答案独立验算：第4题参考值与验算不符，已更正。六题无三星或多星绕转模型，不硬凑该考点。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-93-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "万有引力大小由两物体质量乘积决定，对双方是对称的；运动的描述还与参考系选择有关，以苹果为参考系也可说地球向苹果运动。",
+   "answer": "不对。地球对苹果的引力与苹果对地球的引力是一对作用力与反作用力，大小相等。通常以地球为参考系，所以说苹果落向地球；地球质量大得多，其加速度极小，运动变化难以察觉。",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "作用力与反作用力",
+    "参考系的选择与相对运动初步"
+   ],
+   "id": "mock-dx13-93-physics-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-93-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 93.txt 与 93.pdf，教材《万有引力定律》“问题与思考”第1题",
+   "stem": "“我们说苹果落向地球，而不说地球向上运动碰到苹果，是因为地球的质量比苹果大得多，地球对苹果的引力比苹果对地球的引力大得多。”这种说法对吗？为什么？",
+   "subject": "物理",
+   "tags": [
+    "作用力与反作用力",
+    "参考系",
+    "万有引力"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "扭秤把微小引力转化为微小扭转角，光学放大再把微小角度转化为可测的光点位移，从而测出引力并得到引力常量。",
+   "answer": "利用 T 形架上的平面镜反射光线：镜面转过微小角度时反射光线偏转角为其两倍，这是第一次放大；标尺离平面镜越远，光点移动距离越大，这是第二次放大。测出光点移动距离，再由光路几何关系即可算出石英丝扭转的微小角度。",
+   "checkpointTags": [
+    "引力常量与卡文迪许实验 *",
+    "万有引力定律的内容与公式",
+    "库仑扭秤实验的思想"
+   ],
+   "id": "mock-dx13-93-physics-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-93-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 93.txt 与 93.pdf，教材《万有引力定律》“问题与思考”第2题",
+   "stem": "简述如何在卡文迪什扭秤实验中用“放大法”测量 T 形架转动的微小角度。",
+   "subject": "物理",
+   "tags": [
+    "卡文迪什扭秤",
+    "光学放大",
+    "引力常量"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立验算：$F=G\\frac{m_1m_2}{r^2}=6.67\\times10^{-11}\\times\\frac{1\\times10^{31}\\times6.4\\times10^{30}}{(7.57\\times10^{12})^2}\\ \\mathrm{N}\\approx7.45\\times10^{25}\\ \\mathrm{N}$。与地球的距离是无关信息。",
+   "answer": "能。两恒星半径远小于彼此间距，可视为质点，万有引力约为 $7.45\\times10^{25}\\ \\mathrm{N}$。",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "物体能看作质点的条件",
+    "质点的概念与理想化模型"
+   ],
+   "id": "mock-dx13-93-physics-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-93-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13-staging 93.txt 与 93.pdf，教材《万有引力定律》“问题与思考”第3题",
+   "stem": "根据天文观测，在距离地球 $430\\ \\mathrm{l.y.}$ 处有两颗恒星，它们的质量分别为 $1\\times10^{31}\\ \\mathrm{kg}$ 和 $6.4\\times10^{30}\\ \\mathrm{kg}$，半径分别为 $4.86\\times10^{10}\\ \\mathrm{m}$ 和 $2.4\\times10^9\\ \\mathrm{m}$，它们之间的距离为 $7.57\\times10^{12}\\ \\mathrm{m}$。能否用万有引力定律直接计算它们之间的万有引力大小？（$\\mathrm{l.y.}$ 为长度单位光年的符号，即光在一年内传播的距离，$1\\ \\mathrm{l.y.}\\approx9.46\\times10^{15}\\ \\mathrm{m}$）",
+   "subject": "物理",
+   "tags": [
+    "质点模型",
+    "恒星引力",
+    "万有引力计算"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立验算：$F=G\\frac{m_pm_e}{r^2}=6.67\\times10^{-11}\\times\\frac{1.7\\times10^{-27}\\times9.1\\times10^{-31}}{(5.3\\times10^{-11})^2}\\ \\mathrm{N}\\approx3.67\\times10^{-47}\\ \\mathrm{N}$。源文件参考解答所写数值与此验算不符，已按验算更正。微观粒子间万有引力远小于库仑力，通常可忽略。",
+   "answer": "两者间的万有引力约为 $3.7\\times10^{-47}\\ \\mathrm{N}$，极其微小。",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "库仑力与万有引力的对比",
+    "原子核的电荷与尺度"
+   ],
+   "id": "mock-dx13-93-physics-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx13-93-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 93.txt 与 93.pdf，教材《万有引力定律》“问题与思考”第4题",
+   "stem": "氢原子是由一个质子和一个电子组成的，质子的质量是 $1.7\\times10^{-27}\\ \\mathrm{kg}$，电子的质量是 $9.1\\times10^{-31}\\ \\mathrm{kg}$。在氢原子中，电子和质子相距约 $5.3\\times10^{-11}\\ \\mathrm{m}$，两者间的万有引力有多大？",
+   "subject": "物理",
+   "tags": [
+    "氢原子",
+    "微观引力",
+    "数量级"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "估算假设已明示。独立验算：$F=G\\frac{m^2}{r^2}=6.67\\times10^{-11}\\times\\frac{5^2}{1^2}\\ \\mathrm{N}\\approx1.67\\times10^{-9}\\ \\mathrm{N}$；$\\frac{F}{mg}\\approx\\frac{1.67\\times10^{-9}}{5\\times9.8}\\approx3.4\\times10^{-11}$。日常物体间引力极弱。",
+   "answer": "两铅球间万有引力远小于重力，也不足以克服地面摩擦阻力，所以不会吸引到一起。按每个铅球质量约 $5\\ \\mathrm{kg}$、球心间距约 $1\\ \\mathrm{m}$ 估算，万有引力与重力之比约为 $3.4\\times10^{-11}$。",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "重力、重心与重力加速度",
+    "摩擦力大小的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"220\" viewBox=\"0 0 440 220\"><rect width=\"440\" height=\"220\" fill=\"white\"/><line x1=\"30\" y1=\"175\" x2=\"410\" y2=\"175\" stroke=\"black\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"140\" r=\"35\" fill=\"#9aa3ad\" stroke=\"black\"/><circle cx=\"300\" cy=\"140\" r=\"35\" fill=\"#9aa3ad\" stroke=\"black\"/><text x=\"112\" y=\"145\" font-size=\"15\">铅球</text><text x=\"272\" y=\"145\" font-size=\"15\">铅球</text><line x1=\"140\" y1=\"195\" x2=\"300\" y2=\"195\" stroke=\"black\"/><text x=\"185\" y=\"214\" font-size=\"13\">球心间距（估算）</text></svg>",
+   "figureNote": "原图6-13重绘：水平地面上放置两个铅球；图中未标数据，质量与间距为解析中的估算假设。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"220\" viewBox=\"0 0 440 220\"><rect width=\"440\" height=\"220\" fill=\"white\"/><line x1=\"30\" y1=\"175\" x2=\"410\" y2=\"175\" stroke=\"black\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"140\" r=\"35\" fill=\"#9aa3ad\" stroke=\"black\"/><circle cx=\"300\" cy=\"140\" r=\"35\" fill=\"#9aa3ad\" stroke=\"black\"/><text x=\"112\" y=\"145\" font-size=\"15\">铅球</text><text x=\"272\" y=\"145\" font-size=\"15\">铅球</text><line x1=\"140\" y1=\"195\" x2=\"300\" y2=\"195\" stroke=\"black\"/><text x=\"185\" y=\"214\" font-size=\"13\">球心间距（估算）</text></svg>",
+   "id": "mock-dx13-93-physics-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx13-93-physics",
+   "province": "全国",
+   "score": 20,
+   "source": "dx13-staging 93.txt 与 93.pdf，教材《万有引力定律》“问题与思考”第5题",
+   "stem": "我们知道，任何两个物体间一定存在万有引力。为什么图中放在水平地面上的两个铅球没有因为万有引力而吸引在一起？它们的万有引力与重力之比约为多少？",
+   "subject": "物理",
+   "tags": [
+    "引力估算",
+    "摩擦阻力",
+    "重力之比"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "设两距离分别为 $r_1$、$r_2$，探测器质量为 $m$。由 $G\\frac{M_{\\text{地}}m}{r_1^2}=G\\frac{M_{\\text{月}}m}{r_2^2}$ 得 $\\frac{r_1}{r_2}=\\sqrt{\\frac{M_{\\text{地}}}{M_{\\text{月}}}}=\\sqrt{81}=9$。",
+   "answer": "“嫦娥一号”与地心、月心之间的距离之比为 $9:1$。",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "卫星与天体的综合计算",
+    "天体表面与高空的重力加速度"
+   ],
+   "id": "mock-dx13-93-physics-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-dx13-93-physics",
+   "province": "全国",
+   "score": 15,
+   "source": "dx13-staging 93.txt 与 93.pdf，教材《万有引力定律》“问题与思考”第6题",
+   "stem": "地球的质量约为月球质量的 $81$ 倍，假设月球探测器“嫦娥一号”沿地月连线飞行，当地球对它的引力和月球对它的引力大小相等时，“嫦娥一号”与地心和月心之间的距离之比为多少？",
+   "subject": "物理",
+   "tags": [
+    "引力相等",
+    "距离之比",
+    "嫦娥一号"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

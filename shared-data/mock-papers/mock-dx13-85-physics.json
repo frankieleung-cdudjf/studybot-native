@@ -1,0 +1,116 @@
+{
+ "answerNote": "来源为85.txt第四章第2节“练习与应用”第1至4题；txt与PDF中根号公式显示为空白，已核对同号src的docx公式域：第2题折射率为$\\sqrt{2}$、第4题$n<\\sqrt{2}$，并非猜测补题。正文例题、思考与讨论、做一做未录。第4题文中参考解答末句“$i<90^{\\circ}$时光线就能传到另一端”经独立验算不成立：当$n<\\sqrt{2}$时应有$i\\le\\arcsin\\sqrt{n^{2}-1}<90^{\\circ}$，本题按验算结果纠正。图题已重绘figureSvg。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-85-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "光从介质射入空气时$\\sin C=\\frac{1}{n}$。玻璃：$C=\\arcsin\\frac{1}{1.5}\\approx41.8^{\\circ}=41^{\\circ}49'$；金刚石：$C=\\arcsin\\frac{1}{2.42}\\approx24.4^{\\circ}=24^{\\circ}24'$。",
+   "answer": "玻璃的临界角约为$41^{\\circ}49'$，金刚石的临界角约为$24^{\\circ}24'$。",
+   "checkpointTags": [
+    "临界角",
+    "全反射现象与条件",
+    "光密介质与光疏介质"
+   ],
+   "id": "mock-dx13-85-physics-q1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-85-physics",
+   "province": "全国",
+   "score": 25,
+   "source": "dx13教材85第四章第2节练习与应用第1题",
+   "stem": "光由折射率为1.5的玻璃和2.42的金刚石进入空气时的临界角各是多大？",
+   "subject": "物理",
+   "tags": [
+    "临界角",
+    "玻璃",
+    "金刚石"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "该介质对空气的临界角满足$\\sin C=\\frac{1}{\\sqrt{2}}$，得$C=45^{\\circ}$。入射角$40^{\\circ}<C$，虽由光密介质射向光疏介质，但未达到全反射的入射角条件，故不能发生全反射。",
+   "answer": "不能发生全反射。",
+   "checkpointTags": [
+    "全反射的判断与综合计算",
+    "临界角",
+    "全反射现象与条件"
+   ],
+   "id": "mock-dx13-85-physics-q2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-85-physics",
+   "province": "全国",
+   "score": 25,
+   "source": "dx13教材85第四章第2节练习与应用第2题",
+   "stem": "光从折射率为$\\sqrt{2}$的介质中以$40^{\\circ}$的入射角射到介质与空气的界面上时，能发生全反射吗？",
+   "subject": "物理",
+   "tags": [
+    "全反射判断",
+    "临界角"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "临界角满足$\\sin C=\\frac{1}{2.4}\\approx0.417$，得$C\\approx24.6^{\\circ}$。由几何关系，光在CD面的入射角为$30^{\\circ}>C$，发生全反射；在AB面的入射角为$60^{\\circ}>C$，再次发生全反射。反射光线垂直于BC面，故从BC面射出时不偏折。各界面同时存在的普通反射光为次要光路，主射出光线如上所述。",
+   "answer": "主光路为：光垂直AB面进入后方向不变，射到CD面时入射角为$30^{\\circ}$并发生全反射；再射到AB面时入射角为$60^{\\circ}$并发生全反射，反射光线与BC面垂直，最后垂直BC面射出、方向不变。",
+   "checkpointTags": [
+    "全反射的判断与综合计算",
+    "临界角",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 360\"><polygon points=\"120,40 166,40 265,236 120,320\" fill=\"#cfe8f7\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M35 82 h85\" stroke=\"#c2185b\" stroke-width=\"2\" marker-end=\"url(#a)\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6 z\" fill=\"#c2185b\"/></marker></defs><text x=\"105\" y=\"35\" font-size=\"18\">A</text><text x=\"170\" y=\"35\" font-size=\"18\">D</text><text x=\"272\" y=\"242\" font-size=\"18\">C</text><text x=\"102\" y=\"330\" font-size=\"18\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 360\"><polygon points=\"120,40 166,40 265,236 120,320\" fill=\"#cfe8f7\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M35 82 h85\" stroke=\"#c2185b\" stroke-width=\"2\" marker-end=\"url(#a)\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6 z\" fill=\"#c2185b\"/></marker></defs><text x=\"105\" y=\"35\" font-size=\"18\">A</text><text x=\"170\" y=\"35\" font-size=\"18\">D</text><text x=\"272\" y=\"242\" font-size=\"18\">C</text><text x=\"102\" y=\"330\" font-size=\"18\">B</text></svg>",
+   "id": "mock-dx13-85-physics-q3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-85-physics",
+   "province": "全国",
+   "score": 25,
+   "source": "dx13教材85第四章第2节练习与应用第3题",
+   "stem": "如图是一个用折射率$n=2.4$的透明介质做成的四棱柱的横截面图，其中$\\angle A=\\angle C=90^{\\circ}$，$\\angle B=60^{\\circ}$，现有一束光从图示的位置垂直入射到棱镜的AB面上，画出光路图，确定射出光线。注意：每个面的反射光线和折射光线都不能忽略。",
+   "subject": "物理",
+   "tags": [
+    "四棱柱",
+    "光路图",
+    "全反射"
+   ],
+   "type": "作图题",
+   "year": 2026
+  },
+  {
+   "analysis": "设端面折射角为$r$，侧面入射角为$90^{\\circ}-r$。恰能在侧面全反射时$90^{\\circ}-r=C$，且$\\sin C=\\frac{1}{n}$。端面折射满足$\\sin i=n\\sin r$。由$r=90^{\\circ}-C$得$\\sin i=n\\cos C=n\\sqrt{1-\\frac{1}{n^{2}}}=\\sqrt{n^{2}-1}$。入射角越小，侧面入射角越大，越容易全反射，故$i\\le\\arcsin\\sqrt{n^{2}-1}$。因$n<\\sqrt{2}$，该上限小于$90^{\\circ}$。",
+   "answer": "设入射角为$i$，应满足$i\\le\\arcsin\\sqrt{n^{2}-1}$。",
+   "checkpointTags": [
+    "光导纤维",
+    "全反射现象与条件",
+    "临界角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\"><path d=\"M130 45 h260 M130 165 h260 M130 45 v120\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M55 190 L122 118\" stroke=\"#c2185b\" stroke-width=\"2\"/><path d=\"M75 105 h95\" stroke=\"#333\" stroke-dasharray=\"6 5\"/><text x=\"112\" y=\"40\" font-size=\"18\">A</text><text x=\"112\" y=\"180\" font-size=\"18\">B</text><text x=\"250\" y=\"35\" font-size=\"15\">玻璃丝侧面</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\"><path d=\"M130 45 h260 M130 165 h260 M130 45 v120\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M55 190 L122 118\" stroke=\"#c2185b\" stroke-width=\"2\"/><path d=\"M75 105 h95\" stroke=\"#333\" stroke-dasharray=\"6 5\"/><text x=\"112\" y=\"40\" font-size=\"18\">A</text><text x=\"112\" y=\"180\" font-size=\"18\">B</text><text x=\"250\" y=\"35\" font-size=\"15\">玻璃丝侧面</text></svg>",
+   "id": "mock-dx13-85-physics-q4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx13-85-physics",
+   "province": "全国",
+   "score": 25,
+   "source": "dx13教材85第四章第2节练习与应用第4题",
+   "stem": "如图为光导纤维（可简化为长玻璃丝）的示意图，玻璃丝长为$l$，折射率为$n$（$n<\\sqrt{2}$），AB代表端面。为使光能从玻璃丝的AB端面传播到另一端面，求光在端面AB上的入射角应满足的条件。",
+   "subject": "物理",
+   "tags": [
+    "光导纤维",
+    "入射角范围",
+    "全反射"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

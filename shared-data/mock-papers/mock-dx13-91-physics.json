@@ -1,0 +1,191 @@
+{
+ "answerNote": "共7题全部完整录入；正文与教学建议未录。第2题原图为氢原子能级图，已重绘为 figureSvg。答案已对照参考答案并独立验算。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx13-91-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "气体中中性原子的发光光谱都是线状谱，亮线位置由原子结构决定，故可用于光谱分析鉴别元素。",
+   "answer": "由不连续的亮线组成的光谱叫线状谱；由波长连续分布的光连成的光带叫连续谱。原子的发射光谱是线状谱，不同原子的发射光谱不相同，各有其特征谱线。",
+   "checkpointTags": [
+    "原子光谱与氢原子光谱",
+    "原子能级与跃迁",
+    "氢原子的能级"
+   ],
+   "id": "mock-dx13-91-physics-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 14,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第1题",
+   "stem": "什么是线状谱，什么是连续谱？原子的发射光谱是怎样的光谱？不同原子的发射光谱是否有可能相同？",
+   "subject": "物理",
+   "tags": [
+    "线状谱",
+    "连续谱",
+    "特征谱线"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "巴耳末系对应电子从 $n=3,4,5,\\cdots$ 的能级向 $n=2$ 能级跃迁；取 $n=5$ 即 $5\\to2$ 跃迁，光子能量 $h\\nu=E_5-E_2$。",
+   "answer": "是电子从量子数为 $5$ 的能级跃迁到量子数为 $2$ 的能级时辐射光子形成的谱线。",
+   "checkpointTags": [
+    "原子光谱与氢原子光谱",
+    "氢原子的能级",
+    "能级跃迁与光子能量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"310\" viewBox=\"0 0 440 310\"><rect width=\"440\" height=\"310\" fill=\"white\"/><text x=\"30\" y=\"28\" font-size=\"16\">n</text><text x=\"330\" y=\"28\" font-size=\"16\">E / eV</text><line x1=\"90\" y1=\"55\" x2=\"320\" y2=\"55\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"60\" font-size=\"15\">∞</text><text x=\"335\" y=\"60\" font-size=\"15\">0</text><line x1=\"90\" y1=\"90\" x2=\"320\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"95\" font-size=\"15\">5</text><text x=\"335\" y=\"95\" font-size=\"15\">-0.54</text><line x1=\"90\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"125\" font-size=\"15\">4</text><text x=\"335\" y=\"125\" font-size=\"15\">-0.85</text><line x1=\"90\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"165\" font-size=\"15\">3</text><text x=\"335\" y=\"165\" font-size=\"15\">-1.51</text><line x1=\"90\" y1=\"210\" x2=\"320\" y2=\"210\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"215\" font-size=\"15\">2</text><text x=\"335\" y=\"215\" font-size=\"15\">-3.40</text><line x1=\"90\" y1=\"275\" x2=\"320\" y2=\"275\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"280\" font-size=\"15\">1</text><text x=\"335\" y=\"280\" font-size=\"15\">-13.6</text><text x=\"90\" y=\"302\" font-size=\"13\">氢原子能级示意图（纵向间距不按比例）</text></svg>",
+   "figureNote": "原图4.4-6氢原子能级图重绘：标出 n=1至5及∞能级的能量值，纵向间距不按比例。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"310\" viewBox=\"0 0 440 310\"><rect width=\"440\" height=\"310\" fill=\"white\"/><text x=\"30\" y=\"28\" font-size=\"16\">n</text><text x=\"330\" y=\"28\" font-size=\"16\">E / eV</text><line x1=\"90\" y1=\"55\" x2=\"320\" y2=\"55\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"60\" font-size=\"15\">∞</text><text x=\"335\" y=\"60\" font-size=\"15\">0</text><line x1=\"90\" y1=\"90\" x2=\"320\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"95\" font-size=\"15\">5</text><text x=\"335\" y=\"95\" font-size=\"15\">-0.54</text><line x1=\"90\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"125\" font-size=\"15\">4</text><text x=\"335\" y=\"125\" font-size=\"15\">-0.85</text><line x1=\"90\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"165\" font-size=\"15\">3</text><text x=\"335\" y=\"165\" font-size=\"15\">-1.51</text><line x1=\"90\" y1=\"210\" x2=\"320\" y2=\"210\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"215\" font-size=\"15\">2</text><text x=\"335\" y=\"215\" font-size=\"15\">-3.40</text><line x1=\"90\" y1=\"275\" x2=\"320\" y2=\"275\" stroke=\"black\" stroke-width=\"2\"/><text x=\"45\" y=\"280\" font-size=\"15\">1</text><text x=\"335\" y=\"280\" font-size=\"15\">-13.6</text><text x=\"90\" y=\"302\" font-size=\"13\">氢原子能级示意图（纵向间距不按比例）</text></svg>",
+   "id": "mock-dx13-91-physics-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 14,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第2题",
+   "stem": "参考氢原子能级图，用玻尔理论解释，当巴耳末公式 $n=5$ 时计算出的氢原子光谱的谱线，是哪两个能级之间的跃迁造成的？",
+   "subject": "物理",
+   "tags": [
+    "巴耳末系",
+    "能级跃迁",
+    "频率条件"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "巴耳末公式 $\\frac{1}{\\lambda}=R_\\infty\\left(\\frac{1}{2^2}-\\frac{1}{n^2}\\right)$，$R_\\infty=1.10\\times10^{7}\\ \\mathrm{m^{-1}}$，$n=3,4,5,\\cdots$。独立验算：$n=3$ 时 $\\lambda=\\frac{1}{1.10\\times10^{7}\\times\\frac{5}{36}}\\approx6.55\\times10^{-7}\\ \\mathrm{m}$；$n=4$ 时 $\\lambda\\approx4.85\\times10^{-7}\\ \\mathrm{m}$。$n$ 越大波长越短，故这两条最长。",
+   "answer": "波长最长的两条谱线对应 $n=3$ 和 $n=4$，波长分别约为 $6.55\\times10^{-7}\\ \\mathrm{m}$ 和 $4.85\\times10^{-7}\\ \\mathrm{m}$。氢原子光谱是分立的线状谱。",
+   "checkpointTags": [
+    "原子光谱与氢原子光谱",
+    "能级跃迁与光子能量",
+    "氢原子的能级"
+   ],
+   "id": "mock-dx13-91-physics-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 16,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第3题",
+   "stem": "根据巴耳末公式，指出氢原子光谱在可见光范围内波长最长的前两条谱线所对应的 $n$，它们的波长各是多少？氢原子光谱有什么特点？",
+   "subject": "物理",
+   "tags": [
+    "巴耳末公式",
+    "波长计算",
+    "线状谱"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "大量原子可发生 $3\\to2$、$2\\to1$、$3\\to1$ 三种跃迁，共 $3$ 种频率。其中 $3\\to1$ 能级差最大，光子能量最大、频率最高，由 $\\lambda=\\frac{c}{\\nu}$ 知波长最短。",
+   "answer": "会辐射出 $3$ 种频率的光；波长最短的光是从 $n=3$ 能级跃迁到 $n=1$ 能级时发出的。",
+   "checkpointTags": [
+    "跃迁种数与谱线条数",
+    "能级跃迁与光子能量",
+    "原子光谱与氢原子光谱"
+   ],
+   "id": "mock-dx13-91-physics-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 16,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第4题",
+   "stem": "如果大量氢原子处在 $n=3$ 的能级，会辐射出几种频率的光？其中波长最短的光是在哪两个能级之间跃迁时发出的？",
+   "subject": "物理",
+   "tags": [
+    "跃迁种数",
+    "波长最短",
+    "能级差"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "由频率条件 $h\\nu=E_{\\text{高}}-E_{\\text{低}}$，每条亮线对应一对确定的能级，不存在连续变化的辐射频率。",
+   "answer": "原子只能处于一系列分立的定态能级，电子从较高能级跃迁到较低能级时辐射的光子能量等于两能级之差。能级分立使能级差和光子能量、频率都只能取分立值，所以发射光谱是一些分立的亮线。",
+   "checkpointTags": [
+    "玻尔模型的基本假设",
+    "原子光谱与氢原子光谱",
+    "能级跃迁与光子能量"
+   ],
+   "id": "mock-dx13-91-physics-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 14,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第5题",
+   "stem": "请用玻尔理论解释：为什么原子的发射光谱都是一些分立的亮线？",
+   "subject": "物理",
+   "tags": [
+    "定态",
+    "分立亮线",
+    "频率条件"
+   ],
+   "type": "简答题",
+   "year": 2026
+  },
+  {
+   "analysis": "电离即电子脱离原子到达 $E_\\infty=0$ 的状态。$n=2$ 能级能量 $E_2=-3.4\\ \\mathrm{eV}$，所需能量 $E=E_\\infty-E_2=0-(-3.4)\\ \\mathrm{eV}=3.4\\ \\mathrm{eV}$。",
+   "answer": "至少需要吸收 $3.4\\ \\mathrm{eV}$ 的能量。",
+   "checkpointTags": [
+    "电离与跃迁综合计算",
+    "氢原子的能级",
+    "能级跃迁与光子能量"
+   ],
+   "id": "mock-dx13-91-physics-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第6题",
+   "stem": "要使处于 $n=2$ 的激发态的氢原子电离，它需要吸收的能量为多大？",
+   "subject": "物理",
+   "tags": [
+    "电离",
+    "激发态",
+    "能级能量"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "吸收与辐射服从同一频率条件 $h\\nu=|E_{\\text{高}}-E_{\\text{低}}|$，光子能量、频率和波长相同，只是过程方向相反。",
+   "answer": "原子只能吸收能量恰等于某两个能级之差的光子并向上跃迁，被吸收的波长在连续背景上形成暗线；同一对能级反向跃迁时辐射相同能量的光子，形成发射光谱中的亮线，故暗线与亮线一一对应。",
+   "checkpointTags": [
+    "原子光谱与氢原子光谱",
+    "玻尔模型的基本假设",
+    "能级跃迁与光子能量"
+   ],
+   "id": "mock-dx13-91-physics-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-dx13-91-physics",
+   "province": "全国",
+   "score": 14,
+   "source": "dx13-staging 91.txt 与 91.pdf，教材《氢原子光谱和玻尔的原子模型》“练习与应用”第7题",
+   "stem": "包含各种波长的复合光，被原子吸收了某些波长的光子后，连续光谱中这些波长的位置上便出现了暗线，这样的光谱叫作吸收光谱。请用玻尔理论解释：为什么各种原子吸收光谱中的每一条暗线都跟这种原子的发射光谱中的一条亮线相对应？",
+   "subject": "物理",
+   "tags": [
+    "吸收光谱",
+    "暗线",
+    "跃迁"
+   ],
+   "type": "简答题",
+   "year": 2026
+  }
+ ]
+}
