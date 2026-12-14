@@ -490,7 +490,7 @@ struct ChemInlineTokens: View {
     var body: some View {
         HStack(alignment: .center, spacing: 1) {
             ForEach(Array(tokens.enumerated()), id: \.offset) { _, token in
-                ChemTokenView(token: token, size: scaledSize, weight: weight, color: color)
+                ChemTokenView(token: token, size: size, weight: weight, color: color)
             }
         }
         .fixedSize()
