@@ -352,7 +352,7 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
                     ) {
                         QualityPreset.entries.forEach { p ->
                             ToggleChip(p.label, AppSettings.preset == p && !AppSettings.lowPowerMode) {
-                                AppSettings.setPreset(p)
+                                AppSettings.updatePreset(p)
                                 AppSettings.setLowPower(false)
                             }
                         }

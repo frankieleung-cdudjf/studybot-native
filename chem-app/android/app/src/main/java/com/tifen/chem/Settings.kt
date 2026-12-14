@@ -106,10 +106,10 @@ object AppSettings {
             ?.apply()
     }
 
-    fun setPreset(value: QualityPreset) { preset = value; persist() }
+    fun updatePreset(value: QualityPreset) { preset = value; persist() }
     fun setFpsCap(value: Int) { fpsCapOverride = value; persist() }
     fun setLowPower(value: Boolean) { lowPowerMode = value; persist() }
-    fun setThermalAutoDegrade(value: Boolean) { thermalAutoDegrade = value; persist() }
+    fun updateThermalAutoDegrade(value: Boolean) { thermalAutoDegrade = value; persist() }
 
     /** 实际生效画质：低功耗模式强制省电档。 */
     fun effectivePreset(): QualityPreset =
@@ -227,7 +227,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     QualityPreset.entries.forEach { p ->
-                        ToggleChip(p.label, AppSettings.preset == p) { AppSettings.setPreset(p) }
+                        ToggleChip(p.label, AppSettings.preset == p) { AppSettings.updatePreset(p) }
                     }
                 }
                 Spacer(Modifier.height(8.dp))
@@ -258,7 +258,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                     "过热自动降帧",
                     "系统检测到发热时自动把帧率降到 30/20fps，避免烫手与闪退",
                     AppSettings.thermalAutoDegrade
-                ) { AppSettings.setThermalAutoDegrade(it) }
+                ) { AppSettings.updateThermalAutoDegrade(it) }
                 Spacer(Modifier.height(6.dp))
                 Text(
                     "当前生效：${AppSettings.effectivePreset().label}画质 · " +
