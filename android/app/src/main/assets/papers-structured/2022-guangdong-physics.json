@@ -39,7 +39,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"70\" y1=\"35\" x2=\"290\" y2=\"35\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"85\" y1=\"35\" x2=\"77\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"109\" y1=\"35\" x2=\"101\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"133\" y1=\"35\" x2=\"125\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"157\" y1=\"35\" x2=\"149\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"181\" y1=\"35\" x2=\"173\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"205\" y1=\"35\" x2=\"197\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"229\" y1=\"35\" x2=\"221\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"253\" y1=\"35\" x2=\"245\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"277\" y1=\"35\" x2=\"269\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"190\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"255\" y2=\"165\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"175\" r=\"17\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"262\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >m</text><path d=\"M 180 80 L 205 84 L 218 92\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"207\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >θ</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >轻绳</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">B=60°</text><text x=\"14\" y=\"38\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">60°</text></svg>"
   },
   {
-   "analysis": "冬季时长之比即公转周期之比，T火>T地。由 GMm/r²=m(4π²/T²)r 得 T=2π√(r³/GM)，故 r火>r地，C 错；v=√(GM/r)，火星线速度小，A 错；ω=2π/T，火星角速度小，B 错；a=GM/r²，火星加速度小，D 对。",
+   "analysis": "冬季时长之比即公转周期之比，T火>T地。由 GMm/r²=m(4π²/T²)r 得 T=2π$\\sqrt{r³/GM}$，故 r火>r地，C 错；v=$\\sqrt{GM/r}$，火星线速度小，A 错；ω=2π/T，火星角速度小，B 错；a=GM/r²，火星加速度小，D 对。",
    "answer": "D",
    "id": "2022-guangdong-physics-q02",
    "no": 2,
@@ -67,7 +67,7 @@
    ]
   },
   {
-   "analysis": "斜坡段 a₁=gsinθ（恒定）；NP 段匀速，a₂=0；空中为平抛运动，a₃=g，且 a₁<a₃，故 a-t 图为 C。飞出后 v=√(v₀²+g²t²)，不是时间的线性函数，A 错；B 中 v 减小错误；D 中 a₁=a₃ 错误。",
+   "analysis": "斜坡段 a₁=gsinθ（恒定）；NP 段匀速，a₂=0；空中为平抛运动，a₃=g，且 a₁<a₃，故 a-t 图为 C。飞出后 v=$\\sqrt{v₀²+g²t²}$，不是时间的线性函数，A 错；B 中 v 减小错误；D 中 a₁=a₃ 错误。",
    "answer": "C",
    "id": "2022-guangdong-physics-q03",
    "no": 3,

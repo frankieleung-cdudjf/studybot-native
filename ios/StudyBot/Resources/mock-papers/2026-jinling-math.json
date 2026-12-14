@@ -395,7 +395,7 @@
    ]
   },
   {
-   "analysis": "官方答案1。不妨设0<k₁<1<k₂，由过点(1,1)分别写出两双曲线方程可得e₁=e₂=√(1+k₁²)/k₁，故比值为1。",
+   "analysis": "官方答案1。不妨设0<k₁<1<k₂，由过点(1,1)分别写出两双曲线方程可得e₁=e₂=$\\sqrt{1+k₁²}$/k₁，故比值为1。",
    "answer": "1",
    "id": "mock-2026-jinling-math-14",
    "no": 14,
@@ -493,7 +493,7 @@
    ]
   },
   {
-   "analysis": "官方答案如上。(1)f在x=1处切线y=x-1，与g联立得2ax²-3x+1=0，判别式9-8a=0，a=$\\frac{9}{8}$。(2)(i)交点方程化为lnx-2ax+2=0，令h(x)=lnx-2ax+2，最大值h(1/(2a))=1-ln(2a)>0得0<a<e/2。(ii)两式相加、相减消去a，记t=x₂/x₁≥2，得ln(x₁x₂)+4=(t+1)lnt/(t-1)≥3ln2，故x₁x₂≥8/e⁴，x₁+x₂>2√(x₁x₂)=4√2/e²。",
+   "analysis": "官方答案如上。(1)f在x=1处切线y=x-1，与g联立得2ax²-3x+1=0，判别式9-8a=0，a=$\\frac{9}{8}$。(2)(i)交点方程化为lnx-2ax+2=0，令h(x)=lnx-2ax+2，最大值h(1/(2a))=1-ln(2a)>0得0<a<e/2。(ii)两式相加、相减消去a，记t=x₂/x₁≥2，得ln(x₁x₂)+4=(t+1)lnt/(t-1)≥3ln2，故x₁x₂≥8/e⁴，x₁+x₂>2$\\sqrt{x₁x₂}$=4√2/e²。",
    "answer": "(1)a=9/8；(2)(i)0<a<e/2；(ii)证明见解析",
    "id": "mock-2026-jinling-math-17",
    "no": 17,
@@ -527,7 +527,7 @@
    ]
   },
   {
-   "analysis": "官方答案如上。(1)△BCD中∠BDC=30°，BC=√(2-√3)=(√6-√2)/2=BE，∠DBE=45°，由正弦定理得DE=√3-1。(2)(i)β+2γ=π，得1-4cos²γ=2cosβ-1；由余弦定理化简得BC²=1-DE，故左边等于DE；又cosα=AD/2，cos(α+β)=DE/(2AD)，右边也等于DE。(ii)由(i)整理得cos(2α+β)=-$\\frac{1}{2}$，结合0<2α+β<π得2α+β=2π/3。",
+   "analysis": "官方答案如上。(1)△BCD中∠BDC=30°，BC=$\\sqrt{2-√3}$=(√6-√2)/2=BE，∠DBE=45°，由正弦定理得DE=√3-1。(2)(i)β+2γ=π，得1-4cos²γ=2cosβ-1；由余弦定理化简得BC²=1-DE，故左边等于DE；又cosα=AD/2，cos(α+β)=DE/(2AD)，右边也等于DE。(ii)由(i)整理得cos(2α+β)=-$\\frac{1}{2}$，结合0<2α+β<π得2α+β=2π/3。",
    "answer": "(1)DE=√3-1；(2)(i)证明见解析；(ii)2α+β=2π/3",
    "id": "mock-2026-jinling-math-18",
    "no": 18,
@@ -556,7 +556,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"115.3\" y1=\"228.0\" x2=\"115.3\" y2=\"98.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"98.7\" x2=\"132.7\" y2=\"34.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"132.7\" y1=\"34.0\" x2=\"244.7\" y2=\"98.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"244.7\" y1=\"98.7\" x2=\"115.3\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"98.7\" x2=\"244.7\" y2=\"98.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"228.0\" x2=\"162.7\" y2=\"51.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"98.7\" x2=\"162.7\" y2=\"51.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"111.5\" y=\"244.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"102.4\" y=\"101.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"128.8\" y=\"25.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"257.7\" y=\"102.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"164.8\" y=\"42.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text></svg>"
   },
   {
-   "analysis": "官方答案如上。(1)短半轴b=√3，离心率$\\frac{1}{2}$得长半轴a=2，长轴长4，椭圆方程x²/4+y²/3=1，母线OO₁=3。(2)(i)设M(x₁,y₁)，N(x₂,y₂)，Q(x₀,y₀)，由S为MN与OQ的共同中点得x₀=-8ab/(3+4a²)，y₀=6b/(3+4a²)，代入椭圆方程化简得4b²=3+4a²。(ii)O到MN的距离d=|b|/√(1+a²)≥$\\frac{\\sqrt{3}}{2}$，由OO₁⊥底面及三垂线关系得h=3d/√(9+d²)，随d增大而增大，d最小时h最小，为3$\\frac{\\sqrt{13}}{13}$。",
+   "analysis": "官方答案如上。(1)短半轴b=√3，离心率$\\frac{1}{2}$得长半轴a=2，长轴长4，椭圆方程x²/4+y²/3=1，母线OO₁=3。(2)(i)设M(x₁,y₁)，N(x₂,y₂)，Q(x₀,y₀)，由S为MN与OQ的共同中点得x₀=-8ab/(3+4a²)，y₀=6b/(3+4a²)，代入椭圆方程化简得4b²=3+4a²。(ii)O到MN的距离d=|b|/$\\sqrt{1+a²}$≥$\\frac{\\sqrt{3}}{2}$，由OO₁⊥底面及三垂线关系得h=3d/$\\sqrt{9+d²}$，随d增大而增大，d最小时h最小，为3$\\frac{\\sqrt{13}}{13}$。",
    "answer": "(1)长轴长为4；(2)(i)4b²=3+4a²；(ii)h的最小值为3√13/13",
    "id": "mock-2026-jinling-math-19",
    "no": 19,

@@ -210,7 +210,7 @@
    "year": 2023
   },
   {
-   "analysis": "A、B 可用 a₁=2，a₂=-1，a₃=-4 反例否定。D 中 (a₂-a₁)(a₂-a₃)=d·(-d)=-d²≤0，错误。C 中公差 d>0，a₂²-a₁a₃=(a₁+d)²-a₁(a₁+2d)=d²>0，且 a₂>0，故 a₂>√(a₁a₃)，正确。",
+   "analysis": "A、B 可用 a₁=2，a₂=-1，a₃=-4 反例否定。D 中 (a₂-a₁)(a₂-a₃)=d·(-d)=-d²≤0，错误。C 中公差 d>0，a₂²-a₁a₃=(a₁+d)²-a₁(a₁+2d)=d²>0，且 a₂>0，故 a₂>$\\sqrt{a₁a₃}$，正确。",
    "answer": "C",
    "checkpointTags": [
     "等差中项与等差数列的性质",
@@ -221,7 +221,7 @@
    "options": [
     "A. 若 a₁+a₂>0，则 a₂+a₃>0",
     "B. 若 a₁+a₃<0，则 a₁+a₂<0",
-    "C. 若 0<a₁<a₂，则 a₂>√(a₁a₃)",
+    "C. 若 0<a₁<a₂，则 a₂>$\\sqrt{a₁a₃}$",
     "D. 若 a₁<0，则 (a₂-a₁)(a₂-a₃)>0"
    ],
    "paperId": "mock-2023-shijingshan-math-g2down",

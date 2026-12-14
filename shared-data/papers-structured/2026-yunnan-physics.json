@@ -180,7 +180,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"45.0\" y1=\"55.0\" x2=\"325.0\" y2=\"55.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"185.0\" cy=\"55.0\" r=\"5.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"209.0\" y=\"47.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >挂钩</text><path d=\"M185.0 55.0 L105.0 165.0 L265.0 165.0 L185.0 55.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"95.0\" y=\"165.0\" width=\"180.0\" height=\"58.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"200.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >挎包 mg</text><text x=\"105.0\" y=\"152.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >a</text><text x=\"265.0\" y=\"152.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >b</text><text x=\"180.0\" y=\"248.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >包带总长4d a、b距挂钩水平各d</text></svg>"
   },
   {
-   "analysis": "由位移公式对 0～1 s 与 0～2 s 的运动列方程，解得粒子加速度的分量 a_x = 3 m/s²，a_y = 4 m/s²。由牛顿第二定律 qE = ma，得 E_x = ma_x/q = 3.0×10⁵ V/m，E_y = ma_y/q = 4.0×10⁵ V/m，则场强大小 E = √(E_x²+E_y²) = 5.0×10⁵ V/m。E_x > 0，沿 x 轴正方向电势降低，N 点在 O 点的 x 轴正方向，故 φ_O > φ_N。选 C。",
+   "analysis": "由位移公式对 0～1 s 与 0～2 s 的运动列方程，解得粒子加速度的分量 a_x = 3 m/s²，a_y = 4 m/s²。由牛顿第二定律 qE = ma，得 E_x = ma_x/q = 3.0×10⁵ V/m，E_y = ma_y/q = 4.0×10⁵ V/m，则场强大小 E = $\\sqrt{E_x²+E_y²}$ = 5.0×10⁵ V/m。E_x > 0，沿 x 轴正方向电势降低，N 点在 O 点的 x 轴正方向，故 φ_O > φ_N。选 C。",
    "answer": "C",
    "id": "2026-yunnan-physics-q07",
    "no": 7,
@@ -240,12 +240,12 @@
    ]
   },
   {
-   "analysis": "A：排球做斜抛运动，水平方向 x = v·cosθ·t，竖直方向 −h = v·sinθ·t − $\\frac{1}{2}$gt²。当 θ = 0° 时，x = vt，h = $\\frac{1}{2}$gt²，联立得 v = x√(g/(2h))；反之，若 v、x、h 满足该关系，则只能是 θ = 0°（θ > 0° 时，相同 v 下水平射程小于 x，无法到达 b 点），A 正确。B：排球从 a 到 b 下落高度 h，重力做正功，末速度大小 v′ > v，B 错误。C：由 x = v·cosθ·t 得 t = x/(v·cosθ)，v、x 不变时 θ 越大，cosθ 越小，运动时间 t 越长，C 正确。D：x、h 不变时，v 越大，达到同一落点所需的抛射角 θ 越小（低抛弹道），D 错误。故选 AC。",
+   "analysis": "A：排球做斜抛运动，水平方向 x = v·cosθ·t，竖直方向 −h = v·sinθ·t − $\\frac{1}{2}$gt²。当 θ = 0° 时，x = vt，h = $\\frac{1}{2}$gt²，联立得 v = x$\\sqrt{g/(2h)}$；反之，若 v、x、h 满足该关系，则只能是 θ = 0°（θ > 0° 时，相同 v 下水平射程小于 x，无法到达 b 点），A 正确。B：排球从 a 到 b 下落高度 h，重力做正功，末速度大小 v′ > v，B 错误。C：由 x = v·cosθ·t 得 t = x/(v·cosθ)，v、x 不变时 θ 越大，cosθ 越小，运动时间 t 越长，C 正确。D：x、h 不变时，v 越大，达到同一落点所需的抛射角 θ 越小（低抛弹道），D 错误。故选 AC。",
    "answer": "AC",
    "id": "2026-yunnan-physics-q09",
    "no": 9,
    "options": [
-    "A. 若 v = x√(g/(2h))，则 θ = 0°",
+    "A. 若 v = x$\\sqrt{g/(2h)}$，则 θ = 0°",
     "B. 排球到达 b 点时的速度大小 v′ 等于抛出时的速度大小 v",
     "C. 在 v、x、h 不变的情况下，θ 越大，排球从 a 到 b 的运动时间越长",
     "D. x、h 不变时，抛出速度 v 越大，抛射角 θ 越大"
@@ -413,7 +413,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"45.0\" x2=\"130.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"235.0\" y1=\"45.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"215.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><rect x=\"130.0\" y=\"95.0\" width=\"105.0\" height=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"248.0\" y=\"110.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">活塞</text><text x=\"182.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">气体</text><line x1=\"118.0\" y1=\"95.0\" x2=\"130.0\" y2=\"95.0\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"108.0\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">a</text><line x1=\"118.0\" y1=\"145.0\" x2=\"130.0\" y2=\"145.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"108.0\" y=\"150.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">b</text><rect x=\"6\" y=\"4\" width=\"66\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">质量为m</text></svg>"
   },
   {
-   "analysis": "（1）小球 P 从入口下滑到 1 号小球处，由机械能守恒 Mgh₀ = $\\frac{1}{2}$Mv_P1²，得 v_P1 = √(2gh₀)。P 与 1 号小球发生弹性碰撞，由动量守恒 Mv_P1 = Mv′_P1 + mv′_11 与机械能守恒 $\\frac{1}{2}$Mv_P1² = $\\frac{1}{2}$Mv′_P1² + $\\frac{1}{2}$mv′_11²，M = 4m，解得 v′_P1 = $\\frac{3}{5}$·v_P1 = $\\frac{3}{5}$·√(2gh₀)，v′_11 = $\\frac{8}{5}$·v_P1 = $\\frac{8}{5}$·√(2gh₀)。（2）i. 1 号小球从 h₁ 处上滑到 h₂ 处，由动能定理 mg(h₂−h₁) = $\\frac{1}{2}$m(v₁²−v′_11²)，得碰前速度 v₁ = √(128/25·gh₀ + 2g(h₂−h₁))；1、2 号小球质量相等，弹性碰撞交换速度，故 v′_1 = 0，v′_2 = v₁ = √(128/25·gh₀ + 2g(h₂−h₁))。ii. 递推可得，小球 P 与第 k 个小球碰撞后，v_Pk = √(($\\frac{3}{5}$)^{2k}·2gh₀ + $\\frac{9}{8}$·g(h₂−h₁)[1−($\\frac{3}{5}$)^{2k-2}])（k = 1 时退化为（1）的结果）。iii. 小球 P 要到达第 k 个小球处，需满足 $\\frac{1}{2}$Mv_Pk² > Mgh₁ 对所有 k 成立；结合 h₀ > $\\frac{25}{16}$ (h₂−h₁)，化简得 h₁ ≤ $\\frac{9}{25}$·h₂。",
+   "analysis": "（1）小球 P 从入口下滑到 1 号小球处，由机械能守恒 Mgh₀ = $\\frac{1}{2}$Mv_P1²，得 v_P1 = $\\sqrt{2gh₀}$。P 与 1 号小球发生弹性碰撞，由动量守恒 Mv_P1 = Mv′_P1 + mv′_11 与机械能守恒 $\\frac{1}{2}$Mv_P1² = $\\frac{1}{2}$Mv′_P1² + $\\frac{1}{2}$mv′_11²，M = 4m，解得 v′_P1 = $\\frac{3}{5}$·v_P1 = $\\frac{3}{5}$·$\\sqrt{2gh₀}$，v′_11 = $\\frac{8}{5}$·v_P1 = $\\frac{8}{5}$·$\\sqrt{2gh₀}$。（2）i. 1 号小球从 h₁ 处上滑到 h₂ 处，由动能定理 mg(h₂−h₁) = $\\frac{1}{2}$m(v₁²−v′_11²)，得碰前速度 v₁ = $\\sqrt{128/25·gh₀ + 2g(h₂−h₁)}$；1、2 号小球质量相等，弹性碰撞交换速度，故 v′_1 = 0，v′_2 = v₁ = $\\sqrt{128/25·gh₀ + 2g(h₂−h₁)}$。ii. 递推可得，小球 P 与第 k 个小球碰撞后，v_Pk = $\\sqrt{(\\frac{3}{5})^{2k}·2gh₀ + \\frac{9}{8}·g(h₂−h₁)[1−(\\frac{3}{5})^{2k-2}]}$（k = 1 时退化为（1）的结果）。iii. 小球 P 要到达第 k 个小球处，需满足 $\\frac{1}{2}$Mv_Pk² > Mgh₁ 对所有 k 成立；结合 h₀ > $\\frac{25}{16}$ (h₂−h₁)，化简得 h₁ ≤ $\\frac{9}{25}$·h₂。",
    "answer": "（1）v′_P1 = 3/5·√(2gh₀)，v′_11 = 8/5·√(2gh₀)；（2）i. v′_1 = 0，v′_2 = √(128/25·gh₀ + 2g(h₂−h₁))；ii. v_Pk = √((3/5)^{2k}·2gh₀ + 9/8·g(h₂−h₁)[1−(3/5)^{2k-2}])；iii. h₁ ≤ 9/25·h₂。",
    "id": "2026-yunnan-physics-q15",
    "no": 15,

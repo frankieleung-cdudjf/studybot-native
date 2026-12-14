@@ -150,7 +150,7 @@
    "id": "2022-chongqing-physics-q05",
    "no": 5,
    "options": [
-    "A. 电场力的瞬时功率为 qE√(v₁²+v₂²)",
+    "A. 电场力的瞬时功率为 qE$\\sqrt{v₁²+v₂²}$",
     "B. 该离子受到的洛伦兹力大小为 qv₁B",
     "C. v₂ 与 v₁ 的比值不断变大",
     "D. 该离子的加速度大小不变"
@@ -460,7 +460,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"95.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.4\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"58.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"2.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"192.0\" y=\"135.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">O</text><line x1=\"180.0\" y1=\"130.0\" x2=\"221.0\" y2=\"89.0\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"208.0\" y=\"102.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">r</text><line x1=\"180.0\" y1=\"130.0\" x2=\"247.0\" y2=\"63.0\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"238.0\" y=\"82.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">R</text></svg>"
   },
   {
-   "analysis": "(1) 虫水平位移 x虫=(3H/4)/tan37°=H，蛙水平位移 x蛙=2√2H/3；蛙平抛 H/4=$\\frac{1}{2}$gt² 得 t=√(H/(2g))，最大速率 vm=x蛙/t=($\\frac{4}{3}$)√(gH)。(2) 同时出发相遇得最小位置 (1−2$\\frac{\\sqrt{6}}{3}$)H；轨迹相切得最大位置 2H。(3) 虫加速度分量 ax=4g/9（向左）、ay=g/3（向上）；由高度关系分别得两情形蛙时间 t₁²=6H/(5g)、t₂²=3H/(10g)，虫水平位移分别为 8H/15、17H/15；同一速率下 |x₀−8H/15|=2|x₀−17H/15|，解得 x₀=26H/15、v=√(30gH)/5 或 x₀=14H/15、v=√(30gH)/15。",
+   "analysis": "(1) 虫水平位移 x虫=(3H/4)/tan37°=H，蛙水平位移 x蛙=2√2H/3；蛙平抛 H/4=$\\frac{1}{2}$gt² 得 t=$\\sqrt{H/(2g)}$，最大速率 vm=x蛙/t=($\\frac{4}{3}$)$\\sqrt{gH}$。(2) 同时出发相遇得最小位置 (1−2$\\frac{\\sqrt{6}}{3}$)H；轨迹相切得最大位置 2H。(3) 虫加速度分量 ax=4g/9（向左）、ay=g/3（向上）；由高度关系分别得两情形蛙时间 t₁²=6H/(5g)、t₂²=3H/(10g)，虫水平位移分别为 8H/15、17H/15；同一速率下 |x₀−8H/15|=2|x₀−17H/15|，解得 x₀=26H/15、v=$\\sqrt{30gH}$/5 或 x₀=14H/15、v=$\\sqrt{30gH}$/15。",
    "answer": "(1) (4/3)√(gH)。(2) (1−2√6/3)H≤x≤2H。(3) 虫在 x=26H/15 处飞出、蛙速率 √(30gH)/5；或虫在 x=14H/15 处飞出、蛙速率 √(30gH)/15。",
    "id": "2022-chongqing-physics-q14",
    "no": 14,

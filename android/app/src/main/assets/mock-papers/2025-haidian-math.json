@@ -137,7 +137,7 @@
    "year": 2025,
    "type": "单选",
    "score": 4,
-   "stem": "5. 已知四个数 a = lg2 + lg5/2，b = √(lg2·lg5)，c = lg2，d = lg5，其中最小的是（ ）",
+   "stem": "5. 已知四个数 a = lg2 + lg5/2，b = $\\sqrt{lg2·lg5}$，c = lg2，d = lg5，其中最小的是（ ）",
    "options": [
     "A. a",
     "B. b",
@@ -145,7 +145,7 @@
     "D. d"
    ],
    "answer": "C",
-   "analysis": "0 < lg2 < lg5 < 1。c = lg2 ≈ 0.30；d = lg5 ≈ 0.70；b = √(lg2·lg5) 介于 lg2 与 lg5 之间，大于 lg2；a = lg2 + (lg5)/2 > lg2。故四个数中最小的是 c。",
+   "analysis": "0 < lg2 < lg5 < 1。c = lg2 ≈ 0.30；d = lg5 ≈ 0.70；b = $\\sqrt{lg2·lg5}$ 介于 lg2 与 lg5 之间，大于 lg2；a = lg2 + (lg5)/2 > lg2。故四个数中最小的是 c。",
    "tags": [
     "对数运算",
     "对数",

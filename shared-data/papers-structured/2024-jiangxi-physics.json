@@ -102,15 +102,15 @@
    ]
   },
   {
-   "analysis": "万有引力提供向心力GMm/r²=mv²/r=m·4π²r/T²；由动能Ek=$\\frac{1}{2}$mv²得Ek1/Ek2=r2/r1，T1/T2=√(r1³/r2³)，选A。",
+   "analysis": "万有引力提供向心力GMm/r²=mv²/r=m·4π²r/T²；由动能Ek=$\\frac{1}{2}$mv²得Ek1/Ek2=r2/r1，T1/T2=$\\sqrt{r1³/r2³}$，选A。",
    "answer": "A",
    "id": "2024-jiangxi-physics-q04",
    "no": 4,
    "options": [
-    "A. Ek1/Ek2=r2/r1，T1/T2=√(r1³/r2³)",
-    "B. Ek1/Ek2=r1/r2，T1/T2=√(r1³/r2³)",
-    "C. Ek1/Ek2=r2/r1，T1/T2=√(r2³/r1³)",
-    "D. Ek1/Ek2=r1/r2，T1/T2=√(r2³/r1³)"
+    "A. Ek1/Ek2=r2/r1，T1/T2=$\\sqrt{r1³/r2³}$",
+    "B. Ek1/Ek2=r1/r2，T1/T2=$\\sqrt{r1³/r2³}$",
+    "C. Ek1/Ek2=r2/r1，T1/T2=$\\sqrt{r2³/r1³}$",
+    "D. Ek1/Ek2=r1/r2，T1/T2=$\\sqrt{r2³/r1³}$"
    ],
    "paperId": "2024-jiangxi-physics",
    "province": "江西",
@@ -281,15 +281,15 @@
    ]
   },
   {
-   "analysis": "全过程由动能定理(mg−f)(x0−x)−(kQq/x−kQq/x0)=0，解得最低点x=kQq/((mg−f)x0)，A错误；速率最大时加速度为零，mg=f+kQq/x²，解得x=√(kQq/(mg−f))，B正确；最后停留时mg−f≤kQq/x²≤mg+f，解得√(kQq/(mg+f))≤x≤√(kQq/(mg−f))，C错误；若在最低点能返回，最低点满足kQq/x²>mg+f，结合动能定理可得Ep0<(mg−f)√(kQq/(mg+f))，D正确。选B、D。",
+   "analysis": "全过程由动能定理(mg−f)(x0−x)−(kQq/x−kQq/x0)=0，解得最低点x=kQq/((mg−f)x0)，A错误；速率最大时加速度为零，mg=f+kQq/x²，解得x=$\\sqrt{kQq/(mg−f)}$，B正确；最后停留时mg−f≤kQq/x²≤mg+f，解得$\\sqrt{kQq/(mg+f)}$≤x≤$\\sqrt{kQq/(mg−f)}$，C错误；若在最低点能返回，最低点满足kQq/x²>mg+f，结合动能定理可得Ep0<(mg−f)$\\sqrt{kQq/(mg+f)}$，D正确。选B、D。",
    "answer": "BD",
    "id": "2024-jiangxi-physics-q10",
    "no": 10,
    "options": [
     "A. 最低点的位置x=kQq/((mg+f)x0)",
-    "B. 速率达到最大值时的位置x=√(kQq/(mg−f))",
-    "C. 最后停留位置x的区间是√(kQq/mg)≤x≤√(kQq/(mg−f))",
-    "D. 若在最低点能返回，则初始电势能Ep0<(mg−f)√(kQq/(mg+f))"
+    "B. 速率达到最大值时的位置x=$\\sqrt{kQq/(mg−f)}$",
+    "C. 最后停留位置x的区间是$\\sqrt{kQq/mg}$≤x≤$\\sqrt{kQq/(mg−f)}$",
+    "D. 若在最低点能返回，则初始电势能Ep0<(mg−f)$\\sqrt{kQq/(mg+f)}$"
    ],
    "paperId": "2024-jiangxi-physics",
    "province": "江西",
@@ -401,7 +401,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"55\" y1=\"220\" x2=\"330\" y2=\"220\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 330 220 L 319.8326738350429 224.19827091257565 L 319.8326738350429 215.80172908742435\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"325\" y=\"240\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >t</text><line x1=\"55\" y1=\"220\" x2=\"55\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 55 30 L 59.19827091257565 40.1673261649571 L 50.80172908742435 40.1673261649571\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"42\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >y</text><text x=\"45\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >O</text><path d=\"M 110 70 L 250 70 L 275 165 L 135 165 L 110 70\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/><circle cx=\"110\" cy=\"70\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"98\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >A</text><circle cx=\"250\" cy=\"70\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"238\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >B</text><circle cx=\"275\" cy=\"165\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"263\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >C</text><circle cx=\"135\" cy=\"165\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"123\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >D</text><line x1=\"170\" y1=\"70\" x2=\"205\" y2=\"70\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 205 70 L 194.8326738350429 74.19827091257565 L 194.8326738350429 65.80172908742435\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"245\" y1=\"165\" x2=\"210\" y2=\"165\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 210 165 L 220.1673261649571 160.80172908742435 L 220.1673261649571 169.19827091257565\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">A=8.0×10⁵</text><text x=\"14\" y=\"38\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">C=1.0×10⁵</text></svg>"
   },
   {
-   "analysis": "转椅做匀速圆周运动，设轻绳拉力为T，轻绳拉力沿切线方向的分量与滑动摩擦力平衡，沿径向方向的分量提供向心力：T cosα=mω₁²r₁，μmg=T sinα，联立解得tanα=μg/(ω₁²r₁)。设此时轻绳拉力为T′，沿A1B和垂直A1B竖直向上的分力分别为T1=T′sinθ，T2=T′cosθ；对转椅由牛顿第二定律T1cosβ=mω₂²r₂，沿切线方向T1sinβ=f=μFN，竖直方向FN+T2=mg，联立解得ω₂=√[μg sinθ cosβ/((sinθ sinβ+μcosθ)r₂)]。",
+   "analysis": "转椅做匀速圆周运动，设轻绳拉力为T，轻绳拉力沿切线方向的分量与滑动摩擦力平衡，沿径向方向的分量提供向心力：T cosα=mω₁²r₁，μmg=T sinα，联立解得tanα=μg/(ω₁²r₁)。设此时轻绳拉力为T′，沿A1B和垂直A1B竖直向上的分力分别为T1=T′sinθ，T2=T′cosθ；对转椅由牛顿第二定律T1cosβ=mω₂²r₂，沿切线方向T1sinβ=f=μFN，竖直方向FN+T2=mg，联立解得ω₂=$\\sqrt{μg sinθ cosβ/((sinθ sinβ+μcosθ)r₂)}$。",
    "answer": "（1）tanα=μg/(ω₁²r₁)；（2）ω₂=√[μg sinθ cosβ/((sinθ sinβ+μcosθ)r₂)]",
    "id": "2024-jiangxi-physics-q14",
    "no": 14,

@@ -290,7 +290,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"35\" y1=\"218\" x2=\"325\" y2=\"218\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43\" y1=\"218\" x2=\"35\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"218\" x2=\"57\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"87\" y1=\"218\" x2=\"79\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"109\" y1=\"218\" x2=\"101\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"131\" y1=\"218\" x2=\"123\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"153\" y1=\"218\" x2=\"145\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"175\" y1=\"218\" x2=\"167\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"197\" y1=\"218\" x2=\"189\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"219\" y1=\"218\" x2=\"211\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"241\" y1=\"218\" x2=\"233\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"263\" y1=\"218\" x2=\"255\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"285\" y1=\"218\" x2=\"277\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"307\" y1=\"218\" x2=\"299\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"140\" y=\"140\" width=\"80\" height=\"62\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >物体</text></svg>"
   },
   {
-   "analysis": "A：对 M，qU=$\\frac{1}{2}$m_M v₀M²，选择器中 qv₀M B₁=qE，解得 m_M=2qUB₁²/E²，正确；B：N 粒子向下偏转，qv₀N B₁>qE，即 v₀N>v₀M，错误；C：由 2r₁−2r₂cosθ=d 等关系解得 N 沿轴线通过时 E′/B′=v₀N=4E cosθ√[U(U−Ed)]/(4UB₁−EdB₂)，与选项 4EU cosθ/(4UB₁−EdB₂) 不符，错误；D：N 沿直线通过选择器时在偏转磁场中的半径 r₃，间距 Δx=2r₁−2r₃=4UB₁/(EB₂)+(EdB₂−4UB₁)√U/(EB₂cosθ√(U−Ed))，与选项一致，正确。选 AD。",
+   "analysis": "A：对 M，qU=$\\frac{1}{2}$m_M v₀M²，选择器中 qv₀M B₁=qE，解得 m_M=2qUB₁²/E²，正确；B：N 粒子向下偏转，qv₀N B₁>qE，即 v₀N>v₀M，错误；C：由 2r₁−2r₂cosθ=d 等关系解得 N 沿轴线通过时 E′/B′=v₀N=4E cosθ$\\sqrt{U(U−Ed)}$/(4UB₁−EdB₂)，与选项 4EU cosθ/(4UB₁−EdB₂) 不符，错误；D：N 沿直线通过选择器时在偏转磁场中的半径 r₃，间距 Δx=2r₁−2r₃=4UB₁/(EB₂)+(EdB₂−4UB₁)√U/(EB₂cosθ$\\sqrt{U−Ed}$)，与选项一致，正确。选 AD。",
    "answer": "AD",
    "id": "2025-guangxi-physics-q10",
    "no": 10,
@@ -298,7 +298,7 @@
     "A. M 粒子质量为 2qUB₁²/E²",
     "B. 刚进入选择器时，N 粒子的速度小于 M 粒子的速度",
     "C. 调节选择器，使 N 粒子沿轴线 OO′ 穿过选择器，此时选择器的电场强度与磁感应强度大小之比为 4EU cosθ/(4UB₁−EdB₂)",
-    "D. 调节选择器，使 N 粒子沿轴线 OO′ 进入偏转磁场，打在探测器上的位置与调节前 M 粒子打在探测器上的位置间距为 4UB₁/(EB₂)+(EdB₂−4UB₁)√U/(EB₂cosθ√(U−Ed))"
+    "D. 调节选择器，使 N 粒子沿轴线 OO′ 进入偏转磁场，打在探测器上的位置与调节前 M 粒子打在探测器上的位置间距为 4UB₁/(EB₂)+(EdB₂−4UB₁)√U/(EB₂cosθ$\\sqrt{U−Ed}$)"
    ],
    "paperId": "2025-guangxi-physics",
    "province": "广西",

@@ -315,7 +315,7 @@
    "matchExcluded": true
   },
   {
-   "analysis": "图甲悬挂方式可保持摆动中摆长不变；游标卡尺读数d=1.0 cm+6×0.1 mm=1.06 cm；由T=2π√(L/g)得L=gT²/(4π²)，振幅A=L sin5°，以释放时刻为计时起点，x=A cosωt=(gT²/(4π²))sin5°·cos(2πt/T)。",
+   "analysis": "图甲悬挂方式可保持摆动中摆长不变；游标卡尺读数d=1.0 cm+6×0.1 mm=1.06 cm；由T=2π$\\sqrt{L/g}$得L=gT²/(4π²)，振幅A=L sin5°，以释放时刻为计时起点，x=A cosωt=(gT²/(4π²))sin5°·cos(2πt/T)。",
    "answer": "（1）摆长；（2）1.06 cm；（3）x=(gT²/(4π²))sin5°·cos(2πt/T)",
    "id": "2024-guangxi-physics-q11",
    "no": 11,
@@ -428,7 +428,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">V</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">p</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><line x1=\"75.0\" y1=\"160.0\" x2=\"81.0\" y2=\"160.0\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"67.0\" y=\"165.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">0.25</text><line x1=\"75.0\" y1=\"110.0\" x2=\"81.0\" y2=\"110.0\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"67.0\" y=\"115.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">40</text><line x1=\"75.0\" y1=\"60.0\" x2=\"81.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"67.0\" y=\"65.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">4.0</text><line x1=\"75.0\" y1=\"210.0\" x2=\"300.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"6\" y=\"4\" width=\"287\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">S=500mm，l0=200mm，p0=1</text></svg>"
   },
   {
-   "analysis": "大、小齿轮线速度相等，小齿轮角速度ω₁=nω，周期T=2π/(nω)。ab边进入磁场到cd边进入磁场，t1=$\\frac{π−β}{nω}$，感应电动势E1=B·3r·(rω1+4rω1)/2=15nBr²ω/2，电流I1=15nBr²ω/(2R)，安培力F1=BI1·3r=45nB²r³ω/(2R)；ab、cd边均进入磁场后到ab边离开磁场，t2=β/(nω)，磁通量不变，无感应电流，安培力为0；ab边离开磁场到cd边离开磁场，t3=t1，安培力大小同F1、方向相反；cd边离开磁场到ab边进入磁场，t4=t2，安培力为0。由有效值定义I1²Rt1+I3²Rt3=I²RT，解得I=√((π−β)/π)·15nBr²ω/(2R)。M1、M2电流有效值相同，P=2I²R=225n²B²r⁴ω²$\\frac{π−β}{2πR}$。",
+   "analysis": "大、小齿轮线速度相等，小齿轮角速度ω₁=nω，周期T=2π/(nω)。ab边进入磁场到cd边进入磁场，t1=$\\frac{π−β}{nω}$，感应电动势E1=B·3r·(rω1+4rω1)/2=15nBr²ω/2，电流I1=15nBr²ω/(2R)，安培力F1=BI1·3r=45nB²r³ω/(2R)；ab、cd边均进入磁场后到ab边离开磁场，t2=β/(nω)，磁通量不变，无感应电流，安培力为0；ab边离开磁场到cd边离开磁场，t3=t1，安培力大小同F1、方向相反；cd边离开磁场到ab边进入磁场，t4=t2，安培力为0。由有效值定义I1²Rt1+I3²Rt3=I²RT，解得I=$\\sqrt{(π−β)/π}$·15nBr²ω/(2R)。M1、M2电流有效值相同，P=2I²R=225n²B²r⁴ω²$\\frac{π−β}{2πR}$。",
    "answer": "（1）0≤t<(π−β)/(nω)时，F=45nB²r³ω/(2R)；(π−β)/(nω)≤t<π/(nω)时，F=0；π/(nω)≤t<(2π−β)/(nω)时，F=45nB²r³ω/(2R)（方向与进入时相反）；(2π−β)/(nω)≤t<2π/(nω)时，F=0；（2）I=√((π−β)/π)·15nBr²ω/(2R)；（3）P=225n²B²r⁴ω²(π−β)/(2πR)",
    "id": "2024-guangxi-physics-q15",
    "no": 15,

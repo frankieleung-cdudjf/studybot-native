@@ -160,7 +160,7 @@
    "year": 2023
   },
   {
-   "analysis": "自制参考答案：S_n=n²+2n，a_n=S_n-S_{n-1}=2n+1（n≥2，a_1=3 亦符合）。b_n=2/(√(2n+1)+√(2n+3))=√(2n+3)-√(2n+1)，裂项求和 T_n=√(2n+3)-√3。",
+   "analysis": "自制参考答案：S_n=n²+2n，a_n=S_n-S_{n-1}=2n+1（n≥2，a_1=3 亦符合）。b_n=2/($\\sqrt{2n+1}$+$\\sqrt{2n+3}$)=$\\sqrt{2n+3}$-$\\sqrt{2n+1}$，裂项求和 T_n=$\\sqrt{2n+3}$-√3。",
    "answer": "C",
    "checkpointTags": [
     "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
@@ -169,10 +169,10 @@
    "id": "mock-2023-wuhan-math-g2-6",
    "no": 6,
    "options": [
-    "A. √(2n+1)-√(2n-1)",
-    "B. √(2n+3)-1",
-    "C. √(2n+3)-√3",
-    "D. √(2n)-√(2n-2)"
+    "A. $\\sqrt{2n+1}$-$\\sqrt{2n-1}$",
+    "B. $\\sqrt{2n+3}$-1",
+    "C. $\\sqrt{2n+3}$-√3",
+    "D. $\\sqrt{2n}$-$\\sqrt{2n-2}$"
    ],
    "paperId": "mock-2023-wuhan-math-g2",
    "province": "湖北省武汉市",

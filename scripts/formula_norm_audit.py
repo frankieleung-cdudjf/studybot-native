@@ -32,15 +32,21 @@ x^(1/2)/10^-5/v_max 类指数错位在双端渲染器里不能真排版：
   - 富文本/纯 LaTeX 字段的多字符上下标裸写（10^-5、2^10、x^0.5、
     a_2024、v_max/v_min/U_MN 等白名单词下标）
   - 富文本字段的无歧义斜杠分数：简单数值分数 1/2、(A)/(B)、√3/2
+  - 富文本/纯 LaTeX 字段的复合根号 √(…)/√[…]/√（…）/√$\\frac{…}{…}$：
+    改规范根式 $\\sqrt{…}$（$ 内/纯 LaTeX 字段裸 \\sqrt{…}），横线覆盖
+    全部被开方数；³√/⁴√/ⁿ√ 改 \\sqrt[3]{…} 等。简单式 √3/√x 渲染层
+    已转真根号节点，保留。answer/纯文本/SVG 字段的 √(…) 保留（见下）
 软保留（audit 计数明示，不拦截）：
   - 单位斜杠 m/s、km/h、mol/L、N/m 等（渲染器 unitPairs 同表保留）
   - 英语题斜杠（and/or、日期、阅读材料分数）不误伤；英语仅修 ½ 类字形
   - 小数/长数除法 0.10/0.40、220/1694 与字母除法 U/I、x/y：
     渲染层 convertingSlashFractions 已自动转上下结构，数据层保留原式
     避免把计算过程除法与比值定义式批量改写成嵌套分数
-  - answer 字段斜杠分数保留：填空自动判分按原文比对（1/2），
-    改成 $\\frac{1}{2}$ 会使判分规范化串变化；显示层 RichMathText
-    本就自动转上下结构。answer 中 ½ 类字形仍规范化（均为长解答答案）
+  - answer 字段斜杠分数与复合根号保留：填空自动判分按原文比对（1/2），
+    改成 $\\frac{1}{2}$/$\\sqrt{…}$ 会使判分规范化串变化；显示层
+    RichMathText 本就自动转上下结构/真根号。answer 中 ½ 类字形仍规范化
+  - 纯文本/SVG 字段复合根号 √(…) 保留：无公式解析，塞 $\\sqrt{…}$ 会
+    露 LaTeX 源码；√(…) 括号标明被开方范围，属可读纯文本惯例
   - 日期链 2026/12/13、第11/12题、11/12题等非分数斜杠保留
   - 18 道三电荷题内容不动：含三电荷/三点电荷表述的题与考点 22 讲义整段跳过
 """
@@ -72,7 +78,7 @@ SKIP_FIELDS = {"id", "url", "sourceUrl", "expr", "k", "href", "path",
                "file", "key", "scene", "shape", "engine", "kind", "type",
                "subject", "grade", "chapterGroup", "tabId", "color"}
 RICH_LESSON = {"conclusion", "steps", "tip", "q", "sol", "comment",
-               "pitfall", "eq", "stepsTitle"}
+               "pitfall", "eq", "stepsTitle", "figureCaption"}
 # stepsTitle 是纯文本标题，实际按 plain 处理（见 classify）
 RICH_LESSON.discard("stepsTitle")
 RICH_QUESTION = {"stem", "options", "analysis"}
@@ -239,7 +245,108 @@ def _rich_segment(seg, inside_dollar, stats, do_slash):
     return seg
 
 
-def fix_rich(s, stats, do_slash=True):
+_SQRT_OPEN = {"(": ")", "[": "]", "（": "）"}
+_SQRT_CLOSE = {")", "]", "）"}
+_SQRT_INDEX = {"³": "3", "⁴": "4", "ⁿ": "n"}
+
+
+def _sqrt_balanced_end(s, i):
+    """s[i] 为 √( 的开括号，返回配对闭括号下标；) 与 ）互认（混排实测
+    1 处 √(2U₂²−U₁²）），[ 只认 ]。找不到返回 -1。"""
+    stack = [_SQRT_OPEN[s[i]]]
+    j = i + 1
+    while j < len(s):
+        c = s[j]
+        if c in _SQRT_OPEN:
+            stack.append(_SQRT_OPEN[c])
+        elif c in _SQRT_CLOSE:
+            top = stack[-1]
+            if c == top or (top in (")", "）") and c in (")", "）")):
+                stack.pop()
+                if not stack:
+                    return j
+        j += 1
+    return -1
+
+
+def _convert_compound_sqrt(s, stats, pure=False):
+    """复合根号 √(…)/√[…]/√（…）/√$\\frac{…}{…}$ -> 规范根式。
+
+    $ 外加 $...$ 包裹，$ 内/纯 LaTeX 字段/\\frac{…} 花括号内写裸
+    \\sqrt{…}（塞 $ 会断公式）；³√/⁴√/ⁿ√ 改 \\sqrt[3]{…} 等（指数
+    前置字形须紧贴 √ 且其前非字母数字，Q²√ 的 ² 是 Q 的指数不误认）。
+    内层 $ 去掉（√(1−$\\frac{1}{2}$) -> $\\sqrt{1−\\frac{1}{2}}$），
+    内层复合根号递归。勾选标记 √（原答案册作×，见解析）含中文句读，
+    不是根号，不动。简单式 √3/√x 不在此列（渲染层已转真根号）。
+    """
+    out = []
+    i = 0
+    while i < len(s):
+        if s[i] != "√":
+            out.append(s[i])
+            i += 1
+            continue
+        j = i + 1
+        while j < len(s) and s[j] == " ":
+            j += 1
+        inner = None
+        end = -1
+        if j < len(s) and s[j] in _SQRT_OPEN:
+            end = _sqrt_balanced_end(s, j)
+            if end > j + 1:
+                inner = s[j + 1:end]
+        elif j < len(s) and s[j] == "$":
+            k = s.find("$", j + 1)
+            if k > j + 1 and "\\" in s[j + 1:k]:
+                inner = s[j + 1:k]
+                end = k
+        if inner is None or re.search(r"[，。；：、\n]", inner):
+            out.append(s[i])
+            i += 1
+            continue
+        # 三次根等指数前置字形：从已输出尾部摘下（³√ -> \sqrt[3]）
+        index = ""
+        if out and out[-1] in _SQRT_INDEX:
+            before = "".join(out[:-1])
+            if not before or not (before[-1].isalnum() or before[-1] == "_"):
+                index = _SQRT_INDEX[out.pop()]
+                stats["sqrt_nth_index"] += 1
+        inner = _convert_compound_sqrt(inner.replace("$", ""), stats,
+                                       pure=True)
+        latex = ("\\sqrt[%s]{%s}" % (index, inner) if index
+                 else "\\sqrt{%s}" % inner)
+        stats["sqrt_compound"] += 1
+        if pure:
+            out.append(latex)
+            i = end + 1
+        else:
+            prefix = s[:i]
+            inside_dollar = prefix.count("$") % 2 == 1
+            depth = (prefix.count("{") - prefix.count("}")
+                     + prefix.count("[") - prefix.count("]"))
+            # 花括号/方括号内（\frac{√(…)}）裸写，$ 塞进去会断公式
+            if inside_dollar or depth > 0:
+                out.append(latex)
+                i = end + 1
+            elif out and out[-1].endswith("$"):
+                # 与前一公式相邻（$\frac{3}{2}$√(…)）：合并为一个公式，
+                # 不留 $$ 空段
+                out[-1] = out[-1][:-1]
+                out.append(latex + "$")
+                i = end + 1
+            elif end + 1 < len(s) and s[end + 1] == "$":
+                # 与后一公式相邻（√(…)$\frac{1}{2}$）：合并，吞掉其开 $
+                out.append("$" + latex)
+                i = end + 2
+            else:
+                out.append("$" + latex + "$")
+                i = end + 1
+    return "".join(out)
+
+
+def fix_rich(s, stats, do_slash=True, do_sqrt=True):
+    if do_sqrt:
+        s = _convert_compound_sqrt(s, stats)
     parts = s.split("$")
     # $ 个数奇数（英文金额等）时最后一段按 $ 外处理，避免整段误判
     for i, seg in enumerate(parts):
@@ -250,6 +357,7 @@ def fix_rich(s, stats, do_slash=True):
 
 def fix_pure(s, stats):
     """纯 LaTeX 字段（MathFormulaView 直解）：裸 \\frac，不加 $。"""
+    s = _convert_compound_sqrt(s, stats, pure=True)
     return _rich_segment(s, True, stats, do_slash=True)
 
 
@@ -299,9 +407,10 @@ def fix_string(s, cls, subject, stats):
         return fix_plain(s, stats)
     if cls == "pure":
         return fix_pure(s, stats)
-    # rich / rich_noslash；英语不碰斜杠分数（and/or、日期、阅读材料）
+    # rich / rich_noslash；英语不碰斜杠分数（and/or、日期、阅读材料）；
+    # answer（rich_noslash）复合根号保留保判分，与斜杠分数同口径
     do_slash = cls == "rich" and subject not in ("英语", "english")
-    return fix_rich(s, stats, do_slash=do_slash)
+    return fix_rich(s, stats, do_slash=do_slash, do_sqrt=cls == "rich")
 
 
 def _is_three_charge_obj(obj):
@@ -399,6 +508,10 @@ def audit():
                 if subject in ("英语", "english"):
                     soft["english_slash_kept"] += new.count("/")
                 soft["slash_rich_after"] += new.count("/") if cls in ("rich", "rich_noslash", "pure") else 0
+                # 软保留：answer/纯文本/SVG 复合根号 √(…)（保判分/防露源码）
+                if cls in ("rich_noslash", "plain", "svg"):
+                    soft["sqrt_compound_kept_" + cls] += len(
+                        re.findall(r"√\s*[(\[（]", new))
         walk(d, "")
     return total_files, total_strings, hard, soft, samples
 
@@ -472,6 +585,30 @@ def selftest():
     cases.append((fix_string("√3/3", "rich_noslash", "数学",
                               collections.Counter()),
                   "√3/3", "answer 斜杠保留保判分"))
+    cases.append((rich("v=√(2gh)，T=2π√(L/g)，c=√[1−(v/c)²]"),
+                  "v=$\\sqrt{2gh}$，T=2π$\\sqrt{L/g}$，"
+                  "c=$\\sqrt{1−(v/c)²}$", "复合根号规范根式"))
+    cases.append((rich("IB=√($\\frac{5}{8}$)I0，x=√(1−$\\frac{1}{2}$)"),
+                  "IB=$\\sqrt{\\frac{5}{8}}$I0，"
+                  "x=$\\sqrt{1−\\frac{1}{2}}$", "根号内层 $ 分数"))
+    cases.append((rich("y=√$\\frac{m²+1}{m²+3}$，r=³√(GMT²/4π²)"),
+                  "y=$\\sqrt{\\frac{m²+1}{m²+3}}$，"
+                  "r=$\\sqrt[3]{GMT²/4π²}$", "√$分数$ 与三次根"))
+    cases.append((rich("$\\frac{√(2gh)}{2}$ 与 √(a+√(b+c))"),
+                  "$\\frac{\\sqrt{2gh}}{2}$ 与 $\\sqrt{a+\\sqrt{b+c}}$",
+                  "花括号内裸写与嵌套根号"))
+    cases.append((rich("判断√（原答案册作×，见解析），√3 与 √x 不动"),
+                  "判断√（原答案册作×，见解析），√3 与 √x 不动",
+                  "勾选标记与简单根号不误改"))
+    cases.append((fix_string("v=√(2gh)", "rich_noslash", "物理",
+                              collections.Counter()),
+                  "v=√(2gh)", "answer 复合根号保留保判分"))
+    cases.append((fix_pure("弦长=2√(r²−d²)", collections.Counter()),
+                  "弦长=2\\sqrt{r²−d²}", "纯 LaTeX 字段裸 sqrt 无 $"))
+    cases.append((rich("≤$\\frac{3}{2}$√(2μgd)，√(1+k²)√((x₁+x₂)²−4x₁x₂)"),
+                  "≤$\\frac{3}{2}\\sqrt{2μgd}$，"
+                  "$\\sqrt{1+k²}\\sqrt{(x₁+x₂)²−4x₁x₂}$",
+                  "相邻公式合并无 $$"))
     cases.append((fix_plain("半衰期 T½，E=½mv²，v_max",
                              collections.Counter()),
                   "半衰期 T₁⁄₂，E=¹⁄₂mv²，vₘₐₓ", "纯文本上标⁄下标式"))

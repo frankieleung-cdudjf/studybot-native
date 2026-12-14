@@ -105,15 +105,15 @@
    ]
   },
   {
-   "analysis": "A.根据动能定理有F₁d₁+F₂d₂=($\\frac{1}{2}$)mv²，解得v=√[2(F₁d₁+F₂d₂)/m]，故A正确；B.针鞘到达目标组织表面后，继续前进d₂减速至零，有Ek=F₂d₂，故B错误；C.针鞘运动d₂的过程中，克服阻力做功为F₂d₂，故C错误；D.针鞘运动d₂的过程中，动量变化量大小Δp=√(2mEk)=√(2mF₂d₂)，故D错误。故选A。",
+   "analysis": "A.根据动能定理有F₁d₁+F₂d₂=($\\frac{1}{2}$)mv²，解得v=$\\sqrt{2(F₁d₁+F₂d₂)/m}$，故A正确；B.针鞘到达目标组织表面后，继续前进d₂减速至零，有Ek=F₂d₂，故B错误；C.针鞘运动d₂的过程中，克服阻力做功为F₂d₂，故C错误；D.针鞘运动d₂的过程中，动量变化量大小Δp=$\\sqrt{2mEk}$=$\\sqrt{2mF₂d₂}$，故D错误。故选A。",
    "answer": "A",
    "id": "2024-chongqing-physics-q04",
    "no": 4,
    "options": [
-    "A.被弹出时速度大小为√[2(F₁d₁+F₂d₂)/m]",
+    "A.被弹出时速度大小为$\\sqrt{2(F₁d₁+F₂d₂)/m}$",
     "B.到达目标组织表面时的动能为F₁d₁",
     "C.运动d₂过程中，阻力做功为(F₁+F₂)d₂",
-    "D.运动d₂的过程中动量变化量大小为√(mF₂d₂)"
+    "D.运动d₂的过程中动量变化量大小为$\\sqrt{mF₂d₂}$"
    ],
    "paperId": "2024-chongqing-physics",
    "province": "重庆",
@@ -191,7 +191,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">x</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">φ</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><line x1=\"75.0\" y1=\"70.0\" x2=\"300.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
   },
   {
-   "analysis": "D.a、b、c三个天体角速度相同，由于m≪M，对a天体有G·MM/(2r)²=Mω²r，解得ω=√[GM/(4r³)]，故D错误；A.设c与a、b的连线与a、b连线中垂线的夹角为α，对c天体有2G·Mm/(r/sinα)²·cosα=mω²·r/tanα，解得α=30°，则c的轨道半径为rc=r/tan30°=√3r，由v=ωr可知c的线速度大小为a的√3倍，故A正确；B.由a=ω²r可知c的向心加速度大小是b的√3倍，故B错误；C.c在一个周期内运动的路程为s=2πrc=2√3πr，故C错误。故选A。",
+   "analysis": "D.a、b、c三个天体角速度相同，由于m≪M，对a天体有G·MM/(2r)²=Mω²r，解得ω=$\\sqrt{GM/(4r³)}$，故D错误；A.设c与a、b的连线与a、b连线中垂线的夹角为α，对c天体有2G·Mm/(r/sinα)²·cosα=mω²·r/tanα，解得α=30°，则c的轨道半径为rc=r/tan30°=√3r，由v=ωr可知c的线速度大小为a的√3倍，故A正确；B.由a=ω²r可知c的向心加速度大小是b的√3倍，故B错误；C.c在一个周期内运动的路程为s=2πrc=2√3πr，故C错误。故选A。",
    "answer": "A",
    "id": "2024-chongqing-physics-q07",
    "no": 7,
@@ -199,7 +199,7 @@
     "A.c的线速度大小为a的√3倍",
     "B.c的向心加速度大小为b的一半",
     "C.c在一个周期内的路程为2πr",
-    "D.c的角速度大小为√[GM/(8r³)]"
+    "D.c的角速度大小为$\\sqrt{GM/(8r³)}$"
    ],
    "paperId": "2024-chongqing-physics",
    "province": "重庆",
@@ -451,7 +451,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"35\" y1=\"218\" x2=\"325\" y2=\"218\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43\" y1=\"218\" x2=\"35\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"218\" x2=\"57\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"87\" y1=\"218\" x2=\"79\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"109\" y1=\"218\" x2=\"101\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"131\" y1=\"218\" x2=\"123\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"153\" y1=\"218\" x2=\"145\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"175\" y1=\"218\" x2=\"167\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"197\" y1=\"218\" x2=\"189\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"219\" y1=\"218\" x2=\"211\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"241\" y1=\"218\" x2=\"233\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"263\" y1=\"218\" x2=\"255\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"285\" y1=\"218\" x2=\"277\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"307\" y1=\"218\" x2=\"299\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"140\" y=\"140\" width=\"80\" height=\"62\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >匀强磁场</text><line x1=\"228\" y1=\"165\" x2=\"305\" y2=\"165\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 305 165 L 294.8326738350429 169.19827091257565 L 294.8326738350429 160.80172908742435\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"272\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >v/F</text><text x=\"60\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >M</text><circle cx=\"60\" cy=\"62\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >K</text><circle cx=\"140\" cy=\"62\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"220\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >O</text><circle cx=\"220\" cy=\"62\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >匀强磁场 · 粒子</text></svg>"
   },
   {
-   "analysis": "（1）碰后B能在竖直面内做圆周运动，轨迹半径为10a，设碰后B的最小速度大小为v₀，最高点速度大小为v，在最高点时由牛顿第二定律有mg=mv²/(10a)；B从最低点到最高点由动能定理可得−mg×2×10a=($\\frac{1}{2}$)mv²−($\\frac{1}{2}$)mv₀²，解得v₀=5√(2ga)。（2）A和B碰撞过程中动量守恒，设碰前A的速度大小为v₁，碰后A的速度大小为v₂，碰后B的速度大小为v₃，则有2mv₁=2mv₂+mv₃，($\\frac{1}{2}$)×2mv₁²=($\\frac{1}{2}$)×2mv₂²+($\\frac{1}{2}$)mv₃²；碰后A减速到0，有μ×2mgL=($\\frac{1}{2}$)×2mv₂²；碰后B做两周圆周运动，绳子在MN间缠绕2圈，缩短4a，在M点正下方时，离M点6a，离地面4a，此时速度大小为v₄，由功能关系得mg×4a=($\\frac{1}{2}$)mv₃²−($\\frac{1}{2}$)mv₄²；B随后做平抛运动，有4a=($\\frac{1}{2}$)gt²，L=v₄t；解得v₃=4√(5ga)。（3）设MN间距离为h，B转n圈后到达M正下方速度大小为v₅，绳缩短2nh；断开时，以M为圆心，由牛顿第二定律得12mg−mg=mv₅²/(10a−2nh)；以N为圆心，由牛顿第二定律得12mg−mg=mv₅²/[10a−2(n−$\\frac{1}{2}$)h]；从碰后到B转n圈后到达M正下方，由功能关系得mg×2nh=($\\frac{1}{2}$)mv₃²−($\\frac{1}{2}$)mv₅²；解得5a/(3n)≤h≤30a/(18n−11)（n=1，2，3，…）。绳断后，B做平抛运动，有2nh=($\\frac{1}{2}$)gt²，s=v₅t，可得s=4√[20anh−(nh)²]；由于5a/3≤nh≤30na/(18n−11)，则由数学分析可得：当nh=5a/3时，smin=20√11·a/3；当n=1时，nh=30a/7，smax=40√33·a/7。",
+   "analysis": "（1）碰后B能在竖直面内做圆周运动，轨迹半径为10a，设碰后B的最小速度大小为v₀，最高点速度大小为v，在最高点时由牛顿第二定律有mg=mv²/(10a)；B从最低点到最高点由动能定理可得−mg×2×10a=($\\frac{1}{2}$)mv²−($\\frac{1}{2}$)mv₀²，解得v₀=5$\\sqrt{2ga}$。（2）A和B碰撞过程中动量守恒，设碰前A的速度大小为v₁，碰后A的速度大小为v₂，碰后B的速度大小为v₃，则有2mv₁=2mv₂+mv₃，($\\frac{1}{2}$)×2mv₁²=($\\frac{1}{2}$)×2mv₂²+($\\frac{1}{2}$)mv₃²；碰后A减速到0，有μ×2mgL=($\\frac{1}{2}$)×2mv₂²；碰后B做两周圆周运动，绳子在MN间缠绕2圈，缩短4a，在M点正下方时，离M点6a，离地面4a，此时速度大小为v₄，由功能关系得mg×4a=($\\frac{1}{2}$)mv₃²−($\\frac{1}{2}$)mv₄²；B随后做平抛运动，有4a=($\\frac{1}{2}$)gt²，L=v₄t；解得v₃=4$\\sqrt{5ga}$。（3）设MN间距离为h，B转n圈后到达M正下方速度大小为v₅，绳缩短2nh；断开时，以M为圆心，由牛顿第二定律得12mg−mg=mv₅²/(10a−2nh)；以N为圆心，由牛顿第二定律得12mg−mg=mv₅²/[10a−2(n−$\\frac{1}{2}$)h]；从碰后到B转n圈后到达M正下方，由功能关系得mg×2nh=($\\frac{1}{2}$)mv₃²−($\\frac{1}{2}$)mv₅²；解得5a/(3n)≤h≤30a/(18n−11)（n=1，2，3，…）。绳断后，B做平抛运动，有2nh=($\\frac{1}{2}$)gt²，s=v₅t，可得s=4$\\sqrt{20anh−(nh)²}$；由于5a/3≤nh≤30na/(18n−11)，则由数学分析可得：当nh=5a/3时，smin=20√11·a/3；当n=1时，nh=30a/7，smax=40√33·a/7。",
    "answer": "(1)5√(2ga) (2)4√(5ga) (3)5a/(3n)≤h≤30a/(18n−11)（n=1，2，3，…）；smin=20√11·a/3，smax=40√33·a/7",
    "id": "2024-chongqing-physics-q15",
    "no": 15,

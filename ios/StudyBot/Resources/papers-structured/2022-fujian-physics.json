@@ -335,7 +335,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"45.0\" x2=\"130.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"235.0\" y1=\"45.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"215.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><rect x=\"130.0\" y=\"95.0\" width=\"105.0\" height=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"248.0\" y=\"110.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">活塞</text><text x=\"182.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">气体</text><line x1=\"118.0\" y1=\"95.0\" x2=\"130.0\" y2=\"95.0\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"108.0\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">a</text><line x1=\"118.0\" y1=\"145.0\" x2=\"130.0\" y2=\"145.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"108.0\" y=\"150.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">b</text></svg>"
   },
   {
-   "analysis": "平抛运动 y=$\\frac{1}{2}$gt²、x=v₀t，得 y=gx²/(2v₀²)，y 与 x² 成线性关系，斜率 k=g/(2v₀²)，故 v₀=√(g/(2k))。图线不经过原点是坐标原点标定与小球射出点不重合造成的系统误差。",
+   "analysis": "平抛运动 y=$\\frac{1}{2}$gt²、x=v₀t，得 y=gx²/(2v₀²)，y 与 x² 成线性关系，斜率 k=g/(2v₀²)，故 v₀=$\\sqrt{g/(2k)}$。图线不经过原点是坐标原点标定与小球射出点不重合造成的系统误差。",
    "answer": "(1) O₄ 点坐标 (156.0, 13.20)，图线为过各点的倾斜直线。(2) 线性。(3) v₀=√(g/(2k))。(4) 小球水平射出点未与 O 点重合（位于 O 点上方或下方），使 y 测量值整体偏大或偏小一个定值。",
    "id": "2022-fujian-physics-q11",
    "no": 11,
@@ -422,7 +422,7 @@
    "matchExcluded": true
   },
   {
-   "analysis": "(1) 由动能定理 −μmgs₀=$\\frac{1}{2}$mv²−$\\frac{1}{2}$mv₀²，得 v=√(v₀²−2μgs₀)。(2) 碰撞动量守恒 mv=2mv′，损失机械能 $\\frac{1}{2}$mv²−$\\frac{1}{2}$·2mv′²=(m/4)v²。(3) A 开始运动时弹簧弹力与 BC 对 A 的摩擦力之和等于 A 与地面最大静摩擦力：kx+2μmg=3μmg，得 kx=μmg；由能量关系 $\\frac{1}{2}$·2mv′²=$\\frac{1}{2}$kx²+W克，得 W克=(m/4)(v₀²−2μgs₀)−μ²m²g²/(2k)。",
+   "analysis": "(1) 由动能定理 −μmgs₀=$\\frac{1}{2}$mv²−$\\frac{1}{2}$mv₀²，得 v=$\\sqrt{v₀²−2μgs₀}$。(2) 碰撞动量守恒 mv=2mv′，损失机械能 $\\frac{1}{2}$mv²−$\\frac{1}{2}$·2mv′²=(m/4)v²。(3) A 开始运动时弹簧弹力与 BC 对 A 的摩擦力之和等于 A 与地面最大静摩擦力：kx+2μmg=3μmg，得 kx=μmg；由能量关系 $\\frac{1}{2}$·2mv′²=$\\frac{1}{2}$kx²+W克，得 W克=(m/4)(v₀²−2μgs₀)−μ²m²g²/(2k)。",
    "answer": "(1) √(v₀²−2μgs₀)。(2) (m/4)(v₀²−2μgs₀)。(3) (m/4)(v₀²−2μgs₀)−μ²m²g²/(2k)。",
    "id": "2022-fujian-physics-q14",
    "no": 14,

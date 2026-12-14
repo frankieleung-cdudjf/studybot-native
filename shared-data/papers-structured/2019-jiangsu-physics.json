@@ -97,15 +97,15 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"60\" y=\"55\" width=\"240\" height=\"150\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"150\" y=\"193\" width=\"60\" height=\"24\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >E</text><path d=\"M 120 55 L 132 65 L 144 45 L 156 65 L 168 45 L 180 65 L 192 45 L 204 65 L 216 45 L 240 55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >R</text><circle cx=\"300\" cy=\"105\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"300\" y1=\"105\" x2=\"322\" y2=\"82\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"315\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >S</text><circle cx=\"60\" cy=\"130\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"136\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >V</text><rect x=\"155\" y=\"105\" width=\"52\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"181\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >负载</text><line x1=\"181\" y1=\"55\" x2=\"181\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"181\" y1=\"141\" x2=\"181\" y2=\"193\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >电阻 · 电源</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">R=2 Ω</text></svg>"
   },
   {
-   "analysis": "近地点速度大于同半径圆轨道速度√(GM/r)，由机械能守恒v₁>v₂。",
+   "analysis": "近地点速度大于同半径圆轨道速度$\\sqrt{GM/r}$，由机械能守恒v₁>v₂。",
    "answer": "B",
    "id": "2019-jiangsu-physics-q04",
    "no": 4,
    "options": [
-    "A．v₁>v₂，v₁=√(GM/r)",
-    "B．v₁>v₂，v₁>√(GM/r)",
-    "C．v₁<v₂，v₁=√(GM/r)",
-    "D．v₁<v₂，v₁>√(GM/r)"
+    "A．v₁>v₂，v₁=$\\sqrt{GM/r}$",
+    "B．v₁>v₂，v₁>$\\sqrt{GM/r}$",
+    "C．v₁<v₂，v₁=$\\sqrt{GM/r}$",
+    "D．v₁<v₂，v₁>$\\sqrt{GM/r}$"
    ],
    "paperId": "2019-jiangsu-physics",
    "province": "江苏",
@@ -220,7 +220,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"95.0\" y1=\"40.0\" x2=\"95.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.6\"/><rect x=\"165.0\" y=\"75.0\" width=\"115.0\" height=\"110.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/><path d=\"M 130.0 60.0 L 134.6 60.3 L 139.1 61.2 L 143.4 62.7 L 147.5 64.7 L 151.3 67.2 L 154.7 70.3 L 157.8 73.7 L 160.3 77.5 L 162.3 81.6 L 163.8 85.9 L 164.7 90.4 L 165.0 95.0 L 164.7 99.6 L 163.8 104.1 L 162.3 108.4 L 160.3 112.5 L 157.8 116.3 L 154.7 119.7 L 151.3 122.8 L 147.5 125.3 L 143.4 127.3 L 139.1 128.8 L 134.6 129.7 L 130.0 130.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><path d=\"M 155.0 60.0 L 162.8 60.5 L 170.5 62.0 L 178.0 64.6 L 185.0 68.0 L 191.5 72.4 L 197.4 77.6 L 202.6 83.5 L 207.0 90.0 L 210.4 97.0 L 213.0 104.5 L 214.5 112.2 L 215.0 120.0 L 214.5 127.8 L 213.0 135.5 L 210.4 143.0 L 207.0 150.0 L 202.6 156.5 L 197.4 162.4 L 191.5 167.6 L 185.0 172.0 L 178.0 175.4 L 170.5 178.0 L 162.8 179.5 L 155.0 180.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"248\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">长直导线与线框</text></svg>"
   },
   {
-   "analysis": "物块能弹回说明最大弹力大于μmg；全程路程2s，克服摩擦力做功2μmgs；压缩最短到回到A点弹性势能转化为内能μmgs；初动能=2μmgs，初速度2√(μgs)。",
+   "analysis": "物块能弹回说明最大弹力大于μmg；全程路程2s，克服摩擦力做功2μmgs；压缩最短到回到A点弹性势能转化为内能μmgs；初动能=2μmgs，初速度2$\\sqrt{μgs}$。",
    "answer": "BC",
    "id": "2019-jiangsu-physics-q08",
    "no": 8,
@@ -228,7 +228,7 @@
     "A．弹簧的最大弹力为μmg",
     "B．物块克服摩擦力做的功为2μmgs",
     "C．弹簧的最大弹性势能为μmgs",
-    "D．物块在A点的初速度为√(2μgs)"
+    "D．物块在A点的初速度为$\\sqrt{2μgs}$"
    ],
    "paperId": "2019-jiangsu-physics",
    "province": "江苏",
@@ -451,7 +451,7 @@
    "matchExcluded": true
   },
   {
-   "analysis": "A减速加速度μg，v_A²=2μgL。对齐前B受摩擦力合力3μmg，a_B=3μg；对齐后整体合力2μmg，a_B′=μg。由共同速度与位移差L得v_B=2√(2μgL)。",
+   "analysis": "A减速加速度μg，v_A²=2μgL。对齐前B受摩擦力合力3μmg，a_B=3μg；对齐后整体合力2μmg，a_B′=μg。由共同速度与位移差L得v_B=2$\\sqrt{2μgL}$。",
    "answer": "（1）√(2μgL)；（2）3μg；μg；（3）2√(2μgL)",
    "id": "2019-jiangsu-physics-q15",
    "no": 15,

@@ -10,14 +10,14 @@
  },
  "questions": [
   {
-   "analysis": "万有引力提供向心力：T=2π√(r³/(GM))，E_k=GMm/(2r)，ω=√(GM/r³)，a=GM/r²。",
+   "analysis": "万有引力提供向心力：T=2π$\\sqrt{r³/(GM)}$，E_k=GMm/(2r)，ω=$\\sqrt{GM/r³}$，a=GM/r²。",
    "answer": "A",
    "id": "2019-tianjin-physics-q01",
    "no": 1,
    "options": [
-    "A．周期为2π√(r³/(GM))",
+    "A．周期为2π$\\sqrt{r³/(GM)}$",
     "B．动能为GMm/(2R)",
-    "C．角速度为√(Gm/r³)",
+    "C．角速度为$\\sqrt{Gm/r³}$",
     "D．向心加速度为GM/R²"
    ],
    "paperId": "2019-tianjin-physics",
@@ -371,7 +371,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"130.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"235.0\" y1=\"40.0\" x2=\"235.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"235.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 160.0 40.0 L 166.3 32.0 L 172.6 48.0 L 178.9 32.0 L 185.1 48.0 L 191.4 32.0 L 197.7 48.0 L 204.0 40.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><text x=\"182.0\" y=\"30.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">R</text><line x1=\"130.0\" y1=\"140.0\" x2=\"235.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"248.0\" y=\"145.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">MN</text><rect x=\"6\" y=\"4\" width=\"144\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">质量为m，电荷量为q</text></svg>"
   },
   {
-   "analysis": "离子末速v=√(2ZeU/m)，推力F₁=Nm v得N。功率P=NZeU，F=Nm v，F/P=√(2m/(ZeU))，故增大m、减小Z、减小U可增大F/P。",
+   "analysis": "离子末速v=$\\sqrt{2ZeU/m}$，推力F₁=Nm v得N。功率P=NZeU，F=Nm v，F/P=$\\sqrt{2m/(ZeU)}$，故增大m、减小Z、减小U可增大F/P。",
    "answer": "（1）F₁/√(2mZeU)；（2）F/P=√(2m/(ZeU))；（3）选用质量较大的离子、减小离子电荷量（减小Z）、降低加速电压U",
    "id": "2019-tianjin-physics-q12",
    "no": 12,

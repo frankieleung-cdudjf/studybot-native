@@ -152,7 +152,7 @@
    "year": 2026
   },
   {
-   "analysis": "分子有理化：a=1/(√(c+1)+√c)，b=1/(√c+√(c-1))。c>1 时 √(c+1)>√(c-1)，故 a 的分母较大，a<b。故选 A。原答案 A，复算一致。",
+   "analysis": "分子有理化：a=1/($\\sqrt{c+1}$+√c)，b=1/(√c+$\\sqrt{c-1}$)。c>1 时 $\\sqrt{c+1}$>$\\sqrt{c-1}$，故 a 的分母较大，a<b。故选 A。原答案 A，复算一致。",
    "answer": "A",
    "checkpointTags": [
     "比较两数（式）大小（作差法、作商法）"
@@ -169,7 +169,7 @@
    "province": "全国（专题练习）",
    "score": 5,
    "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 题型2典题2",
-   "stem": "已知 c>1，a=√(c+1)-√c，b=√c-√(c-1)，则正确的结论是（　）",
+   "stem": "已知 c>1，a=$\\sqrt{c+1}$-√c，b=√c-$\\sqrt{c-1}$，则正确的结论是（　）",
    "subject": "数学",
    "tags": [
     "必修第一册·第二章 一元二次函数、方程和不等式",
@@ -182,7 +182,7 @@
    "year": 2026
   },
   {
-   "analysis": "两式均为正，平方作差：(√a-√b)²-(√(a-b))²=2b-2√(ab)=2√b(√b-√a)<0，故 √a-√b<√(a-b)。选 B。原答案 B，复算一致。",
+   "analysis": "两式均为正，平方作差：(√a-√b)²-($\\sqrt{a-b}$)²=2b-2$\\sqrt{ab}$=2√b(√b-√a)<0，故 √a-√b<$\\sqrt{a-b}$。选 B。原答案 B，复算一致。",
    "answer": "B",
    "checkpointTags": [
     "比较两数（式）大小（作差法、作商法）"
@@ -190,16 +190,16 @@
    "id": "MOCK-V985-MATH-INEQ-PROP-7",
    "no": "7",
    "options": [
-    "A. √a-√b>√(a-b)",
-    "B. √a-√b<√(a-b)",
-    "C. √a-√b=√(a-b)",
+    "A. √a-√b>$\\sqrt{a-b}$",
+    "B. √a-√b<$\\sqrt{a-b}$",
+    "C. √a-√b=$\\sqrt{a-b}$",
     "D. 无法确定"
    ],
    "paperId": "mock-v985-math-ineq-prop",
    "province": "全国（专题练习）",
    "score": 5,
    "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 题型2巩固练习2",
-   "stem": "已知 a>b>0，则 √a-√b 与 √(a-b) 的大小关系是（　）",
+   "stem": "已知 a>b>0，则 √a-√b 与 $\\sqrt{a-b}$ 的大小关系是（　）",
    "subject": "数学",
    "tags": [
     "必修第一册·第二章 一元二次函数、方程和不等式",

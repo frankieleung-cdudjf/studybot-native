@@ -129,7 +129,7 @@
    ]
   },
   {
-   "analysis": "飞行器关闭动力后做平抛运动。飞过坑边（抵达坑口前不落地）：下落高度 H，H=$\\frac{1}{2}$gt₁²，t₁=√(2×1280/1.6)=40 s，水平位移须大于 l，v₀>l/t₁=1200/40=30 m/s。不撞坑对壁（抵达着陆线前不超过坑的远端）：下落高度 H+h，H+h=$\\frac{1}{2}$gt₂²，t₂=√(2×2880/1.6)=60 s，水平位移须小于 l+d，v₀<(l+d)/t₂=4200/60=70 m/s。故 30 m/s≤v₀≤70 m/s，只有 50 m/s 符合，选 B。",
+   "analysis": "飞行器关闭动力后做平抛运动。飞过坑边（抵达坑口前不落地）：下落高度 H，H=$\\frac{1}{2}$gt₁²，t₁=$\\sqrt{2×1280/1.6}$=40 s，水平位移须大于 l，v₀>l/t₁=1200/40=30 m/s。不撞坑对壁（抵达着陆线前不超过坑的远端）：下落高度 H+h，H+h=$\\frac{1}{2}$gt₂²，t₂=$\\sqrt{2×2880/1.6}$=60 s，水平位移须小于 l+d，v₀<(l+d)/t₂=4200/60=70 m/s。故 30 m/s≤v₀≤70 m/s，只有 50 m/s 符合，选 B。",
    "answer": "B",
    "id": "2026-guangdong-physics-q5",
    "no": 5,
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "analysis": "P、Q 在绳两端、绕中点 O 转动，半径 r₁=L₁/2=1 m，由 a₁=ω²r₁ 得 ω=√(a₁/r₁)=2 rad/s，A 正确；M、N 半径 r₂=L₂/2，由 a₂=ω²r₂ 得 L₂/2=a₂/ω²=$\\frac{1}{4}$，L₂=0.5 m，B 正确；P 的线速度 v₁=ωr₁=2×1=2 m/s，C 错误；绳对 P（或 Q）的拉力提供向心力 F₁=ma₁=4m，绳对 M（或 N）的拉力 F₂=ma₂=m，两者不相等，D 错误。故选 AB。",
+   "analysis": "P、Q 在绳两端、绕中点 O 转动，半径 r₁=L₁/2=1 m，由 a₁=ω²r₁ 得 ω=$\\sqrt{a₁/r₁}$=2 rad/s，A 正确；M、N 半径 r₂=L₂/2，由 a₂=ω²r₂ 得 L₂/2=a₂/ω²=$\\frac{1}{4}$，L₂=0.5 m，B 正确；P 的线速度 v₁=ωr₁=2×1=2 m/s，C 错误；绳对 P（或 Q）的拉力提供向心力 F₁=ma₁=4m，绳对 M（或 N）的拉力 F₂=ma₂=m，两者不相等，D 错误。故选 AB。",
    "answer": "AB",
    "id": "2026-guangdong-physics-q8",
    "no": 8,
@@ -432,7 +432,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"180.0\" cy=\"125.0\" r=\"88.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"125.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"166.0\" y=\"117.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >O</text><line x1=\"92.0\" y1=\"125.0\" x2=\"268.0\" y2=\"125.0\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"180.0\" y1=\"125.0\" x2=\"125.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"118.0\" cy=\"200.0\" r=\"14.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"118.0\" y=\"205.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >m</text><line x1=\"180.0\" y1=\"125.0\" x2=\"235.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"242.0\" cy=\"200.0\" r=\"14.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"242.0\" y=\"205.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >m</text><rect x=\"88.0\" y=\"108.0\" width=\"16.0\" height=\"34.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"256.0\" y=\"108.0\" width=\"16.0\" height=\"34.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"248.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >摆锤绳长R 挡板在水平线上</text></svg>"
   },
   {
-   "analysis": "两绳等长且夹角 90°、球与横杆距离 d，两悬点对称分布于横杆上，小球被约束在以横杆中点为圆心、半径 d 的竖直圆弧上运动（圆弧平面与电场平行），N 板处对应圆心角 θ=30°（sinθ=(d/2)/d=$\\frac{1}{2}$）。（1）缓慢移动每个时刻平衡，接触 N 瞬间沿切向：qE=mg tanθ，E=U/d，tan30°=1/√3，得 U=mgd/(√3 q)=√3 mgd/(3q)。（2）第一次碰撞 N 前瞬间，按教师版解析取电场做功 qU=($\\frac{1}{2}$)mv²，得 v²=2qU/m=2√3 gd/3。法向由牛顿第二定律：2Tcos45°=mg cosθ+qE sinθ+mv²/d=2mg/√3+2√3 mg/3=4√3 mg/3，得 T=2√6 mg/3。（3）球碰 M 后带 +q、从 M 板（圆心角 −30°，以偏向 N 为正角）静止出发，电场力大小 kqU/d=kmg/√3 指向 N。球沿圆弧运动，在圆心角 φ 处：E_k(φ)=mgd(cosφ−cos30°)+(kmgd/√3)(sinφ+sin30°)；法向由牛顿第二定律，绳不松弛（张力 T≥0）要求 2Tcos45°=mg cosφ+(kmg/√3)sinφ+mv²/d≥0，该式在 φ∈[−30°,30°] 单调递增，最小值在出发点 φ=−30° 处：2Tcos45°=mg$\\frac{3−k}{2\\sqrt{3}}$≥0，得 k≤3，结合 k>0，故 k 的取值范围为 0<k<3。最大动能位置由 dE_k/dφ=0 确定：tanφ=k/√3，φ*=arctan(k/√3)；当 0<k≤1 时 φ*≤30°（在弧上），E_{kmax}=[($\\frac{\\sqrt{3}}{6}$)k+√(1+k²/3)−$\\frac{\\sqrt{3}}{2}$]mgd；当 1<k<3 时 φ* 超出圆弧范围，最大动能在 N 板碰撞前瞬间（φ=30°），E_{kmax}=($\\frac{\\sqrt{3}}{3}$)kmgd。",
+   "analysis": "两绳等长且夹角 90°、球与横杆距离 d，两悬点对称分布于横杆上，小球被约束在以横杆中点为圆心、半径 d 的竖直圆弧上运动（圆弧平面与电场平行），N 板处对应圆心角 θ=30°（sinθ=(d/2)/d=$\\frac{1}{2}$）。（1）缓慢移动每个时刻平衡，接触 N 瞬间沿切向：qE=mg tanθ，E=U/d，tan30°=1/√3，得 U=mgd/(√3 q)=√3 mgd/(3q)。（2）第一次碰撞 N 前瞬间，按教师版解析取电场做功 qU=($\\frac{1}{2}$)mv²，得 v²=2qU/m=2√3 gd/3。法向由牛顿第二定律：2Tcos45°=mg cosθ+qE sinθ+mv²/d=2mg/√3+2√3 mg/3=4√3 mg/3，得 T=2√6 mg/3。（3）球碰 M 后带 +q、从 M 板（圆心角 −30°，以偏向 N 为正角）静止出发，电场力大小 kqU/d=kmg/√3 指向 N。球沿圆弧运动，在圆心角 φ 处：E_k(φ)=mgd(cosφ−cos30°)+(kmgd/√3)(sinφ+sin30°)；法向由牛顿第二定律，绳不松弛（张力 T≥0）要求 2Tcos45°=mg cosφ+(kmg/√3)sinφ+mv²/d≥0，该式在 φ∈[−30°,30°] 单调递增，最小值在出发点 φ=−30° 处：2Tcos45°=mg$\\frac{3−k}{2\\sqrt{3}}$≥0，得 k≤3，结合 k>0，故 k 的取值范围为 0<k<3。最大动能位置由 dE_k/dφ=0 确定：tanφ=k/√3，φ*=arctan(k/√3)；当 0<k≤1 时 φ*≤30°（在弧上），E_{kmax}=[($\\frac{\\sqrt{3}}{6}$)k+\\sqrt{1+k²/3}−$\\frac{\\sqrt{3}}{2}$]mgd；当 1<k<3 时 φ* 超出圆弧范围，最大动能在 N 板碰撞前瞬间（φ=30°），E_{kmax}=($\\frac{\\sqrt{3}}{3}$)kmgd。",
    "answer": "（1）U=√3 mgd/(3q)；（2）T=2√6 mg/3；（3）0<k<3；当 0<k≤1 时，E_k=[(√3/6)k+√(1+k²/3)−√3/2]mgd；当 1<k<3 时，E_k=(√3/3)kmgd。",
    "id": "2026-guangdong-physics-q15",
    "no": 15,

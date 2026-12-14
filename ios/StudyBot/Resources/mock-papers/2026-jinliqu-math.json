@@ -351,7 +351,7 @@
    ]
   },
   {
-   "analysis": "sin(α+π/2)=cosα=$\\frac{1}{3}$。因为 α∈(0,π)，所以 sinα=√(1-cos²α)=2$\\frac{\\sqrt{2}}{3}$，所以 tanα=sinα/cosα=(2$\\frac{\\sqrt{2}}{3}$)/($\\frac{1}{3}$)=2√2。",
+   "analysis": "sin(α+π/2)=cosα=$\\frac{1}{3}$。因为 α∈(0,π)，所以 sinα=$\\sqrt{1-cos²α}$=2$\\frac{\\sqrt{2}}{3}$，所以 tanα=sinα/cosα=(2$\\frac{\\sqrt{2}}{3}$)/($\\frac{1}{3}$)=2√2。",
    "answer": "2√2",
    "id": "2026-JLQ-MOCK-MATH-12",
    "no": 12,
@@ -466,7 +466,7 @@
    ]
   },
   {
-   "analysis": "(1) 由抛物线定义可得 |PF|=p+p/2=3p/2=3，因此 p=2，所以抛物线 C 的方程为 y²=4x，焦点 F 的坐标为 (1,0)。(2) 设直线 AB 的方程为 x=my+1，与 y²=4x 联立，消元可得 y²-4my-4=0，Δ=16(m²+1)>0。设 A(x₁,y₁)，B(x₂,y₂)，则 y₁+y₂=4m，y₁y₂=-4，所以 |AB|=√(1+m²)|y₁-y₂|=√(1+m²)·√((y₁+y₂)²-4y₁y₂)=√(1+m²)·√(16m²+16)=4(1+m²)=6，解得 m=±$\\frac{\\sqrt{2}}{2}$。所以原点 O 到直线 AB 的距离为 d=|1|/√(1+m²)=1/√($\\frac{3}{2}$)=$\\frac{\\sqrt{6}}{3}$，所以 S△OAB=$\\frac{1}{2}$·d·|AB|=√6。",
+   "analysis": "(1) 由抛物线定义可得 |PF|=p+p/2=3p/2=3，因此 p=2，所以抛物线 C 的方程为 y²=4x，焦点 F 的坐标为 (1,0)。(2) 设直线 AB 的方程为 x=my+1，与 y²=4x 联立，消元可得 y²-4my-4=0，Δ=16(m²+1)>0。设 A(x₁,y₁)，B(x₂,y₂)，则 y₁+y₂=4m，y₁y₂=-4，所以 |AB|=$\\sqrt{1+m²}$|y₁-y₂|=$\\sqrt{1+m²}$·$\\sqrt{(y₁+y₂)²-4y₁y₂}$=$\\sqrt{1+m²}$·$\\sqrt{16m²+16}$=4(1+m²)=6，解得 m=±$\\frac{\\sqrt{2}}{2}$。所以原点 O 到直线 AB 的距离为 d=|1|/$\\sqrt{1+m²}$=1/$\\sqrt{\\frac{3}{2}}$=$\\frac{\\sqrt{6}}{3}$，所以 S△OAB=$\\frac{1}{2}$·d·|AB|=√6。",
    "answer": "(1) (1,0)；(2) √6",
    "id": "2026-JLQ-MOCK-MATH-16",
    "no": 16,
@@ -506,7 +506,7 @@
    ]
   },
   {
-   "analysis": "(1) 延长 CO 交 AB 于点 E，则 E 为 AB 的中点，连接 SE。因为 O 为正 △ABC 的中心，所以 CO=2OE；又因为 CD=2DS，即 CD/DS=2，所以 CO/OE=CD/DS=2，故 OD//SE。因为 OD⊄平面 ABS，SE⊂平面 ABS，故 OD//平面 ABS。(2)(i) 由于 SA=SB，E 为 AB 的中点，故 SE⊥AB。又因为 △ABC 为等边三角形，所以 CE⊥AB。因为 SE∩CE=E，SE、CE⊂平面 SCE，所以 AB⊥平面 SCE，而 AB⊂平面 ABC，因此平面 SOC⊥平面 ABC。(ii) 方法一：因为 AB⊥平面 SCE，且 CE⊥AB，以 E 为原点，EB、EC 所在直线分别为 x、y 轴，建立空间直角坐标系，则平面 ABC 的一个法向量为 n₁=(0,0,1)。易知 O(0,√3,0)、A(-3,0,0)、C(0,3√3,0)，所以 AO=(3,√3,0)。设点 S(0,y,z)（z>0），则 |SC|²=(y-3√3)²+z²=36，|SA|²=9+y²+z²=12，解得 y=-$\\frac{\\sqrt{3}}{3}$，z=2$\\frac{\\sqrt{6}}{3}$，即点 S(0,-$\\frac{\\sqrt{3}}{3}$,2$\\frac{\\sqrt{6}}{3}$)，因此 OS=(0,-4$\\frac{\\sqrt{3}}{3}$,2$\\frac{\\sqrt{6}}{3}$)。设平面 SOA 的一个法向量为 n₂=(a,b,c)，由 n₂·AO=0、n₂·OS=0 得 3a+√3b=0，-4$\\frac{\\sqrt{3}}{3}$·b+2$\\frac{\\sqrt{6}}{3}$·c=0，取 a=1 得 n₂=(1,-√3,-√6)。设平面 SOA 与平面 ABC 的夹角为 θ，则 cosθ=|cos<n₁,n₂>|=|n₁·n₂|/(|n₁|·|n₂|)=√6/(1×√10)=$\\frac{\\sqrt{15}}{5}$，所以 sinθ=√(1-cos²θ)=$\\frac{\\sqrt{10}}{5}$，所以 tanθ=sinθ/cosθ=$\\frac{\\sqrt{6}}{3}$，故平面 SOA 与平面 ABC 夹角的正切值为 $\\frac{\\sqrt{6}}{3}$。方法二（几何法）：在平面 SOC 内作 SH⊥OC，垂足为点 H，过点 H 在平面 ABC 内作 HG⊥OA，垂足为点 G，连接 SG，则 ∠SGH 即为平面 SOA 与平面 ABC 的夹角。由 SE=√(SA²-AE²)=√3，cos∠SCE=$\\frac{SC²+CE²-SE²}{2SC·CE}$=5$\\frac{\\sqrt{3}}{9}$，得 SH=SC·sin∠SCE=2$\\frac{\\sqrt{6}}{3}$，HG=OH·sin60°=2，所以 tan∠SGH=SH/HG=$\\frac{\\sqrt{6}}{3}$。",
+   "analysis": "(1) 延长 CO 交 AB 于点 E，则 E 为 AB 的中点，连接 SE。因为 O 为正 △ABC 的中心，所以 CO=2OE；又因为 CD=2DS，即 CD/DS=2，所以 CO/OE=CD/DS=2，故 OD//SE。因为 OD⊄平面 ABS，SE⊂平面 ABS，故 OD//平面 ABS。(2)(i) 由于 SA=SB，E 为 AB 的中点，故 SE⊥AB。又因为 △ABC 为等边三角形，所以 CE⊥AB。因为 SE∩CE=E，SE、CE⊂平面 SCE，所以 AB⊥平面 SCE，而 AB⊂平面 ABC，因此平面 SOC⊥平面 ABC。(ii) 方法一：因为 AB⊥平面 SCE，且 CE⊥AB，以 E 为原点，EB、EC 所在直线分别为 x、y 轴，建立空间直角坐标系，则平面 ABC 的一个法向量为 n₁=(0,0,1)。易知 O(0,√3,0)、A(-3,0,0)、C(0,3√3,0)，所以 AO=(3,√3,0)。设点 S(0,y,z)（z>0），则 |SC|²=(y-3√3)²+z²=36，|SA|²=9+y²+z²=12，解得 y=-$\\frac{\\sqrt{3}}{3}$，z=2$\\frac{\\sqrt{6}}{3}$，即点 S(0,-$\\frac{\\sqrt{3}}{3}$,2$\\frac{\\sqrt{6}}{3}$)，因此 OS=(0,-4$\\frac{\\sqrt{3}}{3}$,2$\\frac{\\sqrt{6}}{3}$)。设平面 SOA 的一个法向量为 n₂=(a,b,c)，由 n₂·AO=0、n₂·OS=0 得 3a+√3b=0，-4$\\frac{\\sqrt{3}}{3}$·b+2$\\frac{\\sqrt{6}}{3}$·c=0，取 a=1 得 n₂=(1,-√3,-√6)。设平面 SOA 与平面 ABC 的夹角为 θ，则 cosθ=|cos<n₁,n₂>|=|n₁·n₂|/(|n₁|·|n₂|)=√6/(1×√10)=$\\frac{\\sqrt{15}}{5}$，所以 sinθ=$\\sqrt{1-cos²θ}$=$\\frac{\\sqrt{10}}{5}$，所以 tanθ=sinθ/cosθ=$\\frac{\\sqrt{6}}{3}$，故平面 SOA 与平面 ABC 夹角的正切值为 $\\frac{\\sqrt{6}}{3}$。方法二（几何法）：在平面 SOC 内作 SH⊥OC，垂足为点 H，过点 H 在平面 ABC 内作 HG⊥OA，垂足为点 G，连接 SG，则 ∠SGH 即为平面 SOA 与平面 ABC 的夹角。由 SE=$\\sqrt{SA²-AE²}$=√3，cos∠SCE=$\\frac{SC²+CE²-SE²}{2SC·CE}$=5$\\frac{\\sqrt{3}}{9}$，得 SH=SC·sin∠SCE=2$\\frac{\\sqrt{6}}{3}$，HG=OH·sin60°=2，所以 tan∠SGH=SH/HG=$\\frac{\\sqrt{6}}{3}$。",
    "answer": "(1) 证明见解析；(2)(i) 证明见解析；(ii) √6/3",
    "id": "2026-JLQ-MOCK-MATH-17",
    "no": 17,

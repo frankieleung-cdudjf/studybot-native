@@ -41,15 +41,15 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><ellipse cx=\"180\" cy=\"135\" rx=\"105\" ry=\"62\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"180\" cy=\"135\" rx=\"78\" ry=\"42\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"140.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >圆管接缝</text><ellipse cx=\"105\" cy=\"135\" rx=\"12\" ry=\"78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"133\" cy=\"135\" rx=\"12\" ry=\"78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"161\" cy=\"135\" rx=\"12\" ry=\"78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"189\" cy=\"135\" rx=\"12\" ry=\"78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"217\" cy=\"135\" rx=\"12\" ry=\"78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"245\" cy=\"135\" rx=\"12\" ry=\"78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"240.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >高频交流电源线圈</text></svg>"
   },
   {
-   "analysis": "GMm/R²=m(2π/T)²R，M=4πR³ρ/3，得T=√(3π/(Gρ))。故选A。",
+   "analysis": "GMm/R²=m(2π/T)²R，M=4πR³ρ/3，得T=$\\sqrt{3π/(Gρ)}$。故选A。",
    "answer": "A",
    "id": "2020-quanguo2-physics-q02",
    "no": 2,
    "options": [
-    "A．√(3π/(Gρ))",
-    "B．√(4π/(Gρ))",
-    "C．1/√(3πGρ)",
-    "D．1/√(4πGρ)"
+    "A．$\\sqrt{3π/(Gρ)}$",
+    "B．$\\sqrt{4π/(Gρ)}$",
+    "C．1/$\\sqrt{3πGρ}$",
+    "D．1/$\\sqrt{4πGρ}$"
    ],
    "paperId": "2020-quanguo2-physics",
    "province": "全国II卷",
@@ -341,7 +341,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"55.0\" y1=\"215.0\" x2=\"330.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"330.0\" y1=\"215.0\" x2=\"321.2\" y2=\"219.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"330.0\" y1=\"215.0\" x2=\"321.2\" y2=\"210.3\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"55.0\" y1=\"215.0\" x2=\"55.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"55.0\" y1=\"35.0\" x2=\"59.7\" y2=\"43.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"55.0\" y1=\"35.0\" x2=\"50.3\" y2=\"43.8\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"328.0\" y=\"235.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >x</text><text x=\"39.0\" y=\"43.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >y</text><text x=\"41.0\" y=\"233.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >O</text><rect x=\"150.0\" y=\"45.0\" width=\"95.0\" height=\"170.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"170.0\" y=\"80.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"170.0\" y=\"125.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"170.0\" y=\"170.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"200.0\" y=\"80.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"200.0\" y=\"125.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"200.0\" y=\"170.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"230.0\" y=\"80.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"230.0\" y=\"125.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"230.0\" y=\"170.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >×</text><text x=\"197.0\" y=\"38.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >B ⊗</text><line x1=\"60.0\" y1=\"150.0\" x2=\"150.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"141.2\" y2=\"154.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"141.2\" y2=\"145.3\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"100.0\" y=\"136.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >v₀</text><path d=\"M150.0 150.0 C155.8 144.7 174.2 127.7 185.0 118.0 C195.8 108.3 205.0 95.8 215.0 92.0 C225.0 88.2 240.0 94.5 245.0 95.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/><text x=\"197.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >0≤x≤h  B⊥纸面</text><text x=\"150.0\" y=\"235.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >0</text><text x=\"245.0\" y=\"235.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >h</text></svg>"
   },
   {
-   "analysis": "(1)Ma₁=Mg+4mg得a₁=2g；ma₂=4mg−mg得a₂=3g。(2)碰地前速度√(2gH)，弹起后管减速、球加速至共速再共同减速至最高点，得H₁=13H/25。(3)两次相对位移x₁=4H/5、x₂=4H₁/5，L≥x₁+x₂=152H/125。",
+   "analysis": "(1)Ma₁=Mg+4mg得a₁=2g；ma₂=4mg−mg得a₂=3g。(2)碰地前速度$\\sqrt{2gH}$，弹起后管减速、球加速至共速再共同减速至最高点，得H₁=13H/25。(3)两次相对位移x₁=4H/5、x₂=4H₁/5，L≥x₁+x₂=152H/125。",
    "answer": "(1)管2g，球3g；(2)13H/25；(3)L≥152H/125",
    "id": "2020-quanguo2-physics-q12",
    "no": 12,

@@ -207,15 +207,15 @@
    ]
   },
   {
-   "analysis": "A．由图（b）可知探测器探测到 Q 的亮度随时间变化的周期为 T = t₁ − t₀，则 P 的公转周期为 t₁ − t₀，A 错误；B．P 绕恒星 Q 做匀速圆周运动，由万有引力提供向心力 GMm/r² = m(4π²/T²)r，解得半径 r = ³√[GM(t₁−t₀)²/(4π²)]，B 正确；C．P 的角速度为 ω = 2π/T = 2π/(t₁−t₀)，C 错误；D．P 的加速度大小为 a = ω²r = [2π/(t₁−t₀)]²·³√[GM(t₁−t₀)²/(4π²)] = [2π/(t₁−t₀)]·³√[2πGM/(t₁−t₀)]，D 错误。故选 B。",
+   "analysis": "A．由图（b）可知探测器探测到 Q 的亮度随时间变化的周期为 T = t₁ − t₀，则 P 的公转周期为 t₁ − t₀，A 错误；B．P 绕恒星 Q 做匀速圆周运动，由万有引力提供向心力 GMm/r² = m(4π²/T²)r，解得半径 r = $\\sqrt[3]{GM(t₁−t₀)²/(4π²)}$，B 正确；C．P 的角速度为 ω = 2π/T = 2π/(t₁−t₀)，C 错误；D．P 的加速度大小为 a = ω²r = [2π/(t₁−t₀)]²·$\\sqrt[3]{GM(t₁−t₀)²/(4π²)}$ = [2π/(t₁−t₀)]·$\\sqrt[3]{2πGM/(t₁−t₀)}$，D 错误。故选 B。",
    "answer": "B",
    "id": "2023-guangdong-physics-q07",
    "no": 7,
    "options": [
     "A.周期为 2t₁ − t₀",
-    "B.半径为 ³√[GM(t₁−t₀)²/(4π²)]",
+    "B.半径为 $\\sqrt[3]{GM(t₁−t₀)²/(4π²)}$",
     "C.角速度的大小为 π/(t₁−t₀)",
-    "D.加速度的大小为 ³√[2πGM/(t₁−t₀)]"
+    "D.加速度的大小为 $\\sqrt[3]{2πGM/(t₁−t₀)}$"
    ],
    "paperId": "2023-guangdong-physics",
    "province": "广东",
@@ -460,7 +460,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"115.0,60.0 245.0,60.0 245.0,190.0 115.0,190.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/><text x=\"101.0\" y=\"54.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">a</text><text x=\"259.0\" y=\"54.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">b</text><text x=\"259.0\" y=\"206.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">c</text><text x=\"101.0\" y=\"206.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">d</text><line x1=\"255.0\" y1=\"125.0\" x2=\"305.0\" y2=\"125.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"305.0\" y1=\"125.0\" x2=\"295.8\" y2=\"128.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"305.0\" y1=\"125.0\" x2=\"295.8\" y2=\"121.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"282.0\" y=\"112.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">v</text><text x=\"180.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">R</text><rect x=\"6\" y=\"4\" width=\"131\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">t=0，t=1.2</text></svg>"
   },
   {
-   "analysis": "（1）A 在传送带上运动时的加速度 a = μg，由静止加速到与传送带共速所用的时间 t = v₀/a = v₀/(μg)。（2）B 从 M 点滑至 N 点的过程中克服阻力做的功 W = ($\\frac{1}{2}$)·2mv₀² + 2mg·3L − ($\\frac{1}{2}$)·2m(2v₀)² = 6mgL − 3mv₀²。（3）AB 碰撞过程由动量守恒定律和能量关系：2m·2v₀ = mv₁ + 2mv₂；($\\frac{1}{2}$)·2m·(2v₀)² − [($\\frac{1}{2}$)mv₁² + ($\\frac{1}{2}$)·2mv₂²] = ($\\frac{1}{4}$)·($\\frac{1}{2}$)·2m·(2v₀)²；解得 v₁ = 2v₀，v₂ = v₀（另一组 v₁ = ($\\frac{3}{2}$)v₀，v₂ = ($\\frac{5}{3}$)v₀ 舍掉）。两物体平抛运动的时间 t₁ = √(2L/g)，则 s − r = v₂t₁，s + r = v₁t₁，解得 s = ($\\frac{3}{2}$)v₀√(2L/g)。",
+   "analysis": "（1）A 在传送带上运动时的加速度 a = μg，由静止加速到与传送带共速所用的时间 t = v₀/a = v₀/(μg)。（2）B 从 M 点滑至 N 点的过程中克服阻力做的功 W = ($\\frac{1}{2}$)·2mv₀² + 2mg·3L − ($\\frac{1}{2}$)·2m(2v₀)² = 6mgL − 3mv₀²。（3）AB 碰撞过程由动量守恒定律和能量关系：2m·2v₀ = mv₁ + 2mv₂；($\\frac{1}{2}$)·2m·(2v₀)² − [($\\frac{1}{2}$)mv₁² + ($\\frac{1}{2}$)·2mv₂²] = ($\\frac{1}{4}$)·($\\frac{1}{2}$)·2m·(2v₀)²；解得 v₁ = 2v₀，v₂ = v₀（另一组 v₁ = ($\\frac{3}{2}$)v₀，v₂ = ($\\frac{5}{3}$)v₀ 舍掉）。两物体平抛运动的时间 t₁ = $\\sqrt{2L/g}$，则 s − r = v₂t₁，s + r = v₁t₁，解得 s = ($\\frac{3}{2}$)v₀$\\sqrt{2L/g}$。",
    "answer": "（1）v₀/(μg) （2）6mgL − 3mv₀² （3）(3/2)v₀√(2L/g)",
    "id": "2023-guangdong-physics-q15",
    "no": 15,

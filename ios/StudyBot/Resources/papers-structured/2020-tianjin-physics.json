@@ -331,7 +331,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"126.0\" y1=\"71.0\" x2=\"136.0\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"126.0\" y1=\"81.0\" x2=\"136.0\" y2=\"71.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"162.0\" y1=\"71.0\" x2=\"172.0\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"162.0\" y1=\"81.0\" x2=\"172.0\" y2=\"71.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"198.0\" y1=\"71.0\" x2=\"208.0\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"198.0\" y1=\"81.0\" x2=\"208.0\" y2=\"71.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"126.0\" y1=\"107.0\" x2=\"136.0\" y2=\"117.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"126.0\" y1=\"117.0\" x2=\"136.0\" y2=\"107.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"162.0\" y1=\"107.0\" x2=\"172.0\" y2=\"117.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"162.0\" y1=\"117.0\" x2=\"172.0\" y2=\"107.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"198.0\" y1=\"107.0\" x2=\"208.0\" y2=\"117.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"198.0\" y1=\"117.0\" x2=\"208.0\" y2=\"107.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"126.0\" y1=\"143.0\" x2=\"136.0\" y2=\"153.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"126.0\" y1=\"153.0\" x2=\"136.0\" y2=\"143.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"162.0\" y1=\"143.0\" x2=\"172.0\" y2=\"153.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"162.0\" y1=\"153.0\" x2=\"172.0\" y2=\"143.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"198.0\" y1=\"143.0\" x2=\"208.0\" y2=\"153.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"198.0\" y1=\"153.0\" x2=\"208.0\" y2=\"143.0\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"115.0,60.0 245.0,60.0 245.0,190.0 115.0,190.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/><text x=\"101.0\" y=\"54.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">a</text><text x=\"259.0\" y=\"54.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">b</text><text x=\"259.0\" y=\"206.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">c</text><text x=\"101.0\" y=\"206.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">d</text><rect x=\"6\" y=\"4\" width=\"287\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">t=0，B=0，t=0.1s，B=0.2T</text></svg>"
   },
   {
-   "analysis": "(1)最高点m₁g=m₁v²/l，机械能守恒得最低点速度√(5gl)，I=m₁√(5gl)。(2)粘合后恰过最高点需最低点速度√(5gl)且方向与B碰前相同，动量守恒m₂vB−m₁√(5gl)=(m₁+m₂)√(5gl)，得Ek至少5gl(2m₁+m₂)²/(2m₂)。",
+   "analysis": "(1)最高点m₁g=m₁v²/l，机械能守恒得最低点速度$\\sqrt{5gl}$，I=m₁$\\sqrt{5gl}$。(2)粘合后恰过最高点需最低点速度$\\sqrt{5gl}$且方向与B碰前相同，动量守恒m₂vB−m₁$\\sqrt{5gl}$=(m₁+m₂)$\\sqrt{5gl}$，得Ek至少5gl(2m₁+m₂)²/(2m₂)。",
    "answer": "(1)m₁√(5gl)；(2)5gl(2m₁+m₂)²/(2m₂)",
    "id": "2020-tianjin-physics-q11",
    "no": 11,
@@ -364,7 +364,7 @@
    ]
   },
   {
-   "analysis": "(1)qU=$\\frac{1}{2}$mv²，T₁=l/v=√(ml²/(2qU))。(2)qU−qEx=0，x=U/E。(3)总飞行时间与√m成正比，m₁=(t₁/t₀)²m₀。",
+   "analysis": "(1)qU=$\\frac{1}{2}$mv²，T₁=l/v=$\\sqrt{ml²/(2qU)}$。(2)qU−qEx=0，x=U/E。(3)总飞行时间与√m成正比，m₁=(t₁/t₀)²m₀。",
    "answer": "(1)√(ml²/(2qU))；(2)U/E；(3)(t₁/t₀)²m₀",
    "id": "2020-tianjin-physics-q12",
    "no": 12,
