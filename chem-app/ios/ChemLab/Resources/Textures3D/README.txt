@@ -1,4 +1,4 @@
-化境 ChemRealm 真 3D PBR 贴图目录（文件夹引用，整目录拷入 App Bundle 的 Textures3D/）
+化境ChemX 真 3D PBR 贴图目录（文件夹引用，整目录拷入 App Bundle 的 Textures3D/）
 
 命名约定（材质名 name ∈ bench, brushed_steel, cast_iron, glass, rubber,
 ceramic, cork, copper, zinc, teal_plastic, paper_label, wood）：

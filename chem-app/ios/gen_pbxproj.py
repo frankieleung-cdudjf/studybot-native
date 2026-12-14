@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate chem-app/ios/ChemLab.xcodeproj (Xcode 16, iOS 18, SwiftUI).
 
-化境 ChemRealm 独立工程，做法与仓库 ios/gen_pbxproj.py 一致：
+化境ChemX 独立工程，做法与仓库 ios/gen_pbxproj.py 一致：
 确定性 UUID（key 的 sha1）、经典 group（不用 synchronised groups）。
 同时生成共享 scheme（xcshareddata/xcschemes/ChemLab.xcscheme），
 保证 CI 上 xcodebuild -scheme ChemLab 可用。
@@ -11,6 +11,9 @@
 真 3D PBR 贴图目录 ChemLab/Resources/Textures3D/ 以文件夹引用打包
 （整目录拷入 Bundle/Textures3D/，命名约定见该目录 README.txt；
 贴图缺失时材质回退纯色，不崩溃）。
+真 3D OBJ 模型目录 ChemLab/Resources/Models3D/ 同样以文件夹引用打包
+（20 件 .obj + materials.mtl，整目录拷入 Bundle/Models3D/；
+模型缺失时仪器回退程序化建模，不崩溃）。
 """
 import hashlib
 import os
@@ -27,11 +30,13 @@ SWIFT_FILES = [
     "ReactionsView.swift", "FormulasView.swift", "CalculatorView.swift",
     "PeriodicTableView.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
     "Molecule3D.swift", "Experiment3D.swift", "VirtualLab.swift",
-    "True3DEngine.swift", "Apparatus3D.swift", "SceneControllers3D.swift",
+    "True3DEngine.swift", "Apparatus3D.swift", "ObjModels3D.swift",
+    "SceneControllers3D.swift",
     "ChemCalculators.swift", "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift",
 ]
 RESOURCE_FILES = ["chem-data.json"]  # 位于 ChemLab/Resources/
 TEXTURES_DIR = "Textures3D"  # ChemLab/Resources/Textures3D/ 文件夹引用（PBR 贴图）
+MODELS_DIR = "Models3D"  # ChemLab/Resources/Models3D/ 文件夹引用（OBJ 模型）
 
 
 def uid(key: str) -> str:
@@ -62,6 +67,8 @@ res_builds = {f: uid("build:res:" + f) for f in RESOURCE_FILES}
 
 P_TEXTURES = uid("ref:Textures3D")
 P_TEXTURES_BUILD = uid("build:Textures3D")
+P_MODELS = uid("ref:Models3D")
+P_MODELS_BUILD = uid("build:Models3D")
 P_INFO = uid("ref:Info.plist")
 P_ASSETS = uid("ref:Assets.xcassets")
 P_ASSETS_BUILD = uid("build:Assets.xcassets")
@@ -83,6 +90,8 @@ if not os.path.isdir(os.path.join(APP, "Assets.xcassets")):
     missing.append("Assets.xcassets")
 if not os.path.isdir(os.path.join(RES, TEXTURES_DIR)):
     missing.append("Resources/" + TEXTURES_DIR)
+if not os.path.isdir(os.path.join(RES, MODELS_DIR)):
+    missing.append("Resources/" + MODELS_DIR)
 if missing:
     print("MISSING:", missing)
     sys.exit(1)
@@ -108,6 +117,7 @@ for f in RESOURCE_FILES:
     out.append(buildfile(res_builds[f], res_refs[f]))
 out.append(buildfile(P_ASSETS_BUILD, P_ASSETS))
 out.append(buildfile(P_TEXTURES_BUILD, P_TEXTURES))
+out.append(buildfile(P_MODELS_BUILD, P_MODELS))
 out.append(buildfile(P_LAUNCH_BUILD, P_LAUNCH))
 
 # PBXFileReference
@@ -124,6 +134,9 @@ out.append(f"\t\t{P_ASSETS} = {{isa = PBXFileReference; "
 out.append(f"\t\t{P_TEXTURES} = {{isa = PBXFileReference; "
            f"lastKnownFileType = folder; name = {TEXTURES_DIR}; "
            f"path = {TEXTURES_DIR}; sourceTree = \"<group>\"; }};\n")
+out.append(f"\t\t{P_MODELS} = {{isa = PBXFileReference; "
+           f"lastKnownFileType = folder; name = {MODELS_DIR}; "
+           f"path = {MODELS_DIR}; sourceTree = \"<group>\"; }};\n")
 out.append(f"\t\t{P_APP_REF} = {{isa = PBXFileReference; "
            f"explicitFileType = wrapper.application; includeInIndex = 0; "
            f"path = ChemLab.app; sourceTree = BUILT_PRODUCTS_DIR; }};\n")
@@ -145,7 +158,7 @@ app_children = ",\n".join(
        f"\t\t\t\t{P_ASSETS}", f"\t\t\t\t{P_RES_GROUP}"]
 )
 res_children = ",\n".join([f"\t\t\t\t{res_refs[f]}" for f in RESOURCE_FILES]
-                           + [f"\t\t\t\t{P_TEXTURES}"])
+                           + [f"\t\t\t\t{P_TEXTURES}", f"\t\t\t\t{P_MODELS}"])
 out.append(f"""\t\t{P_MAIN_GROUP} = {{
 \t\t\tisa = PBXGroup;
 \t\t\tchildren = (
@@ -235,7 +248,8 @@ out.append(f"""\t\t{P_PROJECT} = {{
 # PBXResourcesBuildPhase
 res_files = ",\n".join(
     [f"\t\t\t\t{res_builds[f]}" for f in RESOURCE_FILES]
-    + [f"\t\t\t\t{P_TEXTURES_BUILD}", f"\t\t\t\t{P_ASSETS_BUILD}",
+    + [f"\t\t\t\t{P_TEXTURES_BUILD}", f"\t\t\t\t{P_MODELS_BUILD}",
+       f"\t\t\t\t{P_ASSETS_BUILD}",
        f"\t\t\t\t{P_LAUNCH_BUILD}"]
 )
 out.append(f"""\t\t{P_RESOURCES} = {{

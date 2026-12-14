@@ -1,0 +1,204 @@
+# 化境ChemX 运行时材质库（原创程序化 PBR 贴图）
+# map_Pr=粗糙度 map_Pm=金属度 norm=切线空间法线(OpenGL Y+)
+
+newmtl bench
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/bench_albedo.png
+norm ../textures/bench_normal.png
+map_Pr ../textures/bench_roughness.png
+
+newmtl brushed_steel
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/brushed_steel_albedo.png
+norm ../textures/brushed_steel_normal.png
+map_Pr ../textures/brushed_steel_roughness.png
+map_Pm ../textures/brushed_steel_metalness.png
+
+newmtl cast_iron
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/cast_iron_albedo.png
+norm ../textures/cast_iron_normal.png
+map_Pr ../textures/cast_iron_roughness.png
+map_Pm ../textures/cast_iron_metalness.png
+
+newmtl glass
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.22
+illum 2
+map_Kd ../textures/glass_albedo.png
+norm ../textures/glass_normal.png
+map_Pr ../textures/glass_roughness.png
+
+newmtl frosted_glass
+Ka 0.050 0.050 0.050
+Kd 0.960 0.980 0.980
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.48
+illum 2
+map_Kd ../textures/glass_albedo.png
+norm ../textures/glass_normal.png
+map_Pr ../textures/glass_roughness.png
+
+newmtl amber_glass
+Ka 0.050 0.050 0.050
+Kd 0.420 0.200 0.045
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.38
+illum 2
+map_Kd ../textures/glass_albedo.png
+norm ../textures/glass_normal.png
+map_Pr ../textures/glass_roughness.png
+
+newmtl rubber
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/rubber_albedo.png
+norm ../textures/rubber_normal.png
+map_Pr ../textures/rubber_roughness.png
+
+newmtl ceramic
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/ceramic_albedo.png
+norm ../textures/ceramic_normal.png
+map_Pr ../textures/ceramic_roughness.png
+
+newmtl cork
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/cork_albedo.png
+norm ../textures/cork_normal.png
+map_Pr ../textures/cork_roughness.png
+
+newmtl copper
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/copper_albedo.png
+norm ../textures/copper_normal.png
+map_Pr ../textures/copper_roughness.png
+map_Pm ../textures/copper_metalness.png
+
+newmtl zinc
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/zinc_albedo.png
+norm ../textures/zinc_normal.png
+map_Pr ../textures/zinc_roughness.png
+map_Pm ../textures/zinc_metalness.png
+
+newmtl teal_plastic
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/teal_plastic_albedo.png
+norm ../textures/teal_plastic_normal.png
+map_Pr ../textures/teal_plastic_roughness.png
+
+newmtl paper_label
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/paper_label_albedo.png
+norm ../textures/paper_label_normal.png
+map_Pr ../textures/paper_label_roughness.png
+
+newmtl wood
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/wood_albedo.png
+norm ../textures/wood_normal.png
+map_Pr ../textures/wood_roughness.png
+
+newmtl liquid_blue
+Ka 0.050 0.050 0.050
+Kd 0.100 0.340 0.780
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.58
+illum 2
+map_Kd ../textures/glass_albedo.png
+norm ../textures/glass_normal.png
+map_Pr ../textures/glass_roughness.png
+
+newmtl liquid_amber
+Ka 0.050 0.050 0.050
+Kd 0.720 0.420 0.100
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.62
+illum 2
+map_Kd ../textures/glass_albedo.png
+norm ../textures/glass_normal.png
+map_Pr ../textures/glass_roughness.png
+
+newmtl dark_marking
+Ka 0.050 0.050 0.050
+Kd 0.550 0.550 0.580
+Ks 0.350 0.350 0.350
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/rubber_albedo.png
+norm ../textures/rubber_normal.png
+map_Pr ../textures/rubber_roughness.png
+
+newmtl mercury_red
+Ka 0.050 0.050 0.050
+Kd 0.780 0.050 0.045
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.92
+illum 2
+map_Kd ../textures/glass_albedo.png
+norm ../textures/glass_normal.png
+map_Pr ../textures/glass_roughness.png

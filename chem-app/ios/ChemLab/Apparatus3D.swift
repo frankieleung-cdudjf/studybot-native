@@ -369,6 +369,8 @@ func reagentColor(_ name: String, fallback: UInt32) -> (UInt32, CGFloat) {
 
 extension ApparatusBuilder {
     func buildKind() {
+        // OBJ 模型优先（20 件映射）；资产缺失/语义变体回退程序化建模
+        if buildObjKind() { return }
         switch comp.kind {
         case .beaker, .gasJar: buildBeaker()
         case .testTube: buildTestTube()
@@ -398,6 +400,307 @@ extension ApparatusBuilder {
         case .tool: buildTool()
         case .solidPile: buildSolidPile()
         }
+    }
+
+
+    /// 语义变体不走 OBJ（程序化版有专属造型）：水槽/激光笔/秒表/量筒等
+    var objExcluded: Bool {
+        switch comp.kind {
+        case .beaker: return name.contains("水槽") || name.contains("层析缸")
+        case .lamp: return name.contains("激光") || name.contains("光源")
+        case .balance: return name.contains("秒表") || name.contains("计算器")
+        case .dropper: return name.contains("量筒") || name.contains("注射器")
+            || name.contains("移液")
+        default: return false
+        }
+    }
+
+    /**
+     OBJ 本体 + 程序化动态叠加：液体（液面/颜色动画）、火焰粒子、滴液、
+     温度计液柱、银镜、沉淀、析出层、气体充填、支架/接收瓶与程序化版
+     一致；液体尺寸按 OBJ 归一化后内腔估算（真实比例较程序化版更细长）。
+     归一化：按包围盒高度缩放至 targetHeight，底面落 liftY（冷凝管以
+     中心为枢轴倾斜）。材质逐件克隆并登记高亮。成功返回 true。
+     */
+    func buildObjKind() -> Bool {
+        if objExcluded { return false }
+        guard let spec = ObjCatalog.spec(comp.kind),
+              let template = ObjModelStore.template(file: spec.file,
+                                                    hideGroups: spec.hideGroups)
+        else { return false }
+        let amber = name.contains("棕") || name.contains("溴") || name.contains("碘")
+            || name.contains("硝酸银") || name.contains("浓硝酸")
+        let clearBottle = comp.kind == .bottle && !amber
+
+        // 本体：clone 模板（共享几何），几何浅拷贝后换独立材质克隆
+        let objNode = template.node.clone()
+        var matByName: [String: SCNMaterial] = [:]
+        objNode.enumerateChildNodes { node, _ in
+            guard let geo = node.geometry else { return }
+            let copy = (geo.copy() as? SCNGeometry) ?? geo
+            copy.materials = geo.materials.map { placeholder in
+                var matName = placeholder.name ?? "glass"
+                if clearBottle, matName == "amber_glass" { matName = "glass" }
+                if !ObjCatalog.knownMaterials.contains(matName) { matName = "glass" }
+                if let existing = matByName[matName] { return existing }
+                let m = Chem3D.clone(Chem3D.material(matName))
+                matByName[matName] = m
+                build.materials.append((m, matName == "glass" ? 0.22 : 1.0))
+                return m
+            }
+            node.geometry = copy
+            let names = copy.materials.compactMap { $0.name }
+            if names.contains(where: { ["glass", "amber_glass", "frosted_glass"].contains($0) }) {
+                node.castsShadow = false
+                node.renderingOrder = 10
+            } else if names.contains(where: { $0.hasPrefix("liquid_") || $0 == "mercury_red" }) {
+                node.castsShadow = false
+                node.renderingOrder = 6
+            }
+        }
+        let scale = spec.targetHeight / template.heightM
+        objNode.scale = v3(scale, scale, scale)
+        let centerPivot = comp.kind == .condenser
+        objNode.position = v3(0, centerPivot
+            ? -(template.minY + template.maxY) / 2 * scale
+            : -template.minY * scale, 0)
+        let g = SCNNode()
+        g.position = v3(spec.offsetX, spec.liftY, 0)
+        g.eulerAngles = v3(0, 0, spec.tiltZ)
+        g.addChildNode(objNode)
+        add(g)
+        build.height = spec.labelHeight
+
+        let (mainHex, mainAlpha) = comp.isMain
+            ? (liquidHex, CGFloat(0.86))
+            : reagentColor(name, fallback: liquidHex)
+        switch comp.kind {
+        case .beaker:
+            liquid(interior: [(0.48, 0.06), (0.48, 1.12)], maxLevel: 1.04,
+                   hex: mainHex, alpha: mainAlpha, parent: g)
+        case .gasJar:
+            liquid(interior: [(0.33, 0.07), (0.33, 1.20)], maxLevel: 1.12,
+                   hex: mainHex, alpha: mainAlpha, parent: g)
+            let gas = LiquidHandle(hex: liquidHex, alpha: 0.34)
+            gas.configureLathe(interior: [(0.32, 0.10), (0.32, 1.28)], maxLevel: 1.24)
+            gas.setFill(0, force: true)
+            gas.node.renderingOrder = 7
+            add(gas.node, to: g)
+            build.gasLiquid = gas
+        case .testTube:
+            let ring = add(NodeKit.node(GeoCache.torus(ring: 0.20, pipe: 0.055),
+                                        wood, at: Vec3(x: 0, y: 0.10, z: 0)))
+            ring.eulerAngles = v3(.pi / 2, 0, 0)
+            cyl(Vec3(x: -0.20, y: 0, z: 0), Vec3(x: -0.20, y: 0.10, z: 0), 0.04, wood)
+            cyl(Vec3(x: 0.20, y: 0, z: 0), Vec3(x: 0.20, y: 0.10, z: 0), 0.04, wood)
+            liquid(interior: [(0.08, 0.10), (0.12, 0.24), (0.12, 1.45)],
+                   maxLevel: 1.35, hex: mainHex, alpha: mainAlpha, parent: g)
+            let mirror = Chem3D.clone(Chem3D.colorMaterial(0xF1F5F9, roughness: 0.12,
+                                                           alpha: 0.9, emissive: 0.25))
+            mirror.transparency = 0
+            mirror.blendMode = .alpha
+            let mirrorNode = lathe([(0.135, 0.30), (0.135, 1.30)], mirror,
+                                   parent: g, shadow: false)
+            mirrorNode.renderingOrder = 4
+            build.mirrorMaterial = mirror
+        case .conical:
+            liquid(interior: [(0.38, 0.07), (0.40, 0.17), (0.27, 0.69), (0.19, 0.95)],
+                   maxLevel: 0.87, hex: mainHex, alpha: mainAlpha, parent: g)
+        case .roundFlask, .distillFlask:
+            let ring = add(NodeKit.node(GeoCache.torus(ring: 0.44, pipe: 0.04),
+                                        iron, at: Vec3(x: 0, y: 0.34, z: 0)))
+            ring.eulerAngles = v3(.pi / 2, 0, 0)
+            for i in 0..<3 {
+                let a = Double(i) / 3 * 2 * .pi + 0.5
+                cyl(Vec3(x: cos(a) * 0.44, y: 0.34, z: sin(a) * 0.44),
+                    Vec3(x: cos(a) * 0.58, y: 0, z: sin(a) * 0.58), 0.035, iron)
+            }
+            liquid(interior: [(0.25, 0.12), (0.48, 0.32), (0.54, 0.62), (0.44, 0.92)],
+                   maxLevel: 0.86, hex: mainHex, alpha: mainAlpha, parent: g)
+            if comp.kind == .distillFlask {
+                tubePath([Vec3(x: 0.18, y: 1.62, z: 0), Vec3(x: 0.70, y: 1.38, z: 0),
+                          Vec3(x: 1.02, y: 0.95, z: 0), Vec3(x: 1.14, y: 0.68, z: 0)],
+                         0.10, glass, parent: g)
+                cyl(Vec3(x: 0, y: 1.52, z: 0), Vec3(x: 0, y: 2.58, z: 0), 0.042,
+                    glass, parent: g)
+                sphere(0.07, color(0xDC2626, roughness: 0.3, emissive: 0.25),
+                       at: Vec3(x: 0, y: 1.50, z: 0), parent: g)
+                cyl(Vec3(x: 0, y: 1.52, z: 0), Vec3(x: 0, y: 2.18, z: 0), 0.02,
+                    color(0xDC2626, roughness: 0.35), parent: g)
+            }
+        case .volumetric:
+            liquid(interior: [(0.33, 0.07), (0.45, 0.29), (0.46, 0.53),
+                              (0.35, 0.83), (0.11, 1.09), (0.11, 1.85)],
+                   maxLevel: 1.78, hex: liquidHex, alpha: 0.7, parent: g)
+            bottleLabel(radius: 0.47, y: 0.48, text: "容量瓶", parent: g)
+        case .burette:
+            box(Vec3(x: 1.05, y: 0.10, z: 0.68), iron, at: Vec3(x: -0.10, y: 0.05, z: -0.30))
+            cyl(Vec3(x: -0.42, y: 0.08, z: -0.30), Vec3(x: -0.42, y: 2.55, z: -0.30),
+                0.05, steel)
+            box(Vec3(x: 0.18, y: 0.18, z: 0.18), color(0xF59E0B, roughness: 0.5),
+                at: Vec3(x: -0.42, y: 1.95, z: -0.30))
+            cyl(Vec3(x: -0.42, y: 1.95, z: -0.30), Vec3(x: 0.02, y: 1.95, z: -0.05),
+                0.04, steel)
+            let clamp = add(NodeKit.node(GeoCache.torus(ring: 0.11, pipe: 0.032),
+                                         steel, at: Vec3(x: 0, y: 1.95, z: 0)))
+            clamp.eulerAngles = v3(.pi / 2, 0, 0)
+            liquid(interior: [(0.030, 0.55), (0.050, 0.80), (0.050, 2.42)],
+                   maxLevel: 2.35, hex: liquidHex, alpha: 0.8, parent: g, fill: 0.85)
+            let drop = sphere(0.05, color(liquidHex, roughness: 0.1, alpha: 0.9,
+                                          emissive: 0.2),
+                              at: Vec3(x: 0, y: 0.24, z: 0))
+            drop.scale = v3(0.8, 1.25, 0.8)
+            build.drop = drop
+        case .funnel, .sepFunnel:
+            ringStand(height: comp.kind == .sepFunnel ? 1.05 : 1.35)
+            let recv = SCNNode(); add(recv)
+            lathe([(0.001, 0), (0.40, 0), (0.44, 0.05), (0.44, 0.72),
+                   (0.47, 0.78), (0.38, 0.78), (0.38, 0.10), (0.001, 0.06)],
+                  glass, parent: recv, shadow: false)
+            liquid(interior: [(0.36, 0.07), (0.36, 0.66)], maxLevel: 0.60,
+                   hex: liquidHex, alpha: 0.7, parent: recv, fill: 0.4)
+            if comp.kind == .sepFunnel {
+                liquid(interior: [(0.12, 0.63), (0.30, 0.87), (0.32, 1.11), (0.25, 1.35)],
+                       maxLevel: 1.29, hex: liquidHex, alpha: 0.85, parent: g)
+                let upper = LiquidHandle(hex: 0xFDE68A, alpha: 0.55)
+                upper.configureLathe(interior: [(0.30, 1.11), (0.25, 1.35), (0.16, 1.55)],
+                                     maxLevel: 1.50)
+                upper.setFill(0.55, force: true)
+                add(upper.node, to: g)
+                build.liquids.append(upper)
+            } else {
+                lathe([(0.03, 0.83), (0.40, 1.39), (0.42, 1.42), (0.05, 0.87)],
+                      paper, parent: g, shadow: false)
+                let film = LiquidHandle(hex: liquidHex, alpha: 0.75)
+                film.configureLathe(interior: [(0.05, 0.87), (0.22, 1.11), (0.33, 1.29)],
+                                    maxLevel: 1.25)
+                film.setFill(0.6, force: true)
+                add(film.node, to: g)
+                build.liquids.append(film)
+            }
+        case .bottle:
+            liquid(interior: [(0.30, 0.07), (0.30, 0.86)], maxLevel: 0.80,
+                   hex: mainHex, alpha: mainAlpha, parent: g)
+            bottleLabel(radius: 0.345, y: 0.52, text: name, parent: g)
+            if name.contains("洗气瓶") {
+                tubePath([Vec3(x: -0.12, y: 2.10, z: 0), Vec3(x: -0.12, y: 0.28, z: 0)],
+                         0.052, glass, parent: g, smooth: false)
+                tubePath([Vec3(x: 0.14, y: 1.35, z: 0), Vec3(x: 0.14, y: 1.98, z: 0),
+                          Vec3(x: 0.55, y: 2.05, z: 0)], 0.052, glass, parent: g)
+                build.height = 2.45
+            }
+        case .condenser:
+            box(Vec3(x: 1.0, y: 0.10, z: 0.66), iron, at: Vec3(x: -0.55, y: 0.05, z: -0.36))
+            cyl(Vec3(x: -0.85, y: 0.08, z: -0.36), Vec3(x: -0.85, y: 2.15, z: -0.36),
+                0.05, steel)
+            cyl(Vec3(x: -0.85, y: 1.72, z: -0.36), Vec3(x: -0.30, y: 1.66, z: -0.05),
+                0.04, steel)
+            box(Vec3(x: 0.17, y: 0.17, z: 0.17), color(0xF59E0B, roughness: 0.5),
+                at: Vec3(x: -0.85, y: 1.72, z: -0.36))
+            var dripSpec = ParticleKit.Spec()
+            dripSpec.birthRate = 26
+            dripSpec.lifeSpan = 1.5
+            dripSpec.velocity = 1.15
+            dripSpec.velocityVariation = 0.3
+            dripSpec.direction = SCNVector3(0, -1, 0)
+            dripSpec.spreading = 6
+            dripSpec.size = 0.055
+            dripSpec.sizeVariation = 0.02
+            dripSpec.color = uiColor(0xBAE6FD, alpha: 0.9)
+            dripSpec.image = ParticleKit.bubble()
+            dripSpec.emitterRadius = 0.07
+            let drip = ParticleKit.system(dripSpec)
+            let emitter = SCNNode()
+            emitter.position = v3(0, 1.25, 0)
+            emitter.addParticleSystem(drip)
+            g.addChildNode(emitter)
+            build.particles.append((drip, 26, "drip"))
+            let recv = SCNNode(); recv.position = v3(1.05, 0, 0.10); add(recv)
+            lathe([(0.001, 0), (0.42, 0), (0.47, 0.05), (0.23, 0.66), (0.23, 0.92),
+                   (0.26, 0.98), (0.18, 0.98), (0.18, 0.68), (0.40, 0.10), (0.001, 0.06)],
+                  glass, parent: recv, shadow: false)
+            liquid(interior: [(0.36, 0.07), (0.30, 0.40)], maxLevel: 0.36,
+                   hex: liquidHex, alpha: 0.7, parent: recv, fill: 0.45)
+        case .lamp:
+            liquid(interior: [(0.31, 0.06), (0.33, 0.20), (0.26, 0.44)],
+                   maxLevel: 0.42, hex: 0x38BDF8, alpha: 0.55, parent: g, fill: 0.75)
+            let flame = FlameHandle(scale: name.contains("喷灯") ? 1.35 : 1.0)
+            flame.node.position = v3(0, 1.04, 0)
+            g.addChildNode(flame.node)
+            flame.setIntensity(heating ? 1 : 0)
+            build.flame = flame
+        case .crucible:
+            let ring = add(NodeKit.node(GeoCache.torus(ring: 0.34, pipe: 0.045),
+                                        ceramic, at: Vec3(x: 0, y: 0.48, z: 0)))
+            ring.eulerAngles = v3(.pi / 2, 0, 0)
+            for i in 0..<3 {
+                let a = Double(i) / 3 * 2 * .pi + 0.5
+                cyl(Vec3(x: cos(a) * 0.34, y: 0.48, z: sin(a) * 0.34),
+                    Vec3(x: cos(a) * 0.52, y: 0, z: sin(a) * 0.52), 0.035, iron)
+            }
+            lathe([(0.30, 0.08), (0.20, 0.18), (0.001, 0.24)],
+                  color(liquidHex, roughness: 0.9), parent: g)
+            if heating {
+                let glow = sphere(0.30, color(0xF97316, roughness: 1, alpha: 0.4,
+                                              emissive: 1.5),
+                                  at: Vec3(x: 0, y: 0.32, z: 0), parent: g)
+                glow.castsShadow = false
+                glow.renderingOrder = 8
+            }
+        case .dish:
+            liquid(interior: [(0.32, 0.06), (0.46, 0.18), (0.54, 0.28)],
+                   maxLevel: 0.26, hex: liquidHex, alpha: 0.8, parent: g)
+            let crystals = SCNNode(); add(crystals)
+            for i in 0..<14 {
+                let a = seeded(i, 3) * 2 * .pi
+                let rr = seeded(i, 4) * 0.36
+                let chunk = box(Vec3(x: 0.10, y: 0.07, z: 0.10),
+                                color(liquidHex, roughness: 0.25, emissive: 0.18),
+                                at: Vec3(x: cos(a) * rr, y: 0.13, z: sin(a) * rr),
+                                parent: crystals)
+                chunk.eulerAngles = v3(seeded(i, 5), seeded(i, 6) * 3, seeded(i, 7))
+            }
+            crystals.scale = v3(0.4, 0.4, 0.4)
+            build.sediment = crystals
+        case .thermometer:
+            // 液柱包装节点：控制器按 scale.y/position 动画（与程序化版同约定）
+            let column = SCNNode()
+            let inner = NodeKit.cylinderBetween(Vec3(x: 0, y: 0, z: 0),
+                                                Vec3(x: 0, y: 1, z: 0), radius: 0.022,
+                                                mat: color(0xDC2626, roughness: 0.3,
+                                                           emissive: 0.35))
+            column.addChildNode(inner)
+            column.position = v3(-0.02, 0.68, 0)
+            add(column, to: g)
+            build.column = column
+            box(Vec3(x: 0.62, y: 0.08, z: 0.5), wood, at: Vec3(x: 0, y: 0.04, z: 0))
+        case .dropper:
+            liquid(interior: [(0.025, 0.18), (0.045, 0.55), (0.045, 1.20)],
+                   maxLevel: 1.15, hex: liquidHex, alpha: 0.85, parent: g)
+            let drop = sphere(0.05, color(liquidHex, roughness: 0.1, alpha: 0.9,
+                                          emissive: 0.2),
+                              at: Vec3(x: 0, y: -0.10, z: 0), parent: g)
+            drop.scale = v3(0.8, 1.3, 0.8)
+            build.drop = drop
+        case .mortar:
+            lathe([(0.36, 0.30), (0.24, 0.42), (0.001, 0.48)],
+                  color(liquidHex, roughness: 0.95), parent: g)
+        case .cell:
+            let liquidHandle = LiquidHandle(hex: liquidHex, alpha: 0.78)
+            liquidHandle.configureBox(baseY: 0.06, width: 0.94, depth: 0.94,
+                                      maxHeight: 0.84)
+            liquidHandle.setFill(0.72, force: true)
+            add(liquidHandle.node, to: g)
+            build.liquids.append(liquidHandle)
+            let deposit = box(Vec3(x: 0.05, y: 0.70, z: 0.55),
+                              color(0xD97706, roughness: 0.55, metalness: 0.85),
+                              at: Vec3(x: 0.30, y: 0.48, z: 0), parent: g)
+            deposit.scale = v3(1, 0.15, 1)
+            build.deposit = deposit
+        default:
+            break // stand/balance：OBJ 本体即完整装置
+        }
+        return true
     }
 
     /// 双壁烧杯/集气瓶/水槽/层析缸
@@ -1746,38 +2049,20 @@ enum ApparatusFactory {
         builder.buildKind()
         return builder.build
     }
-    /// 仪器单位高度（标签定位用，与构建器内 height 一致的粗估）
+    /// 仪器单位高度（标签定位用）：OBJ 仪器取 ObjCatalog，其余程序化估高
     static func approxHeight(_ kind: ApparatusKind) -> Double {
+        if let spec = ObjCatalog.spec(kind) { return spec.labelHeight }
         switch kind {
-        case .burette: return 2.95
-        case .condenser: return 2.6
-        case .volumetric: return 2.55
-        case .distillFlask: return 2.95
-        case .roundFlask: return 2.45
-        case .stand: return 2.75
-        case .lamp: return 2.35
-        case .cell: return 2.35
-        case .sepFunnel: return 2.35
-        case .thermometer: return 2.45
-        case .testTube: return 1.95
-        case .conical: return 1.72
-        case .beaker, .gasJar: return 1.45
-        case .bottle: return 1.85
-        case .funnel: return 1.95
         case .electrode: return 2.1
-        case .dropper: return 2.1
         case .waterBath: return 1.75
-        case .crucible: return 1.55
         case .modelBalls: return 1.85
         case .card: return 1.75
         case .meter: return 1.5
-        case .balance: return 1.15
         case .power: return 1.3
         case .tube, .wire: return 1.55
-        case .mortar: return 1.15
-        case .dish: return 0.75
         case .tool: return 1.7
         case .solidPile: return 1.0
+        default: return 1.75
         }
     }
 }

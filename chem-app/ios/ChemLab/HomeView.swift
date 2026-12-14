@@ -35,7 +35,7 @@ struct HomeView: View {
             .padding(.vertical, 14)
         }
         .pageBackground()
-        .navigationTitle("化境 ChemRealm")
+        .navigationTitle("化境ChemX")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 NavigationLink {
@@ -45,7 +45,7 @@ struct HomeView: View {
                         .frame(width: 44, height: 44)
                         .contentShape(Rectangle())
                 }
-                .accessibilityLabel("关于化境 ChemRealm")
+                .accessibilityLabel("关于化境ChemX")
             }
         }
         .navigationDestination(isPresented: $showResults) {
@@ -61,7 +61,7 @@ struct HomeView: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .top) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("化境 ChemRealm · 高中化学")
+                    Text("化境ChemX · 高中化学")
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(.white.opacity(0.85))
                     Text("化合物、实验、方程式\n一本手册全搞定")

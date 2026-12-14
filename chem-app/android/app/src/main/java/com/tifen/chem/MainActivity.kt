@@ -216,7 +216,7 @@ private fun routeTitle(route: Route): String = when (route) {
     is Route.CompoundDetail -> "化合物详情"
     is Route.ExperimentDetail -> "实验详情"
     is Route.ElementDetail -> "元素详情"
-    else -> "化境 ChemRealm"
+    else -> "化境ChemX"
 }
 
 @Composable

@@ -33,6 +33,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -169,7 +170,8 @@ fun ExperimentSceneCanvas(
     onZoom: ((Float) -> Unit)? = null,
     onPan: ((Float, Float) -> Unit)? = null
 ) {
-    val scene = remember(item.id) { buildExperimentScene(item, config) }
+    val assets = LocalContext.current.assets
+    val scene = remember(item.id) { buildExperimentScene(item, config, assets) }
     val heating = config.template in listOf("heating", "distillation", "flame") ||
         item.apparatus.any { it.contains("酒精灯") || it.contains("喷灯") }
     GlSceneView(

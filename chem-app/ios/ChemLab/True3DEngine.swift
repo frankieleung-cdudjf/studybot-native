@@ -59,8 +59,23 @@ enum Chem3D {
     private static var materialCache: [String: SCNMaterial] = [:]
     static func material(_ name: String) -> SCNMaterial {
         if let m = materialCache[name] { return m }
-        let spec: (hex: UInt32, roughness: CGFloat, metalness: CGFloat, alpha: CGFloat)
+        // OBJ usemtl 变体：复用基础贴图集 + 颜色/透明度/粗糙度因子
+        // （与 materials.mtl 的 Kd/d 一致；transparency 在 SceneKit 中
+        // 1=不透明，与 MTL 的 d 同向）
+        let variant: (base: String, tint: UInt32, opacity: CGFloat,
+                      roughness: CGFloat)?
         switch name {
+        case "frosted_glass": variant = ("glass", 0xF5FAFA, 0.48, 0.52)
+        case "amber_glass":   variant = ("glass", 0x6B330B, 0.38, 0.14)
+        case "liquid_blue":   variant = ("glass", 0x1A57C7, 0.58, 0.16)
+        case "liquid_amber":  variant = ("glass", 0xB86B1A, 0.62, 0.16)
+        case "dark_marking":  variant = ("rubber", 0x8C8C94, 1.0, 0.72)
+        case "mercury_red":   variant = ("glass", 0xC70D0B, 0.92, 0.20)
+        default:              variant = nil
+        }
+        let texName = variant?.base ?? name
+        let spec: (hex: UInt32, roughness: CGFloat, metalness: CGFloat, alpha: CGFloat)
+        switch texName {
         case "bench":         spec = (0x173F46, 0.52, 0.0, 1)
         case "brushed_steel": spec = (0xB9C6D2, 0.34, 0.92, 1)
         case "cast_iron":     spec = (0x2C333A, 0.62, 0.78, 1)
@@ -78,21 +93,21 @@ enum Chem3D {
         let m = SCNMaterial()
         m.name = name
         m.lightingModel = .physicallyBased
-        if let albedo = textureImage("\(name)_albedo.png") {
+        if let albedo = textureImage("\(texName)_albedo.png") {
             m.diffuse.contents = albedo
         } else {
             m.diffuse.contents = uiColor(spec.hex, alpha: spec.alpha)
         }
-        if let normal = textureImage("\(name)_normal.png") {
+        if let normal = textureImage("\(texName)_normal.png") {
             m.normal.contents = normal
             m.normal.intensity = 0.85
         }
-        if let rough = textureImage("\(name)_roughness.png") {
+        if let rough = textureImage("\(texName)_roughness.png") {
             m.roughness.contents = rough
         } else {
             m.roughness.contents = spec.roughness
         }
-        if let metal = textureImage("\(name)_metalness.png") {
+        if let metal = textureImage("\(texName)_metalness.png") {
             m.metalness.contents = metal
         } else {
             m.metalness.contents = spec.metalness
@@ -116,6 +131,24 @@ enum Chem3D {
             }
             m.clearCoat.contents = 1.0
             m.clearCoatRoughness.contents = 0.06
+        }
+        if let variant {
+            // 变体因子：multiply 着色（贴图之上）、不透明度、粗糙度标量
+            m.multiply.contents = uiColor(variant.tint)
+            m.roughness.contents = variant.roughness
+            if variant.opacity < 1 {
+                m.transparency = variant.opacity
+                m.blendMode = .alpha
+                m.isDoubleSided = true
+                m.writesToDepthBuffer = false
+                m.fresnelExponent = 2.0
+                if let env = environmentImage {
+                    m.reflective.contents = env
+                    m.reflective.intensity = 0.5
+                }
+                m.clearCoat.contents = 0.9
+                m.clearCoatRoughness.contents = 0.1
+            }
         }
         if name == "ceramic" || name == "teal_plastic" {
             m.clearCoat.contents = 0.55

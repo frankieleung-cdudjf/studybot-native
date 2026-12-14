@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成化境 ChemRealm 原创 Logo（Victoria 定版：试管 + 原子轨道，橙红渐变）。
+"""生成化境ChemX 原创 Logo（Victoria 定版：试管 + 原子轨道，橙红渐变）。
 
 产出：
 - AppIcon 1024x1024 PNG（无透明通道）：橙红渐变底 + 白色描边试管

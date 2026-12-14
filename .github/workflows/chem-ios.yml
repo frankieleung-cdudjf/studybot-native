@@ -1,6 +1,6 @@
 name: ChemLab iOS Build
 
-# 化境 ChemRealm 独立化学 App iOS 原生端：macOS runner + Xcode 16 构建未签名 IPA，
+# 化境ChemX 独立化学 App iOS 原生端：macOS runner + Xcode 16 构建未签名 IPA，
 # 上传 artifact（ChemLab-ipa），并发布到 chem-latest 标签。
 # 注意：不要碰 StudyBot 的 latest-v9 标签。
 
@@ -100,10 +100,10 @@ jobs:
         uses: ncipollo/release-action@v1
         with:
           tag: chem-latest
-          name: 化境 ChemRealm iOS latest
+          name: 化境ChemX iOS latest
           allowUpdates: true
           makeLatest: false
           artifacts: chem-app/ios/ChemLab.ipa
           body: |
-            化境 ChemRealm iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.chem，显示名：化境，版本：1.0.0，最低 iOS 18。
+            化境ChemX iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
+            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.0.0，最低 iOS 18。

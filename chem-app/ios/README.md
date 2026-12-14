@@ -1,14 +1,19 @@
-# 化境 ChemRealm · iOS 原生端
+# 化境ChemX · iOS 原生端
 
 独立高中化学专项 App（SwiftUI），与 StudyBot 完全分离。
 
-- 显示名：化境（App 内标题「化境 ChemRealm」）；Bundle ID `com.tifen.chem`；版本 1.0.0；最低 iOS 18
+- 显示名：化境ChemX（App 内标题「化境ChemX」）；Bundle ID `com.tifen.chem`；版本 1.0.0；最低 iOS 18
 - 工程：`ChemLab.xcodeproj`（scheme `ChemLab`），由 `gen_pbxproj.py` 生成
   （确定性 UUID、经典 group；改 Swift 文件清单后重跑该脚本）
 - 图标：`make_icon.py` 生成的原创 1024 PNG（橙红渐变 + 试管 + 原子轨道椭圆与电子点）；启动图同款 Logo
 - 数据：`ChemLab/Resources/chem-data.json`，源文件为
   `chem-app/shared/chem-data.json`，合入/构建前同步副本；
   CI（`.github/workflows/chem-ios.yml`）构建时若 shared 真数据存在会自动覆盖同步
+- 真 3D 资产：`ChemLab/Resources/Textures3D/`（41 张 PBR 贴图）与
+  `ChemLab/Resources/Models3D/`（20 件 OBJ 仪器模型 + materials.mtl）
+  均以文件夹引用打包；实验场景优先用 OBJ 本体（ModelIO 加载、材质名
+  校验失败回退自写解析器），液体/火焰/粒子/高亮等动态层程序化叠加，
+  资产缺失时整件回退程序化建模
 - CI：push main 且 `chem-app/ios/**` 变更时，macos-15 + Xcode 16 未签名
   archive 打包 IPA，artifact 名 `ChemLab-ipa`，发布到 `chem-latest` 标签
   （allowUpdates，不碰 StudyBot 的 `latest-v9`）

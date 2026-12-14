@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// 关于页：化境 ChemRealm
+/// 关于页：化境ChemX
 struct AboutView: View {
     @EnvironmentObject private var store: DataStore
 
@@ -14,7 +14,7 @@ struct AboutView: View {
                 hero.staggered(0)
                 statsCard.staggered(1)
                 featuresCard.staggered(2)
-                Text("化境 ChemRealm · 版本 \(version)\n为高中化学而作：查化合物、做实验、背方程式、算摩尔质量，一境之内，皆可抵达。")
+                Text("化境ChemX · 版本 \(version)\n为高中化学而作：查化合物、做实验、背方程式、算摩尔质量，一境之内，皆可抵达。")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
@@ -37,7 +37,7 @@ struct AboutView: View {
                 .frame(width: 108, height: 108)
                 .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
                 .shadow(color: Color.orange.opacity(0.45), radius: 18, x: 0, y: 9)
-            Text("化境 ChemRealm")
+            Text("化境ChemX")
                 .font(.title.bold())
             Text("高中化学专项手册")
                 .font(.subheadline)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《化境 ChemRealm》原创全量数据生成脚本。
+"""《化境ChemX》原创全量数据生成脚本。
 运行: python3 gen_chem_data.py  -> 在同目录生成 chem-data.json 并打印校验报告。
 内容为面向高中化学(人教版必修+选择性必修)的原创撰写;知识点 20 章 372 个二级考点,summary/keyPoints 逐考点原创深写
 (每考点概览与考点对齐、6 条核心要点),数据内嵌本脚本自包含。
@@ -4552,7 +4552,7 @@ def main():
         fh.write("\n")
     size = os.path.getsize(OUT)
     from collections import Counter
-    print("=== 《化境 ChemRealm》chem-data.json 生成报告 ===")
+    print("=== 《化境ChemX》chem-data.json 生成报告 ===")
     print(f"compounds   : {len(compounds)}  {dict(Counter(c['category'] for c in compounds))}")
     print(f"experiments : {len(experiments)}  {dict(Counter(e['category'] for e in experiments))}")
     print(f"reactions   : {len(reactions)}  {dict(Counter(r['category'] for r in reactions))}")

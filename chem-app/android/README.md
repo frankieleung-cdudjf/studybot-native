@@ -1,4 +1,4 @@
-# 化境 ChemRealm · 安卓原生端
+# 化境ChemX · 安卓原生端
 
 Kotlin + Jetpack Compose，包名 `com.tifen.chem`，版本 1.0.0，minSdk 26 / targetSdk 34。
 原创 UI：深色底 + 青绿渐变大卡片、圆角胶囊搜索、彩色圆角宫格、卡片列表、胶囊筛选；
@@ -16,6 +16,12 @@ Kotlin + Jetpack Compose，包名 `com.tifen.chem`，版本 1.0.0，minSdk 26 / 
 `app/src/main/assets/chem-data.json`，schema 见任务说明；
 CI 构建前从 `chem-app/shared/chem-data.json` 同步覆盖。
 元素质量优先读 assets，缺失时计算器有内置常用元素兜底。
+
+## 真 3D 资产
+`app/src/main/assets/textures3d/`（41 张 PBR 贴图）与
+`app/src/main/assets/models3d/`（20 件 OBJ 仪器模型 + materials.mtl）。
+实验场景优先用 OBJ 本体（自写解析器生成 GLES3 网格、几何缓存共享），
+液体/火焰/粒子/高亮等动态层程序化叠加，资产缺失时整件回退程序化建模。
 
 ## 构建
 `./gradlew assembleRelease`（JDK 21，SDK 34）。release 用 debug keystore 签名。

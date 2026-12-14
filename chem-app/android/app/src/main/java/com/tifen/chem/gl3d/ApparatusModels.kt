@@ -5,6 +5,8 @@ import com.tifen.chem.Experiment
 import com.tifen.chem.ExperimentSceneConfig
 import com.tifen.chem.SceneComponent
 import com.tifen.chem.Vec3
+import android.content.res.AssetManager
+import android.util.Log
 import com.tifen.chem.buildSceneComponents
 import com.tifen.chem.lerpHex
 import kotlin.math.PI
@@ -53,13 +55,57 @@ object Mats {
         0xE6FFFA, roughness = 0.5f, alpha = 0.75f, transparent = true,
         castShadow = false, depthWrite = false
     )
+
+    /**
+     * OBJ usemtl -> PBR 材质：12 基础材质复用同名贴图集；变体复用基础贴图+因子
+     * （与 materials.mtl 的 Kd/d 一致）：frosted_glass/amber_glass/liquid_*
+     * 复用 glass 贴图，dark_marking 复用 rubber 贴图，mercury_red 复用 glass。
+     */
+    fun objMaterial(name: String): GlMaterial = when (name) {
+        "bench" -> bench()
+        "brushed_steel" -> steel()
+        "cast_iron" -> castIron()
+        "glass" -> glass(alpha = 0.22f)
+        "frosted_glass" -> frostedGlass()
+        "amber_glass" -> GlMaterial.textured(
+            "glass", tintHex = 0x8A4B12, roughness = 0.5f, metalness = 0f, alpha = 0.42f,
+            transparent = true, glass = true, castShadow = false, depthWrite = false
+        )
+        "rubber" -> rubber()
+        "ceramic" -> ceramic()
+        "cork" -> cork()
+        "copper" -> copper()
+        "zinc" -> zinc()
+        "teal_plastic" -> tealPlastic()
+        "paper_label" -> paperLabel()
+        "wood" -> wood()
+        "liquid_blue" -> liquid(0x1A57C7, alpha = 0.58f)
+        "liquid_amber" -> liquid(0xB86B1A, alpha = 0.62f)
+        "dark_marking" -> GlMaterial.textured(
+            "rubber", tintHex = 0x8C8C94, roughness = 0.8f, metalness = 0f
+        )
+        "mercury_red" -> GlMaterial.ofHex(
+            0xC70D0B, roughness = 0.2f, alpha = 0.92f, transparent = true,
+            castShadow = false, depthWrite = false
+        )
+        else -> GlMaterial.ofHex(0x94A3B8, roughness = 0.5f)
+    }
+
+    /** OBJ 部件透明排序偏置：玻璃外壁后画、静态液体先画（与程序化版一致） */
+    fun objSortBias(materialName: String): Float = when (materialName) {
+        "glass", "amber_glass" -> -0.35f
+        "frosted_glass" -> -0.28f
+        "liquid_blue", "liquid_amber", "mercury_red" -> 0.25f
+        else -> 0f
+    }
 }
 
 /** 单件仪器的建模上下文：局部坐标 -> 世界（位置+统一缩放） */
 class ApparatusBuilder(
     val scene: GlScene,
     val comp: SceneComponent,
-    val dynamics: MutableList<(GlFrameState) -> Unit>
+    val dynamics: MutableList<(GlFrameState) -> Unit>,
+    val assets: AssetManager? = null
 ) {
     val base: FloatArray = Mat.compose(
         comp.pos.x, comp.pos.y, comp.pos.z,
@@ -81,6 +127,54 @@ class ApparatusBuilder(
     }
 
     fun mesh(block: MeshBuilder.() -> Unit): MeshData = MeshBuilder().apply(block).build()
+
+    /**
+     * 加入 OBJ 模型本体：按包围盒高度归一化到 spec.targetHeight，底面落 liftY，
+     * 绕底面中心倾斜（冷凝管/滴管/温度计）；冷凝管以中心为枢轴（liftY 为中心高）。
+     * 几何共享缓存，材质逐件 copy（高亮脉冲互不干扰）。成功返回模型，失败 null。
+     * clearBottle=true 时棕色瓶体 amber_glass 换普通玻璃（清水试剂瓶）。
+     */
+    fun addObj(spec: ObjSpec, clearBottle: Boolean = false): ObjModel? {
+        val model = ObjModelCache.load(assets, spec.file) ?: return null
+        // 可见部件包围盒（stand 隐藏台面板后底面/高度按可见部分算，防悬浮）
+        var visMinY = Float.MAX_VALUE
+        var visMaxY = -Float.MAX_VALUE
+        for (part in model.parts) {
+            if (part.group in spec.hideGroups) continue
+            val v = part.mesh.vertices
+            var i = 1
+            while (i < v.size) {
+                if (v[i] < visMinY) visMinY = v[i]
+                if (v[i] > visMaxY) visMaxY = v[i]
+                i += MeshData.STRIDE
+            }
+        }
+        if (visMinY > visMaxY) return null
+        val scale = spec.targetHeight / max(visMaxY - visMinY, 1e-6f)
+        val centerPivot = comp.kind == ApparatusKind.CONDENSER
+        val local = if (centerPivot) {
+            Mat.multiply(
+                Mat.compose(tx = spec.offsetX, ty = spec.liftY, rotZDeg = spec.tiltZDeg, sx = scale),
+                Mat.compose(ty = -(visMinY + visMaxY) / 2f)
+            )
+        } else {
+            Mat.multiply(
+                Mat.compose(tx = spec.offsetX, ty = spec.liftY, rotZDeg = spec.tiltZDeg, sx = scale),
+                Mat.compose(ty = -visMinY)
+            )
+        }
+        for (part in model.parts) {
+            if (part.group in spec.hideGroups) continue
+            val matName = if (clearBottle && part.materialName == "amber_glass") "glass"
+                else part.materialName
+            add(
+                part.mesh, Mats.objMaterial(matName), local,
+                sortBias = Mats.objSortBias(matName),
+                sortLocal = Vec3(spec.offsetX, spec.liftY + spec.targetHeight * 0.45f, 0f)
+            )
+        }
+        return model
+    }
 
     /** 玻璃双壁回转容器：外壁 + 内壁（壁厚 wall）+ 口部卷边 */
     fun glassVessel(profile: List<Pair<Float, Float>>, wall: Float = 0.032f, alpha: Float = 0.16f) {
@@ -194,19 +288,282 @@ class ApparatusBuilder(
     }
 }
 
-/** 每种仪器的标签高度（局部坐标） */
-fun labelHeight(kind: ApparatusKind): Float = when (kind) {
-    ApparatusKind.BURETTE -> 2.95f
-    ApparatusKind.VOLUMETRIC -> 2.85f
-    ApparatusKind.STAND -> 2.85f
-    ApparatusKind.ROUND_FLASK, ApparatusKind.DISTILL_FLASK -> 2.55f
-    ApparatusKind.CONDENSER, ApparatusKind.SEP_FUNNEL -> 2.45f
-    ApparatusKind.THERMOMETER -> 2.45f
-    ApparatusKind.TEST_TUBE, ApparatusKind.DROPPER, ApparatusKind.FUNNEL -> 2.15f
-    ApparatusKind.CONICAL, ApparatusKind.BOTTLE, ApparatusKind.CELL -> 2.05f
-    ApparatusKind.BEAKER, ApparatusKind.GAS_JAR, ApparatusKind.METER -> 1.95f
-    ApparatusKind.LAMP -> 2.25f
-    else -> 1.75f
+/** 每种仪器的标签高度（局部坐标）：OBJ 仪器取 ObjCatalog，其余程序化估高 */
+fun labelHeight(kind: ApparatusKind): Float =
+    ObjCatalog.spec(kind)?.labelHeight ?: when (kind) {
+        ApparatusKind.ELECTRODE -> 2.15f
+        ApparatusKind.WATER_BATH -> 1.75f
+        ApparatusKind.MODEL_BALLS -> 1.95f
+        ApparatusKind.CARD -> 1.75f
+        ApparatusKind.METER -> 1.95f
+        ApparatusKind.TOOL -> 1.75f
+        ApparatusKind.POWER -> 1.55f
+        ApparatusKind.TUBE -> 1.65f
+        ApparatusKind.SOLID_PILE -> 1.25f
+        else -> 1.75f
+    }
+
+
+/** 语义变体不走 OBJ（程序化版有专属造型）：水槽/激光笔/秒表/量筒等 */
+private fun objExcluded(comp: SceneComponent): Boolean {
+    val n = comp.name
+    return when (comp.kind) {
+        ApparatusKind.BEAKER -> n.contains("水槽") || n.contains("层析缸")
+        ApparatusKind.LAMP -> n.contains("激光") || n.contains("光源")
+        ApparatusKind.BALANCE -> n.contains("秒表") || n.contains("计算器")
+        ApparatusKind.DROPPER -> n.contains("量筒") || n.contains("注射器") ||
+            n.contains("移液")
+        else -> false
+    }
+}
+
+/**
+ * OBJ 本体 + 程序化动态叠加：液体（液面/颜色动画）、火焰、滴液粒子、
+ * 支架/接收瓶、温度计液柱等与程序化版一致；液体尺寸按 OBJ 归一化后
+ * 内腔估算（真实比例较程序化版更细长）。返回 (是否已构建, 火焰世界坐标)。
+ */
+private fun buildObjApparatus(
+    b: ApparatusBuilder, liquidHex: Int, heating: Boolean
+): Pair<Boolean, Vec3?> {
+    val comp = b.comp
+    if (objExcluded(comp)) return false to null
+    val spec = ObjCatalog.spec(comp.kind) ?: return false to null
+    val amber = comp.name.contains("棕") || comp.name.contains("溴") ||
+        comp.name.contains("碘") || comp.name.contains("硝酸银") ||
+        comp.name.contains("浓硝酸")
+    b.addObj(spec, clearBottle = comp.kind == ApparatusKind.BOTTLE && !amber)
+        ?: return false to null
+    val isMain = comp.isMain
+    var flamePos: Vec3? = null
+    when (comp.kind) {
+        ApparatusKind.BEAKER -> b.liquidCylinder(0.48f, 0.06f, 0.98f, liquidHex, isMain)
+        ApparatusKind.GAS_JAR -> b.liquidCylinder(0.33f, 0.07f, 1.05f, liquidHex, isMain, alpha = 0.7f)
+        ApparatusKind.TEST_TUBE -> {
+            // 木质试管架环托（圆底试管不能直立）
+            b.add(b.mesh { torus(Vec3(0f, 0.10f, 0f), 0.20f, 0.055f) }, Mats.wood())
+            b.add(b.mesh {
+                cylinderBetween(Vec3(-0.20f, 0f, 0f), Vec3(-0.20f, 0.10f, 0f), 0.04f)
+                cylinderBetween(Vec3(0.20f, 0f, 0f), Vec3(0.20f, 0.10f, 0f), 0.04f)
+            }, Mats.wood())
+            b.liquid(listOf(0.08f to 0f, 0.12f to 0.14f, 0.12f to 1.25f), 0.10f, 1.25f, liquidHex, isMain)
+        }
+        ApparatusKind.CONICAL ->
+            b.liquid(listOf(0.38f to 0f, 0.40f to 0.10f, 0.27f to 0.62f, 0.19f to 0.88f),
+                0.07f, 0.80f, liquidHex, isMain)
+        ApparatusKind.ROUND_FLASK, ApparatusKind.DISTILL_FLASK -> {
+            // 铁圈三脚支架托住圆底烧瓶
+            b.add(b.mesh { torus(Vec3(0f, 0.34f, 0f), 0.44f, 0.04f) }, Mats.castIron())
+            val legs = MeshBuilder()
+            for (i in 0 until 3) {
+                val a = i * 2f * PI.toFloat() / 3f + 0.5f
+                legs.cylinderBetween(
+                    Vec3(cos(a) * 0.44f, 0.34f, sin(a) * 0.44f),
+                    Vec3(cos(a) * 0.58f, 0f, sin(a) * 0.58f), 0.035f, seg = 16
+                )
+            }
+            b.add(legs.build(), Mats.castIron())
+            b.liquid(listOf(0.25f to 0f, 0.48f to 0.20f, 0.54f to 0.50f, 0.44f to 0.80f),
+                0.22f, 0.74f, liquidHex, isMain)
+            if (comp.kind == ApparatusKind.DISTILL_FLASK) {
+                b.add(b.mesh {
+                    tubePath(listOf(
+                        Vec3(0.18f, 1.72f, 0f), Vec3(0.70f, 1.48f, 0f),
+                        Vec3(1.02f, 1.05f, 0f), Vec3(1.14f, 0.78f, 0f)
+                    ), 0.10f)
+                }, Mats.glass(0.3f), sortBias = -0.3f)
+                b.add(b.mesh {
+                    cylinderBetween(Vec3(0f, 1.62f, 0f), Vec3(0f, 2.68f, 0f), 0.042f, seg = 24)
+                }, Mats.glass(0.35f), sortBias = -0.3f)
+                b.add(b.mesh { sphere(Vec3(0f, 1.60f, 0f), 0.07f, 24, 16) },
+                    Mats.liquid(0xDC2626, 0.95f), sortBias = 0.2f)
+            }
+        }
+        ApparatusKind.VOLUMETRIC ->
+            b.liquid(listOf(0.33f to 0f, 0.45f to 0.22f, 0.46f to 0.46f, 0.35f to 0.76f, 0.11f to 1.02f),
+                0.07f, 1.02f, liquidHex, isMain, alpha = 0.8f)
+        ApparatusKind.BURETTE -> {
+            // 铁架台 + 蝴蝶夹（与程序化版一致）
+            b.add(b.mesh {
+                roundedBox(Vec3(-0.10f, 0.05f, -0.30f), Vec3(1.05f, 0.10f, 0.68f), exponent = 5f)
+            }, Mats.castIron())
+            b.add(b.mesh {
+                cylinderBetween(Vec3(-0.42f, 0.08f, -0.30f), Vec3(-0.42f, 2.55f, -0.30f), 0.05f)
+                cylinderBetween(Vec3(-0.42f, 1.95f, -0.30f), Vec3(0.02f, 1.95f, -0.05f), 0.04f)
+                torus(Vec3(0f, 1.95f, 0f), 0.11f, 0.032f)
+            }, Mats.steel())
+            b.liquidCylinder(0.050f, 0.95f, 1.70f, liquidHex, isMain, alpha = 0.88f)
+            b.scene.emitters.add(ParticleEmitter(
+                ParticleKind.DRIPS, b.world(Vec3(0f, 0.36f, 0f)), count = 7,
+                spread = 0.02f, rise = 0.5f, colorHex = liquidHex, size = 0.035f,
+                target = b.world(Vec3(0f, -0.20f, 0f)), speed = 0.8f
+            ))
+        }
+        ApparatusKind.FUNNEL, ApparatusKind.SEP_FUNNEL -> {
+            // 铁架台环托 + 下方接收瓶
+            b.add(b.mesh {
+                roundedBox(Vec3(-0.15f, 0.05f, -0.34f), Vec3(1.0f, 0.10f, 0.66f), exponent = 5f)
+            }, Mats.castIron())
+            val ringY = if (comp.kind == ApparatusKind.SEP_FUNNEL) 1.05f else 1.35f
+            b.add(b.mesh {
+                cylinderBetween(Vec3(-0.48f, 0.08f, -0.34f), Vec3(-0.48f, ringY + 0.55f, -0.34f), 0.05f)
+                cylinderBetween(Vec3(-0.48f, ringY, -0.34f), Vec3(-0.05f, ringY, -0.06f), 0.04f)
+                torus(Vec3(0f, ringY, 0f), 0.34f, 0.038f)
+            }, Mats.steel())
+            b.add(b.mesh {
+                lathe(listOf(0.01f to 0f, 0.40f to 0f, 0.44f to 0.05f, 0.44f to 0.72f, 0.47f to 0.78f))
+            }, Mats.glass(0.2f), sortBias = -0.35f)
+            b.liquidCylinder(0.38f, 0.07f, 0.52f, liquidHex, isMain, alpha = 0.7f)
+            if (comp.kind == ApparatusKind.SEP_FUNNEL) {
+                b.liquid(listOf(0.12f to 0f, 0.30f to 0.24f, 0.32f to 0.48f, 0.25f to 0.72f),
+                    0.88f, 0.66f, liquidHex, isMain, alpha = 0.88f)
+            } else {
+                // 滤纸锥 + 滤液膜
+                b.add(b.mesh {
+                    lathe(listOf(0.04f to 1.38f, 0.40f to 1.94f, 0.42f to 1.97f))
+                }, Mats.paperLabel(), sortBias = 0.1f)
+                b.liquid(listOf(0.05f to 0f, 0.22f to 0.24f, 0.33f to 0.42f),
+                    1.42f, 0.40f, liquidHex, isMain, alpha = 0.75f)
+            }
+        }
+        ApparatusKind.BOTTLE -> {
+            b.liquidCylinder(0.30f, 0.07f, 0.72f, liquidHex, isMain, alpha = 0.88f)
+            b.labelPatch(0.348f, 0.34f, 0.42f)
+            if (comp.name.contains("洗气瓶")) {
+                b.add(b.mesh {
+                    tubePath(listOf(Vec3(-0.12f, 2.10f, 0f), Vec3(-0.12f, 0.28f, 0f)), 0.052f, seg = 20)
+                    tubePath(listOf(
+                        Vec3(0.14f, 1.35f, 0f), Vec3(0.14f, 1.98f, 0f), Vec3(0.55f, 2.05f, 0f)
+                    ), 0.052f, seg = 20)
+                }, Mats.glass(0.35f), sortBias = -0.3f)
+            }
+        }
+        ApparatusKind.CONDENSER -> {
+            // 支架 + 接收锥形瓶（冷凝管本体已倾斜放置）
+            b.add(b.mesh {
+                roundedBox(Vec3(-0.55f, 0.05f, -0.36f), Vec3(1.0f, 0.10f, 0.66f), exponent = 5f)
+            }, Mats.castIron())
+            b.add(b.mesh {
+                cylinderBetween(Vec3(-0.85f, 0.08f, -0.36f), Vec3(-0.85f, 2.15f, -0.36f), 0.05f)
+                cylinderBetween(Vec3(-0.85f, 1.72f, -0.36f), Vec3(-0.30f, 1.66f, -0.05f), 0.04f)
+            }, Mats.steel())
+            b.add(b.mesh {
+                lathe(listOf(0.01f to 0f, 0.42f to 0f, 0.47f to 0.05f, 0.23f to 0.66f, 0.23f to 0.92f, 0.26f to 0.98f))
+            }, Mats.glass(0.2f), Mat.compose(tx = 1.05f, tz = 0.10f), sortBias = -0.35f)
+            b.add(b.mesh {
+                lathe(listOf(0.01f to 0.07f, 0.36f to 0.07f, 0.30f to 0.37f, 0.01f to 0.37f))
+            }, Mats.liquid(liquidHex, 0.7f), Mat.compose(tx = 1.05f, tz = 0.10f), sortBias = 0.3f)
+        }
+        ApparatusKind.LAMP -> {
+            b.liquidCylinder(0.31f, 0.06f, 0.34f, 0xBAE6FD, false, alpha = 0.55f)
+            if (heating) {
+                val flameBaseY = 1.04f
+                fun flameCone(r: Float, h: Float, hex: Int, alpha: Float, intensity: Float): DrawItem {
+                    val mat = GlMaterial.emissiveOf(hex, intensity, alpha = alpha, transparent = true)
+                    return b.add(b.mesh {
+                        lathe(listOf(r to 0f, r * 1.08f to h * 0.30f, r * 0.45f to h * 0.78f, 0.008f to h), seg = 48)
+                    }, mat, Mat.compose(ty = flameBaseY), tag = "flame", sortBias = -0.5f,
+                        sortLocal = Vec3(0f, flameBaseY + h / 2, 0f))
+                }
+                val outer = flameCone(0.20f, 1.02f, 0xF97316, 0.42f, 1.5f)
+                val inner = flameCone(0.115f, 0.66f, 0xFDE68A, 0.62f, 2.0f)
+                val core = flameCone(0.055f, 0.34f, 0x38BDF8, 0.75f, 1.6f)
+                val baseMatrix = b.base
+                val seedPhase = comp.id * 1.37f
+                b.dynamics.add { st ->
+                    val flick = 1f + 0.13f * sin(st.time * 11f + seedPhase) +
+                        0.06f * sin(st.time * 23f + seedPhase * 2f)
+                    val sway = 0.05f * sin(st.time * 7f + seedPhase)
+                    for ((item, k) in listOf(outer to 1f, inner to 0.9f, core to 0.8f)) {
+                        item.model = Mat.multiply(baseMatrix, Mat.compose(
+                            ty = flameBaseY, rotZDeg = sway * 22f * k,
+                            sx = 2f - flick, sy = flick, sz = 2f - flick
+                        ))
+                        item.visible = st.progress > 0.03f
+                    }
+                }
+                b.scene.emitters.add(ParticleEmitter(
+                    ParticleKind.FLAME, b.world(Vec3(0f, flameBaseY + 0.05f, 0f)), count = 46,
+                    spread = 0.20f * b.s, rise = 0.95f * b.s,
+                    colorHex = 0xF97316, colorHex2 = 0xFDE68A, size = 0.085f, additive = true, speed = 1.6f
+                ))
+                flamePos = b.world(Vec3(0f, flameBaseY + 0.45f, 0f))
+            }
+        }
+        ApparatusKind.CRUCIBLE -> {
+            b.add(b.mesh { torus(Vec3(0f, 0.48f, 0f), 0.34f, 0.045f) }, Mats.ceramic(0xD8CFC4))
+            val legs = MeshBuilder()
+            for (i in 0 until 3) {
+                val a = i * 2f * PI.toFloat() / 3f + 0.5f
+                legs.cylinderBetween(
+                    Vec3(cos(a) * 0.34f, 0.48f, sin(a) * 0.34f),
+                    Vec3(cos(a) * 0.52f, 0f, sin(a) * 0.52f), 0.035f, seg = 16
+                )
+            }
+            b.add(legs.build(), Mats.castIron())
+            b.add(b.mesh {
+                lathe(listOf(0.30f to 0.58f, 0.20f to 0.68f, 0.01f to 0.74f))
+            }, GlMaterial.ofHex(liquidHex, roughness = 0.9f))
+            if (heating) {
+                val glow = b.add(b.mesh { sphere(Vec3(0f, 0.82f, 0f), 0.30f, 36, 24) },
+                    GlMaterial.emissiveOf(0xF97316, 1.3f, alpha = 0.5f, transparent = true),
+                    tag = "glow", sortBias = 0.2f)
+                b.dynamics.add { st ->
+                    glow.visible = st.progress > 0.05f
+                    glow.material.emissiveIntensity = 0.7f + st.progress * 1.4f
+                }
+            }
+        }
+        ApparatusKind.DISH -> {
+            b.liquid(listOf(0.32f to 0f, 0.46f to 0.12f, 0.54f to 0.22f), 0.06f, 0.20f,
+                liquidHex, isMain, alpha = 0.8f)
+            val crystals = MeshBuilder()
+            for (i in 0 until 12) {
+                val a = i * 2.39996f
+                val rr = 0.10f + (i % 5) * 0.07f
+                crystals.crystal(Vec3(cos(a) * rr, 0.14f, sin(a) * rr), 0.055f)
+            }
+            b.add(crystals.build(),
+                GlMaterial.ofHex(liquidHex, roughness = 0.25f), sortBias = 0.15f)
+        }
+        ApparatusKind.THERMOMETER -> {
+            val column = b.add(b.mesh {
+                cylinderBetween(Vec3(0f, 0f, 0f), Vec3(0f, 1.55f, 0f), 0.022f, seg = 16)
+            }, GlMaterial.ofHex(0xDC2626, roughness = 0.3f),
+                Mat.compose(ty = 0.16f, rotZDeg = 4f), tag = "column", sortBias = 0.2f)
+            val baseMatrix = b.base
+            b.dynamics.add { st ->
+                val h = 0.25f + 0.7f * st.progress
+                column.model = Mat.multiply(baseMatrix,
+                    Mat.compose(ty = 0.16f, rotZDeg = 4f, sy = h))
+            }
+        }
+        ApparatusKind.DROPPER -> {
+            b.scene.emitters.add(ParticleEmitter(
+                ParticleKind.DRIPS, b.world(Vec3(-0.15f, 0.70f, 0f)), count = 5,
+                spread = 0.02f, rise = 0.5f, colorHex = liquidHex, size = 0.04f,
+                target = b.world(Vec3(-0.15f, 0.10f, 0f)), speed = 0.6f
+            ))
+        }
+        ApparatusKind.MORTAR -> {
+            b.add(b.mesh {
+                lathe(listOf(0.36f to 0.30f, 0.24f to 0.42f, 0.01f to 0.48f))
+            }, GlMaterial.ofHex(liquidHex, roughness = 0.95f))
+        }
+        ApparatusKind.CELL -> {
+            // 电解液动态层（覆盖 OBJ 静态电解液，液面/颜色随进度）
+            val electrolyte = b.add(b.mesh {
+                box(Vec3(0f, 0.42f, 0f), Vec3(0.94f, 0.84f, 0.94f))
+            }, Mats.liquid(liquidHex, 0.72f), Mat.compose(ty = 0.06f), tag = "liquid", sortBias = 0.3f)
+            val baseMatrix = b.base
+            b.dynamics.add { st ->
+                val fill = if (isMain) 0.55f + 0.35f * st.progress else 0.78f
+                electrolyte.model = Mat.multiply(baseMatrix, Mat.compose(ty = 0.06f, sy = fill))
+                if (isMain) electrolyte.material.albedo = hexToLinear(st.liquidHex)
+            }
+        }
+        else -> Unit // STAND/BALANCE：OBJ 本体即完整装置
+    }
+    return true to flamePos
 }
 
 /** 逐件建模一件仪器；返回火焰世界坐标（若有酒精灯且加热） */
@@ -216,6 +573,9 @@ fun buildApparatus(
     val comp = b.comp
     val isMain = comp.isMain
     var flamePos: Vec3? = null
+    // OBJ 模型优先（20 件映射）；资产缺失/语义变体回退下方程序化建模
+    val (objBuilt, objFlame) = buildObjApparatus(b, liquidHex, heating)
+    if (objBuilt) return objFlame
     when (comp.kind) {
         ApparatusKind.BEAKER, ApparatusKind.GAS_JAR -> {
             val profile = listOf(
@@ -997,7 +1357,9 @@ private fun buildLabEnvironment(scene: GlScene) {
  * 组装一条实验的真 3D 场景：111 条实验逐条按 apparatus 建模，
  * 模板连接（导气管/导线）+ 现象粒子 + 标签 + 步骤高亮 + 液体动画。
  */
-fun buildExperimentScene(item: Experiment, config: ExperimentSceneConfig): GlScene {
+fun buildExperimentScene(
+    item: Experiment, config: ExperimentSceneConfig, assets: AssetManager? = null
+): GlScene {
     val scene = GlScene("exp-${item.id}")
     scene.shadowRadius = 6.2f
     scene.shadowCenter = Vec3(0f, -0.4f, 0f)
@@ -1012,7 +1374,7 @@ fun buildExperimentScene(item: Experiment, config: ExperimentSceneConfig): GlSce
     var flamePos: Vec3? = null
 
     for (comp in comps) {
-        val builder = ApparatusBuilder(scene, comp, dynamics)
+        val builder = ApparatusBuilder(scene, comp, dynamics, assets)
         val liquidHex = if (comp.isMain) config.colorStart else config.colorStart
         val fp = buildApparatus(builder, liquidHex, heating)
         if (fp != null) flamePos = fp
@@ -1141,6 +1503,10 @@ fun buildExperimentScene(item: Experiment, config: ExperimentSceneConfig): GlSce
     }.build(), GlMaterial.emissiveOf(0xFBBF24, 1.6f).copy(),
         Mat.compose(ty = -1.44f), -1, "highlightRing", Vec3(0f, -1.44f, 0f))
     ring.material.castShadow = false
+
+    // 单场景面数统计（性能核对：OBJ 本体 + 程序化动态层）
+    val totalFaces = scene.items.sumOf { it.mesh.indices.size / 3 }
+    Log.i("ChemObj3D", "scene ${scene.name} items=${scene.items.size} faces=$totalFaces")
 
     if (flamePos != null) {
         scene.pointLightPos = flamePos

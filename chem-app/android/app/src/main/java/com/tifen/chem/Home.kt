@@ -94,7 +94,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
                     .padding(22.dp)
             ) {
                 Column {
-                    Text("化境 ChemRealm", color = Color.White, fontSize = 27.sp, fontWeight = FontWeight.ExtraBold)
+                    Text("化境ChemX", color = Color.White, fontSize = 27.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.height(4.dp))
                     Text(
                         "化合物 · 实验 · 方程式 · 周期表，一册查全",

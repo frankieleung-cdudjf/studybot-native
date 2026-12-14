@@ -1,4 +1,4 @@
-name: Chem Android (化境 ChemRealm)
+name: Chem Android (化境ChemX)
 
 # 只构建独立化学 App 安卓端。触发路径限定 chem-app/android/，
 # 不碰 StudyBot 的 android/、ios/ 与 latest-v9 标签。
@@ -80,12 +80,12 @@ jobs:
         uses: ncipollo/release-action@v1
         with:
           tag: chem-latest
-          name: 化境 ChemRealm Android
+          name: 化境ChemX Android
           allowUpdates: true
           makeLatest: false
           artifacts: chem-app/android/app/build/outputs/apk/release/*.apk
           body: |
-            化境 ChemRealm 安卓原生版（Kotlin + Jetpack Compose）。
+            化境ChemX 安卓原生版（Kotlin + Jetpack Compose）。
             包名 com.tifen.chem，版本 1.0.0。
             APK 大小：${{ steps.apk.outputs.size }} 字节
             SHA-256：${{ steps.apk.outputs.sha256 }}
