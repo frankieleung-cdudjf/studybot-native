@@ -1,0 +1,119 @@
+name: macOS StudyBot Build
+
+# StudyBot Mac 原生端：macos-15 runner + Xcode 16 构建未签名 .app，zip 后上传 artifact，
+# 并发布到本仓库 studybot-mac-latest 标签。不碰 latest-v9 / chem-latest。
+
+on:
+  push:
+    branches: [main, "studybot-v11-mac"]
+    paths:
+      - "macos/**"
+      - ".github/workflows/macos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-macos:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        run: |
+          ls /Applications | grep -i xcode || true
+          if [ -d /Applications/Xcode_16.4.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.4.app
+          elif [ -d /Applications/Xcode_16.3.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.3.app
+          elif [ -d /Applications/Xcode_16.2.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.2.app
+          elif [ -d /Applications/Xcode_16.1.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.1.app
+          elif [ -d /Applications/Xcode_16.0.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.0.app
+          else
+            sudo xcode-select -s /Applications/Xcode.app
+          fi
+          xcodebuild -version
+          swift --version
+
+      - name: Validate bundled question packs (8996 + 119 = 9115)
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          packs = sorted(glob.glob("macos/StudyBotMac/Resources/exercise-packs/*.json"))
+          assert len(packs) == 15, f"expected 15 packs, got {len(packs)}"
+          total = 0
+          for f in packs:
+              data = json.load(open(f))
+              assert isinstance(data, list) and data, f
+              for q in data:
+                  assert q.get("id") and q.get("stem") and "answer" in q and "analysis" in q, (f, q.get("id"))
+              total += len(data)
+              print(os.path.basename(f), len(data))
+          assert total == 8996, total
+          vector = json.load(open("macos/StudyBotMac/Resources/vector-bank.json"))
+          assert len(vector) == 119, len(vector)
+          print("packs", total, "+ vector", len(vector), "=", total + len(vector))
+          PY
+
+      - name: List project (xcodebuild -list)
+        run: |
+          cd macos
+          xcodebuild -list -project StudyBotMac.xcodeproj
+
+      - name: Build (unsigned)
+        run: |
+          cd macos
+          xcodebuild -project StudyBotMac.xcodeproj \
+            -scheme StudyBotMac \
+            -configuration Release \
+            -destination 'generic/platform=macOS' \
+            -derivedDataPath build/DerivedData \
+            build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Package unsigned .app zip
+        run: |
+          cd macos
+          APP_PATH=$(ls -d build/DerivedData/Build/Products/Release/*.app | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          test -d "$APP_PATH"
+          echo "--- bundled exercise packs ---"
+          ls "$APP_PATH/Contents/Resources/exercise-packs" | wc -l
+          ls "$APP_PATH/Contents/Resources/exercise-packs"
+          rm -f StudyBotMac.zip
+          /usr/bin/ditto -c -k --keepParent "$APP_PATH" StudyBotMac.zip
+          echo "--- zip info ---"
+          ls -lh StudyBotMac.zip
+          shasum -a 256 StudyBotMac.zip
+          echo "--- Bundle info ---"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" "$APP_PATH/Contents/Info.plist"
+
+      - name: Upload .app zip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: StudyBotMac-app
+          path: macos/StudyBotMac.zip
+          retention-days: 30
+
+      - name: Release studybot-mac-latest
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: studybot-mac-latest
+          name: StudyBot Mac latest
+          body: |
+            StudyBot Mac 原生版（SwiftUI，macOS 14+，未签名 .app zip）。
+            首次打开如被 Gatekeeper 拦截：右键 App → 打开，或在「系统设置 → 隐私与安全性」允许。
+            习题 9115 道（15 包 8996 + 向量库 119）全部随包离线。
+            Bundle ID: com.tifen.review.mac，版本：11.0.0。详见 macos/README.md。
+          files: macos/StudyBotMac.zip
+          fail_on_unmatched_files: true
