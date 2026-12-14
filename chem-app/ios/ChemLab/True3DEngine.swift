@@ -171,8 +171,8 @@ enum Chem3D {
         m.metalness.contents = metalness
         if alpha < 1 { m.blendMode = .alpha }
         if emissive > 0 {
-            m.emissive.contents = uiColor(hex)
-            m.emissive.intensity = emissive
+            m.emission.contents = uiColor(hex)
+            m.emission.intensity = emissive
         }
         materialCache[key] = m
         return m
@@ -187,8 +187,8 @@ enum Chem3D {
         m.metalness.contents = 0.0
         m.transparency = alpha
         m.blendMode = .alpha
-        m.emissive.contents = uiColor(hex)
-        m.emissive.intensity = 0.10
+        m.emission.contents = uiColor(hex)
+        m.emission.intensity = 0.10
         m.clearCoat.contents = 0.8
         m.clearCoatRoughness.contents = 0.1
         return m
@@ -764,7 +764,7 @@ enum ParticleKit {
         var color: UIColor = .white
         var colorVariation: SCNVector4 = SCNVector4(0, 0, 0, 0.25)
         var image: UIImage? = nil
-        var blend: SCNBlendMode = .alpha
+        var blend: SCNParticleBlendMode = .alpha
         var emitterRadius: Double = 0.3
         var angularVelocity: CGFloat = 0
     }
@@ -775,8 +775,8 @@ enum ParticleKit {
         ps.particleLifeSpan = spec.lifeSpan
         ps.particleLifeSpanVariation = spec.lifeSpan * 0.45
         ps.particleVelocity = spec.velocity
-        ps.velocityVariation = spec.velocityVariation
-        ps.emissionDirection = spec.direction
+        ps.particleVelocityVariation = spec.velocityVariation
+        ps.emittingDirection = spec.direction
         ps.spreadingAngle = spec.spreading
         ps.acceleration = spec.acceleration
         ps.dampingFactor = spec.damping

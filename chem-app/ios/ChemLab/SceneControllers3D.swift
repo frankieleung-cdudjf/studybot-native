@@ -371,7 +371,7 @@ final class ExperimentSceneController: ChemSceneController {
             emitter(at: Vec3(x: center.x - 1.9, y: center.y + 0.25, z: center.z), spec)
             let beamMat = Chem3D.clone(Chem3D.colorMaterial(0xEF4444, roughness: 1,
                                                             alpha: 0.30, emissive: 1.4))
-            beamMat.blendMode = .additive
+            beamMat.blendMode = .add
             beamMat.writesToDepthBuffer = false
             let beam = NodeKit.cylinderBetween(
                 Vec3(x: center.x - 2.1, y: center.y + 0.25, z: center.z),
@@ -496,7 +496,7 @@ final class ExperimentSceneController: ChemSceneController {
         if activeIndex != self.activeIndex {
             if builds.indices.contains(self.activeIndex) {
                 for (mat, _) in builds[self.activeIndex].materials {
-                    mat.emissive.intensity = 0
+                    mat.emission.intensity = 0
                 }
             }
             self.activeIndex = activeIndex
@@ -511,7 +511,7 @@ final class ExperimentSceneController: ChemSceneController {
                 let r = 0.98 * comp.scale
                 highlightRing.scale = v3(r, r, r)
                 for (mat, _) in builds[activeIndex].materials {
-                    mat.emissive.contents = uiColor(Chem3D.amberHex)
+                    mat.emission.contents = uiColor(Chem3D.amberHex)
                 }
             }
         }
@@ -522,7 +522,7 @@ final class ExperimentSceneController: ChemSceneController {
         if builds.indices.contains(activeIndex) {
             let pulse = 0.30 + 0.24 * sin(time * 4.2)
             for (mat, weight) in builds[activeIndex].materials {
-                mat.emissive.intensity = CGFloat(pulse * weight)
+                mat.emission.intensity = CGFloat(pulse * weight)
             }
             let comp = builds[activeIndex].comp
             let r = 0.98 * comp.scale * (1 + 0.045 * sin(time * 4.2))
@@ -698,8 +698,8 @@ final class MoleculeSceneController: ChemSceneController {
                 metalness: metals.contains(atom.el) ? 0.88 : 0.05))
             mat.clearCoat.contents = 0.65
             mat.clearCoatRoughness.contents = 0.22
-            mat.emissive.contents = uiColor(ElementStyle.hex(atom.el))
-            mat.emissive.intensity = 0.05
+            mat.emission.contents = uiColor(ElementStyle.hex(atom.el))
+            mat.emission.intensity = 0.05
             let r = atomRadius(atom.el, mode: mode)
             let sphere = NodeKit.node(GeoCache.unitSphere(), mat, at: atom.pos,
                                       name: "atom-\(i)")
@@ -747,11 +747,11 @@ final class MoleculeSceneController: ChemSceneController {
             self.selected = selected
             for (i, mat) in atomMaterials.enumerated() {
                 if i == selected {
-                    mat.emissive.contents = uiColor(Chem3D.amberHex)
-                    mat.emissive.intensity = 0.55
+                    mat.emission.contents = uiColor(Chem3D.amberHex)
+                    mat.emission.intensity = 0.55
                 } else {
-                    mat.emissive.contents = uiColor(ElementStyle.hex(model.atoms[i].el))
-                    mat.emissive.intensity = 0.05
+                    mat.emission.contents = uiColor(ElementStyle.hex(model.atoms[i].el))
+                    mat.emission.intensity = 0.05
                 }
             }
             if let s = selected, model.atoms.indices.contains(s) {
@@ -1062,7 +1062,7 @@ final class VirtualSceneController: ChemSceneController {
         // 激光光束（丁达尔通路）
         beamMaterial = Chem3D.clone(Chem3D.colorMaterial(0xEF4444, roughness: 1,
                                                          alpha: 0.4, emissive: 1.5))
-        beamMaterial?.blendMode = .additive
+        beamMaterial?.blendMode = .add
         beamMaterial?.writesToDepthBuffer = false
         let beam = NodeKit.cylinderBetween(Vec3(x: -1.38, y: -0.72, z: 0.1),
                                            Vec3(x: 2.35, y: -0.80, z: 0.1),

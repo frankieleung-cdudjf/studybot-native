@@ -42,7 +42,7 @@ final class LiquidHandle {
     func setColor(_ hex: UInt32, alpha: CGFloat? = nil) {
         let a = alpha ?? material.transparency
         material.diffuse.contents = uiColor(hex, alpha: a)
-        material.emissive.contents = uiColor(hex)
+        material.emission.contents = uiColor(hex)
         if let alpha { material.transparency = alpha }
     }
     func setFill(_ newFill: Double, force: Bool = false) {
@@ -106,7 +106,7 @@ final class FlameHandle {
         node.addParticleSystem(inner)
         coreMaterial = Chem3D.clone(Chem3D.colorMaterial(0xF97316, roughness: 1,
                                                          alpha: 0.5, emissive: 1.7))
-        coreMaterial.blendMode = .additive
+        coreMaterial.blendMode = .add
         coreMaterial.transparency = 0.55
         coreMaterial.writesToDepthBuffer = false
         let profile: [(Double, Double)] = [(0.001, 0), (0.16, 0.02), (0.20, 0.22),
@@ -139,13 +139,13 @@ final class FlameHandle {
             outer.particleColor = uiColor(hex, alpha: 0.82)
             inner.particleColor = uiColor(hex, alpha: 0.95)
             coreMaterial.diffuse.contents = uiColor(hex, alpha: 0.5)
-            coreMaterial.emissive.contents = uiColor(hex)
+            coreMaterial.emission.contents = uiColor(hex)
             lightNode.light?.color = uiColor(hex)
         } else {
             outer.particleColor = uiColor(0xF97316, alpha: 0.80)
             inner.particleColor = uiColor(0xFDE68A, alpha: 0.92)
             coreMaterial.diffuse.contents = uiColor(0xF97316, alpha: 0.5)
-            coreMaterial.emissive.contents = uiColor(0xF97316)
+            coreMaterial.emission.contents = uiColor(0xF97316)
             lightNode.light?.color = uiColor(0xFF9A3C)
         }
     }
@@ -1186,7 +1186,7 @@ extension ApparatusBuilder {
                 let attrs: [NSAttributedString.Key: Any] = [
                     .font: UIFont.monospacedDigitSystemFont(ofSize: 46, weight: .bold),
                     .foregroundColor: uiColor(0x083344)]
-                let text = name.contains("秒表") ? "00:42.6" : "0.1000"
+                let text = self.name.contains("秒表") ? "00:42.6" : "0.1000"
                 let ts = (text as NSString).size(withAttributes: attrs)
                 (text as NSString).draw(at: CGPoint(x: size.width - 36 - ts.width, y: 40),
                                         withAttributes: attrs)
@@ -1202,7 +1202,7 @@ extension ApparatusBuilder {
             }
             let m = SCNMaterial(); m.lightingModel = .physicallyBased
             m.diffuse.contents = tex; m.roughness.contents = 0.4
-            m.emissive.contents = tex; m.emissive.intensity = 0.35
+            m.emission.contents = tex; m.emission.intensity = 0.35
             add(NodeKit.node(GeoCache.plane(0.64, 0.94), m, at: Vec3(x: 0, y: 0, z: 0.056),
                              castShadow: false), to: g)
             build.height = 1.35
@@ -1230,7 +1230,7 @@ extension ApparatusBuilder {
         }
         let m = SCNMaterial(); m.lightingModel = .physicallyBased
         m.diffuse.contents = tex; m.roughness.contents = 0.25
-        m.emissive.contents = tex; m.emissive.intensity = 0.8
+        m.emission.contents = tex; m.emission.intensity = 0.8
         let screen = add(NodeKit.node(GeoCache.plane(0.52, 0.21), m,
                                       at: Vec3(x: 0.36, y: 0.30, z: 0.505), castShadow: false))
         screen.eulerAngles = v3(-0.12, 0, 0)
@@ -1444,7 +1444,7 @@ extension ApparatusBuilder {
         }
         let m = SCNMaterial(); m.lightingModel = .physicallyBased
         m.diffuse.contents = tex; m.roughness.contents = 0.22
-        m.emissive.contents = tex; m.emissive.intensity = 0.45
+        m.emission.contents = tex; m.emission.intensity = 0.45
         add(NodeKit.node(GeoCache.plane(0.78, 0.50), m, at: Vec3(x: 0, y: 0.86, z: 0.34),
                          castShadow: false))
         cyl(Vec3(x: 0.32, y: 0.34, z: 0.33), Vec3(x: 0.32, y: 0.34, z: 0.46), 0.11, iron)
@@ -1615,7 +1615,7 @@ extension ApparatusBuilder {
         }
         let m = SCNMaterial(); m.lightingModel = .physicallyBased
         m.diffuse.contents = tex; m.roughness.contents = 0.25
-        m.emissive.contents = tex; m.emissive.intensity = 0.7
+        m.emission.contents = tex; m.emission.intensity = 0.7
         add(NodeKit.node(GeoCache.plane(0.62, 0.29), m, at: Vec3(x: -0.16, y: 0.66, z: 0.45),
                          castShadow: false))
         cyl(Vec3(x: 0.38, y: 0.66, z: 0.44), Vec3(x: 0.38, y: 0.66, z: 0.58), 0.11, iron)
@@ -1801,12 +1801,12 @@ extension ApparatusBuilder {
             let titleAttrs: [NSAttributedString.Key: Any] = [
                 .font: UIFont.systemFont(ofSize: 40, weight: .bold),
                 .foregroundColor: UIColor.white]
-            let ts = (name as NSString).size(withAttributes: titleAttrs)
+            let ts = (self.name as NSString).size(withAttributes: titleAttrs)
             let scale = min(1, (size.width - 36) / max(ts.width, 1))
             let f = UIFont.systemFont(ofSize: 40 * scale, weight: .bold)
             let a2: [NSAttributedString.Key: Any] = [.font: f, .foregroundColor: UIColor.white]
-            let ts2 = (name as NSString).size(withAttributes: a2)
-            (name as NSString).draw(at: CGPoint(x: (size.width - ts2.width) / 2,
+            let ts2 = (self.name as NSString).size(withAttributes: a2)
+            (self.name as NSString).draw(at: CGPoint(x: (size.width - ts2.width) / 2,
                                                 y: (84 - ts2.height) / 2),
                                     withAttributes: a2)
             // 图表柱 + 文本行

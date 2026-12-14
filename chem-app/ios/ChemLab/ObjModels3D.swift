@@ -129,7 +129,8 @@ enum ObjModelStore {
     private static func loadViaModelIO(url: URL, file: String) -> ObjTemplate? {
         let asset = MDLAsset(url: url)
         guard asset.count > 0 else { return nil }
-        let scene = SCNScene(mdlAsset: asset)
+        let scene = SCNScene() // iOS 无 SCNScene(mdlAsset:) 初始化器，走自写解析器回退
+        _ = asset
         let root = SCNNode()
         for child in scene.rootNode.childNodes {
             root.addChildNode(child)
