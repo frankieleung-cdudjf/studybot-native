@@ -1,0 +1,903 @@
+package com.tifen.chem.gl3d
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.RectF
+import android.opengl.GLES30
+import android.opengl.GLUtils
+import android.opengl.Matrix
+import android.util.Log
+import com.tifen.chem.Vec3
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
+import java.nio.FloatBuffer
+import java.nio.IntBuffer
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.floor
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.math.sin
+import kotlin.math.tan
+
+private const val TAG = "ChemGl3D"
+
+/** 一套 PBR 贴图（albedo/normal/roughness/metalness 的 GL 纹理 id） */
+class TextureSet(val albedo: Int, val normal: Int, val roughness: Int, val metalness: Int)
+
+/**
+ * 贴图仓库：从 assets/textures3d/ 加载 <name>_{albedo,normal,roughness,metalness}.png
+ * 与 environment_lab.png。资产由另一条线生成、协调者拷入；缺失时回退纯色/程序化环境，
+ * 保证任何阶段都不崩溃、不黑屏。albedo 与环境图按 sRGB 解码，其余线性。
+ */
+class TextureStore(private val context: Context) {
+    private val sets = HashMap<String, TextureSet>()
+    private var fallbackAlbedo = 0
+    private var fallbackNormal = 0
+    private var fallbackWhite = 0
+    var envTexture = 0; private set
+    var envFromAsset = false; private set
+    val loadedSets = ArrayList<String>()
+    val missingSets = ArrayList<String>()
+
+    companion object {
+        val KNOWN_SETS = listOf(
+            "bench", "brushed_steel", "cast_iron", "glass", "rubber", "ceramic", "cork",
+            "copper", "zinc", "teal_plastic", "paper_label", "wood"
+        )
+    }
+
+    fun init() {
+        fallbackAlbedo = solidTexture(255, 255, 255, 255, srgb = true)
+        fallbackNormal = solidTexture(128, 128, 255, 255, srgb = false)
+        fallbackWhite = solidTexture(255, 255, 255, 255, srgb = false)
+        for (name in KNOWN_SETS) {
+            val albedo = loadAsset("textures3d/${name}_albedo.png", srgb = true)
+            val normal = loadAsset("textures3d/${name}_normal.png", srgb = false)
+            val rough = loadAsset("textures3d/${name}_roughness.png", srgb = false)
+            val metal = loadAsset("textures3d/${name}_metalness.png", srgb = false)
+            if (albedo != 0) loadedSets.add(name) else missingSets.add(name)
+            sets[name] = TextureSet(
+                if (albedo != 0) albedo else fallbackAlbedo,
+                if (normal != 0) normal else fallbackNormal,
+                if (rough != 0) rough else fallbackWhite,
+                if (metal != 0) metal else fallbackWhite
+            )
+        }
+        val env = loadAsset("textures3d/environment_lab.png", srgb = true, clampV = true)
+        if (env != 0) {
+            envTexture = env; envFromAsset = true
+        } else {
+            envTexture = proceduralEnvironment()
+        }
+        Log.i(TAG, "textures loaded=$loadedSets missing=$missingSets envFromAsset=$envFromAsset")
+    }
+
+    fun set(name: String?): TextureSet =
+        if (name == null) TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
+        else sets[name] ?: TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
+
+    private fun loadAsset(path: String, srgb: Boolean, clampV: Boolean = false): Int {
+        val bitmap = try {
+            context.assets.open(path).use { BitmapFactory.decodeStream(it) }
+        } catch (e: Exception) {
+            null
+        } ?: return 0
+        val id = uploadBitmap(bitmap, srgb, clampV)
+        bitmap.recycle()
+        return id
+    }
+
+    private fun uploadBitmap(bitmap: Bitmap, srgb: Boolean, clampV: Boolean = false): Int {
+        val ids = IntArray(1)
+        GLES30.glGenTextures(1, ids, 0)
+        val id = ids[0]
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, id)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_S, GLES30.GL_REPEAT)
+        GLES30.glTexParameteri(
+            GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_T,
+            if (clampV) GLES30.GL_CLAMP_TO_EDGE else GLES30.GL_REPEAT
+        )
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MAG_FILTER, GLES30.GL_LINEAR)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR_MIPMAP_LINEAR)
+        val internal = if (srgb) GLES30.GL_SRGB8_ALPHA8 else GLES30.GL_RGBA8
+        GLUtils.texImage2D(GLES30.GL_TEXTURE_2D, 0, internal, bitmap, GLES30.GL_UNSIGNED_BYTE, 0)
+        GLES30.glGenerateMipmap(GLES30.GL_TEXTURE_2D)
+        applyAnisotropy()
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, 0)
+        return id
+    }
+
+    private fun solidTexture(r: Int, g: Int, b: Int, a: Int, srgb: Boolean): Int {
+        val bmp = Bitmap.createBitmap(4, 4, Bitmap.Config.ARGB_8888)
+        bmp.eraseColor(android.graphics.Color.argb(a, r, g, b))
+        val id = uploadBitmap(bmp, srgb)
+        bmp.recycle()
+        return id
+    }
+
+    /**
+     * 程序化实验室环境（environment_lab.png 缺失时的 IBL/背景回退）：
+     * 深青墙面 + 顶部灯带 + 两扇亮窗 + 台面反光，sRGB 等距柱状图。
+     */
+    private fun proceduralEnvironment(): Int {
+        val w = 512; val h = 256
+        val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        val px = IntArray(w * h)
+        for (y in 0 until h) {
+            val v = y.toFloat() / h // 0 顶(天顶) .. 1 底
+            for (x in 0 until w) {
+                val u = x.toFloat() / w
+                var r: Float; var g: Float; var b: Float
+                when {
+                    v < 0.18f -> { r = 0.75f; g = 0.85f; b = 0.88f }          // 天花灯带
+                    v < 0.52f -> { r = 0.10f; g = 0.30f; b = 0.34f }          // 深青墙面
+                    v < 0.62f -> { r = 0.16f; g = 0.42f; b = 0.44f }          // 墙面高光带
+                    else -> { r = 0.05f; g = 0.13f; b = 0.15f }                // 地面
+                }
+                // 两扇窗（亮斑）与一盏暖灯
+                fun blob(cu: Float, cv: Float, rad: Float, cr: Float, cg: Float, cb: Float, strength: Float) {
+                    var du = kotlin.math.abs(u - cu); if (du > 0.5f) du = 1f - du
+                    val dv = (v - cv) * 2f
+                    val d2 = du * du + dv * dv
+                    val f = strength * kotlin.math.exp(-d2 / (rad * rad))
+                    r += cr * f; g += cg * f; b += cb * f
+                }
+                blob(0.22f, 0.34f, 0.10f, 0.85f, 0.95f, 1.0f, 1.5f)
+                blob(0.72f, 0.30f, 0.08f, 0.80f, 0.92f, 1.0f, 1.2f)
+                blob(0.50f, 0.16f, 0.06f, 1.0f, 0.72f, 0.42f, 1.1f)
+                blob(0.05f, 0.55f, 0.12f, 0.10f, 0.55f, 0.50f, 0.7f)
+                px[y * w + x] = android.graphics.Color.rgb(
+                    (r.coerceIn(0f, 1f) * 255).toInt(),
+                    (g.coerceIn(0f, 1f) * 255).toInt(),
+                    (b.coerceIn(0f, 1f) * 255).toInt()
+                )
+            }
+        }
+        bmp.setPixels(px, 0, w, 0, 0, w, h)
+        val id = uploadBitmap(bmp, srgb = true, clampV = true)
+        bmp.recycle()
+        return id
+    }
+
+    private fun applyAnisotropy() {
+        val ext = GLES30.glGetString(GLES30.GL_EXTENSIONS) ?: return
+        if (ext.contains("GL_EXT_texture_filter_anisotropic")) {
+            val maxAniso = FloatArray(1)
+            GLES30.glGetFloatv(0x84FF, maxAniso, 0) // GL_MAX_TEXTURE_MAX_ANISOTROPY_EXT
+            GLES30.glTexParameterf(GLES30.GL_TEXTURE_2D, 0x84FE, min(8f, maxAniso[0]))
+        }
+    }
+}
+
+private class GpuMesh(val vao: Int, val vbo: Int, val ebo: Int, val indexCount: Int)
+
+private class Program(val id: Int) {
+    private val locations = HashMap<String, Int>()
+    fun loc(name: String): Int = locations.getOrPut(name) { GLES30.glGetUniformLocation(id, name) }
+    fun use() = GLES30.glUseProgram(id)
+}
+
+private fun compileProgram(vert: String, frag: String, name: String): Program {
+    fun shader(type: Int, src: String): Int {
+        val s = GLES30.glCreateShader(type)
+        GLES30.glShaderSource(s, src)
+        GLES30.glCompileShader(s)
+        val status = IntArray(1)
+        GLES30.glGetShaderiv(s, GLES30.GL_COMPILE_STATUS, status, 0)
+        if (status[0] == 0) {
+            Log.e(TAG, "$name shader compile failed: ${GLES30.glGetShaderInfoLog(s)}")
+        }
+        return s
+    }
+    val p = GLES30.glCreateProgram()
+    GLES30.glAttachShader(p, shader(GLES30.GL_VERTEX_SHADER, vert))
+    GLES30.glAttachShader(p, shader(GLES30.GL_FRAGMENT_SHADER, frag))
+    GLES30.glLinkProgram(p)
+    val status = IntArray(1)
+    GLES30.glGetProgramiv(p, GLES30.GL_LINK_STATUS, status, 0)
+    if (status[0] == 0) Log.e(TAG, "$name program link failed: ${GLES30.glGetProgramInfoLog(p)}")
+    return Program(p)
+}
+
+/**
+ * 真 3D 渲染引擎（OpenGL ES 3.0）：
+ * 阴影贴图预渲染 -> 环境背景 -> 不透明 PBR（前到后）-> 透明玻璃/液体（后到前，
+ * 玻璃背面+正面两遍）-> 粒子（GL_POINTS）-> 标签广告牌与引线。
+ * 支持 MSAA（EGL 配置由宿主选择 4×，不可用回退 0×）。
+ */
+class GlEngine(private val context: Context) {
+    private lateinit var textures: TextureStore
+    private lateinit var pbr: Program
+    private lateinit var depthProg: Program
+    private lateinit var bgProg: Program
+    private lateinit var particleProg: Program
+    private lateinit var labelProg: Program
+    private lateinit var lineProg: Program
+
+    private val gpuMeshes = HashMap<MeshData, GpuMesh>()
+    private var shadowFbo = 0
+    private var shadowTex = 0
+    private val shadowSize = 2048
+
+    private var particleVao = 0
+    private var particleVbo = 0
+    private val maxParticles = 8192
+    private val particleData = FloatArray(maxParticles * 9) // pos3 color4 size kind
+
+    private var labelVao = 0
+    private var labelVbo = 0
+    private val labelTextures = HashMap<String, Pair<Int, Float>>() // key -> (texId, aspect)
+
+    private var lineVao = 0
+    private var lineVbo = 0
+
+    var scene: GlScene? = null
+    val camera = GlCamera()
+    /** 期望完整可见的世界宽度（竖屏自动拉远相机），0 表示不适配 */
+    var fitWidth: Float = 0f
+    private var bgVao = 0
+    val frame = GlFrameState()
+    private var width = 1
+    private var height = 1
+    private var initialized = false
+
+    fun init() {
+        textures = TextureStore(context)
+        textures.init()
+        pbr = compileProgram(GlShaders.PBR_VERT, GlShaders.PBR_FRAG, "pbr")
+        depthProg = compileProgram(GlShaders.DEPTH_VERT, GlShaders.DEPTH_FRAG, "depth")
+        bgProg = compileProgram(GlShaders.BG_VERT, GlShaders.BG_FRAG, "bg")
+        particleProg = compileProgram(GlShaders.PARTICLE_VERT, GlShaders.PARTICLE_FRAG, "particle")
+        labelProg = compileProgram(GlShaders.LABEL_VERT, GlShaders.LABEL_FRAG, "label")
+        lineProg = compileProgram(GlShaders.LINE_VERT, GlShaders.LINE_FRAG, "line")
+        createShadowMap()
+        createDynamicBuffers()
+        GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+        GLES30.glDepthFunc(GLES30.GL_LEQUAL)
+        GLES30.glEnable(GLES30.GL_CULL_FACE)
+        GLES30.glCullFace(GLES30.GL_BACK)
+        initialized = true
+        Log.i(TAG, "GL ${GLES30.glGetString(GLES30.GL_VERSION)} renderer=${GLES30.glGetString(GLES30.GL_RENDERER)}")
+    }
+
+    fun resize(w: Int, h: Int) {
+        width = max(w, 1); height = max(h, 1)
+    }
+
+    /** 换场景时释放旧场景的 GPU 网格（GL 线程调用） */
+    fun replaceScene(newScene: GlScene?) {
+        val old = scene
+        if (old != null && old !== newScene) {
+            val keep = newScene?.items?.map { it.mesh }?.toHashSet() ?: emptySet()
+            val toDelete = gpuMeshes.keys.filter { it !in keep }
+            for (mesh in toDelete) {
+                val gpu = gpuMeshes.remove(mesh) ?: continue
+                GLES30.glDeleteVertexArrays(1, intArrayOf(gpu.vao), 0)
+                GLES30.glDeleteBuffers(2, intArrayOf(gpu.vbo, gpu.ebo), 0)
+            }
+        }
+        scene = newScene
+    }
+
+    private fun createShadowMap() {
+        val texIds = IntArray(1)
+        GLES30.glGenTextures(1, texIds, 0)
+        shadowTex = texIds[0]
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, shadowTex)
+        GLES30.glTexImage2D(
+            GLES30.GL_TEXTURE_2D, 0, GLES30.GL_DEPTH_COMPONENT24,
+            shadowSize, shadowSize, 0, GLES30.GL_DEPTH_COMPONENT, GLES30.GL_UNSIGNED_INT, null
+        )
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MAG_FILTER, GLES30.GL_LINEAR)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_S, GLES30.GL_CLAMP_TO_EDGE)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_T, GLES30.GL_CLAMP_TO_EDGE)
+        val fbos = IntArray(1)
+        GLES30.glGenFramebuffers(1, fbos, 0)
+        shadowFbo = fbos[0]
+        GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, shadowFbo)
+        GLES30.glFramebufferTexture2D(
+            GLES30.GL_FRAMEBUFFER, GLES30.GL_DEPTH_ATTACHMENT, GLES30.GL_TEXTURE_2D, shadowTex, 0
+        )
+        GLES30.glDrawBuffers(1, intArrayOf(GLES30.GL_NONE), 0)
+        GLES30.glReadBuffer(GLES30.GL_NONE)
+        val status = GLES30.glCheckFramebufferStatus(GLES30.GL_FRAMEBUFFER)
+        if (status != GLES30.GL_FRAMEBUFFER_COMPLETE) Log.e(TAG, "shadow FBO incomplete: $status")
+        GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0)
+    }
+
+    private fun createDynamicBuffers() {
+        // 粒子
+        var ids = IntArray(1)
+        GLES30.glGenVertexArrays(1, ids, 0); particleVao = ids[0]
+        GLES30.glGenBuffers(1, ids, 0); particleVbo = ids[0]
+        GLES30.glBindVertexArray(particleVao)
+        GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, particleVbo)
+        GLES30.glBufferData(
+            GLES30.GL_ARRAY_BUFFER, maxParticles * 9 * 4, null, GLES30.GL_DYNAMIC_DRAW
+        )
+        val stride = 9 * 4
+        GLES30.glEnableVertexAttribArray(0)
+        GLES30.glVertexAttribPointer(0, 3, GLES30.GL_FLOAT, false, stride, 0)
+        GLES30.glEnableVertexAttribArray(1)
+        GLES30.glVertexAttribPointer(1, 4, GLES30.GL_FLOAT, false, stride, 12)
+        GLES30.glEnableVertexAttribArray(2)
+        GLES30.glVertexAttribPointer(2, 1, GLES30.GL_FLOAT, false, stride, 28)
+        GLES30.glEnableVertexAttribArray(3)
+        GLES30.glVertexAttribPointer(3, 1, GLES30.GL_FLOAT, false, stride, 32)
+        // 标签四边形
+        GLES30.glGenVertexArrays(1, ids, 0); labelVao = ids[0]
+        GLES30.glGenBuffers(1, ids, 0); labelVbo = ids[0]
+        GLES30.glBindVertexArray(labelVao)
+        GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, labelVbo)
+        GLES30.glBufferData(GLES30.GL_ARRAY_BUFFER, 6 * 5 * 4, null, GLES30.GL_DYNAMIC_DRAW)
+        GLES30.glEnableVertexAttribArray(0)
+        GLES30.glVertexAttribPointer(0, 3, GLES30.GL_FLOAT, false, 20, 0)
+        GLES30.glEnableVertexAttribArray(1)
+        GLES30.glVertexAttribPointer(1, 2, GLES30.GL_FLOAT, false, 20, 12)
+        // 引线
+        GLES30.glGenVertexArrays(1, ids, 0); lineVao = ids[0]
+        GLES30.glGenBuffers(1, ids, 0); lineVbo = ids[0]
+        GLES30.glBindVertexArray(lineVao)
+        GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, lineVbo)
+        GLES30.glBufferData(GLES30.GL_ARRAY_BUFFER, 512 * 7 * 4, null, GLES30.GL_DYNAMIC_DRAW)
+        GLES30.glEnableVertexAttribArray(0)
+        GLES30.glVertexAttribPointer(0, 3, GLES30.GL_FLOAT, false, 28, 0)
+        GLES30.glEnableVertexAttribArray(1)
+        GLES30.glVertexAttribPointer(1, 4, GLES30.GL_FLOAT, false, 28, 12)
+        GLES30.glBindVertexArray(0)
+    }
+
+    private fun gpuMesh(mesh: MeshData): GpuMesh {
+        gpuMeshes[mesh]?.let { return it }
+        val vaoIds = IntArray(1); GLES30.glGenVertexArrays(1, vaoIds, 0)
+        val bufIds = IntArray(2); GLES30.glGenBuffers(2, bufIds, 0)
+        GLES30.glBindVertexArray(vaoIds[0])
+        GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, bufIds[0])
+        val vb: FloatBuffer = ByteBuffer.allocateDirect(mesh.vertices.size * 4)
+            .order(ByteOrder.nativeOrder()).asFloatBuffer()
+        vb.put(mesh.vertices); vb.position(0)
+        GLES30.glBufferData(GLES30.GL_ARRAY_BUFFER, mesh.vertices.size * 4, vb, GLES30.GL_STATIC_DRAW)
+        GLES30.glBindBuffer(GLES30.GL_ELEMENT_ARRAY_BUFFER, bufIds[1])
+        val ib: IntBuffer = ByteBuffer.allocateDirect(mesh.indices.size * 4)
+            .order(ByteOrder.nativeOrder()).asIntBuffer()
+        ib.put(mesh.indices); ib.position(0)
+        GLES30.glBufferData(GLES30.GL_ELEMENT_ARRAY_BUFFER, mesh.indices.size * 4, ib, GLES30.GL_STATIC_DRAW)
+        val stride = MeshData.STRIDE * 4
+        GLES30.glEnableVertexAttribArray(0)
+        GLES30.glVertexAttribPointer(0, 3, GLES30.GL_FLOAT, false, stride, 0)
+        GLES30.glEnableVertexAttribArray(1)
+        GLES30.glVertexAttribPointer(1, 3, GLES30.GL_FLOAT, false, stride, 12)
+        GLES30.glEnableVertexAttribArray(2)
+        GLES30.glVertexAttribPointer(2, 2, GLES30.GL_FLOAT, false, stride, 24)
+        GLES30.glEnableVertexAttribArray(3)
+        GLES30.glVertexAttribPointer(3, 4, GLES30.GL_FLOAT, false, stride, 32)
+        GLES30.glBindVertexArray(0)
+        val gpu = GpuMesh(vaoIds[0], bufIds[0], bufIds[1], mesh.indices.size)
+        gpuMeshes[mesh] = gpu
+        return gpu
+    }
+
+    // 方向光：右上前方照入实验室
+    private val dirLightDir = Vec3(-0.45f, -0.85f, -0.35f).normalized()
+    private val dirLightColor = floatArrayOf(2.6f, 2.55f, 2.4f)
+
+    fun draw() {
+        if (!initialized) return
+        val sc = scene
+        GLES30.glViewport(0, 0, width, height)
+        if (sc == null) {
+            GLES30.glClearColor(0.012f, 0.05f, 0.06f, 1f)
+            GLES30.glClear(GLES30.GL_COLOR_BUFFER_BIT or GLES30.GL_DEPTH_BUFFER_BIT)
+            return
+        }
+        sc.onFrame?.invoke(frame, sc)
+
+        val aspect = width.toFloat() / height
+        if (fitWidth > 0f) {
+            val tanHalf = tan(camera.fovDeg * PI.toFloat() / 360f)
+            val needed = fitWidth / (2f * tanHalf * aspect)
+            if (camera.distance < needed) camera.distance = needed
+        }
+        val view = camera.viewMatrix()
+        val proj = camera.projMatrix(aspect)
+        val viewProj = Mat.multiply(proj, view)
+        val eye = camera.eye()
+
+        // ---- 阴影贴图 ----
+        val lightPos = sc.shadowCenter - dirLightDir * 14f
+        val lightView = FloatArray(16)
+        Matrix.setLookAtM(
+            lightView, 0, lightPos.x, lightPos.y, lightPos.z,
+            sc.shadowCenter.x, sc.shadowCenter.y, sc.shadowCenter.z, 0f, 1f, 0f
+        )
+        val lightProj = FloatArray(16)
+        val r = sc.shadowRadius
+        Matrix.orthoM(lightProj, 0, -r, r, -r, r, 2f, 30f)
+        val lightVP = Mat.multiply(lightProj, lightView)
+        renderShadow(sc, lightVP)
+
+        // ---- 主画面 ----
+        GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0)
+        GLES30.glViewport(0, 0, width, height)
+        GLES30.glClearColor(0.012f, 0.05f, 0.06f, 1f)
+        GLES30.glClear(GLES30.GL_COLOR_BUFFER_BIT or GLES30.GL_DEPTH_BUFFER_BIT)
+        drawBackground(sc, aspect)
+
+        GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+        GLES30.glDepthMask(true)
+        GLES30.glDisable(GLES30.GL_BLEND)
+
+        pbr.use()
+        bindCommonUniforms(sc, view, proj, lightVP, eye)
+
+        val visible = sc.items.filter { it.visible }
+        val opaque = visible.filter { !it.material.transparent }
+            .sortedBy { (it.sortCenter - eye).length }
+        val transparent = visible.filter { it.material.transparent }
+            .sortedByDescending { (it.sortCenter - eye).length + it.sortBias }
+
+        for (item in opaque) drawItem(item)
+        // 透明：玻璃/液体后到前混合，不写深度（避免互相遮挡伪影）
+        GLES30.glEnable(GLES30.GL_BLEND)
+        GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE_MINUS_SRC_ALPHA)
+        for (item in transparent) {
+            GLES30.glDepthMask(item.material.depthWrite)
+            if (item.material.glass && !item.material.doubleSided) {
+                // 先背面后正面，呈现双壁厚度感
+                GLES30.glEnable(GLES30.GL_CULL_FACE)
+                GLES30.glCullFace(GLES30.GL_FRONT)
+                drawItem(item)
+                GLES30.glCullFace(GLES30.GL_BACK)
+                drawItem(item)
+            } else {
+                drawItem(item)
+            }
+        }
+        GLES30.glDepthMask(true)
+
+        drawParticles(sc, viewProj)
+        if (frame.showLabels) drawLabels(sc, viewProj)
+        GLES30.glDisable(GLES30.GL_BLEND)
+        GLES30.glBindVertexArray(0)
+    }
+
+    private fun renderShadow(sc: GlScene, lightVP: FloatArray) {
+        GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, shadowFbo)
+        GLES30.glViewport(0, 0, shadowSize, shadowSize)
+        GLES30.glClear(GLES30.GL_DEPTH_BUFFER_BIT)
+        GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+        GLES30.glDepthMask(true)
+        GLES30.glDisable(GLES30.GL_BLEND)
+        GLES30.glEnable(GLES30.GL_CULL_FACE)
+        GLES30.glCullFace(GLES30.GL_FRONT) // 正面剔除减小 peter-panning/痤疮
+        depthProg.use()
+        GLES30.glUniformMatrix4fv(depthProg.loc("uLightVP"), 1, false, lightVP, 0)
+        for (item in sc.items) {
+            if (!item.visible || !item.material.castShadow || item.material.transparent) continue
+            val gpu = gpuMesh(item.mesh)
+            GLES30.glUniformMatrix4fv(depthProg.loc("uModel"), 1, false, item.model, 0)
+            GLES30.glBindVertexArray(gpu.vao)
+            GLES30.glDrawElements(GLES30.GL_TRIANGLES, gpu.indexCount, GLES30.GL_UNSIGNED_INT, 0)
+        }
+        GLES30.glCullFace(GLES30.GL_BACK)
+        GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0)
+    }
+
+    private fun drawBackground(sc: GlScene, aspect: Float) {
+        GLES30.glDisable(GLES30.GL_DEPTH_TEST)
+        GLES30.glDepthMask(false)
+        bgProg.use()
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, textures.envTexture)
+        GLES30.glUniform1i(bgProg.loc("uEnvMap"), 0)
+        val right = camera.right(); val up = camera.up(); val fwd = camera.forward()
+        GLES30.glUniform3f(bgProg.loc("uCamRight"), right.x, right.y, right.z)
+        GLES30.glUniform3f(bgProg.loc("uCamUp"), up.x, up.y, up.z)
+        GLES30.glUniform3f(bgProg.loc("uCamForward"), fwd.x, fwd.y, fwd.z)
+        GLES30.glUniform1f(bgProg.loc("uTanHalfFov"), tan(camera.fovDeg * PI.toFloat() / 360f))
+        GLES30.glUniform1f(bgProg.loc("uAspect"), aspect)
+        GLES30.glUniform1f(bgProg.loc("uDim"), sc.backgroundDim)
+        GLES30.glUniform1f(bgProg.loc("uExposure"), sc.exposure)
+        // 空 VAO 绘制全屏三角
+        if (bgVao == 0) {
+            val ids = IntArray(1)
+            GLES30.glGenVertexArrays(1, ids, 0)
+            bgVao = ids[0]
+        }
+        GLES30.glBindVertexArray(bgVao)
+        GLES30.glDrawArrays(GLES30.GL_TRIANGLES, 0, 3)
+        GLES30.glDepthMask(true)
+        GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+    }
+
+    private fun bindCommonUniforms(
+        sc: GlScene, view: FloatArray, proj: FloatArray, lightVP: FloatArray, eye: Vec3
+    ) {
+        GLES30.glUniformMatrix4fv(pbr.loc("uView"), 1, false, view, 0)
+        GLES30.glUniformMatrix4fv(pbr.loc("uProj"), 1, false, proj, 0)
+        GLES30.glUniformMatrix4fv(pbr.loc("uLightSpace"), 1, false, lightVP, 0)
+        GLES30.glUniform3f(pbr.loc("uCamPos"), eye.x, eye.y, eye.z)
+        GLES30.glUniform3f(pbr.loc("uDirLightDir"), dirLightDir.x, dirLightDir.y, dirLightDir.z)
+        GLES30.glUniform3f(pbr.loc("uDirLightColor"), dirLightColor[0], dirLightColor[1], dirLightColor[2])
+        val pl = sc.pointLightPos
+        if (pl != null && sc.pointLightIntensity > 0f) {
+            val c = hexToLinear(sc.pointLightHex)
+            GLES30.glUniform3f(pbr.loc("uPointLightPos"), pl.x, pl.y, pl.z)
+            GLES30.glUniform3f(pbr.loc("uPointLightColor"), c[0], c[1], c[2])
+            GLES30.glUniform1f(pbr.loc("uPointLightIntensity"), sc.pointLightIntensity)
+        } else {
+            GLES30.glUniform1f(pbr.loc("uPointLightIntensity"), 0f)
+        }
+        GLES30.glUniform1f(pbr.loc("uEnvIntensity"), sc.envIntensity)
+        GLES30.glUniform1f(pbr.loc("uExposure"), sc.exposure)
+        GLES30.glUniform1f(pbr.loc("uTime"), frame.time)
+        // 环境与阴影固定在 4/5 号纹理单元
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE4)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, textures.envTexture)
+        GLES30.glUniform1i(pbr.loc("uEnvMap"), 4)
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE5)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, shadowTex)
+        GLES30.glUniform1i(pbr.loc("uShadowMap"), 5)
+    }
+
+    private fun drawItem(item: DrawItem) {
+        val m = item.material
+        val set = textures.set(m.texSet)
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.albedo)
+        GLES30.glUniform1i(pbr.loc("uAlbedoMap"), 0)
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE1)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.normal)
+        GLES30.glUniform1i(pbr.loc("uNormalMap"), 1)
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE2)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.roughness)
+        GLES30.glUniform1i(pbr.loc("uRoughMap"), 2)
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE3)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.metalness)
+        GLES30.glUniform1i(pbr.loc("uMetalMap"), 3)
+
+        GLES30.glUniformMatrix4fv(pbr.loc("uModel"), 1, false, item.model, 0)
+        GLES30.glUniformMatrix3fv(pbr.loc("uNormalMat"), 1, false, Mat.normalMatrix(item.model), 0)
+        GLES30.glUniform1f(pbr.loc("uUvScale"), m.uvScale)
+        GLES30.glUniform3f(pbr.loc("uAlbedo"), m.albedo[0], m.albedo[1], m.albedo[2])
+        GLES30.glUniform1f(pbr.loc("uAlpha"), m.alpha)
+        GLES30.glUniform1f(pbr.loc("uRoughness"), m.roughness)
+        GLES30.glUniform1f(pbr.loc("uMetalness"), m.metalness)
+        GLES30.glUniform3f(pbr.loc("uEmissive"), m.emissive[0], m.emissive[1], m.emissive[2])
+        GLES30.glUniform1f(pbr.loc("uEmissiveIntensity"), m.emissiveIntensity)
+        GLES30.glUniform1f(pbr.loc("uGlass"), if (m.glass) 1f else 0f)
+        GLES30.glUniform1f(pbr.loc("uLiquid"), if (m.liquid) 1f else 0f)
+        GLES30.glUniform1f(pbr.loc("uHighlight"), m.highlight)
+        GLES30.glUniform1f(pbr.loc("uReceiveShadow"), if (m.receiveShadow) 1f else 0f)
+
+        if (m.doubleSided) GLES30.glDisable(GLES30.GL_CULL_FACE)
+        else GLES30.glEnable(GLES30.GL_CULL_FACE)
+        val gpu = gpuMesh(item.mesh)
+        GLES30.glBindVertexArray(gpu.vao)
+        GLES30.glDrawElements(GLES30.GL_TRIANGLES, gpu.indexCount, GLES30.GL_UNSIGNED_INT, 0)
+    }
+
+    // ---------------- 粒子（确定性种子模拟） ----------------
+
+    private fun seeded(i: Int, salt: Float): Float {
+        val v = sin(i * 127.1f + salt * 311.7f) * 43758.5453f
+        return v - floor(v)
+    }
+
+    private fun drawParticles(sc: GlScene, viewProj: FloatArray) {
+        if (sc.emitters.isEmpty()) return
+        var count = 0
+        // 先普通混合，后叠加混合：分两批填充
+        for (pass in 0..1) {
+            val start = count
+            for (em in sc.emitters) {
+                if ((pass == 1) != em.additive) continue
+                count = emitParticles(em, count)
+            }
+            if (count == start) continue
+            uploadAndDrawParticles(start, count - start, viewProj, additive = pass == 1)
+        }
+    }
+
+    private fun uploadAndDrawParticles(start: Int, n: Int, viewProj: FloatArray, additive: Boolean) {
+        particleProg.use()
+        GLES30.glUniformMatrix4fv(particleProg.loc("uViewProj"), 1, false, viewProj, 0)
+        val pixelScale = height / (2f * tan(camera.fovDeg * PI.toFloat() / 360f))
+        GLES30.glUniform1f(particleProg.loc("uPixelScale"), pixelScale)
+        GLES30.glEnable(GLES30.GL_BLEND)
+        if (additive) GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE)
+        else GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE_MINUS_SRC_ALPHA)
+        GLES30.glDepthMask(false)
+        GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+        GLES30.glBindVertexArray(particleVao)
+        GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, particleVbo)
+        val buf: FloatBuffer = ByteBuffer.allocateDirect(n * 9 * 4)
+            .order(ByteOrder.nativeOrder()).asFloatBuffer()
+        buf.put(particleData, start * 9, n * 9); buf.position(0)
+        GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, n * 9 * 4, buf)
+        GLES30.glDrawArrays(GLES30.GL_POINTS, 0, n)
+        GLES30.glDepthMask(true)
+    }
+
+    private fun putParticle(
+        count: Int, pos: Vec3, hex: Int, alpha: Float, size: Float, kind: Float
+    ): Int {
+        if (count >= maxParticles) return count
+        val c = hexToLinear(hex)
+        val o = count * 9
+        particleData[o] = pos.x; particleData[o + 1] = pos.y; particleData[o + 2] = pos.z
+        particleData[o + 3] = c[0]; particleData[o + 4] = c[1]; particleData[o + 5] = c[2]
+        particleData[o + 6] = alpha.coerceIn(0f, 1f)
+        particleData[o + 7] = size
+        particleData[o + 8] = kind
+        return count + 1
+    }
+
+    private fun emitParticles(em: ParticleEmitter, startCount: Int): Int {
+        var count = startCount
+        val time = frame.time
+        val progress = frame.progress
+        val intensity = 0.3f + 0.7f * progress
+        val total = max((em.count * intensity * (0.55f + frame.amount / 30f)).toInt(), 4)
+        val o = em.origin
+        for (i in 0 until total) {
+            val r1 = seeded(i, 1f); val r2 = seeded(i, 2f); val r3 = seeded(i, 3f)
+            val phase = (time * em.speed * (0.22f + r3 * 0.38f) + r1) % 1f
+            var pos = Vec3(
+                o.x + (r1 - 0.5f) * 2f * em.spread,
+                o.y + phase * em.rise,
+                o.z + (r2 - 0.5f) * 2f * em.spread * 0.8f
+            )
+            var size = em.size * (0.7f + r3 * 0.7f)
+            var alpha = 0.85f
+            var hex = em.colorHex
+            var kind = 0f
+            when (em.kind) {
+                ParticleKind.BUBBLES -> {
+                    kind = 1f
+                    pos = Vec3(pos.x, o.y + phase * em.rise, pos.z)
+                    size = em.size * (0.5f + phase * 1.1f)
+                    alpha = 0.9f - phase * 0.35f
+                }
+                ParticleKind.PRECIPITATE -> {
+                    pos = Vec3(pos.x,
+                        if (phase > 0.82f) o.y + r2 * 0.12f else o.y + em.rise * (1f - phase),
+                        pos.z)
+                    alpha = 0.95f
+                }
+                ParticleKind.CRYSTALS -> {
+                    pos = Vec3(pos.x, o.y + r2 * em.rise * progress, pos.z)
+                    size = em.size * (0.5f + progress * r3)
+                    alpha = 0.65f + 0.35f * sin(time * 3f + i * 1.7f)
+                    kind = 2f
+                }
+                ParticleKind.SPARKS -> {
+                    val ang = r1 * 2f * PI.toFloat()
+                    pos = Vec3(
+                        o.x + cos(ang) * phase * em.spread * 2.2f,
+                        o.y + phase * em.rise - phase * phase * em.rise * 1.2f,
+                        o.z + sin(ang) * phase * em.spread * 1.7f
+                    )
+                    alpha = 1f - phase; size = em.size * (1.2f - phase * 0.7f); kind = 2f
+                }
+                ParticleKind.SMOKE, ParticleKind.STEAM -> {
+                    pos = Vec3(pos.x + sin(time * 0.7f + i) * 0.08f * phase,
+                        o.y + phase * em.rise, pos.z)
+                    size = em.size * (1f + phase * 3.2f)
+                    alpha = 0.34f * (1f - phase); kind = 3f
+                }
+                ParticleKind.MIRROR -> {
+                    val ang = r1 * 2f * PI.toFloat()
+                    pos = Vec3(o.x + cos(ang) * em.spread, o.y + r2 * em.rise,
+                        o.z + sin(ang) * em.spread)
+                    alpha = 0.55f + 0.45f * sin(time * 4f + i * 2.3f); kind = 2f
+                }
+                ParticleKind.LAYERS -> {
+                    pos = Vec3(pos.x, o.y + if (i % 2 == 0) r2 * em.rise * 0.4f
+                        else em.rise * 0.55f + r2 * em.rise * 0.4f, pos.z)
+                    hex = if (i % 2 == 0) em.colorHex else em.colorHex2
+                    alpha = 0.9f
+                }
+                ParticleKind.FLAME_COLOR, ParticleKind.FLAME -> {
+                    val sway = sin(time * 9f + r1 * 6f) * 0.05f * phase
+                    pos = Vec3(o.x + (r1 - 0.5f) * em.spread * (1f - phase * 0.6f) + sway,
+                        o.y + phase * em.rise, o.z + (r2 - 0.5f) * em.spread * 0.7f)
+                    size = em.size * (1.5f - phase * 0.9f)
+                    alpha = 0.75f * (1f - phase)
+                    hex = if (phase < 0.35f) em.colorHex2 else em.colorHex
+                    kind = 2f
+                }
+                ParticleKind.BEAM -> {
+                    val t = em.target ?: Vec3(o.x + 3f, o.y, o.z)
+                    pos = Vec3(
+                        o.x + (t.x - o.x) * phase,
+                        o.y + (t.y - o.y) * phase + (r2 - 0.5f) * 0.06f,
+                        o.z + (t.z - o.z) * phase + (r3 - 0.5f) * 0.06f
+                    )
+                    alpha = 0.95f; size = em.size * 0.7f; kind = 2f
+                }
+                ParticleKind.ELECTRONS -> {
+                    val t = (time * 0.4f * em.speed + i.toFloat() / max(total, 1)) % 1f
+                    val ang = PI.toFloat() * (1f - t)
+                    pos = Vec3(o.x + cos(ang) * em.spread, o.y + sin(ang) * em.rise, o.z)
+                    alpha = 1f; kind = 2f
+                }
+                ParticleKind.IONS -> {
+                    val t = (time * 0.28f * em.speed + r1) % 1f
+                    val toLeft = i % 2 == 0
+                    val x = o.x + if (toLeft) em.spread - t * em.spread * 2f
+                        else -em.spread + t * em.spread * 2f
+                    pos = Vec3(x, o.y + r2 * em.rise, o.z + (r3 - 0.5f) * em.spread)
+                    hex = if (toLeft) 0x3B82F6 else 0xEF4444
+                    alpha = 0.95f
+                }
+                ParticleKind.GAS_FLOW -> {
+                    val t = em.target ?: Vec3(o.x + 2.5f, o.y, o.z)
+                    val ph = (time * 0.3f * em.speed + i.toFloat() / max(total, 1)) % 1f
+                    pos = Vec3(
+                        o.x + (t.x - o.x) * ph,
+                        o.y + (t.y - o.y) * ph + sin(ph * PI.toFloat()) * 0.42f,
+                        o.z + (t.z - o.z) * ph
+                    )
+                    alpha = 0.9f; kind = 1f
+                }
+                ParticleKind.DRIPS -> {
+                    val t = em.target ?: Vec3(o.x, o.y - 0.8f, o.z)
+                    val ph = (time * 0.55f * em.speed + r1) % 1f
+                    val fall = ph * ph
+                    pos = Vec3(o.x, o.y + (t.y - o.y) * fall, o.z)
+                    size = em.size * (0.8f + ph * 0.5f)
+                    alpha = if (ph > 0.96f) 0f else 0.92f
+                    kind = 1f
+                }
+                ParticleKind.SWIRL -> {
+                    val ang = r1 * 2f * PI.toFloat() + time * 1.6f * em.speed
+                    val rad = em.spread * (0.25f + r2 * 0.75f)
+                    pos = Vec3(o.x + cos(ang) * rad, o.y + phase * em.rise, o.z + sin(ang) * rad * 0.8f)
+                    alpha = 0.9f
+                }
+                ParticleKind.DUST -> {
+                    pos = Vec3(pos.x, o.y + r2 * em.rise + sin(time * 0.5f + i) * 0.05f, pos.z)
+                    alpha = 0.35f; size = em.size * 0.5f
+                }
+            }
+            count = putParticle(count, pos, hex, alpha, size, kind)
+        }
+        return count
+    }
+
+    // ---------------- 标签广告牌 + 引线 ----------------
+
+    private fun labelTexture(text: String, style: Int, highlighted: Boolean): Pair<Int, Float> {
+        val key = "$style|${if (highlighted) 1 else 0}|$text"
+        labelTextures[key]?.let { return it }
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            textSize = if (style == GlLabel.STYLE_ATOM) 64f else 46f
+            isFakeBoldText = true
+            color = when {
+                highlighted -> android.graphics.Color.rgb(20, 16, 4)
+                style == GlLabel.STYLE_ATOM -> android.graphics.Color.WHITE
+                else -> android.graphics.Color.rgb(240, 253, 250)
+            }
+            if (style == GlLabel.STYLE_ATOM) {
+                setShadowLayer(6f, 0f, 2f, android.graphics.Color.argb(200, 0, 0, 0))
+            }
+        }
+        val textW = paint.measureText(text)
+        val padX = if (style == GlLabel.STYLE_ATOM) 10f else 26f
+        val padY = if (style == GlLabel.STYLE_ATOM) 8f else 16f
+        val w = (textW + padX * 2).toInt().coerceAtLeast(16)
+        val h = (paint.textSize + padY * 2).toInt()
+        val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bmp)
+        if (style == GlLabel.STYLE_PILL) {
+            val bg = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                color = if (highlighted) android.graphics.Color.argb(235, 251, 191, 36)
+                    else android.graphics.Color.argb(205, 6, 42, 46)
+            }
+            canvas.drawRoundRect(RectF(1f, 1f, w - 1f, h - 1f), h / 2f, h / 2f, bg)
+            val stroke = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                this.style = Paint.Style.STROKE; strokeWidth = 2.5f
+                color = if (highlighted) android.graphics.Color.argb(255, 245, 158, 11)
+                    else android.graphics.Color.argb(160, 94, 234, 212)
+            }
+            canvas.drawRoundRect(RectF(1.5f, 1.5f, w - 1.5f, h - 1.5f), h / 2f, h / 2f, stroke)
+        }
+        val fm = paint.fontMetrics
+        canvas.drawText(text, padX, h / 2f - (fm.ascent + fm.descent) / 2f, paint)
+        val ids = IntArray(1)
+        GLES30.glGenTextures(1, ids, 0)
+        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, ids[0])
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_S, GLES30.GL_CLAMP_TO_EDGE)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_T, GLES30.GL_CLAMP_TO_EDGE)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MAG_FILTER, GLES30.GL_LINEAR)
+        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR_MIPMAP_LINEAR)
+        GLUtils.texImage2D(GLES30.GL_TEXTURE_2D, 0, GLES30.GL_RGBA8, bmp, GLES30.GL_UNSIGNED_BYTE, 0)
+        GLES30.glGenerateMipmap(GLES30.GL_TEXTURE_2D)
+        bmp.recycle()
+        val result = ids[0] to (w.toFloat() / h)
+        labelTextures[key] = result
+        return result
+    }
+
+    private fun drawLabels(sc: GlScene, viewProj: FloatArray) {
+        val labels = sc.labels.filter { it.visible }
+        if (labels.isEmpty()) return
+        val right = camera.right(); val up = camera.up()
+        GLES30.glEnable(GLES30.GL_BLEND)
+        GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE_MINUS_SRC_ALPHA)
+        GLES30.glDepthMask(false)
+
+        // 引线
+        val lineData = FloatArray(labels.size * 2 * 7)
+        var lineCount = 0
+        for (label in labels) {
+            val to = label.leaderTo ?: continue
+            val c = if (label.highlighted) floatArrayOf(1f, 0.75f, 0.22f, 0.9f)
+                else floatArrayOf(0.37f, 0.92f, 0.83f, 0.45f)
+            val from = label.anchor - up * (label.heightWorld * 0.55f)
+            for (p in listOf(from, to)) {
+                val o = lineCount * 7
+                lineData[o] = p.x; lineData[o + 1] = p.y; lineData[o + 2] = p.z
+                lineData[o + 3] = c[0]; lineData[o + 4] = c[1]; lineData[o + 5] = c[2]; lineData[o + 6] = c[3]
+                lineCount++
+            }
+        }
+        if (lineCount > 0) {
+            lineProg.use()
+            GLES30.glUniformMatrix4fv(lineProg.loc("uViewProj"), 1, false, viewProj, 0)
+            GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+            GLES30.glBindVertexArray(lineVao)
+            GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, lineVbo)
+            val buf: FloatBuffer = ByteBuffer.allocateDirect(lineCount * 7 * 4)
+                .order(ByteOrder.nativeOrder()).asFloatBuffer()
+            buf.put(lineData, 0, lineCount * 7); buf.position(0)
+            GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, lineCount * 7 * 4, buf)
+            GLES30.glLineWidth(1.5f)
+            GLES30.glDrawArrays(GLES30.GL_LINES, 0, lineCount)
+        }
+
+        labelProg.use()
+        GLES30.glUniformMatrix4fv(labelProg.loc("uViewProj"), 1, false, viewProj, 0)
+        GLES30.glUniform1i(labelProg.loc("uTex"), 0)
+        GLES30.glUniform1f(labelProg.loc("uAlpha"), 1f)
+        GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
+        for (label in labels) {
+            val (texId, aspect) = labelTexture(label.text, label.style, label.highlighted)
+            val halfH = label.heightWorld / 2f
+            val halfW = halfH * aspect
+            val c = label.anchor
+            val corners = listOf(
+                (c - right * halfW - up * halfH) to (0f to 1f),
+                (c + right * halfW - up * halfH) to (1f to 1f),
+                (c + right * halfW + up * halfH) to (1f to 0f),
+                (c - right * halfW - up * halfH) to (0f to 1f),
+                (c + right * halfW + up * halfH) to (1f to 0f),
+                (c - right * halfW + up * halfH) to (0f to 0f)
+            )
+            val data = FloatArray(6 * 5)
+            corners.forEachIndexed { i, (p, uv) ->
+                data[i * 5] = p.x; data[i * 5 + 1] = p.y; data[i * 5 + 2] = p.z
+                data[i * 5 + 3] = uv.first; data[i * 5 + 4] = uv.second
+            }
+            // 原子标签不被球体遮挡；仪器标签保留深度（被装置挡住更真实）
+            if (label.style == GlLabel.STYLE_ATOM) GLES30.glDisable(GLES30.GL_DEPTH_TEST)
+            else GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+            GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, texId)
+            GLES30.glBindVertexArray(labelVao)
+            GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, labelVbo)
+            val buf: FloatBuffer = ByteBuffer.allocateDirect(data.size * 4)
+                .order(ByteOrder.nativeOrder()).asFloatBuffer()
+            buf.put(data); buf.position(0)
+            GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, data.size * 4, buf)
+            GLES30.glDrawArrays(GLES30.GL_TRIANGLES, 0, 6)
+        }
+        GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+        GLES30.glDepthMask(true)
+    }
+}
