@@ -1,5 +1,5 @@
 {
- "batch": "定向第7批合入（2026-12-14，Victoria 02:16明确同意）新增15套/300题（化学85、生物101、物理114；终查重剔除16题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1472套、结构化1465套/20731题，距25000差4269道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向第8批合入（2026-12-14，Victoria 09:24明确同意）新增15套/274题（生物80、化学72、数学55、物理67；终查重剔除26题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1487套、结构化1480套/21005题，距25000差3995道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -45451,24 +45451,489 @@
    "title": "2024北京育才学校高二上期中物理选考班",
    "totalScore": 91,
    "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "重庆市七校联盟2025年春期期末考试高二生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2025-chongqing-qixiao-bio-g2down",
+   "note": "定向第8批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "重庆市七校联盟2025年春期期末考试高二生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "重庆",
+   "questionCount": 17,
+   "structure": {
+    "objective": 12,
+    "subjective": 5
+   },
+   "structuredFile": "2025-chongqing-qixiao-bio-g2down.json",
+   "subject": "生物",
+   "title": "重庆市七校联盟2025年春期期末考试高二生物试题",
+   "totalScore": 91,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年高二生物下学期期末考试卷01（选择性必修三全册+必修一1-5章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx8-bio-final01-2026",
+   "note": "定向第8批合入（双验闸门，终查重后入库24题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年高二生物下学期期末考试卷01（选择性必修三全册+必修一1-5章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 24,
+   "structure": {
+    "objective": 19,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx8-bio-final01-2026.json",
+   "subject": "生物",
+   "title": "2025-2026学年高二生物下学期期末考试卷01（选择性必修三全册+必修一1-5章）",
+   "totalScore": 97,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年高二生物下学期期末考试卷02（选择性必修三全册+必修一1-5章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx8-bio-final02-2026",
+   "note": "定向第8批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年高二生物下学期期末考试卷02（选择性必修三全册+必修一1-5章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 19,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx8-bio-final02-2026.json",
+   "subject": "生物",
+   "title": "2025-2026学年高二生物下学期期末考试卷02（选择性必修三全册+必修一1-5章）",
+   "totalScore": 42,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年高二生物下学期期末考试卷03（选择性必修三+必修一1-5章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx8-bio-final03-2026",
+   "note": "定向第8批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年高二生物下学期期末考试卷03（选择性必修三+必修一1-5章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 20,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx8-bio-final03-2026.json",
+   "subject": "生物",
+   "title": "2025-2026学年高二生物下学期期末考试卷03（选择性必修三+必修一1-5章）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "重庆主城区七校联盟2025年春期期末考试高二化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2025-chongqing-qixiao-chem-g2down",
+   "note": "定向第8批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "重庆主城区七校联盟2025年春期期末考试高二化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "重庆",
+   "questionCount": 17,
+   "structure": {
+    "objective": 14,
+    "subjective": 3
+   },
+   "structuredFile": "2025-chongqing-qixiao-chem-g2down.json",
+   "subject": "化学",
+   "title": "重庆主城区七校联盟2025年春期期末考试高二化学试题",
+   "totalScore": 86,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2026年长沙市第一中学高二化学下册期末试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2026-changsha-yizhong-chem-g2down",
+   "note": "定向第8批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年长沙市第一中学高二化学下册期末试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "2026-changsha-yizhong-chem-g2down.json",
+   "subject": "化学",
+   "title": "2026年长沙市第一中学高二化学下册期末试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "河南省实验中学2025-2026学年下期期末试卷高二化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2026-henan-shiyan-chem-g2down",
+   "note": "定向第8批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "河南省实验中学2025-2026学年下期期末试卷高二化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河南",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "2026-henan-shiyan-chem-g2down.json",
+   "subject": "化学",
+   "title": "河南省实验中学2025-2026学年下期期末试卷高二化学",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "有机化学基础期末复习卷（1）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "2026-organic-chem-final-review-1",
+   "note": "定向第8批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "有机化学基础期末复习卷（1）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "2026-organic-chem-final-review-1.json",
+   "subject": "化学",
+   "title": "有机化学基础期末复习卷（1）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "2024-conic-chapter-basic-math",
+   "note": "定向第8批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 17,
+   "structure": {
+    "objective": 10,
+    "subjective": 7
+   },
+   "structuredFile": "2024-conic-chapter-basic-math.json",
+   "subject": "数学",
+   "title": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "totalScore": 128,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年高二数学上学期期末考试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2025-g2up-final-math-basic",
+   "note": "定向第8批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024-2025学年高二数学上学期期末考试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "2025-g2up-final-math-basic.json",
+   "subject": "数学",
+   "title": "2024-2025学年高二数学上学期期末考试卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二数学试题（2026.07）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2026-g2-math-final-derivative-probability",
+   "note": "定向第8批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二数学试题（2026.07）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "2026-g2-math-final-derivative-probability.json",
+   "subject": "数学",
+   "title": "高二数学试题（2026.07）",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年高二物理上学期期末模拟卷（人教版2019必修三全册+选择性必修一全册）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "2025-gao2-phys-final-mock-renjiao-bixiu3-xuanbi1",
+   "note": "定向第8批合入（双验闸门，终查重后入库14题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024-2025学年高二物理上学期期末模拟卷（人教版2019必修三全册+选择性必修一全册）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 14,
+   "structure": {
+    "objective": 9,
+    "subjective": 5
+   },
+   "structuredFile": "2025-gao2-phys-final-mock-renjiao-bixiu3-xuanbi1.json",
+   "subject": "物理",
+   "title": "2024-2025学年高二物理上学期期末模拟卷（人教版2019必修三全册+选择性必修一全册）",
+   "totalScore": 98,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2025-gao2-phys-final-mock-yuejiao",
+   "note": "定向第8批合入（双验闸门，终查重后入库14题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 14,
+   "structure": {
+    "objective": 9,
+    "subjective": 5
+   },
+   "structuredFile": "2025-gao2-phys-final-mock-yuejiao.json",
+   "subject": "物理",
+   "title": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "totalScore": 96,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2026年高二(上)物理期末练习卷II",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "2026-gao2-phys-final-practice-2",
+   "note": "定向第8批合入（双验闸门，终查重后入库16题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年高二(上)物理期末练习卷II",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 16,
+   "structure": {
+    "objective": 8,
+    "subjective": 8
+   },
+   "structuredFile": "2026-gao2-phys-final-practice-2.json",
+   "subject": "物理",
+   "title": "2026年高二(上)物理期末练习卷II",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "静电场及其应用章末复习（第九章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "2026-jingdianchang-chapter-review",
+   "note": "定向第8批合入（双验闸门，终查重后入库23题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "静电场及其应用章末复习（第九章）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 23,
+   "structure": {
+    "objective": 17,
+    "subjective": 6
+   },
+   "structuredFile": "2026-jingdianchang-chapter-review.json",
+   "subject": "物理",
+   "title": "静电场及其应用章末复习（第九章）",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 290,
-   "structured": 3953
+   "papers": 294,
+   "structured": 4025
   },
   "数学": {
-   "papers": 343,
-   "structured": 4623
+   "papers": 346,
+   "structured": 4678
   },
   "物理": {
-   "papers": 343,
-   "structured": 4055
+   "papers": 347,
+   "structured": 4122
   },
   "生物": {
-   "papers": 278,
-   "structured": 4015
+   "papers": 282,
+   "structured": 4095
   },
   "英语": {
    "papers": 218,
@@ -45479,11 +45944,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1472,
+  "papers": 1487,
   "searchIndexEntries": 728,
-  "structuredPapers": 1465,
-  "structuredQuestions": 20731
+  "structuredPapers": 1480,
+  "structuredQuestions": 21005
  },
  "updatedAt": "2026-12-14",
- "version": 139
+ "version": 140
 }

@@ -1,0 +1,532 @@
+{
+ "answerNote": "原卷无参考答案，全部题目由转录者独立求解并复核。",
+ "paper": {
+  "duration": 120,
+  "id": "2025-g2up-final-math-basic",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "斜率$k=\\frac{-1}{\\sqrt3}$，倾斜角$\\alpha\\in[0,\\pi)$且$\\tan\\alpha=-\\frac{\\sqrt3}{3}$，故$\\alpha=\\frac{5\\pi}{6}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围",
+    "斜率的几何应用（范围、定点意识）"
+   ],
+   "id": "2025-g2up-final-math-basic-01",
+   "no": "1",
+   "options": [
+    "A. $\\frac{5\\pi}{6}$",
+    "B. $\\frac{2\\pi}{3}$",
+    "C. $\\frac{\\pi}{3}$",
+    "D. $\\frac{\\pi}{6}$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "若直线$l$过两点$(0,0)$和$(\\sqrt3,-1)$，则直线$l$的倾斜角为（　）",
+   "subject": "数学",
+   "tags": [
+    "倾斜角",
+    "斜率"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "圆心为$AB$中点$(3,2)$，半径为$\\frac{|AB|}{2}=\\sqrt5$，方程为$(x-3)^2+(y-2)^2=5$。",
+   "answer": "C",
+   "checkpointTags": [
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "2025-g2up-final-math-basic-02",
+   "no": "2",
+   "options": [
+    "A. $(x-2)^2+(y-3)^2=5$",
+    "B. $(x-2)^2+(y-3)^2=1$",
+    "C. $(x-3)^2+(y-2)^2=5$",
+    "D. $(x-3)^2+(y-2)^2=1$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知点$A(1,1)$，$B(5,3)$，则以线段$AB$为直径的圆的方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "中点"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "代入得$a=2$，抛物线为$x^2=\\frac{1}{2}y$，即$2p=\\frac{1}{2}$，准线为$y=-\\frac{p}{2}=-\\frac{1}{8}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "2025-g2up-final-math-basic-03",
+   "no": "3",
+   "options": [
+    "A. $x=-\\frac{1}{2}$",
+    "B. $y=-\\frac{1}{2}$",
+    "C. $x=-\\frac{1}{8}$",
+    "D. $y=-\\frac{1}{8}$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知点$(1,2)$在抛物线$C:y=ax^2$上，则抛物线$C$的准线方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线准线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$O$为上底面中心，$\\overrightarrow{AO}=\\frac{1}{2}\\vec a+\\frac{1}{2}\\vec b+\\vec c$，故$\\overrightarrow{BO}=\\overrightarrow{AO}-\\overrightarrow{AB}=-\\frac{1}{2}\\vec a+\\frac{1}{2}\\vec b+\\vec c$。",
+   "answer": "D",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "2025-g2up-final-math-basic-04",
+   "no": "4",
+   "options": [
+    "A. $\\overrightarrow{BO}=\\vec a-\\vec b+\\frac{1}{2}\\vec c$",
+    "B. $\\overrightarrow{BO}=\\vec a+\\frac{1}{2}\\vec b-\\vec c$",
+    "C. $\\overrightarrow{BO}=-\\frac{1}{2}\\vec a+\\vec b+\\vec c$",
+    "D. $\\overrightarrow{BO}=-\\frac{1}{2}\\vec a+\\frac{1}{2}\\vec b+\\vec c$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "平行六面体$ABCD-A_1B_1C_1D_1$中，$O$为$A_1C_1$与$B_1D_1$的交点，设$\\overrightarrow{AB}=\\vec a$，$\\overrightarrow{AD}=\\vec b$，$\\overrightarrow{AA_1}=\\vec c$，用$\\vec a,\\vec b,\\vec c$表示$\\overrightarrow{BO}$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "空间向量线性运算",
+    "平行六面体"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "公比$q=\\frac{a_3+a_6}{a_2+a_5}=\\frac{1}{2}$；由$a_2+a_5=a_1q(1+q^3)=\\frac{9}{2}$得$a_1=8$，故$S_5=\\frac{8(1-(\\frac{1}{2})^5)}{1-\\frac{1}{2}}=\\frac{31}{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "等比中项与等比数列的性质"
+   ],
+   "id": "2025-g2up-final-math-basic-05",
+   "no": "5",
+   "options": [
+    "A. $\\frac{63}{4}$",
+    "B. $63$",
+    "C. $\\frac{31}{2}$",
+    "D. $31$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "设等比数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_2+a_5=\\frac{9}{2}$，$a_3+a_6=\\frac{9}{4}$，则$S_5=$（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列求和"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设动圆半径为$r$，与大圆$C_1$内切、与小圆$C_2$外切时$|PC_1|=9-r$，$|PC_2|=r+1$，和为$10$；两圆心距为$6$，故轨迹为以$(\\pm3,0)$为焦点、长轴长$10$的椭圆，方程为$\\frac{x^2}{25}+\\frac{y^2}{16}=1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "椭圆的定义与标准方程",
+    "圆与圆的位置关系"
+   ],
+   "id": "2025-g2up-final-math-basic-06",
+   "no": "6",
+   "options": [
+    "A. $\\frac{x^2}{16}+\\frac{y^2}{7}=1$",
+    "B. $\\frac{x^2}{25}+\\frac{y^2}{9}=1$",
+    "C. $\\frac{x^2}{25}+\\frac{y^2}{16}=1$",
+    "D. $\\frac{x^2}{16}+\\frac{y^2}{9}=1$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知圆$C_1:(x+3)^2+y^2=81$和$C_2:(x-3)^2+y^2=1$，若动圆$P$与这两圆一个内切一个外切，记该动圆圆心的轨迹为$M$，则$M$的方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "动圆轨迹",
+    "椭圆定义"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\frac{2a_6}{b_2+b_{10}}=\\frac{a_6}{b_6}=\\frac{S_{11}}{T_{11}}=\\frac{37}{13}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的前 n 项和公式",
+    "等差中项与等差数列的性质",
+    "等差数列的定义与通项公式"
+   ],
+   "id": "2025-g2up-final-math-basic-07",
+   "no": "7",
+   "options": [
+    "A. $\\frac{111}{13}$",
+    "B. $\\frac{37}{13}$",
+    "C. $\\frac{111}{26}$",
+    "D. $\\frac{37}{26}$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知等差数列$\\{a_n\\}$和$\\{b_n\\}$的前$n$项和分别为$S_n$、$T_n$，若$\\frac{S_n}{T_n}=\\frac{3n+4}{n+2}$，则$\\frac{2a_6}{b_2+b_{10}}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列前n项和",
+    "中项性质"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "建系$A(0,0,0),B(1,0,0),C(0,1,0),A_1(0,0,1)$，平面$A_1BC$为$x+y+z=1$。$A$关于该平面的对称点为$A'(\\frac{2}{3},\\frac{2}{3},\\frac{2}{3})$，线段$A'E$与平面的交点在$\\triangle A_1BC$内，故最小值为$|A'E|=\\sqrt{(\\frac{1}{6})^2+(\\frac{2}{3})^2+(\\frac{2}{3})^2}=\\frac{\\sqrt{33}}{6}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间距离的综合计算",
+    "空间直角坐标系与点的坐标",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 220 L210 220 L210 70 L70 70 Z\"/><path d=\"M70 70 L150 30 L210 70\"/><path d=\"M70 220 L210 70\" stroke-dasharray=\"5 4\"/><path d=\"M150 30 L140 220\" stroke-dasharray=\"5 4\"/><path d=\"M70 220 L140 180 L210 220\" stroke-dasharray=\"5 4\"/><path d=\"M70 70 L140 180\" stroke-dasharray=\"5 4\"/><circle cx=\"132\" cy=\"150\" r=\"3\" fill=\"#222\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"48\" y=\"76\">A₁</text><text x=\"216\" y=\"76\">B₁</text><text x=\"142\" y=\"24\">C₁</text><text x=\"52\" y=\"230\">A</text><text x=\"216\" y=\"230\">B</text><text x=\"146\" y=\"188\">C</text><text x=\"132\" y=\"242\">E</text><text x=\"112\" y=\"148\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 220 L210 220 L210 70 L70 70 Z\"/><path d=\"M70 70 L150 30 L210 70\"/><path d=\"M70 220 L210 70\" stroke-dasharray=\"5 4\"/><path d=\"M150 30 L140 220\" stroke-dasharray=\"5 4\"/><path d=\"M70 220 L140 180 L210 220\" stroke-dasharray=\"5 4\"/><path d=\"M70 70 L140 180\" stroke-dasharray=\"5 4\"/><circle cx=\"132\" cy=\"150\" r=\"3\" fill=\"#222\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"48\" y=\"76\">A₁</text><text x=\"216\" y=\"76\">B₁</text><text x=\"142\" y=\"24\">C₁</text><text x=\"52\" y=\"230\">A</text><text x=\"216\" y=\"230\">B</text><text x=\"146\" y=\"188\">C</text><text x=\"132\" y=\"242\">E</text><text x=\"112\" y=\"148\">P</text></g></svg>",
+   "id": "2025-g2up-final-math-basic-08",
+   "no": "8",
+   "options": [
+    "A. $\\frac{\\sqrt{33}}{2}$",
+    "B. $\\frac{2\\sqrt{33}}{3}$",
+    "C. $\\frac{\\sqrt{33}}{6}$",
+    "D. $\\frac{\\sqrt{33}}{3}$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "如图，在直三棱柱$ABC-A_1B_1C_1$中，$AC\\perp AB$，$AC=AB=CC_1=1$，$E$是线段$AB$的中点，在$\\triangle A_1BC$内有一动点$P$（包括边界），则$|PA|+|PE|$的最小值是（　）",
+   "subject": "数学",
+   "tags": [
+    "空间距离最值",
+    "反射法",
+    "直三棱柱"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$l$方程整理为$m(x-2)-2x+y+1=0$，过定点$(2,3)$，A正确；圆心$(3,2)$、半径$3$，B错误；定点到圆心距离$\\sqrt2<3$，直线恒与圆相交，C错误；弦长最小时直线与定点、圆心连线垂直，弦长为$2\\sqrt{9-2}=2\\sqrt7$，D正确。",
+   "answer": "AD",
+   "checkpointTags": [
+    "含参直线的过定点问题",
+    "直线与圆的位置关系判断",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "2025-g2up-final-math-basic-09",
+   "no": "9",
+   "options": [
+    "A. $l$过定点$(2,3)$",
+    "B. $C$的半径为$9$",
+    "C. $l$与$C$可能相切",
+    "D. $l$被$C$截得的弦长最小值为$2\\sqrt7$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 6,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "对于直线$l:(m-2)x+y-2m+1=0$与圆$C:x^2+y^2-6x-4y+4=0$，下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "直线过定点",
+    "直线与圆",
+    "弦长最值"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "设$P(x,y)$，由$\\sqrt{(x-2)^2+y^2}=|x+3|-1$化简得轨迹为抛物线$y^2=8x$，A错误；$y=x+2$与之联立得$(x-2)^2=0$，有公共点，B正确；$A$为焦点，$MN$为焦点弦，以$MN$为直径的圆与准线$x=-2$相切，圆心横坐标为$\\frac{x_M+x_N}{2}$，半径为$\\frac{x_M+x_N+4}{2}$，大于圆心到$y$轴的距离，故与$y$轴相交，C正确；由焦点弦性质$\\frac{1}{|MA|}+\\frac{1}{|NA|}=\\frac{1}{2}$，求得$|MA|+2|NA|$的最小值为$6+4\\sqrt2$，D错误。",
+   "answer": "BC",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式"
+   ],
+   "id": "2025-g2up-final-math-basic-10",
+   "no": "10",
+   "options": [
+    "A. 点$P$的轨迹曲线是线段",
+    "B. $y=x+2$是“最远距离直线”",
+    "C. 过点$A$的直线与点$P$的轨迹交于$M$、$N$两点，则以$MN$为直径的圆与$y$轴相交",
+    "D. 过点$A$的直线与点$P$的轨迹交于$M$、$N$两点，则$|MA|+2|NA|$的最小值为$3+2\\sqrt2$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 6,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知点$A(2,0)$，直线$l:x=-3$，动点$P$到点$A$的距离比到直线$l$的距离小$1$。若某直线上存在这样的点$P$，则称该直线为“最远距离直线”，则下列结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线轨迹",
+    "焦点弦",
+    "最值"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "数列为$1,1,2,3,5,8,13,21,34$，A正确，$S_7=33$，B错误；偶数下标项和$a_2+a_4+\\cdots+a_{2024}=a_{2025}-1$，再加$a_1=1$得C正确；由$a_k^2=a_k(a_{k+1}-a_{k-1})$裂项求和得D正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "裂项相消法",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "2025-g2up-final-math-basic-11",
+   "no": "11",
+   "options": [
+    "A. $a_9=34$",
+    "B. $S_7=32$",
+    "C. $a_1+a_2+a_4+a_6+\\cdots+a_{2024}=a_{2025}$",
+    "D. $a_1^2+a_2^2+a_3^2+\\cdots+a_{2023}^2=a_{2023}a_{2024}$"
+   ],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 6,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "意大利著名数学家斐波那契在研究兔子繁殖问题时，发现有这样一列数：$1,1,2,3,5,\\cdots$，其中从第三项起，每个数等于它前面两个数的和，后来人们把这样的一列数组成的数列称为“斐波那契数列”。记斐波那契数列为$\\{a_n\\}$，其前$n$项和为$S_n$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "斐波那契数列",
+    "递推",
+    "裂项"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$\\vec a\\cdot\\vec c=x-4+2=0$得$x=2$；由$\\vec b\\parallel\\vec c$得$(1,y,z)=\\frac{1}{2}(2,-4,2)$，即$y=-2,z=1$。故$\\vec a+\\vec b=(2,-1,2)$，模为$3$。",
+   "answer": "3",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "数量积的坐标表示与夹角、距离",
+    "用向量证明线线、线面、面面平行"
+   ],
+   "id": "2025-g2up-final-math-basic-12",
+   "no": "12",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "设$x$、$y$、$z\\in\\mathbf{R}$，$\\vec a=(1,1,1)$，$\\vec b=(1,y,z)$，$\\vec c=(x,-4,2)$，且$\\vec a\\perp\\vec c$，$\\vec b\\parallel\\vec c$，则$|\\vec a+\\vec b|=$________。",
+   "subject": "数学",
+   "tags": [
+    "空间向量坐标",
+    "垂直与平行"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$n\\ge2$时$a_n=\\frac{T_n}{T_{n-1}}$，代入$T_n=\\frac{a_n}{a_n-1}$得$\\frac{1}{T_n}=1-\\frac{T_{n-1}}{T_n}$，即$T_n-T_{n-1}=1$。又$T_1=a_1=\\frac{a_1}{a_1-1}$得$a_1=2$，$T_1=2$，故$T_{2024}=2+2023=2025$。",
+   "answer": "2025",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式"
+   ],
+   "id": "2025-g2up-final-math-basic-13",
+   "no": "13",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "记$T_n$为正项数列$\\{a_n\\}$的前$n$项积，$T_n=\\frac{a_n}{a_n-1}$，则$T_{2024}=$________。",
+   "subject": "数学",
+   "tags": [
+    "前n项积",
+    "递推"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "设公共半焦距为$c$。垂直平分线过原点得$|OP|=|OF_1|=c$。由定义$|PF_1|=a_1+a_2$，$|PF_2|=a_1-a_2$，两式平方相加并用$|OP|=c$得$2c^2=a_1^2+a_2^2$，即$\\frac{1}{e_1^2}+\\frac{1}{e_2^2}=2$。令$u=e_1^2$，则$e_2^2=\\frac{u}{2u-1}$，$2u+\\frac{u}{2u-1}$在$2u-1=\\frac{1}{\\sqrt2}$时取最小值$\\frac{3}{2}+\\sqrt2$。",
+   "answer": "$\\frac{3}{2}+\\sqrt2$",
+   "checkpointTags": [
+    "离心率的求值与范围问题",
+    "圆锥曲线定义的应用（最值、转化）",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "2025-g2up-final-math-basic-14",
+   "no": "14",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 5,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知离心率为$e_1$的椭圆$C_1:\\frac{x^2}{a_1^2}+\\frac{y^2}{b_1^2}=1(a_1>b_1>0)$和离心率为$e_2$的双曲线$C_2:\\frac{x^2}{a_2^2}-\\frac{y^2}{b_2^2}=1(a_2>0,b_2>0)$有公共的焦点，其中$F_1$为左焦点，$P$是$C_1$与$C_2$在第一象限的公共点。线段$PF_1$的垂直平分线经过坐标原点，则$2e_1^2+e_2^2$的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "椭圆双曲线公共焦点",
+    "离心率最值"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "联立$l_1,l_2$得交点$(-2,2)$。(1)所求直线斜率为$\\frac{1}{3}$，方程为$y-2=\\frac{1}{3}(x+2)$，即$x-3y+8=0$。(2)圆心$(3,1)$、半径$5$。竖直直线$x=-2$与圆相切；设斜率为$k$的直线$y-2=k(x+2)$，由圆心到直线距离为$5$得$\\frac{|5k+1|}{\\sqrt{k^2+1}}=5$，解得$k=\\frac{12}{5}$，方程为$12x-5y+34=0$。",
+   "answer": "(1)$x-3y+8=0$；(2)$x+2=0$或$12x-5y+34=0$",
+   "checkpointTags": [
+    "两条直线的交点与位置关系判定",
+    "两条直线平行与垂直的斜率关系",
+    "圆的切线问题"
+   ],
+   "id": "2025-g2up-final-math-basic-15",
+   "no": "15",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 13,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "直线$l$经过两直线$l_1:3x+4y-2=0$和$l_2:2x+y+2=0$的交点。(1)若直线$l$与直线$3x+y-1=0$垂直，求直线$l$的方程；(2)若直线$l$与圆$(x-3)^2+(y-1)^2=25$相切，求直线$l$的方程。",
+   "subject": "数学",
+   "tags": [
+    "直线方程",
+    "圆的切线"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$a_{n+1}=S_{n+1}-S_n=3S_n+8$，同理$a_{n+2}=3S_{n+1}+8$，相减得$a_{n+2}=4a_{n+1}$；又$S_2=40$，$a_2=32=4a_1$，故$\\{a_n\\}$是公比为$4$的等比数列，$a_n=8\\cdot4^{n-1}=2^{2n+1}$。(2)$\\log_2a_n=2n+1$，$b_n=\\frac{1}{(2n+1)(2n+3)}=\\frac{1}{2}(\\frac{1}{2n+1}-\\frac{1}{2n+3})$，裂项求和得$\\frac{1}{2}(\\frac{1}{3}-\\frac{1}{2n+3})=\\frac{n}{3(2n+3)}$。",
+   "answer": "(1)$a_n=2^{2n+1}$；(2)$\\frac{n}{3(2n+3)}$",
+   "checkpointTags": [
+    "等比数列的判定与证明",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "裂项相消法"
+   ],
+   "id": "2025-g2up-final-math-basic-16",
+   "no": "16",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 15,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "设数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_1=8$，$S_{n+1}-4S_n=8$。(1)求$\\{a_n\\}$的通项公式；(2)若$b_n=\\frac{1}{\\log_2a_n\\cdot\\log_2a_{n+1}}$，求数列$\\{b_n\\}$的前$n$项和。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "裂项相消"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)由$e=\\frac{\\sqrt6}{3}$得$b^2=\\frac{a^2}{3}$，代入$P$得$\\frac{3}{a^2}+\\frac{3}{a^2}=1$，$a^2=6,b^2=2$，方程为$\\frac{x^2}{6}+\\frac{y^2}{2}=1$，$F(2,0)$。(2)直线竖直时面积为$2\\sqrt6$，不合；设$y=k(x-2)$，联立得$(1+3k^2)x^2-12k^2x+12k^2-6=0$，面积$S=\\frac{1}{2}|MN|\\cdot d=3|k||x_M-x_N|=\\frac{3|k|\\sqrt{24(k^2+1)}}{1+3k^2}$。令$S=3\\sqrt3$化简得$(k^2-1)^2=0$，$k=\\pm1$，直线为$y=x-2$或$y=-x+2$。",
+   "answer": "(1)$\\frac{x^2}{6}+\\frac{y^2}{2}=1$；(2)$y=x-2$或$y=-x+2$",
+   "checkpointTags": [
+    "由性质求椭圆方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题"
+   ],
+   "id": "2025-g2up-final-math-basic-17",
+   "no": "17",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 15,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$过点$P(\\sqrt3,1)$且离心率为$\\frac{\\sqrt6}{3}$，$F$为椭圆的右焦点，过$F$的直线交椭圆$C$于$M,N$两点，定点$A(-4,0)$。(1)求椭圆$C$的方程；(2)若$\\triangle AMN$面积为$3\\sqrt3$，求直线$MN$的方程。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "直线与椭圆面积"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$AB=AC$且$O$为$BC$中点，故$AO\\perp BC$；平面$ABC\\perp$平面$BCDE$且交线为$BC$，$AO$在平面$ABC$内，所以$AO\\perp$平面$BCDE$。(2)以$O$为原点建系：$B(-2\\sqrt2,0,0),C(2\\sqrt2,0,0),A(0,0,2\\sqrt2),D(2\\sqrt2,4,0),E(-2\\sqrt2,2,0)$。平面$ABC$的法向量可取$(0,1,0)$；设平面$ADE$的法向量为$\\vec n=(x,y,z)$，由$\\vec n\\cdot\\overrightarrow{AD}=0$、$\\vec n\\cdot\\overrightarrow{AE}=0$解得$\\vec n=(-1,2\\sqrt2,3)$。夹角余弦为$\\frac{|2\\sqrt2|}{3\\sqrt2}=\\frac{2}{3}$。(3)设$\\overrightarrow{AQ}=t\\overrightarrow{AC}$，则$Q(2\\sqrt2t,0,2\\sqrt2(1-t))$。由$\\overrightarrow{OQ}\\cdot\\vec n=0$得$6-8t=0$，$t=\\frac{3}{4}$，且$O$不在平面$ADE$内，故存在且$\\frac{AQ}{AC}=\\frac{3}{4}$。",
+   "answer": "(1)见解析；(2)$\\frac{2}{3}$；(3)存在，$\\frac{AQ}{AC}=\\frac{3}{4}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "二面角的向量求法",
+    "探索性问题（存在性、定值、定点）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M110 30 L50 190 L110 205 L300 175 L110 30\"/><path d=\"M110 30 L110 205\"/><path d=\"M50 190 L175 150 L300 175\" stroke-dasharray=\"5 4\"/><path d=\"M110 30 L175 150\" stroke-dasharray=\"5 4\"/><path d=\"M110 205 L175 150\" stroke-dasharray=\"5 4\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"104\" y=\"24\">A</text><text x=\"34\" y=\"200\">B</text><text x=\"104\" y=\"226\">E</text><text x=\"178\" y=\"146\">C</text><text x=\"306\" y=\"182\">D</text><text x=\"92\" y=\"182\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M110 30 L50 190 L110 205 L300 175 L110 30\"/><path d=\"M110 30 L110 205\"/><path d=\"M50 190 L175 150 L300 175\" stroke-dasharray=\"5 4\"/><path d=\"M110 30 L175 150\" stroke-dasharray=\"5 4\"/><path d=\"M110 205 L175 150\" stroke-dasharray=\"5 4\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"104\" y=\"24\">A</text><text x=\"34\" y=\"200\">B</text><text x=\"104\" y=\"226\">E</text><text x=\"178\" y=\"146\">C</text><text x=\"306\" y=\"182\">D</text><text x=\"92\" y=\"182\">O</text></g></svg>",
+   "id": "2025-g2up-final-math-basic-18",
+   "no": "18",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 17,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "如图，在四棱锥$A-BCDE$中，$AB=AC=CD=2BE=4$，$BE\\parallel CD$，$CD\\perp CB$，$AB\\perp AC$，平面$ABC\\perp$平面$BCDE$，$O$为$BC$中点。(1)证明：$AO\\perp$平面$BCDE$；(2)求平面$ABC$与平面$ADE$夹角的余弦值；(3)线段$AC$上是否存在一点$Q$，使$OQ\\parallel$平面$ADE$？如果不存在，请说明理由；如果存在，求$\\frac{AQ}{AC}$的值。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "二面角",
+    "线面平行探索"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$c=4$，$A(a,0),M(1,0)$，由$a|a-1|=4-a$且$0<a<4$解得$a=2$，$b^2=12$，方程为$\\frac{x^2}{4}-\\frac{y^2}{12}=1$。(2)设$B(1,t),t\\ne0$，则$R(0,\\frac{4t}{3})$。切线斜率$k$满足$(t-k)^2-4k^2+12=0$，即$3k^2+2tk-(t^2+12)=0$，两根$k_1,k_2$满足$k_1+k_2=-\\frac{2t}{3}$。①$P,Q$纵坐标为$t-k_1,t-k_2$，和为$\\frac{8t}{3}$，中点纵坐标为$\\frac{4t}{3}$，故$R$是$PQ$中点。②$S,T$横坐标为$1-\\frac{t}{k_1},1-\\frac{t}{k_2}$。由$k_{1,2}=\\frac{-t\\pm2\\sqrt{t^2+9}}{3}$得$|3k_1+t|=|3k_2+t|$，进而$\\frac{|SM|}{|TM|}=|\\frac{k_2}{k_1}|=\\frac{|SF|}{|TF|}$。",
+   "answer": "(1)$\\frac{x^2}{4}-\\frac{y^2}{12}=1$；(2)见解析",
+   "checkpointTags": [
+    "由性质求双曲线方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题"
+   ],
+   "id": "2025-g2up-final-math-basic-19",
+   "no": "19",
+   "options": [],
+   "paperId": "2025-g2up-final-math-basic",
+   "province": "全国",
+   "score": 17,
+   "source": "2024-2025学年高二数学上学期期末考试卷",
+   "stem": "已知双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$的右焦点为$F(4,0)$，右顶点为$A$，直线$l:x=1$与$x$轴交于点$M$，且$a|AM|=|AF|$。(1)求$C$的方程；(2)点$B$为$l$上不同于点$M$的动点，直线$BF$交$y$轴于点$R$，过$B$作$C$的两条切线，分别交$y$轴于$P,Q$两点，交$x$轴于$S,T$两点：①证明：$R$是$PQ$的中点；②证明：$\\frac{|SM|}{|TM|}=\\frac{|SF|}{|TF|}$。",
+   "subject": "数学",
+   "tags": [
+    "双曲线切线",
+    "定点中点",
+    "比例证明"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

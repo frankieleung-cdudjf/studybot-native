@@ -1,0 +1,527 @@
+{
+ "answerNote": "原卷无参考答案，全部题目由转录者独立求解并复核。",
+ "paper": {
+  "duration": 120,
+  "id": "2026-g2-math-final-derivative-probability",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$q^3=\\frac{a_4}{a_1}=-64$，故$q=-4$。",
+   "answer": "A",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的判定与证明"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-01",
+   "no": "1",
+   "options": [
+    "A. $-4$",
+    "B. $-2$",
+    "C. $2$",
+    "D. $4$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知$\\{a_n\\}$是等比数列，若$a_1=-1$，$a_4=64$，则公比为",
+   "subject": "数学",
+   "tags": [
+    "等比数列公比"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由正态分布对称性，$(a-3)+(2a-1)=2\\times1$，解得$a=2$。",
+   "answer": "D",
+   "checkpointTags": [
+    "正态曲线与正态分布",
+    "正态分布的概率计算",
+    "正态分布的均值、方差与 3σ 原则"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-02",
+   "no": "2",
+   "options": [
+    "A. $-2$",
+    "B. $-1$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知随机变量$X\\sim N(1,\\sigma^2)$，且$P(X\\le a-3)=P(X\\ge2a-1)$，则$a$的值为",
+   "subject": "数学",
+   "tags": [
+    "正态分布对称性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f'(x)=3x^2+2f'(1)x$，令$x=1$得$f'(1)=3+2f'(1)$，故$f'(1)=-3$。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数的四则运算法则",
+    "基本初等函数的导数公式",
+    "导数的概念与导函数"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-03",
+   "no": "3",
+   "options": [
+    "A. $-5$",
+    "B. $-3$",
+    "C. $2$",
+    "D. $3$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知函数$f(x)$满足$f(x)=x^3+f'(1)x^2-3$，则$f(x)$在$x=1$处的导数为",
+   "subject": "数学",
+   "tags": [
+    "导数运算"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "每个班有$5$种选法，由分步乘法计数原理共有$5^3$种。",
+   "answer": "D",
+   "checkpointTags": [
+    "分步乘法计数原理",
+    "两个原理的综合应用",
+    "计数原理与实际情境建模"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-04",
+   "no": "4",
+   "options": [
+    "A. $C_5^3$",
+    "B. $A_5^3$",
+    "C. $3^5$",
+    "D. $5^3$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "$3$个班分别从$5$个景点中选择一处游览，不同选法的种数为",
+   "subject": "数学",
+   "tags": [
+    "分步乘法计数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f'(x)$在$x<-1$和$x>1$时为正、在$-1<x<1$时为负，且$f'(-1)=f'(1)=0$，$f'$在$x<0$时递减、$x>0$时递增，故$f$先增后减再增，在$x=\\pm1$处切线水平，凹凸性在$x=0$处改变，只有图B符合。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数图像与原函数图像的对应",
+    "导数与单调性的关系",
+    "函数图像的识别（排除法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M20 80 H140 M80 125 V25\"/><path d=\"M180 80 H300 M240 125 V25\"/><path d=\"M340 80 H460 M400 125 V25\"/><path d=\"M20 220 H140 M80 265 V165\"/><path d=\"M180 220 H300 M240 265 V165\"/><path d=\"M340 220 H460 M400 265 V165\"/><path d=\"M35 25 Q80 115 125 25\"/><path d=\"M195 35 Q240 95 285 115\"/><path d=\"M355 30 Q400 80 445 105\"/><path d=\"M35 175 Q80 235 125 250\"/><path d=\"M195 185 Q240 230 285 245\"/></g><g font-size=\"16\" font-family=\"serif\"><text x=\"70\" y=\"150\">y=f′(x)</text><text x=\"225\" y=\"150\">A</text><text x=\"385\" y=\"150\">B</text><text x=\"65\" y=\"292\">C</text><text x=\"225\" y=\"292\">D</text><text x=\"42\" y=\"96\">-1</text><text x=\"112\" y=\"96\">1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M20 80 H140 M80 125 V25\"/><path d=\"M180 80 H300 M240 125 V25\"/><path d=\"M340 80 H460 M400 125 V25\"/><path d=\"M20 220 H140 M80 265 V165\"/><path d=\"M180 220 H300 M240 265 V165\"/><path d=\"M340 220 H460 M400 265 V165\"/><path d=\"M35 25 Q80 115 125 25\"/><path d=\"M195 35 Q240 95 285 115\"/><path d=\"M355 30 Q400 80 445 105\"/><path d=\"M35 175 Q80 235 125 250\"/><path d=\"M195 185 Q240 230 285 245\"/></g><g font-size=\"16\" font-family=\"serif\"><text x=\"70\" y=\"150\">y=f′(x)</text><text x=\"225\" y=\"150\">A</text><text x=\"385\" y=\"150\">B</text><text x=\"65\" y=\"292\">C</text><text x=\"225\" y=\"292\">D</text><text x=\"42\" y=\"96\">-1</text><text x=\"112\" y=\"96\">1</text></g></svg>",
+   "id": "2026-g2-math-final-derivative-probability-05",
+   "no": "5",
+   "options": [
+    "A. 图A",
+    "B. 图B",
+    "C. 图C",
+    "D. 图D"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知函数$y=f(x)$的图象是下列四个图象之一，且其导函数$y=f'(x)$的图象如图所示（导函数图象为开口向上、与$x$轴交于$-1$和$1$的抛物线），则该函数的图象是",
+   "subject": "数学",
+   "tags": [
+    "导函数图象",
+    "单调性与凹凸性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "甲还需胜$2$局、乙还需胜$2$局。甲最终获胜的情形为胜胜、胜负胜、负胜胜，概率为$0.4^2+2\\times0.4^2\\times0.6=0.352$，应分得$100\\times0.352=35.2$元。",
+   "answer": "C",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "相互独立事件的概念与判断",
+    "概率模型的建立与辨析"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-06",
+   "no": "6",
+   "options": [
+    "A. $28.8$元",
+    "B. $31.8$元",
+    "C. $35.2$元",
+    "D. $40$元"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "甲乙两人下棋比赛，每局比赛甲获胜的概率为$0.4$，乙获胜的概率为$0.6$。某天两人进行一场五局三胜制的比赛，约定最终获胜者赢得$100$元的奖金。若在比分为$1:1$的情况下因故终止比赛，现将$100$元奖金按两人各自最终获胜可能性的比例进行分配，则甲应该分得奖金数为",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "概率分配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$2^3≡1（mod 7）$，$2^{100}=2^{99}\\cdot2≡2（mod 7）$，需$2+m$被$7$整除，故$m=5$。",
+   "answer": "C",
+   "checkpointTags": [
+    "二项展开式的综合问题（整除、近似）*",
+    "二项式定理与通项公式",
+    "赋值法求系数和"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-07",
+   "no": "7",
+   "options": [
+    "A. $3$",
+    "B. $4$",
+    "C. $5$",
+    "D. $6$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "今天是星期六，若$2^{100}+m(m\\in\\mathbf{N}$，且$0\\le m\\le6)$天后仍是星期六，则$m$的值为",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "整除"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "颜色序列共有$\\frac{6!}{3!2!}=60$种。最后一个黄球之后至少有红球和一个黑球：其后为红、黑、黑时有$3$种，其后为红、黑且一个黑球在黄球之前时有$3\\times2=6$种，共$9$种，概率为$\\frac{9}{60}=\\frac{3}{20}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）",
+    "列举法（列表、树状图、计数原理辅助）"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-08",
+   "no": "8",
+   "options": [
+    "A. $\\frac{2}{15}$",
+    "B. $\\frac{3}{20}$",
+    "C. $\\frac{1}{5}$",
+    "D. $\\frac{7}{20}$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "一个箱子中有大小形状相同的$1$个红球、$3$个黄球、$2$个黑球，每次从箱子中随机摸出一个球，摸出的球不再放回，直到球全部取出。则黄球最先被全部取出（取出最后一个黄球时盒子里还有红球和黑球）的概率为",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "摸球模型"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立性检验基于样本，不适用于普查，A正确；$8.852>7.879$，在$\\alpha=0.005$下判断有关联，犯错概率不超过$0.5\\%$，B正确；$|r_B|>|r_A|$，B组线性相关更强，C错误；$R^2$越大拟合越好，D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "独立性检验的基本思想",
+    "相关系数的意义与相关性强弱判断",
+    "残差与决定系数 R²"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-09",
+   "no": "9",
+   "options": [
+    "A. $\\chi^2$独立性检验方法不适用于普查数据",
+    "B. 根据分类变量$X$与$Y$的成对样本数据，计算得到$\\chi^2\\approx8.852$，根据小概率值$\\alpha=0.005$的$\\chi^2$独立性检验（$x_{0.005}=7.879$），可判断$X$与$Y$有关联，此推断犯错误的概率不超过$0.5\\%$",
+    "C. 若$A$，$B$两组成对样本数据的相关系数分别为$r_A=0.89$，$r_B=-0.93$，则$A$组数据比$B$组数据的线性相关程度强",
+    "D. 线性回归分析中，用决定系数$R^2$来刻画模型拟合效果，$R^2$值越大，则拟合效果越好"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 6,
+   "source": "高二数学试题（2026.07）",
+   "stem": "下列说法正确的有",
+   "subject": "数学",
+   "tags": [
+    "独立性检验",
+    "相关系数",
+    "决定系数"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$P(AB)=\\frac{3}{5}\\times\\frac{2}{4}=\\frac{3}{10}$，A、B正确；第$1$次抽到代数题后剩$2$道代数、$2$道几何，$P(\\overline{B}\\mid A)=\\frac{1}{2}$，C正确；由全概率公式$P(B)=\\frac{3}{10}+\\frac{2}{5}\\times\\frac{1}{4}=\\frac{2}{5}$，D正确。",
+   "answer": "ABCD",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "概率的乘法公式",
+    "全概率公式"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-10",
+   "no": "10",
+   "options": [
+    "A. $P(AB)=\\frac{3}{10}$",
+    "B. $P(\\overline{AB})=\\frac{7}{10}$",
+    "C. $P(\\overline{B}\\mid A)=\\frac{1}{2}$",
+    "D. $P(B)=\\frac{2}{5}$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 6,
+   "source": "高二数学试题（2026.07）",
+   "stem": "在$5$道试题中有$3$道代数题和$2$道几何题，每次从中随机抽$1$道题，抽出的题不放回，设事件$A=$“第$1$次抽到代数题”，$B=$“第$2$次抽到几何题”，则下列说法正确的有",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "全概率公式"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$x^3$系数为$C_{-5}^3=\\frac{(-5)(-6)(-7)}{6}=-35$，A错误；由广义二项式定理$C_{-1}^n=(-1)^n$，B正确；$C_{-n}^m=\\frac{(-n)(-n-1)\\cdots(-n-m+1)}{m!}=(-1)^mC_{n+m-1}^m$，C正确；由恒等式$\\sum_{i=0}^{m}(-1)^iC_{\\alpha}^i=(-1)^mC_{\\alpha-1}^m$，$m$为奇数时即得D正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "组合与组合数公式",
+    "组合数的性质"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-11",
+   "no": "11",
+   "options": [
+    "A. $(1+x)^{-5}$展开式中$x^3$的系数为$-10$",
+    "B. $(1+x)^{-1}=1-x+x^2-x^3+x^4-x^5+\\cdots$",
+    "C. 当$n$为正整数时，$C_{-n}^m=(-1)^mC_{n+m-1}^m$",
+    "D. 当$m$为正奇数时，$C_{\\alpha-1}^m=\\sum_{i=0}^{m}(-1)^{i-1}C_{\\alpha}^i$"
+   ],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 6,
+   "source": "高二数学试题（2026.07）",
+   "stem": "规定$C_x^m=\\frac{x(x-1)(x-2)\\cdots(x-m+1)}{m!}$，其中$x\\in\\mathbf{R}$，$m\\in\\mathbf{N}^*$，且$C_x^0=1$，这是组合数$C_n^m$（$n$、$m\\in\\mathbf{N}^*$，且$m\\le n$）的一种推广。于是广义二项式定理可写成$(1+x)^{\\alpha}=C_{\\alpha}^0+C_{\\alpha}^1x+C_{\\alpha}^2x^2+C_{\\alpha}^3x^3+\\cdots+C_{\\alpha}^nx^n+\\cdots$，其中$|x|<1$，等式右端有无穷项。下列说法正确的有",
+   "subject": "数学",
+   "tags": [
+    "广义二项式定理",
+    "组合数推广"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "两点分布中$E(X)=p=0.4$，$D(X)=p(1-p)=0.24$。",
+   "answer": "0.24",
+   "checkpointTags": [
+    "两点分布",
+    "离散型随机变量的方差",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-12",
+   "no": "12",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "若随机变量$X$服从两点分布，且$E(X)=0.4$，则$D(X)=$________。",
+   "subject": "数学",
+   "tags": [
+    "两点分布",
+    "方差"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$2^n=64$得$n=6$。通项为$C_6^r(9x)^{6-r}(\\frac{1}{3\\sqrt{x}})^r$，$x$的指数为$6-r-\\frac{r}{2}$，令其为$0$得$r=4$，常数项为$C_6^4\\cdot9^2\\cdot(\\frac{1}{3})^4=15$。",
+   "answer": "15",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数",
+    "二项式系数的性质与最大值"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-13",
+   "no": "13",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知二项式$(9x+\\frac{1}{3\\sqrt{x}})^n$的展开式中各二项式系数之和为$64$，则展开式中常数项为________。",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "常数项"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$x<0$时$f(x-a)-f(x)=-3a\\ne0$；$x\\ge a$时$(x-a)^3\\ne x^3$。故只能$0\\le x<a$且$3(x-a)+8=x^3$，即$a=\\frac{8+3x-x^3}{3}$，且$x<a$等价于$x<2$。函数$\\frac{8+3x-x^3}{3}$在$[0,2)$上的值域为$(2,\\frac{10}{3}]$，故$a\\in(2,\\frac{10}{3}]$。",
+   "answer": "$(2,\\frac{10}{3}]$",
+   "checkpointTags": [
+    "分段函数的求值与图像",
+    "函数的最大（小）值",
+    "图像交点与方程根的个数"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-14",
+   "no": "14",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知函数$f(x)=\\begin{cases}3x+8,&x<0\\\\x^3,&x\\ge0\\end{cases}$，对于正实数$a$，存在$x\\in\\mathbf{R}$，使得$f(x-a)=f(x)$，则正实数$a$的取值范围为________。",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "方程有解",
+    "值域"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$\\overline{x}=3,\\overline{y}=3$，$\\hat{b}=\\frac{51-45}{55-45}=\\frac{3}{5}$，$\\hat{a}=3-\\frac{9}{5}=\\frac{6}{5}$，回归方程为$\\hat{y}=\\frac{3}{5}x+\\frac{6}{5}$。(2)人数不低于$3$的小组有$3$组，$X$可取$1,2,3$，概率分别为$\\frac{C_3^1C_2^2}{C_5^3}=\\frac{3}{10}$、$\\frac{C_3^2C_2^1}{C_5^3}=\\frac{3}{5}$、$\\frac{C_3^3}{C_5^3}=\\frac{1}{10}$，期望$E(X)=\\frac{3}{10}+\\frac{6}{5}+\\frac{3}{10}=\\frac{9}{5}$。",
+   "answer": "(1)$\\hat{y}=\\frac{3}{5}x+\\frac{6}{5}$；(2)$P(X=1)=\\frac{3}{10},P(X=2)=\\frac{3}{5},P(X=3)=\\frac{1}{10}$，$E(X)=\\frac{9}{5}$",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "超几何分布"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-15",
+   "no": "15",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 13,
+   "source": "高二数学试题（2026.07）",
+   "stem": "某高中统计高二年级某班$5$个学习小组的序号$x$与小组内主动完成周末拓展习题的人数$y$，统计结果如下表：$x$依次为$1,2,3,4,5$时，$y$依次为$2,2,3,4,4$。已知认为主动完成拓展习题的人数$y$与小组序号$x$具有线性相关关系。(1)求主动完成拓展习题的人数$y$关于小组序号$x$的经验回归方程$\\hat{y}=\\hat{b}x+\\hat{a}$；(2)从这$5$个学习小组中随机抽取$3$组，设抽取到组内主动完成拓展习题的人数不低于$3$人的小组个数为随机变量$X$，求$X$的分布列与数学期望。参考公式：$\\hat{b}=\\frac{\\sum_{i=1}^{n}x_iy_i-n\\overline{x}\\overline{y}}{\\sum_{i=1}^{n}x_i^2-n\\overline{x}^2}$，$\\hat{a}=\\overline{y}-\\hat{b}\\overline{x}$。参考数据：$\\sum_{i=1}^{5}x_iy_i=51$，$\\sum_{i=1}^{5}x_i^2=55$。",
+   "subject": "数学",
+   "tags": [
+    "线性回归",
+    "超几何分布",
+    "分布列"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$a=0$时$f(x)=x\\ln x$，$f'(x)=\\ln x+1$，$f'(1)=1$，切线为$y=x-1$。(2)不等式等价于$h(x)=f(x)-x$在$(0,+\\infty)$上严格递增。$h'(x)=\\ln x-\\frac{a}{x}$。记$\\varphi(x)=\\ln x-\\frac{a}{x}$，$\\varphi'(x)=\\frac{x+a}{x^2}$。$a\\ge0$时$x\\to0^+$有$\\varphi(x)\\to-\\infty$，不合；$a<0$时$\\varphi$在$x=-a$处取最小值$\\ln(-a)+1$，需$\\ln(-a)+1\\ge0$，即$a\\le-\\frac{1}{e}$，此时$h'$至多一个零点，$h$严格递增。",
+   "answer": "(1)$y=x-1$；(2)$a\\le-\\frac{1}{e}$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "由单调性求参数范围",
+    "含参函数的单调性讨论"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-16",
+   "no": "16",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 15,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知函数$f(x)=(x-a)\\ln x$。(1)当$a=0$时，求这个函数的图象在点$(1,0)$处的切线方程；(2)当$x_2>x_1>0$时，$f(x_2)+x_1>f(x_1)+x_2$，求实数$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数切线",
+    "单调性求参"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$S_{2n-1}=(2n-1)a_n$，故$a_n^2=(2n-1)a_n+2n$，即$(a_n-2n)(a_n+1)=0$。$a_n\\ge0$，得$a_n=2n$。(2)$2^m<2n\\le2^{m+1}$即$2^{m-1}<n\\le2^m$，个数$b_m=2^{m-1}$。于是$a_nb_n=n\\cdot2^n$，错位相减得$T_n=(n-1)2^{n+1}+2$。",
+   "answer": "(1)$a_n=2n$；(2)$T_n=(n-1)2^{n+1}+2$",
+   "checkpointTags": [
+    "等差数列的前 n 项和公式",
+    "等差中项与等差数列的性质",
+    "错位相减法"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-17",
+   "no": "17",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 15,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知$\\{a_n\\}$是等差数列，前$n$项和为$S_n$，且$a_n=\\sqrt{S_{2n-1}+2n}$（$n\\in\\mathbf{N}^*$）。(1)求数列$\\{a_n\\}$的通项公式；(2)定义数列$\\{b_m\\}$：$b_m$表示满足$2^m<a_n\\le2^{m+1}$（$m\\in\\mathbf{N}^*$）的正整数$n$的个数。求数列$\\{a_nb_n\\}$的前$n$项和$T_n$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "错位相减"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$f'(x)=a-\\frac{1}{x}$，$x>0$。$a\\le0$时$f'<0$；$a>0$时$f'$在$(0,\\frac{1}{a})$为负、$(\\frac{1}{a},+\\infty)$为正，单调性如答案。(2)$g(x)=axe^{-x}-\\ln x+x$，$x>0$，$g'(x)=(1-x)(ae^{-x}-\\frac{1}{x})=\\frac{(1-x)(axe^{-x}-1)}{x}$。临界点为$x=1$及$axe^{-x}=1$的根。$xe^{-x}$的最大值为$\\frac{1}{e}$，故$a>e$时方程有两根，分别在$(0,1)$、$(1,+\\infty)$内，连同$x=1$共三个极值点；$a\\le e$时至多一个。(ii)设$x_1<1<x_3$为两根，$x_2=1$。若成等比数列则$x_1x_3=1$。由$x_1e^{-x_1}=x_3e^{-x_3}$及$x_3=\\frac{1}{x_1}$得$2\\ln x_1=x_1-\\frac{1}{x_1}$。但$0<t<1$时$2\\ln t-t+\\frac{1}{t}>0$（其导数为$-(\\frac{1}{t}-1)^2<0$且在$t=1$处为$0$），矛盾，故不构成等比数列。",
+   "answer": "(1)$a\\le0$时在$(0,+\\infty)$上递减；$a>0$时在$(0,\\frac{1}{a})$上递减、在$(\\frac{1}{a},+\\infty)$上递增。(2)(i)$a>e$；(ii)见解析",
+   "checkpointTags": [
+    "含参函数的单调性讨论",
+    "极值的概念与求法",
+    "含参极值、最值问题"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-18",
+   "no": "18",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 17,
+   "source": "高二数学试题（2026.07）",
+   "stem": "已知函数$f(x)=ax-\\ln x$。(1)讨论$f(x)$的单调性。(2)设$g(x)=f(xe^{-x})$，若$g(x)$有三个不同的极值点$x_1$、$x_2$、$x_3$。(i)求实数$a$的取值范围；(ii)证明：$x_1$、$x_2$、$x_3$不构成等比数列。",
+   "subject": "数学",
+   "tags": [
+    "导数单调性",
+    "极值点",
+    "等比数列证明"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$\\lambda=4$。(i)$P(X<2)=e^{-4}+4e^{-4}=5e^{-4}$。(ii)$\\frac{P(X=k)}{P(X=k-1)}=\\frac{4}{k}$，概率在$k<4$时递增、$k=4$时与$k=3$相等、$k>4$时递减，故$k=3$或$4$时最大。(2)$P(X>1)=1-e^{-\\lambda}(1+\\lambda)$，记$\\psi(\\lambda)=1-e^{-\\lambda}(1+\\lambda)$，$\\psi'(\\lambda)=\\lambda e^{-\\lambda}>0$，$\\psi$严格递增。$\\lambda=0.1$时$e^{-0.1}>0.9$，$\\psi(0.1)<1-0.99=0.01$；$\\lambda=0.2$时$e^{0.2}>1+0.2+\\frac{0.2^2}{2}=1.22$，$\\psi(0.2)>1-\\frac{1.2}{1.22}=\\frac{1}{61}>0.01$。故$0.1<\\lambda<0.2$，即$p\\in(0.0001,0.0002)$。",
+   "answer": "(1)(i)$5e^{-4}$；(ii)$k=3$或$k=4$；(2)见解析",
+   "checkpointTags": [
+    "分布列及其性质",
+    "求分布列的步骤",
+    "构造函数证明不等式"
+   ],
+   "id": "2026-g2-math-final-derivative-probability-19",
+   "no": "19",
+   "options": [],
+   "paperId": "2026-g2-math-final-derivative-probability",
+   "province": "全国",
+   "score": 17,
+   "source": "高二数学试题（2026.07）",
+   "stem": "泊松分布是一类重要的离散型分布，若随机变量$X$服从参数为$\\lambda$的泊松分布（记作$X\\sim\\mathrm{Poi}(\\lambda)$），则其概率分布列为$P(X=k)=\\frac{\\lambda^k}{k!}e^{-\\lambda}$（$k=0,1,2,\\cdots$），其中$e$为自然对数的底数。某科研团队借助人工智能训练中国象棋博弈模型，待模型训练成熟后开展线上测试，该模型单局训练对局失败的概率为$p$，现从中随机抽取$1000$次独立训练对局作为观测样本。记失败局数为$X$，此时$X\\sim\\mathrm{Poi}(\\lambda)$，$\\lambda=np$，$n=1000$。(1)当$p=0.004$时，(i)求这$1000$局中该模型失败的局数小于$2$局的概率；(ii)求使$P(X=k)$取得最大值时的$k$值；(2)当$P(X>1)=0.01$时，证明：$p\\in(0.0001,0.0002)$。",
+   "subject": "数学",
+   "tags": [
+    "泊松分布",
+    "概率最值",
+    "不等式证明"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

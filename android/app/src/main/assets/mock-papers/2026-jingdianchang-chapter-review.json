@@ -1,0 +1,707 @@
+{
+ "answerNote": "原卷附参考答案与解析，已逐题独立求解双验，一致；原卷未标注各题分值，分值按总分100分常规分配。",
+ "paper": {
+  "duration": 75,
+  "id": "2026-jingdianchang-chapter-review",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "静电感应使$A$带负电、$B$带正电，A、B错；移去$C$后正负电荷中和，箔片闭合，C对；先分开$A$、$B$再移去$C$，两者分别带电，箔片仍张开，D错。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电感应现象",
+    "验电器及其工作原理",
+    "三种起电方式（摩擦、接触、感应）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><rect x=\"120\" y=\"80\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#ddd\"/><rect x=\"210\" y=\"80\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#ddd\"/><path d=\"M165 108 V175 M255 108 V175 M135 190 h60 M225 190 h60\"/><circle cx=\"75\" cy=\"65\" r=\"16\" fill=\"#f2c9a0\"/><text x=\"165\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"255\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"75\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C+</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><rect x=\"120\" y=\"80\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#ddd\"/><rect x=\"210\" y=\"80\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#ddd\"/><path d=\"M165 108 V175 M255 108 V175 M135 190 h60 M225 190 h60\"/><circle cx=\"75\" cy=\"65\" r=\"16\" fill=\"#f2c9a0\"/><text x=\"165\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"255\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"75\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C+</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-01",
+   "no": "1",
+   "options": [
+    "A. 此时$A$带正电，$B$带负电",
+    "B. 此时$A$、$B$都带正电",
+    "C. 移去$C$，贴在$A$、$B$下部的金属箔片都闭合",
+    "D. 先把$A$和$B$分开，然后移去$C$，贴在$A$、$B$下部的金属箔片都闭合"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，两个不带电的导体$A$和$B$，用一对绝缘柱支撑使它们彼此接触，把一带正电荷的物体$C$置于$A$附近，贴在$A$、$B$下部的金属箔片都张开，则",
+   "subject": "物理",
+   "tags": [
+    "静电感应",
+    "验电器"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "原库仑力$F=k\\frac{18Q^2}{L^2}$；$C$与$A$接触后$A$带电$+3Q$，新库仑力$F'=k\\frac{9Q^2}{L^2}=\\frac{F}{2}$。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "接触起电的电荷量分配（相同导体平分）",
+    "两点电荷库仑力计算",
+    "电荷守恒定律"
+   ],
+   "id": "2026-jingdianchang-chapter-review-02",
+   "no": "2",
+   "options": [
+    "A. $F$",
+    "B. $\\frac{F}{2}$",
+    "C. $\\frac{F}{3}$",
+    "D. $\\frac{2F}{3}$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "将两个相同的金属小球$A$、$B$（均可视为点电荷）分别固定在绝缘支架上，$A$、$B$带的电荷量分别为$+6Q$、$-3Q$，两球相距$L$时$A$对$B$的库仑力大小为$F$。仅用不带电、和$A$相同的金属小球$C$与$A$接触，移走$C$后，$A$对$B$的库仑力大小为",
+   "subject": "物理",
+   "tags": [
+    "库仑定律",
+    "接触起电",
+    "电荷守恒"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$E=\\frac{F}{q}$是定义式，$q$是试探电荷的电荷量而非场源电荷量，D错误，符合题意；其余说法正确。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "试探电荷（检验电荷）的要求",
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "id": "2026-jingdianchang-chapter-review-03",
+   "no": "3",
+   "options": [
+    "A. 从点电荷场强计算式分析库仑定律的表达式$F=k\\frac{q_1q_2}{r^2}$，式中$\\frac{kq_2}{r^2}$是点电荷$q_2$产生的电场在点电荷$q_1$处的场强大小，而$\\frac{kq_1}{r^2}$是点电荷$q_1$产生的电场在$q_2$处的场强大小",
+    "B. $E=\\frac{F}{q}$是电场强度的定义式，$F$是放入电场中的电荷所受的力，$q$是放入电场中电荷的电荷量，它适用于任何电场",
+    "C. $E=\\frac{kQ}{r^2}$是点电荷场强的计算式，$Q$是产生电场的电荷的电荷量，它不适用于匀强电场",
+    "D. $E=\\frac{F}{q}$是电场强度的定义式，$F$是放入电场中的电荷所受的力，$q$是产生电场的电荷的电荷量"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "下列关于电场强度的两个表达式$E=\\frac{F}{q}$和$E=\\frac{kQ}{r^2}$的叙述，错误的是",
+   "subject": "物理",
+   "tags": [
+    "场强定义式",
+    "点电荷场强",
+    "试探电荷"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$A$、$B$连线与竖直方向夹角为$\\theta$，对$B$有$F\\cos\\theta=m_Bg$。$B$下降后$\\theta$变大，库仑力变大，A错；$B$对筒壁压力$m_Bg\\tan\\theta$变大，B对；$A$对筒底压力$(m_A+m_B)g$不变，C错；$A$对筒壁压力变大，D错。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "库仑力与弹力、重力的综合平衡",
+    "悬挂带电小球的共点力平衡",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 35 V185 H260 V35 M40 185 H330\"/><circle cx=\"128\" cy=\"167\" r=\"16\" fill=\"#ddd\"/><circle cx=\"242\" cy=\"75\" r=\"16\" fill=\"#ddd\"/><text x=\"128\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"242\" y=\"52\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 35 V185 H260 V35 M40 185 H330\"/><circle cx=\"128\" cy=\"167\" r=\"16\" fill=\"#ddd\"/><circle cx=\"242\" cy=\"75\" r=\"16\" fill=\"#ddd\"/><text x=\"128\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"242\" y=\"52\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-04",
+   "no": "4",
+   "options": [
+    "A. 小球$A$、$B$间的库仑力变小",
+    "B. 小球$B$对筒壁的压力变大",
+    "C. 小球$A$对筒底的压力变小",
+    "D. 小球$A$对筒壁的压力不变"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，固定在水平地面上的光滑绝缘圆筒内有两个带正电小球$A$、$B$，$A$位于筒底靠在左侧壁处，$B$在右侧筒壁上受到$A$的斥力作用处于静止。若筒壁竖直，$A$的电荷量保持不变，$B$由于漏电而下降少许后重新平衡，下列说法中正确的是",
+   "subject": "物理",
+   "tags": [
+    "库仑力平衡",
+    "圆筒约束"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "库仑力互为作用力与反作用力，$F_A=F_B$，A错；由两球平衡得$m_Ag\\tan30^\\circ=m_Bg\\tan60^\\circ$，$m_A=3m_B$，B错；整体竖直方向平衡得$OC$线拉力$T_C=(m_A+m_B)g$，C对；$AC$线拉力$T_A=\\frac{m_Ag}{\\cos30^\\circ}=\\frac{2\\sqrt{3}}{3}m_Ag$，D错。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "悬挂带电小球的共点力平衡",
+    "作用力与反作用力",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M180 30 V85 M180 85 L110 155 M180 85 L275 140 M150 30 h60 M180 85 V150\" stroke-dasharray=\"4 4\"/><circle cx=\"105\" cy=\"160\" r=\"10\" fill=\"#999\"/><circle cx=\"282\" cy=\"145\" r=\"10\" fill=\"#c98\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"195\" y=\"80\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"90\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"150\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">30°</text><text x=\"215\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">60°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M180 30 V85 M180 85 L110 155 M180 85 L275 140 M150 30 h60 M180 85 V150\" stroke-dasharray=\"4 4\"/><circle cx=\"105\" cy=\"160\" r=\"10\" fill=\"#999\"/><circle cx=\"282\" cy=\"145\" r=\"10\" fill=\"#c98\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"195\" y=\"80\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"90\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"150\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">30°</text><text x=\"215\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">60°</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-05",
+   "no": "5",
+   "options": [
+    "A. $F_A>F_B$",
+    "B. $m_A<m_B$",
+    "C. $OC$细线的拉力$T_C=(m_A+m_B)g$",
+    "D. $AC$细线对$A$的拉力$T_A=\\frac{1}{2}m_Ag$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "$A$、$B$两带电小球，质量分别为$m_A$、$m_B$，电荷量分别为$q_A$、$q_B$，用绝缘不可伸长的细线如图悬挂，静止时$A$、$B$两球处于同一水平面，$AC$线与竖直方向夹角为$30^\\circ$，$BC$线与竖直方向夹角为$60^\\circ$。若$B$对$A$及$A$对$B$的库仑力大小分别为$F_A$、$F_B$，则下列判断正确的是",
+   "subject": "物理",
+   "tags": [
+    "悬挂带电小球",
+    "共点力平衡",
+    "牛顿第三定律"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "接触前异种电荷相互吸引、电荷分布靠近，$F>k\\frac{3Q^2}{(3r)^2}$；接触后两球各带$-Q$，同种电荷相互排斥、电荷分布远离，$F'<k\\frac{Q^2}{(3r)^2}$，故$F'<\\frac{F}{3}$。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "点电荷模型与适用条件",
+    "接触起电的电荷量分配（相同导体平分）",
+    "导体与绝缘体（及半导体、超导简述）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"130\" cy=\"85\" r=\"38\" fill=\"#f2c9a0\"/><circle cx=\"235\" cy=\"85\" r=\"38\" fill=\"#a8d8f0\"/><path d=\"M130 123 V165 M235 123 V165 M95 180 h70 M200 180 h70\"/><text x=\"85\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A +Q</text><text x=\"285\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B -3Q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"130\" cy=\"85\" r=\"38\" fill=\"#f2c9a0\"/><circle cx=\"235\" cy=\"85\" r=\"38\" fill=\"#a8d8f0\"/><path d=\"M130 123 V165 M235 123 V165 M95 180 h70 M200 180 h70\"/><text x=\"85\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A +Q</text><text x=\"285\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B -3Q</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-06",
+   "no": "6",
+   "options": [
+    "A. 变为$\\frac{F}{3}$",
+    "B. 小于$\\frac{F}{3}$",
+    "C. 变为$\\frac{4F}{3}$",
+    "D. 大于$\\frac{4F}{3}$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，两个半径均为$r$的金属球放在绝缘支架上，两球表面间最近距离为$r$，$A$球电荷量为$+Q$，$B$球电荷量为$-3Q$，两球之间的静电力大小为$F$，将两球相互接触后放回原处，此时两球之间的静电力",
+   "subject": "物理",
+   "tags": [
+    "金属球电荷分布",
+    "接触起电",
+    "点电荷模型"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "甲为等量异种点电荷电场线，A错；乙中$a$、$b$场强大小相等方向不同，B错；丙中电场线弯曲，静止释放的正电荷不能沿电场线运动到$d$点，C错；丁中为匀强电场，$e$、$f$场强大小相等方向相同，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "常见电场的电场线分布",
+    "匀强电场",
+    "电场线与带电粒子运动轨迹的区别"
+   ],
+   "figureNote": "四幅电场线图无法逐线忠实重绘，题干已转述各图类型与关键点位置。",
+   "id": "2026-jingdianchang-chapter-review-07",
+   "matchExcluded": true,
+   "no": "7",
+   "options": [
+    "A. 图甲为等量同种点电荷形成的电场线",
+    "B. 图乙离点电荷距离相等的$a$、$b$两点的电场强度相同",
+    "C. 图丙中在$c$点静止释放一正电荷，可以沿着电场线运动到$d$点",
+    "D. 图丁中$e$、$f$两点的电场强度大小相等、方向相同"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示四幅电场图，下列说法正确的是（甲：两点电荷电场线相连；乙：单一点电荷电场线，$a$、$b$到点电荷距离相等；丙：两点电荷电场线，$c$、$d$为电场线上两点；丁：平行板间匀强电场，$e$、$f$为板间两点）",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "匀强电场",
+    "常见电场"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "摩擦起电是电子转移，A错；乙图曲线为电场线而非等势面，B错；丙图电场线向外辐射，为正点电荷电场线，C错；避雷针利用尖端放电，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "三种起电方式（摩擦、接触、感应）",
+    "等势面与电场线的关系（处处垂直）",
+    "尖端放电与避雷针"
+   ],
+   "figureNote": "四幅图含照片无法忠实重绘，题干已转述各图内容。",
+   "id": "2026-jingdianchang-chapter-review-08",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. 甲图中，摩擦起电过程中，正电荷从丝绸转移到玻璃棒上",
+    "B. 乙图为两个等量异种点电荷周围等势面分布",
+    "C. 丙图为负点电荷周围的电场线分布情况",
+    "D. 丁图中，将尖锐的金属棒安装在建筑物的顶端并通过导线与大地相连制成避雷针，利用的是尖端放电原理"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "关于下列四幅图画的说法，正确的是（甲：丝绸摩擦玻璃棒；乙：两个点电荷$a$、$b$周围曲线分布；丙：点电荷周围电场线向外辐射；丁：建筑物顶端避雷针引雷）",
+   "subject": "物理",
+   "tags": [
+    "摩擦起电",
+    "电场线与等势面",
+    "尖端放电"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "金属球壳静电屏蔽使腔内$Q$不受腔外$N$影响，A、B正确；$Q$带电时若$M$不接地，球壳外表面感应电荷会影响$N$，$N$上有感应电荷，C不正确；$M$接地时$Q$的电场不影响$N$，D正确。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电屏蔽（腔内/腔外屏蔽）",
+    "静电感应现象",
+    "静电平衡状态与导体的电荷分布"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"225\" cy=\"105\" r=\"62\" fill=\"#bbb\"/><circle cx=\"225\" cy=\"105\" r=\"42\" fill=\"white\"/><circle cx=\"225\" cy=\"105\" r=\"16\" fill=\"#f2c9a0\"/><circle cx=\"105\" cy=\"105\" r=\"16\" fill=\"#999\"/><text x=\"225\" y=\"110\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"105\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"295\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"225\" cy=\"105\" r=\"62\" fill=\"#bbb\"/><circle cx=\"225\" cy=\"105\" r=\"42\" fill=\"white\"/><circle cx=\"225\" cy=\"105\" r=\"16\" fill=\"#f2c9a0\"/><circle cx=\"105\" cy=\"105\" r=\"16\" fill=\"#999\"/><text x=\"225\" y=\"110\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"105\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"295\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-09",
+   "no": "9",
+   "options": [
+    "A. 若$Q$、$M$不带电，$M$不接地，则$N$带电时，$Q$上无感应电荷",
+    "B. 若$Q$、$M$不带电，$M$接地，则$N$带电时，$Q$上无感应电荷",
+    "C. 若$Q$、$N$不带电，$M$不接地，则$Q$带电时，$N$上无感应电荷",
+    "D. 若$Q$、$N$不带电，$M$接地，则$Q$带电时，$N$上无感应电荷"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，绝缘金属球壳的空腔$M$内、外各有一小球$Q$和$N$，下列说法不正确的是",
+   "subject": "物理",
+   "tags": [
+    "静电屏蔽",
+    "感应电荷",
+    "接地"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "点电荷在$P$点场强竖直向上，故匀强电场竖直向下且大小与之相等。$Q$点合场强为其两倍，A错；$M$、$N$合场强大小相等方向不同，B错；$M$点合场强大小为$\\sqrt{2}E_0$小于$Q$点的$2E_0$，C错；$M$、$N$合场强方向分别为左下、右下且互相垂直，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "场强叠加原理",
+    "匀强电场",
+    "多电荷场强合成的计算题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><rect x=\"110\" y=\"40\" width=\"150\" height=\"140\"/><path d=\"M185 25 V195 M95 110 H275\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"185\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"100\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text><text x=\"270\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><rect x=\"110\" y=\"40\" width=\"150\" height=\"140\"/><path d=\"M185 25 V195 M95 110 H275\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"185\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"100\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text><text x=\"270\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-10",
+   "no": "10",
+   "options": [
+    "A. $Q$点的电场强度也为$0$",
+    "B. $M$、$N$两点的电场强度相同",
+    "C. $M$点的电场强度大于$Q$点的电场强度",
+    "D. $M$、$N$两点的电场强度方向相互垂直"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，$M$、$P$、$N$、$Q$是纸面内一个正方形四条边上的中点，$M$、$N$两点连线与$P$、$Q$两点连线交于$O$点，在$O$处固定一个正点电荷，现在施加一方向平行于纸面的匀强电场后，$P$点的电场强度变为$0$，则加匀强电场后，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "场强叠加",
+    "匀强电场",
+    "点电荷场强"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A图两点场强方向不同；B图两点场强大小不同；C图平行板内为匀强电场，两点场强相同；D图两点场强大小方向均不同。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "匀强电场",
+    "点电荷的场强公式 E=kQ/r²",
+    "电场线疏密与切线方向的读图"
+   ],
+   "figureNote": "四幅小图无法逐一忠实重绘，题干与选项已转述各图类型与$A$、$B$位置关系。",
+   "id": "2026-jingdianchang-chapter-review-11",
+   "matchExcluded": true,
+   "no": "11",
+   "options": [
+    "A. 负点电荷等势圆上$A$、$B$两点",
+    "B. 正点电荷同一径向线上距点电荷不等距的$A$、$B$两点",
+    "C. 平行板电容器内部$A$、$B$两点",
+    "D. 非匀强电场中电场线疏密不同的$A$、$B$两点"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "下列各图中，$A$、$B$两点的电场强度相同的是（A图：负点电荷等势圆上$A$、$B$两点；B图：正点电荷同一径向线上$A$、$B$两点且$A$距点电荷较近；C图：平行板电容器内部$A$、$B$两点；D图：非匀强电场中$A$、$B$两点，$B$处电场线较密）",
+   "subject": "物理",
+   "tags": [
+    "场强相同判定",
+    "匀强电场"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "三电荷到$O$距离均为$\\frac{\\sqrt{3}}{3}a$，$A$、$B$在$O$点场强大小均为$\\frac{6kq}{a^2}$，合场强为$\\frac{6kq}{a^2}$方向由$O$指向$C$；$C$处电荷场强为$\\frac{3kq}{a^2}$方向由$O$指向$C$，总场强$\\frac{9kq}{a^2}$方向由$O$指向$C$。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "场强叠加原理",
+    "多电荷场强合成的计算题",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 35 L95 170 H275 Z\"/><path d=\"M185 35 V125 M95 170 L185 125 L275 170\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"125\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A +2q</text><text x=\"80\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B +2q</text><text x=\"290\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C -q</text><text x=\"200\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 35 L95 170 H275 Z\"/><path d=\"M185 35 V125 M95 170 L185 125 L275 170\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"125\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A +2q</text><text x=\"80\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B +2q</text><text x=\"290\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C -q</text><text x=\"200\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-12",
+   "no": "12",
+   "options": [
+    "A. $\\frac{9kq}{a^2}$，方向由$C$指向$O$",
+    "B. $\\frac{9kq}{a^2}$，方向由$O$指向$C$",
+    "C. $\\frac{3kq}{a^2}$，方向由$C$指向$O$",
+    "D. $\\frac{6kq}{a^2}$，方向由$O$指向$C$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，边长为$a$的正三角形$ABC$的三个顶点分别固定三个点电荷$+2q$、$+2q$、$-q$，其中$A$、$B$处为$+2q$，$C$处为$-q$，则该三角形中心$O$点处的场强为",
+   "subject": "物理",
+   "tags": [
+    "场强叠加",
+    "正三角形中心"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "完整球在$A$点场强$E_1=\\frac{kQ}{(2R)^2}=\\frac{kQ}{4R^2}$；挖去小球半径为$\\frac{R}{2}$、电荷量为$\\frac{Q}{8}$，在$A$点场强$E_2=\\frac{kQ}{50R^2}$；由补偿法$E=E_1-E_2=\\frac{23kQ}{100R^2}$。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "补偿法（挖补法）求场强",
+    "点电荷的场强公式 E=kQ/r²",
+    "场强叠加原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"225\" cy=\"105\" r=\"68\" fill=\"#c9a87c\"/><circle cx=\"259\" cy=\"105\" r=\"34\" fill=\"white\"/><path d=\"M55 105 H293\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><circle cx=\"55\" cy=\"105\" r=\"3\" fill=\"black\"/><text x=\"45\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"225\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"300\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"225\" cy=\"105\" r=\"68\" fill=\"#c9a87c\"/><circle cx=\"259\" cy=\"105\" r=\"34\" fill=\"white\"/><path d=\"M55 105 H293\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><circle cx=\"55\" cy=\"105\" r=\"3\" fill=\"black\"/><text x=\"45\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"225\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"300\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-13",
+   "no": "13",
+   "options": [
+    "A. $\\frac{23kQ}{100R^2}$",
+    "B. $\\frac{100kQ}{23R^2}$",
+    "C. $\\frac{9kQ}{100R^2}$",
+    "D. $\\frac{100kQ}{9R^2}$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "已知均匀带电球体在球的外部产生的电场与一个位于球心的、电荷量相等的点电荷产生的电场相同。一半径为$R$的球体上均匀分布着电荷量为$Q$的电荷，在过球心$O$的直线上有$A$、$B$两个点，$O$、$B$之间的距离为$R$，$O$、$A$之间的距离为$2R$，现以$OB$为直径在球内挖一球形空腔，如图所示。已知静电力常量为$k$，球的体积公式为$V=\\frac{4}{3}\\pi r^3$，则$A$点处电场强度大小为",
+   "subject": "物理",
+   "tags": [
+    "补偿法",
+    "均匀带电球体",
+    "挖补法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "带电体电荷量是元电荷$e=1.6\\times10^{-19}\\ \\mathrm{C}$的整数倍：$3.2\\times10^{-19}\\ \\mathrm{C}=2e$，$8.0\\times10^{-18}\\ \\mathrm{C}=50e$，A、D可能；其余不是整数倍。选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "电荷与元电荷",
+    "电荷守恒定律",
+    "起电过程中的电荷转移计算（转移电子数）"
+   ],
+   "id": "2026-jingdianchang-chapter-review-14",
+   "no": "14",
+   "options": [
+    "A. $3.2\\times10^{-19}\\ \\mathrm{C}$",
+    "B. $1.6\\times10^{-20}\\ \\mathrm{C}$",
+    "C. $6.0\\times10^{-18}\\ \\mathrm{C}$",
+    "D. $8.0\\times10^{-18}\\ \\mathrm{C}$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 6,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "保护知识产权，抵制盗版是我们每个公民的责任与义务。小明有一次不小心购买了一本盗版物理参考书，他在做练习时，发现有一个电荷所带的电荷量数字看不清，他只能进行猜测，下面是他猜测的几个结果，你认为可能正确的是",
+   "subject": "物理",
+   "tags": [
+    "元电荷",
+    "电荷量量子化"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "细线拉力为零，$B$球竖直方向靠$A$对它的静电力分量平衡重力，$A$带正电故$B$带负电；$C$排斥$B$故$C$也带负电，A对、B错。由$B$、$C$水平方向平衡得$|q_B|=|q_C|=\\frac{q_A}{2}$，两者电荷量一定相等，C错、D对。选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "库仑力与弹力、重力的综合平衡",
+    "三电荷平衡的电荷量关系计算",
+    "两点电荷库仑力计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 30 V60 M185 60 L105 165 H265 Z\"/><circle cx=\"185\" cy=\"68\" r=\"10\" fill=\"#999\"/><circle cx=\"105\" cy=\"165\" r=\"10\" fill=\"#999\"/><circle cx=\"265\" cy=\"165\" r=\"10\" fill=\"#999\"/><text x=\"205\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"85\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"285\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 30 V60 M185 60 L105 165 H265 Z\"/><circle cx=\"185\" cy=\"68\" r=\"10\" fill=\"#999\"/><circle cx=\"105\" cy=\"165\" r=\"10\" fill=\"#999\"/><circle cx=\"265\" cy=\"165\" r=\"10\" fill=\"#999\"/><text x=\"205\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"85\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"285\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-15",
+   "no": "15",
+   "options": [
+    "A. $B$球和$C$球都带负电荷",
+    "B. $B$球带负电荷，$C$球带正电荷",
+    "C. $B$球和$C$球所带电荷量不一定相等",
+    "D. $B$球和$C$球所带电荷量一定相等"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 6,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，用三根长度相同的绝缘细线将三个带电小球连接后悬挂在空中，三个带电小球质量相等，$A$球带正电，平衡时三根绝缘细线都是直的，但拉力都为$0$，$A$在上方、$B$与$C$在下方构成等边三角形。则",
+   "subject": "物理",
+   "tags": [
+    "三电荷平衡",
+    "库仑力",
+    "等边三角形"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$v$-$t$图线越来越陡说明加速度增大、$A$与$B$距离减小，$B$向$A$靠近，初速度水平向左，A对；$B$减速说明电场力背离$A$，两球带同种电荷，B错；减速先慢后快，速度减为$\\frac{v_0}{2}$的时刻大于$\\frac{t_0}{2}$，C对；取合适电荷量可使$\\frac{t_0}{2}$时刻$B$恰到$PQ$中点，电场力恰为$4F$，D错。选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "库仑力作用下的变加速运动定性判断",
+    "v–t 图像的斜率与面积",
+    "两点电荷库仑力计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M40 150 H185 M65 150 l-8 10 M120 150 l-8 10\"/><circle cx=\"75\" cy=\"138\" r=\"10\" fill=\"#999\"/><circle cx=\"160\" cy=\"138\" r=\"10\" fill=\"#c98\"/><path d=\"M225 150 V45 M225 150 H345\"/><path d=\"M225 60 Q300 75 325 150\" stroke=\"#c2185b\"/><text x=\"75\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A P</text><text x=\"160\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B Q</text><text x=\"215\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"325\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"285\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙 v-t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M40 150 H185 M65 150 l-8 10 M120 150 l-8 10\"/><circle cx=\"75\" cy=\"138\" r=\"10\" fill=\"#999\"/><circle cx=\"160\" cy=\"138\" r=\"10\" fill=\"#c98\"/><path d=\"M225 150 V45 M225 150 H345\"/><path d=\"M225 60 Q300 75 325 150\" stroke=\"#c2185b\"/><text x=\"75\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A P</text><text x=\"160\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B Q</text><text x=\"215\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"325\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"285\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙 v-t</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-16",
+   "no": "16",
+   "options": [
+    "A. 初速度$v_0$的方向水平向左",
+    "B. $A$和$B$两小球带异种电荷",
+    "C. $B$的速度大小为$\\frac{v_0}{2}$时，$B$运动的时间大于$\\frac{t_0}{2}$",
+    "D. $\\frac{t_0}{2}$时刻，$B$所受电场力大小不可能等于$4F$"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 6,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图甲，$A$、$B$为两个带电小球，$A$固定在光滑绝缘水平面上$P$点，初始时刻$B$在$A$右侧$Q$点，此时$B$所受电场力大小为$F$，现给$B$一方向与$PQ$连线重合、大小为$v_0$的初速度，开始一段时间内$B$运动的$v$-$t$图像如图乙所示，速度不断减小且图线越来越陡，$t_0$时刻速度为零，则",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "库仑力",
+    "变加速运动"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A$、$D$两点场强方向均向左，A错；$E$、$F$两点场强相同，B错；电子从$B$向$O$运动时场强减小、加速度逐渐减小，C对；电子从$E$向$O$运动时场强增大、加速度逐渐增大，D对。选CD。",
+   "answer": "CD",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "场强叠加原理",
+    "电场力与场强的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M45 110 H330 M185 35 V185\" stroke-dasharray=\"5 4\"/><circle cx=\"125\" cy=\"110\" r=\"9\" fill=\"white\"/><circle cx=\"245\" cy=\"110\" r=\"9\" fill=\"white\"/><text x=\"125\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">+q</text><text x=\"245\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-q</text><text x=\"65\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"155\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"185\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"215\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"305\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><text x=\"185\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M45 110 H330 M185 35 V185\" stroke-dasharray=\"5 4\"/><circle cx=\"125\" cy=\"110\" r=\"9\" fill=\"white\"/><circle cx=\"245\" cy=\"110\" r=\"9\" fill=\"white\"/><text x=\"125\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">+q</text><text x=\"245\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-q</text><text x=\"65\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"155\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"185\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"215\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"305\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><text x=\"185\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-17",
+   "no": "17",
+   "options": [
+    "A. $A$、$D$两点电场强度的方向相反",
+    "B. $E$、$F$两点电场强度不同",
+    "C. 电子从$B$点向$O$点运动过程，加速度逐渐减小",
+    "D. 电子从$E$点向$O$点运动过程，加速度逐渐增大"
+   ],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 6,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "电场线能直观地反映电场的分布情况。如图甲是等量异号点电荷形成电场的电场线，图乙是电场中的一些点；$O$是电荷连线的中点，$E$、$F$是连线中垂线上关于$O$对称的两点，$B$、$C$和$A$、$D$是两电荷连线上关于$O$对称的两组点，左侧为$+q$、右侧为$-q$，则",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "中垂线场强",
+    "连线场强"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "合场强向下要求$q_1$在$A$点场强沿$CA$斜向左下，故$q_1$带正电；其水平分量须由$q_2$的向右场强抵消，故$q_2$带负电。由$AC=\\frac{AB}{2}$及水平方向场强相消得$|q_1|:|q_2|=1:2$。",
+   "answer": "（1）正；负；（2）$1:2$",
+   "checkpointTags": [
+    "场强叠加原理",
+    "根据电场线判断电荷正负与场源",
+    "多电荷场强合成的计算题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M95 150 H285 L145 65 Z\" stroke-dasharray=\"5 4\"/><path d=\"M95 150 V195\"/><circle cx=\"145\" cy=\"65\" r=\"3\" fill=\"black\"/><circle cx=\"285\" cy=\"150\" r=\"3\" fill=\"black\"/><text x=\"145\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C q1</text><text x=\"85\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B q2</text><text x=\"110\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">EA</text><text x=\"190\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M95 150 H285 L145 65 Z\" stroke-dasharray=\"5 4\"/><path d=\"M95 150 V195\"/><circle cx=\"145\" cy=\"65\" r=\"3\" fill=\"black\"/><circle cx=\"285\" cy=\"150\" r=\"3\" fill=\"black\"/><text x=\"145\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C q1</text><text x=\"85\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"300\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B q2</text><text x=\"110\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">EA</text><text x=\"190\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-18",
+   "no": "18",
+   "options": [],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 3,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "真空中有两点电荷$q_1$、$q_2$分别位于直角三角形的顶点$C$和顶点$B$上，$\\angle ABC=30^\\circ$，$\\angle BAC=90^\\circ$，如图所示，已知$A$点电场强度的方向垂直$AB$向下。（1）$q_1$带____电，$q_2$带____电；（2）$q_1$电荷量的绝对值与$q_2$电荷量的绝对值之比为____。",
+   "subject": "物理",
+   "tags": [
+    "场强叠加",
+    "直角三角形",
+    "电荷正负判断"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "电场线越密场强越大，$E_A<E_B$；$E_M=\\frac{F}{q}=\\frac{5.0\\times10^{-5}}{2.0\\times10^{-8}}\\ \\mathrm{N/C}=2.5\\times10^3\\ \\mathrm{N/C}$。",
+   "answer": "$<$；$2.5\\times10^3$",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "试探电荷（检验电荷）的要求"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M45 60 Q180 35 320 45 M45 95 Q180 70 320 80 M45 130 Q180 105 320 115 M45 165 Q180 140 320 150\"/><circle cx=\"185\" cy=\"72\" r=\"3\" fill=\"black\"/><circle cx=\"105\" cy=\"140\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"90\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M45 60 Q180 35 320 45 M45 95 Q180 70 320 80 M45 130 Q180 105 320 115 M45 165 Q180 140 320 150\"/><circle cx=\"185\" cy=\"72\" r=\"3\" fill=\"black\"/><circle cx=\"105\" cy=\"140\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"90\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-19",
+   "no": "19",
+   "options": [],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 3,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "图示是某电场中的电场线分布情况，$B$点附近电场线比$A$点密集，$A$、$B$两点的电场强度大小情况是$E_A$____（选填“$>$”、“$<$”或“$=$”）$E_B$；若$M$处电荷的电荷量是$q=2.0\\times10^{-8}\\ \\mathrm{C}$，受力大小是$5.0\\times10^{-5}\\ \\mathrm{N}$，则$M$处的电场强度大小$E_M=$____$\\mathrm{N/C}$。",
+   "subject": "物理",
+   "tags": [
+    "电场线疏密",
+    "场强定义式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "静电力随电荷量增大而增大、随距离增大而减小。保持电荷量不变改变距离用控制变量法；库仑得出$F\\propto\\frac{1}{r^2}$。两球距离较近不能看成点电荷，异种电荷相互吸引使等效中心间距小于球心距，故$F_{ab}>k\\frac{Q^2}{l^2}$。",
+   "answer": "（1）增大；减小；（2）①D；②$F\\propto\\frac{1}{r^2}$；③$>$",
+   "checkpointTags": [
+    "库仑扭秤实验的思想",
+    "库仑定律的内容与表达式",
+    "点电荷模型与适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"130\" cy=\"90\" r=\"38\"/><circle cx=\"235\" cy=\"90\" r=\"38\"/><path d=\"M130 128 V165 M235 128 V165 M95 180 h70 M200 180 h70 M130 40 H235\"/><text x=\"130\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"235\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"182\" y=\"32\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">l</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"130\" cy=\"90\" r=\"38\"/><circle cx=\"235\" cy=\"90\" r=\"38\"/><path d=\"M130 128 V165 M235 128 V165 M95 180 h70 M200 180 h70 M130 40 H235\"/><text x=\"130\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"235\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"182\" y=\"32\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">l</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-20",
+   "no": "20",
+   "options": [],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 6,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "物理兴趣小组同学利用课余时间研究电荷间的相互作用力。（1）该小组先利用图示装置来定性探究影响电荷间的静电力的因素。$A$是一个带正电的物体，系在绝缘丝线上的带正电的小球会在静电力的作用下发生偏离，静电力的大小可以通过丝线偏离竖直方向的角度显示出来。他们分别进行了以下操作。步骤一：把系在丝线上的带电小球先后挂在横杆上的$P_1$、$P_2$、$P_3$等位置，比较小球在不同位置所受带电物体的静电力的大小。步骤二：使小球处于同一位置，增大或减小小球所带的电荷量，比较小球所受的静电力的大小。实验表明，电荷之间的静电力随着电荷量的增大而____（选填“增大”、“减小”或“不变”），随着距离的增大而____（选填“增大”、“减小”或“不变”）。（2）接着利用库仑扭秤装置定量研究了静止的点电荷间的相互作用力。细丝的下端悬挂一根绝缘棒，棒的一端是一个带电的金属小球$A$，另一端有一个不带电的$B$球，$B$与$A$处于静止状态；当把另一个带电的金属球$C$插入容器并使它靠近$A$时，$A$和$C$之间较小的作用力可以使细丝发生比较大的可测量的扭转，通过细丝扭转的角度可以比较力的大小。①保持电荷量不变，改变$A$和$C$的距离，得到相互作用力$F$和$A$、$C$间距离$r$的关系，这里用到的实验方法是____。A.等效替代法 B.微小量放大法 C.极限法 D.控制变量法 ②法国物理学家库仑用该实验方法得到相互作用力$F$和$A$、$C$间距离$r$的关系是____。③如图所示，两个质量均为$m$的完全相同的金属球壳$a$和$b$，其壳层的厚度和质量分布均匀，将它们固定于绝缘支架上，两球心间的距离$l$是球半径的$3$倍。若使它们带上等量异种电荷，使其电荷量的绝对值均为$Q$，静电力常量为$k$，那么$a$、$b$之间库仑力$F_{ab}$____$k\\frac{Q^2}{l^2}$。（选填“$>$”“$<$”或“$=$”）",
+   "subject": "物理",
+   "tags": [
+    "库仑扭秤",
+    "控制变量法",
+    "点电荷模型"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "对$A$球，合力方向水平向右，由竖直方向平衡得$-k\\frac{qQ_C}{L^2}\\sin30^\\circ=k\\frac{q^2}{L^2}$，解得$Q_C=-2q$。整体由牛顿第二定律$F=3ma$，对$A$水平方向$-k\\frac{qQ_C}{L^2}\\cos30^\\circ=ma$，解得$F=3\\sqrt{3}k\\frac{q^2}{L^2}$。",
+   "answer": "（1）$Q_C=-2q$；（2）$F=3\\sqrt{3}k\\frac{q^2}{L^2}$",
+   "checkpointTags": [
+    "三电荷平衡的电荷量关系计算",
+    "库仑力作用下两电荷的加速运动分析",
+    "两点电荷库仑力计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M105 55 L105 165 L215 110 Z\" stroke-dasharray=\"5 4\"/><circle cx=\"105\" cy=\"55\" r=\"10\" fill=\"#999\"/><circle cx=\"105\" cy=\"165\" r=\"10\" fill=\"#999\"/><circle cx=\"215\" cy=\"110\" r=\"10\" fill=\"#999\"/><path d=\"M225 110 H285\"/><text x=\"85\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"85\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"215\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"290\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text><text x=\"80\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M105 55 L105 165 L215 110 Z\" stroke-dasharray=\"5 4\"/><circle cx=\"105\" cy=\"55\" r=\"10\" fill=\"#999\"/><circle cx=\"105\" cy=\"165\" r=\"10\" fill=\"#999\"/><circle cx=\"215\" cy=\"110\" r=\"10\" fill=\"#999\"/><path d=\"M225 110 H285\"/><text x=\"85\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"85\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"215\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"290\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text><text x=\"80\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-21",
+   "no": "21",
+   "options": [],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，质量均为$m$的三个带电小球$A$、$B$、$C$放置在光滑绝缘的水平面上。已知$A$与$B$间、$B$与$C$间和$C$与$A$间的距离均为$L$，$A$球带电荷量$Q_A=+q$，$B$球带电荷量$Q_B=+q$。若在小球$C$上加一方向水平向右、大小未知的恒力$F$，恰好使$A$、$B$、$C$三小球保持相对静止。求：（1）$C$球所带电荷量$Q_C$；（2）外力$F$的大小。",
+   "subject": "物理",
+   "tags": [
+    "三电荷系统",
+    "牛顿第二定律",
+    "库仑力"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "$O$点两分场强均为$\\frac{kQ}{\\left(\\frac{r}{2}\\right)^2}=\\frac{4kQ}{r^2}$且同向，合场强$\\frac{8kQ}{r^2}$。$O'$点两分场强均为$\\frac{kQ}{r^2}$，竖直分量抵消、水平分量相加，合场强$\\frac{kQ}{r^2}$方向平行于$AB$向右。",
+   "answer": "（1）$\\frac{8kQ}{r^2}$，方向由$A$指向$B$；（2）$\\frac{kQ}{r^2}$，方向平行于$A$、$B$连线向右（由$A$指向$B$一侧）",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "场强叠加原理",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M85 165 H285 M185 165 V45 M85 165 L185 45 L285 165\" stroke-dasharray=\"5 4\"/><circle cx=\"85\" cy=\"165\" r=\"3\" fill=\"black\"/><circle cx=\"285\" cy=\"165\" r=\"3\" fill=\"black\"/><text x=\"70\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A +Q</text><text x=\"295\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B -Q</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"185\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O′</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M85 165 H285 M185 165 V45 M85 165 L185 45 L285 165\" stroke-dasharray=\"5 4\"/><circle cx=\"85\" cy=\"165\" r=\"3\" fill=\"black\"/><circle cx=\"285\" cy=\"165\" r=\"3\" fill=\"black\"/><text x=\"70\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A +Q</text><text x=\"295\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B -Q</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"185\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O′</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-22",
+   "no": "22",
+   "options": [],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，真空中，带电荷量分别为$+Q$和$-Q$的点电荷$A$、$B$相距$r$，求：（1）两点电荷连线的中点$O$的场强大小和方向；（2）在两点电荷连线的中垂线上，距$A$、$B$两点电荷都为$r$的$O'$点的场强大小和方向。",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "场强叠加",
+    "中垂线"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "$E=\\frac{F}{q}=\\frac{4.0\\times10^{-4}}{2.0\\times10^{-8}}\\ \\mathrm{N/C}=2.0\\times10^4\\ \\mathrm{N/C}$。负电荷受力$F'=E|q'|=8\\times10^{-4}\\ \\mathrm{N}$，方向与电场方向相反。",
+   "answer": "（1）$E=2.0\\times10^4\\ \\mathrm{N/C}$；（2）$8\\times10^{-4}\\ \\mathrm{N}$，方向水平向左（与电场方向相反）",
+   "checkpointTags": [
+    "试探电荷（检验电荷）的要求",
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "匀强电场"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 55 H300 M55 85 H300 M55 115 H300 M55 145 H300\"/><circle cx=\"105\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"185\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"105\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"185\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"305\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 55 H300 M55 85 H300 M55 115 H300 M55 145 H300\"/><circle cx=\"105\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"185\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"105\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"185\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"305\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text></g></svg>",
+   "id": "2026-jingdianchang-chapter-review-23",
+   "no": "23",
+   "options": [],
+   "paperId": "2026-jingdianchang-chapter-review",
+   "province": "全国",
+   "score": 4,
+   "source": "静电场及其应用章末复习（第九章）",
+   "stem": "如图所示，在某匀强电场中，$A$、$B$为同一条电场线上相距$d=0.20\\ \\mathrm{m}$的两点。电荷量$q=+2.0\\times10^{-8}\\ \\mathrm{C}$的检验电荷在$A$点受到的电场力$F=4.0\\times10^{-4}\\ \\mathrm{N}$。（1）求电场强度的大小$E$；（2）若将电荷量为$-4\\times10^{-8}\\ \\mathrm{C}$的检验电荷放在$B$点，求它受到的电场力。",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "场强定义式",
+    "试探电荷"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

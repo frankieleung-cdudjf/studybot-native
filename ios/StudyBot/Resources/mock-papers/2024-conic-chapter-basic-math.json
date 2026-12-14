@@ -1,0 +1,468 @@
+{
+ "answerNote": "原卷无参考答案，独立求解并复核。第4题未指明动圆与两圆的相切方式（内切或外切），轨迹不唯一，跳过；第19题第(3)问仅写“求面积的最大值”，未指明所求面积的对象，题干残缺，整题跳过。",
+ "paper": {
+  "duration": 120,
+  "id": "2024-conic-chapter-basic-math",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$2p=4$，焦点到准线的距离为$p=2$。",
+   "answer": "D",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "2024-conic-chapter-basic-math-01",
+   "no": "1",
+   "options": [
+    "A. $4$",
+    "B. $\\frac{1}{4}$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·江苏扬州·期中）抛物线$x^2=4y$的焦点到准线的距离是（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点准线"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "焦点在$y$轴上，$c^2=3+6=9$，焦点为$(0,\\pm3)$。",
+   "answer": "D",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "由性质求双曲线方程"
+   ],
+   "id": "2024-conic-chapter-basic-math-02",
+   "no": "2",
+   "options": [
+    "A. $(\\pm\\sqrt3,0)$",
+    "B. $(0,\\pm\\sqrt3)$",
+    "C. $(\\pm3,0)$",
+    "D. $(0,\\pm3)$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·陕西榆林·期中）双曲线$\\frac{y^2}{3}-\\frac{x^2}{6}=1$的焦点坐标为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线焦点"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "公共焦点为$(\\pm\\sqrt5,0)$，设椭圆为$\\frac{x^2}{a^2}+\\frac{y^2}{a^2-5}=1$，代入$(-3,2)$得$a^2=15$，方程为$\\frac{x^2}{15}+\\frac{y^2}{10}=1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "id": "2024-conic-chapter-basic-math-03",
+   "no": "3",
+   "options": [
+    "A. $\\frac{x^2}{225}+\\frac{y^2}{100}=1$",
+    "B. $\\frac{x^2}{15}+\\frac{y^2}{10}=1$",
+    "C. $\\frac{y^2}{225}+\\frac{x^2}{100}=1$",
+    "D. $\\frac{y^2}{15}+\\frac{x^2}{10}=1$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·江苏南京·开学考试）过点$(-3,2)$且与$\\frac{x^2}{9}+\\frac{y^2}{4}=1$有相同焦点的椭圆的方程是（　）",
+   "subject": "数学",
+   "tags": [
+    "共焦点椭圆"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$A(-3,0),B(0,6),F(\\frac{p}{2},0)$，面积为$\\frac{1}{2}(\\frac{p}{2}+3)\\times6=12$，解得$p=2$。",
+   "answer": "A",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线方程的选择与求法",
+    "弦长与三角形面积问题"
+   ],
+   "id": "2024-conic-chapter-basic-math-05",
+   "no": "5",
+   "options": [
+    "A. $2$",
+    "B. $3$",
+    "C. $4$",
+    "D. $5$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·四川宜宾·期末）已知抛物线$C:y^2=2px(p>0)$，点$F$为$C$的焦点，直线$l:2x-y+6=0$与$x$轴、$y$轴分别交于$A$，$B$两点，若$\\triangle AFB$的面积为$12$，则$p=$（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点",
+    "三角形面积"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "最小半径$a=20$，$e=\\sqrt6$得$c=20\\sqrt6$，$b^2=c^2-a^2=2000$。最大半径$30$处$\\frac{900}{400}-\\frac{y^2}{2000}=1$，得$y^2=2500$，$|y|=50$，瓶高为$100\\mathrm{cm}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求",
+    "圆锥曲线的统一性质与对照表"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M150 260 V20 M40 150 H260\"/><path d=\"M70 35 H230 M70 245 H230\"/><path d=\"M70 35 Q125 140 70 245 M230 35 Q175 140 230 245\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"156\" y=\"30\">y</text><text x=\"262\" y=\"156\">x</text><text x=\"132\" y=\"168\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M150 260 V20 M40 150 H260\"/><path d=\"M70 35 H230 M70 245 H230\"/><path d=\"M70 35 Q125 140 70 245 M230 35 Q175 140 230 245\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"156\" y=\"30\">y</text><text x=\"262\" y=\"156\">x</text><text x=\"132\" y=\"168\">O</text></g></svg>",
+   "id": "2024-conic-chapter-basic-math-06",
+   "no": "6",
+   "options": [
+    "A. $90\\mathrm{cm}$",
+    "B. $100\\mathrm{cm}$",
+    "C. $110\\mathrm{cm}$",
+    "D. $120\\mathrm{cm}$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·广东茂名·期末）如图，这是一个落地青花瓷，其中底座和瓶口的直径相等，其外形被称为单叶双曲面，可以看成是双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$的一部分绕其虚轴所在直线旋转所形成的曲面。若该花瓶横截面圆的最小直径为$40\\mathrm{cm}$，最大直径为$60\\mathrm{cm}$，双曲线的离心率为$\\sqrt6$，则该花瓶的高为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线应用",
+    "离心率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "椭圆为$\\frac{x^2}{36}+\\frac{y^2}{9}=1$，中点弦方程为$\\frac{4x}{36}+\\frac{2y}{9}=\\frac{16}{36}+\\frac{4}{9}$，化简得$x+2y-8=0$。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆中的弦长与中点弦 *",
+    "直线与椭圆的位置关系初步",
+    "直线方程的选择与求法"
+   ],
+   "id": "2024-conic-chapter-basic-math-07",
+   "no": "7",
+   "options": [
+    "A. $2x+y-8=0$",
+    "B. $x+2y-8=0$",
+    "C. $x-2y-8=0$",
+    "D. $2x-y-8=0$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·天津·月考）已知$M(4,2)$是直线$l$被椭圆$x^2+4y^2=36$所截得的线段$AB$的中点，则直线$l$的方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "中点弦"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "直线过$F_1$且倾斜角为$30^\\circ$，故$\\angle MF_1F_2=30^\\circ$，$\\angle MF_2F_1=60^\\circ$，$\\angle F_1MF_2=90^\\circ$。在直角三角形中$|MF_2|=c$，$|MF_1|=\\sqrt3c$，由双曲线定义$(\\sqrt3-1)c=2a$，离心率$e=\\frac{2}{\\sqrt3-1}=\\sqrt3+1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "离心率的求值与范围问题",
+    "双曲线的定义与标准方程",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "2024-conic-chapter-basic-math-08",
+   "no": "8",
+   "options": [
+    "A. $\\sqrt3+1$",
+    "B. $\\frac{\\sqrt3+1}{2}$",
+    "C. $\\sqrt3+2$",
+    "D. $\\frac{\\sqrt3+2}{2}$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·重庆·月考）双曲线$\\Gamma:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$（$b>a>0$）的左、右焦点分别为$F_1$，$F_2$，焦距为$2c$，若直线$y=\\frac{\\sqrt3}{3}(x+c)$与双曲线$\\Gamma$的一个交点$M$满足$\\angle MF_2F_1=2\\angle MF_1F_2$，则该双曲线的离心率为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线离心率",
+    "焦点三角形"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$\\theta=0$时为圆$x^2+y^2=1$；$0<\\theta<\\frac{\\pi}{2}$时$0<\\cos\\theta<1$，为椭圆；$\\theta=\\frac{\\pi}{2}$时$x^2=1$，为两条直线。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "圆的标准方程",
+    "圆锥曲线的统一性质与对照表"
+   ],
+   "id": "2024-conic-chapter-basic-math-09",
+   "no": "9",
+   "options": [
+    "A. 一条直线",
+    "B. 圆",
+    "C. 椭圆",
+    "D. 线段"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 6,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·四川成都·月考）方程$x^2+y^2\\cos\\theta=1$（$\\theta\\in[0,\\frac{\\pi}{2}]$）表示的曲线可能是（　）",
+   "subject": "数学",
+   "tags": [
+    "曲线方程讨论"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "$C_1$的$c^2=7$，$C_2$的$c^2=(16-k)+(k-9)=7$，焦距相等，C正确；长轴长$8$与实轴长$2\\sqrt{16-k}$不等，短轴长$6$与虚轴长$2\\sqrt{k-9}$不等，A、B错误；$e_1=\\frac{\\sqrt7}{4}$，$e_2=\\frac{\\sqrt7}{\\sqrt{16-k}}$，不相等，D正确。",
+   "answer": "CD",
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "双曲线与椭圆的对照辨析",
+    "离心率的求值与范围问题"
+   ],
+   "id": "2024-conic-chapter-basic-math-10",
+   "no": "10",
+   "options": [
+    "A. $C_1$的长轴长与$C_2$的实轴长相等",
+    "B. $C_1$的短轴长与$C_2$的虚轴长相等",
+    "C. 焦距相等",
+    "D. 离心率不相等"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 6,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·河南漯河·月考）已知椭圆$C_1:\\frac{x^2}{16}+\\frac{y^2}{9}=1$与双曲线$C_2:\\frac{x^2}{16-k}-\\frac{y^2}{k-9}=1$（$9<k<16$），下列关于两曲线的说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆双曲线对照",
+    "焦距"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "由抛物线定义$|AA_1|=|AF|$，$|BB_1|=|BF|$，可得$\\angle A_1FB_1=90^\\circ$，A正确；$AB$中点到准线的距离等于$\\frac{|AA_1|+|BB_1|}{2}=\\frac{|AB|}{2}$，圆与准线相切，B正确；联立直线与抛物线得$y_1y_2=-p^2$，C正确；焦点弦最小值为通径$2p$，D错误。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "抛物线的定义与标准方程",
+    "直线与抛物线的位置关系初步"
+   ],
+   "id": "2024-conic-chapter-basic-math-11",
+   "no": "11",
+   "options": [
+    "A. $\\angle A_1FB_1$是直角",
+    "B. 以线段$AB$为直径的圆与抛物线的准线相切",
+    "C. 若$A$、$B$的纵坐标分别为$y_1$，$y_2$，则$y_1y_2=-p^2$",
+    "D. 弦$AB$长度的最小值为$p$"
+   ],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 6,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·江苏连云港·月考）设过抛物线$y^2=2px(p>0)$的焦点$F$的直线交抛物线于$A$，$B$两点，$A$，$B$在抛物线准线上的射影分别为$A_1$，$B_1$。则下列结论正确的为（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点弦"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "$F_1$到渐近线的距离为$b$，故$|MF_1|=2b$，$|MF_2|=b$；反射保持$|OM|=|OF_1|=c$。由中线长公式$|MF_1|^2+|MF_2|^2=2c^2+\\frac{(2c)^2}{2}=4c^2$，得$5b^2=4(a^2+b^2)$，$\\frac{b}{a}=2$，渐近线为$y=\\pm2x$。",
+   "answer": "$y=\\pm2x$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求",
+    "对称问题（点关于线、线关于点、线关于线）"
+   ],
+   "id": "2024-conic-chapter-basic-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·山东烟台·期末）已知双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$（$a>0$，$b>0$）的左、右焦点分别为$F_1$，$F_2$，点$F_1$关于$C$的一条渐近线的对称点为$M$，且$|MF_1|=2|MF_2|$，则$C$的渐近线方程为________。",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "对称点"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "准线为$x=-9$，$|PF|$等于$P$到准线的距离，故$|PF|+|PM|$不小于$M$到准线的距离$4+9=13$，当$P(\\frac{9}{4},9)$时取等。",
+   "answer": "13",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线定义的应用（最值、转化）",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "2024-conic-chapter-basic-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·河北邢台·月考）抛物线$C:y^2=36x$的焦点为$F$，$P$为抛物线$C$上一动点，$M(4,9)$，则$|PF|+|PM|$的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "距离最值"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "设$P(x_0,y_0)$，由$\\overrightarrow{MA}=2\\overrightarrow{PM}$得$M=\\frac{A+2P}{3}$，$M$在$y$轴上故$x_0=-\\frac{a}{2}$，$y_0^2=\\frac{3b^2}{4}$。由$PA\\perp PF$得$(a-x_0)(-c-x_0)+y_0^2=0$，化简得$2a^2-2ac-c^2=0$，即$e^2+2e-2=0$，$e=\\sqrt3-1$。",
+   "answer": "$\\sqrt3-1$",
+   "checkpointTags": [
+    "离心率的求值与范围问题",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "2024-conic-chapter-basic-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 5,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·安徽亳州·期中）已知椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的左焦点为$F$，右顶点为$A$，上顶点为$B$，$O$为坐标原点，点$P$为椭圆上一点，$PA\\perp PF$，直线$PA$与$OB$交于点$M$，且$\\overrightarrow{MA}=2\\overrightarrow{PM}$，则该椭圆的离心率为________。",
+   "subject": "数学",
+   "tags": [
+    "椭圆离心率",
+    "向量条件"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)$c=5$，$e=\\frac{c}{a}=\\frac{5}{4}$得$a=4$，$b^2=9$，方程为$\\frac{x^2}{16}-\\frac{y^2}{9}=1$。(2)焦点在$y$轴上，$a=2$，$c=\\sqrt5$，$b^2=1$，方程为$\\frac{y^2}{4}-x^2=1$。",
+   "answer": "(1)$\\frac{x^2}{16}-\\frac{y^2}{9}=1$；(2)$\\frac{y^2}{4}-x^2=1$",
+   "checkpointTags": [
+    "由性质求双曲线方程",
+    "双曲线的定义与标准方程",
+    "离心率与渐近线的互求"
+   ],
+   "id": "2024-conic-chapter-basic-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 13,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·江西赣州·期中）求适合下列条件的双曲线的标准方程：(1)顶点在$x$轴上，焦距为$10$，离心率是$\\frac{5}{4}$；(2)一个顶点的坐标为$(0,2)$，一个焦点的坐标为$(0,-\\sqrt5)$。",
+   "subject": "数学",
+   "tags": [
+    "双曲线标准方程"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)$c=\\sqrt{16-9}=\\sqrt7$，焦点为$(\\pm\\sqrt7,0)$，焦距$2\\sqrt7$，短轴长$2b=6$。(2)$l:y=x+\\sqrt7$，与椭圆联立得$25x^2+32\\sqrt7x-32=0$，$|y_A-y_B|=|x_A-x_B|=\\frac{72\\sqrt2}{25}$。面积为$\\frac{1}{2}|F_1F_2|\\cdot|y_A-y_B|=\\frac{72\\sqrt{14}}{25}$。",
+   "answer": "(1)$F_1(-\\sqrt7,0),F_2(\\sqrt7,0)$，焦距$2\\sqrt7$，短轴长$6$；(2)$\\frac{72\\sqrt{14}}{25}$",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><ellipse cx=\"180\" cy=\"130\" rx=\"140\" ry=\"85\"/><path d=\"M20 130 H340 M180 245 V15\"/><path d=\"M70 190 L235 45 M70 190 L255 130 M235 45 L255 130\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"238\" y=\"42\">A</text><text x=\"238\" y=\"34\">l</text><text x=\"48\" y=\"198\">B</text><text x=\"105\" y=\"122\">F₁</text><text x=\"255\" y=\"152\">F₂</text><text x=\"186\" y=\"150\">O</text><text x=\"342\" y=\"138\">x</text><text x=\"186\" y=\"24\">y</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><ellipse cx=\"180\" cy=\"130\" rx=\"140\" ry=\"85\"/><path d=\"M20 130 H340 M180 245 V15\"/><path d=\"M70 190 L235 45 M70 190 L255 130 M235 45 L255 130\"/></g><g font-size=\"18\" font-family=\"serif\"><text x=\"238\" y=\"42\">A</text><text x=\"238\" y=\"34\">l</text><text x=\"48\" y=\"198\">B</text><text x=\"105\" y=\"122\">F₁</text><text x=\"255\" y=\"152\">F₂</text><text x=\"186\" y=\"150\">O</text><text x=\"342\" y=\"138\">x</text><text x=\"186\" y=\"24\">y</text></g></svg>",
+   "id": "2024-conic-chapter-basic-math-16",
+   "no": "16",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 15,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·天津·月考）如图所示，椭圆$\\frac{x^2}{16}+\\frac{y^2}{9}=1$的左、右焦点分别为$F_1$，$F_2$，一条直线$l$经过$F_1$与椭圆交于$A$，$B$两点。(1)求焦点坐标，焦距，短轴长；(2)若直线$l$的倾斜角为$45^\\circ$，求$\\triangle ABF_2$的面积。",
+   "subject": "数学",
+   "tags": [
+    "椭圆焦点",
+    "三角形面积"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1)代入$M$得$32=8p$，$p=4$，抛物线为$y^2=8x$，$|MF|=4+\\frac{p}{2}=6$。(2)$l$竖直时$A(8,8),B(8,-8)$，$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=0$；$l$斜率为$k\\ne0$时$y=k(x-8)$，联立得$k^2x^2-(16k^2+8)x+64k^2=0$，$x_Ax_B=64$，$y_Ay_B=-64$，故$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=x_Ax_B+y_Ay_B=0$，$OA\\perp OB$。",
+   "answer": "(1)$6$；(2)见解析",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "直线与圆锥曲线联立与韦达定理",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "2024-conic-chapter-basic-math-17",
+   "no": "17",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 15,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高二上·四川绵阳·月考）已知抛物线$C:y^2=2px(p>0)$的焦点为$F$，且经过点$M(4,4\\sqrt2)$。(1)求$|MF|$；(2)若过点$(8,0)$的直线$l$与抛物线$C$交于不同的两点$A,B$，$O$为坐标原点，证明：$OA\\perp OB$。",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦半径",
+    "垂直证明"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "联立得$(1-k^2)x^2+2k^2x-(k^2+4)=0$。$k=\\pm1$时方程为一次方程，有一个公共点；$k\\ne\\pm1$时判别式$\\Delta=4(4-3k^2)$。$\\Delta>0$即$|k|<\\frac{2\\sqrt3}{3}$且$k\\ne\\pm1$时两个公共点；$\\Delta=0$即$|k|=\\frac{2\\sqrt3}{3}$时一个公共点；$\\Delta<0$即$|k|>\\frac{2\\sqrt3}{3}$时没有公共点。合并$k=\\pm1$的情形即得答案。",
+   "answer": "(1)$|k|<\\frac{2\\sqrt3}{3}$且$k\\ne\\pm1$；(2)$k=\\pm1$或$|k|=\\frac{2\\sqrt3}{3}$；(3)$|k|>\\frac{2\\sqrt3}{3}$",
+   "checkpointTags": [
+    "直线与双曲线的位置关系初步",
+    "直线与圆锥曲线联立与韦达定理",
+    "根的分布的等价条件（判别式、对称轴、端点值）"
+   ],
+   "id": "2024-conic-chapter-basic-math-18",
+   "no": "18",
+   "options": [],
+   "paperId": "2024-conic-chapter-basic-math",
+   "province": "全国",
+   "score": 17,
+   "source": "第三章：圆锥曲线的方程章末综合检测（基础卷）",
+   "stem": "（23-24高三上·湖北随州·月考）已知双曲线$x^2-y^2=4$，直线$l:y=k(x-1)$，试确定实数$k$的取值范围，使：(1)直线$l$与双曲线有两个公共点；(2)直线$l$与双曲线有且只有一个公共点；(3)直线$l$与双曲线没有公共点。",
+   "subject": "数学",
+   "tags": [
+    "直线与双曲线",
+    "判别式"
+   ],
+   "type": "解答",
+   "year": 2024
+  }
+ ]
+}

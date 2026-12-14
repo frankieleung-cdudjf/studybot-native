@@ -1,0 +1,435 @@
+{
+ "answerNote": "原卷未附参考答案，全部题目由转录者独立求解（自做答案）。第1题跳过：三棱镜题A项（b折射率较小）与C项（增大θ时a先消失）经复核均成立，单选题出现双正确，属命题/印刷错误，未入库。",
+ "paper": {
+  "duration": 75,
+  "id": "2025-gao2-phys-final-mock-yuejiao",
+  "province": "广东",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "夹角增大需板间场强增大。$S$断开时电荷量不变，理想平行板场强与板距、正对面积无关，A、B错；$S$闭合时电压不变，$B$板下移场强不变，C错；$B$板左移板距减小，$E=\\frac{U}{d}$增大，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "改变板间距离 d 时各量变化",
+    "库仑力与弹力、重力的综合平衡"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 55 V145 M230 55 V145 M110 145 H150 M230 145 H200 M150 145 h20 M185 130 v30 M200 145 h-15\"/><path d=\"M170 25 L195 75\"/><circle cx=\"200\" cy=\"82\" r=\"10\" fill=\"#f2c9a0\"/><path d=\"M145 25 h60 M170 25 v35\" stroke-dasharray=\"5 4\"/><text x=\"95\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"245\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"155\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"190\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">电池</text><text x=\"180\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 55 V145 M230 55 V145 M110 145 H150 M230 145 H200 M150 145 h20 M185 130 v30 M200 145 h-15\"/><path d=\"M170 25 L195 75\"/><circle cx=\"200\" cy=\"82\" r=\"10\" fill=\"#f2c9a0\"/><path d=\"M145 25 h60 M170 25 v35\" stroke-dasharray=\"5 4\"/><text x=\"95\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"245\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"155\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"190\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">电池</text><text x=\"180\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-02",
+   "no": "2",
+   "options": [
+    "A. 将$S$断开，再将$A$板向右移一些",
+    "B. 将$S$断开，再将$A$板向左移一些",
+    "C. 保持$S$闭合，将$B$板向下移一些",
+    "D. 保持$S$闭合，将$B$板向左移一些"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 4,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "平行板电容器的两板$A$、$B$接于电池两极，一个带电小球用绝缘细线悬挂在电容器内部，闭合开关$S$，电容器充电，小球最终静止不动，如图所示，细线与竖直方向夹角为$\\theta$。若要使细线偏离竖直方向的夹角增大一些，则下列方法可行的是",
+   "subject": "物理",
+   "tags": [
+    "平行板电容器动态分析",
+    "带电小球平衡"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "电场线方向未标明，不能确定粒子电性，A错；$a$、$b$两点电场线切线方向不同，受力方向不同，B错；$a$处电场线较密，$a$点加速度较大，C错；由轨迹弯曲方向知静电力指向轨迹凹侧，由$a$到$b$静电力做负功，动能减小，故$a$点动能大于$b$点，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "由电场线判断场强、电场力与加速度",
+    "电场线疏密与切线方向的读图"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 70 L310 35 M50 95 L310 70 M50 120 H310 M50 145 L310 155 M50 175 L310 205\"/><path d=\"M110 35 Q210 90 255 190\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><circle cx=\"145\" cy=\"58\" r=\"4\" fill=\"black\"/><circle cx=\"255\" cy=\"192\" r=\"4\" fill=\"black\"/><text x=\"145\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"270\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 70 L310 35 M50 95 L310 70 M50 120 H310 M50 145 L310 155 M50 175 L310 205\"/><path d=\"M110 35 Q210 90 255 190\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><circle cx=\"145\" cy=\"58\" r=\"4\" fill=\"black\"/><circle cx=\"255\" cy=\"192\" r=\"4\" fill=\"black\"/><text x=\"145\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"270\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-03",
+   "no": "3",
+   "options": [
+    "A. 带电粒子一定带负电荷",
+    "B. 带电粒子在$a$、$b$两点的受力方向相同",
+    "C. 带电粒子在$b$点的加速度比在$a$点的大",
+    "D. 带电粒子在$a$点具有的动能一定大于在$b$点具有的动能"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 4,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "如图中实线是一簇未标明方向的电场线，虚线是某一带电粒子通过该电场区域时的运动轨迹，$a$、$b$是轨迹上的两点，若带电粒子在运动过程中只受静电力的作用，根据此图判断正确的是",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "轨迹",
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$R$减小，电流增大，$R$两端电压减小，A错；电源输出功率随外电阻变化不单调，B错；适当减小$R_0$可使同等浓度变化下电压表示数变化更灵敏，C对；$\\left|\\frac{\\Delta U}{\\Delta I}\\right|=R_0+r$不变，D错。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "电表示数变化量分析",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 55 H230 M70 55 V145 H230 V55\"/><rect x=\"105\" y=\"47\" width=\"45\" height=\"16\" fill=\"white\"/><circle cx=\"205\" cy=\"55\" r=\"14\" fill=\"white\"/><circle cx=\"115\" cy=\"100\" r=\"14\" fill=\"white\"/><rect x=\"180\" y=\"137\" width=\"45\" height=\"16\" fill=\"white\"/><path d=\"M115 86 V55 M115 114 V145 M165 55 V100 H129\"/><text x=\"127\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"205\" y=\"61\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"115\" y=\"106\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"202\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₀</text><text x=\"90\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S E r</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 55 H230 M70 55 V145 H230 V55\"/><rect x=\"105\" y=\"47\" width=\"45\" height=\"16\" fill=\"white\"/><circle cx=\"205\" cy=\"55\" r=\"14\" fill=\"white\"/><circle cx=\"115\" cy=\"100\" r=\"14\" fill=\"white\"/><rect x=\"180\" y=\"137\" width=\"45\" height=\"16\" fill=\"white\"/><path d=\"M115 86 V55 M115 114 V145 M165 55 V100 H129\"/><text x=\"127\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"205\" y=\"61\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"115\" y=\"106\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"202\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₀</text><text x=\"90\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S E r</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-04",
+   "no": "4",
+   "options": [
+    "A. 电压表的示数变大，电流表的示数变小",
+    "B. 酒精气体浓度越大，电源的输出功率越大",
+    "C. 适当减小$R_0$的电阻值，则同等酒精气体浓度下吹气前后电压表示数变化会更大",
+    "D. 电压表示数变化量与电流表示数变化量的绝对值之比变大"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 4,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "交警使用的某型号酒精测试仪工作原理如图所示，传感器电阻$R$的电阻值随酒精气体浓度的增大而减小，电源的电动势为$E$，内阻为$r$，电路中的电表均为理想电表，电压表测$R$两端电压，$R_0$为定值电阻。测试仪可根据电压表读数变化判断驾驶员饮酒情况。当一位酒驾驾驶员对着测试仪吹气时，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "闭合电路动态分析",
+    "传感器",
+    "输出功率"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "周期为$4\\ \\mathrm{s}$，A错；$1.5\\sim2\\ \\mathrm{s}$内位移大小减小，加速度不断减小，B错；$2.5\\sim3.5\\ \\mathrm{s}$内路程小于$5\\ \\mathrm{cm}$，C错；$3.5\\ \\mathrm{s}$时位移为正、速度沿$x$轴负方向，加速度也沿$x$轴负方向，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "振动图像的分析与应用",
+    "加速度与位移的关系",
+    "周期与频率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 110 V25 M70 110 H330 M65 35 l5-12 5 12 M320 105 l12 5 -12 5\"/><path d=\"M70 110 Q95 165 120 110 T170 55 T220 110 T270 165 T320 110\" stroke=\"#c2185b\"/><text x=\"50\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"50\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0</text><text x=\"45\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-5</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2</text><text x=\"220\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">3</text><text x=\"270\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4</text><text x=\"320\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"95\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">x/cm</text><text x=\"335\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t/s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 110 V25 M70 110 H330 M65 35 l5-12 5 12 M320 105 l12 5 -12 5\"/><path d=\"M70 110 Q95 165 120 110 T170 55 T220 110 T270 165 T320 110\" stroke=\"#c2185b\"/><text x=\"50\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"50\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0</text><text x=\"45\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-5</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2</text><text x=\"220\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">3</text><text x=\"270\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4</text><text x=\"320\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"95\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">x/cm</text><text x=\"335\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t/s</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-05",
+   "no": "5",
+   "options": [
+    "A. 该振子的周期为$2\\ \\mathrm{s}$",
+    "B. 在$1.5\\sim2\\ \\mathrm{s}$时间内，振子的加速度不断增大",
+    "C. 在$2.5\\sim3.5\\ \\mathrm{s}$时间内，振子通过的路程为$5\\ \\mathrm{cm}$",
+    "D. 在$3.5\\ \\mathrm{s}$时，振子的速度沿$x$轴负方向，加速度也沿$x$轴负方向"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 4,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "如图所示为某弹簧振子做简谐运动的$x$-$t$图像，振幅为$5\\ \\mathrm{cm}$，下列描述正确的是",
+   "subject": "物理",
+   "tags": [
+    "简谐运动图像",
+    "周期",
+    "加速度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "波向右传播，$a$点所在处波形斜率为正，质点$a$向下运动，A对；质点不随波迁移，B错；短杆做简谐运动而非匀速运动，C错；振动方向与传播方向垂直，为横波，D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "横波与纵波",
+    "传播方向与振动方向的判断：上下坡法",
+    "波的传播特点：不迁移、传能量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M40 110 H340\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><path d=\"M55 85 Q110 175 165 110 T275 55 T340 140\"/><circle cx=\"165\" cy=\"110\" r=\"4\" fill=\"black\"/><circle cx=\"125\" cy=\"150\" r=\"4\" fill=\"black\"/><text x=\"45\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">短杆</text><text x=\"175\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"125\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"325\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">彩带</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M40 110 H340\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><path d=\"M55 85 Q110 175 165 110 T275 55 T340 140\"/><circle cx=\"165\" cy=\"110\" r=\"4\" fill=\"black\"/><circle cx=\"125\" cy=\"150\" r=\"4\" fill=\"black\"/><text x=\"45\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">短杆</text><text x=\"175\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"125\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"325\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">彩带</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-06",
+   "no": "6",
+   "options": [
+    "A. 图中彩带上的质点$a$正在向下运动",
+    "B. 彩带上的质点$b$向右移动，把能量传递给质点$a$",
+    "C. 短杆与彩带的接触点在竖直方向做匀速运动",
+    "D. 由于短杆在竖直方向振动，所以该简谐波为纵波"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 4,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "体操彩带由短杆和一定长度的彩带组成。运动员周期性地上下抖动短杆，彩带上形成简谐波，某一时刻彩带的形状如图所示，波沿彩带向右传播，$a$点在平衡位置、$b$点在波谷附近。彩带重力不计，下列选项正确的是",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "横波",
+    "质点振动方向"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "白色颗粒带正电、黑色颗粒带负电，A对；黑白反转时电场力对两种颗粒都做正功、两者电势能都减小，B、C错；电子墨水屏靠反射环境光显示，不需要维持亮度耗电，D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "电场力与场强的综合计算",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figureNote": "微胶囊结构照片式插图无法忠实重绘，题干已转述黑白颗粒位置。",
+   "id": "2025-gao2-phys-final-mock-yuejiao-07",
+   "matchExcluded": true,
+   "no": "7",
+   "options": [
+    "A. 图中白色颗粒带有正电，黑色颗粒带有负电",
+    "B. 当像素颜色变化（黑白反转）时，电场力对白色颗粒做正功，对黑色颗粒做负功",
+    "C. 当像素颜色变化（黑白转换）时，白色颗粒电势能增加，黑色颗粒电势能减少",
+    "D. 除维持亮度外，电子墨水屏只有在像素颜色变化时才消耗电能"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 4,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "电子墨水屏电纸书具有纸质书籍的阅读体验。其原理主要是电子墨水屏表面附着很多体积很小的“微胶囊”，封装了带有电荷的黑色颗粒和白色颗粒，底部电极接有电源，使黑色和白色的颗粒有序排列，从而呈现出黑白分明的可视化效果。图中白色颗粒位于微胶囊上部、黑色颗粒位于下部。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电场力做功",
+    "电势能",
+    "电子墨水屏"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "甲中线圈收缩使磁通量变化，环内有感应电流，A对；乙中金属网静电屏蔽，验电器顶端不带电，B错；丙中金属球可防止尖端放电，C对；丁中铁环中心$O$点磁感应强度不竖直向上，D错。选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "感应电流产生的条件",
+    "静电屏蔽（腔内/腔外屏蔽）",
+    "尖端放电与避雷针"
+   ],
+   "figureNote": "四幅教材插图无法忠实重绘，题干已转述各图装置；丁图电流方向细节见原图，故本题排除考点匹配。",
+   "id": "2025-gao2-phys-final-mock-yuejiao-08",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. 甲图，磁场中闭合的金属弹簧线圈收缩时，环内有感应电流",
+    "B. 乙图，带正电小球靠近用金属网（图中虚线）罩起来的验电器，验电器顶端带负电",
+    "C. 丙图，静电计的金属杆上端固定一个金属球而不做成针尖状可防止尖端放电",
+    "D. 丁图，竖直放置的铁环上绕有对称的绝缘通电导线，电流方向如图所示，则铁环中心$O$点的磁感应强度竖直向上"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 6,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "关于以下几幅教材插图，下列说法正确的是（甲：磁场中闭合金属弹簧线圈；乙：带正电小球靠近用金属网罩起来的验电器；丙：静电计金属杆上端固定金属球；丁：竖直放置的铁环上绕有对称的绝缘通电导线，电流方向如图所示）",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "静电屏蔽",
+    "尖端放电"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "电动机为非纯电阻元件，$I\\ne\\frac{U}{r}$，A错；消耗电功率$P=UI$，B对；机械功率为$UI-I^2r$，C对；热量$Q=I^2rt$，D错。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "电动机模型",
+    "非纯电阻电路的能量关系",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R"
+   ],
+   "id": "2025-gao2-phys-final-mock-yuejiao-09",
+   "no": "9",
+   "options": [
+    "A. 电动机的电流$I=\\frac{U}{r}$",
+    "B. 电动机消耗的电功率$P=UI$",
+    "C. 电动机输出的机械功率为$UI-I^2r$",
+    "D. 电动机产生的热量$Q=\\frac{U^2}{r}t$"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 6,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "扫地机器人是智能家用电器的一种，能凭借一定的人工智能，自动在房间内完成地板清理工作。若机器人直流电动机的额定电压为$U$，额定电流为$I$，线圈电阻为$r$，当它正常工作时，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电动机",
+    "非纯电阻电路",
+    "焦耳定律"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "在$B_2$中粒子向下偏转，由左手定则知粒子带正电，A对；速度选择器中电场力须与洛伦兹力平衡，$P_1$极板带正电，B错；能通过狭缝的粒子速率$v=\\frac{E}{B_1}$，C对；打在胶片上越靠近$S_0$，偏转半径越小，比荷越大，D对。选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "质谱仪的原理",
+    "速度选择器",
+    "洛伦兹力的方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M40 110 H150 M90 75 H210 M90 145 H210\"/><path d=\"M210 35 V185 M210 110 A45 45 0 0 1 210 200\" /><circle cx=\"245\" cy=\"70\" r=\"2\" fill=\"black\"/><circle cx=\"275\" cy=\"70\" r=\"2\" fill=\"black\"/><circle cx=\"245\" cy=\"110\" r=\"2\" fill=\"black\"/><circle cx=\"275\" cy=\"150\" r=\"2\" fill=\"black\"/><text x=\"150\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P₁</text><text x=\"150\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P₂</text><text x=\"220\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S₀</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v0 E</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B1 ×</text><text x=\"260\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B2 ·</text><text x=\"195\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">核乳胶片</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M40 110 H150 M90 75 H210 M90 145 H210\"/><path d=\"M210 35 V185 M210 110 A45 45 0 0 1 210 200\" /><circle cx=\"245\" cy=\"70\" r=\"2\" fill=\"black\"/><circle cx=\"275\" cy=\"70\" r=\"2\" fill=\"black\"/><circle cx=\"245\" cy=\"110\" r=\"2\" fill=\"black\"/><circle cx=\"275\" cy=\"150\" r=\"2\" fill=\"black\"/><text x=\"150\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P₁</text><text x=\"150\" y=\"170\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P₂</text><text x=\"220\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S₀</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v0 E</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B1 ×</text><text x=\"260\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B2 ·</text><text x=\"195\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">核乳胶片</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-10",
+   "no": "10",
+   "options": [
+    "A. 该束粒子带正电",
+    "B. 速度选择器$P_1$极板带负电",
+    "C. 能通过狭缝$S_0$的带电粒子的速率等于$\\frac{E}{B_1}$",
+    "D. 粒子打在胶片上的位置越靠近$S_0$，粒子的比荷越大"
+   ],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 6,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "速度相同的一束粒子由左端射入质谱仪后的运动轨迹如图所示，速度选择器中磁场$B_1$垂直纸面向里，偏转磁场$B_2$垂直纸面向外，粒子穿过狭缝$S_0$后向下偏转打在核乳胶片上，则下列相关说法中正确的是",
+   "subject": "物理",
+   "tags": [
+    "质谱仪",
+    "速度选择器",
+    "洛伦兹力",
+    "比荷"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$T=2\\pi\\sqrt{\\frac{L}{g}}$得$g=\\frac{4\\pi^2L}{T^2}$；摆线应不可伸长、摆球应密度大体积小，选A、C；$T^2=\\frac{4\\pi^2}{g}L$，斜率$k=\\frac{4\\pi^2}{g}$；摆长偏大或周期偏小都会使$g$偏大，B、C符合。",
+   "answer": "（1）$g=\\frac{4\\pi^2L}{T^2}$；（2）A；C；（3）$g=\\frac{4\\pi^2}{k}$；（4）BC",
+   "checkpointTags": [
+    "实验原理",
+    "数据处理：公式法与图像法",
+    "误差分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 185 V30 M70 185 H300 M65 40 l5-12 5 12 M290 180 l12 5 -12 5\"/><path d=\"M70 185 L260 55\" stroke=\"#c2185b\"/><text x=\"60\" y=\"200\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"85\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">T²</text><text x=\"300\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><text x=\"180\" y=\"80\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 185 V30 M70 185 H300 M65 40 l5-12 5 12 M290 180 l12 5 -12 5\"/><path d=\"M70 185 L260 55\" stroke=\"#c2185b\"/><text x=\"60\" y=\"200\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"85\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">T²</text><text x=\"300\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><text x=\"180\" y=\"80\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-11",
+   "no": "11",
+   "options": [],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 8,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "（8分）实验小组的同学们用单摆装置做“用单摆测定重力加速度”的实验。（1）用$L$表示单摆的摆长，用$T$表示单摆的周期，则重力加速度$g=$____。（2）在这个实验中，应该选用____和____两组材料构成单摆。A.长约$1\\ \\mathrm{m}$的细线 B.长约$1\\ \\mathrm{m}$的橡皮绳 C.直径约$1\\ \\mathrm{cm}$的铁球 D.直径约$1\\ \\mathrm{cm}$的塑料球（3）王同学多次改变摆长$L$，测量对应的单摆周期$T$，用测得的多组实验数据绘制$T^2$-$L$图像，直线的斜率为$k$，如图所示，可求得重力加速度大小$g=$____（用含$k$的式子表示）。（4）张同学用公式法处理数据后，发现测得的重力加速度数值大于当地的实际值，造成这一情况的原因可能是（　　）A.计算摆长时直接用摆线长度 B.计算摆长时用摆线长度加上小球直径 C.测量周期时，误将摆球$n-1$次全振动的时间记为$n$次全振动的时间 D.测量周期时，误将摆球$n+1$次全振动的时间记为$n$次全振动的时间",
+   "subject": "物理",
+   "tags": [
+    "单摆测重力加速度",
+    "T²-L图像",
+    "误差分析"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "选内阻准确已知的电流表$A_2$以便修正系统误差，电压表选$V_1$，滑动变阻器选$R_1$。乙电路有$U=E-I(r+r_A)$，截距$E=1.5\\ \\mathrm{V}$，斜率大小$1.0\\ \\Omega=r+0.1\\ \\Omega$，得$r=0.9\\ \\Omega$。",
+   "answer": "（1）C；D；F；（2）乙；（3）$1.5$；$0.9$",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "器材选择与量程匹配"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M30 60 H150 M30 60 V130 H150 V60 M30 95 H150\"/><rect x=\"70\" y=\"52\" width=\"45\" height=\"16\" fill=\"white\"/><circle cx=\"90\" cy=\"95\" r=\"13\" fill=\"white\"/><circle cx=\"30\" cy=\"75\" r=\"12\" fill=\"white\"/><text x=\"92\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"90\" y=\"101\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"30\" y=\"81\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"90\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甲 E,r S</text><path d=\"M185 60 H305 M185 60 V130 H305 V60 M185 95 H305\"/><rect x=\"225\" y=\"52\" width=\"45\" height=\"16\" fill=\"white\"/><circle cx=\"245\" cy=\"95\" r=\"13\" fill=\"white\"/><circle cx=\"210\" cy=\"130\" r=\"12\" fill=\"white\"/><text x=\"247\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"245\" y=\"101\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"210\" y=\"136\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"245\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙 E,r S</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M30 60 H150 M30 60 V130 H150 V60 M30 95 H150\"/><rect x=\"70\" y=\"52\" width=\"45\" height=\"16\" fill=\"white\"/><circle cx=\"90\" cy=\"95\" r=\"13\" fill=\"white\"/><circle cx=\"30\" cy=\"75\" r=\"12\" fill=\"white\"/><text x=\"92\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"90\" y=\"101\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"30\" y=\"81\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"90\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甲 E,r S</text><path d=\"M185 60 H305 M185 60 V130 H305 V60 M185 95 H305\"/><rect x=\"225\" y=\"52\" width=\"45\" height=\"16\" fill=\"white\"/><circle cx=\"245\" cy=\"95\" r=\"13\" fill=\"white\"/><circle cx=\"210\" cy=\"130\" r=\"12\" fill=\"white\"/><text x=\"247\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"245\" y=\"101\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"210\" y=\"136\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"245\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙 E,r S</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-12",
+   "no": "12",
+   "options": [],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 9,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "（9分）某同学用伏安法测一节干电池的电动势和内阻，现备有下列器材：A.被测干电池一节；B.电流表$A_1$：量程$0\\sim0.6\\ \\mathrm{A}$，内阻约为$0.2\\ \\Omega$；C.电流表$A_2$：量程$0\\sim0.6\\ \\mathrm{A}$，内阻为$0.1\\ \\Omega$；D.电压表$V_1$：量程$0\\sim3\\ \\mathrm{V}$，内阻未知；E.电压表$V_2$：量程$0\\sim15\\ \\mathrm{V}$，内阻未知；F.滑动变阻器$R_1$：$0\\sim10\\ \\Omega$，$2\\ \\mathrm{A}$；G.滑动变阻器$R_2$：$0\\sim100\\ \\Omega$，$1\\ \\mathrm{A}$；H.开关、导线若干。伏安法测电池电动势和内阻的实验中，由于电流表和电压表内阻的影响，测量结果存在系统误差。在现有器材的条件下，为消除上述系统误差，尽可能准确地测量电池的电动势和内阻。（1）在上述器材中请选择适当的器材：电流表____，电压表____，滑动变阻器选____。（填写器材前的序号字母）（2）实验电路图应选择下图中的____（填“甲”或“乙”）；甲图电流表在滑动变阻器支路、电压表测路端电压，乙图电流表在干路、电压表测滑动变阻器电压。（3）根据实验中电流表和电压表的示数得到了$U$-$I$图像，图线纵截距为$1.5\\ \\mathrm{V}$，与横轴交点为$0.5\\ \\mathrm{A}$、纵轴下限为$1.0\\ \\mathrm{V}$。由此可知，干电池的电动势$E=$____$\\mathrm{V}$，内阻$r=$____$\\Omega$。（结果保留一位小数）",
+   "subject": "物理",
+   "tags": [
+    "测电动势和内阻",
+    "器材选择",
+    "系统误差修正"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "光在底面由玻璃射向空气，$n=\\frac{\\sin53^\\circ}{\\sin30^\\circ}=\\frac{0.8}{0.5}=1.6$；传播速率$v=\\frac{c}{n}=\\frac{3\\times10^8}{1.6}\\ \\mathrm{m/s}=1.875\\times10^8\\ \\mathrm{m/s}$。",
+   "answer": "（1）$1.6$；（2）$1.875\\times10^8\\ \\mathrm{m/s}$",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射率的定义与物理意义",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 165 A95 95 0 0 1 260 165 Z\"/><path d=\"M105 35 L165 165 L225 225\"/><path d=\"M165 110 V225\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><text x=\"155\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"185\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">30°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 165 A95 95 0 0 1 260 165 Z\"/><path d=\"M105 35 L165 165 L225 225\"/><path d=\"M165 110 V225\" stroke=\"#2196f3\" stroke-dasharray=\"5 4\"/><text x=\"155\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"185\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">30°</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-13",
+   "no": "13",
+   "options": [],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 10,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "（10分）如图所示，一束光沿圆心方向从半圆形表面射入玻璃半球后从底面射出。入射光线与法线的夹角为$30^\\circ$，折射光线与法线的夹角为$53^\\circ$。已知光在真空中的速度为$3\\times10^8\\ \\mathrm{m/s}$，$\\sin53^\\circ=0.8$，$\\cos53^\\circ=0.6$。求：（1）这束光在此玻璃半球中的折射率；（2）这束光在此玻璃半球中的传播速率。",
+   "subject": "物理",
+   "tags": [
+    "折射率",
+    "光速",
+    "半球折射"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "电子在$E_1$中加速$\\frac{L}{2}$得$v_1=\\sqrt{\\frac{eEL}{m}}$，用时$\\sqrt{\\frac{mL}{eE}}$；在$E_2$中水平匀速、竖直匀加速，穿过宽$L$用时相同，竖直分速度$v_y=\\frac{2eE}{m}\\sqrt{\\frac{mL}{eE}}=2\\sqrt{\\frac{eEL}{m}}$，正切值为$\\frac{v_y}{v_1}=2$；出场后漂移$L$用时相同。竖直位移在场内为$L$、漂移为$2L$，共$3L$，总时间$3\\sqrt{\\frac{mL}{eE}}$。",
+   "answer": "（1）$3\\sqrt{\\frac{mL}{eE}}$；（2）$2$；（3）$3L$",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "类平抛运动的分解方法",
+    "穿出电场后打在荧光屏上的侧移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M150 35 V175 M250 35 V175 M330 35 V175\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><path d=\"M60 90 H140 M60 70 H140 M60 115 H140\" stroke=\"#c2185b\"/><path d=\"M180 55 V135 M210 55 V135 M240 55 V135\" stroke=\"#c2185b\"/><circle cx=\"110\" cy=\"105\" r=\"3\" fill=\"black\"/><path d=\"M60 105 H330\" stroke-dasharray=\"6 4\"/><text x=\"105\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E₁</text><text x=\"200\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E₂</text><text x=\"145\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text><text x=\"145\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"245\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"245\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"335\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">屏</text><text x=\"100\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"335\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"130\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L/2</text><text x=\"200\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><text x=\"290\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M150 35 V175 M250 35 V175 M330 35 V175\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><path d=\"M60 90 H140 M60 70 H140 M60 115 H140\" stroke=\"#c2185b\"/><path d=\"M180 55 V135 M210 55 V135 M240 55 V135\" stroke=\"#c2185b\"/><circle cx=\"110\" cy=\"105\" r=\"3\" fill=\"black\"/><path d=\"M60 105 H330\" stroke-dasharray=\"6 4\"/><text x=\"105\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E₁</text><text x=\"200\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E₂</text><text x=\"145\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text><text x=\"145\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"245\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"245\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"335\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">屏</text><text x=\"100\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"335\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"130\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L/2</text><text x=\"200\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><text x=\"290\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-14",
+   "no": "14",
+   "options": [],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 14,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "（14分）如图所示，虚线$MN$左侧有一场强为$E_1=E$的匀强电场，方向水平向左；在两条平行的虚线$MN$和$PQ$之间存在着宽为$L$、电场强度为$E_2=2E$的匀强电场，方向竖直向下，在虚线$PQ$右侧相距为$L$处有一与电场$E_2$平行的屏。现将一电子（电荷量$e$，质量为$m$）无初速度放入电场$E_1$中的$A$点，$A$点距$MN$为$\\frac{L}{2}$，最后打在右侧的屏上，$AO$连线与屏垂直，垂足为$O$，求：（1）电子从释放到打到屏上所用的时间；（2）电子刚射出电场$E_2$时的速度方向与$AO$连线夹角的正切值；（3）电子打到屏上的点$B$到$O$点的距离。",
+   "subject": "物理",
+   "tags": [
+    "加速电场",
+    "偏转电场",
+    "类平抛"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "打在$N$点的电子在磁场中轨迹半径为$R$，由$evB=m\\frac{v²}{R}$得$v=\\frac{eBR}{m}$。打在$Q$点的电子轨迹半径为$\\sqrt{3}R$，在磁场中偏转$60^\\circ$，周期$T=\\frac{2\\pi m}{eB}$，运动时间$t=\\frac{T}{6}=\\frac{\\pi m}{3eB}$。",
+   "answer": "（1）$v=\\frac{eBR}{m}$；（2）$t=\\frac{\\pi m}{3eB}$",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "匀速圆周运动的半径与周期",
+    "轨迹的描绘与运动时间"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"220\" cy=\"135\" r=\"55\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><path d=\"M60 135 H220 M165 35 H300 M235 35 V135\" stroke-dasharray=\"4 4\"/><circle cx=\"220\" cy=\"135\" r=\"3\" fill=\"black\"/><text x=\"225\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"170\" y=\"30\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"305\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"230\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"90\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v</text><text x=\"120\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"235\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">√3R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"220\" cy=\"135\" r=\"55\" stroke=\"#2196f3\" stroke-dasharray=\"6 4\"/><path d=\"M60 135 H220 M165 35 H300 M235 35 V135\" stroke-dasharray=\"4 4\"/><circle cx=\"220\" cy=\"135\" r=\"3\" fill=\"black\"/><text x=\"225\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"170\" y=\"30\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"305\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"230\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"90\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v</text><text x=\"120\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"235\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">√3R</text></g></svg>",
+   "id": "2025-gao2-phys-final-mock-yuejiao-15",
+   "no": "15",
+   "options": [],
+   "paperId": "2025-gao2-phys-final-mock-yuejiao",
+   "province": "广东",
+   "score": 13,
+   "source": "2024-2025学年高二物理上学期期末模拟卷（粤教版2019必修第三册、选修第一册第二至四章、选修第二册第一章）",
+   "stem": "（13分）如图所示，以$O$点为圆心、半径为$R$的圆形区域内，存在垂直纸面向外、磁感应强度大小为$B$的匀强磁场，电子在电子枪中由静止加速后沿$AO$方向垂直进入磁场区域，偏转后打在宽度为$2R$的荧光屏$PQ$上。已知荧光屏$PQ$平行于$AO$，$N$为荧光屏的中点，$ON=\\sqrt{3}R$，电子的质量为$m$、带电荷量为$e$，不计电子间的相互作用力及电子受到的重力。求：（1）电子打在荧光屏上$N$点时的速度大小$v$；（2）打在荧光屏上$Q$点的电子在磁场中运动的时间$t$。",
+   "subject": "物理",
+   "tags": [
+    "有界磁场",
+    "洛伦兹力",
+    "圆周运动",
+    "荧光屏"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}
