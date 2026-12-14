@@ -1,7 +1,10 @@
 package com.tifen.review.ui.screens
 
+import android.content.Context
 import android.opengl.GLSurfaceView
 import android.opengl.Matrix
+import android.os.Build
+import android.os.PowerManager
 import android.view.MotionEvent
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -21,14 +24,19 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshots.SnapshotStateMap
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.tifen.review.data.DemoModel
 import com.tifen.review.ui.LatexText
 import java.nio.ByteBuffer
@@ -654,6 +662,14 @@ private fun translateMatrix(x: Float, y: Float, z: Float): FloatArray {
     return m
 }
 
+// v11 发热优化：几何细节缩放（热降档时调低）。同一时刻只有一个 GLSurfaceView
+// （DemoScreen 全屏时卸载内联视口），全局一份即可；新视图创建时按当前热状态重设。
+private object True3DQuality {
+    @Volatile var detailScale: Float = 1f
+    fun scaled(base: Int, min: Int): Int =
+        max(min, (base * detailScale).roundToInt())
+}
+
 private class MeshBuilder {
     val tris = ArrayList<Float>()
     val normals = ArrayList<Float>() // B0：与 tris 逐点对应的法线
@@ -677,11 +693,14 @@ private class MeshBuilder {
         pushN(na); pushN(nb); pushN(nc)
     }
 
-    fun sphere(cx: Float, cy: Float, cz: Float, r: Float, lat: Int = 24, lon: Int = 36) { // B0 加密
-        for (i in 0 until lat) {
-            val t0 = PI * i / lat; val t1 = PI * (i + 1) / lat
-            for (j in 0 until lon) {
-                val p0 = 2 * PI * j / lon; val p1 = 2 * PI * (j + 1) / lon
+    fun sphere(cx: Float, cy: Float, cz: Float, r: Float, lat: Int = 18, lon: Int = 28) {
+        // v11：默认 24×36→18×28 降几何预算，热降档再按 detailScale 缩
+        val latEff = True3DQuality.scaled(lat, 6)
+        val lonEff = True3DQuality.scaled(lon, 8)
+        for (i in 0 until latEff) {
+            val t0 = PI * i / latEff; val t1 = PI * (i + 1) / latEff
+            for (j in 0 until lonEff) {
+                val p0 = 2 * PI * j / lonEff; val p1 = 2 * PI * (j + 1) / lonEff
                 fun pt(t: Double, p: Double) = floatArrayOf(
                     (cx + r * sin(t) * cos(p)).toFloat(),
                     (cy + r * cos(t)).toFloat(),
@@ -695,11 +714,12 @@ private class MeshBuilder {
     }
 
     fun cylinder(
-        cx: Float, cy: Float, cz: Float, rTop: Float, rBottom: Float, h: Float, seg: Int = 36 // B0 加密
+        cx: Float, cy: Float, cz: Float, rTop: Float, rBottom: Float, h: Float, seg: Int = 28
     ) {
+        val segEff = True3DQuality.scaled(seg, 8)
         val y0 = cy - h / 2; val y1 = cy + h / 2
-        for (i in 0 until seg) {
-            val a0 = 2 * PI * i / seg; val a1 = 2 * PI * (i + 1) / seg
+        for (i in 0 until segEff) {
+            val a0 = 2 * PI * i / segEff; val a1 = 2 * PI * (i + 1) / segEff
             fun pt(r: Float, y: Float, a: Double) = floatArrayOf(
                 (cx + r * cos(a)).toFloat(), y, (cz + r * sin(a)).toFloat()
             )
@@ -736,16 +756,18 @@ private class MeshBuilder {
     }
 
     /** 圆环（口沿/铁环）：规格约定环在 XY 平面，旋转由调用方模型矩阵完成。 */
-    fun torus(ringR: Float, pipeR: Float, seg: Int = 28, tub: Int = 10) {
+    fun torus(ringR: Float, pipeR: Float, seg: Int = 24, tub: Int = 8) {
+        val segEff = True3DQuality.scaled(seg, 10)
+        val tubEff = True3DQuality.scaled(tub, 5)
         fun pt(u: Double, v: Double) = floatArrayOf(
             ((ringR + pipeR * cos(v)) * cos(u)).toFloat(),
             ((ringR + pipeR * cos(v)) * sin(u)).toFloat(),
             (pipeR * sin(v)).toFloat()
         )
-        for (i in 0 until seg) {
-            val u0 = 2 * PI * i / seg; val u1 = 2 * PI * (i + 1) / seg
-            for (j in 0 until tub) {
-                val v0 = 2 * PI * j / tub; val v1 = 2 * PI * (j + 1) / tub
+        for (i in 0 until segEff) {
+            val u0 = 2 * PI * i / segEff; val u1 = 2 * PI * (i + 1) / segEff
+            for (j in 0 until tubEff) {
+                val v0 = 2 * PI * j / tubEff; val v1 = 2 * PI * (j + 1) / tubEff
                 fun tn(u: Double, v: Double) = floatArrayOf(
                     (cos(v) * cos(u)).toFloat(), (cos(v) * sin(u)).toFloat(), sin(v).toFloat())
                 triN(pt(u0, v0), tn(u0, v0), pt(u1, v0), tn(u1, v0), pt(u1, v1), tn(u1, v1))
@@ -772,7 +794,7 @@ private class MeshBuilder {
         val vxn = vx / vlen; val vyn = vy / vlen; val vzn = vz / vlen
         val ulen = sqrt(ux * ux + uy * uy + uz * uz)
         val uxn = ux / ulen; val uyn = uy / ulen; val uzn = uz / ulen
-        val seg = 10 // B0：6 棱柱→10 段
+        val seg = True3DQuality.scaled(8, 5) // v11：10→8 段，热降档再缩
         fun offN(t: Double) = floatArrayOf(
             (cos(t) * uxn + sin(t) * vxn).toFloat(),
             (cos(t) * uyn + sin(t) * vyn).toFloat(),
@@ -845,6 +867,14 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     private var aNormal = 0
     // v9.87 复核发现2：playT 死字段已删（播放统一由 progress 单数据源驱动）
     private var lastModelId: String? = null
+    // v11 发热优化：帧率上限（默认约 60fps，热降档 30/20fps）。GL 线程 sleep 节流，
+    // 不占 UI 线程；120Hz 屏此前连续渲染可冲 120fps，是全屏发热闪退主因之一。
+    @Volatile var frameIntervalNs: Long = 16_666_667L
+    private var lastFrameStartNs: Long = 0L
+    // v11 场景缓存：buildScene 是 model/params/progress/flags 的纯函数（无系统时间），
+    // 静止/暂停/转视角时复用几何，不再每帧全量重建（CPU 发热大头）。
+    private var cachedDraws: List<Draw>? = null
+    private var cachedKey: String? = null
     private var lastTime = System.nanoTime()
     private val proj = FloatArray(16)
     private val view = FloatArray(16)
@@ -976,7 +1006,20 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     }
 
     override fun onDrawFrame(gl: GL10?) {
-        val now = System.nanoTime()
+        // v11 帧率节流：距上一帧不足 frameIntervalNs 就在 GL 线程睡足差额
+        val frameStart = System.nanoTime()
+        if (lastFrameStartNs != 0L) {
+            val waitNs = frameIntervalNs - (frameStart - lastFrameStartNs)
+            if (waitNs > 0) {
+                try {
+                    Thread.sleep(waitNs / 1_000_000L, (waitNs % 1_000_000L).toInt())
+                } catch (_: InterruptedException) {
+                    Thread.currentThread().interrupt()
+                }
+            }
+        }
+        lastFrameStartNs = System.nanoTime()
+        val now = lastFrameStartNs
         val dt = ((now - lastTime) / 1e9).toFloat().coerceIn(0f, 0.1f)
         lastTime = now
         val m0 = model ?: return
@@ -1017,7 +1060,11 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         Matrix.setLookAtM(view, 0, eye[0], eye[1], eye[2], targetX, targetY, targetZ, 0f, 1f, 0f)
         // v9.4 Lane D 显示控制：纯模型时坐标系与轨迹/箭头全隐藏，只剩模型本体；
         // 否则坐标系按 coords 开关隐藏（字母/数值是读数面板的事，GL 层无 3D 文字）。
-        val draws = buildScene(m, effProgress).filter { d ->
+        val sceneKey = m.id + "|" + effProgress + "|" + params + "|" + flags +
+            "|" + True3DQuality.detailScale
+        val scene = if (sceneKey == cachedKey) cachedDraws!! else
+            buildScene(m, effProgress).also { cachedDraws = it; cachedKey = sceneKey }
+        val draws = scene.filter { d ->
             when {
                 flags.pure -> d.kind == "model"
                 d.kind == "coords" -> flags.coords
@@ -6311,20 +6358,84 @@ fun True3DView(
     showChrome: Boolean = true
 ) {
     var rendererRef by remember { mutableStateOf<True3DRenderer?>(null) }
+    var glViewRef by remember { mutableStateOf<GLSurfaceView?>(null) }
     var lastResetNonce by remember { mutableStateOf(0) }
+    val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
+
+    // v11：页面不可见/退后台立即 onPause 停 GL 线程，回前台 onResume；
+    // 离开组合（切页/全屏切换卸载内联）时 onDispose + AndroidView.onRelease 双保险停渲染。
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            when (event) {
+                Lifecycle.Event.ON_PAUSE -> glViewRef?.onPause()
+                Lifecycle.Event.ON_RESUME -> glViewRef?.onResume()
+                else -> Unit
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+            glViewRef?.onPause()
+        }
+    }
+
+    // v11 热状态自动降档（PowerManager thermal status，API 29+；minSdk 26 守卫）：
+    // LIGHT 细节 0.8；MODERATE 30fps+细节 0.6；SEVERE 及以上 20fps+细节 0.45。
+    // MSAA 在 EGL 配置创建时定死、运行中改不了，靠帧率+几何降档卸热。
+    DisposableEffect(context) {
+        fun applyThermal(status: Int) {
+            val (intervalNs, scale) = when {
+                status >= PowerManager.THERMAL_STATUS_SEVERE -> 50_000_000L to 0.45f
+                status >= PowerManager.THERMAL_STATUS_MODERATE -> 33_333_333L to 0.6f
+                status >= PowerManager.THERMAL_STATUS_LIGHT -> 16_666_667L to 0.8f
+                else -> 16_666_667L to 1f
+            }
+            True3DQuality.detailScale = scale
+            rendererRef?.frameIntervalNs = intervalNs
+        }
+        var listener: PowerManager.OnThermalStatusChangedListener? = null
+        var powerManager: PowerManager? = null
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            powerManager = context.getSystemService(Context.POWER_SERVICE) as? PowerManager
+            powerManager?.let { pm ->
+                applyThermal(pm.currentThermalStatus)
+                val l = PowerManager.OnThermalStatusChangedListener { status ->
+                    applyThermal(status)
+                }
+                listener = l
+                pm.addThermalStatusListener(context.mainExecutor, l)
+            }
+        }
+        onDispose {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                listener?.let { l -> powerManager?.removeThermalStatusListener(l) }
+            }
+        }
+    }
+
     AndroidView(
         factory = { ctx ->
             GLSurfaceView(ctx).apply {
                 setEGLContextClientVersion(2)
-                // B0 MSAA 4x（审计 §4.3-7）：优先选带采样缓冲的 EGL 配置，不支持时回落默认
+                // v11：暂停时保留 EGL 上下文，回前台不重建着色器/几何
+                preserveEGLContextOnPause = true
+                // v11 MSAA 4x→2x 降 GPU 带宽/发热；创建时已 MODERATE 以上热状态直接关 MSAA。
+                // 优先选带采样缓冲的 EGL 配置，不支持时回落默认（无 MSAA）。
+                val initialThermal = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                    (ctx.getSystemService(Context.POWER_SERVICE) as? PowerManager)
+                        ?.currentThermalStatus ?: PowerManager.THERMAL_STATUS_NONE
+                } else PowerManager.THERMAL_STATUS_NONE
+                val msaaSamples =
+                    if (initialThermal >= PowerManager.THERMAL_STATUS_MODERATE) 0 else 2
                 setEGLConfigChooser(object : GLSurfaceView.EGLConfigChooser {
                     override fun chooseConfig(egl: EGL10, display: EGLDisplay): EGLConfig? {
                         val attribs = intArrayOf(
                             EGL10.EGL_RED_SIZE, 8, EGL10.EGL_GREEN_SIZE, 8,
                             EGL10.EGL_BLUE_SIZE, 8, EGL10.EGL_ALPHA_SIZE, 8,
                             EGL10.EGL_DEPTH_SIZE, 16, 0x3040, 4, // EGL_RENDERABLE_TYPE=ES2
-                            0x3032, 1, // EGL_SAMPLE_BUFFERS
-                            0x3033, 4, // EGL_SAMPLES
+                            0x3032, if (msaaSamples > 0) 1 else 0, // EGL_SAMPLE_BUFFERS
+                            0x3033, msaaSamples, // EGL_SAMPLES
                             EGL10.EGL_NONE
                         )
                         val configs = arrayOfNulls<EGLConfig>(1)
@@ -6342,9 +6453,16 @@ fun True3DView(
                     }
                 })
                 val renderer = True3DRenderer()
+                // 创建时已热：帧率直接按热档起步，不等监听回调
+                if (initialThermal >= PowerManager.THERMAL_STATUS_SEVERE) {
+                    renderer.frameIntervalNs = 50_000_000L
+                } else if (initialThermal >= PowerManager.THERMAL_STATUS_MODERATE) {
+                    renderer.frameIntervalNs = 33_333_333L
+                }
                 setRenderer(renderer)
                 renderMode = GLSurfaceView.RENDERMODE_CONTINUOUSLY
                 rendererRef = renderer
+                glViewRef = this
                 // B0 手势四修复（审计 §2.3）：俯仰放宽 ±1.45rad、惯性、双指抬起重锚、
                 // 双击复位；渲染器状态经 queueEvent 入 GL 线程，消除 UI/GL 竞态。
                 var lastX = 0f; var lastY = 0f
@@ -6434,6 +6552,7 @@ fun True3DView(
                 }
             }
         },
+        onRelease = { view -> view.onPause() },
         update = { _ ->
             rendererRef?.let {
                 it.model = model
