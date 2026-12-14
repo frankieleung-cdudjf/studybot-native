@@ -5,7 +5,10 @@
 用法: python3 validate_chem_data.py [chem-data.json 路径]
 校验:计数/字段向后兼容/全部方程式原子守恒+电荷守恒/方程式无汉字条件标注
 (条件只在 cond,加热=△)/尾随括号注释清零/化合物反应覆盖/实验方程式覆盖/
-搜索别名与物质中心/考点标签挂372考点/topics schema/三副本 MD5 一致。
+离子方程式全覆盖(353反应+1548化合物明细+173实验方程式:适用者离子式非空
+且守恒,不适用者 ionicNote 必填原因)/课本方程式3D映射(353条 sceneId/
+sceneType/priority/parametric 参数化场景齐全)/搜索别名与物质中心/
+考点标签挂372考点/topics schema/三副本 MD5 一致。
 退出码 0=全部通过,1=有失败项。
 """
 import hashlib
@@ -76,11 +79,37 @@ def main():
                 if banned in cond:
                     err(f"{where} cond 含禁用汉字条件 {banned}: {cond}")
 
+    def check_ionic(entry, where, prefix):
+        """离子式全覆盖:适用/不适用二选一且字段齐全,计数进 stats。"""
+        if not isinstance(entry.get("ionicApplicable"), bool):
+            err(f"{where} 缺 ionicApplicable(bool)")
+            return
+        if not isinstance(entry.get("ionicNote"), str):
+            err(f"{where} 缺 ionicNote")
+            return
+        if entry["ionicApplicable"]:
+            stats[f"{prefix}_ionic_applicable"] += 1
+            if not entry.get("ionic"):
+                err(f"{where} ionicApplicable=true 但 ionic 为空")
+            else:
+                check_eq(entry["ionic"], "", where + " ionic")
+                if not re.search(r"[⁺⁻]", entry["ionic"]):
+                    err(f"{where} 离子方程式无电荷物种: {entry['ionic']}")
+        else:
+            stats[f"{prefix}_ionic_not_applicable"] += 1
+            if entry.get("ionic"):
+                err(f"{where} ionicApplicable=false 但 ionic 非空")
+            if not entry["ionicNote"].strip():
+                err(f"{where} 不适用离子方程式但 ionicNote 原因为空")
+
+    compound_ids = {c["id"] for c in data["compounds"]}
+    experiment_ids = {e["id"] for e in data["experiments"]}
+
     # 反应表
     for r in data["reactions"]:
         check_eq(r["equation"], r.get("cond", ""), r["id"])
+        check_ionic(r, r["id"], "reactions")
         if r.get("ionic"):
-            check_eq(r["ionic"], "", r["id"] + " ionic")
             stats["reactions_ionic"] += 1
         if r["condition"] != r.get("cond", ""):
             err(f"{r['id']} condition 与 cond 不一致")
@@ -93,10 +122,51 @@ def main():
             stats["reactions_deltaH_value"] += 1
         if not r.get("phenomenon"):
             err(f"{r['id']} 缺现象")
-        if "model3d" not in r:
+        m3d = r.get("model3d") or {}
+        if not m3d:
             err(f"{r['id']} 缺 model3d 关联")
-        elif r["model3d"]["experimentIds"]:
-            stats["reactions_3d_experiment"] += 1
+        else:
+            if m3d.get("experimentIds"):
+                stats["reactions_3d_experiment"] += 1
+            if not set(m3d.get("experimentIds", [])) <= experiment_ids:
+                err(f"{r['id']} model3d.experimentIds 含无效实验 id")
+            if not set(m3d.get("compoundIds", [])) <= compound_ids:
+                err(f"{r['id']} model3d.compoundIds 含无效化合物 id")
+            scene_type = m3d.get("sceneType")
+            if scene_type not in ("experiment", "particle", "molecule", "apparatus"):
+                err(f"{r['id']} model3d.sceneType 不合法 {scene_type}")
+            else:
+                stats[f"reactions_3d_scene_{scene_type}"] += 1
+            if not m3d.get("sceneId"):
+                err(f"{r['id']} model3d.sceneId 为空")
+            elif scene_type == "experiment" and m3d["sceneId"] not in experiment_ids:
+                err(f"{r['id']} experiment 场景 sceneId 非实验 id {m3d['sceneId']}")
+            elif scene_type != "experiment" and not m3d["sceneId"].startswith(
+                    f"param-{scene_type}-"):
+                err(f"{r['id']} 参数化场景 sceneId 不规范 {m3d['sceneId']}")
+            priority = m3d.get("priority")
+            if priority not in ("high", "medium", "low"):
+                err(f"{r['id']} model3d.priority 不合法 {priority}")
+            else:
+                stats[f"reactions_3d_priority_{priority}"] += 1
+            if not m3d.get("priorityReason"):
+                err(f"{r['id']} model3d.priorityReason 为空")
+            param = m3d.get("parametric") or {}
+            for f in ("apparatus", "medium", "condition", "particles",
+                      "molecules", "phenomenon", "steps"):
+                if f not in param:
+                    err(f"{r['id']} model3d.parametric 缺 {f}")
+            if not param.get("apparatus"):
+                err(f"{r['id']} parametric.apparatus 为空")
+            if not param.get("particles") and not param.get("molecules"):
+                err(f"{r['id']} parametric 粒子/分子清单均为空")
+            if len(param.get("steps", [])) < 2:
+                err(f"{r['id']} parametric.steps 少于2步")
+            for particle in param.get("particles", []):
+                if particle.get("role") not in ("reactant", "product") or \
+                        not particle.get("formula"):
+                    err(f"{r['id']} parametric.particles 条目不合法 {particle}")
+                    break
         if not r.get("examTags") or not set(r["examTags"]) <= point_names:
             err(f"{r['id']} examTags 未挂372考点: {r.get('examTags')}")
 
@@ -124,8 +194,7 @@ def main():
             err(f"{c['id']} relatedReactions 与 reactionDetails 不一致")
         for d in details:
             check_eq(d["equation"], d.get("cond", ""), c["id"])
-            if d.get("ionic"):
-                check_eq(d["ionic"], "", c["id"] + " ionic")
+            check_ionic(d, c["id"], "compound_details")
         if len(c.get("searchAliases", [])) < 3:
             err(f"{c['id']} searchAliases 过少")
         if not c.get("examTags") or not set(c["examTags"]) <= point_names:
@@ -141,8 +210,8 @@ def main():
         stats["experiment_equations"] += len(eqs)
         for e in eqs:
             check_eq(e["equation"], e.get("cond", ""), ex["id"])
+            check_ionic(e, ex["id"], "experiment_equations")
             if e.get("ionic"):
-                check_eq(e["ionic"], "", ex["id"] + " ionic")
                 stats["experiment_ionic"] += 1
             if not e.get("phenomenon"):
                 err(f"{ex['id']} 方程式缺现象对应")
@@ -201,6 +270,20 @@ def main():
             md5s[rel] = hashlib.md5(open(p, "rb").read()).hexdigest()
     if len(set(md5s.values())) > 1:
         err(f"三副本 MD5 不一致: {md5s}")
+
+    # 离子式覆盖率汇总(诚实计数:适用+不适用=总数)
+    for prefix, total in (("reactions", 353), ("compound_details", 1548),
+                          ("experiment_equations", 173)):
+        applicable = stats[f"{prefix}_ionic_applicable"]
+        not_applicable = stats[f"{prefix}_ionic_not_applicable"]
+        if applicable + not_applicable != total:
+            err(f"{prefix} 离子覆盖计数 {applicable}+{not_applicable} != {total}")
+        stats[f"{prefix}_ionic_coverage_pct"] = round(applicable * 100 / total, 1)
+    if stats["reactions_3d_scene_experiment"] + \
+            stats["reactions_3d_scene_particle"] + \
+            stats["reactions_3d_scene_molecule"] + \
+            stats["reactions_3d_scene_apparatus"] != 353:
+        err("reactions 3D 场景类型计数 != 353")
 
     print("=== chem-data.json 校验报告 ===")
     for k in sorted(stats):

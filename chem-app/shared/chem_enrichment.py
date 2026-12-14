@@ -6,13 +6,16 @@
   enrich_reactions / enrich_compounds / enrich_experiments
 新增字段全部向后兼容(旧字段不删):
   reactions[]  + cond(等号上方结构化条件,加热=△,催化剂写化学式) + ionic(离子方程式或空串)
+                 + ionicApplicable(bool)+ionicNote(不适用原因/电极式等标注)
                  + reversible(bool);condition 同步为 cond 的显示文本;equation 清除汉字条件标注,
-                 可逆反应等号改为 ⇌。
+                 可逆反应等号改为 ⇌。model3d 含 sceneId/sceneType/priority/parametric 参数化场景。
   compounds[]  + physical{state,color,odor,solubility,meltingPoint,boilingPoint,density,notes}
                  + chemicalPoints[] + preparation + test + storage
-                 + reactionDetails[{equation,cond,ionic,note}]  (relatedReactions 同步为纯方程式列表)
+                 + reactionDetails[{equation,cond,ionic,ionicApplicable,ionicNote,note}]
+                   (relatedReactions 同步为纯方程式列表)
                  + noTypicalReactionNote(反应不足3条时说明原因,否则空串)
-  experiments[]+ equations[{equation,cond,ionic,phenomenon}] + equationsNote(物理过程等说明)
+  experiments[]+ equations[{equation,cond,ionic,ionicApplicable,ionicNote,phenomenon}]
+                 + equationsNote(物理过程等说明)
 方程式书写规范:条件只进 cond;加热 △;催化剂写化学式(已知时);可逆 ⇌;气体↑沉淀↓。
 """
 import re
@@ -247,7 +250,7 @@ IONIC_BY_ID = {
     "rxn-0054": "Zn + 2OH⁻ = ZnO₂²⁻ + H₂↑",
     "rxn-0055": "Zn + Cu²⁺ = Zn²⁺ + Cu",
     "rxn-0058": "Cl₂ + 2OH⁻ = Cl⁻ + ClO⁻ + H₂O",
-    "rxn-0060": "ClO⁻ + CO₂ + H₂O = HClO + HCO₃⁻",
+    "rxn-0060": "Ca²⁺ + 2ClO⁻ + CO₂ + H₂O = CaCO₃↓ + 2HClO",
     "rxn-0062": "2Br⁻ + Cl₂ = 2Cl⁻ + Br₂",
     "rxn-0063": "2I⁻ + Cl₂ = 2Cl⁻ + I₂",
     "rxn-0064": "2I⁻ + Br₂ = 2Br⁻ + I₂",
@@ -375,8 +378,11 @@ def enrich_reactions(reactions):
         if ionic and rev and " = " in ionic and r["id"] in ("rxn-0123", "rxn-0124", "rxn-0125", "rxn-0126", "rxn-0127"):
             ionic = ionic.replace(" = ", " ⇌ ", 1)
         r["ionic"] = ionic
-        if ionic:
+        applicable, _ = complete_ionic(r, r["category"] + r["description"])
+        if applicable:
             stats["with_ionic"] += 1
+        else:
+            stats["ionic_not_applicable"] += 1
         if cond:
             stats["with_cond"] += 1
         if rev:
@@ -2267,6 +2273,17 @@ def enrich_compounds(compounds, reactions, stats):
             for d in OVERRIDE_REACTIONS.get(c["name"], []):
                 push(d)
         details = details[:6]
+        completed = []
+        for d in details:
+            applicable, _ = complete_ionic(
+                d, c["name"] + c["category"] + d.get("note", ""))
+            stats["compound_ionic_applicable" if applicable
+                  else "compound_ionic_not_applicable"] += 1
+            completed.append(OrderedDict(
+                equation=d["equation"], cond=d["cond"], ionic=d["ionic"],
+                ionicApplicable=d["ionicApplicable"], ionicNote=d["ionicNote"],
+                note=d["note"]))
+        details = completed
         c["physical"] = physical(c)
         c["chemicalPoints"] = chemical_points(c)
         c["preparation"] = preparation(c)
@@ -2648,15 +2665,25 @@ EXP_EQ.update({
 def enrich_experiments(experiments, stats):
     for ex in experiments:
         eqs, note = EXP_EQ.get(ex["id"], ([], ""))
-        ex["equations"] = [OrderedDict(equation=eq, cond=cond, ionic=ionic, phenomenon=ph)
-                           for eq, cond, ionic, ph in eqs]
+        equations = []
+        for eq, cond, ionic, ph in eqs:
+            entry = OrderedDict(equation=eq, cond=cond, ionic=ionic)
+            complete_ionic(entry, ex["name"] + ex["category"] + ph)
+            equations.append(OrderedDict(
+                equation=eq, cond=cond, ionic=entry["ionic"],
+                ionicApplicable=entry["ionicApplicable"],
+                ionicNote=entry["ionicNote"], phenomenon=ph))
+        ex["equations"] = equations
         ex["equationsNote"] = note
         if eqs:
             stats["experiments_with_equations"] += 1
         else:
             stats["experiments_physical_no_equation"] += 1
         stats["experiment_equations_total"] += len(eqs)
-        stats["experiment_ionic_total"] += sum(1 for _, _, i, _ in eqs if i)
+        stats["experiment_ionic_total"] += sum(
+            1 for e in equations if e["ionicApplicable"])
+        stats["experiment_ionic_not_applicable"] += sum(
+            1 for e in equations if not e["ionicApplicable"])
     return experiments
 
 # ---------------- 搜索别名 / 物质中心 / 反应元数据 / 考点标签 ----------------
@@ -2906,7 +2933,11 @@ def enrich_metadata(compounds, experiments, reactions, knowledge, stats):
         r["phenomenon"] = r["description"]
         comp_ids = species_compound_ids(r["equation"], formula_to_compound)
         exp_ids = eq_to_experiments.get(r["equation"].replace(" ", ""), [])
-        r["model3d"] = OrderedDict(experimentIds=exp_ids, compoundIds=comp_ids)
+        r["model3d"] = build_model3d(
+            r, exp_ids, comp_ids,
+            {c["id"]: c for c in compounds},
+            {e["id"]: e for e in experiments},
+            formula_to_compound)
         r["examTags"] = exam_tags(r["equation"] + r["description"] + r["category"],
                                   r["category"], point_names)
         for item in coeffs:
@@ -2952,6 +2983,9 @@ def enrich_metadata(compounds, experiments, reactions, knowledge, stats):
         ex["model3dId"] = ex["id"]
     stats["reactions_with_enthalpy_value"] = sum(1 for r in reactions if r["enthalpy"]["deltaH"] is not None)
     stats["reactions_with_3d_experiment"] = sum(1 for r in reactions if r["model3d"]["experimentIds"])
+    for r in reactions:
+        stats[f"reactions_3d_scene_{r['model3d']['sceneType']}"] += 1
+        stats[f"reactions_3d_priority_{r['model3d']['priority']}"] += 1
     stats["center_compounds_with_reactions"] = sum(
         1 for v in center.values() if v["asReactant"] or v["asProduct"]
         or v.get("detailAsReactant") or v.get("detailAsProduct"))
@@ -3068,3 +3102,680 @@ def enrich_elements(elements, stats):
         if ie is not None:
             stats["elements_ionization_known"] += 1
     return elements
+
+# ---------------- 离子方程式全覆盖(Lane8) ----------------
+# 规则:水溶液中强电解质拆离子、弱电解质/难溶物/气体/单质/氧化物保留分子式,
+# 两边消去旁观离子并约分得净离子方程式;非水溶液(燃烧/高温固相/熔融/气相/
+# 有机分子反应/固体热分解/浓酸制气等)不写离子式,ionicNote 标注原因。
+# 每条方程式必有 ionicApplicable(bool)+ionicNote;适用者 ionic 非空且原子/电荷守恒。
+_STRONG_ACIDS = {  # 强酸 -> [(倍数, 离子显示式)]
+    "HCl": [(1, "H⁺"), (1, "Cl⁻")], "HBr": [(1, "H⁺"), (1, "Br⁻")],
+    "HI": [(1, "H⁺"), (1, "I⁻")], "HNO3": [(1, "H⁺"), (1, "NO₃⁻")],
+    "H2SO4": [(2, "H⁺"), (1, "SO₄²⁻")], "HClO4": [(1, "H⁺"), (1, "ClO₄⁻")],
+    "HClO3": [(1, "H⁺"), (1, "ClO₃⁻")], "HMnO4": [(1, "H⁺"), (1, "MnO₄⁻")],
+}
+_WEAK_KEEP = {  # 弱电解质/难电离,保留分子式
+    "H2CO3", "HClO", "HF", "H2S", "H2SO3", "HNO2", "HCN", "H3PO4", "H2SiO3",
+    "HAlO2", "H3BO3", "H2C2O4", "H2CrO4", "H2O", "H2O2", "NH3·H2O", "NH3",
+    "HgCl2", "Fe(SCN)3", "CH3COOH", "HCOOH", "C6H5OH",
+}
+_CATION_CHARGES = {
+    "Li": (1,), "Na": (1,), "K": (1,), "Ag": (1,), "NH4": (1,),
+    "Mg": (2,), "Ca": (2,), "Sr": (2,), "Ba": (2,), "Zn": (2,), "Cu": (2, 1),
+    "Mn": (2, 3), "Ni": (2,), "Co": (2,), "Pb": (2,), "Hg": (2,), "Be": (2,),
+    "Cd": (2,), "Sn": (2, 4), "Fe": (2, 3), "Al": (3,), "Cr": (3, 2),
+    "Ti": (4,),
+    "Ce": (3,), "Y": (3,), "La": (3,),
+}
+_ANION_CHARGES = {
+    "F": 1, "Cl": 1, "Br": 1, "I": 1, "OH": 1, "NO3": 1, "NO2": 1, "ClO": 1,
+    "ClO2": 1, "ClO3": 1, "ClO4": 1, "MnO4": 1, "CN": 1, "SCN": 1,
+    "HCO3": 1, "HSO3": 1, "HSO4": 1, "H2PO4": 1, "HS": 1, "IO3": 1,
+    "BrO3": 1, "AlO2": 1, "CrO2": 1, "VO3": 1, "BO2": 1, "CH3COO": 1,
+    "HCOO": 1, "C6H5O": 1, "IO": 1, "BrO": 1,
+    "SO4": 2, "CO3": 2, "SO3": 2, "S": 2, "SiO3": 2, "CrO4": 2, "Cr2O7": 2,
+    "HPO4": 2, "C2O4": 2, "S2O3": 2, "ZnO2": 2, "BeO2": 2, "SnO3": 2,
+    "MoO4": 2, "WO4": 2, "SeO4": 2, "FeO4": 2, "B4O7": 2, "TiO3": 2,
+    "ZrO3": 2, "CS3": 2,
+    "PO4": 3, "AsO3": 3,
+}
+_SOLUBLE_CATIONS = {"Na", "K", "NH4", "Li"}
+def _ion_disp(plain_ion, charge):
+    """普通式离子 + 电荷 -> 显示式,如 SO4,-2 -> SO₄²⁻。"""
+    sup = str(abs(charge)).translate(SUP) if abs(charge) > 1 else ""
+    return disp(plain_ion) + sup + ("⁺" if charge > 0 else "⁻")
+
+def _salt_soluble(cation, anion, qcat=1):
+    """高中溶解性表粗判:可溶强电解质盐/碱才拆。"""
+    if cation in _SOLUBLE_CATIONS:
+        return not (cation == "Li" and anion in ("F", "CO3"))
+    if anion in ("NO3", "ClO3", "ClO4", "MnO4", "CH3COO", "HCOO"):
+        return True
+    if anion in ("Cl", "Br", "I"):
+        return cation not in ("Ag", "Pb", "Hg") and not (cation == "Cu" and qcat == 1)  # CuCl/HgCl2/PbCl2/AgX 难溶或弱电解质
+    if anion == "SO4":
+        return cation not in ("Ba", "Pb", "Ca", "Ag", "Sr")
+    if anion == "F":
+        return cation == "Ag"
+    if anion == "OH":
+        return cation in ("Ba", "Ca", "Sr")
+    if anion in ("HCO3", "HSO3", "H2PO4"):
+        return cation in ("Ca", "Mg", "Ba")
+    if anion == "ClO":
+        return cation in ("Ca", "Ba")
+    if anion in ("Cr2O7", "S2O3", "IO3", "BrO3", "SCN", "CN", "NO2"):
+        return False  # 仅 Na/K/NH4 盐可溶(已在上方返回)
+    # CO3/SO3/PO4/SiO3/C2O4/CrO4/S/HPO4/AlO2/ZnO2/BeO2/SnO3/MoO4/WO4/
+    # VO3/CrO2/BO2/FeO4/B4O7/AsO3/C6H5O 等:仅碱金属/铵盐可溶
+    return False
+
+def _dissociate(species):
+    """物种显示式 -> [(倍数, 显示式)] 拆分结果;不拆返回 None(保留分子式)。"""
+    sp = species.replace("↑", "").replace("↓", "")
+    marker_down = "↓" in species
+    if charge_of(sp) != 0 or sp in ("e⁻", "e-"):
+        return [(1, sp)]  # 本身即离子/电子
+    p = plain(sp)
+    p = re.sub(r"\((?:g|l|s|aq)\)$", "", p)
+    if p in _WEAK_KEEP:
+        return None
+    if "·" in p:  # 结晶水合物/氨水等保留分子式
+        return None
+    if p in _STRONG_ACIDS:
+        return list(_STRONG_ACIDS[p])
+    _special_salts = {
+        "C2Na2O4": [(2, "Na⁺"), (1, "C₂O₄²⁻")],
+        "C2K2O4": [(2, "K⁺"), (1, "C₂O₄²⁻")],
+        "Na3AlF6": [(3, "Na⁺"), (1, "AlF₆³⁻")],
+        "H2SiF6": [(2, "H⁺"), (1, "SiF₆²⁻")],
+        "Ca(AlO2)2": [(1, "Ca²⁺"), (2, "AlO₂⁻")],
+    }
+    if p in _special_salts and not marker_down:
+        return list(_special_salts[p])
+    # 酸式盐 NaHSO4/KHSO4 水溶液完全电离出 H+
+    if p in ("NaHSO4", "KHSO4"):
+        return [(1, _ion_disp(p[:1] if p[0] == "K" else "Na", 1)),
+                (1, "H⁺"), (1, "SO₄²⁻")]
+    # 配合物盐 K4[Fe(CN)6] / Na3[Ag(S2O3)2] / Na[Au(CN)2] / [Cu(NH3)4]SO4 等
+    m = re.match(r"^(Na|K|NH4|Zn|Cu|Fe|Ca|Ba)?(\d*)\[(.+)\](\d*)$", p)
+    if m and (m.group(1) or m.group(3)):
+        cat, cat_n, complex_ion, cx_n = m.group(1), m.group(2), m.group(3), m.group(4)
+        complex_charges = {"Fe(CN)6": (-4, -3), "Ag(S2O3)2": (-3,),
+                           "Au(CN)2": (-1,), "AlF6": (-3,),
+                           "Cu(NH3)4": (2,), "Cu(NH3)2": (1,), "Ag(NH3)2": (1,)}
+        if complex_ion in complex_charges and not marker_down:
+            for qc in complex_charges[complex_ion]:
+                if cat:  # 外界阳离子 + 配合阴离子
+                    qcat = _CATION_CHARGES.get(cat, (1,))[0]
+                    ncat = int(cat_n) if cat_n else 1
+                    ncx = int(cx_n) if cx_n else 1
+                    if ncat * qcat + ncx * qc == 0 and (
+                            cat in _SOLUBLE_CATIONS or qc > 0):
+                        return [(ncat, _ion_disp(cat, qcat)),
+                                (ncx, _ion_disp("[" + complex_ion + "]", qc))]
+                else:  # 配合阳离子盐,外界阴离子在括号外由下方通用逻辑处理
+                    pass
+    m = re.match(r"^\[(.+)\](.+)$", p)
+    if m and m.group(1) in ("Cu(NH3)4", "Cu(NH3)2", "Ag(NH3)2"):
+        complex_ion, rest = m.group(1), m.group(2)
+        qc = {"Cu(NH3)4": 2, "Cu(NH3)2": 1, "Ag(NH3)2": 1}[complex_ion]
+        anion, anion_n = _parse_anion_part(rest)
+        if anion and anion_n * _ANION_CHARGES[anion] == qc and not marker_down:
+            return [(1, _ion_disp("[" + complex_ion + "]", qc)),
+                    (anion_n, _ion_disp(anion, -_ANION_CHARGES[anion]))]
+        return None
+    # 双盐 KAl(SO4)2 / KCr(SO4)2
+    m = re.match(r"^(K|Na|NH4)(Al|Cr|Fe)\(SO4\)2$", p)
+    if m and not marker_down:
+        return [(1, _ion_disp(m.group(1), 1)), (1, _ion_disp(m.group(2), 3)),
+                (2, "SO₄²⁻")]
+    # 有机酸盐/酚盐:CH3COONa、C6H5ONa、C17H35COONa、C18H35NaO2、C6H7KO2 等
+    try:
+        _has_carbon = "C" in parse_formula(p)
+    except ValueError:
+        _has_carbon = False
+    if _has_carbon and not marker_down:
+        org = _dissociate_organic_salt(p)
+        if org:
+            return org
+    # 通用盐/碱:阳离子前缀 + 阴离子后缀
+    parsed = _parse_salt(p)
+    if parsed:
+        cation, cation_n, anion, anion_n, qcat = parsed
+        if marker_down or not _salt_soluble(cation, anion, qcat):
+            return None
+        return [(cation_n, _ion_disp(cation, qcat)),
+                (anion_n, _ion_disp(anion, -_ANION_CHARGES[anion]))]
+    return None
+
+def _parse_anion_part(rest):
+    """阴离子部分 -> (阴离子普通式, 个数) 或 (None, 0)。支持 (SO4)2 写法。"""
+    m = re.match(r"^\((.+)\)(\d*)$", rest)
+    if m and m.group(1) in _ANION_CHARGES:
+        return m.group(1), int(m.group(2)) if m.group(2) else 1
+    # 最长阴离子后缀匹配:rest = 阴离子 + 可选个数,如 Cl2/SO4/CO3/OH
+    for anion in sorted(_ANION_CHARGES, key=len, reverse=True):
+        if rest == anion:
+            return anion, 1
+        m = re.match(r"^" + re.escape(anion) + r"(\d+)$", rest)
+        if m:
+            return anion, int(m.group(1))
+    return None, 0
+
+def _parse_salt(p):
+    """普通式 -> (阳离子, 个数, 阴离子, 个数, 阳离子电荷) 或 None。"""
+    # (NH4)2SO4 型
+    m = re.match(r"^\(NH4\)(\d*)(.+)$", p)
+    candidates = []
+    if m:
+        candidates.append(("NH4", int(m.group(1)) if m.group(1) else 1, m.group(2)))
+    # NH4Cl 型
+    if p.startswith("NH4") and len(p) > 3:
+        candidates.append(("NH4", 1, p[3:]))
+    # 元素阳离子型:符号 + 可选个数 + 阴离子部分(阳离子个数仅当阴离子带括号
+    # 或阴离子为 SO4/CO3 等多原子且个数可辨时才取数字,避免 Na2CO3 误读)
+    m = re.match(r"^([A-Z][a-z]?)(\d*)(.+)$", p)
+    if m and m.group(1) in _CATION_CHARGES:
+        candidates.append((m.group(1), int(m.group(2)) if m.group(2) else 1,
+                           m.group(3)))
+        if m.group(2):  # 数字也可能属于阴离子,如 CaCl2 中 Cl 的 2 已在 rest 外
+            candidates.append((m.group(1), 1, m.group(2) + m.group(3)))
+    for cation, cation_n, rest in candidates:
+        anion, anion_n = _parse_anion_part(rest)
+        if not anion:
+            continue
+        for qcat in _CATION_CHARGES[cation]:
+            if cation_n * qcat == anion_n * _ANION_CHARGES[anion]:
+                # 校验原子组成与原式一致,防误拆(如 Na2O2 误读)
+                try:
+                    want = parse_formula(p)
+                    got = Counter()
+                    got += Counter({k: v * cation_n
+                                    for k, v in parse_formula(cation).items()})
+                    got += Counter({k: v * anion_n
+                                    for k, v in parse_formula(anion).items()})
+                except ValueError:
+                    continue
+                if got == want:
+                    return cation, cation_n, anion, anion_n, qcat
+    return None
+
+def _dissociate_organic_salt(p):
+    """有机酸钠/钾盐、酚钠等 -> [阳离子, 有机阴离子];非此类返回 None。"""
+    if p in ("NaCN", "KCN", "NaSCN", "KSCN", "Na2CO3", "K2CO3", "NaHCO3",
+             "KHCO3", "Na2C2O4", "K2C2O4"):
+        return None  # 无机盐走通用逻辑
+    # 结构式盐:…COONa / …ONa / CH3COONH4
+    m = re.match(r"^(.+?)(Na|K)$", p)
+    if m and re.search(r"[A-Za-z)]$", m.group(1)) and "C" in m.group(1):
+        anion = m.group(1)
+        # 排除 Na2CO3 型误读:阴离子部分不应以数字结尾的无机酸根
+        if not re.search(r"(CO3|SO4|NO3|Cl|Br)$", anion):
+            return [(1, _ion_disp(m.group(2), 1)), (1, _ion_disp(anion, -1))]
+    m = re.match(r"^(.+?)NH4$", p)
+    if m and "COO" in m.group(1):
+        return [(1, "NH₄⁺"), (1, _ion_disp(m.group(1), -1))]
+    # 分子式盐:C18H35NaO2 / C7H5NaO3 / C6H7KO2 / CHNaO2(甲酸钠)
+    m = re.match(r"^(C\d*H\d*)(Na|K)(\d*)(.*)$", p)
+    if m:
+        ncat = int(m.group(3)) if m.group(3) else 1
+        anion = m.group(1) + m.group(4)
+        try:
+            if parse_formula(anion) and ncat <= 3:
+                return [(ncat, _ion_disp(m.group(2), 1)),
+                        (1, _ion_disp(anion, -ncat))]
+        except ValueError:
+            pass
+    # 醋酸铅 C4H6O4Pb -> Pb2+ + 2CH3COO- 型(分子式二价盐)
+    m = re.match(r"^(C\d+H\d+O\d+)(Pb|Ca|Zn|Cu)$", p)
+    if m:
+        counts = parse_formula(m.group(1))
+        if all(v % 2 == 0 for v in counts.values()):
+            half = formula_from_counts(Counter({k: v // 2 for k, v in counts.items()}))
+            return [(1, _ion_disp(m.group(2), 2)), (2, _ion_disp(half, -1))]
+    return None
+
+def _split_terms(eq):
+    sides = re.split(r"\s+(=|⇌|→)\s+", eq)
+    if len(sides) != 3:
+        return None
+    arrow = sides[1]
+    out = []
+    for side in (sides[0], sides[2]):
+        terms = []
+        for term in side.split(" + "):
+            term = term.strip()
+            m = re.match(r"^(\d+|n)(.+)$", term)
+            if m and not term[0].isalpha():
+                coef = m.group(1)
+                terms.append((coef, m.group(2)))
+            elif m and m.group(1) == "n":
+                terms.append(("n", m.group(2)))
+            else:
+                terms.append(("1", term))
+        out.append(terms)
+    return out[0], arrow, out[1]
+
+def _derive_ionic(eq):
+    """由分子方程式推导净离子方程式;无净离子反应返回 ''。"""
+    parsed = _split_terms(eq)
+    if not parsed:
+        return ""
+    left, arrow, right = parsed
+    expanded = []
+    for terms in (left, right):
+        side = Counter()
+        order = []
+        for coef, species in terms:
+            if coef == "n":
+                return ""  # 聚合等 n 系数反应不写离子式
+            coef = int(coef)
+            parts = _dissociate(species)
+            if parts is None:
+                parts = [(1, species)]
+            for factor, sp in parts:
+                if sp not in side:
+                    order.append(sp)
+                side[sp] += coef * factor
+        expanded.append((side, order))
+    (lc, lo), (rc, ro) = expanded
+    # 消去旁观离子(两边相同物种取小系数相减;沉淀/气体标记不同视为不同物种)
+    for sp in list(lc):
+        if sp in rc:
+            cut = min(lc[sp], rc[sp])
+            lc[sp] -= cut
+            rc[sp] -= cut
+            if lc[sp] == 0:
+                del lc[sp]
+            if rc[sp] == 0:
+                del rc[sp]
+    if not lc or not rc:
+        return ""
+    if not any(charge_of(sp) != 0 or sp in ("e⁻",) for sp in list(lc) + list(rc)):
+        return ""
+    from math import gcd
+    g = 0
+    for v in list(lc.values()) + list(rc.values()):
+        g = gcd(g, v)
+    if g > 1:
+        lc = Counter({k: v // g for k, v in lc.items()})
+        rc = Counter({k: v // g for k, v in rc.items()})
+    def fmt(counter, order):
+        return " + ".join((str(counter[sp]) if counter[sp] != 1 else "") + sp
+                          for sp in order if sp in counter)
+    ionic = f"{fmt(lc, lo)} {arrow} {fmt(rc, ro)}"
+    ok, _ = check_equation(ionic)
+    return ionic if ok else ""
+
+# 手写特例:方程 -> (离子式, 原因);离子式为空串表示不适用
+_IONIC_SPECIAL = {
+    "NH₃ + H₂O ⇌ NH₃·H₂O": ("NH₃ + H₂O ⇌ NH₄⁺ + OH⁻", ""),
+    "2H₂O = 2H₂↑ + O₂↑": ("", "电解水总反应以分子方程式表示,电极反应式另列"),
+    "2H₂ + O₂ = 2H₂O": ("", "气相燃烧/燃料电池总反应以分子方程式表示,电极反应式另列"),
+    "NaBO₃·4H₂O + HCl = NaCl + H₃BO₃ + H₂O₂ + 2H₂O":
+        ("BO₃⁻ + H⁺ + 2H₂O = H₃BO₃ + H₂O₂", ""),
+    "2Na₂CO₃·1.5H₂O₂ + 4HCl = 4NaCl + 2CO₂↑ + 3H₂O₂ + 2H₂O":
+        ("2Na₂CO₃·1.5H₂O₂ + 4H⁺ = 4Na⁺ + 2CO₂↑ + 3H₂O₂ + 2H₂O", ""),
+    "2NH₄Cl + Ca(OH)₂ = CaCl₂ + 2NH₃↑ + 2H₂O":
+        ("", "固体混合加热制氨气,非水溶液反应,不写离子方程式"),
+    "CCl₄ + 2H₂O = CO₂↑ + 4HCl":
+        ("", "四氯化碳高温水解,有机分子反应以分子方程式表示,不写离子方程式"),
+    "V₂O₅ + 6HCl = 2VOCl₂ + Cl₂↑ + 3H₂O":
+        ("V₂O₅ + 6H⁺ + 2Cl⁻ = 2VO²⁺ + Cl₂↑ + 3H₂O", ""),
+    "K₃[Fe(CN)₆] + 3NaOH = 3KOH + Na₃[Fe(CN)₆]":
+        ("", "离子互换无沉淀/气体/弱电解质生成,无净离子反应"),
+}
+_ORGANIC_BLOCK_NOTE = "有机分子反应(加成/取代/酯化/聚合/燃烧等)以分子方程式表示,无水溶液净离子反应"
+
+def _is_organic_species(species):
+    p = plain(species.replace("↑", "").replace("↓", ""))
+    p = re.sub(r"\((?:g|l|s|aq)\)$", "", p)
+    if p in ("HCN", "CaC2", "CS2", "CCl4"):
+        return False
+    if "CO3" in p or "HCO3" in p or "SCN" in p:
+        return False  # 碳酸盐/碳酸氢盐/硫氰酸盐为无机物种
+    try:
+        counts = parse_formula(p)
+    except ValueError:
+        return False
+    return "C" in counts and "H" in counts
+
+def _ionic_block_reason(eq, cond, context):
+    """非水溶液/有机分子反应等不适用原因;适用返回 ''。"""
+    cond = cond or ""
+    ctx = context or ""
+    parsed = _split_terms(eq)
+    species = [sp for _, sp in parsed[0] + parsed[2]] if parsed else []
+    plains = [plain(sp.replace("↑", "").replace("↓", "")) for sp in species]
+    reactants = plains[:len(parsed[0])] if parsed else []
+    if "熔融" in cond or "熔融" in ctx:
+        return "熔融盐/熔融氧化物/熔融碱反应,无水溶液,不写离子方程式(电极反应式另列)"
+    if "点燃" in cond:
+        return "燃烧反应(气相/固气),非水溶液离子反应,不写离子方程式"
+    if "高温" in cond:
+        return "高温固相/气相反应,非水溶液离子反应,不写离子方程式"
+    if "放电" in cond and set(reactants) <= {"N2", "O2", "H2", "Cl2"}:
+        return "气相放电反应,非水溶液离子反应,不写离子方程式"
+    if "光照" in cond:
+        return "光照气相取代/分解反应,非水溶液离子反应,不写离子方程式"
+    if "醇溶液" in cond:
+        return "醇溶液中消去反应,非水溶液,不写离子方程式"
+    if "酶" in cond or "酒化酶" in cond:
+        return "酶催化发酵/水解,有机分子反应以分子方程式表示"
+    # 浓硫酸制挥发性酸/脱水/强氧化(固液非水溶液体系)
+    if re.search(r"^(NaCl|KCl|KNO3|NaNO3|CaF2|NaF|KF|NH4NO3|Ca\(NO3\)2|Na3AlF6)$",
+                 reactants[0] if reactants else "") and "H2SO4" in reactants:
+        return "浓硫酸与固体盐制挥发性酸,非水溶液离子反应,不写离子方程式"
+    if ("浓H₂SO₄" in cond or "浓硫酸" in ctx) and any(
+            p in ("Cu", "C", "C12H22O11") for p in reactants):
+        return "浓硫酸强氧化/脱水反应,非水溶液离子反应,不写离子方程式"
+    if "浓H₂SO₄" in cond and any(_is_organic_species(sp) for sp in species):
+        return "浓硫酸催化酯化/脱水/硝化等有机分子反应,以分子方程式表示"
+    # 氧化物与水化合生成酸/碱:课本分子式(过氧化物、碳化钙、盐水解除外)
+    if len(reactants) == 2 and "H2O" in reactants:
+        other = reactants[0] if reactants[1] == "H2O" else reactants[1]
+        if other in ("Na2O", "K2O", "Li2O", "CaO", "BaO", "SrO", "SO3", "P2O5", "N2O5",
+                     "N2O3", "N2O4", "CO2", "SO2", "SiO2"):
+            return "氧化物与水化合生成酸/碱,课本以分子方程式表示,不写离子方程式"
+        if other in ("CuSO4", "CoCl2", "CaSO4") and any(
+                "·" in plain(sp) for sp in species[len(parsed[0]):]):
+            return "结晶水合物生成/脱水为固体过程,不写离子方程式"
+    # 固体/分子热分解(单反应物加热):碳酸氢钙/镁为水溶液加热,例外
+    if len(reactants) == 1 and reactants[0] not in ("Ca(HCO3)2", "Mg(HCO3)2"):
+        if "△" in cond or "MnO2" in cond or "加热" in ctx or "分解" in ctx:
+            return "固体/分子受热分解,以分子方程式表示,不写离子方程式"
+    # 单质间气相/固相反应(金属+卤素、氢气+卤素等),无水溶液介质
+    _elements = {"Na", "K", "Li", "Mg", "Al", "Fe", "Cu", "Zn", "Ag", "Hg",
+                 "Pb", "Ca", "Ba", "H2", "O2", "N2", "Cl2", "Br2", "I2", "F2",
+                 "S", "P", "P4", "Si", "C", "Au", "Pt", "Sn", "Mn", "Cr"}
+    if len(reactants) >= 2 and all(p in _elements for p in reactants):
+        return "单质间气相/固相反应,非水溶液离子反应,不写离子方程式"
+    # 气体间反应(氨与氯化氢/氯气等),产物虽为盐但无水溶液介质
+    _gas_pairs = {frozenset(("NH3", "HCl")), frozenset(("NH3", "Cl2")),
+                  frozenset(("H2S", "SO2")), frozenset(("NO", "O2")),
+                  frozenset(("N2", "O2")), frozenset(("SO2", "O2")),
+                  frozenset(("CO", "O2")), frozenset(("NH3", "O2"))}
+    if frozenset(reactants) in _gas_pairs and "H2O" not in reactants:
+        return "气体间反应,非水溶液离子反应,不写离子方程式"
+    # 固体盐空气氧化(亚硫酸钠久置氧化等):盐 + O2 且无水/酸/碱介质
+    if "O2" in reactants and not any(
+            p in ("H2O", "H2SO4", "HCl", "NaOH", "KOH") or p in _STRONG_ACIDS
+            for p in reactants):
+        others = [p for p in reactants if p != "O2"]
+        if others and all(_parse_salt(p) or p in ("Na2SO3", "K2SO3", "Na2S")
+                          for p in others):
+            return "固体盐在空气中氧化,非水溶液离子反应,不写离子方程式"
+    # 酸性氧化物 + 碱性氧化物/碳酸盐固相化合
+    _acid_oxides = {"CO2", "SO2", "SiO2", "TiO2", "N2O5", "N2O3", "SO3",
+                    "P2O5", "CrO3", "MoO3", "WO3", "V2O5"}
+    _basic_solids = {"CaO", "Na2O", "K2O", "BaO", "SrO", "MgO", "ZnO", "CuO",
+                     "Fe2O3", "Al2O3", "PbO", "Na2CO3", "K2CO3", "CaCO3",
+                     "BaCO3", "Na2O2", "KO2", "CaSiO3"}
+    if len(reactants) == 2 and any(p in _acid_oxides for p in reactants) and \
+            any(p in _basic_solids for p in reactants):
+        return "固气/固固氧化物化合反应,无水溶液介质,不写离子方程式"
+    if reactants and reactants[0] == "CaF2" and "HCl" in reactants and "△" in cond:
+        return "加热制氟化氢气体,非水溶液离子反应,不写离子方程式"
+    # 有机分子反应:仅水溶液酸碱/酯碱性水解/卤代烃水解/强氧化剂水溶液氧化等适用
+    organic = [sp for sp in species if _is_organic_species(sp)]
+    if organic:
+        allow = False
+        has_base = any(p in ("NaOH", "KOH", "Ca(OH)2", "Ba(OH)2") for p in reactants)
+        has_carbonate = any(p in ("NaHCO3", "KHCO3", "Na2CO3", "K2CO3", "CaCO3")
+                            for p in reactants)
+        has_strong_acid = any(p in _STRONG_ACIDS for p in reactants)
+        has_oxidant = any(p in ("KMnO4", "K2Cr2O7") for p in reactants)
+        organic_reactants = [plain(sp.replace("↑", "").replace("↓", ""))
+                             for sp in species[:len(parsed[0])]
+                             if _is_organic_species(sp)]
+        # 胺/氨基酸/生物碱成盐、银镜、斐林、醛糖还原:课本分子式
+        if any("[Ag(NH3)2]OH" == p or p == "Cu(OH)2" for p in reactants):
+            return "银镜/斐林等有机还原反应以分子方程式表示,不写离子方程式"
+        if any(re.match(r"^C\d+H\d+NO2$", p) or p in (
+                "C8H10N4O2", "C10H14N2", "C16H18N2O4S", "C6H7N", "C6H16N2",
+                "C3H6N6", "CH4N2O") for p in organic_reactants):
+            return "胺/氨基酸/生物碱成盐或含氮有机物反应以分子方程式表示,不写离子方程式"
+        if has_oxidant:
+            allow = True  # 酸性高锰酸钾/重铬酸钾水溶液氧化
+        elif "I2" in reactants and (has_base or any(
+                p == "C6H8O6" for p in organic_reactants)):
+            allow = True  # 碘仿/维生素C碘量法水溶液反应
+        elif has_base and any(
+                "COO" in p or re.search(r"(COOH|C6H5OH|Br|Cl|I)$", p) or
+                re.match(r"^C\d*H\d+O\d*$", p) for p in organic_reactants):
+            allow = True  # 羧酸/酚中和、酯碱性水解、卤代烃水解、油脂皂化
+        elif has_carbonate and any(
+                "COOH" in p or re.match(r"^C\d*H\d+O\d*$", p)
+                for p in organic_reactants):
+            allow = True  # 羧酸与碳酸盐/碳酸氢盐
+        elif has_strong_acid and any(
+                re.search(r"(COONa|COOK|ONa|NaO\d|KO\d)$", p) or
+                re.match(r"^C\d+H\d+(Na|K)O\d+$", p) for p in organic_reactants):
+            allow = True  # 羧酸盐/酚盐酸化
+        elif "CO2" in reactants and any(
+                re.search(r"(COONa|COOK|ONa|OK)$", p) for p in organic_reactants):
+            allow = True  # 酚盐/羧酸盐与二氧化碳水溶液反应
+        elif "CaCl2" in reactants and any("NaO" in p for p in organic_reactants):
+            allow = True  # 肥皂遇硬水生成难溶钙皂
+        elif any(p in ("CaC2",) for p in reactants):
+            allow = True  # 电石水解
+        elif any(p == "H2C2O4" for p in organic_reactants) and (
+                has_base or has_carbonate or "CaCl2" in reactants):
+            allow = True
+        if not allow:
+            if "催化剂" in cond or re.search(r"^(Ni|Cu|Pt|Fe|AlCl3|FeBr3|FeCl3|HgCl2|Mn\(CH3COO\)2)", cond):
+                return "催化加氢/加成/聚合/氧化等有机分子反应,以分子方程式表示"
+            if "△" in cond:
+                return "加热有机分子反应(消去/脱水/分解等)以分子方程式表示,不写离子方程式"
+            return _ORGANIC_BLOCK_NOTE
+    return ""
+
+def complete_ionic(entry, context=""):
+    """给方程式条目补 ionic/ionicApplicable/ionicNote(原地,保持字段顺序由调用方重排)。
+
+    entry 须含 equation/cond/ionic。已有 ionic 保留并标适用;无则推导,
+    推导不出或非水溶液反应标不适用并写明原因。返回 (applicable, ionic)。
+    """
+    eq, cond = entry["equation"], entry.get("cond", "")
+    existing = entry.get("ionic", "")
+    if existing:
+        entry["ionicApplicable"] = True
+        if "e⁻" in existing or cond in ("负极", "正极", "阳极", "阴极"):
+            entry["ionicNote"] = "电极反应式"
+        elif "⇌" in eq and len(_split_terms(eq)[0]) == 1:
+            entry["ionicNote"] = "电离/水解平衡方程式"
+        else:
+            entry["ionicNote"] = ""
+        return True, existing
+    if eq in _IONIC_SPECIAL:
+        ionic, note = _IONIC_SPECIAL[eq]
+        entry["ionic"] = ionic
+        entry["ionicApplicable"] = bool(ionic)
+        entry["ionicNote"] = note
+        return bool(ionic), ionic
+    if re.search(r"[⁺⁻]", eq):
+        entry["ionic"] = eq
+        entry["ionicApplicable"] = True
+        entry["ionicNote"] = ""
+        return True, eq
+    reason = _ionic_block_reason(eq, cond, context)
+    if reason:
+        entry["ionic"] = ""
+        entry["ionicApplicable"] = False
+        entry["ionicNote"] = reason
+        return False, ""
+    ionic = _derive_ionic(eq)
+    if ionic:
+        entry["ionic"] = ionic
+        entry["ionicApplicable"] = True
+        entry["ionicNote"] = "电解总反应离子方程式" if "通电" in cond else ""
+        return True, ionic
+    # 推导无净离子:按特征给出不适用原因
+    parsed = _split_terms(eq)
+    reactants = [plain(sp.replace("↑", "").replace("↓", ""))
+                 for _, sp in parsed[0]] if parsed else []
+    if len(reactants) == 1:
+        note = "固体/分子受热或催化分解,以分子方程式表示,不写离子方程式"
+    elif "O2" in reactants:
+        note = "气相/固气氧化反应,非水溶液离子反应,不写离子方程式"
+    elif any(p in ("HF",) for p in reactants):
+        note = "氢氟酸为弱电解质,刻蚀等反应以分子方程式表示,不写离子方程式"
+    elif "△" in cond:
+        note = "加热固相/气相反应,非水溶液离子反应,不写离子方程式"
+    else:
+        note = "无强电解质电离参与的净离子反应(弱电解质/难溶物/气体分子反应),以分子方程式表示"
+    entry["ionic"] = ""
+    entry["ionicApplicable"] = False
+    entry["ionicNote"] = note
+    return False, ""
+
+# ---------------- 课本方程式 3D 映射(Lane8) ----------------
+# 每条反应 model3d 必含 sceneId/sceneType/priority + parametric 参数化场景描述:
+# 有现成实验场景 -> sceneType=experiment,sceneId=实验 id;
+# 无现成场景 -> particle(水溶液粒子)/molecule(有机分子)/apparatus(装置)参数化场景,
+# sceneId=param-<sceneType>-<反应id>,双端按 parametric 程序化渲染。
+# priority:high=高考核心/有实验场景,medium=常规,low=高考偏门(稀有元素/苛刻条件等)。
+_RARE_ELEMENTS = {"Ce", "Mo", "W", "V", "Ti", "Zr", "Be", "Sr", "As", "Se",
+                  "Te", "Au", "Pt", "Hg", "Cd", "Ni", "Co", "Y", "La", "Sn"}
+def _scene_apparatus(reaction, experiment):
+    cond, eq, cat = reaction.get("cond", ""), reaction["equation"], reaction["category"]
+    desc = reaction.get("description", "")
+    if experiment and experiment.get("apparatus"):
+        return list(experiment["apparatus"][:6])
+    if cond in ("负极", "正极") or "电池" in desc or "燃料电池" in desc:
+        return ["原电池装置", "电极", "导线", "电流表"]
+    if "通电" in cond or cat == "电化学":
+        return ["电解槽", "直流电源", "阳极", "阴极"]
+    if "点燃" in cond:
+        return ["燃烧匙", "集气瓶", "酒精灯"]
+    if cat == "有机反应" and ("△" in cond or "浓H₂SO₄" in cond):
+        return ["圆底烧瓶", "冷凝管", "酒精灯", "温度计"]
+    if "↑" in eq and "△" in cond:
+        return ["试管", "酒精灯", "导管", "集气瓶"]
+    if "△" in cond or "高温" in cond:
+        return ["试管", "酒精灯", "铁架台"]
+    if "↓" in eq:
+        return ["烧杯", "滴管", "玻璃棒"]
+    if "↑" in eq:
+        return ["锥形瓶", "分液漏斗", "导管", "集气瓶"]
+    if reaction.get("ionicApplicable"):
+        return ["烧杯", "滴管", "玻璃棒"]
+    if cat == "有机反应":
+        return ["球棍模型舞台", "分子模型"]
+    return ["反应容器", "粒子模型舞台"]
+
+def _scene_medium(reaction):
+    cond, cat = reaction.get("cond", ""), reaction["category"]
+    if "熔融" in cond:
+        return "熔融"
+    if "通电" in cond:
+        return "电解液"
+    if reaction.get("ionicApplicable"):
+        return "水溶液"
+    if cat == "有机反应":
+        return "有机相"
+    if any(k in cond for k in ("点燃", "高温", "光照", "放电")):
+        return "气相/固气"
+    if "△" in cond:
+        return "固相加热"
+    return "固气/混合相"
+
+def _scene_priority(reaction, experiment_ids):
+    eq, cond, cat = reaction["equation"], reaction.get("cond", ""), reaction["category"]
+    parsed = _split_terms(eq)
+    elements = set()
+    if parsed:
+        for _, sp in parsed[0] + parsed[2]:
+            try:
+                elements |= set(parse_formula(sp.replace("↑", "").replace("↓", "")).keys())
+            except ValueError:
+                pass
+    rare = sorted(elements & _RARE_ELEMENTS)
+    if rare:
+        return "low", f"含高考偏门元素{'/'.join(rare)},3D 场景低优先级"
+    if "C₇H₅N₃O₆" in eq or "C₆H₅Cl" in eq and "高温" in cond:
+        return "low", "高考偏门反应(TNT/氯苯高温水解等),3D 场景低优先级"
+    if "完全燃烧" in reaction.get("description", "") and any(
+            parse_formula(sp.replace("↑", "").replace("↓", "")).get("C", 0) >= 5
+            for _, sp in (parsed[0] if parsed else [])
+            if _is_organic_species(sp)):
+        return "low", "同系物燃烧通式重复场景,3D 场景低优先级"
+    if cat == "工业流程" and any(k in reaction.get("description", "")
+                                  for k in ("裂化", "裂解")):
+        return "low", "石油裂化/裂解工业反应,高考偏门,3D 场景低优先级"
+    if experiment_ids:
+        return "high", "有现成实验 3D 场景,高考核心实验反应"
+    if cat in ("酸碱盐与离子反应", "电化学", "气体制备与检验"):
+        return "high", "高考核心类别(离子反应/电化学/气体制备与检验)"
+    if reaction.get("ionicApplicable") and cat in ("金属及其化合物", "非金属及其化合物"):
+        return "high", "元素化合物水溶液核心反应"
+    if cat == "工业流程":
+        return "medium", "工业流程反应,常规优先级"
+    return "medium", "常规课本反应,参数化场景渲染"
+
+def build_model3d(reaction, experiment_ids, compound_ids, compounds_by_id,
+                  experiments_by_id, formula_to_compound):
+    """构建 reactions[].model3d(实验/分子/粒子场景关联 + 参数化描述)。"""
+    if experiment_ids:
+        scene_type, scene_id = "experiment", experiment_ids[0]
+    elif reaction.get("ionicApplicable"):
+        scene_type = "particle"
+        scene_id = f"param-particle-{reaction['id']}"
+    elif reaction["category"] == "有机反应":
+        scene_type = "molecule"
+        scene_id = f"param-molecule-{reaction['id']}"
+    else:
+        scene_type = "apparatus"
+        scene_id = f"param-apparatus-{reaction['id']}"
+    priority, priority_reason = _scene_priority(reaction, experiment_ids)
+    # 粒子清单:优先净离子方程式物种,否则分子方程式物种
+    particle_eq = reaction.get("ionic") or reaction["equation"]
+    particles = []
+    parsed = _split_terms(particle_eq)
+    if parsed:
+        for role, terms in (("reactant", parsed[0]), ("product", parsed[2])):
+            for coef, sp in terms:
+                particles.append(OrderedDict(
+                    formula=sp, charge=charge_of(sp), role=role,
+                    count=int(coef) if coef.isdigit() else coef))
+    # 分子清单:化合物 id + 在方程式中的角色
+    molecules = []
+    mol_parsed = _split_terms(reaction["equation"])
+    role_by_cid = {}
+    if mol_parsed:
+        for role, terms in (("reactant", mol_parsed[0]), ("product", mol_parsed[2])):
+            for _, sp in terms:
+                cid = formula_to_compound.get(
+                    plain(sp.replace("↑", "").replace("↓", "")))
+                if cid:
+                    role_by_cid.setdefault(cid, role)
+    for cid in compound_ids:
+        comp = compounds_by_id.get(cid, {})
+        molecules.append(OrderedDict(
+            compoundId=cid, formula=comp.get("formula", ""),
+            name=comp.get("name", ""), role=role_by_cid.get(cid, "reactant")))
+    experiment = experiments_by_id.get(experiment_ids[0]) if experiment_ids else None
+    cond = reaction.get("cond", "")
+    phenomenon = reaction.get("phenomenon") or reaction.get("description", "")
+    parametric = OrderedDict(
+        apparatus=_scene_apparatus(reaction, experiment),
+        medium=_scene_medium(reaction),
+        condition=cond,
+        particles=particles,
+        molecules=molecules,
+        phenomenon=phenomenon,
+        steps=[
+            "按方程式计量比呈现反应物粒子/分子",
+            phenomenon or "观察反应现象",
+            f"生成产物并标注条件:{cond or '常温'}",
+        ],
+    )
+    return OrderedDict(
+        experimentIds=list(experiment_ids),
+        compoundIds=list(compound_ids),
+        sceneId=scene_id,
+        sceneType=scene_type,
+        priority=priority,
+        priorityReason=priority_reason,
+        parametric=parametric,
+    )
