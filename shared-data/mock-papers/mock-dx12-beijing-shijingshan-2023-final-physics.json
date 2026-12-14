@@ -1,0 +1,591 @@
+{
+ "answerNote": "原卷含参考答案，逐题独立求解双验一致，跳过0题，共21题。图题要点已转述入题干并标matchExcluded。第二部分原卷仅标注共55分，各题分值按题量分配（16题10分、17题12分、18题8分、19题9分、20题8分、21题8分）。",
+ "paper": {
+  "duration": 90,
+  "id": "mock-dx12-beijing-shijingshan-2023-final-physics",
+  "province": "北京",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2023
+ },
+ "questions": [
+  {
+   "analysis": "r=r₀时引力与斥力平衡、合力为零（最小），A正确；r=r₁时引力最大；分子力随距离变化非单调。与原卷答案A一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "分子间引力与斥力同时存在",
+    "分子力随距离的变化 F-r 图像",
+    "平衡位置 r₀ 与分子力的表现"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-01",
+   "matchExcluded": true,
+   "no": "1",
+   "options": [
+    "A. 当r=r₀时，分子间的作用力最小",
+    "B. 当r=r₁时，分子间的作用力最小",
+    "C. 分子间的作用力总是随分子间距离增大而减小",
+    "D. 分子间的作用力总是随分子间距离增大而增大"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "分子间的作用力F与分子间距离r的关系如图所示，r₀为分子间的平衡位置（图示转述：r<r₀时F为斥力，r=r₀时F=0，r>r₀时F为引力且在r=r₁时引力最大）。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "平衡位置"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "反射、折射不改变频率；光由玻璃进入空气速度增大、波长增大；入射角增大时折射角增大、折射光减弱直至全反射，D正确。与原卷答案D一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射率与光速、波长的关系",
+    "全反射现象与条件"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-02",
+   "matchExcluded": true,
+   "no": "2",
+   "options": [
+    "A. 反射光的频率大于入射光的频率",
+    "B. 折射光的波长等于入射光的波长",
+    "C. 若增大入射角θ₁，则折射角θ₂将减小",
+    "D. 若增大入射角θ₁，则折射光将减弱"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一束光沿着半圆形玻璃砖的半径射到它的平直的边上，在玻璃砖与空气的界面上发生反射和折射，入射角为θ₁，折射角为θ₂。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "折射",
+    "全反射",
+    "频率波长"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "K在平衡位置加速度为零，小于L的加速度；由K向上运动判断波沿x轴正方向传播，波速v=\\frac{1.0}{2} m/s=0.5 m/s；K经四分之一周期到达正向最大位移，L须先回到平衡位置再向上，K先到达，B正确。与原卷答案B一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "波形图与振动图像的区别与联系",
+    "由波形图与振动图像互求信息",
+    "波长、频率与波速"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-03",
+   "matchExcluded": true,
+   "no": "3",
+   "options": [
+    "A. t=0时刻质点K的加速度比质点L的大",
+    "B. t=0时刻之后，质点K比质点L先到达正向最大位移处",
+    "C. 波沿x轴正方向传播，速度为1.0 m/s",
+    "D. 波沿x轴负方向传播，速度为0.5 m/s"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一列简谐横波沿x轴传播，t=0时刻的波形如图1所示（图示转述：振幅5 cm，波长1.0 m，质点K在x=0.5 m处位于平衡位置，质点L在x=1.0 m处位移为正），图2是质点K的振动图像（图示转述：周期2 s，t=0时K在平衡位置且向上运动）。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "简谐横波",
+    "波形图",
+    "振动图像"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "同轴转动各点角速度相等，B正确；P的转动半径小于Q，线速度和向心加速度均小于Q；P的向心加速度指向地轴上垂足而非球心O。与原卷答案B一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "线速度与角速度",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
+    "传动装置问题（共轴、皮带、齿轮）"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-04",
+   "matchExcluded": true,
+   "no": "4",
+   "options": [
+    "A. P、Q的线速度大小相等",
+    "B. P、M的角速度大小相等",
+    "C. P、Q的向心加速度大小相等",
+    "D. P、M的向心加速度方向均指向O"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一个地球仪绕与其“赤道面”垂直的“地轴”匀速转动。P点和Q点位于同一条“经线”上、Q点和M点位于“赤道”上，O为球心。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "圆周运动",
+    "角速度",
+    "线速度"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "由pV∝T：Tₐ∝2p₀V₀，T_B∝4p₀V₀，T_C∝2p₀V₀，故Tₐ<T_B、T_B>T_C（且Tₐ=T_C），B正确。与原卷答案B一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "盖-吕萨克定律",
+    "查理定律"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-05",
+   "matchExcluded": true,
+   "no": "5",
+   "options": [
+    "A. Tₐ>T_B，T_B>T_C",
+    "B. Tₐ<T_B，T_B>T_C",
+    "C. Tₐ=T_C，T_B=T_C",
+    "D. Tₐ<T_C，T_B<T_C"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一定量的理想气体从状态A开始，经历两个过程，先后到达状态B和C，其p-V图像如图所示（图示转述：A(V₀，2p₀)，B(2V₀，2p₀)，C(2V₀，p₀)，A→B为等压膨胀，B→C为等容降压）。有关A、B和C三个状态温度Tₐ、T_B和T_C的关系，正确的是",
+   "subject": "物理",
+   "tags": [
+    "p-V图像",
+    "理想气体",
+    "温度比较"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "x轴上电场方向由+Q指向−Q，沿B到C电势逐渐减小；B、C关于O对称，φ_B=−φ_C、φ_O=0，两段电势差相等，B正确；沿y轴远离O场强减小，P、O场强方向相同（均沿+x方向）。与原卷答案B一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "等量电荷连线与中垂线上电势的特点",
+    "沿电场线电势逐渐降低"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-07",
+   "matchExcluded": true,
+   "no": "7",
+   "options": [
+    "A. 沿x轴从B点到C点电势先增大再减小",
+    "B. B、O两点间的电势差与O、C两点间的电势差相等",
+    "C. P点与O点的电场强度大小相等",
+    "D. P点与O点的电场强度方向垂直"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "真空中两个等量异号点电荷−Q和+Q分别位于A点和A′点，以AA′连线中点O为原点建立直角坐标系Oxy（图示转述：+Q在左侧A′点，−Q在右侧A点，B在O左侧x轴上，C在O右侧x轴上，BO=OC，P在y轴正半轴上）。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "电势",
+    "场强"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "+q以v通过时qE=qvB，洛伦兹力向上、电场力向下，E方向向下。电荷量改变时两力仍平衡，A、B错误；+q速度大于v时洛伦兹力大于电场力，轨迹向上弯曲，电场力做负功、动能减小，C正确；−q速度大于v时轨迹向下弯曲，电场力同样做负功、动能减小，D错误。与原卷答案C一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "速度选择器",
+    "带电粒子在复合场中的直线与圆周运动",
+    "洛伦兹力的方向"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-08",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. 电荷量为−q的粒子以速度v从S点进入后将向下偏转",
+    "B. 电荷量为+2q的粒子以速度v从S点进入后将做类平抛运动",
+    "C. 电荷量为+q的粒子以大于v的速度从S点进入后动能将逐渐减小",
+    "D. 电荷量为−q的粒子以大于v的速度从S点进入后动能将逐渐增大"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "速度选择器的两平行导体板之间有方向互相垂直的匀强电场和匀强磁场，磁场方向垂直纸面向里。一电荷量为+q的粒子以速度v从S点水平进入速度选择器后，恰能沿虚线通过。不计粒子重力，下列说法可能正确的是",
+   "subject": "物理",
+   "tags": [
+    "速度选择器",
+    "洛伦兹力",
+    "电场力"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "恒定磁场不产生感应电流，A、B错误。C中0~t₁向外磁通量增大，感应电流磁场向里，即沿abcd方向为正；t₁~t₂向外磁通量减小，电流为负，符合题意。D中电流符号恰好相反。故选C，与原卷一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "Φ-t 与 B-t 图像",
+    "E-t 与 I-t 图像"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-09",
+   "matchExcluded": true,
+   "no": "9",
+   "options": [
+    "A. B-t图为方波：0~t₁内B=+B₀，t₁~t₂内B=−B₀，t₂~t₃内B=+B₀，t₃~t₄内B=−B₀",
+    "B. B-t图为方波：0~t₁内B=−B₀，t₁~t₂内B=+B₀，t₂~t₃内B=−B₀，t₃~t₄内B=+B₀",
+    "C. B-t图为三角波：0~t₁内B由0线性减小到−B₀，t₁~t₂内由−B₀线性增大到0，t₂~t₄内重复",
+    "D. B-t图为三角波：0~t₁内B由0线性增大到B₀，t₁~t₂内减小到0，t₂~t₄内重复"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "矩形导线框abcd固定在变化的磁场中，线框平面与磁场垂直（图示转述：a为左上顶点，b为右上顶点，c为右下顶点，d为左下顶点）。线框中产生的感应电流随时间变化为方波（图示转述：规定电流沿abcd为正，0~t₁内为+I₀，t₁~t₂内为−I₀，t₂~t₃内为+I₀，t₃~t₄内为−I₀）。若规定垂直纸面向里为磁场正方向，能够产生如图所示电流的磁场为",
+   "subject": "物理",
+   "tags": [
+    "感应电流",
+    "B-t图像",
+    "楞次定律"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "加速度a=\\frac{qU}{md}，d减小则a增大；由d=\\frac{1}{2}at²得t=\\sqrt{\\frac{2md²}{qU}}，d减小则t变短，B正确；由qU=\\frac{1}{2}mv²知末速度不变，冲量mv不变。与原卷答案B一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "公式 U=Ed 的推导",
+    "动量定理的内容与应用流程"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-11",
+   "matchExcluded": true,
+   "no": "11",
+   "options": [
+    "A. 带电粒子获得的加速度变小",
+    "B. 带电粒子到达负极板的时间变短",
+    "C. 带电粒子到达负极板时的速度变小",
+    "D. 加速全过程静电力对带电粒子的冲量变小"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "两极板加上恒定的电压U，将一质量为m、电荷量为+q的带电粒子在正极板附近由静止释放，粒子向负极板做加速直线运动。不计粒子重力。若将两板间距离减小，再次释放该粒子，则",
+   "subject": "物理",
+   "tags": [
+    "带电粒子加速",
+    "匀强电场",
+    "冲量"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "原线圈电压有效值220 V，副线圈电压22 V且不变；滑片上滑R增大，电流减小，输出、输入功率减小，D正确。与原卷答案D一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电压比与电流比",
+    "变压器的动态分析",
+    "有效值的计算"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-12",
+   "matchExcluded": true,
+   "no": "12",
+   "options": [
+    "A. 电压表的示数为31.1 V",
+    "B. 滑动变阻器的滑片向上滑动，电压表的示数增大",
+    "C. 滑动变阻器的滑片向上滑动，电流表的示数增大",
+    "D. 滑动变阻器的滑片向上滑动，变压器的输入功率减小"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一理想变压器原、副线圈匝数之比为10∶1，原线圈两端接入正弦式交变电压u=311sin100πt（V），副线圈通过电流表与变阻器R相连，电压表测副线圈电压（图示转述：滑片向上滑动时R接入电路的阻值增大），电表均为理想电表。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "理想变压器",
+    "有效值",
+    "动态分析"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "轨迹凹侧背离O，粒子受斥力、带正电，A错误；a点距O最近、受静电力最大，B错误；a点电势高于b点，正电荷在a点电势能大于在b点，C错误；等间距等势圆的电势差向外减小，a到b的电势差大于b到c的电势差，故动能变化量较大，D正确。与原卷答案D一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "轨迹、电场线、等势面综合判断题",
+    "电势能的相对性与零势能参考点",
+    "电场力做功的多种求法（W=qU、动能定理等）"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-13",
+   "matchExcluded": true,
+   "no": "13",
+   "options": [
+    "A. 带负电",
+    "B. 在c点受静电力最大",
+    "C. 在a点的电势能小于在b点的电势能",
+    "D. 由a点到b点的动能变化量大于由b点到c点的动能变化量"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一带正电的点电荷固定于O点，虚线为以O为圆心的一组等间距同心圆。一带电粒子以一定初速度射入点电荷的电场，实线为粒子仅在静电力作用下的运动轨迹，a、b、c为轨迹上的三点（图示转述：轨迹凹侧背离O，a点距O最近，b点次之，c点最远，三点位于相邻等势圆上）。则该粒子",
+   "subject": "物理",
+   "tags": [
+    "点电荷电场",
+    "轨迹",
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "导线右侧磁场垂直纸面向里且均匀增强，感应电流为逆时针a→d→c→b→a，A错误；磁场均匀变化，感应电流恒定，B错误；ad边安培力随B增大而增大，C错误；ad边处磁场较强、安培力向右且大于bc边向左的安培力，合力向右，D正确。与原卷答案D一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "安培力的方向——左手定则",
+    "感应电流的方向与判断流程"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-14",
+   "matchExcluded": true,
+   "no": "14",
+   "options": [
+    "A. 线框中产生的感应电流方向为a→b→c→d→a",
+    "B. 线框中产生的感应电流逐渐增大",
+    "C. 线框ad边所受的安培力大小恒定",
+    "D. 线框整体受到的安培力方向水平向右"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "平面内在通有图示方向电流I的长直导线右侧，固定一矩形金属线框abcd，ad边与导线平行（图示转述：导线中电流方向向上，a为线框左上顶点，b为右上顶点，c为右下顶点，d为左下顶点）。调节电流I使得空间各点的磁感应强度随时间均匀增加，则",
+   "subject": "物理",
+   "tags": [
+    "长直导线磁场",
+    "楞次定律",
+    "安培力"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "物块做匀减速运动，平均速度\\frac{0.5}{1} m/s=0.5 m/s=\\frac{v₀+v}{2}且末速度v>0，故v₀<1 m/s，C、D错误；由v²=v₀²−2μgx>0及v₀<1 m/s得μ<0.1，A可能、B不可能。与原卷答案A一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "平均速度公式与中间时刻速度",
+    "滑动摩擦力与公式 f=μN",
+    "速度—位移公式 v²−v₀²=2ax"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-15",
+   "matchExcluded": true,
+   "no": "15",
+   "options": [
+    "A. μ=0.06",
+    "B. μ=0.2",
+    "C. v₀=2.0 m/s",
+    "D. v₀=1.5 m/s"
+   ],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一小物块从长0.5 m的水平桌面一端以初速度v₀沿中线滑向另一端，经过时间1 s从另一端滑落。物块与桌面间动摩擦因数为μ，g取10 m/s²。下列关于v₀、μ值的判断中，可能正确的是",
+   "subject": "物理",
+   "tags": [
+    "匀减速运动",
+    "摩擦因数",
+    "平均速度"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "验证mgh=\\frac{1}{2}mv²时质量可约去，不必测质量；打点计时器接交流电源，先通电后释放，重锤靠近计时器，选CD。B点速度v_B=\\frac{h₃−h₁}{2T}，动能增加量\\frac{m(h₃−h₁)²}{8T²}，应与重力势能减少量mgh₂相等。机械能守恒时mgl(1−cosθ)=\\frac{1}{2}mv²，最低点F−mg=\\frac{mv²}{l}，得\\frac{F}{mg}=3−2cosθ。与原卷答案一致。",
+   "answer": "(1)CD；(2)\\frac{m(h₃−h₁)²}{8T²}，mgh₂；(3)3−2cosθ",
+   "checkpointTags": [
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "单个物体的机械能守恒计算",
+    "实验误差与注意事项"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-16",
+   "matchExcluded": true,
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 10,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "在“验证机械能守恒定律”实验中，（1）甲同学采用让重物自由下落的方法验证机械能守恒，下列说法正确的是______。A．实验前必需用天平测出重物的质量 B．打点计时器应接低压直流电源 C．实验时先通电，稳定后再释放纸带 D．重锤释放位置应靠近打点计时器 （2）选取一条纸带，O点是重锤开始下落时打出的点，A、B、C是按打点先后顺序选取的三个计数点，O、A间距离为h₁，O、B间距离为h₂，O、C间距离为h₃，计数点A、B间和B、C间的时间间隔均为T，重锤质量为m，当地重力加速度为g。从重锤开始下落到打B点的过程中，重锤动能的增加量ΔEₖ=______。在实验误差范围内，如果ΔEₖ与______相等，则可验证机械能守恒。（3）乙同学用拉力传感器验证机械能守恒：将传感器固定在天花板上，细线一端系小球、另一端连在传感器上，将小球拉至细线与竖直方向成θ角处无初速释放，传感器显示拉力的最大值为F，小球质量为m。当\\frac{F}{mg}约为______时，可说明小球摆动过程中机械能守恒。",
+   "subject": "物理",
+   "tags": [
+    "验证机械能守恒",
+    "打点计时器",
+    "拉力传感器"
+   ],
+   "type": "填空",
+   "year": 2023
+  },
+  {
+   "analysis": "欧姆表读数6×100 Ω=600 Ω。伏安法测量值\\frac{U}{I}，电流表内接使电压测量值偏大，结果偏大。替代法中两次电流相同，Rₓ=R₀，电流表内阻不影响。半偏法测量值R₀′，闭合S₂后总电流增大，真实值大于R₀′，测量值偏小。与原卷答案一致。",
+   "answer": "(1)600；(2)\\frac{U}{I}，偏大；(3)R₀，无；(4)R₀′，小于",
+   "checkpointTags": [
+    "多用电表读数规则",
+    "伏安法内接法与外接法的选择判据",
+    "替代法测电阻"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-17",
+   "matchExcluded": true,
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 12,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "测电阻有多种方法。（1）甲同学用多用电表欧姆挡直接测量待测电阻Rₓ，选用倍率“×100”，表盘指针指在欧姆刻度6处，则Rₓ的测量值为______Ω。（2）乙同学用伏安法电路测量Rₓ（图示转述：电流表内接），电流表示数为I、电压表示数为U，则Rₓ的测量值为______；不考虑偶然误差，该测量值与真实值相比______（选填“偏小”或“偏大”）。（3）丙同学用替代法电路测量Rₓ：先将开关S接1，调节滑动变阻器R₁，读出电流表示数I；再将开关S接2，保持R₁不变，调节电阻箱R₂使电流表示数仍为I，记下电阻箱阻值为R₀。则Rₓ的测量值为______；电流表内阻对测量结果______（选填“有”或“无”）影响。（4）丁同学用半偏法测量电流计内阻R_g：先闭合开关S₁，调节R₁使电流计满偏；再闭合开关S₂，保持R₁不变，调节R₂使电流计半偏，记下R₂的值为R₀′。则R_g的测量值为______；不考虑偶然误差，测量值______（选填“大于”“等于”或“小于”）真实值。",
+   "subject": "物理",
+   "tags": [
+    "多用电表",
+    "伏安法",
+    "替代法",
+    "半偏法"
+   ],
+   "type": "填空",
+   "year": 2023
+  },
+  {
+   "analysis": "小球受重力mg、绳拉力与水平拉力F三力平衡，由平衡条件F=mgtanα。释放后由动能定理mgl(1−cosα)=\\frac{1}{2}mv²，最低点速度v=\\sqrt{2gl(1−cosα)}，动量大小mv=m\\sqrt{2gl(1−cosα)}；由T−mg=\\frac{mv²}{l}得绳拉力T=mg(3−2cosα)，小球对绳的拉力大小相同。与原卷答案一致。",
+   "answer": "(1)受重力、绳拉力与水平拉力，F=mgtanα；(2)a．m\\sqrt{2gl(1−cosα)}；b．mg(3−2cosα)",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "单摆的能量与运动分析",
+    "动量的定义与单位"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-18",
+   "matchExcluded": true,
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 8,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "长度为l的轻绳上端固定在O点，下端系一质量为m的小球（小球大小可忽略，重力加速度为g）。（1）在水平拉力F的作用下，轻绳与竖直方向的夹角为α，小球保持静止。说明小球的受力情况，并求力F的大小；（2）由图示位置（绳与竖直方向成α角）无初速释放小球，不计空气阻力。求小球通过最低点时：a．小球的动量大小；b．小球对轻绳的拉力大小。",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "单摆",
+    "动量"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "感应电动势E=BLv₀，电流I=\\frac{BLv₀}{R+r}。匀速运动时拉力功率等于电功率P=\\frac{E²}{R+r}=\\frac{B²L²v₀²}{R+r}。撤去拉力后动能全部转化为焦耳热，总热量\\frac{1}{2}mv₀²，电阻R与棒串联、热量按电阻分配，Q=\\frac{R}{R+r}·\\frac{1}{2}mv₀²=\\frac{mv₀²R}{2(R+r)}。与原卷答案一致。",
+   "answer": "(1)\\frac{BLv₀}{R+r}；(2)\\frac{B²L²v₀²}{R+r}；(3)\\frac{mv₀²R}{2(R+r)}",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "电磁感应中的能量转化",
+    "感应电路的等效与分析"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-19",
+   "matchExcluded": true,
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 9,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "宽度为L的U型导体框水平放置在磁感应强度大小为B、方向竖直向下的匀强磁场中，左端连接阻值为R的电阻。一质量为m、电阻为r的导体棒ab置于导体框上，不计导体框电阻、导体棒与框间摩擦，导体棒与导体框始终接触良好。在水平向右的拉力作用下，导体棒ab以速度v₀匀速向右运动。（1）求通过导体棒ab的电流大小I；（2）求拉力做功的功率P；（3）某时刻撤去拉力，经过一段时间导体棒ab停在导体框上，求在此过程中电阻R上产生的热量Q。",
+   "subject": "物理",
+   "tags": [
+    "导体棒切割",
+    "电磁感应",
+    "能量转化"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "最高点速度为v₀cosθ水平向前。水平动量守恒2mv₀cosθ=m·0+mv_B，得v_B=2v₀cosθ。机械能变化ΔE=\\frac{1}{2}m(2v₀cosθ)²−\\frac{1}{2}(2m)(v₀cosθ)²=mv₀²cos²θ，为增加量。下落时间t=\\frac{v₀sinθ}{g}，水平距离差Δx=v_Bt=\\frac{v₀²sin2θ}{g}。与原卷答案一致。",
+   "answer": "(1)2v₀cosθ，方向水平向前；(2)机械能增加mv₀²cos²θ；(3)\\frac{v₀²sin2θ}{g}",
+   "checkpointTags": [
+    "爆炸问题",
+    "动量守恒定律的内容与表达式",
+    "平抛运动的综合计算"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-20",
+   "matchExcluded": true,
+   "no": "20",
+   "options": [],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 8,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "一枚炮弹发射的初速度为v₀，发射角为θ。它飞行到最高点时炸裂成质量均为m的A、B两部分，A部分炸裂后竖直下落，B部分继续向前飞行。重力加速度为g，不计空气阻力，不计炸裂过程中炮弹质量的变化。求：（1）炸裂后瞬间B部分速度的大小和方向；（2）炸裂前后A、B系统机械能的变化量ΔE；（3）A、B两部分落地点之间的水平距离Δx。",
+   "subject": "物理",
+   "tags": [
+    "爆炸",
+    "动量守恒",
+    "平抛运动"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "平衡时\\frac{U}{d}q=mg，m=\\frac{4}{3}πr³ρ，得q=\\frac{4πgρdr³}{3U}。匀速下落时f=mg，即6πηr·\\frac{h}{t}=\\frac{4}{3}πr³ρg，解得r=\\sqrt{\\frac{9ηh}{2tρg}}。平衡电压只能取特定值的整数倍，说明油滴电荷量是某一最小值（元电荷）的整数倍，电荷量子化。与原卷答案一致。",
+   "answer": "(1)\\frac{4πgρdr³}{3U}；(2)r=\\sqrt{\\frac{9ηh}{2tρg}}；(3)油滴所带电荷量是某一最小值的整数倍，电荷是量子化的",
+   "checkpointTags": [
+    "电荷与元电荷",
+    "带电液滴/小球在板间的平衡（密立根实验思想）",
+    "电场强度与电势的辨析（场强大处电势未必高）"
+   ],
+   "figureNote": "原题图示要点已转述入题干，凭转述可独立作答",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics-21",
+   "matchExcluded": true,
+   "no": "21",
+   "options": [],
+   "paperId": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "province": "北京",
+   "score": 8,
+   "source": "2023北京石景山高二（下）期末物理",
+   "stem": "密立根油滴实验中，两个水平放置、相距为d的金属极板，上极板中央有一小孔。油滴带负电，通过小孔进入观察室。当两极板电压为U时，某一油滴恰好悬浮静止。油滴视为半径为r的球体，密度为ρ，重力加速度为g。（1）求该油滴所带的电荷量q。（2）撤去电场，油滴加速后很快做近似匀速运动，测出油滴在时间t内匀速下落的距离为h。球形油滴受到的空气阻力大小为f=6πηrv，η为空气的粘滞系数，不计空气浮力。推导半径r的表达式（用η、h、t、ρ和g表示）。（3）对于质量为m的油滴，改变其电荷量q，使油滴平衡的电压必须是某些特定值U_n，满足U_n=\\frac{mgd}{q}=nU₀，n=±1、±2、……。此现象说明了什么？",
+   "subject": "物理",
+   "tags": [
+    "密立根油滴",
+    "电荷量子化",
+    "斯托克斯阻力"
+   ],
+   "type": "解答",
+   "year": 2023
+  }
+ ]
+}

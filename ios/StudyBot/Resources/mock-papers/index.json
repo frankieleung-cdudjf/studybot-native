@@ -1,5 +1,5 @@
 {
- "batch": "定向第11批合入（2026-12-14，Victoria 12:00同意）新增16套/496题（化学142、生物49、物理72、数学233；终查重剔除91题，印刷错误与多解跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1538套、结构化1531套/22148题，距25000差2852道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向第12批合入（2026-12-14，Victoria 12:00同意）新增16套/296题（化学87、生物114、物理95；终查重剔除27题，印刷错误与多解跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1554套、结构化1547套/22444题，距25000差2556道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -47497,24 +47497,520 @@
    "title": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
    "totalScore": 150,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2021北京丰台高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-2021-beijing-fengtai-chem",
+   "note": "定向第12批合入（双验闸门，终查重后入库13题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2021北京丰台高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 13,
+   "structure": {
+    "objective": 7,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-2021-beijing-fengtai-chem.json",
+   "subject": "化学",
+   "title": "2021北京丰台高二（下）期末化学",
+   "totalScore": 79,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京丰台高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-2022-beijing-fengtai-chem",
+   "note": "定向第12批合入（双验闸门，终查重后入库18题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京丰台高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 18,
+   "structure": {
+    "objective": 13,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx12-2022-beijing-fengtai-chem.json",
+   "subject": "化学",
+   "title": "2022北京丰台高二（下）期末化学",
+   "totalScore": 97,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京海淀高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-2022-beijing-haidian-chem",
+   "note": "定向第12批合入（双验闸门，终查重后入库18题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京海淀高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 18,
+   "structure": {
+    "objective": 13,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx12-2022-beijing-haidian-chem.json",
+   "subject": "化学",
+   "title": "2022北京海淀高二（下）期末化学",
+   "totalScore": 97,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京西城高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-2023-beijing-xicheng-chem",
+   "note": "定向第12批合入（双验闸门，终查重后入库20题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京西城高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-2023-beijing-xicheng-chem.json",
+   "subject": "化学",
+   "title": "2023北京西城高二（下）期末化学",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京朝阳高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-56-chem-chaoyang-2023",
+   "note": "定向第12批合入（双验闸门，终查重后入库18题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京朝阳高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 18,
+   "structure": {
+    "objective": 13,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx12-56-chem-chaoyang-2023.json",
+   "subject": "化学",
+   "title": "2023北京朝阳高二（下）期末化学",
+   "totalScore": 97,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京顺义高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-57-bio-shunyi-2023",
+   "note": "定向第12批合入（双验闸门，终查重后入库11题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京顺义高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 11,
+   "structure": {
+    "objective": 5,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-57-bio-shunyi-2023.json",
+   "subject": "生物",
+   "title": "2023北京顺义高二（下）期末生物",
+   "totalScore": 80,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京朝阳高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-58-bio-chaoyang-2023",
+   "note": "定向第12批合入（双验闸门，终查重后入库20题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京朝阳高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-58-bio-chaoyang-2023.json",
+   "subject": "生物",
+   "title": "2023北京朝阳高二（下）期末生物",
+   "totalScore": 98,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2021北京西城高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-59-bio-xicheng-2021",
+   "note": "定向第12批合入（双验闸门，终查重后入库21题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2021北京西城高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-59-bio-xicheng-2021.json",
+   "subject": "生物",
+   "title": "2021北京西城高二（下）期末生物",
+   "totalScore": 100,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京东城高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-dongcheng-2023-bio",
+   "note": "定向第12批合入（双验闸门，终查重后入库20题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京东城高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-dongcheng-2023-bio.json",
+   "subject": "生物",
+   "title": "2023北京东城高二（下）期末生物",
+   "totalScore": 98,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京二中高二（下）期末物理（选考）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-erzhong-2023-physics",
+   "note": "定向第12批合入（双验闸门，终查重后入库22题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京二中高二（下）期末物理（选考）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 22,
+   "structure": {
+    "objective": 16,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-erzhong-2023-physics.json",
+   "subject": "物理",
+   "title": "2023北京二中高二（下）期末物理（选考）",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京海淀高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-haidian-2022-bio",
+   "note": "定向第12批合入（双验闸门，终查重后入库21题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京海淀高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-haidian-2022-bio.json",
+   "subject": "生物",
+   "title": "2022北京海淀高二（下）期末生物",
+   "totalScore": 100,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京石景山高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-shijingshan-2023-bio",
+   "note": "定向第12批合入（双验闸门，终查重后入库21题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京石景山高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-shijingshan-2023-bio.json",
+   "subject": "生物",
+   "title": "2023北京石景山高二（下）期末生物",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京东城高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-dongcheng-2022-final-physics",
+   "note": "定向第12批合入（双验闸门，终查重后入库14题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京东城高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 14,
+   "structure": {
+    "objective": 7,
+    "subjective": 7
+   },
+   "structuredFile": "mock-dx12-beijing-dongcheng-2022-final-physics.json",
+   "subject": "物理",
+   "title": "2022北京东城高二（下）期末物理",
+   "totalScore": 79,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京海淀高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-haidian-2022-final-physics",
+   "note": "定向第12批合入（双验闸门，终查重后入库20题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京海淀高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-haidian-2022-final-physics.json",
+   "subject": "物理",
+   "title": "2022北京海淀高二（下）期末物理",
+   "totalScore": 100,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京石景山高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-shijingshan-2023-final-physics",
+   "note": "定向第12批合入（双验闸门，终查重后入库19题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京石景山高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 19,
+   "structure": {
+    "objective": 13,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-shijingshan-2023-final-physics.json",
+   "subject": "物理",
+   "title": "2023北京石景山高二（下）期末物理",
+   "totalScore": 94,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京西城高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx12-beijing-xicheng-2023-final-physics",
+   "note": "定向第12批合入（双验闸门，终查重后入库20题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京西城高二（下）期末物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx12-beijing-xicheng-2023-final-physics.json",
+   "subject": "物理",
+   "title": "2023北京西城高二（下）期末物理",
+   "totalScore": 100,
+   "year": 2023
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 306,
-   "structured": 4331
+   "papers": 311,
+   "structured": 4418
   },
   "数学": {
    "papers": 358,
    "structured": 5013
   },
   "物理": {
-   "papers": 363,
-   "structured": 4358
+   "papers": 368,
+   "structured": 4453
   },
   "生物": {
-   "papers": 293,
-   "structured": 4361
+   "papers": 299,
+   "structured": 4475
   },
   "英语": {
    "papers": 218,
@@ -47525,11 +48021,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1538,
+  "papers": 1554,
   "searchIndexEntries": 728,
-  "structuredPapers": 1531,
-  "structuredQuestions": 22148
+  "structuredPapers": 1547,
+  "structuredQuestions": 22444
  },
  "updatedAt": "2026-12-14",
- "version": 144
+ "version": 145
 }

@@ -1,16 +1,16 @@
 # 图依赖无图审计（scripts/figure_audit.py 生成）
 
-- 全库题数: 26501
-- 图依赖题: 7345
+- 全库题数: 26797
+- 图依赖题: 7449
 - 已有图示: 6693
-- 明示无法重绘(unable): 652
+- 明示无法重绘(unable): 756
 - 图依赖无图(缺陷): 0
 
 ## 分科缺陷/无法重绘
-- 化学 unable: 134
+- 化学 unable: 142
 - 数学 unable: 16
-- 物理 unable: 232
-- 生物 unable: 191
+- 物理 unable: 295
+- 生物 unable: 224
 - None unable: 79
 
 ## 缺陷清单（id / 科目 / 文件）
@@ -566,6 +566,110 @@
 - mock-dx11-xuanbisan-judgment-choice-comprehensive-102 / 定向第11批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
 - mock-dx11-xuanbisan-judgment-choice-comprehensive-57 / 定向第11批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
 - mock-dx11-yundong-miaoshu-07 / 定向第11批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-2022-beijing-fengtai-chem-04 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-2022-beijing-fengtai-chem-15 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-2023-beijing-xicheng-chem-02 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-2023-beijing-xicheng-chem-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-2023-beijing-xicheng-chem-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-56-chem-chaoyang-2023-02 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-56-chem-chaoyang-2023-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-56-chem-chaoyang-2023-15 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-57-bio-shunyi-2023-13 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-57-bio-shunyi-2023-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-57-bio-shunyi-2023-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-58-bio-chaoyang-2023-16 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-58-bio-chaoyang-2023-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-58-bio-chaoyang-2023-18 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-58-bio-chaoyang-2023-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-58-bio-chaoyang-2023-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-58-bio-chaoyang-2023-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-59-bio-xicheng-2021-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-59-bio-xicheng-2021-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-05 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-06 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-08 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-13 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-15 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-16 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-18 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2022-final-physics-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-05 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-11 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-16 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-dongcheng-2023-bio-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-05 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-06 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-07 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-12 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-erzhong-2023-physics-18 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-02 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-10 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-13 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-16 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-bio-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-01 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-02 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-04 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-05 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-07 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-08 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-09 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-10 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-11 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-12 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-13 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-15 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-16 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-18 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-haidian-2022-final-physics-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-06 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-bio-21 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-01 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-03 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-05 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-07 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-09 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-12 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-13 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-shijingshan-2023-final-physics-18 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-02 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-05 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-07 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-09 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-10 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-11 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-13 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-14 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-15 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-16 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-17 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-18 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-19 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
+- mock-dx12-beijing-xicheng-2023-final-physics-20 / 定向第12批：复杂图/结构式/装置图无法忠实重绘，题干已转述图示要点，排除考点匹配池
 - mock-dx4-04-physics-29 / 定向4批图依赖题，源图复杂结构/装置细节未在题干转述，无法忠实重绘，已matchExcluded排除考点匹配
 - mock-dx4-05-physics-13 / 定向4批图依赖题，源图复杂结构/装置细节未在题干转述，无法忠实重绘，已matchExcluded排除考点匹配
 - mock-dx4-05-physics-4 / 定向4批图依赖题，源图复杂结构/装置细节未在题干转述，无法忠实重绘，已matchExcluded排除考点匹配
