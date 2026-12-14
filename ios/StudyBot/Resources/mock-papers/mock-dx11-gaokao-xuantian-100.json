@@ -1,0 +1,2819 @@
+{
+ "answerNote": "跳过明示：无跳过，100题全部转录（合入时由查重剔除重复）。原卷附参考答案表及逐题解析，逐题独立求解双验一致；填空题答案依次为第12题\\sqrt{3}、17题1、23题ln2、24题(-∞,-4)∪(0,+∞)、25题1、26题y=\\frac{1}{e}x与y=-\\frac{1}{e}x、32题e、66题\\frac{\\sqrt{6}}{4}、67题28、93题\\frac{3}{2}、94题x=-\\frac{3}{2}、97题0.14。第47、49、96题为图题，题干转述要点并加figureNote、matchExcluded=true。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx11-gaokao-xuantian-100",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "0∈B，分a-2=0与2a-2=0讨论，结合互异性得a=1。",
+   "answer": "B",
+   "checkpointTags": [
+    "集合之间关系的判断",
+    "元素与集合的属于关系及求参问题",
+    "集合相等与含参集合的互异性检验"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-01",
+   "no": "1",
+   "options": [
+    "A. 2",
+    "B. 1",
+    "C. \\frac{2}{3}",
+    "D. -1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）设集合A={0,-a}，B={1,a-2,2a-2}，若A⊆B，则a=（　）",
+   "subject": "数学",
+   "tags": [
+    "集合包含",
+    "互异性",
+    "求参数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "M∪N={x|x<2}，其补集为{x|x≥2}。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-02",
+   "no": "2",
+   "options": [
+    "A. ∁_U(M∪N)",
+    "B. N∪∁_UM",
+    "C. ∁_U(M∩N)",
+    "D. M∪∁_UN"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国乙卷）设集合U=R，集合M={x|x<1}，N={x|-1<x<2}，则{x|x≥2}=（　）",
+   "subject": "数学",
+   "tags": [
+    "并集",
+    "补集",
+    "数轴"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "T中元素均为奇数，T⊆S，故S∩T=T。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "集合之间关系的判断",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-03",
+   "no": "3",
+   "options": [
+    "A. ∅",
+    "B. S",
+    "C. T",
+    "D. Z"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·全国乙卷）已知集合S={s|s=2n+1,n∈Z}，T={t|t=4n+1,n∈Z}，则S∩T=（　）",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "子集",
+    "奇数集"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "N={x|-2<x<3}，与M求交得{x|-2<x<2}。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补",
+    "集合运算中的含参问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-04",
+   "no": "4",
+   "options": [
+    "A. {x|-4<x<3}",
+    "B. {x|-4<x<-2}",
+    "C. {x|-2<x<2}",
+    "D. {x|2<x<3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2019·全国Ⅰ卷）已知集合M={x|-4<x<2}，N={x|x²-x-6<0}，则M∩N=（　）",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "一元二次不等式",
+    "数轴"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "z=-\\frac{1}{2}i，\\overline{z}=\\frac{1}{2}i，差为-i。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-05",
+   "no": "5",
+   "options": [
+    "A. -i",
+    "B. i",
+    "C. 0",
+    "D. 1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）已知z=\\frac{1-i}{2+2i}，则z-\\overline{z}=（　）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "共轭复数",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "分母1-1+i=i，z=\\frac{2+i}{i}=1-2i，共轭为1+2i。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "i 的幂的周期性",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-06",
+   "no": "6",
+   "options": [
+    "A. 1-2i",
+    "B. 1+2i",
+    "C. 2-i",
+    "D. 2+i"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国乙卷）设z=\\frac{2+i}{1+i²+i⁵}，则\\overline{z}=（　）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "i的幂",
+    "共轭"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "代入得(1+a+b)+(2a-2)i=0，解得a=1、b=-2。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "共轭复数及其性质",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-07",
+   "no": "7",
+   "options": [
+    "A. a=1，b=-2",
+    "B. a=-1，b=2",
+    "C. a=1，b=2",
+    "D. a=-1，b=-2"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国乙卷）已知z=1-2i，且z+a\\overline{z}+b=0，其中a，b为实数，则（　）",
+   "subject": "数学",
+   "tags": [
+    "复数相等",
+    "共轭复数",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "展开得2a+(1-a²)i=2，解得a=1。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数相等的充要条件",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-09",
+   "no": "9",
+   "options": [
+    "A. -1",
+    "B. 0",
+    "C. 1",
+    "D. 2"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国甲卷）设a∈R，(a+i)(1-ai)=2，则a=（　）",
+   "subject": "数学",
+   "tags": [
+    "复数乘法",
+    "复数相等",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "z=cos90°+isin90°=i，模为1。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的三角形式与辐角",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-10",
+   "no": "10",
+   "options": [
+    "A. 1",
+    "B. \\sqrt{2}",
+    "C. 2",
+    "D. \\sqrt{6}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2026·广东一模）已知i为虚数单位，复数z=(cos75°+isin75°)(cos15°+isin15°)，则|z|=（　）",
+   "subject": "数学",
+   "tags": [
+    "复数三角形式",
+    "模",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "a-b=(-1,1)，数量积为1。",
+   "answer": "B",
+   "checkpointTags": [
+    "向量的坐标表示与坐标运算",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的数量积的概念与几何意义"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-11",
+   "no": "11",
+   "options": [
+    "A. 2",
+    "B. 1",
+    "C. 0",
+    "D. -1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·宁夏内蒙古模拟）已知向量a=(0,1)，b=(1,0)，则a·(a-b)=（　）",
+   "subject": "数学",
+   "tags": [
+    "向量坐标",
+    "数量积",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两式平方相减整理得|b|²=3，|b|=\\sqrt{3}。",
+   "answer": "\\sqrt{3}",
+   "checkpointTags": [
+    "数量积的运算律与夹角、模的计算",
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）已知向量a，b满足|a-b|=3，|a+b|=|2a-b|，则|b|=____。",
+   "subject": "数学",
+   "tags": [
+    "向量模",
+    "数量积运算律",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "c=(3+t,4)，由夹角余弦相等解得t=5。",
+   "answer": "C",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的坐标表示与坐标运算",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-13",
+   "no": "13",
+   "options": [
+    "A. -6",
+    "B. -5",
+    "C. 5",
+    "D. 6"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅱ卷）已知向量a=(3,4)，b=(1,0)，c=a+tb，若⟨a,c⟩=⟨b,c⟩，则t=（　）",
+   "subject": "数学",
+   "tags": [
+    "向量夹角",
+    "坐标运算",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两向量坐标数量积为零，整理得λμ=-1。",
+   "answer": "D",
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的坐标表示与坐标运算"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-14",
+   "no": "14",
+   "options": [
+    "A. λ+μ=1",
+    "B. λ+μ=-1",
+    "C. λμ=1",
+    "D. λμ=-1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）已知向量a=(1,1)，b=(1,-1)，若(a+λb)⊥(a+μb)，则（　）",
+   "subject": "数学",
+   "tags": [
+    "向量垂直",
+    "坐标运算",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由a+b=-c得a·b=0，进一步计算(a-c)·(b-c)与模，得余弦\\frac{4}{5}。",
+   "answer": "D",
+   "checkpointTags": [
+    "数量积的运算律与夹角、模的计算",
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-15",
+   "no": "15",
+   "options": [
+    "A. -\\frac{4}{5}",
+    "B. -\\frac{2}{5}",
+    "C. \\frac{2}{5}",
+    "D. \\frac{4}{5}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国甲卷）已知向量a，b，c满足|a|=|b|=1，|c|=\\sqrt{2}，且a+b+c=0，则cos⟨a-c,b-c⟩=（　）",
+   "subject": "数学",
+   "tags": [
+    "向量夹角",
+    "数量积",
+    "模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由f(-x)=f(x)整理得(a-1)(2ˣ+2⁻ˣ)=0，a=1。",
+   "answer": "1",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）已知函数f(x)=x³(a·2ˣ-2⁻ˣ)是偶函数，则a=____。",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "求参数",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "内层x(x-a)对称轴x=\\frac{a}{2}，在(0,1)递减需\\frac{a}{2}≥1，a≥2。",
+   "answer": "D",
+   "checkpointTags": [
+    "单调性含参问题",
+    "指数函数的图像与性质",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-18",
+   "no": "18",
+   "options": [
+    "A. (-∞,-2]",
+    "B. [-2,0)",
+    "C. (0,2]",
+    "D. [2,+∞)"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）设函数f(x)=2^{x(x-a)}在区间(0,1)上单调递减，则a的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "复合函数单调性",
+    "指数函数",
+    "参数范围"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由偶函数与周期性f(-\\frac{3}{4})=f(\\frac{9}{4})=5-\\frac{9}{2}=-\\frac{1}{2}。",
+   "answer": "A",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的概念与图像特征",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-19",
+   "no": "19",
+   "options": [
+    "A. -\\frac{1}{2}",
+    "B. -\\frac{1}{4}",
+    "C. \\frac{1}{4}",
+    "D. \\frac{1}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·全国一卷）已知f(x)是定义在R上且周期为2的偶函数，当2≤x≤3时，f(x)=5-2x，则f(-\\frac{3}{4})=（　）",
+   "subject": "数学",
+   "tags": [
+    "周期性",
+    "偶函数",
+    "求值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由对称性得周期与f(0)、f(3)关系，解出a、b后求f(\\frac{9}{2})=\\frac{7}{4}。",
+   "answer": "D",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的概念与图像特征",
+    "奇偶性含参问题（由奇偶性求参数与解析式）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-20",
+   "no": "20",
+   "options": [
+    "A. -\\frac{9}{4}",
+    "B. -\\frac{3}{2}",
+    "C. \\frac{5}{2}",
+    "D. \\frac{7}{4}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·全国甲卷）设函数f(x)的定义域为R，f(x+1)为奇函数，f(x+2)为偶函数，当x∈[1,2]时，f(x)=ax²+b。若f(0)+f(3)=6，则f(\\frac{9}{2})=（　）",
+   "subject": "数学",
+   "tags": [
+    "函数对称性",
+    "奇偶性",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由偶函数得f图像关于x=\\frac{3}{4}对称、g关于x=2对称，结合导数关系得B、C正确。",
+   "answer": "BC",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的概念与图像特征",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-21",
+   "no": "21",
+   "options": [
+    "A. f(0)=0",
+    "B. g(-\\frac{1}{2})=0",
+    "C. f(-1)=f(4)",
+    "D. g(-1)=g(2)"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅰ卷）（多选）已知函数f(x)及其导函数f′(x)的定义域均为R，记g(x)=f′(x)，若f(\\frac{3}{2}-2x)，g(2+x)均为偶函数，则（　）",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "对称轴",
+    "导函数"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "赋值法求f(\\frac{1}{2})、f(-\\frac{1}{2})，再由函数方程推对称性与单调性，A、B、D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-22",
+   "no": "22",
+   "options": [
+    "A. f(-\\frac{1}{2})=0",
+    "B. f(\\frac{1}{2})=-2",
+    "C. 函数f(x-\\frac{1}{2})是偶函数",
+    "D. 函数f(x+\\frac{1}{2})是减函数"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·河南模拟）（多选）已知函数f(x)的定义域为R，且f(\\frac{1}{2})≠0，若f(x+y)+f(x)f(y)=4xy，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "赋值法",
+    "奇偶性"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "前者切线y=2x+1，与后者相切时切点横坐标-\\frac{1}{2}，代入得a=ln2。",
+   "answer": "ln2",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-23",
+   "no": "23",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·新课标Ⅰ卷）若曲线y=eˣ+x在点(0,1)处的切线也是曲线y=ln(x+1)+a的切线，则a=____。",
+   "subject": "数学",
+   "tags": [
+    "公切线",
+    "导数几何意义",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设切点横坐标x₀，过原点条件化为x₀²+ax₀-a=0，两切线需判别式a²+4a>0。",
+   "answer": "(-∞,-4)∪(0,+∞)",
+   "checkpointTags": [
+    "切线问题（在点处、过点、公切线）",
+    "导数的几何意义与切线方程",
+    "求导的综合与易错点"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅰ卷）若曲线y=(x+a)eˣ有两条过坐标原点的切线，则a的取值范围是____。",
+   "subject": "数学",
+   "tags": [
+    "过点切线",
+    "判别式",
+    "参数范围"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "分段讨论单调性，f在(0,1]递减、[1,+∞)递增，最小值f(1)=1。",
+   "answer": "1",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "函数的最大值与最小值",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）函数f(x)=|2x-1|-2lnx的最小值为____。",
+   "subject": "数学",
+   "tags": [
+    "导数单调性",
+    "最小值",
+    "绝对值"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "求导分析单调区间与极值，再逐项比较函数值，A、C、D正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "导数与单调性的关系",
+    "函数的最大值与最小值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-27",
+   "no": "27",
+   "options": [
+    "A. x=3是f(x)的极小值点",
+    "B. 当0<x<1时，f(x)<f(x²)",
+    "C. 当1<x<2时，-4<f(2x-1)<0",
+    "D. 当-1<x<0时，f(2-x)>f(x)"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·新课标Ⅰ卷）（多选）设函数f(x)=(x-1)²(x-4)，则（　）",
+   "subject": "数学",
+   "tags": [
+    "极值点",
+    "单调区间",
+    "函数比较"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "f′(x)=\\frac{ax²-bx-2c}{x³}，分子二次方程有两正根，得判别式与系数符号条件，B、C、D正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "导数与单调性的关系",
+    "求导的综合与易错点"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-28",
+   "no": "28",
+   "options": [
+    "A. bc>0",
+    "B. ab>0",
+    "C. b²+8ac>0",
+    "D. ac<0"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）（多选）若函数f(x)=alnx+\\frac{b}{x}+\\frac{c}{x²}（a≠0）既有极大值也有极小值，则（　）",
+   "subject": "数学",
+   "tags": [
+    "极值",
+    "导函数",
+    "参数条件"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "f′(x)=3x²-1有两个极值点；极值同号故一个零点；三次函数关于(0,1)中心对称；y=2x不是切线。",
+   "answer": "AC",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "利用导数研究函数的零点与方程的根",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-29",
+   "no": "29",
+   "options": [
+    "A. f(x)有两个极值点",
+    "B. f(x)有三个零点",
+    "C. 点(0,1)是曲线y=f(x)的对称中心",
+    "D. 直线y=2x是曲线y=f(x)的切线"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅰ卷）（多选）已知函数f(x)=x³-x+1，则（　）",
+   "subject": "数学",
+   "tags": [
+    "极值点",
+    "零点个数",
+    "对称中心"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "f′(x)=aeˣ-\\frac{1}{x}≥0在(1,2)恒成立，a≥\\frac{1}{xeˣ}，最大值在x=1处为e⁻¹。",
+   "answer": "C",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求导的综合与易错点",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-30",
+   "no": "30",
+   "options": [
+    "A. e²",
+    "B. e",
+    "C. e⁻¹",
+    "D. e⁻²"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）已知函数f(x)=aeˣ-lnx在区间(1,2)上单调递增，则a的最小值为（　）",
+   "subject": "数学",
+   "tags": [
+    "单调递增",
+    "恒成立",
+    "导数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "f′(0)=3，切线y=3x+1，与坐标轴围成三角形面积\\frac{1}{2}×1×\\frac{1}{3}=\\frac{1}{6}。",
+   "answer": "A",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-31",
+   "no": "31",
+   "options": [
+    "A. \\frac{1}{6}",
+    "B. \\frac{1}{3}",
+    "C. 2",
+    "D. \\frac{2}{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·全国甲卷）设函数f(x)=\\frac{eˣ+2sinx}{1+x²}，则曲线y=f(x)在点(0,1)处的切线与两坐标轴所围成的三角形的面积为（　）",
+   "subject": "数学",
+   "tags": [
+    "切线方程",
+    "三角形面积",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "a^{ln2+ln4}=a^{3ln2}=8，得a^{ln2}=2，取对数得a=e。",
+   "answer": "e",
+   "checkpointTags": [
+    "指数函数的图像与性质",
+    "对数的运算性质",
+    "指数幂的化简求值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-32",
+   "no": "32",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·宁夏内蒙古模拟）已知函数f(x)=aˣ（a>0，a≠1），若f(ln2)f(ln4)=8，则a=____。",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "对数运算",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "c<0，0<a<1<b，故c<a<b。",
+   "answer": "D",
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "对数函数的图像与性质"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-33",
+   "no": "33",
+   "options": [
+    "A. a<b<c",
+    "B. a<c<b",
+    "C. c<b<a",
+    "D. c<a<b"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·天津卷）设a=4.2^{-0.2}，b=4.2^{0.2}，c=log_{4.2}0.2，则a，b，c的大小关系为（　）",
+   "subject": "数学",
+   "tags": [
+    "指数比较",
+    "对数比较",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "sin(α+β)=sin(α-β)+2cosαsinβ=\\frac{2}{3}，cos(2α+2β)=1-2sin²(α+β)=\\frac{1}{9}。",
+   "answer": "B",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "给值求值（角的配凑）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-34",
+   "no": "34",
+   "options": [
+    "A. \\frac{7}{9}",
+    "B. \\frac{1}{9}",
+    "C. -\\frac{1}{9}",
+    "D. -\\frac{7}{9}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）已知sin(α-β)=\\frac{1}{3}，cosαsinβ=\\frac{1}{6}，则cos(2α+2β)=（　）",
+   "subject": "数学",
+   "tags": [
+    "两角和差",
+    "二倍角",
+    "角配凑"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由条件解得tanα，再用两角和正切公式得2\\sqrt{3}-1。",
+   "answer": "B",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "两角和与差的正弦、余弦、正切公式",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-35",
+   "no": "35",
+   "options": [
+    "A. 2\\sqrt{3}+1",
+    "B. 2\\sqrt{3}-1",
+    "C. \\frac{\\sqrt{3}}{2}",
+    "D. 1-\\sqrt{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·全国甲卷）已知\\frac{cosα}{cosα-sinα}=\\sqrt{3}，则tan(α+\\frac{π}{4})=（　）",
+   "subject": "数学",
+   "tags": [
+    "同角关系",
+    "两角和正切",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "sin\\frac{α}{2}=\\sqrt{\\frac{1-cosα}{2}}，化简得\\frac{\\sqrt{5}-1}{4}。",
+   "answer": "D",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "二倍角公式及其变形",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-36",
+   "no": "36",
+   "options": [
+    "A. \\frac{3-\\sqrt{5}}{8}",
+    "B. \\frac{-1+\\sqrt{5}}{8}",
+    "C. \\frac{3-\\sqrt{5}}{4}",
+    "D. \\frac{-1+\\sqrt{5}}{4}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）已知α为锐角，cosα=\\frac{1+\\sqrt{5}}{4}，则sin\\frac{α}{2}=（　）",
+   "subject": "数学",
+   "tags": [
+    "半角公式",
+    "二倍角",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "展开化简得sin(α-β)+cos(α-β)=0，tan(α-β)=-1。",
+   "answer": "C",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "三角恒等变换的综合应用",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-37",
+   "no": "37",
+   "options": [
+    "A. tan(α-β)=1",
+    "B. tan(α+β)=1",
+    "C. tan(α-β)=-1",
+    "D. tan(α+β)=-1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅱ卷）若sin(α+β)+cos(α+β)=2\\sqrt{2}cos(α+\\frac{π}{4})sinβ，则（　）",
+   "subject": "数学",
+   "tags": [
+    "两角和差",
+    "三角恒等变换",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "分子分母同除cosθ并用二倍角公式，代入tanθ=-2得\\frac{2}{5}。",
+   "answer": "C",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-38",
+   "no": "38",
+   "options": [
+    "A. -\\frac{6}{5}",
+    "B. -\\frac{2}{5}",
+    "C. \\frac{2}{5}",
+    "D. \\frac{6}{5}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）若tanθ=-2，则\\frac{sinθ(1+sin2θ)}{sinθ+cosθ}=（　）",
+   "subject": "数学",
+   "tags": [
+    "弦化切",
+    "二倍角",
+    "同角关系"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "用二倍角公式化简并结合α范围，解得tanα=\\frac{\\sqrt{15}}{15}。",
+   "answer": "A",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "同角三角函数的基本关系",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-39",
+   "no": "39",
+   "options": [
+    "A. \\frac{\\sqrt{15}}{15}",
+    "B. \\frac{\\sqrt{5}}{5}",
+    "C. \\frac{\\sqrt{5}}{3}",
+    "D. \\frac{\\sqrt{15}}{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·全国甲卷）若α∈(0,\\frac{π}{2})，tan2α=\\frac{cosα}{2-sinα}，则tanα=（　）",
+   "subject": "数学",
+   "tags": [
+    "二倍角",
+    "同角关系",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心(2,0)、半径\\sqrt{5}，点到圆心距离2\\sqrt{2}，sin\\frac{α}{2}=\\frac{\\sqrt{5}}{2\\sqrt{2}}，sinα=\\frac{\\sqrt{15}}{4}。",
+   "answer": "B",
+   "checkpointTags": [
+    "圆的切线问题",
+    "二倍角公式及其变形",
+    "直线与圆的位置关系判断"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-40",
+   "no": "40",
+   "options": [
+    "A. 1",
+    "B. \\frac{\\sqrt{15}}{4}",
+    "C. \\frac{\\sqrt{10}}{4}",
+    "D. \\frac{\\sqrt{6}}{4}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）过点(0,-2)与圆x²+y²-4x-1=0相切的两条直线的夹角为α，则sinα=（　）",
+   "subject": "数学",
+   "tags": [
+    "圆的切线",
+    "二倍角",
+    "夹角"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "半周期为\\frac{π}{2}得ω=2，结合单调性与对称轴求φ，代入得\\frac{\\sqrt{3}}{2}。",
+   "answer": "D",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "正弦、余弦函数的单调性与最值",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-41",
+   "no": "41",
+   "options": [
+    "A. -\\frac{\\sqrt{3}}{2}",
+    "B. -\\frac{1}{2}",
+    "C. \\frac{1}{2}",
+    "D. \\frac{\\sqrt{3}}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国乙卷）已知函数f(x)=sin(ωx+φ)（ω>0）在区间(\\frac{π}{6},\\frac{2π}{3})单调递增，直线x=\\frac{π}{6}和x=\\frac{2π}{3}为函数y=f(x)图像的两条相邻对称轴，则f(-\\frac{5π}{12})=（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数周期",
+    "对称轴",
+    "单调性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "f(x)=cos(2x+\\frac{π}{2})=-sin2x，作图与直线比较得3个交点。",
+   "answer": "C",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "三角函数的定义域与值域综合",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-42",
+   "no": "42",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国甲卷）函数y=f(x)的图像由函数y=cos(2x+\\frac{π}{6})的图像向左平移\\frac{π}{6}个单位长度得到，则y=f(x)的图像与直线y=\\frac{1}{2}x-\\frac{1}{2}的交点个数为（　）",
+   "subject": "数学",
+   "tags": [
+    "图像平移",
+    "交点个数",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "最大值与最小值点最小距离为半周期，\\frac{T}{2}=\\frac{π}{2}，ω=2。",
+   "answer": "B",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "正弦、余弦函数的单调性与最值",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-43",
+   "no": "43",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·北京卷）设函数f(x)=sinωx（ω>0）。已知f(x₁)=-1，f(x₂)=1，且|x₁-x₂|的最小值为\\frac{π}{2}，则ω=（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数周期",
+    "最值点",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "令t=ωx+\\frac{π}{3}，由极值点与零点个数列不等式得\\frac{13}{6}<ω≤\\frac{8}{3}。",
+   "answer": "C",
+   "checkpointTags": [
+    "三角函数性质的综合应用（含参）",
+    "正弦、余弦函数的单调性与最值",
+    "三角函数的定义域与值域综合"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-44",
+   "no": "44",
+   "options": [
+    "A. [\\frac{5}{3},\\frac{13}{6})",
+    "B. [\\frac{5}{3},\\frac{19}{6})",
+    "C. (\\frac{13}{6},\\frac{8}{3}]",
+    "D. (\\frac{13}{6},\\frac{19}{6}]"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国甲卷）设函数f(x)=sin(ωx+\\frac{π}{3})在区间(0,π)恰有三个极值点、两个零点，则ω的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "极值点个数",
+    "零点个数",
+    "参数范围"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "平移后为sin(ωx+\\frac{ωπ}{2}+\\frac{π}{3})，关于y轴对称需相位为\\frac{π}{2}+kπ，最小ω=\\frac{1}{3}。",
+   "answer": "C",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的周期性与奇偶性",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-45",
+   "no": "45",
+   "options": [
+    "A. \\frac{1}{6}",
+    "B. \\frac{1}{4}",
+    "C. \\frac{1}{3}",
+    "D. \\frac{1}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国甲卷）将函数f(x)=sin(ωx+\\frac{π}{3})（ω>0）的图像向左平移\\frac{π}{2}个单位长度后得到曲线C，若C关于y轴对称，则ω的最小值是（　）",
+   "subject": "数学",
+   "tags": [
+    "图像平移",
+    "偶函数",
+    "对称性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由对称中心得φ=\\frac{2π}{3}，逐项检验单调性、极值点、对称轴与切线，A、D正确。",
+   "answer": "AD",
+   "checkpointTags": [
+    "三角函数性质的综合应用（含参）",
+    "正弦、余弦函数的单调性与最值",
+    "导数的几何意义与切线方程"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-46",
+   "no": "46",
+   "options": [
+    "A. f(x)在区间(0,\\frac{5π}{12})单调递减",
+    "B. f(x)在区间(-\\frac{π}{12},\\frac{11π}{12})有两个极值点",
+    "C. 直线x=\\frac{7π}{6}是曲线y=f(x)的对称轴",
+    "D. 直线y=\\frac{\\sqrt{3}}{2}-x是曲线y=f(x)的切线"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅱ卷）（多选）已知函数f(x)=sin(2x+φ)（0<φ<π）的图像关于点(\\frac{2π}{3},0)中心对称，则（　）",
+   "subject": "数学",
+   "tags": [
+    "对称中心",
+    "单调性",
+    "切线"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "两零点间距为半周期得ω=2，结合图像得函数为sin(\\frac{π}{3}-2x)，亦等于cos(2x+\\frac{π}{6})。",
+   "answer": "BC",
+   "checkpointTags": [
+    "由图像求解析式",
+    "正弦、余弦函数的周期性与奇偶性",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义"
+   ],
+   "figureNote": "原题含图像/直方图，题干已转述关键坐标与数据。",
+   "id": "mock-dx11-gaokao-xuantian-100-47",
+   "matchExcluded": true,
+   "no": "47",
+   "options": [
+    "A. sin(x+\\frac{π}{3})",
+    "B. sin(\\frac{π}{3}-2x)",
+    "C. cos(2x+\\frac{π}{6})",
+    "D. cos(\\frac{5π}{6}-2x)"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2020·山东卷）（多选）函数y=sin(ωx+φ)的部分图像过点(0,1)，在x=\\frac{π}{6}处由正变负穿过x轴，在x=\\frac{2π}{3}处由负变正穿过x轴，则sin(ωx+φ)=（　）",
+   "subject": "数学",
+   "tags": [
+    "由图像求解析式",
+    "周期",
+    "诱导公式"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "化简f(x)=\\sqrt{2}sin(2x+π)=-\\sqrt{2}sin2x，逐项检验得A、C正确。",
+   "answer": "AC",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "正弦、余弦函数的周期性与奇偶性",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-48",
+   "no": "48",
+   "options": [
+    "A. 函数f(x-\\frac{π}{4})为偶函数",
+    "B. 曲线y=f(x)的对称轴为x=kπ，k∈Z",
+    "C. f(x)在区间(\\frac{π}{3},\\frac{π}{2})单调递增",
+    "D. f(x)的最小值为-2"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·河南模拟）（多选）已知函数f(x)=sin(2x+\\frac{3π}{4})+cos(2x+\\frac{3π}{4})，则（　）",
+   "subject": "数学",
+   "tags": [
+    "辅助角公式",
+    "奇偶性",
+    "单调性"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图像得A=2、周期π、φ=\\frac{π}{6}；平移后应为2sin(2x-\\frac{π}{6})，C错误，其余正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "由图像求解析式",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "figureNote": "原题含图像/直方图，题干已转述关键坐标与数据。",
+   "id": "mock-dx11-gaokao-xuantian-100-49",
+   "matchExcluded": true,
+   "no": "49",
+   "options": [
+    "A. f(x)=2sin(2x+\\frac{π}{6})",
+    "B. 若f(x₁)=f(x₂)=1，x₁≠x₂，则|x₁-x₂|的最小值为\\frac{π}{3}",
+    "C. 将函数f(x)的图像向右平移\\frac{π}{6}个单位长度得到函数g(x)=2sin2x",
+    "D. 当x∈[0,2π]时，曲线y=sinx与f(x)有4个交点"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·江苏南通模拟）（多选）已知函数f(x)=Asin(ωx+φ)（A>0，ω>0，|φ|<\\frac{π}{2}）的部分图像最高点为2、最低点为-2，图像过点(-\\frac{π}{12},0)且在x=\\frac{11π}{12}处由负变正穿过x轴，则下列结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "由图像求解析式",
+    "图像平移",
+    "交点个数"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "对称中心得b=2且ω满足周期范围，解得ω=\\frac{5}{2}，f(\\frac{π}{2})=1。",
+   "answer": "A",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "三角函数性质的综合应用（含参）",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-50",
+   "no": "50",
+   "options": [
+    "A. 1",
+    "B. \\frac{3}{2}",
+    "C. \\frac{5}{2}",
+    "D. 3"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅰ卷）记函数f(x)=sin(ωx+\\frac{π}{4})+b（ω>0）的最小正周期为T。若\\frac{2π}{3}<T<π，且y=f(x)的图像关于点(\\frac{3π}{2},2)中心对称，则f(\\frac{π}{2})=（　）",
+   "subject": "数学",
+   "tags": [
+    "周期",
+    "对称中心",
+    "求值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "作差得a_n=n+1，为等差数列；裂项求和得\\frac{25}{51}，A、D正确。",
+   "answer": "AD",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "等差数列的定义与通项公式",
+    "裂项相消法"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-51",
+   "no": "51",
+   "options": [
+    "A. a₁=2",
+    "B. 数列{a_n}是等比数列",
+    "C. S_n，S_{2n}，S_{3n}构成等差数列",
+    "D. 数列{\\frac{1}{a_n·a_{n+1}}}前100项和为\\frac{25}{51}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·湖北武汉二模）（多选）已知数列{a_n}满足a₁+2a₂+…+2^{n-1}a_n=n·2^n，{a_n}的前n项和为S_n，则（　）",
+   "subject": "数学",
+   "tags": [
+    "数列通项",
+    "裂项相消",
+    "前n项和"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "公差为负，a₁₆>0>a₁₇，S_n在n=16最大；a₃+a₃₀=a₁₆+a₁₇<0，S₃₁<0、S₃₀>0?由条件得最小正值在n=31。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列前 n 项和的最值",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-52",
+   "no": "52",
+   "options": [
+    "A. a₁>0",
+    "B. a₁₆+a₁₇>0",
+    "C. 当n=16时，S_n取得最大值",
+    "D. S_n取得最小正值时n为31"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2026·四川成都二模）（多选）已知等差数列{a_n}的前n项和S_n存在最大值，且a₃+a₃₀<0，a₁₆a₁₇<0，则（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和最值",
+    "符号判断"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由S₃、S₅解得a₁=5、d=-2，S₆=-15。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的前 n 项和公式",
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-53",
+   "no": "53",
+   "options": [
+    "A. -20",
+    "B. -15",
+    "C. -10",
+    "D. -5"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·全国二卷）记S_n为等差数列{a_n}的前n项和。若S₃=6，S₅=-5，则S₆=（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列求和",
+    "通项公式",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由S₅=S₁₀与a₅=1列方程组解得a₁=\\frac{7}{3}。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的前 n 项和公式",
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-54",
+   "no": "54",
+   "options": [
+    "A. \\frac{7}{2}",
+    "B. \\frac{7}{3}",
+    "C. -\\frac{1}{3}",
+    "D. -\\frac{7}{11}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·全国甲卷）记S_n为等差数列{a_n}的前n项和，已知S₅=S₁₀，a₅=1，则a₁=（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列求和",
+    "方程组",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设公差d，由a₄²=a₃a₆解得d=2，a₁₀=16。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差与等比的综合问题",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-55",
+   "no": "55",
+   "options": [
+    "A. -20",
+    "B. -18",
+    "C. 16",
+    "D. 18"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·北京卷）已知{a_n}是公差不为零的等差数列，a₁=-2，若a₃，a₄，a₆成等比数列，则a₁₀=（　）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比中项",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由等比数列求和性质解得公比与S₂，进而S₈=-85。",
+   "answer": "C",
+   "checkpointTags": [
+    "等比数列的前 n 项和公式",
+    "等比数列的定义与通项公式",
+    "等差与等比的综合问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-56",
+   "no": "56",
+   "options": [
+    "A. 120",
+    "B. 85",
+    "C. -85",
+    "D. -120"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）记S_n为等比数列{a_n}的前n项和，若S₄=-5，S₆=21S₂，则S₈=（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列求和",
+    "性质",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "列方程组解得a₁=96、q=\\frac{1}{2}，a₆=3。",
+   "answer": "D",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "等差与等比的综合问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-57",
+   "no": "57",
+   "options": [
+    "A. 14",
+    "B. 12",
+    "C. 6",
+    "D. 3"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国乙卷）已知等比数列{a_n}的前3项和为168，a₂-a₅=42，则a₆=（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "通项公式",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "N={x|x≤-2或x≥3}，与M交集为{-2}。",
+   "answer": "C",
+   "checkpointTags": [
+    "一元二次不等式的标准解法",
+    "三个“二次”之间的关系",
+    "并集与交集"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-58",
+   "no": "58",
+   "options": [
+    "A. {-2,-1,0,1}",
+    "B. {0,1,2}",
+    "C. {-2}",
+    "D. {2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）已知集合M={-2,-1,0,1,2}，N={x|x²-x-6≥0}，则M∩N=（　）",
+   "subject": "数学",
+   "tags": [
+    "一元二次不等式",
+    "集合交集",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设底面半径r，由侧面积相等得母线长2r，结合高3解得r=\\sqrt{3}，体积3\\sqrt{3}π。",
+   "answer": "B",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-59",
+   "no": "59",
+   "options": [
+    "A. 2\\sqrt{3}π",
+    "B. 3\\sqrt{3}π",
+    "C. 6\\sqrt{3}π",
+    "D. 9\\sqrt{3}π"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·新课标Ⅰ卷）已知圆柱和圆锥的底面半径相等，侧面积相等，且它们的高均为3，则圆锥的体积为（　）",
+   "subject": "数学",
+   "tags": [
+    "圆柱圆锥",
+    "侧面积",
+    "体积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "上下底面外接圆半径分别为3、4，设球心到下底面距离x列方程得球半径5，表面积100π。",
+   "answer": "A",
+   "checkpointTags": [
+    "球的表面积与体积",
+    "柱、锥、台的表面积与体积",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-60",
+   "no": "60",
+   "options": [
+    "A. 100π",
+    "B. 128π",
+    "C. 144π",
+    "D. 192π"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅱ卷）已知正三棱台的高为1，上、下底面边长分别为3\\sqrt{3}和4\\sqrt{3}，其顶点都在同一球面上，则该球的表面积为（　）",
+   "subject": "数学",
+   "tags": [
+    "棱台外接球",
+    "球表面积",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设高h，底面为正方形时面积最大，体积关于h求最大值，得h=\\frac{\\sqrt{3}}{3}。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "球的表面积与体积",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-61",
+   "no": "61",
+   "options": [
+    "A. \\frac{1}{3}",
+    "B. \\frac{1}{2}",
+    "C. \\frac{\\sqrt{3}}{3}",
+    "D. \\frac{\\sqrt{2}}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国乙卷）已知球O的半径为1，四棱锥的顶点为O，底面的四个顶点均在球O的球面上，则当该四棱锥的体积最大时，其高为（　）",
+   "subject": "数学",
+   "tags": [
+    "四棱锥体积",
+    "球",
+    "最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "AB=3\\sqrt{3}，由△PAB面积求高与母线，得圆锥高2，体积6π。",
+   "answer": "B",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-62",
+   "no": "62",
+   "options": [
+    "A. π",
+    "B. 6π",
+    "C. 3π",
+    "D. 3\\sqrt{6}π"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国乙卷）已知圆锥PO的底面半径为3，O为底面圆心，PA，PB为圆锥的母线，∠AOB=120°，若△PAB的面积等于\\frac{9\\sqrt{3}}{4}，则该圆锥的体积为（　）",
+   "subject": "数学",
+   "tags": [
+    "圆锥体积",
+    "母线",
+    "三角形面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由侧面积比得底面半径比与圆心角关系，再求高之比，体积比\\sqrt{10}。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-63",
+   "no": "63",
+   "options": [
+    "A. \\sqrt{5}",
+    "B. 2\\sqrt{2}",
+    "C. \\sqrt{10}",
+    "D. \\frac{5\\sqrt{10}}{4}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国甲卷）甲、乙两个圆锥的母线长相等，侧面展开图的圆心角之和为2π，侧面积分别为S_甲和S_乙，体积分别为V_甲和V_乙。若\\frac{S_甲}{S_乙}=2，则\\frac{V_甲}{V_乙}=（　）",
+   "subject": "数学",
+   "tags": [
+    "圆锥侧面展开",
+    "体积比",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "底面周长4π等于半圆弧长πl，母线l=4。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-64",
+   "no": "64",
+   "options": [
+    "A. 2",
+    "B. 2\\sqrt{2}",
+    "C. 4",
+    "D. 4\\sqrt{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）已知圆锥的底面半径为2，其侧面展开图为一个半圆，则该圆锥的母线长为（　）",
+   "subject": "数学",
+   "tags": [
+    "圆锥展开图",
+    "母线长",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "半径1、高\\sqrt{3}，体积\\frac{1}{3}π·1²·\\sqrt{3}=\\frac{\\sqrt{3}}{3}π。",
+   "answer": "A",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-65",
+   "no": "65",
+   "options": [
+    "A. \\frac{\\sqrt{3}}{3}π",
+    "B. π",
+    "C. 2π",
+    "D. 3π"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·宁夏内蒙古模拟）底面直径和母线长均为2的圆锥的体积为（　）",
+   "subject": "数学",
+   "tags": [
+    "圆锥体积",
+    "母线",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两圆台高分别为\\sqrt{3}(r₂-r₁)、2\\sqrt{2}(r₂-r₁)，底面积相同，体积比等于高之比\\frac{\\sqrt{6}}{4}。",
+   "answer": "\\frac{\\sqrt{6}}{4}",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-66",
+   "no": "66",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·全国甲卷）已知圆台甲、乙的上底面半径均为r₁，下底面半径均为r₂，圆台的母线长分别为2(r₂-r₁)，3(r₂-r₁)，则圆台甲与乙的体积之比为____。",
+   "subject": "数学",
+   "tags": [
+    "圆台体积",
+    "高",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "逐项用线面平行、垂直判定与性质检验，只有C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "直线与平面垂直的判定与性质",
+    "平面与平面垂直的判定与性质"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-68",
+   "no": "68",
+   "options": [
+    "A. 若m∥α，n⊂α，则m∥n",
+    "B. 若m⊥α，m⊥β，则α⊥β",
+    "C. 若m∥α，m⊥β，则α⊥β",
+    "D. 若m⊂α，α⊥β，则m⊥β"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·天津卷）若m为直线，α，β为两个平面，则下列结论中正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "线面垂直",
+    "面面垂直"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "用线面位置关系逐项判断，①③为真，②④可举反例。",
+   "answer": "A",
+   "checkpointTags": [
+    "空间关系的概念辨析",
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "垂直关系的证明综合"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-69",
+   "no": "69",
+   "options": [
+    "A. ①③",
+    "B. ②④",
+    "C. ①②③",
+    "D. ①③④"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·全国甲卷）设α、β为两个平面，m、n为两条直线，且α∩β=m。下述四个命题：①若m∥n，则n∥α或n∥β；②若m⊥n，则n⊥α或n⊥β；③若n∥α且n∥β，则m∥n；④若n与α，β所成的角相等，则m⊥n。其中所有真命题的编号是（　）",
+   "subject": "数学",
+   "tags": [
+    "线面关系",
+    "命题判断",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "用空间向量或几何法求异面直线角与线面角，A、B、D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "直线与平面所成的角",
+    "空间关系的概念辨析"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-70",
+   "no": "70",
+   "options": [
+    "A. 直线BC₁与DA₁所成的角为90°",
+    "B. 直线BC₁与CA₁所成的角为90°",
+    "C. 直线BC₁与平面BB₁D₁D所成的角为45°",
+    "D. 直线BC₁与平面ABCD所成的角为45°"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅰ卷）（多选）已知正方体ABCD-A₁B₁C₁D₁，则（　）",
+   "subject": "数学",
+   "tags": [
+    "异面直线角",
+    "线面角",
+    "正方体"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "EF⊥BD且EF⊥BB₁可得EF⊥平面BDD₁，故平面B₁EF⊥平面BDD₁。",
+   "answer": "A",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-71",
+   "no": "71",
+   "options": [
+    "A. 平面B₁EF⊥平面BDD₁",
+    "B. 平面B₁EF⊥平面A₁BD",
+    "C. 平面B₁EF∥平面A₁AC",
+    "D. 平面B₁EF∥平面A₁C₁D"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国乙卷）在正方体ABCD-A₁B₁C₁D₁中，E，F分别为AB，BC的中点，则（　）",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "正方体",
+    "线面垂直"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "离心率得渐近线斜率±2，圆心到渐近线距离\\frac{1}{\\sqrt{5}}，弦长2\\sqrt{1-\\frac{1}{5}}=\\frac{4\\sqrt{5}}{5}。",
+   "answer": "D",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "圆的弦长问题（几何法与弦长公式）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-72",
+   "no": "72",
+   "options": [
+    "A. \\frac{\\sqrt{5}}{5}",
+    "B. \\frac{2\\sqrt{5}}{5}",
+    "C. \\frac{3\\sqrt{5}}{5}",
+    "D. \\frac{4\\sqrt{5}}{5}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国甲卷）已知双曲线C:\\frac{x²}{a²}-\\frac{y²}{b²}=1（a>0，b>0）的离心率为\\sqrt{5}，C的一条渐近线与圆(x-2)²+(y-3)²=1交于A，B两点，则|AB|=（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "圆的弦长",
+    "离心率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心到直线AB距离与半径比较得距离范围；∠PBA最值在PB与圆相切时取得，|PB|=3\\sqrt{2}。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "直线与圆的最值问题（距离、斜率、截面积）",
+    "圆的切线问题",
+    "直线与圆的位置关系判断"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-73",
+   "no": "73",
+   "options": [
+    "A. 点P到直线AB的距离小于10",
+    "B. 点P到直线AB的距离大于2",
+    "C. 当∠PBA最小时，|PB|=3\\sqrt{2}",
+    "D. 当∠PBA最大时，|PB|=3\\sqrt{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）（多选）已知点P在圆(x-5)²+(y-5)²=16上，点A(4,0)、B(0,2)，则（　）",
+   "subject": "数学",
+   "tags": [
+    "点到直线距离",
+    "圆的切线",
+    "最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心到直线距离2，距离为1的点有2个需1<r<3。",
+   "answer": "B",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "点与圆的位置关系",
+    "直线与圆的最值问题（距离、斜率、截面积）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-74",
+   "no": "74",
+   "options": [
+    "A. (0,1)",
+    "B. (1,3)",
+    "C. (3,+∞)",
+    "D. (0,+∞)"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·全国一卷）已知圆x²+(y+2)²=r²（r>0）上到直线y=\\sqrt{3}x+2的距离为1的点有且仅有2个，则r的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "距离",
+    "参数范围"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "化为标准形式逐项判断，B中半径应为\\frac{1}{\\sqrt{n}}，其余正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "椭圆的定义与标准方程",
+    "双曲线的定义与标准方程"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-75",
+   "no": "75",
+   "options": [
+    "A. 若m>n>0，则C是椭圆，其焦点在y轴上",
+    "B. 若m=n>0，则C是圆，其半径为\\sqrt{n}",
+    "C. 若mn<0，则C是双曲线，其渐近线方程为y=±\\sqrt{-\\frac{m}{n}}x",
+    "D. 若m=0，n>0，则C是两条直线"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2020·山东卷）（多选）已知曲线C:mx²+ny²=1。（　）",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线分类",
+    "椭圆",
+    "双曲线"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由BF方程得F(1,0)、p=2，B在准线x=-1上得B(-1,4)，A纵坐标4、横坐标4，|AF|=5。",
+   "answer": "C",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "焦点弦与焦半径公式"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-76",
+   "no": "76",
+   "options": [
+    "A. 3",
+    "B. 4",
+    "C. 5",
+    "D. 6"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·全国二卷）设抛物线C:y²=2px（p>0）的焦点为F，点A在C上，过A作C的准线的垂线，垂足为B。若直线BF的方程为y=-2x+2，则|AF|=（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "准线",
+    "焦半径"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "e₂=\\frac{\\sqrt{3}}{2}，e₁=\\frac{1}{2}，由e₁²=1-\\frac{1}{a²}解得a=\\frac{2\\sqrt{3}}{3}。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "椭圆的定义与标准方程",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-77",
+   "no": "77",
+   "options": [
+    "A. \\frac{2\\sqrt{3}}{3}",
+    "B. \\sqrt{2}",
+    "C. \\sqrt{3}",
+    "D. \\sqrt{6}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅰ卷）设椭圆C₁:\\frac{x²}{a²}+y²=1（a>1），C₂:\\frac{x²}{4}+y²=1的离心率分别为e₁，e₂。若e₂=\\sqrt{3}e₁，则a=（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆离心率",
+    "标准方程",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "结合抛物线定义与双曲线定义列方程，解得e=2。",
+   "answer": "A",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "抛物线的定义与标准方程",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-78",
+   "no": "78",
+   "options": [
+    "A. 2",
+    "B. \\sqrt{5}",
+    "C. \\frac{\\sqrt{2}+1}{2}",
+    "D. \\frac{\\sqrt{5}+1}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·天津卷）双曲线\\frac{x²}{a²}-\\frac{y²}{b²}=1（a>0，b>0）的左、右焦点分别为F₁，F₂，以右焦点F₂为焦点的抛物线y²=2px（p>0）与双曲线交于第一象限的点P，若|PF₁|+|PF₂|=3|F₁F₂|，则双曲线的离心率e=（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线定义",
+    "抛物线定义",
+    "离心率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "面积比等于F₁、F₂到直线距离比，解得m=-\\frac{\\sqrt{2}}{3}。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "椭圆的焦点三角形"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-79",
+   "no": "79",
+   "options": [
+    "A. \\frac{2}{3}",
+    "B. \\frac{\\sqrt{2}}{3}",
+    "C. -\\frac{\\sqrt{2}}{3}",
+    "D. -\\frac{2}{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·新课标Ⅱ卷）已知椭圆C:\\frac{x²}{3}+y²=1的左、右焦点分别为F₁，F₂，直线y=x+m与C交于A，B两点，若△F₁AB面积是△F₂AB面积的2倍，则m=（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "直线与椭圆",
+    "面积比"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由双曲线定义求2a=4，c=4，离心率2。",
+   "answer": "C",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "离心率的求值与范围问题",
+    "双曲线的几何性质与渐近线"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-80",
+   "no": "80",
+   "options": [
+    "A. 4",
+    "B. 3",
+    "C. 2",
+    "D. \\sqrt{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·全国甲卷）已知双曲线的两个焦点分别为(0,4)，(0,-4)，点(-6,4)在该双曲线上，则该双曲线的离心率为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线定义",
+    "离心率",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "|MF₁|+|MF₂|=6，由基本不等式乘积最大9。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-81",
+   "no": "81",
+   "options": [
+    "A. 13",
+    "B. 12",
+    "C. 9",
+    "D. 6"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）已知F₁，F₂是椭圆C:\\frac{x²}{9}+\\frac{y²}{4}=1的两个焦点，点M在C上，则|MF₁|·|MF₂|的最大值为（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "基本不等式",
+    "最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由椭圆定义与余弦定理求|PF₁|、|PF₂|，再用中线长公式得|OP|=\\frac{\\sqrt{30}}{2}。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的焦点三角形",
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-82",
+   "no": "82",
+   "options": [
+    "A. \\frac{\\sqrt{13}}{2}",
+    "B. \\frac{\\sqrt{30}}{2}",
+    "C. \\frac{\\sqrt{14}}{2}",
+    "D. \\frac{\\sqrt{35}}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国甲卷）设O为坐标原点，F₁，F₂为椭圆C:\\frac{x²}{9}+\\frac{y²}{6}=1的两个焦点，点P在C上，cos∠F₁PF₂=\\frac{3}{5}，则|OP|=（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆焦点三角形",
+    "余弦定理",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设P(x₀,y₀)，斜率之积化简得\\frac{b²}{a²}=\\frac{1}{4}，离心率\\frac{\\sqrt{3}}{2}。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "椭圆的定义与标准方程",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-83",
+   "no": "83",
+   "options": [
+    "A. \\frac{\\sqrt{3}}{2}",
+    "B. \\frac{\\sqrt{2}}{2}",
+    "C. \\frac{1}{2}",
+    "D. \\frac{1}{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国甲卷）椭圆C:\\frac{x²}{a²}+\\frac{y²}{b²}=1（a>b>0）的左顶点为A，点P，Q均在C上，且关于y轴对称。若直线AP，AQ的斜率之积为\\frac{1}{4}，则C的离心率为（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆离心率",
+    "斜率之积",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由椭圆定义与勾股定理列方程组，乘积为2。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-84",
+   "no": "84",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 4",
+    "D. 5"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2023·全国甲卷）设F₁，F₂为椭圆C:\\frac{x²}{5}+y²=1的两个焦点，点P在C上，若\\overrightarrow{PF₁}·\\overrightarrow{PF₂}=0，则|PF₁|·|PF₂|=（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "向量垂直",
+    "焦点三角形"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由离心率与数量积条件解得a²=9、b²=8。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-85",
+   "no": "85",
+   "options": [
+    "A. \\frac{x²}{18}+\\frac{y²}{16}=1",
+    "B. \\frac{x²}{9}+\\frac{y²}{8}=1",
+    "C. \\frac{x²}{3}+\\frac{y²}{2}=1",
+    "D. \\frac{x²}{2}+y²=1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国甲卷）已知椭圆C:\\frac{x²}{a²}+\\frac{y²}{b²}=1（a>b>0）的离心率为\\frac{1}{3}，A₁，A₂分别为C的左、右顶点，B为C的上顶点。若\\overrightarrow{BA₁}·\\overrightarrow{BA₂}=-1，则C的方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "离心率",
+    "数量积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "结合椭圆定义与余弦定理求a²=3、b²=2。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-86",
+   "no": "86",
+   "options": [
+    "A. \\frac{x²}{2}+y²=1",
+    "B. \\frac{x²}{3}+\\frac{y²}{2}=1",
+    "C. \\frac{x²}{4}+\\frac{y²}{3}=1",
+    "D. \\frac{x²}{5}+\\frac{y²}{4}=1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2019·全国Ⅰ卷）已知椭圆C的焦点为F₁(-1,0)，F₂(1,0)，过F₂的直线与C交于A，B两点。若|AF₂|=2|F₂B|，|AB|=|BF₁|，则C的方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "焦点弦",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由圆与渐近线交点坐标及角度条件求离心率，逐项检验A、C、D正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率的求值与范围问题",
+    "双曲线的定义与标准方程"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-87",
+   "no": "87",
+   "options": [
+    "A. ∠A₁MA₂=\\frac{π}{6}",
+    "B. |MA₁|=2|MA₂|",
+    "C. C的离心率为\\sqrt{13}",
+    "D. 当a=2时，四边形NA₁MA₂的面积为8\\sqrt{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·全国二卷）（多选）双曲线C:\\frac{x²}{a²}-\\frac{y²}{b²}=1（a>0，b>0）的左、右焦点分别为F₁、F₂，左、右顶点分别为A₁、A₂，以F₁F₂为直径的圆与C的一条渐近线交于M，N两点，且∠NA₁M=\\frac{5π}{6}，则（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "离心率",
+    "圆"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "准线x=-1与圆相切；共线时求P坐标得|PQ|=\\sqrt{15}；逐项坐标验证A、B、D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "圆的切线问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-88",
+   "no": "88",
+   "options": [
+    "A. l与圆A相切",
+    "B. 当P，A，B三点共线时，|PQ|=\\sqrt{15}",
+    "C. 当|PB|=2时，PA⊥AB",
+    "D. 满足|PA|=|PB|的点P有且仅有2个"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·新课标Ⅱ卷）（多选）抛物线C:y²=4x的准线为l，P为C上的动点，过P作圆A:x²+(y-4)²=1的一条切线，Q为切点，过P作l的垂线，垂足为B，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线准线",
+    "圆的切线",
+    "动点"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由A得p=\\frac{1}{2}、准线y=-\\frac{1}{4}；联立直线与抛物线用韦达定理逐项检验B、C、D正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-90",
+   "no": "90",
+   "options": [
+    "A. C的准线为y=-1",
+    "B. 直线AB与C相切",
+    "C. \\overrightarrow{OP}·\\overrightarrow{OQ}>|\\overrightarrow{OA}|²",
+    "D. |BP|·|BQ|>|BA|²"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅰ卷）（多选）已知O为坐标原点，点A(1,1)在抛物线C:x²=2py（p>0）上，过点B(0,-1)的直线交C于P，Q两点，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线方程",
+    "韦达定理",
+    "向量数量积"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "p=4；|MF|等于M到准线距离不小于2；圆半径|MF|等于到准线距离故相切；D中面积为4\\sqrt{3}。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "焦点弦与焦半径公式"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-91",
+   "no": "91",
+   "options": [
+    "A. p=4",
+    "B. |MF|≥|OF|",
+    "C. 以M为圆心且过F的圆与C的准线相切",
+    "D. 当∠OFM=120°时，△OFM的面积为2\\sqrt{3}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·宁夏内蒙古模拟）（多选）已知F(2,0)是抛物线C:y²=2px的焦点，M是C上的点，O为坐标原点。则（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "准线",
+    "焦半径"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由|AF|=|AM|求A坐标与直线斜率，联立求B逐项检验A、C、D正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "抛物线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-92",
+   "no": "92",
+   "options": [
+    "A. 直线AB的斜率为2\\sqrt{6}",
+    "B. |OB|=|OF|",
+    "C. |AB|>4|OF|",
+    "D. ∠OAM+∠OBM<180°"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅱ卷）（多选）已知O为坐标原点，过抛物线C:y²=2px（p>0）焦点F的直线与C交于A，B两点，其中A在第一象限，点M(p,0)，若|AF|=|AM|，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点弦",
+    "斜率",
+    "韦达定理"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "|AF₂|=5，由双曲线定义2a=13-5=8，a=4；通径\\frac{2b²}{a}=10得b²=20，c=6，离心率\\frac{3}{2}。",
+   "answer": "\\frac{3}{2}",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-93",
+   "no": "93",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2024·新课标Ⅰ卷）设双曲线C:\\frac{x²}{a²}-\\frac{y²}{b²}=1（a>0，b>0）的左右焦点分别为F₁、F₂，过F₂作平行于y轴的直线交C于A，B两点，若|F₁A|=13，|AB|=10，则C的离心率为____。",
+   "subject": "数学",
+   "tags": [
+    "双曲线定义",
+    "通径",
+    "离心率"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "P(\\frac{p}{2},p)，由PQ⊥OP列方程得p=3，准线x=-\\frac{3}{2}。",
+   "answer": "x=-\\frac{3}{2}",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-94",
+   "no": "94",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2021·新高考全国Ⅰ卷）已知O为坐标原点，抛物线C:y²=2px（p>0）的焦点为F，P为C上一点，PF与x轴垂直，Q为x轴上一点，且PQ⊥OP，若|FQ|=6，则C的准线方程为____。",
+   "subject": "数学",
+   "tags": [
+    "抛物线准线",
+    "向量垂直",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "结合切线几何关系、双曲线定义与余弦定理，离心率有\\frac{\\sqrt{5}}{2}与\\frac{\\sqrt{13}}{2}两解。",
+   "answer": "AC",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "离心率的求值与范围问题",
+    "双曲线的几何性质与渐近线"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-95",
+   "no": "95",
+   "options": [
+    "A. \\frac{\\sqrt{5}}{2}",
+    "B. \\frac{3}{2}",
+    "C. \\frac{\\sqrt{13}}{2}",
+    "D. \\frac{\\sqrt{17}}{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·全国乙卷）（多选）双曲线C的两个焦点为F₁，F₂，以C的实轴为直径的圆记为D，过F₁作D的切线与C交于M，N两点，且cos∠F₁NF₂=\\frac{3}{5}，则C的离心率为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线离心率",
+    "切线",
+    "余弦定理"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由面积和1得a=0.005；众数估值75；第25百分位数67.5；平均数估值76.5。",
+   "answer": "C",
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法"
+   ],
+   "figureNote": "原题含图像/直方图，题干已转述关键坐标与数据。",
+   "id": "mock-dx11-gaokao-xuantian-100-96",
+   "matchExcluded": true,
+   "no": "96",
+   "options": [
+    "A. a=0.05",
+    "B. 评分的众数估值为70",
+    "C. 评分的第25百分位数估值为67.5",
+    "D. 评分的平均数估值为76"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2025·湖北武汉二模）某批产品检验后的评分频率分布直方图数据如下：评分区间[50,60)、[60,70)、[70,80)、[80,90)、[90,100]的频率与组距之比依次为2a、4a、6a、5a、3a。下列说法中正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "百分位数",
+    "平均数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "P(X>2.5)=0.5-0.36=0.14。",
+   "answer": "0.14",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "正态曲线与正态分布",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-97",
+   "no": "97",
+   "options": [],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2022·新高考全国Ⅱ卷）已知随机变量X服从正态分布N(2,σ²)，且P(2<X≤2.5)=0.36，则P(X>2.5)=____。",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "对称性",
+    "选填练习"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "令x=1得系数和1，a₀=32，所求为1-32=-31。",
+   "answer": "C",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "求特定项与特定项的系数"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-98",
+   "no": "98",
+   "options": [
+    "A. 32",
+    "B. 31",
+    "C. -31",
+    "D. 1"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2026·湖北一模）已知(2-x)⁵=a₀+a₁x+a₂x²+a₃x³+a₄x⁴+a₅x⁵，则a₁+a₂+a₃+a₄+a₅=（　）",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "赋值法",
+    "系数和"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两部分分别贡献x·C₅³x²y³与\\frac{y²}{x}·C₅¹x⁴y，系数10+5=15。",
+   "answer": "C",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数",
+    "赋值法求系数和"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-99",
+   "no": "99",
+   "options": [
+    "A. 5",
+    "B. 10",
+    "C. 15",
+    "D. 20"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2020·全国Ⅰ卷）(x+\\frac{y²}{x})(x+y)⁵的展开式中x³y³的系数为（　）",
+   "subject": "数学",
+   "tags": [
+    "二项式展开",
+    "特定项系数",
+    "选填练习"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由基本不等式与指数、对数单调性逐项检验，C应为≤-2，A、B、D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式及其几何解释",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-dx11-gaokao-xuantian-100-100",
+   "no": "100",
+   "options": [
+    "A. a²+b²≥\\frac{1}{2}",
+    "B. 2^{a-b}>\\frac{1}{2}",
+    "C. log₂a+log₂b≥-2",
+    "D. \\sqrt{a}+\\sqrt{b}≤\\sqrt{2}"
+   ],
+   "paperId": "mock-dx11-gaokao-xuantian-100",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高考数学选填补救练习100题",
+   "stem": "（2020·山东卷）（多选）已知a>0，b>0，且a+b=1，则（　）",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "指数函数",
+    "对数函数"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}

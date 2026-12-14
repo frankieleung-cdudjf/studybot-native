@@ -1,0 +1,583 @@
+{
+ "answerNote": "原卷附参考答案，逐题独立求解与原答案双验一致；无跳过题，共19题。结构图、装置图、流程图均已在题干转述要点并标注 figureNote 与 matchExcluded。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx11-chem-beijing-haidian-2023-final",
+  "province": "北京",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "多条谱线源于能级精细结构与电子云概率分布，量子力学模型可较好解释；与原卷答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "基态与激发态、原子光谱的成因 *",
+    "轨道表示式的书写",
+    "电子排布式与轨道表示式的正误判断"
+   ],
+   "figureNote": "原子光谱图已转述为多条分立谱线。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-01",
+   "matchExcluded": true,
+   "no": "1",
+   "options": [
+    "A. “葡萄干布丁”模型",
+    "B. 卢瑟福核式模型",
+    "C. 玻尔模型",
+    "D. 量子力学模型"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "实验证据推动了人类对原子结构认识的不断深化。下列可以较好地解释“钠原子中处于 $n=6$ 的状态上的核外电子跃迁到 $n=3$ 的状态，会产生多条谱线”的原子结构模型是（谱线图显示 $n=6\\to n=3$ 对应多条分立谱线）",
+   "subject": "化学",
+   "tags": [
+    "原子结构模型",
+    "原子光谱",
+    "能级跃迁"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "基态碳 $2p$ 电子应分占两个轨道且自旋平行（洪特规则），C 违反；与原卷答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "基态与激发态、原子光谱的成因 *",
+    "轨道表示式的书写",
+    "电子排布式与轨道表示式的正误判断"
+   ],
+   "figureNote": "空间填充模型与轨道表示式已用文字转述。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-02",
+   "matchExcluded": true,
+   "no": "2",
+   "options": [
+    "A. 乙炔的结构式：$\\mathrm{H-C\\equiv C-H}$",
+    "B. 苯酚的空间填充模型：苯环碳骨架连羟基氧（红色球）",
+    "C. 基态碳原子的轨道表示式：$1s$、$2s$ 各一对反向电子，$2p$ 三个轨道中第一个有一对反向电子、其余两个为空",
+    "D. 过氧化钠的电子式：$\\mathrm{Na^{+}[\\colon\\overset{\\cdot\\cdot}{O}-\\overset{\\cdot\\cdot}{O}\\colon]^{2-}Na^{+}}$"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "下列化学用语或图示不正确的是",
+   "subject": "化学",
+   "tags": [
+    "轨道表示式",
+    "洪特规则",
+    "电子式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电负性差最大（$3.5-0.9$）最易形成离子键；与原卷答案一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "离子键与离子化合物",
+    "共价键与共价化合物"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-03",
+   "no": "3",
+   "options": [
+    "A. X 和 W",
+    "B. X 和 Z",
+    "C. X 和 Y",
+    "D. Y 和 Z"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "元素 X、Y、Z、W 的电负性依次为 $3.5,2.5,2.1,0.9$。其中，两种元素的原子最易形成离子键的是",
+   "subject": "化学",
+   "tags": [
+    "电负性",
+    "离子键",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\mathrm{H_2SO_3}$ 中硫不是最高价，不能用最高价含氧酸酸性递变解释；与原卷答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "最高价氧化物对应水化物的酸碱性与气态氢化物的稳定性",
+    "周期律的综合推断题"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-04",
+   "no": "4",
+   "options": [
+    "A. 电负性：$\\mathrm{N<O<F}$",
+    "B. 碱性：$\\mathrm{Al(OH)_3<Mg(OH)_2<NaOH}$",
+    "C. 稳定性：$\\mathrm{HI<HBr<HCl}$",
+    "D. 酸性：$\\mathrm{H_2SiO_3<H_2SO_3<HClO_4}$"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "下列事实不能用元素周期律解释的是",
+   "subject": "化学",
+   "tags": [
+    "元素周期律",
+    "酸性比较",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "碘升华破坏分子间范德华力；冰融化主要破坏氢键；与原卷答案一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "范德华力及其对熔沸点的影响",
+    "氢键的形成条件与表示（X—H…Y）",
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-05",
+   "no": "5",
+   "options": [
+    "A. 碘单质的升华",
+    "B. $\\mathrm{NaCl}$ 溶于水",
+    "C. 冰融化成水",
+    "D. $\\mathrm{NH_4Cl}$ 受热分解"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "下列物质的变化，破坏的作用主要是范德华力的是",
+   "subject": "化学",
+   "tags": [
+    "范德华力",
+    "氢键",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\mathrm{NaOH}$ 会使乙酸乙酯水解，不能替代；与原卷答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "酯化反应（乙酸乙酯的制备实验：浓硫酸作用、饱和 Na₂CO₃ 作用）",
+    "酯的结构与水解（酸性条件可逆、碱性条件完全）",
+    "乙酸乙酯制备与水解的综合实验"
+   ],
+   "figureNote": "制备装置已转述为加热试管加导管通入饱和碳酸钠溶液。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-06",
+   "matchExcluded": true,
+   "no": "6",
+   "options": [
+    "A. 试剂 a 为无水乙醇、冰醋酸和浓硫酸的混合物",
+    "B. 沸石的作用是防止暴沸",
+    "C. 可用 $\\mathrm{NaOH}$ 溶液替代饱和 $\\mathrm{Na_2CO_3}$ 溶液",
+    "D. 右侧试管中的乙酸乙酯可用分液的方法分离出来"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "某小组同学利用装置制备乙酸乙酯：试管中试剂 a 与沸石加热，蒸气经导管通入盛饱和 $\\mathrm{Na_2CO_3}$ 溶液的试管。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "乙酸乙酯制备",
+    "饱和碳酸钠",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "溴连在碳碳双键碳上且相邻碳无氢，不能发生消去反应；与原卷答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "按官能团分类与常见官能团的识别",
+    "官能团决定性质的认识方法",
+    "有机推断题的突破口（反应条件、特殊颜色与沉淀、定量关系）"
+   ],
+   "figureNote": "结构简式已按杂环原子顺序转述。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-07",
+   "matchExcluded": true,
+   "no": "7",
+   "options": [
+    "A. 分子式为 $\\mathrm{C_{10}H_8BrN_3O}$",
+    "B. 能与 $\\mathrm{NaOH}$ 溶液反应",
+    "C. 能与酸性 $\\mathrm{KMnO_4}$ 溶液反应",
+    "D. 能发生消去反应"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "溴匹立明用于治疗膀胱癌，毒副作用小，其结构为：苯环连在六元杂环的碳上，杂环依次含 $\\mathrm{C=N-C(NH_2)-NH-C(=O)-C(Br)=}$ 并闭环。下列关于溴匹立明的说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "官能团性质",
+    "消去反应",
+    "分子式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 未中和酸；C 碳碳双键也能使酸性高锰酸钾褪色；D 为盐析；与原卷答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "糖类（葡萄糖、蔗糖、淀粉、纤维素的组成与水解）",
+    "卤代烃中卤素原子的检验（先水解、酸化、再加 AgNO₃）",
+    "蛋白质的性质（盐析、变性、颜色反应、水解为氨基酸）"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-08",
+   "no": "8",
+   "options": [
+    "A. 向淀粉溶液中加入几滴稀硫酸，水浴加热，冷却后加入新制 $\\mathrm{Cu(OH)_2}$ 悬浊液，加热；无砖红色沉淀生成；结论：淀粉未水解",
+    "B. 向 1-溴丙烷中加入 $\\mathrm{NaOH}$ 溶液并加热，冷却后取上层液体，滴加过量稀硝酸，再加入几滴 $\\mathrm{AgNO_3}$ 溶液；有淡黄色沉淀生成；结论：该卤代烃中含有溴元素",
+    "C. 向 2-丁烯醛（$\\mathrm{CH_3-CH=CH-CHO}$）中滴加酸性 $\\mathrm{KMnO_4}$ 溶液；紫色褪去；结论：该有机物中存在醛基",
+    "D. 向鸡蛋清溶液中加入饱和 $(\\mathrm{NH_4})_2\\mathrm{SO_4}$ 溶液，振荡；有固体析出；结论：$(\\mathrm{NH_4})_2\\mathrm{SO_4}$ 溶液能使蛋白质变性"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "下列实验方案、现象、结论的对应关系正确的是",
+   "subject": "化学",
+   "tags": [
+    "实验方案评价",
+    "卤素检验",
+    "盐析"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "酯水解使碳链断裂缩短；与原卷答案一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "有机合成的正向合成法与逆向合成法",
+    "官能团的引入、消除与转化关系图（烃→卤代烃→醇→醛→羧酸→酯主线）",
+    "有机综合大题的结构与规范表达"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-09",
+   "no": "9",
+   "options": [
+    "A. 乙酸丙酯的水解反应",
+    "B. 溴乙烷与 $\\mathrm{NaCN}$ 的取代反应",
+    "C. 乙醛与 $\\mathrm{HCN}$ 的加成反应",
+    "D. 乙烯的加聚反应"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "下列反应在有机合成中不能用于增长碳链的是",
+   "subject": "化学",
+   "tags": [
+    "增长碳链",
+    "有机合成",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 应为 2,3-二甲基丁烷，B 主链选择错误，D 编号方向错误；与原卷答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "有机物命名的正误判断",
+    "烷烃的系统命名（选主链、编号、书写规范）",
+    "烯烃、炔烃、苯的同系物的命名 *"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-10",
+   "no": "10",
+   "options": [
+    "A. 2,3-甲基丁烷",
+    "B. 3-甲基-2-乙基戊烷",
+    "C. 3-甲基-1-丁烯",
+    "D. 2-甲基-4-戊醇"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "下列有机物的系统命名正确的是",
+   "subject": "化学",
+   "tags": [
+    "系统命名",
+    "化学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "1,2-加成产物一种，1,4-加成产物有顺、反两种，共 $3$ 种；与原卷答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "构造异构的类型（碳链异构、位置异构、官能团异构）",
+    "烯烃的结构与性质深化（加成规律、加聚、氧化、顺反异构 *）",
+    "同分异构体数目的综合判断"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-11",
+   "no": "11",
+   "options": [
+    "A. 2 种",
+    "B. 3 种",
+    "C. 4 种",
+    "D. 5 种"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "1,3-丁二烯与等物质的量的 $\\mathrm{Br_2}$ 发生加成反应，可能得到的有机产物的种类有（包括顺反异构，不考虑对映异构）",
+   "subject": "化学",
+   "tags": [
+    "加成反应",
+    "顺反异构",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两者含 $2$ 个手性碳且构型全反，互为对映异构体；与原卷答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "构造异构的类型（碳链异构、位置异构、官能团异构）",
+    "同分异构体的书写方法（减碳法、对称法）",
+    "分子的极性判断（键的极性与空间构型的综合）"
+   ],
+   "figureNote": "楔形键结构图已转述为镜像构型与官能团组成。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-12",
+   "matchExcluded": true,
+   "no": "12",
+   "options": [
+    "A. 右丙氧芬和左丙氧芬分子中都只含有 1 个手性碳原子",
+    "B. 右丙氧芬与左丙氧芬互为对映异构体",
+    "C. 右丙氧芬分子中氮碳键之间的夹角与 $\\mathrm{NH_3}$ 中氮氢键之间的夹角相同",
+    "D. 右丙氧芬和左丙氧芬均易溶于水"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "右丙氧芬与左丙氧芬分子式均为 $\\mathrm{C_{22}H_{29}NO_2}$，结构互为镜像，均含苯环、丙酸酯基和二甲氨基，两个手性碳的构型相反（实楔形键伸向纸面前方，虚楔形键伸向后方）。前者具有镇痛作用，后者具有止咳作用。下列说法正确的是",
+   "subject": "化学",
+   "tags": [
+    "手性碳",
+    "对映异构体",
+    "化学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "虚线表示氢键，不是化学键；与原卷答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "核酸的组成（磷酸、戊糖、碱基）",
+    "DNA 与 RNA 的结构特点与区别 *",
+    "蛋白质与核酸在生命活动中的作用概览"
+   ],
+   "figureNote": "DNA局部结构图已转述碱基配对与骨架组成。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-13",
+   "matchExcluded": true,
+   "no": "13",
+   "options": [
+    "A. DNA 是一种生物大分子，分子中四种碱基均含 $\\mathrm{N-H}$ 键",
+    "B. 脱氧核糖分子、磷酸分子、碱基可通过脱水形成脱氧核糖核苷酸分子",
+    "C. $-\\mathrm{NH_2}$ 氮原子能提供孤电子对与 $\\mathrm{H^{+}}$ 的空轨道形成配位键，因此能与酸反应",
+    "D. 图中虚线表示碱基互补配对（A 和 T、C 和 G）时形成的化学键"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "DNA 分子的局部结构示意图显示两条脱氧核苷酸链以碱基 A 与 T、C 与 G 配对，碱基间以虚线相连，链骨架含磷酸基与脱氧核糖。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "DNA结构",
+    "氢键",
+    "配位键"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "硫化中碳碳双键的 $\\pi$ 键断裂，不只是 $\\sigma$ 键变化；与原卷答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "聚合反应的类型（加聚反应与缩聚反应）",
+    "由高聚物判断单体（加聚断键规律、缩聚找官能团）",
+    "高分子材料的结构与性能关系（线型与网状、热塑性与热固性）*"
+   ],
+   "figureNote": "聚合物与硫化结构图已转述为链节与硫桥交联。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-14",
+   "matchExcluded": true,
+   "no": "14",
+   "options": [
+    "A. 聚合物 X 的单体为 1,3-丁二烯",
+    "B. 聚合物 X 能发生氧化反应，橡胶的老化与该反应有关",
+    "C. 聚合物 X 在硫化过程中仅涉及 $\\sigma$ 键的变化",
+    "D. 聚合物 X 在硫化过程中由线型结构链接为网状结构，强度增大"
+   ],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 3,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "聚合物 X 的结构简式为顺式聚丁二烯链节 $[\\mathrm{-CH_2-CH=CH-CH_2-}]_n$（双键两端氢同侧），经硫化后链间以 $-\\mathrm{S-S}-$ 键交联得到硫化顺丁橡胶。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "顺丁橡胶",
+    "硫化",
+    "高分子"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "推得 A=H、D=C、E=N、G=O、M=P、Q=Co；与原卷答案逐项一致。",
+   "answer": "(1)H；(2)第二周期第 IVA 族；(3)N 的 $2p$ 半满较稳定，O 失去的是已配对电子；(4)$>$，同主族自上而下非金属性递减；(5)d 区，$3d^{6}$",
+   "checkpointTags": [
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "五区划分（s、p、d、ds、f 区）与各区元素特点",
+    "元素性质的综合比较与推断"
+   ],
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 10,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "化合物 X 是一种维生素，由元素 A、D、E、G、M、Q 组成，它们是原子序数依次增大的前四周期元素：A 核外电子只有一种自旋取向；D 基态原子价电子排布式为 $ns^{n}np^{n}$；E 基态原子中的未成对电子数是同周期中最多的；G 基态原子有 $8$ 个不同运动状态的电子；M 与 E 互为同主族元素；Q 在化合物 X 中呈 $+3$ 价，$\\mathrm{Q^{3+}}$ 与 $\\mathrm{Fe^{2+}}$ 具有相同的核外电子排布。(1)A 的元素符号为____。(2)D 在元素周期表中的位置为____。(3)第一电离能 $E>G$，从基态原子的核外电子排布角度解释原因：____。(4)E、M 的最高价氧化物对应的水化物的酸性：E____M（填“$>$”或“$<$”），并从元素周期律角度解释原因：____。(5)Q 处于元素周期表中的____区（填“s”“p”“d”或“ds”），基态 $\\mathrm{Q^{3+}}$ 的价电子排布式为____。",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "第一电离能",
+    "电子排布"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "与原卷答案一致；滴定按 $1:1$ 计量。",
+   "answer": "(1)极性；(2)c；(3)①平面三角形 ②非极性；(4)①$sp^{3}$ ②B 提供空轨道、$\\mathrm{OH^{-}}$（或 $\\mathrm{H_2O}$）提供孤电子对形成配位键 ③$\\frac{31V\\times10^{-3}}{a}\\times100\\%$",
+   "checkpointTags": [
+    "氢键的形成条件与表示（X—H…Y）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）"
+   ],
+   "figureNote": "层状结构图已转述原子连接与虚线位置。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-16",
+   "matchExcluded": true,
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 10,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "硼酸（$\\mathrm{H_3BO_3}$）具有类似于石墨的层状结构，层内 $\\mathrm{B}$ 与 $\\mathrm{O}$ 以共价键连接成平面网状结构，分子间以虚线相连（图中黑圆为 B、白圆为 O、小黑点为 H）。(1)$\\mathrm{H_3BO_3}$ 中含有____（填“极性”或“非极性”）共价键。(2)层内结构中虚线部分表示存在____（填序号：a.离子键 b.配位键 c.氢键）。(3)$\\mathrm{H_3BO_3}$ 可由 $\\mathrm{BCl_3}$ 水解得到：①依据价层电子对互斥理论推测 $\\mathrm{BCl_3}$ 的空间结构为____；②$\\mathrm{BCl_3}$ 属于____（填“极性”或“非极性”）分子。(4)$\\mathrm{H_3BO_3+H_2O⇌[B(OH)_4]^{-}+H^{+}}$：①$\\mathrm{[B(OH)_4]^{-}}$ 中硼原子的杂化方式为____；②从化学键角度说明形成 $\\mathrm{[B(OH)_4]^{-}}$ 的过程：____；③取 $a\\ \\mathrm{g}$ 样品用 $0.5\\ \\mathrm{mol\\cdot L^{-1}}$ NaOH 滴定，消耗 $V\\ \\mathrm{mL}$，纯度为____（摩尔质量 $62\\ \\mathrm{g\\cdot mol^{-1}}$）。",
+   "subject": "化学",
+   "tags": [
+    "硼酸",
+    "氢键",
+    "VSEPR",
+    "配位键",
+    "滴定"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "与原卷答案一致。",
+   "answer": "(1)$\\mathrm{NaHCO_3}$（或少量 $\\mathrm{Na_2CO_3}$ 固体）；(2)紫色褪去；(3)$\\mathrm{CH_3-CH(OH)-COOH}$；(4)$\\mathrm{CH_3CH(OH)COOH+CH_3CH_2CH_2OH⇌ CH_3CH(OH)COOCH_2CH_2CH_3+H_2O}$（浓硫酸、加热）；(5)正丙醇；(6)两分子乳酸脱水形成的六元环状二酯（环内含两个酯基，两个环碳各带一个甲基）",
+   "checkpointTags": [
+    "核磁共振氢谱与等效氢（峰数、峰面积比）",
+    "羧酸的结构、分类与酸性（含影响酸性的因素初步）",
+    "酯的结构与水解（酸性条件可逆、碱性条件完全）"
+   ],
+   "figureNote": "核磁谱图与回流装置已转述峰组数与仪器连接。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-17",
+   "matchExcluded": true,
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 12,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "乳酸正丙酯的制备与乳酸结构研究：乳酸分子式 $\\mathrm{C_3H_6O_3}$，红外光谱初步确定含 $-\\mathrm{COOH}$ 和 $-\\mathrm{OH}$。实验①验证 $-\\mathrm{COOH}$：加入检测试剂产生无色气泡；实验②验证 $-\\mathrm{OH}$：加入酸性 $\\mathrm{KMnO_4}$ 溶液。乳酸核磁共振氢谱有 $4$ 组峰。(1)实验①检测试剂为____。(2)实验②现象为____。(3)乳酸结构简式为____。制备：乳酸与正丙醇（物质的量之比 $1:3$）和浓硫酸在三口瓶中加热至 $102\\sim105^{\\circ}\\mathrm{C}$ 反应 $6\\ \\mathrm{h}$（球形冷凝管回流）；降温后加纯碱；常压蒸馏至 $110^{\\circ}\\mathrm{C}$ 左右收集馏分循环使用；再减压蒸馏收集 $120^{\\circ}\\mathrm{C}$ 左右馏分。沸点：乳酸 $227.6^{\\circ}\\mathrm{C}$，正丙醇 $97.2^{\\circ}\\mathrm{C}$，乳酸正丙酯 $168^{\\circ}\\mathrm{C}$。(4)酯化反应方程式为____。(5)可循环使用的物质主要是____。(6)减压蒸馏防止乳酸分子间生成六元环状交酯，该交酯结构简式为____。",
+   "subject": "化学",
+   "tags": [
+    "乳酸",
+    "核磁共振氢谱",
+    "酯化反应",
+    "交酯"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "A 为乙酸、B 为乙酸乙酯、D 为乙酰乙酸乙酯、G 为原甲酸三乙酯、J 为乙氧亚甲基乙酰乙酸乙酯；与原卷答案一致。",
+   "answer": "(1)a；(2)$\\mathrm{2CH_3COOC_2H_5\\xrightarrow{催化剂}CH_3COCH_2COOC_2H_5+C_2H_5OH}$；(3)$\\mathrm{Cl_2}$、光照；(4)bcd；(5)K 环化脱乙醇生成含六元环的 L 与 $\\mathrm{C_2H_5OH}$；(6)5-乙炔基尿嘧啶（尿嘧啶六元环 $5$ 位连 $-\\mathrm{C\\equiv CH}$）；(7)乙醇",
+   "checkpointTags": [
+    "有机合成的正向合成法与逆向合成法",
+    "官能团的引入、消除与转化关系图（烃→卤代烃→醇→醛→羧酸→酯主线）",
+    "有机综合大题的结构与规范表达"
+   ],
+   "figureNote": "合成路线框图已按物质分子式与转化关系转述，K 结构已写成结构简式。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-18",
+   "matchExcluded": true,
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 14,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "恩尿嘧啶合成路线：A（$\\mathrm{C_2H_4O_2}$）与 $\\mathrm{CH_3CH_2OH}$、浓硫酸加热得 B（$\\mathrm{C_4H_8O_2}$）；B 在催化剂下得 D（$\\mathrm{C_6H_{10}O_3}$）；$\\mathrm{CH_4}$ 得 E（$\\mathrm{CHCl_3}$），E 与 $\\mathrm{CH_3CH_2ONa}$ 得 G（$\\mathrm{C_7H_{16}O_3}$）；D 与 G 一定条件得 J（$\\mathrm{C_9H_{14}O_4}$）；J 与尿素得 K，K 结构为 $\\mathrm{CH_3CO-C(COOCH_2CH_3)=CH-NH-CO-NH_2}$；K 一定条件得 L（$\\mathrm{C_6H_6O_3N_2}$，含六元环），再经多步得恩尿嘧啶（$\\mathrm{C_6H_4O_2N_2}$）。已知：i. $\\mathrm{R_1COOR_2+R_3CH_2COOR_4\\xrightarrow{催化剂}R_1COCH(R_3)COOR_4+R_2OH}$；ii. $\\mathrm{R_1-Cl+R_2ONa\\to R_1OR_2+NaCl}$。(1)A$\\to$B 反应类型为____（a.取代反应 b.加成反应 c.消去反应）。(2)B$\\to$D 化学方程式为____。(3)$\\mathrm{CH_4\\to E}$ 试剂及条件为____。(4)关于 J 正确的是____（a.含 $3$ 种官能团 b.能使溴的四氯化碳溶液褪色 c.能发生水解反应 d.D 与 G 生成 $1\\ \\mathrm{mol}$ J 的同时生成 $2\\ \\mathrm{mol}$ 乙醇）。(5)K$\\to$L 化学方程式为____。(6)恩尿嘧啶中碳原子杂化方式有 $sp^{2}$ 和 $sp$ 两种，其结构简式为____。(7)可循环使用的物质是____。",
+   "subject": "化学",
+   "tags": [
+    "有机合成路线",
+    "官能团转化",
+    "恩尿嘧啶"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "与原卷答案逐项一致。",
+   "answer": "(1)$\\mathrm{Cu^{2+}+2H_2O⇌ Cu(OH)_2+2H^{+}}$；(2)①除去沉淀表面吸附的 $\\mathrm{SO_4^{2-}}$ ②足量稀盐酸、$\\mathrm{BaCl_2}$ 溶液；(3)$\\mathrm{NH_3}$ 浓度远大于 $\\mathrm{OH^{-}}$ 浓度；(4)$\\mathrm{2[Cu(NH_3)_4]^{2+}+SO_4^{2-}+2H_2O=Cu_2(OH)_2SO_4↓+2NH_4^{+}+6NH_3}$；(5)将 $\\mathrm{NH_3}$ 转化为 $\\mathrm{NH_4^{+}}$，避免乙醇中掺杂 $\\mathrm{NH_3}$",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "盐类水解的本质与规律（有弱才水解、越弱越水解、显性规律）"
+   ],
+   "figureNote": "实验流程图已按步骤与用量转述。",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final-19",
+   "matchExcluded": true,
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx11-chem-beijing-haidian-2023-final",
+   "province": "北京",
+   "score": 12,
+   "source": "2023北京海淀高二（下）期末化学",
+   "stem": "制备 $\\mathrm{[Cu(NH_3)_4]SO_4}$：资料 i. $\\mathrm{Cu_2(OH)_2SO_4}$ 难溶于水；ii. $\\mathrm{[Cu(OH)_4]^{2-}}$、$\\mathrm{[Cu(NH_3)_4]^{2+}}$ 均为深蓝色；iii. $\\mathrm{Cu^{2+}+4OH^{-}⇌[Cu(OH)_4]^{2-}}$，$K_1=10^{18.5}$；$\\mathrm{Cu^{2+}+4NH_3⇌[Cu(NH_3)_4]^{2+}}$，$K_2=10^{13.32}$；iv. $1\\ \\mathrm{mol\\cdot L^{-1}}$ 氨水 pH 约 $11.5$。实验：$60\\ \\mathrm{mL}$ $0.02\\ \\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{CuSO_4}$ 溶液（pH $5.2$）加 $5\\ \\mathrm{mL}$ $1\\ \\mathrm{mol\\cdot L^{-1}}$ 氨水得蓝绿色沉淀（步骤1）；再加 $15\\ \\mathrm{mL}$ $1\\ \\mathrm{mol\\cdot L^{-1}}$ 氨水沉淀溶解得深蓝色溶液 pH $11.2$（步骤2）；加 $40\\ \\mathrm{mL}$ 无水乙醇得蓝色晶体（步骤3）；过滤得滤液与蓝色晶体（步骤4）。(1)$\\mathrm{CuSO_4}$ 溶液呈酸性的原因是____（离子方程式）。(2)推测蓝绿色沉淀为 $\\mathrm{Cu_2(OH)_2SO_4}$：洗涤后加试剂 a、b 产生白色沉淀。①洗涤目的____；②a、b 分别为____和____。(3)乙同学猜测深蓝色溶液主要配离子为 $\\mathrm{[Cu(NH_3)_4]^{2+}}$，依据是____。(4)蓝色晶体加水溶解后继续稀释产生蓝绿色沉淀，离子方程式为____。(5)回收滤液中乙醇前加稀硫酸调 pH $5\\sim6$，目的是____。",
+   "subject": "化学",
+   "tags": [
+    "铜氨配合物",
+    "盐类水解",
+    "配位平衡"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

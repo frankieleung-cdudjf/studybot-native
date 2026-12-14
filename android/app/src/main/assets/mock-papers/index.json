@@ -1,5 +1,5 @@
 {
- "batch": "定向第10批合入（2026-12-14，Victoria 10:31同意）新增18套/437题（化学138、物理102、生物197；终查重剔除1题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1522套、结构化1515套/21652题，距25000差3348道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向第11批合入（2026-12-14，Victoria 12:00同意）新增16套/496题（化学142、生物49、物理72、数学233；终查重剔除91题，印刷错误与多解跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1538套、结构化1531套/22148题，距25000差2852道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -47001,24 +47001,520 @@
    "title": "淇县一中高二下学期第一次月考生物试卷",
    "totalScore": 100,
    "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "2026-4月月考复习试卷（化学）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx11-2026-april-chemistry-monthly",
+   "note": "定向第11批合入（双验闸门，终查重后入库19题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026-4月月考复习试卷（化学）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx11-2026-april-chemistry-monthly.json",
+   "subject": "化学",
+   "title": "2026-4月月考复习试卷（化学）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高2027届高二下期末复习 选必三巩固练习（生物）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx11-bio-xuanbisan-final-review-2027",
+   "note": "定向第11批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高2027届高二下期末复习 选必三巩固练习（生物）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx11-bio-xuanbisan-final-review-2027.json",
+   "subject": "生物",
+   "title": "高2027届高二下期末复习 选必三巩固练习（生物）",
+   "totalScore": 105,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "有机化学基础 模块诊断（B）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx11-organic-module-diagnostic-b",
+   "note": "定向第11批合入（双验闸门，终查重后入库19题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "有机化学基础 模块诊断（B）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx11-organic-module-diagnostic-b.json",
+   "subject": "化学",
+   "title": "有机化学基础 模块诊断（B）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第三章综合暨选必三期中复习（判断综合练习与选填专项练习）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx11-xuanbisan-judgment-choice-comprehensive",
+   "note": "定向第11批合入（双验闸门，终查重后入库85题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第三章综合暨选必三期中复习（判断综合练习与选填专项练习）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 85,
+   "structure": {
+    "objective": 84,
+    "subjective": 1
+   },
+   "structuredFile": "mock-dx11-xuanbisan-judgment-choice-comprehensive.json",
+   "subject": "化学",
+   "title": "第三章综合暨选必三期中复习（判断综合练习与选填专项练习）",
+   "totalScore": 188,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx11-39-bio-xuanbi3",
+   "note": "定向第11批合入（双验闸门，终查重后入库13题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 13,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx11-39-bio-xuanbi3.json",
+   "subject": "生物",
+   "title": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "totalScore": 39,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026真题汇编选择版（选择性必修三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx11-40-bio-2026-zhenti-xuanze",
+   "note": "定向第11批合入（双验闸门，终查重后入库9题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026真题汇编选择版（选择性必修三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "多省汇编",
+   "questionCount": 9,
+   "structure": {
+    "objective": 9,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx11-40-bio-2026-zhenti-xuanze.json",
+   "subject": "生物",
+   "title": "2026真题汇编选择版（选择性必修三）",
+   "totalScore": 27,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026真题汇编大题版（选择性必修三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx11-41-bio-2026-zhenti-dati",
+   "note": "定向第11批合入（双验闸门，终查重后入库2题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026真题汇编大题版（选择性必修三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "多省汇编",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-dx11-41-bio-2026-zhenti-dati.json",
+   "subject": "生物",
+   "title": "2026真题汇编大题版（选择性必修三）",
+   "totalScore": 24,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "概念选择题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx11-42-physics-gainian",
+   "note": "定向第11批合入（双验闸门，终查重后入库15题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "概念选择题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 15,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx11-42-physics-gainian.json",
+   "subject": "物理",
+   "title": "概念选择题",
+   "totalScore": 45,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年高考数学选填补救练习100题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx11-gaokao-xuantian-100",
+   "note": "定向第11批合入（双验闸门，终查重后入库95题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年高考数学选填补救练习100题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 95,
+   "structure": {
+    "objective": 85,
+    "subjective": 10
+   },
+   "structuredFile": "mock-dx11-gaokao-xuantian-100.json",
+   "subject": "数学",
+   "title": "2026年高考数学选填补救练习100题",
+   "totalScore": 496,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年高一物理上学期期末模拟卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx11-gaoyi-qimo",
+   "note": "定向第11批合入（双验闸门，终查重后入库15题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024-2025学年高一物理上学期期末模拟卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx11-gaoyi-qimo.json",
+   "subject": "物理",
+   "title": "2024-2025学年高一物理上学期期末模拟卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修一 相互作用——力易错题集及参考解析",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx11-xianghuzuoyong-li",
+   "note": "定向第11批合入（双验闸门，终查重后入库18题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修一 相互作用——力易错题集及参考解析",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 9,
+    "subjective": 9
+   },
+   "structuredFile": "mock-dx11-xianghuzuoyong-li.json",
+   "subject": "物理",
+   "title": "物理必修一 相互作用——力易错题集及参考解析",
+   "totalScore": 118,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "运动的描述（物理必修一专题练习）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx11-yundong-miaoshu",
+   "note": "定向第11批合入（双验闸门，终查重后入库24题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "运动的描述（物理必修一专题练习）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 24,
+   "structure": {
+    "objective": 24,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx11-yundong-miaoshu.json",
+   "subject": "物理",
+   "title": "运动的描述（物理必修一专题练习）",
+   "totalScore": 96,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京海淀高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx11-chem-beijing-haidian-2023-final",
+   "note": "定向第11批合入（双验闸门，终查重后入库19题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京海淀高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 19,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx11-chem-beijing-haidian-2023-final.json",
+   "subject": "化学",
+   "title": "2023北京海淀高二（下）期末化学",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx11-math-2025-midterm",
+   "note": "定向第11批合入（双验闸门，终查重后入库19题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未注明",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dx11-math-2025-midterm.json",
+   "subject": "数学",
+   "title": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2027届高三数学（8月）基础题100道",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx11-math-2027-aug-basic100",
+   "note": "定向第11批合入（双验闸门，终查重后入库98题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027届高三数学（8月）基础题100道",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 98,
+   "structure": {
+    "objective": 73,
+    "subjective": 25
+   },
+   "structuredFile": "mock-dx11-math-2027-aug-basic100.json",
+   "subject": "数学",
+   "title": "2027届高三数学（8月）基础题100道",
+   "totalScore": 602,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "note": "定向第11批合入（双验闸门，终查重后入库21题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 10,
+    "subjective": 11
+   },
+   "structuredFile": "mock-dx11-math-beijing-chaoyang-2020-midterm.json",
+   "subject": "数学",
+   "title": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "totalScore": 150,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 302,
-   "structured": 4189
+   "papers": 306,
+   "structured": 4331
   },
   "数学": {
-   "papers": 354,
-   "structured": 4780
+   "papers": 358,
+   "structured": 5013
   },
   "物理": {
-   "papers": 359,
-   "structured": 4286
+   "papers": 363,
+   "structured": 4358
   },
   "生物": {
-   "papers": 289,
-   "structured": 4312
+   "papers": 293,
+   "structured": 4361
   },
   "英语": {
    "papers": 218,
@@ -47029,11 +47525,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1522,
+  "papers": 1538,
   "searchIndexEntries": 728,
-  "structuredPapers": 1515,
-  "structuredQuestions": 21652
+  "structuredPapers": 1531,
+  "structuredQuestions": 22148
  },
  "updatedAt": "2026-12-14",
- "version": 143
+ "version": 144
 }

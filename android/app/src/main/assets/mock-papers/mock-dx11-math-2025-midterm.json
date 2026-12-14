@@ -1,0 +1,545 @@
+{
+ "answerNote": "无原卷答案，全部自做并独立复核；无跳过题，共19题。原卷省份未注明。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx11-math-2025-midterm",
+  "province": "未注明",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\frac{1+2i}{3-4i}=\\frac{(1+2i)(3+4i)}{25}=\\frac{-5+10i}{25}$，虚部 $\\frac{2}{5}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2025-midterm-01",
+   "no": "1",
+   "options": [
+    "A. $-\\frac{1}{5}$",
+    "B. $\\frac{1}{5}$",
+    "C. $-\\frac{2}{5}$",
+    "D. $\\frac{2}{5}$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "复数 $\\frac{1+2i}{3-4i}$ 的虚部是（）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "虚部",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "原式 $=\\tan(45^{\\circ}+15^{\\circ})=\\tan60^{\\circ}=\\sqrt{3}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-2025-midterm-02",
+   "no": "2",
+   "options": [
+    "A. $\\sqrt{3}$",
+    "B. $2$",
+    "C. $\\sqrt{5}$",
+    "D. $\\sqrt{6}$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "式子 $\\frac{1+\\tan15^{\\circ}}{1-\\tan15^{\\circ}}$ 的值为（）",
+   "subject": "数学",
+   "tags": [
+    "两角和正切",
+    "数学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_3=1$，设公比 $q$，$a_1+a_2=6$ 得 $\\frac{1}{q^{2}}+\\frac{1}{q}=6$，解得 $q=\\frac{1}{2}$，$S_5=7+\\frac{1}{2}+\\frac{1}{4}=\\frac{31}{4}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2025-midterm-03",
+   "no": "3",
+   "options": [
+    "A. $\\frac{15}{2}$",
+    "B. $\\frac{31}{4}$",
+    "C. $\\frac{33}{4}$",
+    "D. $\\frac{17}{2}$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "由正数组成的等比数列 $\\{a_n\\}$，$S_n$ 为其前 $n$ 项和，若 $a_2a_4=1$，$S_3=7$，则 $S_5$ 等于（）",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "系数为 $\\sum_{k=3}^{n+2}C_k^{2}=C_{n+3}^{3}-C_3^{3}=C_{n+3}^{3}-1$（组合数求和公式）。",
+   "answer": "C",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合与组合数公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-dx11-math-2025-midterm-04",
+   "no": "4",
+   "options": [
+    "A. $C_{n+3}^{3}$",
+    "B. $C_{n+3}^{2}-1$",
+    "C. $C_{n+3}^{3}-1$",
+    "D. $1-C_{n+3}^{3}$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "在 $(1+x)^{3}+(1+x)^{4}+\\cdots+(1+x)^{n+2}$ 的展开式中，含 $x^{2}$ 项的系数是（）",
+   "subject": "数学",
+   "tags": [
+    "二项式系数",
+    "组合数求和",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f$ 关于 $x=2$ 对称，$x>2$ 时递增、$x<2$ 时递减，$f(2)$ 最小；$\\log_{2}a\\in(1,2)$ 距 $2$ 小于 $1$，$2^{a}\\in(4,16)$ 距 $2$ 大于 $2$，故 $f(2)<f(\\log_{2}a)<f(2^{a})$。",
+   "answer": "D",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "利用单调性比较大小与解不等式",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-dx11-math-2025-midterm-05",
+   "no": "5",
+   "options": [
+    "A. $f(2^{a})<f(2)<f(\\log_{2}a)$",
+    "B. $f(\\log_{2}a)<f(2)<f(2^{a})$",
+    "C. $f(\\log_{2}a)<f(2^{a})<f(2)$",
+    "D. $f(2)<f(\\log_{2}a)<f(2^{a})$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "已知函数 $f(x)$ 对 $\\forall x\\in\\mathbf{R}$ 都有 $f(x)=f(4-x)$，且其导函数 $f'(x)$ 满足当 $x\\ne2$ 时 $(x-2)f'(x)>0$，则当 $2<a<4$ 时，有（）",
+   "subject": "数学",
+   "tags": [
+    "对称性",
+    "单调性",
+    "比较大小"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "固定 $\\vec b,\\vec c$，记 $t=|\\vec c-\\vec b|\\in[1,3]$，对 $\\vec a$ 取最大得 $2t-\\vec b\\cdot\\vec c+4=\\frac{t^{2}}{2}+2t+\\frac{3}{2}$，在 $t=3$ 时最大为 $12$。",
+   "answer": "B",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-dx11-math-2025-midterm-06",
+   "no": "6",
+   "options": [
+    "A. $10$",
+    "B. $12$",
+    "C. $5\\sqrt{3}$",
+    "D. $6\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "若向量 $\\vec a,\\vec b,\\vec c$ 满足 $|\\vec a|=|\\vec b|=2|\\vec c|=2$，则 $(\\vec a-\\vec b)\\cdot(\\vec c-\\vec b)$ 的最大值为（）",
+   "subject": "数学",
+   "tags": [
+    "数量积",
+    "最值",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $x=0$ 得 $|a|\\le2$；反之当 $-2\\le a\\le2$ 时分 $x<1$、$x\\ge1$ 验证 $|\\frac{x}{2}+a|\\le g(x)$ 恒成立（$x\\ge1$ 时用 $a\\le2\\le\\frac{x}{2}+\\frac{2}{x}$ 及下界估计）。",
+   "answer": "C",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "利用单调性比较大小与解不等式",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-dx11-math-2025-midterm-07",
+   "no": "7",
+   "options": [
+    "A. $a\\ge-2$",
+    "B. $a\\le2$",
+    "C. $-2\\le a\\le2$",
+    "D. $a<2$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "若对 $\\forall x\\in\\mathbf{R}$，函数 $f(x)=|\\frac{x}{2}+a|$ 的函数值都不超过函数 $g(x)=\\begin{cases}|x|+2,&x<1\\\\x+\\frac{2}{x},&x\\ge1\\end{cases}$ 的函数值，则实数 $a$ 的取值范围是（）",
+   "subject": "数学",
+   "tags": [
+    "绝对值函数",
+    "恒成立",
+    "参数范围"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设 $CA=s$，$\\vec v=\\overrightarrow{CC_1}$。外心投影给出 $\\overrightarrow{CA}\\cdot\\vec v=\\overrightarrow{CB}\\cdot\\vec v=\\frac{s^{2}}{2}$；二面角条件给出 $1-\\frac{2}{s^{2}}=\\cos\\frac{\\pi}{3}$，$s=2$。三个侧面面积均为 $2\\sqrt{3}$，总侧面积 $6\\sqrt{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "二面角的向量求法",
+    "直线与平面所成的角"
+   ],
+   "id": "mock-dx11-math-2025-midterm-08",
+   "no": "8",
+   "options": [
+    "A. $4\\sqrt{3}+3$",
+    "B. $7\\sqrt{3}$",
+    "C. $6\\sqrt{3}$",
+    "D. $5\\sqrt{3}$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "在三棱柱 $ABC-A_1B_1C_1$ 中，$CA=CB=CC_1$，$AB=\\sqrt{3}$，$C_1$ 在面 $ABC$ 的投影为 $\\triangle ABC$ 的外心，二面角 $A-CC_1-B_1$ 为 $\\frac{\\pi}{3}$，该三棱柱的侧面积为（）",
+   "subject": "数学",
+   "tags": [
+    "三棱柱",
+    "二面角",
+    "侧面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "线性相关程度由 $|r|$ 大小决定，C 错；其余正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "成对数据与散点图",
+    "样本相关系数",
+    "一元线性回归模型与经验回归方程"
+   ],
+   "id": "mock-dx11-math-2025-midterm-09",
+   "no": "9",
+   "options": [
+    "A. 样本相关系数可以用来判断成对样本数据相关的正负性",
+    "B. 样本相关系数可以是正的，也可以是负的",
+    "C. 样本相关系数越大，成对样本数据的线性相关程度越强",
+    "D. 样本相关系数 $r\\in[-1,1]$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 6,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "对于样本相关系数，下列说法正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "相关系数",
+    "数学模拟题",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$y=2\\sin2(x+\\frac{\\pi}{6})$，左移 $\\frac{\\pi}{6}$；周期为 $\\pi$，右移 $\\frac{5\\pi}{6}$ 等价。",
+   "answer": "AC",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-2025-midterm-10",
+   "no": "10",
+   "options": [
+    "A. 向左平移 $\\frac{\\pi}{6}$ 个单位长度",
+    "B. 向左平移 $\\frac{\\pi}{3}$ 个单位长度",
+    "C. 向右平移 $\\frac{5\\pi}{6}$ 个单位长度",
+    "D. 向右平移 $\\frac{11\\pi}{3}$ 个单位长度"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 6,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "为得到函数 $y=2\\sin(2x+\\frac{\\pi}{3})$ 的图象，只需要将函数 $y=2\\sin2x$ 的图象（）",
+   "subject": "数学",
+   "tags": [
+    "三角函数图象平移",
+    "数学模拟题",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 最小值为 $9$；B 由均值不等式；C 化为 $xy+\\frac{2}{xy}-2\\ge\\frac{25}{4}$（$xy\\le\\frac{1}{4}$）；D 令 $t=\\frac{y}{x}$ 化为 $4t+\\frac{1}{t}+2\\ge6$。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用",
+    "不等式的性质体系"
+   ],
+   "id": "mock-dx11-math-2025-midterm-11",
+   "no": "11",
+   "options": [
+    "A. $\\frac{1}{x}+\\frac{4}{y}\\ge10$",
+    "B. $2^{x}+2^{y}\\ge2\\sqrt{2}$",
+    "C. $(x+\\frac{1}{x})(y+\\frac{1}{y})\\ge\\frac{25}{4}$",
+    "D. $\\frac{3y}{x}+\\frac{1}{xy}\\ge6$"
+   ],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 6,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "正实数 $x,y$ 满足 $x+y=1$，则下列选项一定成立的是（）",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值",
+    "数学模拟题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "全称量词命题的否定为存在量词命题并否定结论。",
+   "answer": "$\\exists x\\in\\mathbf{N},x^{2}\\le1$",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "全称量词命题与存在量词命题"
+   ],
+   "id": "mock-dx11-math-2025-midterm-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "命题“$\\forall x\\in\\mathbf{N},x^{2}>1$”的否定是____。",
+   "subject": "数学",
+   "tags": [
+    "命题的否定",
+    "量词",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$AB$、$BC$ 的垂直平分线交于圆心 $(3,2)$，半径为 $5$，$D$ 亦在圆上。",
+   "answer": "$(x-3)^{2}+(y-2)^{2}=25$",
+   "checkpointTags": [
+    "圆的标准方程",
+    "直线与圆的位置关系判断",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-dx11-math-2025-midterm-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "若 $A(-1,-1),B(3,7),C(7,5),D(8,2)$ 四点在同一个圆上，则该圆方程为____。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "垂直平分线",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$c=1$，对称点为 $(\\frac{b^{2}-1}{b^{2}+1},-\\frac{2b}{b^{2}+1})$，代入椭圆并用 $a^{2}=b^{2}+1$ 得 $b=1$，$a=\\sqrt{2}$，$e=\\frac{\\sqrt{2}}{2}$。",
+   "answer": "$\\frac{\\sqrt{2}}{2}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2025-midterm-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 5,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "椭圆 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）左焦点 $F(-1,0)$ 关于直线 $y=bx$ 的对称点在椭圆上，则该椭圆离心率为____。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "点关于直线对称",
+    "离心率"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(I)展开化为 $2\\sin(2C-\\frac{\\pi}{6})=2$，得 $C=\\frac{\\pi}{3}$。(II)共线得 $\\sin B=2\\sin A$，即 $b=2a$；余弦定理 $9=a^{2}+b^{2}-ab=3a^{2}$。",
+   "answer": "(I)$C=\\frac{\\pi}{3}$；(II)$a=\\sqrt{3}$，$b=2\\sqrt{3}$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-2025-midterm-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 13,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "设 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $c=3$，且 $\\sin(C-\\frac{\\pi}{6})\\cdot\\cos C=\\frac{1}{4}$。(I)求角 $C$ 的大小；(II)若向量 $\\vec m=(1,\\sin A)$ 与 $\\vec n=(2,\\sin B)$ 共线，求 $a,b$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "正弦定理",
+    "余弦定理"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "甲 $10$ 次中 $4$ 次达标，概率 $\\frac{2}{5}$；乙、丙达标概率均为 $\\frac{1}{2}$，期望为三者概率之和 $\\frac{7}{5}$。",
+   "answer": "(I)$\\frac{2}{5}$；(II)$\\frac{7}{5}$",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "离散型随机变量的均值（期望）",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-dx11-math-2025-midterm-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 15,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "在校运动会上，只有甲、乙、丙三名同学参加铅球比赛，比赛成绩达到 $9.50\\text{m}$ 以上（含 $9.50\\text{m}$）的同学将获得优秀奖。为预测获得优秀奖的人数及冠军得主，收集了甲、乙、丙以往的比赛成绩（单位：$\\text{m}$）：甲：$9.80,9.70,9.55,9.54,9.48,9.42,9.40,9.35,9.30,9.25$；乙：$9.78,9.56,9.51,9.36,9.32,9.23$；丙：$9.85,9.65,9.20,9.16$。假设用频率估计概率，且甲、乙、丙的比赛成绩相互独立。(I)估计甲获得优秀奖的概率；(II)设 $X$ 是甲、乙、丙获优秀奖的总人数，估计 $X$ 的数学期望 $E(X)$。",
+   "subject": "数学",
+   "tags": [
+    "频率估计概率",
+    "数学期望",
+    "独立事件"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "建系 $C(0,0,0)$，$A(2,0,0)$，$B(0,2,0)$，则 $D(2,0,1)$，$E(0,0,2)$，$B_1(0,2,3)$，$M(1,1,3)$。(I)$\\overrightarrow{C_1M}=(1,1,0)$，$\\overrightarrow{B_1D}=(2,-2,-2)$，数量积为 $0$。(II)平面 $BB_1E$ 法向量 $(1,0,0)$，平面 $DB_1E$ 法向量 $(1,-1,2)$，二面角余弦 $\\frac{1}{\\sqrt{6}}$，正弦 $\\frac{\\sqrt{30}}{6}$。(III)$\\overrightarrow{AB}=(-2,2,0)$，与法向量夹角正弦即所求 $\\frac{\\sqrt{3}}{3}$。",
+   "answer": "(I)见解析；(II)$\\frac{\\sqrt{30}}{6}$；(III)$\\frac{\\sqrt{3}}{3}$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "二面角的向量求法",
+    "直线与平面所成的角"
+   ],
+   "figureNote": "三棱柱图已在题干中转述点线位置。",
+   "id": "mock-dx11-math-2025-midterm-17",
+   "matchExcluded": true,
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 15,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$CC_1\\perp$ 平面 $ABC$，$AC\\perp BC$，$AC=BC=2$，$CC_1=3$，点 $D,E$ 分别在棱 $AA_1$ 和棱 $CC_1$ 上，且 $AD=1$，$CE=2$，$M$ 为棱 $A_1B_1$ 的中点。(I)求证：$C_1M\\perp B_1D$；(II)求二面角 $B-B_1E-D$ 的正弦值；(III)求直线 $AB$ 与平面 $DB_1E$ 所成角的正弦值。(图示：直三棱柱，$D$ 在侧棱 $AA_1$ 上，$E$ 在 $CC_1$ 上，$M$ 为上底边 $A_1B_1$ 中点)",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "二面角",
+    "线面角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(I)$\\cos\\angle AFB=\\frac{c}{a}=\\frac{\\sqrt{2}}{2}$，面积 $\\frac{1}{2}(a+c)b=2(\\sqrt{2}+1)$，解得 $a=2\\sqrt{2},b=2$。(II)设 $P(-u,-v)$（$u,v>0$），则 $M(0,-\\frac{2\\sqrt{2}v}{2\\sqrt{2}+u})$，$N(-\\frac{2u}{2+v},0)$；用 $u^{2}+2v^{2}=8$ 化简四边形面积为定值 $4\\sqrt{2}$；再设 $u=2\\sqrt{2}\\cos\\varphi$，$v=2\\sin\\varphi$，$\\triangle PMN$ 面积 $=2\\sqrt{2}(\\sin\\varphi+\\cos\\varphi-1)$，$\\varphi=\\frac{\\pi}{4}$ 时最大。",
+   "answer": "(I)$\\frac{x^{2}}{8}+\\frac{y^{2}}{4}=1$；(II)①$4\\sqrt{2}$；②最大值 $4-2\\sqrt{2}$，$P(-2,-\\sqrt{2})$",
+   "checkpointTags": [
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题",
+    "范围与最值问题"
+   ],
+   "id": "mock-dx11-math-2025-midterm-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 17,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "椭圆 $E:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）左焦点 $F$ 和 $A(a,0),B(0,b)$ 构成一个面积为 $2(\\sqrt{2}+1)$ 的 $\\triangle FAB$，且 $\\cos\\angle AFB=\\frac{\\sqrt{2}}{2}$。(I)求椭圆 $E$ 的标准方程；(II)点 $P$ 是 $E$ 在第三象限的点，$PA$ 与 $y$ 轴交于 $M$，$PB$ 与 $x$ 轴交于 $N$。①求四边形 $ABNM$ 的面积；②求 $\\triangle PMN$ 面积最大值及相应 $P$ 点的坐标。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "面积定值",
+    "面积最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(I)$f'(x)=e^{x}-1$，最小值 $f(0)=0$。(II)$a<\\frac{e^{x}-x-1}{x^{2}}$ 对 $x>0$ 恒成立，右端下确界为 $\\frac{1}{2}$（用 $e^{x}>1+x+\\frac{x^{2}}{2}$ 及 $x\\to0^{+}$ 极限），故 $a\\le\\frac{1}{2}$。(III)$g(1)=e-1$ 且 $g'(1)=-1<0$，故 $m<e-1$；$x\\ge2$ 时 $g$ 递增且 $g(2)>\\frac{23}{20}$；$0<x<2$ 时用 $e^{x}\\ge1+x+\\frac{x^{2}}{2}+\\frac{x^{3}}{6}$ 与 $\\ln x\\le(x-1)-\\frac{(x-1)^{2}}{2}+\\frac{(x-1)^{3}}{3}$ 放缩，所得多项式在 $(0,2)$ 递减且在 $x=2$ 处为 $\\frac{4}{3}>\\frac{23}{20}$。",
+   "answer": "(I)见解析；(II)$a\\le\\frac{1}{2}$；(III)见解析",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "含参函数的单调性讨论"
+   ],
+   "id": "mock-dx11-math-2025-midterm-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx11-math-2025-midterm",
+   "province": "未注明",
+   "score": 17,
+   "source": "2024~2025学年度上期高2025届半期考试高三数学试卷",
+   "stem": "已知函数 $f(x)=e^{x}-ax^{2}-x-1$（其中 $e\\approx2.71828$）。(I)当 $a=0$ 时，证明：$f(x)\\ge0$；(II)若 $x>0$ 时 $f(x)>0$，求实数 $a$ 的取值范围；(III)记函数 $g(x)=\\frac{e^{x}-1}{x}-2\\ln x$ 的最小值为 $m$，求证：$m\\in(\\frac{23}{20},e-1)$。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "恒成立",
+    "不等式放缩"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

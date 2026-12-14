@@ -1,0 +1,2842 @@
+{
+ "answerNote": "无原卷答案，全部自做并独立复核。跳过明示：第3题无正确答案（正确结果 $[-1,0)$ 不在选项中，D项端点误印），按印刷错误跳过；第86题标注单选但A、B、C三项均可实现，跳过。其余98题全部转录。第13题原卷仅三个选项，按原样保留；第75题选项标号重印已校正；第83题求和上限误印已注明。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx11-math-2027-aug-basic100",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$A$ 为定义域 $[-1,1]$，$B$ 为值域 $[0,1]$，并集为 $[-1,1]$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-01",
+   "no": "1",
+   "options": [
+    "A. $\\{x\\mid0\\le x\\le1\\}$",
+    "B. $\\{x\\mid-1\\le x\\le1\\}$",
+    "C. $\\{x\\mid-1\\le x\\le0\\}$",
+    "D. $\\{x\\mid x\\le1\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东广州高三上开学模拟卷T1）已知集合 $A=\\{x\\mid y=\\sqrt{1-x^{2}}\\}$，$B=\\{y\\mid y=\\sqrt{1-x^{2}}\\}$，则 $A\\cup B=$（）",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "定义域",
+    "值域",
+    "并集"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "阴影为 $A\\cup B$；$A=[0,+\\infty)$，故 $A\\cup B=(-1,+\\infty)$。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\"><rect x=\"5\" y=\"5\" width=\"190\" height=\"110\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"75\" cy=\"60\" rx=\"55\" ry=\"38\" fill=\"#bbb\" stroke=\"black\"/><ellipse cx=\"125\" cy=\"60\" rx=\"55\" ry=\"38\" fill=\"#bbb\" fill-opacity=\"0.7\" stroke=\"black\"/><text x=\"55\" y=\"65\" font-size=\"16\">A</text><text x=\"140\" y=\"65\" font-size=\"16\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\"><rect x=\"5\" y=\"5\" width=\"190\" height=\"110\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"75\" cy=\"60\" rx=\"55\" ry=\"38\" fill=\"#bbb\" stroke=\"black\"/><ellipse cx=\"125\" cy=\"60\" rx=\"55\" ry=\"38\" fill=\"#bbb\" fill-opacity=\"0.7\" stroke=\"black\"/><text x=\"55\" y=\"65\" font-size=\"16\">A</text><text x=\"140\" y=\"65\" font-size=\"16\">B</text></svg>",
+   "id": "mock-dx11-math-2027-aug-basic100-02",
+   "no": "2",
+   "options": [
+    "A. $\\{x\\mid-1<x<1\\}$",
+    "B. $\\{x\\mid0\\le x<1\\}$",
+    "C. $\\{x\\mid x>-1\\}$",
+    "D. $\\{x\\mid x\\ge0\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T1）设全集 $U=\\mathbf{R}$，集合 $A=\\{x\\mid2^{x}\\ge1\\}$，$B=\\{x\\mid-1<x<1\\}$，则图中阴影部分（$A$、$B$ 两圆的全部区域）表示的集合为（）",
+   "subject": "数学",
+   "tags": [
+    "Venn图",
+    "并集",
+    "指数不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A\\cap B=[0,3)$，补集为 $(-\\infty,0)\\cup[3,+\\infty)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-04",
+   "no": "4",
+   "options": [
+    "A. $(-\\infty,-2)\\cup(3,+\\infty)$",
+    "B. $(-\\infty,0)\\cup[3,+\\infty)$",
+    "C. $(-\\infty,0]\\cup(3,+\\infty)$",
+    "D. $(-\\infty,-2]\\cup[4,+\\infty)$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北圆创联盟高三上开学考T1）已知全集 $U=\\mathbf{R}$，集合 $A=\\{x\\mid-2\\le x<3\\}$，$B=\\{x\\mid0\\le x\\le4\\}$，则 $\\complement_U(A\\cap B)=$（）",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "补集",
+    "区间"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A=(9,+\\infty)$，交集为 $\\{10,11,\\ldots,2024\\}$，共 $2015$ 个。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-05",
+   "no": "5",
+   "options": [
+    "A. 2014",
+    "B. 2015",
+    "C. 2023",
+    "D. 2024"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027河南信阳五校协作体高三上学情检测T2）已知集合 $A=\\{x\\mid\\log_{3}x>2\\}$，$B=\\{x\\in\\mathbf{N}\\mid x\\le2024\\}$，则集合 $A\\cap B$ 的元素个数为（）",
+   "subject": "数学",
+   "tags": [
+    "对数不等式",
+    "交集",
+    "元素个数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$M=\\{-2,-1,1,2\\}$，$N=\\{0,2\\}$，交集为 $\\{2\\}$ 且互不包含。",
+   "answer": "A",
+   "checkpointTags": [
+    "集合的表示方法（列举法与描述法）",
+    "子集与真子集的概念",
+    "集合之间关系的判断"
+   ],
+   "figureNote": "图示要点已在题干中转述（构型/位置关系见题干文字），原图无法忠实重绘，排除考点匹配池",
+   "id": "mock-dx11-math-2027-aug-basic100-06",
+   "matchExcluded": true,
+   "no": "6",
+   "options": [
+    "A. $M$、$N$ 两椭圆相交，有公共部分且互不包含",
+    "B. $N$ 的椭圆完全在 $M$ 的椭圆内部",
+    "C. $M$、$N$ 两椭圆相离",
+    "D. $M$ 的椭圆完全在 $N$ 的椭圆内部"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆鲁能巴蜀中学高三上第一次学情检测T1）下列表示集合 $M=\\{x\\in\\mathbf{Z}\\mid\\frac{2}{x}\\in\\mathbf{Z}\\}$ 和 $N=\\{x\\mid x(x-2)=0\\}$ 关系的 Venn 图中正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "Venn图",
+    "集合关系",
+    "列举法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$4$ 个子集说明 $M$ 有 $2$ 个元素；$\\theta=\\frac{\\pi}{4}$ 时前两点重合，第三点不同。",
+   "answer": "B",
+   "checkpointTags": [
+    "集合的新定义问题",
+    "子集个数与真子集个数公式",
+    "集合之间关系的判断"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-07",
+   "no": "7",
+   "options": [
+    "A. $\\frac{\\pi}{6}$",
+    "B. $\\frac{\\pi}{4}$",
+    "C. $\\frac{\\pi}{3}$",
+    "D. $\\frac{5\\pi}{12}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江Z20名校联盟高三开学考T3）若以点 $(\\sin\\theta,\\cos\\theta)$，$(\\cos\\theta,\\sin\\theta)$，$(\\tan\\theta,1)$ 为元素构成的集合 $M$ 有 $4$ 个子集，则 $\\theta$ 可以是（）",
+   "subject": "数学",
+   "tags": [
+    "子集个数",
+    "元素互异性",
+    "三角函数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A=[2,+\\infty)$，$B=(-2,3)$，交集为 $[2,3)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-08",
+   "no": "8",
+   "options": [
+    "A. $(-2,3)$",
+    "B. $[2,3)$",
+    "C. $[2,6]$",
+    "D. $(2,+\\infty)$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江新月联盟高三上联考T1）已知集合 $A=\\{x\\mid y=\\sqrt{x-2}\\}$，$B=\\{x\\mid x^{2}-x-6<0\\}$，则 $A\\cap B=$（）",
+   "subject": "数学",
+   "tags": [
+    "定义域",
+    "一元二次不等式",
+    "交集"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$B=[0,1]$，与 $A$ 的公共元素为 $0,1$。",
+   "answer": "D",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-09",
+   "no": "9",
+   "options": [
+    "A. $[0,1]$",
+    "B. $\\{-1,0\\}$",
+    "C. $\\{0,1,2\\}$",
+    "D. $\\{0,1\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027黑龙江哈三中高三上阶段验收T1）已知集合 $A=\\{-1,0,1,2\\}$，$B=\\{x\\mid x^{2}-x\\le0\\}$，则 $A\\cap B=$（）",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "一元二次不等式",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A=\\{0,1,2\\}$，其中只有 $2$ 满足 $|t|>1$。",
+   "answer": "D",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-10",
+   "no": "10",
+   "options": [
+    "A. $\\varnothing$",
+    "B. $2$",
+    "C. $\\{2,3\\}$",
+    "D. $\\{2\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027北京人大附中高三暑假自主复习检测T1）已知集合 $A=\\{y\\in\\mathbf{N}\\mid y^{2}+y-6\\le0\\}$，$B=\\{t\\mid|t|>1\\}$，则 $A\\cap B$ 为（）",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "自然数集",
+    "绝对值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A=[-2,2]$，$B=[0,3]$，交集为 $[0,2]$。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-11",
+   "no": "11",
+   "options": [
+    "A. $\\{x\\mid0\\le x\\le2\\}$",
+    "B. $\\{x\\mid-2\\le x\\le0\\}$",
+    "C. $\\{x\\mid-2\\le x\\le3\\}$",
+    "D. $\\{x\\mid x\\le2$ 或 $x\\ge3\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027云南云师大附中高三上适应性月考二T1）已知集合 $A=\\{x\\mid|x|\\le2\\}$，$B=\\{x\\mid x(x-3)\\le0\\}$，则 $A\\cap B=$（）",
+   "subject": "数学",
+   "tags": [
+    "绝对值不等式",
+    "交集",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\complement_{\\mathbf{R}}A=[-1,+\\infty)$，$B=(-2,2)$，交集为 $[-1,2)$。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-12",
+   "no": "12",
+   "options": [
+    "A. $\\{x\\mid-1\\le x<2\\}$",
+    "B. $\\{x\\mid x>-1\\}$",
+    "C. $\\{x\\mid x<2\\}$",
+    "D. $\\{x\\mid0\\le x<2\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽十校教育高三第一次教学质量检测T2）已知集合 $A=\\{x\\mid2x+2<0\\}$，$B=\\{x\\mid x^{2}<4\\}$，则 $(\\complement_{\\mathbf{R}}A)\\cap B=$（）",
+   "subject": "数学",
+   "tags": [
+    "补集",
+    "交集",
+    "不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A=\\{-1,0,1,2\\}$，故交集即 $A$。原卷仅印 A、B、C 三个选项。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-13",
+   "no": "13",
+   "options": [
+    "A. $\\{-1,0,1,2,3\\}$",
+    "B. $\\{-1,0,1,2\\}$",
+    "C. $\\{0,1,2\\}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙高三开学自测卷T1）如果集合 $A=\\{x\\in\\mathbf{Z}\\mid-1\\le x<3\\}$，$B=\\{-2,-1,0,1,2,3\\}$，那么 $A\\cap B=$（）",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "整数集",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A$ 为空集时 $a\\le-\\frac{1}{2}$；非空时需 $2a+1\\le3$，合并得 $a\\le1$。",
+   "answer": "$a\\le1$",
+   "checkpointTags": [
+    "集合的表示方法（列举法与描述法）",
+    "子集与真子集的概念",
+    "集合之间关系的判断"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北云学联盟高三上阶段训练T12）已知集合 $A=\\{x\\mid0<x<2a+1\\}$，$B=\\{x\\mid0<x<3\\}$，若 $A\\subseteq B$，则实数 $a$ 的取值范围是____。",
+   "subject": "数学",
+   "tags": [
+    "子集",
+    "空集",
+    "参数范围"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "①$2\\times2=4\\notin A$；②正整数乘积仍为正整数；③$\\{1\\}$ 为有限闭集合，反例；④交集内两数乘积同属两集合。",
+   "answer": "①②④",
+   "checkpointTags": [
+    "集合的新定义问题",
+    "子集个数与真子集个数公式",
+    "集合之间关系的判断"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027陕西西安高级中学高三上开学考T12）设集合 $M$ 是非空数集，若对任意 $x,y\\in M$，都有 $xy\\in M$，则称集合 $M$ 为“闭集合”。则下列说法正确的是____。①集合 $A=\\{0,1,2\\}$ 不是“闭集合”；②正整数集是“闭集合”；③若集合 $M$ 是“闭集合”，且 $M\\ne\\{0\\}$，则集合 $M$ 中的元素个数一定是无穷多个；④若集合 $M_1,M_2$ 都是“闭集合”，且 $M_1\\cap M_2\\ne\\varnothing$，则 $M_1\\cap M_2$ 一定是“闭集合”。",
+   "subject": "数学",
+   "tags": [
+    "集合新定义",
+    "反例",
+    "交集"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "记 $s=x+y$，$t=2x-y$，则 $x=\\frac{s+t}{3}$，$y=\\frac{2s-t}{3}$，$4x+y=2s+t\\le15$，$x-y=-\\frac{1}{3}s+\\frac{2}{3}t\\ge\\frac{5}{3}$，故 D 错。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "利用性质求取值范围",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-16",
+   "no": "16",
+   "options": [
+    "A. $1\\le x\\le4$",
+    "B. $-\\frac{11}{3}\\le y\\le\\frac{2}{3}$",
+    "C. $4x+y$ 的最大值为 $15$",
+    "D. $x-y$ 的最小值为 $\\frac{1}{3}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北十堰东风中学高三上开学检测T9）已知实数 $x,y$ 满足 $-1\\le x+y\\le3$，$4\\le2x-y\\le9$，则（）",
+   "subject": "数学",
+   "tags": [
+    "不等式性质",
+    "取值范围",
+    "线性组合"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)化为 $ax^{2}+(1-a)x+a\\ge0$ 恒成立，$a=0$ 不合，$a>0$ 且判别式 $(1-a)^{2}-4a^{2}\\le0$ 得 $a\\ge\\frac{1}{3}$。(2)化为 $(ax+1)(x-1)<0$，按两根 $1$ 与 $-\\frac{1}{a}$ 的大小分类。",
+   "answer": "(1)$a\\ge\\frac{1}{3}$；(2)$a<-1$ 时 $x<-\\frac{1}{a}$ 或 $x>1$，$a=-1$ 时 $x\\ne1$，$-1<a<0$ 时 $x<1$ 或 $x>-\\frac{1}{a}$",
+   "checkpointTags": [
+    "一元二次不等式恒成立问题",
+    "含参一元二次不等式的分类讨论",
+    "三个“二次”之间的关系"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 12,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北黄梅一中高三上测试卷T15）已知函数 $f(x)=ax^{2}+(1-a)x+a-2$。(1)若不等式 $f(x)\\ge-2$ 对于一切实数 $x$ 恒成立，求实数 $a$ 的取值范围；(2)若 $a<0$，解关于 $x$ 的不等式 $f(x)<a-1$。",
+   "subject": "数学",
+   "tags": [
+    "恒成立",
+    "含参不等式",
+    "分类讨论"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "C 中定义域均为 $\\mathbf{R}$ 且对应关系相同；A 中 $f(x)=|x|$，B、D 定义域不同。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数的定义与三要素",
+    "同一函数的判断",
+    "函数的三种表示法与分段函数"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-18",
+   "no": "18",
+   "options": [
+    "A. $f(x)=\\sqrt{x^{2}}$ 与 $g(x)=x$",
+    "B. $f(x)=1$ 与 $g(x)=x^{0}$",
+    "C. $f(x)=\\sqrt[3]{x^{3}}$ 与 $g(x)=x$",
+    "D. $f(x)=x+1$ 与 $g(x)=\\frac{x^{2}-1}{x-1}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027黑龙江哈三中高三上阶段验收T3）下列各组函数是同一函数的是（）",
+   "subject": "数学",
+   "tags": [
+    "同一函数",
+    "定义域",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "区间要求 $a^{2}>3$，结合单调性得 $a=3$。(1)由递增及定义域 $0<2x-2<x$。(2)令 $t=\\log_{3}x\\in[0,2]$，$g=(t-2)(t+1)=t^{2}-t-2$。",
+   "answer": "(1)$(1,2)$；(2)$x=\\sqrt{3}$ 时最小值 $-\\frac{9}{4}$，$x=9$ 时最大值 $0$",
+   "checkpointTags": [
+    "对数函数的图像与性质",
+    "对数型复合函数的单调性与最值",
+    "对数方程与对数不等式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 13,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027江苏南通如皋高三上开学考T15）已知函数 $f(x)=\\log_{a}x$（$a>0$，且 $a\\ne1$），若函数 $f(x)$ 在区间 $[3,a^{2}]$ 上的最大值与最小值之差为 $1$。(1)解不等式 $f(2x-2)<f(x)$；(2)当 $x\\in[1,9]$ 时，求函数 $g(x)=f(\\frac{x}{9})\\cdot f(3x)$ 的最值，并求出取得最值时对应的 $x$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "对数函数",
+    "单调性",
+    "最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)取 $x=y=0$ 得 $f(0)=2$，再取 $x=1,y=-1$。(2)$x_2>x_1$ 时 $f(x_2)-f(x_1)=f(x_2-x_1)-2$；对 $d>0$ 取 $n$ 使 $nd>1$ 可证 $f(d)<2$。(3)$f(t+2)=f(t)-4$，化为 $-6<f(x^{2}-3x)<2$，由 $f(0)=2$、$f(4)=-6$ 及递减得 $0<x^{2}-3x<4$。",
+   "answer": "(1)$4$；(2)单调递减；(3)$(-1,0)\\cup(3,4)$",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "利用单调性比较大小与解不等式",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 12,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北黄梅一中高三上测试卷T18）$f(x)$ 满足对一切 $x,y$ 有 $f(x+y)+2=f(x)+f(y)$，且 $f(1)=0$；当 $x>1$ 时有 $f(x)<0$。(1)求 $f(-1)$ 的值；(2)判断并证明 $f(x)$ 在 $\\mathbf{R}$ 上的单调性；(3)解不等式 $[f(x^{2}-3x)]^{2}+4f(x^{2}-3x+2)+4<0$。",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "单调性",
+    "函数不等式"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "设 $P(x,x+\\frac{1}{x}-2)$，对称点在 $g$ 上得 $a=xe^{-x}-(x-1)^{2}$；求导得最大值在 $x=1$ 处取得，为 $\\frac{1}{e}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-21",
+   "no": "21",
+   "options": [
+    "A. $-\\frac{1}{e}$",
+    "B. $-1$",
+    "C. $\\frac{1}{e}$",
+    "D. $1$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江Z20名校联盟高三开学考T7）已知函数 $f(x)=x+\\frac{1}{x}-2$，$g(x)=e^{x}+\\frac{a}{x}$（$a\\in\\mathbf{R}$），若曲线 $y=f(x)$ 上存在点 $P$，使得点 $P$ 关于 $y$ 轴的对称点在曲线 $y=g(x)$ 上，则 $a$ 的最大值为（）",
+   "subject": "数学",
+   "tags": [
+    "导数最值",
+    "对称点",
+    "存在性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=\\frac{1}{3}$，$y'=x^{2}=1$ 得切点 $(1,\\frac{1}{3})$、$(-1,-\\frac{1}{3})$，切线 $y=x-\\frac{2}{3}$ 与 $y=x+\\frac{2}{3}$，距离为 $\\frac{4}{3\\sqrt{2}}=\\frac{2\\sqrt{2}}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-22",
+   "no": "22",
+   "options": [
+    "A. $1$",
+    "B. $\\sqrt{2}$",
+    "C. $2$",
+    "D. $\\frac{2\\sqrt{2}}{3}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北云学联盟高三上阶段训练T2）已知点 $P(1,\\frac{1}{3})$ 是曲线 $y=ax^{3}$ 上的点，若该曲线有两条斜率为 $1$ 的切线，则这两条切线间的距离为（）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "平行线距离"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f'(x)=\\frac{x\\cos x-\\sin x}{x^{2}}$，$f'(\\pi)=-\\frac{1}{\\pi}$，切线为 $y=-\\frac{1}{\\pi}(x-\\pi)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-23",
+   "no": "23",
+   "options": [
+    "A. $y=-x+\\pi$",
+    "B. $y=-\\frac{1}{\\pi}x+1$",
+    "C. $y=-\\frac{1}{\\pi}x-1$",
+    "D. $y=x+\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北襄阳四中高三上质量检测T3）函数 $f(x)=\\frac{\\sin x}{x}$ 在 $(\\pi,0)$ 处的切线方程为（）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线方程",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设公共点横坐标 $x_0$，$\\frac{1}{x_0}=2x_0$ 得 $x_0=\\frac{1}{\\sqrt{2}}$；由函数值相等得 $b-a=\\ln x_0-x_0^{2}$。",
+   "answer": "$-\\frac{1}{2}\\ln2-\\frac{1}{2}$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙一中高三月考一T13）函数 $f(x)=\\ln x+a$ 与函数 $g(x)=x^{2}+b$ 在公共点处切线相同，则 $b-a=$____。",
+   "subject": "数学",
+   "tags": [
+    "公切线",
+    "导数",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$f'(1)=3+2a=2$。(2)$f'(x)=3x^{2}-x=x(3x-1)$，按符号判断。",
+   "answer": "(1)$a=-\\frac{1}{2}$；(2)在 $(-\\infty,0)$、$(\\frac{1}{3},+\\infty)$ 上递增，在 $(0,\\frac{1}{3})$ 上递减",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "含参函数的单调性讨论"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 15,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽蚌埠高三开学联考T17）已知函数 $f(x)=x^{3}+ax^{2}+2$（$a\\in\\mathbf{R}$）。(1)若曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线与直线 $y=2x+1$ 平行，求实数 $a$ 的值；(2)讨论函数 $f(x)$ 的单调性。",
+   "subject": "数学",
+   "tags": [
+    "切线平行",
+    "单调区间",
+    "数学模拟题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "车轮转过圆心角 $\\frac{S}{R}$，$P$ 的高度为 $R-R\\cos\\frac{S}{R}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "弧度制的概念与角度互化",
+    "扇形的弧长与面积公式",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-26",
+   "no": "26",
+   "options": [
+    "A. $R(1+\\cos\\frac{S}{R})$",
+    "B. $R(1-\\cos\\frac{S}{R})$",
+    "C. $2R\\sin\\frac{S}{R}$",
+    "D. $R\\sin\\frac{S}{R}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027河南信阳五校协作体高三上学情检测T3）在平直的铁轨上停着一辆高铁列车，列车与铁轨上表面接触的车轮半径为 $R$，且某个车轮上的点 $P$ 刚好与铁轨的上表面接触，若该列车行驶了距离 $S$，则此时 $P$ 到铁轨上表面的距离为（）",
+   "subject": "数学",
+   "tags": [
+    "弧长",
+    "圆周运动",
+    "余弦"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos\\theta=\\frac{m}{\\sqrt{m^{2}+m^{2}}}=\\pm\\frac{\\sqrt{2}}{2}$，符号由 $m$ 决定。",
+   "answer": "A",
+   "checkpointTags": [
+    "弧度制的概念与角度互化",
+    "扇形的弧长与面积公式",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-27",
+   "no": "27",
+   "options": [
+    "A. $\\pm\\frac{\\sqrt{2}}{2}$",
+    "B. $-\\frac{\\sqrt{2}}{2}$",
+    "C. $\\frac{\\sqrt{2}}{2}$",
+    "D. $-1$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆鲁能巴蜀中学高三上第一次学情检测T2）已知角 $\\theta$ 的顶点在原点，始边与 $x$ 轴的非负半轴重合，终边经过点 $P(m,-m)$（$m\\ne0$），则 $\\cos\\theta=$（）",
+   "subject": "数学",
+   "tags": [
+    "三角函数定义",
+    "终边",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A、B 用二倍角；C 左边 $=\\sin^{2}40^{\\circ}+\\cos^{2}40^{\\circ}=1$；D 通分后用辅助角公式得 $-1$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-28",
+   "no": "28",
+   "options": [
+    "A. $\\sin15^{\\circ}\\cos15^{\\circ}=\\frac{1}{4}$",
+    "B. $\\cos^{2}\\frac{\\pi}{8}-\\sin^{2}\\frac{\\pi}{8}=\\frac{\\sqrt{2}}{2}$",
+    "C. $\\sin40^{\\circ}\\cos50^{\\circ}-\\cos140^{\\circ}\\cos40^{\\circ}=-1$",
+    "D. $\\sin40^{\\circ}(\\tan10^{\\circ}-\\sqrt{3})=-1$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙高三开学自测卷T10）下列选项正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "二倍角",
+    "三角恒等变换",
+    "数学模拟题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 中 $\\alpha$ 也可为第三象限角；B 应为 $-30^{\\circ}$；C 正确；D 面积为 $\\frac{1}{2}\\times9\\times\\frac{\\pi}{6}=\\frac{3\\pi}{4}\\text{cm}^{2}$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "弧度制的概念与角度互化",
+    "扇形的弧长与面积公式",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-29",
+   "no": "29",
+   "options": [
+    "A. 若 $\\sin\\alpha\\cdot\\cos\\alpha>0$，则 $\\alpha$ 为第一象限角",
+    "B. 将表的分针拨快 $5$ 分钟，则分针转过的角度是 $30^{\\circ}$",
+    "C. 终边经过点 $(a,a)$（$a\\ne0$）的角的集合是 $\\{\\alpha\\mid\\alpha=\\frac{\\pi}{4}+k\\pi,k\\in\\mathbf{Z}\\}$",
+    "D. 在一个半径为 $3\\text{cm}$ 的圆上画一个圆心角为 $30^{\\circ}$ 的扇形，则该扇形面积为 $\\frac{3\\pi}{2}\\text{cm}^{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027福建三明一中高三暑期测试T9）下列说法不正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "象限角",
+    "弧度制",
+    "扇形面积"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "设外、内半径为 $R,r$，圆心角为 $\\theta$，则 $R\\theta=6\\pi$，$r\\theta=2\\pi$，$R-r=6$，解得 $\\theta=\\frac{2\\pi}{3}$，$R=9$，$r=3$，面积 $\\frac{1}{2}\\theta(R^{2}-r^{2})=24\\pi$。",
+   "answer": "$24\\pi$",
+   "checkpointTags": [
+    "弧度制的概念与角度互化",
+    "扇形的弧长与面积公式",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\"><path d=\"M110 125 L25 55 A105 105 0 0 1 195 55 L145 92 A45 45 0 0 0 75 92 Z\" fill=\"#ccc\" stroke=\"black\"/><text x=\"8\" y=\"58\" font-size=\"15\">A</text><text x=\"198\" y=\"58\" font-size=\"15\">B</text><text x=\"62\" y=\"105\" font-size=\"15\">D</text><text x=\"148\" y=\"105\" font-size=\"15\">C</text><text x=\"105\" y=\"140\" font-size=\"15\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\"><path d=\"M110 125 L25 55 A105 105 0 0 1 195 55 L145 92 A45 45 0 0 0 75 92 Z\" fill=\"#ccc\" stroke=\"black\"/><text x=\"8\" y=\"58\" font-size=\"15\">A</text><text x=\"198\" y=\"58\" font-size=\"15\">B</text><text x=\"62\" y=\"105\" font-size=\"15\">D</text><text x=\"148\" y=\"105\" font-size=\"15\">C</text><text x=\"105\" y=\"140\" font-size=\"15\">O</text></svg>",
+   "id": "mock-dx11-math-2027-aug-basic100-30",
+   "no": "30",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027宁夏银川一中高三上月考一T12）如图，一把折扇完全打开后，扇面的两条弧 $AB$、$CD$ 的弧长分别是 $6\\pi$ 和 $2\\pi$，且 $AD=6$，则图中阴影部分的面积是____。（图为以 $O$ 为圆心、$A$、$B$ 为外弧端点、$D$、$C$ 为内弧端点的扇环）",
+   "subject": "数学",
+   "tags": [
+    "弧长",
+    "扇环面积",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=-2\\vec e_1+4\\vec e_2=-\\frac{2}{3}\\overrightarrow{DA}$，故 $A,C,D$ 共线。",
+   "answer": "C",
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量共线定理",
+    "平面向量基本定理与基底"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-31",
+   "no": "31",
+   "options": [
+    "A. $A$、$B$、$C$ 三点共线",
+    "B. $A$、$B$、$D$ 三点共线",
+    "C. $A$、$C$、$D$ 三点共线",
+    "D. $B$、$C$、$D$ 三点共线"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T3）已知向量 $\\vec e_1,\\vec e_2$ 是平面上两个不共线的单位向量，且 $\\overrightarrow{AB}=\\vec e_1+2\\vec e_2$，$\\overrightarrow{BC}=-3\\vec e_1+2\\vec e_2$，$\\overrightarrow{DA}=3\\vec e_1-6\\vec e_2$，则（）",
+   "subject": "数学",
+   "tags": [
+    "向量共线",
+    "基底",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=2\\overrightarrow{CB}+\\overrightarrow{BC}=-\\overrightarrow{BC}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量共线定理",
+    "平面向量基本定理与基底"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-32",
+   "no": "32",
+   "options": [
+    "A. $-1$",
+    "B. $-3$",
+    "C. $1$",
+    "D. $3$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江Z20名校联盟高三开学考T2）已知 $A,B,C$ 是同一平面内不同的三点，且 $\\overrightarrow{AB}=2\\overrightarrow{CB}$，若 $\\overrightarrow{AC}=\\lambda\\overrightarrow{BC}$，则 $\\lambda=$（）",
+   "subject": "数学",
+   "tags": [
+    "向量运算",
+    "共线",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$(1+i)^{2}=2i$，$z=\\frac{2+4i}{2i}=2-i$，$\\bar z=2+i$，虚部为 $1$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-33",
+   "no": "33",
+   "options": [
+    "A. $-1$",
+    "B. $2$",
+    "C. $i$",
+    "D. $1$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东广州高三上开学模拟卷T2）已知 $z(1+i)^{2}=2+4i$，则复数 $\\bar z$ 的虚部为（）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "共轭复数",
+    "虚部"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{5i}{1-2i}=\\frac{5i(1+2i)}{5}=-2+i$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-34",
+   "no": "34",
+   "options": [
+    "A. $2+i$",
+    "B. $2-i$",
+    "C. $-2+i$",
+    "D. $-2-i$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T2）若复数 $z$ 满足 $(1-2i)z=5i$，则复数 $z=$（）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "数学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "原式 $=(1-i)(1+i)(2+i)=2(2+i)=4+2i$，共轭为 $4-2i$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-35",
+   "no": "35",
+   "options": [
+    "A. $4+2i$",
+    "B. $4-2i$",
+    "C. $2+4i$",
+    "D. $2-4i$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东珠海高三上开学考T2）$(1-i)(2+i)(1+i)$ 的共轭复数是（）",
+   "subject": "数学",
+   "tags": [
+    "复数乘法",
+    "共轭复数",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$Z=\\frac{1-i}{2}$，$\\bar Z=\\frac{1+i}{2}$，虚部为 $\\frac{1}{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-36",
+   "no": "36",
+   "options": [
+    "A. $\\frac{1}{2}i$",
+    "B. $-\\frac{1}{2}i$",
+    "C. $\\frac{1}{2}$",
+    "D. $-\\frac{1}{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027河南信阳五校协作体高三上学情检测T1）已知复数 $Z=\\frac{1}{1+i}$，则 $\\bar Z$ 的虚部为（）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "虚部",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\frac{1-i}{1+5i}=\\frac{(1-i)(1-5i)}{26}=\\frac{-4-6i}{26}$，虚部为 $-\\frac{3}{13}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-37",
+   "no": "37",
+   "options": [
+    "A. $-\\frac{13}{3}$",
+    "B. $\\frac{13}{3}$",
+    "C. $-\\frac{3}{13}$",
+    "D. $\\frac{3}{13}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江新月联盟高三上联考T2）复数 $\\frac{1-i}{1+5i}$ 的虚部是（）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "虚部",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$|z|\\cdot|2-i|=5$，$|2-i|=\\sqrt{5}$，故 $|z|=\\sqrt{5}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-38",
+   "no": "38",
+   "options": [
+    "A. $1$",
+    "B. $\\sqrt{5}$",
+    "C. $\\sqrt{10}$",
+    "D. $5$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027江苏南通如皋高三上开学考T2）若 $z(2-i)=5$，则 $|z|=$（）",
+   "subject": "数学",
+   "tags": [
+    "复数的模",
+    "数学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z_1^{2}=-3-4i$，A 错；$|z_2|^{2}=|3+4i|=5$；$\\frac{5i}{z_1}=-2+i$；设 $z_2=a+bi$，由 $2ab=4>0$ 知 $a,b$ 同号。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-39",
+   "no": "39",
+   "options": [
+    "A. $z_1^{2}=3-4i$",
+    "B. $|z_2|=\\sqrt{5}$",
+    "C. 复数 $\\frac{5i}{z_1}$ 的虚部为 $1$",
+    "D. 复数 $z_2$ 在复平面内的对应点在第一或第三象限"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽十校教育高三第一次教学质量检测T9）已知复数 $z_1=1-2i$，复数 $z_2$ 满足 $z_2^{2}=3+4i$，则（）",
+   "subject": "数学",
+   "tags": [
+    "复数运算",
+    "模",
+    "复平面"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{1+i}{2i}=\\frac{1-i}{2}$，模为 $\\frac{\\sqrt{2}}{2}$。",
+   "answer": "$\\frac{\\sqrt{2}}{2}$",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-40",
+   "no": "40",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江四大联盟高三上开学考T12）已知复数 $z$ 满足 $\\frac{1+i}{z}=2i$，则 $|z|=$____。",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "模",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由体积得高 $h=\\sqrt{2}$，母线长 $2$，侧面积 $\\pi\\cdot\\sqrt{2}\\cdot2=2\\sqrt{2}\\pi$。",
+   "answer": "B",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-41",
+   "no": "41",
+   "options": [
+    "A. $\\sqrt{2}\\pi$",
+    "B. $2\\sqrt{2}\\pi$",
+    "C. $2\\pi$",
+    "D. $4\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆巴南中学高三开学考T5）已知某圆锥底面的半径为 $\\sqrt{2}$，体积为 $\\frac{2\\sqrt{2}\\pi}{3}$，则该圆锥的侧面积为（）",
+   "subject": "数学",
+   "tags": [
+    "圆锥体积",
+    "侧面积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆台上、下底半径为 $1,3$，高为 $2$，母线长 $\\sqrt{2^{2}+2^{2}}=2\\sqrt{2}$，侧面积 $\\pi(1+3)\\cdot2\\sqrt{2}=8\\sqrt{2}\\pi$。",
+   "answer": "A",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-42",
+   "no": "42",
+   "options": [
+    "A. $8\\sqrt{2}\\pi$",
+    "B. $9\\sqrt{5}\\pi$",
+    "C. $3\\sqrt{5}\\pi$",
+    "D. $16\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T5）底面半径为 $3$ 的圆锥被平行于底面的平面所截，截去一个底面半径为 $1$、高为 $2$ 的圆锥，所得圆台的侧面积为（）",
+   "subject": "数学",
+   "tags": [
+    "圆台",
+    "侧面积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "底面半径 $r=2$，母线 $l$ 满足 $2l\\sin\\frac{\\pi}{3}=4$，$l=\\frac{4}{\\sqrt{3}}$，侧面积 $\\pi rl=\\frac{8\\sqrt{3}\\pi}{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-43",
+   "no": "43",
+   "options": [
+    "A. $\\frac{\\sqrt{3}\\pi}{2}$",
+    "B. $\\frac{4\\sqrt{3}\\pi}{3}$",
+    "C. $\\frac{8\\sqrt{3}\\pi}{3}$",
+    "D. $8\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北圆创联盟高三上开学考T4）若圆锥的轴截面是底边长为 $4$，顶角为 $\\frac{2\\pi}{3}$ 的等腰三角形，则该圆锥的侧面积为（）",
+   "subject": "数学",
+   "tags": [
+    "圆锥轴截面",
+    "侧面积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "四面体 $A-A_1BC$ 的体积为平行六面体体积的 $\\frac{1}{6}$，即 $\\frac{4}{3}$；设距离为 $d$，$\\frac{1}{3}\\cdot2\\sqrt{2}d=\\frac{4}{3}$，得 $d=\\sqrt{2}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-44",
+   "no": "44",
+   "options": [
+    "A. $\\frac{\\sqrt{2}}{4}$",
+    "B. $\\frac{1}{2}$",
+    "C. $\\frac{\\sqrt{2}}{2}$",
+    "D. $\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027江苏南通如皋高三上开学考T5）已知平行六面体 $ABCD-A_1B_1C_1D_1$ 的体积为 $8$，$\\triangle A_1BC$ 的面积为 $2\\sqrt{2}$，则 $A$ 到平面 $A_1BC$ 的距离为（）",
+   "subject": "数学",
+   "tags": [
+    "等体积法",
+    "点面距离",
+    "平行六面体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设小底半径为 $r$，体积 $\\frac{\\pi\\cdot3}{3}(r^{2}+3r^{2}+9r^{2})=13\\pi r^{2}=13\\pi$，$r=1$；母线 $\\sqrt{13}$，表面积 $\\pi(1+9)+\\pi(1+3)\\sqrt{13}=(10+4\\sqrt{13})\\pi\\text{cm}^{2}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-45",
+   "no": "45",
+   "options": [
+    "A. $(10+8\\sqrt{13})\\pi\\text{cm}^{2}$",
+    "B. $(10+4\\sqrt{13})\\pi\\text{cm}^{2}$",
+    "C. $22\\pi\\text{cm}^{2}$",
+    "D. $34\\pi\\text{cm}^{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江之江学盟高三上阶段性抽测T5）中国冶炼铸铁的技术起源于春秋时期，并在战国时期取得了显著的进步，推动了当时社会的发展。现将一个体积为 $13\\pi\\text{cm}^{3}$ 的实心铁球熔化后，浇铸成一个圆台状的实心铁锭（不考虑损耗），若该圆台的一个底面半径是另一个底面半径的 $3$ 倍，高为 $3\\text{cm}$，则该圆台的表面积为（）",
+   "subject": "数学",
+   "tags": [
+    "圆台体积",
+    "表面积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "甲高 $2\\sqrt{2}r$，体积 $\\frac{2\\sqrt{2}}{3}\\pi r^{3}$；乙高 $\\sqrt{3}r$，体积 $\\frac{7\\sqrt{3}}{3}\\pi r^{3}$；比值为 $\\frac{2\\sqrt{6}}{21}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-46",
+   "no": "46",
+   "options": [
+    "A. $\\frac{2\\sqrt{3}}{15}$",
+    "B. $\\frac{\\sqrt{6}}{10}$",
+    "C. $\\frac{2\\sqrt{6}}{21}$",
+    "D. $\\frac{3\\sqrt{6}}{28}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽十校教育高三第一次教学质量检测T4）已知圆锥甲的底面半径为 $r$，母线长为 $3r$，圆台乙的上、下底面的半径分别为 $r$ 和 $2r$，母线长 $2r$，则圆锥甲与圆台乙的体积之比 $\\frac{V_{\\text{甲}}}{V_{\\text{乙}}}=$（）",
+   "subject": "数学",
+   "tags": [
+    "圆锥体积",
+    "圆台体积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "外弧长 $12\\cdot\\frac{2\\pi}{3}=8\\pi$ 得下底半径 $4$；内弧长 $4\\pi$ 得上底半径 $2$；母线 $6$，高 $\\sqrt{36-4}=4\\sqrt{2}$，体积 $\\frac{\\pi\\cdot4\\sqrt{2}}{3}(16+8+4)=\\frac{112\\sqrt{2}\\pi}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "figureNote": "展开图为圆心角120°、外半径12、内半径6的扇环，题干已转述全部数据。",
+   "id": "mock-dx11-math-2027-aug-basic100-47",
+   "matchExcluded": true,
+   "no": "47",
+   "options": [
+    "A. $112\\sqrt{2}\\pi$",
+    "B. $\\frac{7\\sqrt{2}}{3}\\pi$",
+    "C. $\\frac{28\\sqrt{2}}{3}\\pi$",
+    "D. $\\frac{112\\sqrt{2}}{3}\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙高三开学自测卷T6）下图是一个圆台的侧面展开图，已知 $BA=12$，$BD=6$ 且 $\\angle ABC=120^{\\circ}$，则该圆台的体积为（）(展开图为以 $B$ 为圆心、$BA$ 为外半径、$BD$ 为内半径、圆心角 $120^{\\circ}$ 的扇环，$A,C$ 为外弧端点，$D,E$ 为内弧端点)",
+   "subject": "数学",
+   "tags": [
+    "圆台展开图",
+    "体积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设母线为 $l$，$\\frac{1}{2}\\pi l^{2}=2\\pi$ 得 $l=2$；半圆弧长 $2\\pi$ 得底半径 $1$，高 $\\sqrt{3}$，体积 $\\frac{\\sqrt{3}\\pi}{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-48",
+   "no": "48",
+   "options": [
+    "A. $\\frac{\\pi}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}\\pi$",
+    "C. $\\frac{\\sqrt{3}}{3}\\pi$",
+    "D. $\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北新八校高三上联考T4）已知圆锥的侧面积为 $2\\pi$，且它的侧面展开图是一个半圆，则这个圆锥的体积是（）",
+   "subject": "数学",
+   "tags": [
+    "圆锥展开图",
+    "体积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "旋转体为两个底面重合的圆锥，底半径为高 $\\frac{\\sqrt{3}}{2}$，每个高 $\\frac{1}{2}$，体积 $2\\cdot\\frac{1}{3}\\pi\\cdot\\frac{3}{4}\\cdot\\frac{1}{2}=\\frac{\\pi}{4}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-49",
+   "no": "49",
+   "options": [
+    "A. $\\frac{1}{4}\\pi$",
+    "B. $\\frac{\\sqrt{3}}{2}\\pi$",
+    "C. $\\frac{1}{8}\\pi$",
+    "D. $\\frac{\\sqrt{3}}{3}\\pi$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南炎德英才名校联考联合体新高三入学摸底T5）边长为 $1$ 的等边三角形绕其一条边旋转一周，形成的几何体体积为（）",
+   "subject": "数学",
+   "tags": [
+    "旋转体",
+    "圆锥体积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "建系设 $C(0,0,0)$，$A(2,0,0)$，$B(1,\\sqrt{3},0)$，由 $PA=PB$ 及 $\\angle ECF=\\frac{\\pi}{3}$ 可推出 $P$ 到平面 $CEF$ 的距离等于 $h$（坐标计算中角度条件恰使距离公式化简为 $h$）。",
+   "answer": "D",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "二面角的向量求法",
+    "直线与平面所成的角"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-50",
+   "no": "50",
+   "options": [
+    "A. $\\frac{h}{16}$",
+    "B. $\\frac{h}{4}$",
+    "C. $\\frac{h}{2}$",
+    "D. $h$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江四大联盟高三上开学考T7）已知三棱锥 $P-ABC$ 的高为 $h$，$PA=PB$，$E,F$ 分别为棱 $PA,PB$ 的中点，$\\angle ECF=\\frac{\\pi}{3}$，若 $\\triangle ABC$ 为正三角形，则三棱锥 $P-CEF$ 的高为（）",
+   "subject": "数学",
+   "tags": [
+    "三棱锥高",
+    "坐标法",
+    "中点"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "上下底对应顶点水平距离为 $\\sqrt{2}$，高 $\\sqrt{8-2}=\\sqrt{6}$，体积 $\\frac{\\sqrt{6}}{3}(4+16+\\sqrt{4\\times16})=\\frac{28\\sqrt{6}}{3}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-51",
+   "no": "51",
+   "options": [
+    "A. $\\frac{20\\sqrt{6}}{3}$",
+    "B. $\\frac{28\\sqrt{6}}{3}$",
+    "C. $\\frac{20\\sqrt{7}}{3}$",
+    "D. $\\frac{28\\sqrt{7}}{3}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江G12名校协作体高三开学考T4）已知正四棱台的上、下底面边长分别为 $2$ 和 $4$，侧棱长为 $2\\sqrt{2}$，则该四棱台的体积为（）",
+   "subject": "数学",
+   "tags": [
+    "正四棱台",
+    "体积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "底半径 $1$，高 $\\sqrt{3}$，内切球半径 $\\frac{rh}{r+l}=\\frac{\\sqrt{3}}{3}$，表面积 $4\\pi\\cdot\\frac{1}{3}=\\frac{4\\pi}{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-52",
+   "no": "52",
+   "options": [
+    "A. $\\frac{\\pi}{3}$",
+    "B. $\\frac{2\\pi}{3}$",
+    "C. $\\frac{4\\pi}{3}$",
+    "D. $\\frac{8\\pi}{3}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027福建厦门一中泉州五中高三开学联考T6）已知某圆锥的母线长为 $2$，且其侧面展开图为一个半圆，则该圆锥内切球的表面积为（）",
+   "subject": "数学",
+   "tags": [
+    "圆锥内切球",
+    "球表面积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 仅当 $M$ 为中点时成立；B 中 $PC$ 与平面 $POB$ 只交于 $P$ 且 $OM$ 不过 $P$；C 中 $OM\\parallel PD$；D 中 $AC\\perp BD$ 且 $AC\\perp PO$。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面平行的判定定理",
+    "二面角的概念与作法初步"
+   ],
+   "figureNote": "立体图已在题干中转述点线位置关系。",
+   "id": "mock-dx11-math-2027-aug-basic100-53",
+   "matchExcluded": true,
+   "no": "53",
+   "options": [
+    "A. $OM\\parallel PA$",
+    "B. $OM$ 与 $PC$ 异面",
+    "C. 若 $M$ 为 $PB$ 的中点，则 $OM\\parallel$ 平面 $PCD$",
+    "D. 若 $PA=PC$，则 $AC\\perp$ 平面 $PBD$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆巴南中学高三开学考T9）设 $P$ 为菱形 $ABCD$ 所在平面外一点，$DB$ 与 $CA$ 交于 $O$，$M$ 为 $PB$ 上（异于 $P,B$）的一点，则（）(图示：$P$ 在菱形上方，$M$ 在棱 $PB$ 上，$O$ 为对角线交点)",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "异面直线",
+    "线面垂直"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "母线 $l=2r$，轴截面顶角 $\\alpha$ 满足 $\\sin\\frac{\\alpha}{2}=\\frac{r}{l}=\\frac{1}{2}$，故 $\\alpha=\\frac{\\pi}{3}$。",
+   "answer": "$\\frac{\\pi}{3}$",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-54",
+   "no": "54",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙高三开学自测卷T12）将一个圆锥的侧面展开后，得到一个半圆，则该圆锥轴截面的顶角等于____。",
+   "subject": "数学",
+   "tags": [
+    "圆锥展开图",
+    "轴截面",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "母线 $l=2r$，高 $\\sqrt{3}r$，轴截面面积 $\\sqrt{3}r^{2}=\\sqrt{3}$ 得 $r=1$；外接球半径 $R$ 满足 $R^{2}=1+(\\sqrt{3}-R)^{2}$，$R=\\frac{2}{\\sqrt{3}}$，表面积 $\\frac{16\\pi}{3}$。",
+   "answer": "$\\frac{16\\pi}{3}$",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-55",
+   "no": "55",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽池州部分校高三上开学联合检测T13）已知圆锥 $SO$ 的侧面展开图为一个半圆，且轴截面面积为 $\\sqrt{3}$，$AB$ 为底面圆 $O$ 的一条直径，$C$ 为圆 $O$ 上的一个动点（不与 $A,B$ 重合），则三棱锥 $S-ABC$ 的外接球表面积为____。",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "外接球",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$MB\\parallel DN$ 且相等，$MBND$ 为平行四边形，$BN\\parallel MD$，$MD\\subset$ 平面 $AMD$ 且 $BN$ 不在该平面内。(2)设边长为 $2$ 建系，$B(0,0,0)$，$C(2,0,0)$，$D(2,2,0)$，由 $|AC|=|AD|=2$、$|AM|=1$ 得 $A(\\frac{1}{2},1,\\frac{\\sqrt{3}}{2})$；平面 $ABC$ 法向量 $(0,-\\sqrt{3},2)$，与平面 $BCD$ 法向量 $(0,0,1)$ 夹角余弦为 $\\frac{2}{\\sqrt{7}}$。",
+   "answer": "(1)见解析；(2)$\\frac{2}{\\sqrt{7}}$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "二面角的向量求法",
+    "直线与平面所成的角"
+   ],
+   "figureNote": "折叠立体图已在题干中转述点线位置。",
+   "id": "mock-dx11-math-2027-aug-basic100-56",
+   "matchExcluded": true,
+   "no": "56",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 15,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T16）已知正方形 $ABCD$，$M$、$N$ 分别是 $AB$、$CD$ 的中点，将 $\\triangle ADM$ 沿 $DM$ 折起，如图所示。(1)求证：$BN\\parallel$ 平面 $AMD$；(2)若翻折后当 $\\triangle ACD$ 为等边三角形时，求平面 $ABC$ 与平面 $BCD$ 夹角的余弦值。(图示：折起后 $A$ 位于平面 $BCD$ 上方，$M$ 在 $AB$ 边上，$N$ 在 $CD$ 边上)",
+   "subject": "数学",
+   "tags": [
+    "折叠问题",
+    "线面平行",
+    "面面夹角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "建系 $B(0,0,0)$，$C(2,0,0)$，$A(0,2,0)$，设 $\\overrightarrow{CC_1}=\\vec v$，由 $|\\vec v|=2$、$\\angle BCC_1=60^{\\circ}$、$AC_1=\\sqrt{14}$ 得 $\\vec v=(-1,-\\frac{3}{2},\\frac{\\sqrt{3}}{2})$。(1)沿 $BC$ 的垂向分量夹角余弦为 $-\\frac{\\sqrt{3}}{2}$。(2)底面积 $2$，高为 $\\vec v$ 的竖直分量 $\\frac{\\sqrt{3}}{2}$，体积 $\\sqrt{3}$。",
+   "answer": "(1)$-\\frac{\\sqrt{3}}{2}$；(2)$\\sqrt{3}$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "二面角的向量求法",
+    "直线与平面所成的角"
+   ],
+   "figureNote": "三棱柱图已在题干中转述对应顶点位置。",
+   "id": "mock-dx11-math-2027-aug-basic100-57",
+   "matchExcluded": true,
+   "no": "57",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 15,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北圆创联盟高三上开学考T16）如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$AB=BC=2$，$AB\\perp BC$，四边形 $BCC_1B_1$ 为菱形，$\\angle BCC_1=60^{\\circ}$，$AC_1=\\sqrt{14}$。(1)求二面角 $A-BC-C_1$ 的余弦值；(2)求三棱柱 $ABC-A_1B_1C_1$ 的体积。(图示：$A_1,B_1,C_1$ 分别在 $A,B,C$ 上方对应位置)",
+   "subject": "数学",
+   "tags": [
+    "三棱柱",
+    "二面角",
+    "体积"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $a_5^{2}=a_4a_7$ 得 $a_1=-2d$；$S_{11}=11a_6=66$ 得 $a_6=6=3d$，$d=2$，$a_7=8$。",
+   "answer": "D",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-58",
+   "no": "58",
+   "options": [
+    "A. $5$",
+    "B. $6$",
+    "C. $7$",
+    "D. $8$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T4）设等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且公差不为 $0$，若 $a_4,a_5,a_7$ 构成等比数列，$S_{11}=66$，则 $a_7=$（）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比中项",
+    "前n项和"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "公差 $d=\\frac{\\pi}{6}$，$a_{10}=\\frac{\\pi}{6}+9\\cdot\\frac{\\pi}{6}=\\frac{5\\pi}{3}$，正弦为 $-\\frac{\\sqrt{3}}{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-59",
+   "no": "59",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{\\sqrt{3}}{2}$",
+    "C. $-\\frac{\\sqrt{3}}{2}$",
+    "D. $-\\frac{1}{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027黑龙江哈三中高三上阶段验收T5）若数列 $\\{a_n\\}$ 为等差数列，且 $a_1=\\frac{\\pi}{6}$，$a_3=\\frac{\\pi}{2}$，则 $\\sin a_{10}=$（）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "三角函数值",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_6+a_7+a_8=0$ 得 $a_7=0$，公差 $-1$，$a_1=a_6-5d=6$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-60",
+   "no": "60",
+   "options": [
+    "A. $-1$",
+    "B. $6$",
+    "C. $1$",
+    "D. $0$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027云南云师大附中高三上适应性月考二T4）等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $S_5=S_8$，$a_6=1$，则 $a_1=$（）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$3a_2=3$，$3a_4=9$，得 $a_3=2$，$S_5=5a_3=10$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-61",
+   "no": "61",
+   "options": [
+    "A. $20$",
+    "B. $15$",
+    "C. $10$",
+    "D. $5$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙高三开学自测卷T3）已知数列 $\\{a_n\\}$ 是等差数列，且 $a_1+a_2+a_3=3$，$a_3+a_4+a_5=9$，则 $S_5=$（）",
+   "subject": "数学",
+   "tags": [
+    "等差数列性质",
+    "前n项和",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_4=8$，$S_4=2(a_1+a_4)=20$ 得 $a_1=2$，公差 $2$，$a_3=6$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-62",
+   "no": "62",
+   "options": [
+    "A. $5$",
+    "B. $4$",
+    "C. $6$",
+    "D. $7$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027四川成都七中高三上入学考试T2）记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，$a_2+a_6=16$，$S_4=20$，则 $a_3=$（）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "立秋在夏至之后第 $3$ 个节气，日影长 $160+3\\times99\\frac{1}{6}=457\\frac{1}{2}$ 分。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-63",
+   "no": "63",
+   "options": [
+    "A. $259\\frac{1}{6}$ 分",
+    "B. $358\\frac{1}{3}$ 分",
+    "C. $457\\frac{1}{2}$ 分",
+    "D. $556\\frac{2}{3}$ 分"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027福建莆田高三开学质量诊断T7）我国古代著名的《周髀算经》中提到：凡八节二十四气，气损益九寸六分分之一；冬至晷长一丈三尺五寸，夏至晷长一尺六寸。意思是：二十四个节气可以通过特定标记的日影长度来确定，每相邻两个节气之间的日影长度差为 $99\\frac{1}{6}$ 分；“冬至”时日影长度最大，为 $1350$ 分，“夏至”时日影长度最小，为 $160$ 分。则“立秋”时日影长度为（）附：二十四节气表（顺序）：立春、雨水、惊蛰、春分、清明、谷雨、立夏、小满、芒种、夏至、小暑、大暑、立秋、处暑、白露、秋分、寒露、霜降、立冬、小雪、大雪、冬至、小寒、大寒。",
+   "subject": "数学",
+   "tags": [
+    "等差数列应用",
+    "数学文化",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $a_n=S_n-S_{n-1}$（$n\\ge2$）化简得 $a_n-a_{n-1}=4$，故 $a_n=4n-3$，$S_6=66$，$a_{17}+a_1=65+1=66$。",
+   "answer": "A",
+   "checkpointTags": [
+    "等比数列的前 n 项和公式",
+    "错位相减法",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-64",
+   "no": "64",
+   "options": [
+    "A. $S_6=a_{17}+a_1$",
+    "B. $S_6=a_{17}-a_1$",
+    "C. $S_6=a_{17}+2a_2$",
+    "D. $S_6=a_{17}-a_2$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南师大附中高三月考一T5）设数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，已知 $a_1=1$，$S_n=na_n-2n(n-1)$，则（）",
+   "subject": "数学",
+   "tags": [
+    "数列递推",
+    "前n项和",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 中 $\\log_{2}a_{n+1}-\\log_{2}a_n=\\log_{2}q$ 为常数；B 中 $q=-1$ 时可有 $a_1a_3=a_1a_1$ 而下标和不等；C 还需 $a_1>0$；D 中偶数项为对应奇数项的 $q$ 倍。",
+   "answer": "AD",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-65",
+   "no": "65",
+   "options": [
+    "A. 若 $a_n>0$，则数列 $\\{\\log_{2}a_n\\}$ 是等差数列",
+    "B. 若 $a_ma_n=a_ra_t$，则 $m+n=r+t$",
+    "C. 若 $0<q<1$，则数列 $\\{a_n\\}$ 是递减数列",
+    "D. 记 $\\{a_n\\}$ 的前 $2n$ 项中所有奇数项之和为 $M$，所有偶数项之和为 $N$，则 $N=qM$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北云学联盟高三上阶段训练T9）设等比数列 $\\{a_n\\}$ 的公比为 $q$，前 $n$ 项和为 $S_n$，则下列说法正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "等比数列性质",
+    "对数",
+    "奇偶项和"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "条件等价于 $x\\equiv3\\pmod{12}$，数列为 $3,15,\\ldots$，由 $3+12(n-1)\\le2026$ 得 $n\\le169$。",
+   "answer": "169",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-66",
+   "no": "66",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027陕西西北大学附中高三上开学考T12）“中国剩余定理”又称“孙子定理”，《孙子算经》中“物不知数”问题的解法符合关于同余式解法的一般性定理，因而也称之为“中国剩余定理”。“中国剩余定理”讲的是一个关于整除的问题，现有这样一个整除问题：在 $1$ 到 $2026$ 这 $2026$ 个数中，取能被 $4$ 除余 $3$ 且被 $6$ 除余 $3$ 的数按照从小到大的顺序排成一列，构成数列 $\\{a_n\\}$，则数列 $\\{a_n\\}$ 的项数为____。",
+   "subject": "数学",
+   "tags": [
+    "同余",
+    "等差数列项数",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$S_3$、$S_6-S_3$、$S_9-S_6$ 成等差数列，即 $-12$、$S_6+12$、$45-S_6$，解得 $S_6=3$。",
+   "answer": "3",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-67",
+   "no": "67",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江A9协作体高三返校联考T13）已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $S_3=-12$，$S_9=45$，则 $S_6=$____。",
+   "subject": "数学",
+   "tags": [
+    "等差数列前n项和性质",
+    "数学模拟题",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)两式相减得公差 $2$，$a_1=2$。(2)$b_n=\\frac{n}{2^{n-1}}$，错位相减得 $S_n=4-\\frac{n+2}{2^{n-1}}$。",
+   "answer": "(1)$a_n=2n$；(2)$S_n=4-\\frac{n+2}{2^{\\,n-1}}$",
+   "checkpointTags": [
+    "等比数列的前 n 项和公式",
+    "错位相减法",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-68",
+   "no": "68",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 13,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北圆创联盟高三上开学考T15）已知 $\\{a_n\\}$ 为等差数列，且 $a_1+a_3=8$，$a_2+a_4=12$。(1)求 $\\{a_n\\}$ 的通项公式；(2)设 $b_n=(\\frac{1}{2})^{n}\\cdot a_n$，求数列 $\\{b_n\\}$ 的前 $n$ 项和 $S_n$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列通项",
+    "错位相减法",
+    "数学模拟题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "通项指数为 $5k-2(n-k)=7k-2n$，常数项需 $7k=2n$，最小正整数 $n=7$（此时 $k=2$）。",
+   "answer": "C",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合与组合数公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-69",
+   "no": "69",
+   "options": [
+    "A. $14$",
+    "B. $10$",
+    "C. $7$",
+    "D. $5$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆鲁能巴蜀中学高三上第一次学情检测T5）若二项式 $(\\frac{1}{x^{2}}+x^{5})^{n}$（$n\\in\\mathbf{N}^{*}$）的展开式中存在常数项，则 $n$ 的最小值为（）",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "常数项",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "选法 $\\binom{4}{2}\\times3=18$，排列 $3!=6$，共 $108$ 个。",
+   "answer": "D",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合与组合数公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-70",
+   "no": "70",
+   "options": [
+    "A. $18$ 个",
+    "B. $36$ 个",
+    "C. $72$ 个",
+    "D. $108$ 个"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027宁夏银川一中高三上月考一T3）从 $1,2,3,4,5,6,7$ 七个数字中，选出两个奇数和一个偶数，组成一个没有重复数字的三位数，这样的三位数共有（）",
+   "subject": "数学",
+   "tags": [
+    "组合",
+    "排列",
+    "计数原理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A 为排列数递推；B 指数相等得 $x=1$，指数和为 $16$ 得 $x=3$；C 应为 $72$ 种；D 隔板法 $\\binom{5}{2}=10$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合与组合数公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-71",
+   "no": "71",
+   "options": [
+    "A. $A_n^{m}=nA_{n-1}^{m-1}$（$m,n$ 为正整数且 $n>m>1$）",
+    "B. 满足方程 $C_{16}^{x^{2}-x}=C_{16}^{5x-5}$ 的 $x$ 值可能为 $x=1$ 或 $x=3$",
+    "C. 甲、乙、丙等 $5$ 人排成一列，若甲与丙不相邻，则共有 $36$ 种排法",
+    "D. 把 $6$ 个相同的小球分到 $3$ 个不同的盒子中，每个盒子至少分一个球的分法有 $10$ 种"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北襄阳四中高三上质量检测T9）下列结论正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "排列数",
+    "组合数性质",
+    "隔板法"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$5\\times4\\times4=80$ 种。",
+   "answer": "80",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合与组合数公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-72",
+   "no": "72",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T12）某中学对“秋假”期间申请留校的学生实行免费托管，现要从 $5$ 名教师中选若干人在 $3$ 天假期值班（每天只需 $1$ 人值班），同一人不能连续值班 $2$ 天，则可能的安排方法有____种。",
+   "subject": "数学",
+   "tags": [
+    "分步乘法计数原理",
+    "数学模拟题",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "四个数块排列共 $4!=24$ 种排法，其中 $1$ 紧跟 $2$ 与数块 $12$ 产生相同五位数而重复，逐一去重后得 $21$ 个。",
+   "answer": "21",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合与组合数公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-73",
+   "no": "73",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027河南信阳五校协作体高三上学情检测T12）用 $1,2,3,12$ 四个数组成一个五位数（每个数仅用到 $1$ 次），则能组成____个不同的五位数。",
+   "subject": "数学",
+   "tags": [
+    "排列",
+    "去重计数",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$P(X=1,Y=0)=\\frac{1}{3}-\\frac{1}{4}=\\frac{1}{12}$，除以 $P(Y=0)=\\frac{1}{2}$ 得 $\\frac{1}{6}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "离散型随机变量的均值（期望）",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-74",
+   "no": "74",
+   "options": [
+    "A. $\\frac{1}{12}$",
+    "B. $\\frac{1}{6}$",
+    "C. $\\frac{5}{12}$",
+    "D. $\\frac{5}{6}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东珠海高三上开学考T4）已知随机变量 $X,Y$ 均服从两点分布，且 $P(X=1)=\\frac{1}{3}$，$P(Y=1)=\\frac{1}{2}$，若 $P(X=1,Y=1)=\\frac{1}{4}$，则 $P(X=1\\mid Y=0)=$（）",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "两点分布",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\bar x=4$，回归直线过 $(\\bar x,\\bar y)$ 且 $\\hat y(4)=25$，故 $m=29$，$r>0$，$x=5$ 时残差为 $-1$。原卷选项标号重印，此处按顺序校正。",
+   "answer": "C",
+   "checkpointTags": [
+    "成对数据与散点图",
+    "样本相关系数",
+    "一元线性回归模型与经验回归方程"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-75",
+   "no": "75",
+   "options": [
+    "A. $m=30$",
+    "B. 样本相关系数 $r<0$",
+    "C. 经验回归直线必过点 $(4,25)$",
+    "D. 当 $x=5$ 时，残差为 $1$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江Z20名校联盟高三开学考T5）已知两个线性相关变量 $x,y$ 的统计数据如下：$x$ 依次为 $1,2,4,5,8$，$y$ 依次为 $11,15,25,m,45$，其经验回归方程为 $\\hat y=5x+5$，则下列说法正确的是（）",
+   "subject": "数学",
+   "tags": [
+    "回归直线",
+    "样本中心",
+    "残差"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "斜率为负排除 C、D；直线过 $(3,3)$ 只有 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "成对数据与散点图",
+    "样本相关系数",
+    "一元线性回归模型与经验回归方程"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-76",
+   "no": "76",
+   "options": [
+    "A. $y=-0.9x+6.7$",
+    "B. $y=-2x+9$",
+    "C. $y=0.9x+0.3$",
+    "D. $y=2x-3$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027四川成都七中高三上入学考试T3）已知变量 $y$ 与变量 $x$ 线性相关，样本相关系数为 $-0.9$，且 $\\bar x=3$，$\\bar y=3$，则经验回归方程可能是（）",
+   "subject": "数学",
+   "tags": [
+    "相关系数",
+    "回归直线",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "中位数 $5$，平均数 $5$，方差 $5.8$，$85\\%$ 分位数为第 $9$ 个数 $8$。",
+   "answer": "B",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-77",
+   "no": "77",
+   "options": [
+    "A. 中位数为 $5$",
+    "B. 方差为 $1.6$",
+    "C. 平均数为 $5$",
+    "D. $85\\%$ 分位数为 $8$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027四川字节精准教育联盟高三上暑假素养反馈T1）数据 $6,4,3,6,3,8,8,3,1,8$，则下列说法错误的是（）",
+   "subject": "数学",
+   "tags": [
+    "中位数",
+    "方差",
+    "百分位数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "去掉最大数后第 $75$ 百分位数位置前移且数据互不相同，$b$ 必变小；$a$ 可不变或变小。",
+   "answer": "B",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-78",
+   "no": "78",
+   "options": [
+    "A. $a$ 不变",
+    "B. $b$ 不变",
+    "C. $a$ 变小",
+    "D. $b$ 变小"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江强基联盟高三上8月考试T6）已知一组各不相同的数据的第 $25$ 百分位数为 $a$，第 $75$ 百分位数为 $b$，若去掉最大数，则下列情形不可能发生的是（）",
+   "subject": "数学",
+   "tags": [
+    "百分位数",
+    "数学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "平均数 $2\\times4-1=7$，方差 $4\\times2=8$。",
+   "answer": "A",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-79",
+   "no": "79",
+   "options": [
+    "A. $7,8$",
+    "B. $4,2$",
+    "C. $2,4$",
+    "D. $7,7$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆一中高三上开学考T2）已知一组数据 $x_1,\\ldots,x_n$ 的平均数为 $4$，方差为 $2$，则数据 $2x_1-1,\\ldots,2x_n-1$ 的平均数和方差分别为（）",
+   "subject": "数学",
+   "tags": [
+    "平均数",
+    "方差",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "增量排序后 $7\\times40\\%=2.8$，取第 $3$ 个 $-1.91$，对应株洲市。",
+   "answer": "A",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-80",
+   "no": "80",
+   "options": [
+    "A. 株洲市",
+    "B. 岳阳市",
+    "C. 娄底市",
+    "D. 张家界市"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南G30联盟高三第一次联考T4）2022年和2023年湖南部分城市常住人口年度增量（万人）为：长沙市 $+9.25$，湘潭市 $-0.15$，张家界市 $-0.71$，娄底市 $-1.69$，株洲市 $-1.91$，岳阳市 $-2.61$，常德市 $-2.62$。则年度增量数据的 $40\\%$ 分位数对应的城市为（）",
+   "subject": "数学",
+   "tags": [
+    "百分位数",
+    "排序",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a+b=12$ 且 $b=\\frac{18+a}{5}$，得 $a=7,b=5$，方差 $2$，标准差 $\\sqrt{2}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-81",
+   "no": "81",
+   "options": [
+    "A. $1$",
+    "B. $\\sqrt{2}$",
+    "C. $\\sqrt{3}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南师大附中高三月考一T1）一个样本 $3,4,5,6,a$ 的平均数是 $b$，且不等式 $x^{2}-12x+c<0$ 的解集为 $(b,a)$，则这个样本的标准差是（）",
+   "subject": "数学",
+   "tags": [
+    "平均数",
+    "标准差",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)愿意者 $120$ 人，其中女生 $40$、男生 $80$。(2)按首次答对位置计算，$X=4$ 含第 $4$ 题对错两种情形。",
+   "answer": "(1)不愿：男生 $20$、女生 $60$；愿意：男生 $80$、女生 $40$；$\\chi^{2}=\\frac{100}{3}\\approx33.33>10.828$，能推断与性别有关。(2)$P(X=1)=\\frac{3}{5}$，$P(X=2)=\\frac{6}{25}$，$P(X=3)=\\frac{12}{125}$，$P(X=4)=\\frac{8}{125}$，$E(X)=\\frac{203}{125}$",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "离散型随机变量的均值（期望）",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-82",
+   "no": "82",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 15,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北武汉部分高中高三上收心考T17）某校组织学生参加 AI 知识网络答题活动，为了解男女学生参与答题意愿的差异，男生、女生各调查了 $100$ 人，设事件 $A=$“学生愿意报名参加答题活动”，$B=$“学生为男生”，$P(\\bar A)=\\frac{2}{5}$，$P(\\bar B\\mid A)=\\frac{1}{3}$。(1)完成 $2\\times2$ 列联表（不愿/愿意报名 × 男生/女生，合计 $200$），并依据小概率值 $\\alpha=0.001$ 的独立性检验，能否推断该校学生报名参加答题活动与性别有关？(2)每道题答对概率均为 $\\frac{3}{5}$ 且相互独立。活动设置 $4$ 道题，每次答一题，一旦答对则结束，答错继续，直到 $4$ 道题答完。用 $X$ 表示甲同学答题的题目数量，求 $X$ 的分布列和期望。参考：$\\chi^{2}=\\frac{n(ad-bc)^{2}}{(a+b)(c+d)(a+c)(b+d)}$；$\\alpha=0.001$ 时 $x_{\\alpha}=10.828$。",
+   "subject": "数学",
+   "tags": [
+    "独立性检验",
+    "分布列",
+    "期望"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\hat b=\\frac{298-255}{10}=4.3$，$\\hat a=4.1$；线性模型残差平方和 $0.16<0.56$。原卷求和上限误印为 $7$，应为 $5$。",
+   "answer": "(1)$\\hat y=4.3x+4.1$；(2)线性回归模型更好",
+   "checkpointTags": [
+    "成对数据与散点图",
+    "样本相关系数",
+    "一元线性回归模型与经验回归方程"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-83",
+   "no": "83",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 15,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江G12名校协作体高三开学考T16）某商店 $2026$ 年上半年前 $5$ 个月销售额：月份 $x=1,2,3,4,5$，销售额 $y$（万元）$=8.2,12.9,17,21.5,25.4$。(1)求 $y$ 关于 $x$ 的一元线性回归方程；(2)若非线性回归模型的残差平方和为 $0.56$，判断哪一个模型拟合效果更好。参考：$\\hat b=\\frac{\\sum x_iy_i-n\\bar x\\bar y}{\\sum x_i^{2}-n\\bar x^{2}}$，$\\hat a=\\bar y-\\hat b\\bar x$，$\\bar y=17$，$\\sum_{i=1}^{5}x_iy_i=298$。",
+   "subject": "数学",
+   "tags": [
+    "线性回归",
+    "残差平方和",
+    "数学模拟题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心到直线距离 $5$，半径 $2$，最小值 $3$。",
+   "answer": "B",
+   "checkpointTags": [
+    "圆的标准方程",
+    "直线与圆的位置关系判断",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-84",
+   "no": "84",
+   "options": [
+    "A. $1$",
+    "B. $3$",
+    "C. $6$",
+    "D. $9$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027北京人大附中高三暑假自主复习检测T5）已知直线 $l:4x+3y=0$ 和圆 $C:(x-4)^{2}+(y-3)^{2}=4$，点 $P$ 在 $l$ 上，点 $Q$ 在圆 $C$ 上，则 $|PQ|$ 最小值为（）",
+   "subject": "数学",
+   "tags": [
+    "点线距离",
+    "圆",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A$ 关于 $y=x$ 的对称点 $(-1,1)$ 与 $B$ 距离为 $5$。",
+   "answer": "C",
+   "checkpointTags": [
+    "直线方程的五种形式",
+    "两点间距离与点到直线的距离",
+    "对称问题（点关于线、线关于点、线关于线）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-85",
+   "no": "85",
+   "options": [
+    "A. $\\sqrt{17}$",
+    "B. $\\sqrt{13}$",
+    "C. $5$",
+    "D. $4$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江A9协作体高三返校联考T6）“将军饮马”问题：军营 $B(-1,-4)$，将军从 $A(1,-1)$ 出发，先到河岸线 $x-y=0$ 饮马再回军营，最短总路程为（）",
+   "subject": "数学",
+   "tags": [
+    "将军饮马",
+    "对称",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$m=1$ 时圆心到直线距离 $\\sqrt{2}<5$ 相交；定点到圆心 $\\sqrt{10}$，最短弦 $2\\sqrt{15}$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "圆的标准方程",
+    "直线与圆的位置关系判断",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-87",
+   "no": "87",
+   "options": [
+    "A. 圆心 $(3,-2)$，半径 $5$",
+    "B. 直线 $l$ 恒过定点 $(2,1)$",
+    "C. $m=1$ 时直线与圆相离",
+    "D. 弦长最小值为 $2\\sqrt{15}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 6,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北新八校高三上联考T9）已知圆 $C:x^{2}+y^{2}-6x+4y-12=0$，直线 $l:mx+y-2m-1=0$（$m\\in\\mathbf{R}$），下列选项正确的有（）",
+   "subject": "数学",
+   "tags": [
+    "圆",
+    "直线定点",
+    "弦长"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "原点到直线 $x-y+\\sqrt{2}=0$ 距离为 $1$。",
+   "answer": "$(0,0)$（答案不唯一）",
+   "checkpointTags": [
+    "直线方程的五种形式",
+    "两点间距离与点到直线的距离",
+    "对称问题（点关于线、线关于点、线关于线）"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-88",
+   "no": "88",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江强基联盟高三上8月考试T12）写出 $1$ 个到直线 $y=x+\\sqrt{2}$ 的距离为 $1$ 的点的坐标____。",
+   "subject": "数学",
+   "tags": [
+    "点线距离",
+    "数学模拟题",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$P$ 到两焦点距离 $5,3$，$2a=8$，$e=\\frac{1}{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-89",
+   "no": "89",
+   "options": [
+    "A. $\\frac{1}{4}$",
+    "B. $\\frac{\\sqrt{3}}{4}$",
+    "C. $\\frac{1}{2}$",
+    "D. $\\frac{\\sqrt{3}}{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027重庆巴南中学高三开学考T3）已知椭圆 $C$ 的焦点在 $x$ 轴上，焦距为 $4$，且经过点 $P(2,3)$，则离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "离心率",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "斜率之积 $=-\\frac{b^{2}}{a^{2}}=-\\frac{1}{4}$，$e=\\frac{\\sqrt{3}}{2}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-90",
+   "no": "90",
+   "options": [
+    "A. $\\frac{\\sqrt{3}}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
+    "C. $\\frac{1}{2}$",
+    "D. $\\frac{1}{3}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027广东深圳高三上开学模拟卷T7）椭圆 $C:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）左顶点为 $A$，点 $P,Q$ 在 $C$ 上且关于原点对称，直线 $AP,AQ$ 斜率之积为 $-\\frac{1}{4}$，则离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "斜率之积",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "正弦定理得 $PF_1+PF_2=2c(\\sin75^{\\circ}+\\sin15^{\\circ})=\\sqrt{6}c=2a$，$e=\\frac{\\sqrt{6}}{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-91",
+   "no": "91",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
+    "C. $\\frac{\\sqrt{6}}{3}$",
+    "D. $\\frac{\\sqrt{3}}{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北圆创联盟高三上开学考T5）$F_1,F_2$ 是椭圆 $C:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）的左、右焦点，$P$ 为 $C$ 上一点，$\\angle PF_2F_1=75^{\\circ}$，$\\angle PF_1F_2=15^{\\circ}$，则离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "正弦定理",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$e^{2}$ 依次为 $\\frac{9}{4},\\frac{11}{5},\\frac{13}{6},\\frac{15}{7}$，A 最大。",
+   "answer": "A",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "抛物线的定义与标准方程"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-92",
+   "no": "92",
+   "options": [
+    "A. $\\frac{x^{2}}{4}-\\frac{y^{2}}{5}=1$",
+    "B. $\\frac{x^{2}}{5}-\\frac{y^{2}}{6}=1$",
+    "C. $\\frac{y^{2}}{6}-\\frac{x^{2}}{7}=1$",
+    "D. $\\frac{y^{2}}{7}-\\frac{x^{2}}{8}=1$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027北京人大附中高三暑假自主复习检测T6）下列双曲线中离心率最大的是（）",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "离心率",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由垂直关系得 $\\frac{b}{c}=\\frac{1}{3}$，故 $\\frac{b}{a}=\\frac{\\sqrt{2}}{4}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "抛物线的定义与标准方程"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-93",
+   "no": "93",
+   "options": [
+    "A. $y=\\pm\\frac{\\sqrt{2}}{2}x$",
+    "B. $y=\\pm\\frac{\\sqrt{2}}{4}x$",
+    "C. $y=\\pm\\sqrt{2}x$",
+    "D. $y=\\pm2\\sqrt{2}x$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽十校教育高三第一次教学质量检测T6）$F_1,F_2$ 是双曲线 $E:\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$ 的左、右焦点，点 $M$ 在 $E$ 上，$MF_2$ 与一条渐近线垂直，且 $\\cos\\angle MF_2F_1=\\frac{1}{3}$，则渐近线方程为（）",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "数学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$Q$ 在圆 $x^{2}+y^{2}=a^{2}$ 上，最短距离 $a-b=\\frac{c}{2}$，结合 $a^{2}=b^{2}+c^{2}$ 得 $e=\\frac{4}{5}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-94",
+   "no": "94",
+   "options": [
+    "A. $\\frac{2}{3}$",
+    "B. $\\frac{3}{4}$",
+    "C. $\\frac{4}{5}$",
+    "D. $\\frac{5}{6}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南炎德英才名校联考联合体新高三入学摸底T8）$F_1,F_2$ 是椭圆 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）的左、右焦点，$P$ 是椭圆上任意一点，过 $F_1$ 引 $\\angle F_1PF_2$ 外角平分线的垂线，垂足为 $Q$，且 $Q$ 与短轴顶点的最短距离为 $\\frac{c}{2}$，则离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "离心率",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a^{2}=2^{m+1}$，$b^{2}=2^{m+2}$，$e^{2}=1+\\frac{b^{2}}{a^{2}}=3$。",
+   "answer": "D",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "抛物线的定义与标准方程"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-95",
+   "no": "95",
+   "options": [
+    "A. $\\frac{\\sqrt{5}}{2}$",
+    "B. $\\frac{\\sqrt{6}}{2}$",
+    "C. $\\sqrt{2}$",
+    "D. $\\sqrt{3}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027浙江四大联盟高三上开学考T4）双曲线 $\\frac{x^{2}}{2}-\\frac{y^{2}}{4}=2^{m}$（$m\\in\\mathbf{R}$）的离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "离心率",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a+c=3$，$bc=\\sqrt{3}$，解得 $a=2,c=1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-96",
+   "no": "96",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
+    "C. $\\frac{3}{4}$",
+    "D. $\\frac{\\sqrt{3}}{2}$"
+   ],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027安徽天一联考高三开学考T4）椭圆 $C:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）焦点为 $F_1,F_2$，$P$ 为 $C$ 上除长轴端点外的动点，$\\triangle PF_1F_2$ 周长恒为 $6$，面积最大值为 $\\sqrt{3}$，则离心率为（）",
+   "subject": "数学",
+   "tags": [
+    "椭圆周长",
+    "面积最值",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=4,b=2$，$e=\\frac{\\sqrt{12}}{4}=\\frac{\\sqrt{3}}{2}$。",
+   "answer": "$\\frac{\\sqrt{3}}{2}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-97",
+   "no": "97",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027四川字节精准教育联盟高三上暑假素养反馈T12）经过椭圆 $C:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）左顶点和上顶点的弦的中点为 $(-2,1)$，则离心率为____。",
+   "subject": "数学",
+   "tags": [
+    "椭圆顶点",
+    "离心率",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\sqrt{3}a=2b$，$e=\\sqrt{1-\\frac{3}{4}}=\\frac{1}{2}$。",
+   "answer": "$\\frac{1}{2}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-98",
+   "no": "98",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 5,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖北武汉九师联盟高三上月考T12）椭圆 $E:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$（$a>b>0$）左顶点为 $A$，上顶点为 $B$，若 $\\sqrt{3}|OA|=2|OB|$，则离心率为____。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "离心率",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$P$ 到 $F$ 距离等于到 $x=-1$ 距离。(2)设 $P(x_0,y_0)$，$y_K=\\frac{2(x_0-2)}{y_0}$，$y_M=\\frac{4y_0}{2-x_0}$，乘积 $-8$；化简得 $\\frac{1}{S_1}+\\frac{1}{S_2}=\\frac{\\sqrt{x_0}|x_0-2|}{(x_0+2)^{2}}$，令 $t=\\sqrt{x_0}$ 求导得最大值 $\\frac{\\sqrt{2}}{8}$。",
+   "answer": "(1)$y^{2}=4x$；(2)(i)乘积 $-8$；(ii)最大值 $\\frac{\\sqrt{2}}{8}$",
+   "checkpointTags": [
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题",
+    "范围与最值问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-99",
+   "no": "99",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 17,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027湖南长沙高三开学自测卷T16）已知 $F(1,0)$，动点 $P$ 到 $F$ 的距离比到直线 $l:x=-2$ 的距离小 $1$，轨迹为 $E$。(1)求 $E$ 的方程；(2)设 $T(2,0)$，过 $P$ 作 $E$ 的切线 $l_1$ 与 $l$ 交于 $K$，直线 $PT$ 与 $l$ 交于 $M$，与抛物线交于另一点 $Q$。(i)证明 $K$ 与 $M$ 的纵坐标乘积为定值；(ii)设 $S_1=S_{\\triangle PKM}$，$S_2=S_{\\triangle QKM}$，求 $\\frac{1}{S_1}+\\frac{1}{S_2}$ 的最大值。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "切线",
+    "面积最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$a=2,c=\\sqrt{3},b=1$。(2)联立得 $5x^{2}+2mx+m^{2}-4=0$，由 $OA\\perp OB$ 及韦达定理得 $5m^{2}-8=0$。",
+   "answer": "(1)$x^{2}+\\frac{y^{2}}{4}=1$；(2)$m=\\pm\\frac{2\\sqrt{10}}{5}$",
+   "checkpointTags": [
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题",
+    "范围与最值问题"
+   ],
+   "id": "mock-dx11-math-2027-aug-basic100-100",
+   "no": "100",
+   "options": [],
+   "paperId": "mock-dx11-math-2027-aug-basic100",
+   "province": "全国",
+   "score": 17,
+   "source": "2027届高三数学（8月）基础题100道",
+   "stem": "（2027四川字节精准教育联盟高三上暑假素养反馈T18）曲线 $C$ 上动点 $M$ 到 $F_1(0,-\\sqrt{3})$，$F_2(0,\\sqrt{3})$ 距离之和为 $4$，直线 $l:y=x+m$ 与 $C$ 相交于 $A,B$，$O$ 为原点。(1)写出 $C$ 的方程；(2)若以 $AB$ 为直径的圆经过原点，求 $m$。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "韦达定理",
+    "数学模拟题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

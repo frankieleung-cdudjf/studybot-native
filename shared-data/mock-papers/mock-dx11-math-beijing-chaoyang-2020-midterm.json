@@ -1,0 +1,594 @@
+{
+ "answerNote": "无原卷答案，全部自做并独立复核；无跳过题，共21题。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+  "province": "北京",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$A=[-1,2]$，交集为 $\\{-1,0,1,2\\}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-01",
+   "no": "1",
+   "options": [
+    "A. $\\{-1,0,1\\}$",
+    "B. $\\{-1,0,1,2\\}$",
+    "C. $\\{0,1,2\\}$",
+    "D. $\\{0,1,2,3\\}$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知集合 $A=\\{x\\mid x^{2}-x-2\\le0\\}$，$B=\\{-1,0,1,2,3\\}$，则 $A\\cap B=$（）",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "一元二次不等式",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos x=\\frac{3}{5}$，$\\sin x=\\frac{4}{5}$，$\\sin2x=2\\sin x\\cos x=\\frac{24}{25}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-02",
+   "no": "2",
+   "options": [
+    "A. $\\frac{12}{25}$",
+    "B. $\\frac{24}{25}$",
+    "C. $-\\frac{12}{25}$",
+    "D. $-\\frac{24}{25}$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知 $x\\in(0,\\frac{\\pi}{2})$，$\\sin(\\frac{\\pi}{2}-x)=\\frac{3}{5}$，则 $\\sin2x=$（）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "二倍角",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$0<a<1$，$b<0$，$c=\\log_{2}3>1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "对数函数的图像与性质",
+    "对数型复合函数的单调性与最值",
+    "对数方程与对数不等式"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-03",
+   "no": "3",
+   "options": [
+    "A. $a>b>c$",
+    "B. $a>c>b$",
+    "C. $c>a>b$",
+    "D. $c>b>a$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知 $a=2^{-\\frac{1}{3}}$，$b=\\log_{2}\\frac{1}{3}$，$c=\\log_{\\frac{1}{2}}\\frac{1}{3}$，则（）",
+   "subject": "数学",
+   "tags": [
+    "指数对数比较大小",
+    "数学模拟题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{AD}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$，故 $\\overrightarrow{AC}=2\\vec b-\\vec a$。",
+   "answer": "C",
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量共线定理",
+    "平面向量基本定理与基底"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 130\"><polygon points=\"20,110 180,110 120,20\" fill=\"none\" stroke=\"black\"/><line x1=\"20\" y1=\"110\" x2=\"150\" y2=\"65\" stroke=\"black\"/><text x=\"8\" y=\"125\" font-size=\"15\">A</text><text x=\"183\" y=\"125\" font-size=\"15\">B</text><text x=\"118\" y=\"15\" font-size=\"15\">C</text><text x=\"153\" y=\"62\" font-size=\"15\">D</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 130\"><polygon points=\"20,110 180,110 120,20\" fill=\"none\" stroke=\"black\"/><line x1=\"20\" y1=\"110\" x2=\"150\" y2=\"65\" stroke=\"black\"/><text x=\"8\" y=\"125\" font-size=\"15\">A</text><text x=\"183\" y=\"125\" font-size=\"15\">B</text><text x=\"118\" y=\"15\" font-size=\"15\">C</text><text x=\"153\" y=\"62\" font-size=\"15\">D</text></svg>",
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-04",
+   "no": "4",
+   "options": [
+    "A. $3\\vec a-2\\vec b$",
+    "B. $\\vec a-2\\vec b$",
+    "C. $-\\vec a+2\\vec b$",
+    "D. $\\frac{1}{2}\\vec a+\\frac{1}{2}\\vec b$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "如图，在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点。若 $\\overrightarrow{AB}=\\vec a$，$\\overrightarrow{AD}=\\vec b$，则 $\\overrightarrow{AC}=$（）",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "中点公式",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\ln a>\\ln b$ 蕴含 $a>b>0$，故 $3^{a}>3^{b}$；反之 $a>b$ 时 $b$ 可非正，对数无意义。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "全称量词命题与存在量词命题"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-05",
+   "no": "5",
+   "options": [
+    "A. 充分而不必要条件",
+    "B. 必要而不充分条件",
+    "C. 充分必要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "“$\\ln a>\\ln b$”是“$3^{a}>3^{b}$”的（）",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "对数函数",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=\\sin(\\omega x-\\frac{\\pi}{6})$，与 $y=1$ 相邻交点距离为周期 $\\pi$，$\\omega=2$；对称轴 $2x-\\frac{\\pi}{6}=\\frac{\\pi}{2}+k\\pi$，取 $x=\\frac{\\pi}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-06",
+   "no": "6",
+   "options": [
+    "A. $x=-\\frac{\\pi}{12}$",
+    "B. $x=\\frac{\\pi}{12}$",
+    "C. $x=-\\frac{\\pi}{3}$",
+    "D. $x=\\frac{\\pi}{3}$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知函数 $f(x)=\\frac{\\sqrt{3}}{2}\\sin\\omega x-\\frac{1}{2}\\cos\\omega x$（$\\omega>0$）的图象与直线 $y=1$ 的相邻两个交点间的距离等于 $\\pi$，则 $f(x)$ 的图象的一条对称轴是（）",
+   "subject": "数学",
+   "tags": [
+    "三角函数图象",
+    "对称轴",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "条件给出 $\\overrightarrow{AB}\\perp\\overrightarrow{AC}$；$\\overrightarrow{BC}\\cdot\\overrightarrow{CA}=(\\overrightarrow{AC}-\\overrightarrow{AB})\\cdot(-\\overrightarrow{AC})=-9$。",
+   "answer": "B",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-07",
+   "no": "7",
+   "options": [
+    "A. $-12$",
+    "B. $-9$",
+    "C. $9$",
+    "D. $12$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "在 $\\triangle ABC$ 中，$AB=4$，$AC=3$，且 $|\\overrightarrow{AB}+\\overrightarrow{AC}|=|\\overrightarrow{AB}-\\overrightarrow{AC}|$，则 $\\overrightarrow{BC}\\cdot\\overrightarrow{CA}=$（）",
+   "subject": "数学",
+   "tags": [
+    "向量数量积",
+    "垂直",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由偶性 $f(\\log_{2}\\frac{3}{2})=f(-\\log_{2}\\frac{3}{2})=2^{-\\log_{2}\\frac{3}{2}}+\\frac{1}{3}=\\frac{2}{3}+\\frac{1}{3}=1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "函数的定义与三要素",
+    "同一函数的判断",
+    "函数的三种表示法与分段函数"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-08",
+   "no": "8",
+   "options": [
+    "A. $\\frac{1}{3}$",
+    "B. $1$",
+    "C. $\\frac{7}{6}$",
+    "D. $\\frac{11}{6}$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数，且当 $x\\in(-\\infty,0]$ 时，$f(x)=2^{x}+\\frac{1}{3}$，则 $f(\\log_{2}\\frac{3}{2})=$（）",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "指数对数",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f$ 值域为 $[-2,6]$；需 $2a^{2}-4a\\in[-2,6]$，下界自动成立，上界给出 $a^{2}-2a-3\\le0$。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数的定义与三要素",
+    "同一函数的判断",
+    "函数的三种表示法与分段函数"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-09",
+   "no": "9",
+   "options": [
+    "A. $[-1,+\\infty)$",
+    "B. $(-\\infty,-1]\\cup[3,+\\infty)$",
+    "C. $[-1,3]$",
+    "D. $(-\\infty,3]$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知函数 $f(x)=\\begin{cases}|x+1|,&-7\\le x<e^{-2}\\\\\\ln x,&e^{-2}\\le x\\le e\\end{cases}$，若存在实数 $m$，使得 $f(m)=2a^{2}-4a$ 成立，则实数 $a$ 的取值范围是（）",
+   "subject": "数学",
+   "tags": [
+    "分段函数值域",
+    "存在性",
+    "数学模拟题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $g(x)=\\frac{f(x)}{\\cos x}$，$g$ 为奇函数且在 $(-\\frac{\\pi}{2},0)$ 上递减，从而在整个定义域递减；不等式化为 $g(\\theta)<g(\\frac{\\pi}{3})$，故 $\\theta>\\frac{\\pi}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "含参函数的单调性讨论"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-10",
+   "no": "10",
+   "options": [
+    "A. $(-\\frac{\\pi}{2},\\frac{\\pi}{3})$",
+    "B. $(-\\frac{\\pi}{2},-\\frac{\\pi}{3})\\cup(\\frac{\\pi}{3},\\frac{\\pi}{2})$",
+    "C. $(-\\frac{\\pi}{3},\\frac{\\pi}{3})$",
+    "D. $(\\frac{\\pi}{3},\\frac{\\pi}{2})$"
+   ],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 4,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知奇函数 $f(x)$ 的定义域为 $(-\\frac{\\pi}{2},\\frac{\\pi}{2})$，且 $f'(x)$ 是 $f(x)$ 的导函数。若对任意 $x\\in(-\\frac{\\pi}{2},0)$，都有 $f'(x)\\cos x+f(x)\\sin x<0$，则满足 $f(\\theta)<2\\cos\\theta\\cdot f(\\frac{\\pi}{3})$ 的 $\\theta$ 的取值范围是（）",
+   "subject": "数学",
+   "tags": [
+    "构造函数",
+    "导数单调性",
+    "奇函数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$3\\times2=1\\times t$，$t=6$。",
+   "answer": "6",
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量共线定理",
+    "平面向量基本定理与基底"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 5,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知向量 $\\vec a=(3,1)$，$\\vec b=(t,2)$，若 $\\vec a\\parallel\\vec b$，则实数 $t=$____。",
+   "subject": "数学",
+   "tags": [
+    "向量共线坐标",
+    "数学模拟题",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$x+4y\\ge2\\sqrt{4xy}=4$，当 $x=4y$ 且 $xy=1$ 时 $x=2$。",
+   "answer": "最小值 $4$，$x=2$",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用",
+    "不等式的性质体系"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 5,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知 $x>0$，$y>0$，$xy=1$，则 $x+4y$ 的最小值为____，此时 $x$ 的值为____。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "数学模拟题",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "峰值 $\\frac{a}{2}=1$ 得 $a=2$；$\\frac{1}{2t}\\le0.75$ 得 $t\\ge\\frac{2}{3}$。",
+   "answer": "$a=2$；$\\frac{2}{3}$",
+   "checkpointTags": [
+    "函数的定义与三要素",
+    "同一函数的判断",
+    "函数的三种表示法与分段函数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 150\"><line x1=\"30\" y1=\"130\" x2=\"210\" y2=\"130\" stroke=\"black\"/><line x1=\"30\" y1=\"130\" x2=\"30\" y2=\"10\" stroke=\"black\"/><polyline points=\"30,130 90,30\" fill=\"none\" stroke=\"black\"/><path d=\"M90 30 Q120 110 205 122\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"12\" y=\"35\" font-size=\"14\">1</text><text x=\"82\" y=\"148\" font-size=\"14\">1/2</text><text x=\"200\" y=\"148\" font-size=\"14\">t</text><text x=\"35\" y=\"20\" font-size=\"14\">y</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 150\"><line x1=\"30\" y1=\"130\" x2=\"210\" y2=\"130\" stroke=\"black\"/><line x1=\"30\" y1=\"130\" x2=\"30\" y2=\"10\" stroke=\"black\"/><polyline points=\"30,130 90,30\" fill=\"none\" stroke=\"black\"/><path d=\"M90 30 Q120 110 205 122\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"12\" y=\"35\" font-size=\"14\">1</text><text x=\"82\" y=\"148\" font-size=\"14\">1/2</text><text x=\"200\" y=\"148\" font-size=\"14\">t</text><text x=\"35\" y=\"20\" font-size=\"14\">y</text></svg>",
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 5,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "在一个房间使用某种消毒剂后，该消毒剂中的某种药物含量 $y$（$\\text{mg/m}^{3}$）随时间 $t$（$\\text{h}$）变化的规律可表示为 $y=\\begin{cases}at,&0<t<\\frac{1}{2}\\\\\\frac{1}{at},&t\\ge\\frac{1}{2}\\end{cases}$（$a>0$），图象在 $t=\\frac{1}{2}$ 时达到峰值 $1$，之后递减。则 $a=$____；实验表明，当房间中该药物含量不超过 $0.75\\text{mg/m}^{3}$ 时对人体无害，为了不使人体受到该药物的伤害，则使用该消毒剂对这个房间进行消毒后至少经过____小时方可进入。",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "函数图象",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "此时 $a_2=-2<0$，$S_2<S_1$，$\\{S_n\\}$ 不是递增数列。",
+   "answer": "$a_1=-3$，$d=1$（答案不唯一）",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 5,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "设 $\\{a_n\\}$ 是公差为 $d$ 的等差数列，$S_n$ 为其前 $n$ 项和。能说明“若 $d>0$，则数列 $\\{S_n\\}$ 为递增数列”是假命题的一组 $a_1$ 和 $d$ 的值为____。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "反例",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$CD$ 对圆心角 $\\alpha$，①④成立；$\\angle BOC=2\\alpha$，$AB=2r\\cos\\alpha$，②错；$EC=2r-AB=2r(1-\\cos\\alpha)$，③成立。",
+   "answer": "①③④",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "figureNote": "圆与弦的几何图已在题干中转述点线关系。",
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-15",
+   "matchExcluded": true,
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 5,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "公元前 $2$ 世纪的古希腊天文学家和数学家希帕科斯是三角学的创立者之一，他因天文观测的需要编制了有关三角比率的表格。后人推测希帕科斯在编制表格的过程中本质上使用了公式 $\\sin^{2}\\frac{\\alpha}{2}=\\frac{1-\\cos\\alpha}{2}$。几何图形中，点 $B$ 在以线段 $AC$ 为直径的圆 $O$ 上，$D$ 为弧 $BC$ 的中点，点 $E$ 在线段 $AC$ 上且 $AE=AB$，点 $F$ 为 $EC$ 的中点。设 $OA=r$，$\\angle DOC=\\alpha$。给出下列四个结论：①$CD=2r\\sin\\frac{\\alpha}{2}$；②$AB=2r\\sin\\alpha$；③$CF=r(1-\\cos\\alpha)$；④$CD^{2}=2r^{2}(1-\\cos\\alpha)$。其中，正确结论的序号是____。注：本题给出的结论中，有多个符合题目要求。全部选对得 $5$ 分，不选或有错选得 $0$ 分，其他得 $3$ 分。",
+   "subject": "数学",
+   "tags": [
+    "圆的弦长",
+    "三角公式",
+    "数学模拟题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=2\\sin(x-\\frac{\\pi}{3})$；$x-\\frac{\\pi}{3}\\in[\\frac{\\pi}{6},\\frac{7\\pi}{6}]$，正弦值域 $[-\\frac{1}{2},1]$。",
+   "answer": "(Ⅰ)$0$，周期 $2\\pi$；(Ⅱ)$[-1,2]$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 13,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知函数 $f(x)=\\sin x-\\sqrt{3}\\cos x$。(Ⅰ)求 $f(\\frac{\\pi}{3})$ 及 $f(x)$ 的最小正周期；(Ⅱ)若 $x\\in[\\frac{\\pi}{2},\\frac{3\\pi}{2}]$，求 $f(x)$ 的值域。",
+   "subject": "数学",
+   "tags": [
+    "辅助角公式",
+    "三角函数值域",
+    "数学模拟题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "①给出 $a_3=5$、公差 $2$；②给出 $b_3=2$、公比 $2$；③结合其一可定另一数列。三种选法分别计算如答案。",
+   "answer": "选①②：$a_n=2n-1$，$b_n$ 前 $n$ 项和 $\\frac{1}{2}(2^{n}-1)$；选①③：$a_n=2n-1$，和 $\\frac{3^{n}-1}{6}$；选②③：$a_n=\\frac{3n+1}{4}$，和 $\\frac{1}{2}(2^{n}-1)$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 13,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知 $\\{a_n\\}$ 是等差数列，$\\{b_n\\}$ 是各项都为正数的等比数列，$a_1=b_2=1$，再从条件①、条件②、条件③这三个条件中选择两个作为已知。(Ⅰ)求数列 $\\{a_n\\}$ 的通项公式；(Ⅱ)求数列 $\\{b_n\\}$ 的前 $n$ 项和。条件①：$a_2+a_4=10$；条件②：$b_2b_4=4$；条件③：$b_4=a_5$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比数列",
+    "开放选条件"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(Ⅰ)余弦定理 $9=4+BC^{2}-2BC$；正弦定理 $\\frac{3}{\\sin60^{\\circ}}=\\frac{2}{\\sin C}$。(Ⅱ)角平分线长公式 $AE^{2}=6(1-\\frac{BC^{2}}{25})$，$BC^{2}=13-12\\cos A\\in(1,25)$。",
+   "answer": "(Ⅰ)(ⅰ)$1+\\sqrt{6}$；(ⅱ)$\\frac{\\sqrt{3}}{3}$；(Ⅱ)$(0,\\frac{12}{5})$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 14,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "在 $\\triangle ABC$ 中，$AB=2$，$AC=3$。(Ⅰ)若 $B=60^{\\circ}$，(ⅰ)求 $BC$；(ⅱ)设 $D$ 是边 $BC$ 上一点，且 $\\angle ADC=120^{\\circ}$，求 $\\sin C$；(Ⅱ)若 $AE$ 是 $\\triangle ABC$ 的内角平分线，求 $AE$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "角平分线"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(Ⅰ)$f'(x)=1-\\frac{1}{x}$，在 $x=1$ 处取极小值 $1$。(Ⅱ)化为 $a\\ge\\frac{\\frac{1}{2}x^{2}-x}{\\ln x-x}$；右端最大值 $\\frac{1}{2}$，由 $x^{2}-x-\\ln x\\ge0$ 证明。",
+   "answer": "(Ⅰ)极小值 $1$，无极大值；(Ⅱ)$a\\ge\\frac{1}{2}$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "含参函数的单调性讨论"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 15,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知函数 $f(x)=x+a\\ln x$（$a\\in\\mathbf{R}$）。(Ⅰ)当 $a=-1$ 时，求函数 $f(x)$ 的极值；(Ⅱ)若不等式 $f(x)\\le\\frac{1}{2}x^{2}+ax$ 对任意 $x>0$ 恒成立，求 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数极值",
+    "恒成立",
+    "数学模拟题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(Ⅰ)$f'(x)=\\frac{-x\\sin x-\\cos x}{x^{2}}<0$。(Ⅱ)$f(\\frac{\\pi}{2})=b=-1$，$f'(\\frac{\\pi}{2})=-\\frac{2a}{\\pi}=-\\frac{6}{\\pi}$ 得 $a=3$；方程化为 $\\cos x=\\frac{x}{2\\pi}$，在 $(0,\\frac{\\pi}{2})$、$(\\frac{3\\pi}{2},2\\pi)$、$x=2\\pi$ 各一解，中间区间无解。",
+   "answer": "(Ⅰ)单调递减；(Ⅱ)(ⅰ)$f(x)=\\frac{3\\cos x}{x}-1$；(ⅱ)$3$ 个解",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "含参函数的单调性讨论"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 15,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知函数 $f(x)=\\frac{a\\cos x}{x}+b$（$a,b\\in\\mathbf{R}$）。(Ⅰ)当 $a=1$，$b=0$ 时，判断函数 $f(x)$ 在区间 $(0,\\frac{\\pi}{2})$ 内的单调性；(Ⅱ)已知曲线 $f(x)=\\frac{a\\cos x}{x}+b$ 在点 $(\\frac{\\pi}{2},f(\\frac{\\pi}{2}))$ 处的切线方程为 $y=-\\frac{6}{\\pi}x+2$。(ⅰ)求 $f(x)$ 的解析式；(ⅱ)判断方程 $f(x)=\\frac{3}{2\\pi}-1$ 在区间 $(0,2\\pi]$ 上解的个数，并说明理由。",
+   "subject": "数学",
+   "tags": [
+    "导数单调性",
+    "切线",
+    "方程解的个数"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(Ⅰ)$S_m=m(m+1)$ 为不小于 $6$ 的偶数，写成 $a_1+a_{(S_m-2)/2}$。(Ⅱ)$m\\ge3$ 时若 $l\\ge m+1$ 则 $a_l>q^{m}$，若 $l<m$ 则 $a_k+a_l<q^{m}$，若 $l=m$ 则需 $a_k=q^{m-1}$，均不可能。(Ⅲ)取等差数列 $\\{b_n\\}$、$\\{c_n\\}$ 使 $b_n-c_n=a_n$，且首项与公差同号、首项为公差的正整数倍（按公差符号选取参数，$a_n\\equiv0$ 时取 $b_n=c_n=n$）；此类等差数列的部分和可写成两项之和，故均为 S 数列。",
+   "answer": "(Ⅰ)是；(Ⅱ)见解析；(Ⅲ)见解析",
+   "checkpointTags": [
+    "等比数列的前 n 项和公式",
+    "错位相减法",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "mock-dx11-math-beijing-chaoyang-2020-midterm-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-dx11-math-beijing-chaoyang-2020-midterm",
+   "province": "北京",
+   "score": 15,
+   "source": "北京市朝阳区2020~2021学年度第一学期期中质量检测高三数学试卷",
+   "stem": "已知数列 $\\{a_n\\}$ 是无穷数列，其前 $n$ 项和为 $S_n$。若对任意的正整数 $m\\ge2$，存在正整数 $k,l$（$1\\le k\\le l$）使得 $S_m=a_k+a_l$，则称数列 $\\{a_n\\}$ 是“S数列”。(Ⅰ)若 $a_n=2n$（$n=1,2,\\ldots$），判断数列 $\\{a_n\\}$ 是否是“S数列”，并说明理由；(Ⅱ)设无穷数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=q^{n}$（$n=1,2,\\ldots$），且 $q>2$，证明数列 $\\{a_n\\}$ 不是“S数列”；(Ⅲ)证明：对任意的无穷等差数列 $\\{a_n\\}$，存在两个“S数列”$\\{b_n\\}$ 和 $\\{c_n\\}$，使得 $a_n=b_n-c_n$（$n=1,2,\\ldots$）成立。",
+   "subject": "数学",
+   "tags": [
+    "数列新定义",
+    "证明",
+    "构造"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
