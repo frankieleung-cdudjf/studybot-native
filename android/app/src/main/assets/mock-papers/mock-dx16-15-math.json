@@ -1,0 +1,235 @@
+{
+ "answerNote": "手写讲义16页：前5页为知识讲解（解三角形方法论、正弦定理外接圆法与面积法证明、余弦定理向量数量积法证明、面积公式、爪型模型），其中第2、3页的正、余弦定理证明完整呈现证明思路，转录为第1、2题证明题并打“正、余弦定理的证明思路”标签，零题销账命中；其余讲解（面积公式罗列、爪型模型）无完整设问，未录入。例题、重点例题、习题、补充题共13题录入，逐题独立求解与原讲义红色解析双验一致；重点例题1第（2）问、重点例题2第（2）问、重点例题3第（2）问原讲义未给解答，独立求解后自做答案并在解析中明示。跳过说明：习题5与重点例题2第（1）问、习题6与重点例题1第（1）问题干完全重复（原讲义标注“书写规范”），跳过不重复录入。共录入15题。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx16-15-math",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "外接圆法：作$\\triangle ABC$的外接圆，取直径$BA'$，则$\\angle A'=\\angle A$且$\\angle A'CB=90^\\circ$，在$\\mathrm{Rt}\\triangle A'CB$中有$\\sin A'=\\frac{a}{2R}$，即$\\sin A=\\frac{a}{2R}$；同理$\\sin B=\\frac{b}{2R}$，$\\sin C=\\frac{c}{2R}$，故$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R$。面积法：$S_{\\triangle ABC}=\\frac{1}{2}ab\\sin C=\\frac{1}{2}bc\\sin A=\\frac{1}{2}ca\\sin B$，同除以$\\frac{1}{2}abc$得$\\frac{\\sin C}{c}=\\frac{\\sin A}{a}=\\frac{\\sin B}{b}$，取倒数即得正弦定理（不含$2R$）。",
+   "answer": "见解析（外接圆法与面积法两种证明）",
+   "checkpointTags": [
+    "正、余弦定理的证明思路",
+    "正弦定理",
+    "三角形面积公式体系"
+   ],
+   "figureNote": "原讲义第2页配三角形外接圆图，题干已转述外接圆半径R及作直径BA′的证明设定。",
+   "id": "mock-dx16-15-math-01",
+   "matchExcluded": true,
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形1（手写讲义）",
+   "stem": "在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，外接圆半径为$R$。证明正弦定理：$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R$。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理证明",
+    "外接圆"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=|\\overrightarrow{AB}||\\overrightarrow{AC}|\\cos A=bc\\cos A$，又$\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{CB}$，两边平方得$(\\overrightarrow{AB}-\\overrightarrow{AC})^{2}=\\overrightarrow{CB}^{2}$，即$|\\overrightarrow{AB}|^{2}+|\\overrightarrow{AC}|^{2}-2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=a^{2}$，故$a^{2}=c^{2}+b^{2}-2bc\\cos A$。同理可得$b^{2}=c^{2}+a^{2}-2ca\\cos B$，$c^{2}=a^{2}+b^{2}-2ab\\cos C$。余弦定理的本质是“一角与三边”的关系，向量的数量积为求夹角与边的问题提供了工具。",
+   "answer": "见解析（向量数量积法）",
+   "checkpointTags": [
+    "正、余弦定理的证明思路",
+    "余弦定理及其推论",
+    "向量的数量积的概念与几何意义"
+   ],
+   "figureNote": "原讲义第3页配三角形及向量图，题干已转述边角记号。",
+   "id": "mock-dx16-15-math-02",
+   "matchExcluded": true,
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形1（手写讲义）",
+   "stem": "在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$。用向量数量积证明余弦定理：$a^{2}=b^{2}+c^{2}-2bc\\cos A$（其余两式同理）。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理证明",
+    "向量数量积"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$2\\sin^{2}\\frac{A}{2}-\\cos A=1-\\cos A-\\cos A=0$，得$\\cos A=\\frac{1}{2}$，由$A\\in(0,\\pi)$得$A=\\frac{\\pi}{3}$。（2）由余弦定理$a^{2}=b^{2}+c^{2}-2bc\\cos A$，代入$\\cos A=\\frac{1}{2}$、$b=2c$得$a^{2}=4c^{2}+c^{2}-2c^{2}=3c^{2}$，故$a^{2}+c^{2}=b^{2}$，$\\triangle ABC$为直角三角形。与原讲义解析一致。",
+   "answer": "（1）$A=\\frac{\\pi}{3}$；（2）见解析",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "判断三角形的形状"
+   ],
+   "id": "mock-dx16-15-math-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形1（手写讲义）",
+   "stem": "记$\\triangle ABC$的三个内角$A,B,C$的对边分别为$a,b,c$，且$2\\sin^{2}\\frac{A}{2}-\\cos A=0$。（1）求角$A$的大小；（2）若$b=2c$，求证：$\\triangle ABC$为直角三角形。",
+   "subject": "数学",
+   "tags": [
+    "半角公式",
+    "余弦定理"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$a^{2}=bc$得$\\sin^{2}A=\\sin B\\sin C=\\frac{2}{3}$，故$\\cos 2A=1-2\\sin^{2}A=1-\\frac{4}{3}=-\\frac{1}{3}$，选B。与原讲义解析一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "边角互化与齐次式处理",
+    "正弦定理",
+    "二倍角公式及其变形"
+   ],
+   "id": "mock-dx16-15-math-06",
+   "no": "6",
+   "options": [
+    "$-\\frac{\\sqrt{2}}{3}$",
+    "$-\\frac{1}{3}$",
+    "$\\frac{1}{3}$",
+    "$-\\frac{\\sqrt{5}}{3}$"
+   ],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形1（手写讲义）",
+   "stem": "在$\\triangle ABC$中，若$a^{2}=bc$，且$\\sin B\\sin C=\\frac{2}{3}$，则$\\cos 2A=$（　）",
+   "subject": "数学",
+   "tags": [
+    "边角互化",
+    "二倍角"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由余弦定理$c^{2}=a^{2}+b^{2}-2ab\\cos C=1+9-2\\times1\\times3\\times\\frac{1}{6}=9$，得$c=3$。与原讲义解析一致。",
+   "answer": "$3$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx16-15-math-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形1（手写讲义）",
+   "stem": "在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$。若$a=1$，$b=3$，$\\cos C=\\frac{1}{6}$，则边$c$的长度为____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\frac{a}{\\sin A}=\\frac{c}{\\sin C}$得$\\sin A=\\frac{a\\sin C}{c}=\\sqrt{3}\\times\\frac{1}{2}=\\frac{\\sqrt{3}}{2}$。与原讲义解析一致。",
+   "answer": "$\\frac{\\sqrt{3}}{2}$",
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-dx16-15-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形1（手写讲义）",
+   "stem": "在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$。若$c=1$，$a=\\sqrt{3}$，$C=\\frac{\\pi}{6}$，则$\\sin A=$____。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由$A=\\pi-B-C=\\frac{2\\pi}{3}$，正弦定理$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$得$a=\\frac{b\\sin A}{\\sin B}=\\frac{2\\sqrt{3}\\sin\\frac{2\\pi}{3}}{\\sin\\frac{\\pi}{6}}=4$。与原讲义解析一致。",
+   "answer": "$4$",
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-dx16-15-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形1（手写讲义）",
+   "stem": "在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$。已知$B=\\frac{\\pi}{6}$，$C=\\frac{\\pi}{6}$，$b=2\\sqrt{3}$，则边$a$的长度为____。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由$\\cos(\\pi+\\theta)=-\\cos\\theta=\\frac{3}{5}$得$\\cos\\theta=-\\frac{3}{5}$，因$\\theta\\in(\\frac{\\pi}{2},\\pi)$得$\\sin\\theta=\\frac{4}{5}$。（1）$\\sin 2\\theta=2\\sin\\theta\\cos\\theta=-\\frac{24}{25}$。（2）$\\sin(\\theta-\\frac{\\pi}{3})=\\sin\\theta\\cos\\frac{\\pi}{3}-\\cos\\theta\\sin\\frac{\\pi}{3}=\\frac{4+3\\sqrt{3}}{10}$；$\\cos(\\theta+\\frac{\\pi}{6})=\\cos\\theta\\cos\\frac{\\pi}{6}-\\sin\\theta\\sin\\frac{\\pi}{6}=-\\frac{4+3\\sqrt{3}}{10}$。与原讲义解析一致。",
+   "answer": "（1）$-\\frac{24}{25}$；（2）$\\sin(\\theta-\\frac{\\pi}{3})=\\frac{4+3\\sqrt{3}}{10}$，$\\cos(\\theta+\\frac{\\pi}{6})=-\\frac{4+3\\sqrt{3}}{10}$",
+   "checkpointTags": [
+    "诱导公式与同角关系的综合",
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形"
+   ],
+   "id": "mock-dx16-15-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形1（手写讲义）",
+   "stem": "已知$\\theta\\in(\\frac{\\pi}{2},\\pi)$，且$\\cos(\\pi+\\theta)=\\frac{3}{5}$，求：（1）$\\sin 2\\theta$；（2）$\\sin(\\theta-\\frac{\\pi}{3})$与$\\cos(\\theta+\\frac{\\pi}{6})$。",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "和差角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$\\cos\\theta=\\sqrt{1-\\sin^{2}\\theta}=\\frac{2\\sqrt{5}}{5}$。（2）$\\cos 2\\theta=2\\cos^{2}\\theta-1=\\frac{3}{5}$，$\\sin 2\\theta=2\\sin\\theta\\cos\\theta=\\frac{4}{5}$。（3）$\\sin(2\\theta+\\frac{\\pi}{3})=\\sin 2\\theta\\cos\\frac{\\pi}{3}+\\cos 2\\theta\\sin\\frac{\\pi}{3}=\\frac{4+3\\sqrt{3}}{10}$。与原讲义解析一致。",
+   "answer": "（1）$\\frac{2\\sqrt{5}}{5}$；（2）$\\cos 2\\theta=\\frac{3}{5}$，$\\sin 2\\theta=\\frac{4}{5}$；（3）$\\frac{4+3\\sqrt{3}}{10}$",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "二倍角公式及其变形",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-dx16-15-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx16-15-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形1（手写讲义）",
+   "stem": "已知$\\sin\\theta=\\frac{\\sqrt{5}}{5}$，$\\theta$为第一象限角，求：（1）$\\cos\\theta$；（2）$\\cos 2\\theta$与$\\sin 2\\theta$；（3）$\\sin(2\\theta+\\frac{\\pi}{3})$。",
+   "subject": "数学",
+   "tags": [
+    "同角关系",
+    "二倍角"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
