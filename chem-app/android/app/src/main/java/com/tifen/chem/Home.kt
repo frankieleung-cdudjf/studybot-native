@@ -3,6 +3,8 @@ package com.tifen.chem
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -51,38 +53,37 @@ private data class GridEntry(
     val colors: List<Color>, val route: Route
 )
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun HomeScreen(navigate: (Route) -> Unit) {
     var query by remember { mutableStateOf("") }
-    val searchResults = remember(query) {
-        if (query.isBlank()) emptyList()
-        else ChemData.compounds.filter {
-            it.name.contains(query, true) || it.formula.contains(query, true) ||
-                it.english.contains(query, true)
-        }.take(8)
+    val searchResults = remember(query, ChemData.compounds.size, ChemData.reactions.size) {
+        searchSubstances(query, limit = 8)
     }
+    // 功能分类宫格（8 大类，一眼分清）：物质中心/反应/实验3D/专题/计算/题库/周期表/考点全覆盖
     val entries = listOf(
-        GridEntry("化合物查询", "${ChemData.compounds.size} 种物质", Icons.Filled.Science,
-            listOf(Color(0xFF0D9488), Color(0xFF2DD4BF)), Route.Compounds),
-        GridEntry("实验方法", "${ChemData.experiments.size} 个实验", Icons.Outlined.Biotech,
-            listOf(Color(0xFF2563EB), Color(0xFF38BDF8)), Route.Experiments),
-        GridEntry("反应方程式", "${ChemData.reactions.size} 条方程式", Icons.Filled.CompareArrows,
+        GridEntry("物质中心", "${ChemData.compounds.size} 种物质 · 全部反应", Icons.Filled.Science,
+            listOf(Color(0xFF0D9488), Color(0xFF2DD4BF)), Route.SubstanceHub),
+        GridEntry("反应方程式", "${ChemData.reactions.size} 条 · 配平/ΔH/例题", Icons.Filled.CompareArrows,
             listOf(Color(0xFF7C3AED), Color(0xFFC084FC)), Route.Reactions),
-        GridEntry("计算工具箱", "18 个工具 · 带步骤", Icons.Filled.Calculate,
+        GridEntry("实验 3D", "${ChemData.experiments.size} 实验装置 · 虚拟模拟", Icons.Outlined.Biotech,
+            listOf(Color(0xFF2563EB), Color(0xFF38BDF8)), Route.Experiment3DHub),
+        GridEntry("专题精讲", "价电子·晶体·平衡·有机·计算", Icons.AutoMirrored.Filled.MenuBook,
+            listOf(Color(0xFFB45309), Color(0xFFF59E0B)), Route.TopicHub),
+        GridEntry("计算工具", "18 个工具 · 公式速查", Icons.Filled.Calculate,
             listOf(Color(0xFFD97706), Color(0xFFFBBF24)), Route.Calculator),
+        GridEntry("题库例题", "选择判对错 · 解答分步", Icons.Filled.Functions,
+            listOf(Color(0xFF0F766E), Color(0xFF5EEAD4)), Route.QuestionBank),
         GridEntry("元素周期表", "${ChemData.elements.size} 种元素", Icons.Filled.GridView,
             listOf(Color(0xFFDB2777), Color(0xFFF472B6)), Route.Periodic),
-        GridEntry("我的收藏", "${Favorites.totalCount()} 条收藏", Icons.Filled.Favorite,
-            listOf(Color(0xFFDC2626), Color(0xFFF87171)), Route.Favorites),
-        GridEntry("分子晶体3D", "${MoleculeCatalog.all.size} 个模型", Icons.Filled.Science,
-            listOf(Color(0xFF0D9488), Color(0xFF5EEAD4)), Route.MoleculeLab),
-        GridEntry("虚拟实验", "8 模拟 + 111 实验3D", Icons.Outlined.Biotech,
-            listOf(Color(0xFF7C3AED), Color(0xFFC084FC)), Route.VirtualLab)
+        GridEntry("考点全覆盖", "${ChemData.knowledge.sumOf { it.points.size }} 考点 · 按册章梳理",
+            Icons.AutoMirrored.Filled.MenuBook,
+            listOf(Color(0xFF1E3A5F), Color(0xFF38BDF8)), Route.Knowledge)
     )
 
     LazyColumn(
         Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(bottom = 24.dp),
+        contentPadding = PaddingValues(bottom = 32.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
         item {
@@ -112,15 +113,41 @@ fun HomeScreen(navigate: (Route) -> Unit) {
         }
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                CapsuleSearch(query, { query = it }, "搜化合物：名称 / 化学式 / 英文名")
+                CapsuleSearch(query, { query = it }, "搜化学式 / 中文名直达物质中心，如 H2SO4 / 硫酸")
                 if (query.isNotBlank()) {
                     Spacer(Modifier.height(10.dp))
                     if (searchResults.isEmpty()) {
-                        Text("没有找到「$query」相关化合物", color = Palette.Muted, fontSize = 14.sp)
+                        Text("没有找到「$query」相关物质", color = Palette.Muted, fontSize = 14.sp)
                     } else {
-                        searchResults.forEachIndexed { i, c ->
+                        searchResults.forEachIndexed { i, hit ->
                             StaggeredIn(i) {
-                                CompoundRow(c, onClick = { navigate(Route.CompoundDetail(c.id)) })
+                                PressableCard(
+                                    onClick = { navigate(Route.SubstanceDetail(hit.compound?.id ?: hit.formula)) },
+                                    corner = 20, contentPadding = PaddingValues(16.dp)
+                                ) {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                        Column(Modifier.weight(1f)) {
+                                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                                Text(subFormula(hit.formula), color = Palette.Mint,
+                                                    fontSize = 17.sp, fontWeight = FontWeight.ExtraBold,
+                                                    maxLines = 1, softWrap = false)
+                                                if (hit.name.isNotBlank()) {
+                                                    Spacer(Modifier.size(10.dp))
+                                                    Text(hit.name, color = Palette.TextMain, fontSize = 16.sp,
+                                                        fontWeight = FontWeight.Bold, maxLines = 1,
+                                                        overflow = TextOverflow.Ellipsis,
+                                                        modifier = Modifier.weight(1f, fill = false))
+                                                }
+                                            }
+                                            Spacer(Modifier.height(3.dp))
+                                            Text("相关反应 ${hit.reactionCount} 条 · 作反应物/产物/制备分组",
+                                                color = Palette.Muted, fontSize = 13.sp, maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis)
+                                        }
+                                        Text("物质中心 ›", color = Palette.Teal, fontSize = 13.sp,
+                                            fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
+                                    }
+                                }
                             }
                             Spacer(Modifier.height(8.dp))
                         }
@@ -130,9 +157,9 @@ fun HomeScreen(navigate: (Route) -> Unit) {
         }
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                SectionTitle("功能入口")
+                SectionTitle("功能分类", trailing = "8 大类")
                 Spacer(Modifier.height(12.dp))
-                entries.chunked(3).forEach { rowEntries ->
+                entries.chunked(2).forEach { rowEntries ->
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         rowEntries.forEach { entry ->
                             Box(Modifier.weight(1f)) {
@@ -142,69 +169,47 @@ fun HomeScreen(navigate: (Route) -> Unit) {
                                     corner = 22,
                                     contentPadding = PaddingValues(14.dp)
                                 ) {
-                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
                                         Box(
-                                            Modifier.size(52.dp).clip(RoundedCornerShape(16.dp))
+                                            Modifier.size(46.dp).clip(RoundedCornerShape(14.dp))
                                                 .background(Brush.linearGradient(entry.colors)),
                                             contentAlignment = Alignment.Center
                                         ) {
                                             Icon(entry.icon, contentDescription = entry.title,
-                                                tint = Color.White, modifier = Modifier.size(27.dp))
+                                                tint = Color.White, modifier = Modifier.size(24.dp))
                                         }
-                                        Spacer(Modifier.height(9.dp))
-                                        Text(entry.title, color = Palette.TextMain, fontSize = 14.sp,
-                                            fontWeight = FontWeight.Bold, maxLines = 1)
-                                        Spacer(Modifier.height(2.dp))
-                                        Text(entry.subtitle, color = Palette.Faint, fontSize = 11.sp, maxLines = 1)
+                                        Spacer(Modifier.size(10.dp))
+                                        Column(Modifier.weight(1f)) {
+                                            Text(entry.title, color = Palette.TextMain, fontSize = 15.sp,
+                                                fontWeight = FontWeight.Bold, maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis)
+                                            Spacer(Modifier.height(2.dp))
+                                            Text(entry.subtitle, color = Palette.Faint, fontSize = 11.sp,
+                                                maxLines = 2, lineHeight = 15.sp,
+                                                overflow = TextOverflow.Ellipsis)
+                                        }
                                     }
                                 }
                             }
                         }
-                        repeat(3 - rowEntries.size) { Spacer(Modifier.weight(1f)) }
+                        repeat(2 - rowEntries.size) { Spacer(Modifier.weight(1f)) }
                     }
                     Spacer(Modifier.height(12.dp))
                 }
             }
         }
         item {
-            // 计算公式 + 知识点横幅
-            Row(
-                Modifier.padding(horizontal = 20.dp),
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
-            ) {
-                Box(Modifier.weight(1f)) {
-                    PressableCard(
-                        onClick = { navigate(Route.Formulas) },
-                        modifier = Modifier.fillMaxWidth(),
-                        corner = 22,
-                        brush = Brush.linearGradient(listOf(Color(0xFF134E4A), Color(0xFF0F766E))),
-                        contentPadding = PaddingValues(16.dp)
-                    ) {
-                        Column {
-                            Icon(Icons.Filled.Functions, contentDescription = "计算公式",
-                                tint = Palette.Mint, modifier = Modifier.size(26.dp))
-                            Spacer(Modifier.height(8.dp))
-                            Text("计算公式", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                            Text("${ChemData.formulas.size} 条公式速查", color = Color.White.copy(alpha = 0.8f), fontSize = 12.sp)
-                        }
-                    }
-                }
-                Box(Modifier.weight(1f)) {
-                    PressableCard(
-                        onClick = { navigate(Route.Knowledge) },
-                        modifier = Modifier.fillMaxWidth(),
-                        corner = 22,
-                        brush = Brush.linearGradient(listOf(Color(0xFF1E3A5F), Color(0xFF2563EB))),
-                        contentPadding = PaddingValues(16.dp)
-                    ) {
-                        Column {
-                            Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = "知识点",
-                                tint = Color(0xFFBFDBFE), modifier = Modifier.size(26.dp))
-                            Spacer(Modifier.height(8.dp))
-                            Text("知识点", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                            Text("按册 · 章 · 考点梳理", color = Color.White.copy(alpha = 0.8f), fontSize = 12.sp)
-                        }
-                    }
+            Column(Modifier.padding(horizontal = 20.dp)) {
+                SectionTitle("更多工具")
+                Spacer(Modifier.height(12.dp))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ToggleChip("化合物查询", false) { navigate(Route.Compounds) }
+                    ToggleChip("虚拟实验模拟", false) { navigate(Route.VirtualLab) }
+                    ToggleChip("分子晶体 3D", false) { navigate(Route.MoleculeLab) }
+                    ToggleChip("计算公式", false) { navigate(Route.Formulas) }
+                    ToggleChip("实验方法", false) { navigate(Route.Experiments) }
+                    ToggleChip("我的收藏", false) { navigate(Route.Favorites) }
                 }
             }
         }

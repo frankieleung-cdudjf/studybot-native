@@ -168,7 +168,8 @@ fun CapsuleSearch(
         Icon(Icons.Filled.Search, contentDescription = "搜索", tint = Palette.Muted, modifier = Modifier.size(20.dp))
         Box(Modifier.weight(1f).padding(horizontal = 10.dp, vertical = 12.dp)) {
             if (value.isEmpty()) {
-                Text(hint, color = Palette.Faint, fontSize = 15.sp)
+                Text(hint, color = Palette.Faint, fontSize = 15.sp, maxLines = 1,
+                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
             }
             BasicTextField(
                 value = value,
@@ -217,7 +218,7 @@ fun CategoryCapsules(
                 Text(
                     cat,
                     color = if (isSel) Color(0xFF04211D) else Palette.Muted,
-                    fontSize = 14.sp,
+                    fontSize = 14.sp, maxLines = 1, softWrap = false,
                     fontWeight = if (isSel) FontWeight.Bold else FontWeight.Normal
                 )
             }
@@ -278,10 +279,12 @@ fun SectionTitle(title: String, modifier: Modifier = Modifier, trailing: String?
                 .background(Palette.HeroGradient)
         )
         Spacer(Modifier.size(8.dp))
-        Text(title, color = Palette.TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+        Text(title, color = Palette.TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold,
+            maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f, fill = false))
         if (trailing != null) {
             Spacer(Modifier.weight(1f))
-            Text(trailing, color = Palette.Faint, fontSize = 13.sp)
+            Text(trailing, color = Palette.Faint, fontSize = 13.sp, maxLines = 1, softWrap = false)
         }
     }
 }
@@ -301,8 +304,10 @@ fun InfoBlock(title: String, body: String) {
 fun BulletBlock(title: String, items: List<String>, numbered: Boolean = false) {
     if (items.isEmpty()) return
     Column(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
-        Text(title, color = Palette.Mint, fontSize = 14.sp, fontWeight = FontWeight.Bold)
-        Spacer(Modifier.height(4.dp))
+        if (title.isNotBlank()) {
+            Text(title, color = Palette.Mint, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(4.dp))
+        }
         items.forEachIndexed { i, item ->
             Row(Modifier.padding(vertical = 2.dp)) {
                 Text(
@@ -322,7 +327,8 @@ fun TagChip(text: String, color: Color = Palette.Teal) {
             .background(color.copy(alpha = 0.16f))
             .padding(horizontal = 10.dp, vertical = 4.dp)
     ) {
-        Text(text, color = color, fontSize = 12.sp, fontWeight = FontWeight.Medium)
+        Text(text, color = color, fontSize = 12.sp, fontWeight = FontWeight.Medium,
+            maxLines = 1, softWrap = false)
     }
 }
 
@@ -341,10 +347,11 @@ fun EmptyState(text: String) {
 @Composable
 fun ScreenHeader(title: String, subtitle: String? = null) {
     Column(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp)) {
-        Text(title, color = Palette.TextMain, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold)
+        Text(title, color = Palette.TextMain, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold,
+            maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
         if (subtitle != null) {
             Spacer(Modifier.height(2.dp))
-            Text(subtitle, color = Palette.Muted, fontSize = 14.sp)
+            Text(subtitle, color = Palette.Muted, fontSize = 14.sp, maxLines = 2, lineHeight = 19.sp)
         }
     }
 }

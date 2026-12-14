@@ -71,6 +71,12 @@ sealed interface Route {
     data object MoleculeLab : Route
     data object VirtualLab : Route
     data object Experiment3DHub : Route
+    data object TopicHub : Route
+    data class TopicDetail(val id: String) : Route
+    data object SubstanceHub : Route
+    data class SubstanceDetail(val key: String) : Route
+    data class ReactionDetail(val equation: String, val condition: String) : Route
+    data object QuestionBank : Route
     data class MoleculeDetail(val id: String) : Route
     data class VirtualSim(val id: String) : Route
     data class Experiment3D(val id: String) : Route
@@ -83,7 +89,7 @@ private data class Tab(val route: Route, val label: String, val icon: ImageVecto
 
 private val TABS = listOf(
     Tab(Route.Home, "首页", Icons.Filled.Home),
-    Tab(Route.Compounds, "化合物", Icons.Filled.Science),
+    Tab(Route.SubstanceHub, "物质", Icons.Filled.Science),
     Tab(Route.Experiments, "实验", Icons.Outlined.Biotech),
     Tab(Route.Periodic, "周期表", Icons.Filled.GridView),
     Tab(Route.Favorites, "收藏", Icons.Filled.Favorite)
@@ -129,11 +135,13 @@ fun ChemApp() {
 
     val isTabRoot = TABS.any { it.route == current }
     val activeTab = when (current) {
-        is Route.CompoundDetail -> Route.Compounds
+        is Route.CompoundDetail, Route.Compounds, is Route.SubstanceDetail -> Route.SubstanceHub
         is Route.ExperimentDetail -> Route.Experiments
         is Route.ElementDetail -> Route.Periodic
         Route.MoleculeLab, Route.VirtualLab, Route.Experiment3DHub,
         is Route.MoleculeDetail, is Route.VirtualSim, is Route.Experiment3D -> Route.Experiments
+        Route.TopicHub, is Route.TopicDetail, Route.Reactions, is Route.ReactionDetail,
+        Route.QuestionBank, Route.Calculator, Route.Formulas, Route.Knowledge -> Route.Home
         else -> if (isTabRoot) current else Route.Home
     }
 
@@ -158,7 +166,9 @@ fun ChemApp() {
                 }
                 Text(
                     routeTitle(current),
-                    color = Palette.TextMain, fontSize = 17.sp, fontWeight = FontWeight.Bold
+                    color = Palette.TextMain, fontSize = 17.sp, fontWeight = FontWeight.Bold,
+                    maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
                 )
             }
         }
@@ -182,17 +192,23 @@ fun ChemApp() {
                     Route.Experiments -> ExperimentsScreen(navigate)
                     Route.Periodic -> PeriodicScreen(navigate)
                     Route.Favorites -> FavoritesScreen(navigate)
-                    Route.Reactions -> ReactionsScreen()
+                    Route.Reactions -> ReactionsScreen(navigate)
                     Route.Calculator -> CalculatorScreen()
                     Route.Formulas -> FormulasScreen()
                     Route.Knowledge -> KnowledgeScreen()
                     Route.MoleculeLab -> MoleculeLabScreen(navigate)
                     Route.VirtualLab -> VirtualLabScreen(navigate)
                     Route.Experiment3DHub -> Experiment3DHubScreen(navigate)
+                    Route.TopicHub -> TopicHubScreen(navigate)
+                    Route.SubstanceHub -> SubstanceHubScreen(navigate)
+                    is Route.SubstanceDetail -> SubstanceDetailScreen(route.key, navigate)
+                    is Route.ReactionDetail -> ReactionDetailScreen(route.equation, route.condition, navigate)
+                    Route.QuestionBank -> QuestionBankScreen()
+                    is Route.TopicDetail -> TopicDetailScreen(route.id, navigate)
                     is Route.MoleculeDetail -> MoleculeDetailScreen(route.id)
                     is Route.VirtualSim -> VirtualSimScreen(route.id)
                     is Route.Experiment3D -> Experiment3DScreen(route.id)
-                    is Route.CompoundDetail -> CompoundDetailScreen(route.id)
+                    is Route.CompoundDetail -> CompoundDetailScreen(route.id, navigate)
                     is Route.ExperimentDetail -> ExperimentDetailScreen(route.id, navigate)
                     is Route.ElementDetail -> ElementDetailScreen(route.z, navigate)
                 }
@@ -210,6 +226,12 @@ private fun routeTitle(route: Route): String = when (route) {
     Route.MoleculeLab -> "分子晶体 3D"
     Route.VirtualLab -> "虚拟实验"
     Route.Experiment3DHub -> "实验 3D 全量"
+    Route.TopicHub -> "专题精讲"
+    Route.SubstanceHub -> "物质中心"
+    is Route.SubstanceDetail -> "物质中心"
+    is Route.ReactionDetail -> "反应详情"
+    Route.QuestionBank -> "题库"
+    is Route.TopicDetail -> "专题精讲"
     is Route.MoleculeDetail -> "3D 模型详情"
     is Route.VirtualSim -> "虚拟实验模拟"
     is Route.Experiment3D -> "3D 虚拟实验"
@@ -221,11 +243,12 @@ private fun routeTitle(route: Route): String = when (route) {
 
 @Composable
 private fun BottomBar(activeTab: Route, onSelect: (Route) -> Unit) {
-    Box(
+    Column(
         Modifier.fillMaxWidth()
-            .background(Palette.BgDeep.copy(alpha = 0.96f))
+            .background(Palette.BgDeep.copy(alpha = 0.98f))
             .navigationBarsPadding()
     ) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.Stroke))
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
         ) {
@@ -253,7 +276,7 @@ private fun BottomBar(activeTab: Route, onSelect: (Route) -> Unit) {
                     Text(
                         tab.label,
                         color = if (selected) Palette.Teal else Palette.Faint,
-                        fontSize = 11.sp,
+                        fontSize = 11.sp, maxLines = 1, softWrap = false,
                         fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
                     )
                 }

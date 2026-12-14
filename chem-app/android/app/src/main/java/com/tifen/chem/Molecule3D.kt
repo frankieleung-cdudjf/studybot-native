@@ -7,6 +7,8 @@ import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -48,6 +50,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import androidx.compose.foundation.Image
 import androidx.compose.runtime.produceState
 import androidx.compose.ui.graphics.asImageBitmap
@@ -268,10 +273,11 @@ fun MoleculeLabScreen(navigate: (Route) -> Unit) {
                 if (row.size == 1) Spacer(Modifier.weight(1f))
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun MoleculeDetailScreen(id: String) {
     val model = MoleculeCatalog.all.firstOrNull { it.id == id }
@@ -286,6 +292,7 @@ fun MoleculeDetailScreen(id: String) {
     var selected by remember { mutableStateOf<Int?>(null) }
     var panTarget by remember { mutableStateOf(Vec3(0f, 0f, 0f)) }
     var viewSize by remember { mutableStateOf(IntSize.Zero) }
+    var fullscreen by remember { mutableStateOf(false) }
     val time = rememberAnimTime(autoRotate)
     val effectiveYaw = yaw + if (autoRotate) time * 0.45f else 0f
 
@@ -331,16 +338,43 @@ fun MoleculeDetailScreen(id: String) {
                             if (picked != null) selected = picked
                         }
                     })
-                Column(Modifier.padding(16.dp)) {
-                    Text(model.formula, color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.ExtraBold)
-                    Text("${model.name} · ${model.geometry}", color = Color.White.copy(alpha = 0.85f), fontSize = 13.sp)
+                Column(
+                    Modifier.padding(12.dp).clip(RoundedCornerShape(14.dp))
+                        .background(Color.Black.copy(alpha = 0.42f))
+                        .padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Text(model.formula, color = Color.White, fontSize = 24.sp,
+                        fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis)
+                    Text("${model.name} · ${model.geometry}",
+                        color = Color.White.copy(alpha = 0.88f), fontSize = 13.sp,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                Box(
+                    Modifier.align(Alignment.TopEnd).padding(12.dp).clip(CircleShape)
+                        .background(Color.Black.copy(alpha = 0.5f))
+                        .clickable { fullscreen = true }
+                        .padding(horizontal = 14.dp, vertical = 10.dp)
+                ) {
+                    Text("⛶ 全屏", color = Color.White, fontSize = 13.sp,
+                        fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
                 }
                 Row(
-                    Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(14.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(12.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Text("拖动旋转 · 双指缩放 · 点原子查看", color = Color.White.copy(alpha = 0.8f), fontSize = 11.sp)
-                    Text("${model.atoms.size} 原子 · ${model.bonds.size} 键", color = Palette.Mint, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                    Text("拖动旋转 · 双指缩放 · 点原子查看", color = Color.White, fontSize = 11.sp,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f, fill = false).clip(CircleShape)
+                            .background(Color.Black.copy(alpha = 0.42f))
+                            .padding(horizontal = 10.dp, vertical = 5.dp))
+                    Spacer(Modifier.size(8.dp))
+                    Text("${model.atoms.size} 原子 · ${model.bonds.size} 键", color = Palette.Mint,
+                        fontSize = 11.sp, fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false,
+                        modifier = Modifier.clip(CircleShape)
+                            .background(Color.Black.copy(alpha = 0.42f))
+                            .padding(horizontal = 10.dp, vertical = 5.dp))
                 }
             }
         }
@@ -355,7 +389,8 @@ fun MoleculeDetailScreen(id: String) {
                         contentAlignment = Alignment.Center
                     ) {
                         Text(m.label, color = if (sel) Color(0xFF04211D) else Palette.TextMain,
-                            fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                            fontSize = 14.sp, fontWeight = FontWeight.Bold, maxLines = 1,
+                            overflow = TextOverflow.Ellipsis)
                     }
                 }
             }
@@ -364,13 +399,16 @@ fun MoleculeDetailScreen(id: String) {
             PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text("缩放", color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                        Text("缩放", color = Palette.TextMain, fontSize = 14.sp,
+                            fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
                         Slider(value = zoom, onValueChange = { zoom = it }, valueRange = 0.45f..3.2f,
                             modifier = Modifier.weight(1f).padding(horizontal = 10.dp),
                             colors = SliderDefaults.colors(thumbColor = Palette.Teal, activeTrackColor = Palette.Teal))
-                        Text(String.format("%.1f×", zoom), color = Palette.Muted, fontSize = 13.sp)
+                        Text(String.format("%.1f×", zoom), color = Palette.Teal, fontSize = 14.sp,
+                            fontWeight = FontWeight.ExtraBold, maxLines = 1, softWrap = false)
                     }
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         ToggleChip("自动旋转", autoRotate) { autoRotate = !autoRotate }
                         ToggleChip("元素标注", showLabels) { showLabels = !showLabels }
                         ToggleChip("显示化学键", showBonds) { showBonds = !showBonds }
@@ -378,6 +416,7 @@ fun MoleculeDetailScreen(id: String) {
                             yaw = 0.7f; pitch = 0.45f; zoom = 1f; selected = null
                             panTarget = Vec3(0f, 0f, 0f)
                         }
+                        ToggleChip("全屏演示", false) { fullscreen = true }
                     }
                 }
             }
@@ -420,27 +459,79 @@ fun MoleculeDetailScreen(id: String) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
+    }
+    if (fullscreen) {
+        Dialog(onDismissRequest = { fullscreen = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)) {
+            Box(Modifier.fillMaxSize().background(Color(0xFF031A21))) {
+                MoleculeCanvas(model, mode, effectiveYaw, pitch, zoom,
+                    showLabels, showBonds, selected, Modifier.fillMaxSize(), panTarget,
+                    onRotate = { dx, dy ->
+                        if (autoRotate) { yaw = effectiveYaw; autoRotate = false }
+                        yaw += dx * 0.012f
+                        pitch = (pitch + dy * 0.010f).coerceIn(-1.35f, 1.35f)
+                    },
+                    onZoom = { factor -> zoom = (zoom * factor).coerceIn(0.45f, 3.2f) },
+                    onPan = { dx, dy ->
+                        val cam = GlCamera(effectiveYaw, pitch, 8f)
+                        val k = 0.006f / zoom
+                        panTarget = panTarget - cam.right() * (dx * k) + cam.up() * (dy * k)
+                    })
+                Column(
+                    Modifier.padding(16.dp).clip(RoundedCornerShape(14.dp))
+                        .background(Color.Black.copy(alpha = 0.45f))
+                        .padding(horizontal = 14.dp, vertical = 10.dp)
+                ) {
+                    Text("${model.formula} · ${model.name}", color = Color.White, fontSize = 18.sp,
+                        fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis)
+                    Text("${model.geometry} · ${model.angle} · ${model.hybrid}",
+                        color = Palette.Mint, fontSize = 13.sp, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis)
+                }
+                FlowRow(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    MoleculeRenderMode.entries.forEach { m ->
+                        ToggleChip(m.label, m == mode) { mode = m }
+                    }
+                    ToggleChip("自动旋转", autoRotate) { autoRotate = !autoRotate }
+                    ToggleChip("元素标注", showLabels) { showLabels = !showLabels }
+                    ToggleChip("复位视角", false) {
+                        yaw = 0.7f; pitch = 0.45f; zoom = 1f; panTarget = Vec3(0f, 0f, 0f)
+                    }
+                    ToggleChip("✕ 退出全屏", true) { fullscreen = false }
+                }
+            }
+        }
     }
 }
 
+/** 开关胶囊按钮：文字单行不挤压（softWrap=false），最小高度 44dp 保证可点。 */
 @Composable
 fun ToggleChip(title: String, on: Boolean, onClick: () -> Unit) {
     Box(
         Modifier.clip(CircleShape)
             .background(if (on) Palette.Teal else Palette.Surface2)
-            .clickable { onClick() }.padding(horizontal = 12.dp, vertical = 11.dp)
+            .clickable { onClick() }
+            .padding(horizontal = 14.dp, vertical = 12.dp),
+        contentAlignment = Alignment.Center
     ) {
         Text(title, color = if (on) Color(0xFF04211D) else Palette.TextMain,
-            fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
     }
 }
 
 @Composable
 fun ReadoutRow(k: String, v: String) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-        Text(k, color = Palette.Muted, fontSize = 14.sp)
-        Text(v, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Text(k, color = Palette.Muted, fontSize = 14.sp, maxLines = 1, softWrap = false)
+        Spacer(Modifier.size(12.dp))
+        Text(v, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold,
+            modifier = Modifier.weight(1f), textAlign = androidx.compose.ui.text.style.TextAlign.End)
     }
 }
 

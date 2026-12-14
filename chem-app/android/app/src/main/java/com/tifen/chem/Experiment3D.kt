@@ -6,6 +6,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -49,6 +51,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import com.tifen.chem.gl3d.GlCamera
 import com.tifen.chem.gl3d.GlSceneView
 import com.tifen.chem.gl3d.buildExperimentScene
@@ -243,10 +248,11 @@ fun Experiment3DHubScreen(navigate: (Route) -> Unit) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun Experiment3DScreen(id: String) {
     val item = ChemData.experiments.firstOrNull { it.id == id }
@@ -265,6 +271,7 @@ fun Experiment3DScreen(id: String) {
     var param by remember { mutableFloatStateOf(config.paramDefault) }
     var amount by remember { mutableFloatStateOf(15f) }
     var speed by remember { mutableFloatStateOf(1f) }
+    var fullscreen by remember { mutableStateOf(false) }
     val time = rememberAnimTime(true)
     val steps = item.steps.ifEmpty { listOf("观察装置", "进行反应", "记录现象") }
     val activeIndex = min(max(item.apparatus.size, 1) - 1, step * max(item.apparatus.size, 1) / max(steps.size, 1))
@@ -320,20 +327,46 @@ fun Experiment3DScreen(id: String) {
                         val k = 0.012f / zoom
                         panTarget = panTarget - cam.right() * (dx * k) + cam.up() * (dy * k)
                     })
-                Column(Modifier.padding(14.dp)) {
-                    Text(item.name, color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
-                    Text("${item.category} · 真 3D 装置（${item.apparatus.size} 件仪器/药品逐件建模 · 拖动旋转/双指缩放平移）",
-                        color = Palette.Mint, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                // 标题加半透明底衬并限行，避免与 3D 仪器标注重叠看不清
+                Column(
+                    Modifier.padding(12.dp).clip(RoundedCornerShape(14.dp))
+                        .background(Color.Black.copy(alpha = 0.42f)).padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Text(item.name, color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text("${item.category} · 真 3D 装置（${item.apparatus.size} 件仪器逐件建模）",
+                        color = Palette.Mint, fontSize = 12.sp, fontWeight = FontWeight.Bold,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
-                Row(Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(12.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text(config.particleLabel, color = Color.White.copy(alpha = 0.9f),
-                        fontSize = 11.sp, fontWeight = FontWeight.Bold)
-                    Text("步骤 ${step + 1}/${steps.size}", color = Palette.Amber,
-                        fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                Box(
+                    Modifier.align(Alignment.TopEnd).padding(12.dp).clip(CircleShape)
+                        .background(Color.Black.copy(alpha = 0.5f))
+                        .clickable { fullscreen = true }
+                        .padding(horizontal = 14.dp, vertical = 10.dp)
+                ) {
+                    Text("⛶ 全屏", color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                        maxLines = 1, softWrap = false)
+                }
+                Row(
+                    Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(12.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(config.particleLabel, color = Color.White, fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f, fill = false).clip(CircleShape)
+                            .background(Color.Black.copy(alpha = 0.42f))
+                            .padding(horizontal = 10.dp, vertical = 5.dp))
+                    Spacer(Modifier.size(8.dp))
+                    Text("步骤 ${step + 1}/${steps.size}", color = Palette.Amber, fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false,
+                        modifier = Modifier.clip(CircleShape)
+                            .background(Color.Black.copy(alpha = 0.42f))
+                            .padding(horizontal = 10.dp, vertical = 5.dp))
                 }
             }
         }
+        item { ExperimentEquationCard(item, progress = progress) }
         item {
             PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -349,6 +382,20 @@ fun Experiment3DScreen(id: String) {
                     }
                     Text("${step + 1}. ${steps[min(step, steps.size - 1)]}",
                         color = Palette.TextMain, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, lineHeight = 22.sp)
+                    // 步骤圆点与 3D 高亮/进度同步，点击直达
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        steps.forEachIndexed { i, _ ->
+                            Box(
+                                Modifier.size(if (i == step) 30.dp else 26.dp).clip(CircleShape)
+                                    .background(if (i == step) Palette.Teal else Palette.Surface2)
+                                    .clickable { step = i; syncProgress() },
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text("${i + 1}", color = if (i == step) Color(0xFF04211D) else Palette.Muted,
+                                    fontSize = 12.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
+                            }
+                        }
+                    }
                     Row(verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                         ToggleChip("上一步", false) { step = max(0, step - 1); syncProgress() }
@@ -375,15 +422,22 @@ fun Experiment3DScreen(id: String) {
                         String.format("%.0f mL·相对", amount)) { amount = it }
                     ParamSliderRow("动画速度", speed, 0.3f..2.5f,
                         String.format("%.1f×", speed)) { speed = it }
+                    // 读数去重：主读数已是相对速率/反应进度时不再重复出现同名芯片
+                    val readoutChips = listOf(
+                        readout,
+                        "相对速率" to String.format("%.1f×", relativeRate),
+                        "反应进度" to "${(progress * 100).toInt()}%",
+                        "当前步骤" to "${step + 1}/${steps.size}"
+                    ).distinctBy { it.first }.take(3)
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        ReadoutChip(readout.first, readout.second, Modifier.weight(1f))
-                        ReadoutChip("相对速率", String.format("%.1f×", relativeRate), Modifier.weight(1f))
-                        ReadoutChip("反应进度", "${(progress * 100).toInt()}%", Modifier.weight(1f))
+                        readoutChips.forEach { (k, v) -> ReadoutChip(k, v, Modifier.weight(1f)) }
                     }
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         ToggleChip("仪器标注", showLabels) { showLabels = !showLabels }
                         ToggleChip("自动旋转", autoRotate) { autoRotate = !autoRotate }
                         ToggleChip("复位视角", false) { yaw = 0.55f; pitch = 0.42f; zoom = 1f; panTarget = Vec3(0f, 0f, 0f) }
+                        ToggleChip("全屏演示", false) { fullscreen = true }
                     }
                 }
             }
@@ -398,20 +452,78 @@ fun Experiment3DScreen(id: String) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
+    }
+    if (fullscreen) {
+        Dialog(onDismissRequest = { fullscreen = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)) {
+            Box(Modifier.fillMaxSize().background(Color(0xFF031A21))) {
+                ExperimentSceneCanvas(item, config, yaw + if (autoRotate) time * 0.35f else 0f,
+                    pitch, zoom, progress, time, activeIndex, showLabels, amount,
+                    Modifier.fillMaxSize(), panTarget,
+                    onRotate = { dx, dy ->
+                        if (autoRotate) { yaw += time * 0.35f; autoRotate = false }
+                        yaw += dx * 0.011f
+                        pitch = (pitch + dy * 0.009f).coerceIn(-0.25f, 1.25f)
+                    },
+                    onZoom = { factor -> zoom = (zoom * factor).coerceIn(0.55f, 2.8f) },
+                    onPan = { dx, dy ->
+                        val cam = GlCamera(yaw, pitch, 10f)
+                        val k = 0.012f / zoom
+                        panTarget = panTarget - cam.right() * (dx * k) + cam.up() * (dy * k)
+                    })
+                Column(
+                    Modifier.padding(16.dp).clip(RoundedCornerShape(14.dp))
+                        .background(Color.Black.copy(alpha = 0.45f))
+                        .padding(horizontal = 14.dp, vertical = 10.dp)
+                ) {
+                    Text(item.name, color = Color.White, fontSize = 18.sp,
+                        fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis)
+                    Text("步骤 ${step + 1}/${steps.size}：${steps[min(step, steps.size - 1)]}",
+                        color = Palette.Mint, fontSize = 13.sp, maxLines = 2, lineHeight = 18.sp)
+                    Text("${readout.first} ${readout.second} · 反应进度 ${(progress * 100).toInt()}%",
+                        color = Palette.Amber, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                FlowRow(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ToggleChip(if (playing) "❚❚ 暂停" else "▶ 播放", playing) { playing = !playing }
+                    ToggleChip("上一步", false) { step = max(0, step - 1); syncProgress() }
+                    ToggleChip("下一步", false) { step = min(steps.size - 1, step + 1); syncProgress() }
+                    ToggleChip("仪器标注", showLabels) { showLabels = !showLabels }
+                    ToggleChip("自动旋转", autoRotate) { autoRotate = !autoRotate }
+                    ToggleChip("复位视角", false) {
+                        yaw = 0.55f; pitch = 0.42f; zoom = 1f; panTarget = Vec3(0f, 0f, 0f)
+                    }
+                    ToggleChip("✕ 退出全屏", true) { fullscreen = false }
+                }
+            }
+        }
     }
 }
 
+/**
+ * 参数滑杆（上下布局）：第一行标签左、读数右（各占一行不挤压、不重复），
+ * 第二行滑杆全宽。旧版固定 112dp 标签宽会截断长标签并与读数挤在一起。
+ */
 @Composable
 fun ParamSliderRow(title: String, value: Float, range: ClosedFloatingPointRange<Float>,
                    text: String, onChange: (Float) -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Text(title, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold,
-            modifier = Modifier.size(width = 112.dp, height = 20.dp))
+    Column(Modifier.fillMaxWidth()) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(title, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold,
+                maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            Spacer(Modifier.size(10.dp))
+            Text(text, color = Palette.Teal, fontSize = 14.sp, fontWeight = FontWeight.ExtraBold,
+                maxLines = 1, softWrap = false)
+        }
         Slider(value = value, onValueChange = onChange, valueRange = range,
-            modifier = Modifier.weight(1f).padding(horizontal = 8.dp),
+            modifier = Modifier.fillMaxWidth(),
             colors = SliderDefaults.colors(thumbColor = Palette.Teal, activeTrackColor = Palette.Teal))
-        Text(text, color = Palette.Muted, fontSize = 12.sp, fontWeight = FontWeight.Bold)
     }
 }
 
@@ -419,11 +531,13 @@ fun ParamSliderRow(title: String, value: Float, range: ClosedFloatingPointRange<
 fun ReadoutChip(k: String, v: String, modifier: Modifier = Modifier) {
     Column(
         modifier.clip(RoundedCornerShape(14.dp)).background(Palette.Teal.copy(alpha = 0.12f))
-            .padding(vertical = 10.dp),
+            .padding(horizontal = 6.dp, vertical = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text(v, color = Palette.Teal, fontSize = 15.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
-        Text(k, color = Palette.Faint, fontSize = 11.sp, maxLines = 1)
+        Text(v, color = Palette.Teal, fontSize = 15.sp, fontWeight = FontWeight.ExtraBold,
+            maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(k, color = Palette.Faint, fontSize = 11.sp, maxLines = 1,
+            overflow = TextOverflow.Ellipsis)
     }
 }
 

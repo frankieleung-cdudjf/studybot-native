@@ -301,6 +301,6 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }

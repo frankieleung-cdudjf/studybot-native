@@ -7,23 +7,44 @@ import androidx.compose.runtime.setValue
 import org.json.JSONArray
 import org.json.JSONObject
 
+/** 化合物常见反应（数据可选字段；缺失时由 relatedReactions + reactions 表匹配兜底）。 */
+data class CompoundReaction(
+    val equation: String, val condition: String = "",
+    val note: String = "", val ionicEquation: String = ""
+)
+
 data class Compound(
     val id: String, val name: String, val formula: String, val english: String,
     val category: String, val molarMass: Double, val appearance: String,
     val properties: String, val uses: String, val hazards: String,
-    val examPoints: List<String>, val relatedReactions: List<String>
+    val examPoints: List<String>, val relatedReactions: List<String>,
+    // ---- 以下为可选扩展字段（lane1 数据扩充并行中，缺失时界面用现有字段兜底分区）----
+    val physicalProperties: String = "",
+    val chemicalProperties: String = "",
+    val preparation: String = "",
+    val identification: String = "",
+    val safetyNotes: String = "",
+    val commonReactions: List<CompoundReaction> = emptyList()
 )
 
 data class Experiment(
     val id: String, val name: String, val category: String, val level: Int,
     val purpose: String, val principle: String, val apparatus: List<String>,
     val steps: List<String>, val phenomena: String, val conclusion: String,
-    val errors: String, val safety: String, val examPoints: List<String>
+    val errors: String, val safety: String, val examPoints: List<String>,
+    // 可选：完整方程式 / 离子方程式（缺失时按实验名内置精选兜底，见 ExperimentEquations.kt）
+    val equations: List<CompoundReaction> = emptyList(),
+    val ionicEquations: List<String> = emptyList()
 )
 
 data class Reaction(
     val id: String, val category: String, val type: String, val equation: String,
-    val condition: String, val description: String, val examPoints: List<String>
+    val condition: String, val description: String, val examPoints: List<String>,
+    val ionicEquation: String = "",
+    // 可选：焓变 ΔH（kJ/mol，负=放热）与吸热/放热标注、现象（缺失时详情页内置精选/定性兜底）
+    val deltaH: Double? = null,
+    val heatType: String = "",
+    val phenomenon: String = ""
 )
 
 data class ChemFormula(
@@ -34,11 +55,41 @@ data class ChemFormula(
 data class ChemElement(
     val z: Int, val symbol: String, val name: String, val english: String,
     val mass: Double, val group: Int, val period: Int, val category: String,
-    val electronConfig: String, val properties: String
+    val electronConfig: String, val properties: String,
+    // 可选扩展：价电子数 / 常见化合价 / 电负性（缺失时专题页用内置表兜底）
+    val valenceElectrons: Int = -1,
+    val oxidationStates: String = "",
+    val electronegativity: Double = -1.0
 )
 
 data class KnowledgePoint(val name: String, val summary: String, val keyPoints: List<String>)
 data class KnowledgeChapter(val book: String, val chapter: String, val points: List<KnowledgePoint>)
+
+/** 专题（数据可选顶层字段 topics/specialTopics；缺失时用内置精选专题兜底，见 Topics.kt）。 */
+data class TopicSection(
+    val heading: String, val body: String = "",
+    val bullets: List<String> = emptyList(),
+    val equations: List<CompoundReaction> = emptyList()
+)
+
+data class ChemTopic(
+    val id: String, val title: String, val subtitle: String = "",
+    val sections: List<TopicSection> = emptyList()
+)
+
+/** 例题（lane6 chem-questions.json 可选带入；缺失时用内置精选兜底，见 Questions.kt）。 */
+data class ChemQuestion(
+    val id: String,
+    val isChoice: Boolean,
+    val stem: String,
+    val options: List<String> = emptyList(),
+    val answerIndex: Int = -1,
+    val answer: String = "",
+    val explanation: String = "",
+    val steps: List<String> = emptyList(),
+    val tags: List<String> = emptyList(),
+    val difficulty: Int = 0
+)
 
 object ChemData {
     var compounds: List<Compound> = emptyList()
@@ -47,6 +98,8 @@ object ChemData {
     var formulas: List<ChemFormula> = emptyList()
     var elements: List<ChemElement> = emptyList()
     var knowledge: List<KnowledgeChapter> = emptyList()
+    var topics: List<ChemTopic> = emptyList()
+    var questions: List<ChemQuestion> = emptyList()
     var loaded by mutableStateOf(false)
 
     fun load(context: Context) {
@@ -58,7 +111,17 @@ object ChemData {
                 Compound(
                     o.s("id"), o.s("name"), o.s("formula"), o.s("english"), o.s("category"),
                     o.optDouble("molarMass", 0.0), o.s("appearance"), o.s("properties"),
-                    o.s("uses"), o.s("hazards"), o.strList("examPoints"), o.strList("relatedReactions")
+                    o.s("uses"), o.s("hazards"), o.strList("examPoints"), o.strList("relatedReactions"),
+                    physicalProperties = o.optText(
+                        "physicalProperties", "physical", "physProperties", "physicalProperty"),
+                    chemicalProperties = o.optText(
+                        "chemicalProperties", "chemical", "chemProperties", "chemicalProperty"),
+                    preparation = o.optText("preparation", "prep", "synthesis", "prepare"),
+                    identification = o.optText(
+                        "identification", "test", "testing", "detection", "identify"),
+                    safetyNotes = o.optText("safety", "safetyNotes", "safetyNote"),
+                    commonReactions = o.reactionList(
+                        "commonReactions", "reactionEquations", "reactionsDetail", "mainReactions")
                 )
             }
             experiments = root.optJSONArray("experiments").mapObjects { o ->
@@ -66,13 +129,21 @@ object ChemData {
                     o.s("id"), o.s("name"), o.s("category"), o.optInt("level", 1),
                     o.s("purpose"), o.s("principle"), o.strList("apparatus"), o.strList("steps"),
                     o.s("phenomena"), o.s("conclusion"), o.s("errors"), o.s("safety"),
-                    o.strList("examPoints")
+                    o.strList("examPoints"),
+                    equations = o.reactionList(
+                        "equations", "equation", "mainEquation", "principleEquation", "reactions"),
+                    ionicEquations = o.strListAny(
+                        "ionicEquations", "ionicEquation", "ionEquations")
                 )
             }
             reactions = root.optJSONArray("reactions").mapObjects { o ->
                 Reaction(
                     o.s("id"), o.s("category"), o.s("type"), o.s("equation"),
-                    o.s("condition"), o.s("description"), o.strList("examPoints")
+                    o.s("condition"), o.s("description"), o.strList("examPoints"),
+                    ionicEquation = o.optText("ionicEquation", "ionEquation"),
+                    deltaH = o.optDoubleOrNull("deltaH", "enthalpy", "dH", "heat"),
+                    heatType = o.optText("heatType", "thermal", "exothermic"),
+                    phenomenon = o.optText("phenomenon", "phenomena", "observation")
                 )
             }
             formulas = root.optJSONArray("formulas").mapObjects { o ->
@@ -85,7 +156,10 @@ object ChemData {
                 ChemElement(
                     o.optInt("z", 0), o.s("symbol"), o.s("name"), o.s("english"),
                     o.optDouble("mass", 0.0), o.optInt("group", 0), o.optInt("period", 0),
-                    o.s("category"), o.s("electronConfig"), o.s("properties")
+                    o.s("category"), o.s("electronConfig"), o.s("properties"),
+                    valenceElectrons = o.optIntAny(-1, "valenceElectrons", "valence", "outerElectrons"),
+                    oxidationStates = o.optText("oxidationStates", "oxidationState", "valenceStates"),
+                    electronegativity = o.optDoubleAny(-1.0, "electronegativity", "en")
                 )
             }.sortedBy { it.z }
             knowledge = root.optJSONArray("knowledge").mapObjects { o ->
@@ -95,6 +169,25 @@ object ChemData {
                         KnowledgePoint(p.s("name"), p.s("summary"), p.strList("keyPoints"))
                     }
                 )
+            }
+            // 专题可选顶层字段：topics / specialTopics / 专题，结构容错见 parseTopics
+            topics = parseTopics(root)
+            questions = parseQuestions(root.optJSONArray("questions"))
+            // lane6 题库文件合并带入后自动生效；文件不存在时保持空表走内置兜底
+            try {
+                val qText = context.assets.open("chem-questions.json")
+                    .bufferedReader().use { it.readText() }
+                val qRoot = org.json.JSONTokener(qText).nextValue()
+                val qArr = when (qRoot) {
+                    is JSONArray -> qRoot
+                    is JSONObject -> qRoot.optJSONArray("questions")
+                        ?: qRoot.optJSONArray("items") ?: qRoot.optJSONArray("data")
+                    else -> null
+                }
+                val fromFile = parseQuestions(qArr)
+                if (fromFile.isNotEmpty()) questions = fromFile
+            } catch (e: Exception) {
+                // 题库文件尚未带入，忽略
             }
         } catch (e: Exception) {
             // 数据文件缺失/损坏时保持空表，界面显示空状态，不闪退
@@ -122,12 +215,185 @@ private fun JSONObject.strList(key: String): List<String> {
     }
 }
 
+/**
+ * 可选文本字段容错读取：依次试多个键名；值可以是字符串、字符串数组（拼行）、
+ * 或对象（k：v 逐行）。都没有返回空串，界面据此走兜底，绝不因新字段缺失崩溃。
+ */
+private fun JSONObject.optText(vararg keys: String): String {
+    for (key in keys) {
+        if (!has(key) || isNull(key)) continue
+        when (val v = opt(key)) {
+            is String -> if (v.isNotBlank()) return v.trim()
+            is JSONArray -> {
+                val parts = (0 until v.length()).mapNotNull { i ->
+                    v.optString(i, "").trim().takeIf { it.isNotEmpty() }
+                }
+                if (parts.isNotEmpty()) return parts.joinToString("；")
+            }
+            is JSONObject -> {
+                val parts = v.keys().asSequence().mapNotNull { k ->
+                    val value = v.optString(k, "").trim()
+                    if (value.isEmpty()) null else "$k：$value"
+                }.toList()
+                if (parts.isNotEmpty()) return parts.joinToString("；")
+            }
+            is Number -> return v.toString()
+        }
+    }
+    return ""
+}
+
+private fun JSONObject.strListAny(vararg keys: String): List<String> {
+    for (key in keys) {
+        val list = strList(key)
+        if (list.isNotEmpty()) return list
+        val single = s(key)
+        if (single.isNotBlank()) return listOf(single)
+    }
+    return emptyList()
+}
+
+private fun JSONObject.optIntAny(default: Int, vararg keys: String): Int {
+    for (key in keys) if (has(key) && !isNull(key)) return optInt(key, default)
+    return default
+}
+
+private fun JSONObject.optDoubleAny(default: Double, vararg keys: String): Double {
+    for (key in keys) if (has(key) && !isNull(key)) return optDouble(key, default)
+    return default
+}
+
+/**
+ * 反应列表容错读取：数组元素可以是字符串（方程式原文），
+ * 或对象 {equation, condition, note/description, ionicEquation}；单字符串也接受。
+ */
+private fun JSONObject.reactionList(vararg keys: String): List<CompoundReaction> {
+    for (key in keys) {
+        if (!has(key) || isNull(key)) continue
+        val single = s(key)
+        if (single.isNotBlank()) return listOf(CompoundReaction(single))
+        val arr = optJSONArray(key) ?: continue
+        val out = ArrayList<CompoundReaction>()
+        for (i in 0 until arr.length()) {
+            val obj = arr.optJSONObject(i)
+            if (obj != null) {
+                val eq = obj.optText("equation", "formula", "text")
+                if (eq.isNotBlank()) {
+                    out += CompoundReaction(
+                        equation = eq,
+                        condition = obj.optText("condition", "conditions"),
+                        note = obj.optText("note", "description", "phenomenon", "remark"),
+                        ionicEquation = obj.optText("ionicEquation", "ionEquation")
+                    )
+                }
+            } else {
+                val str = arr.optString(i, "").trim()
+                if (str.isNotEmpty()) out += CompoundReaction(str)
+            }
+        }
+        if (out.isNotEmpty()) return out
+    }
+    return emptyList()
+}
+
+/** 专题通用解析：[{id,title,subtitle,sections:[{heading,body,bullets,equations}]}]，键名多别名容错。 */
+private fun parseTopics(root: JSONObject): List<ChemTopic> {
+    val arr = root.optJSONArray("topics") ?: root.optJSONArray("specialTopics")
+        ?: root.optJSONArray("专题") ?: return emptyList()
+    val out = ArrayList<ChemTopic>()
+    for (i in 0 until arr.length()) {
+        val o = arr.optJSONObject(i) ?: continue
+        val title = o.optText("title", "name", "heading")
+        if (title.isBlank()) continue
+        val id = o.s("id").ifBlank { "topic-$i" }
+        val sections = ArrayList<TopicSection>()
+        val secArr = o.optJSONArray("sections") ?: o.optJSONArray("chapters")
+            ?: o.optJSONArray("parts")
+        if (secArr != null) {
+            for (j in 0 until secArr.length()) {
+                val so = secArr.optJSONObject(j) ?: continue
+                sections += TopicSection(
+                    heading = so.optText("heading", "title", "name"),
+                    body = so.optText("body", "content", "summary", "text"),
+                    bullets = so.strListAny("bullets", "points", "keyPoints", "items"),
+                    equations = so.reactionList("equations", "reactions", "equation")
+                )
+            }
+        }
+        // 无 sections 时把专题自身的 body/points/equations 收成一节，保证不空页
+        if (sections.isEmpty()) {
+            val body = o.optText("body", "content", "summary", "description")
+            val bullets = o.strListAny("bullets", "points", "keyPoints", "items")
+            val equations = o.reactionList("equations", "reactions", "equation")
+            if (body.isNotBlank() || bullets.isNotEmpty() || equations.isNotEmpty()) {
+                sections += TopicSection(title, body, bullets, equations)
+            }
+        }
+        out += ChemTopic(id, title, o.optText("subtitle", "summary", "description"), sections)
+    }
+    return out
+}
+
 private fun <T> JSONArray?.mapObjects(transform: (JSONObject) -> T): List<T> {
     if (this == null) return emptyList()
     val out = ArrayList<T>(length())
     for (i in 0 until length()) {
         val o = optJSONObject(i) ?: continue
         out.add(transform(o))
+    }
+    return out
+}
+
+private fun JSONObject.optDoubleOrNull(vararg keys: String): Double? {
+    for (key in keys) {
+        if (has(key) && !isNull(key)) {
+            val v = optDouble(key, Double.NaN)
+            if (!v.isNaN()) return v
+            val text = s(key).replace("kJ/mol", "").replace("ΔH", "")
+                .replace("=", "").trim().toDoubleOrNull()
+            if (text != null) return text
+        }
+    }
+    return null
+}
+
+/** 题库容错解析：字段多别名，答案可为下标/字母/原文。 */
+private fun parseQuestions(arr: JSONArray?): List<ChemQuestion> {
+    if (arr == null) return emptyList()
+    val out = ArrayList<ChemQuestion>()
+    for (i in 0 until arr.length()) {
+        val o = arr.optJSONObject(i) ?: continue
+        val stem = o.optText("stem", "question", "title", "content", "题干")
+        if (stem.isBlank()) continue
+        val typeText = o.optText("type", "kind", "题型")
+        val options = o.strListAny("options", "choices", "选项")
+        val isChoice = typeText.contains("选择") || typeText.equals("choice", true) ||
+            typeText.equals("mcq", true) || (options.isNotEmpty() && !typeText.contains("解答"))
+        var answerIndex = o.optIntAny(-1, "answerIndex", "correctIndex", "answer_index")
+        var answer = o.optText("answer", "correctAnswer", "答案")
+        if (answerIndex < 0 && answer.isNotBlank()) {
+            val letter = answer.trim().firstOrNull()?.uppercaseChar()
+            if (answer.trim().length == 1 && letter != null && letter in 'A'..'H') {
+                answerIndex = letter - 'A'
+            } else {
+                val idx = options.indexOfFirst { it.trim() == answer.trim() }
+                if (idx >= 0) answerIndex = idx
+                answer.trim().toIntOrNull()?.let { answerIndex = it }
+            }
+        }
+        if (answer.isBlank() && answerIndex in options.indices) answer = options[answerIndex]
+        out += ChemQuestion(
+            id = o.s("id").ifBlank { "q-$i" },
+            isChoice = isChoice && options.isNotEmpty(),
+            stem = stem,
+            options = options,
+            answerIndex = answerIndex,
+            answer = answer,
+            explanation = o.optText("explanation", "analysis", "解析", "explain"),
+            steps = o.strListAny("steps", "solutionSteps", "solution", "解答步骤"),
+            tags = o.strListAny("tags", "keywords", "topics", "substances", "formulas", "考点"),
+            difficulty = o.optIntAny(0, "difficulty", "level")
+        )
     }
     return out
 }

@@ -39,20 +39,24 @@ import androidx.compose.ui.unit.sp
 // ---------- 反应方程式 ----------
 
 @Composable
-fun ReactionCard(r: Reaction) {
-    PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
+fun ReactionCard(r: Reaction, navigate: (Route) -> Unit = {}) {
+    PressableCard(onClick = { navigate(Route.ReactionDetail(r.equation, r.condition)) }, corner = 20, contentPadding = PaddingValues(16.dp)) {
         Row(verticalAlignment = Alignment.Top) {
             Column(Modifier.weight(1f)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     if (r.category.isNotBlank()) TagChip(r.category)
                     if (r.type.isNotBlank()) TagChip(r.type, Palette.Amber)
                 }
-                Spacer(Modifier.height(10.dp))
-                Text(subFormula(r.equation), color = Palette.TextMain, fontSize = 17.sp,
-                    fontWeight = FontWeight.Bold, lineHeight = 25.sp)
-                if (r.condition.isNotBlank()) {
+                Spacer(Modifier.height(8.dp))
+                // 课本规范：条件在等号上方（加热=△），不再另起一行重复写条件
+                EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 17f)
+                if (r.ionicEquation.isNotBlank()) {
                     Spacer(Modifier.height(4.dp))
-                    Text("条件：${r.condition}", color = Palette.Mint, fontSize = 13.sp)
+                    Row(verticalAlignment = Alignment.Top) {
+                        Text("离子：", color = Palette.Faint, fontSize = 13.sp,
+                            maxLines = 1, softWrap = false)
+                        IonicEquationText(r.ionicEquation, Modifier.weight(1f), fontSize = 14f)
+                    }
                 }
                 if (r.description.isNotBlank()) {
                     Spacer(Modifier.height(5.dp))
@@ -71,7 +75,7 @@ fun ReactionCard(r: Reaction) {
 }
 
 @Composable
-fun ReactionsScreen() {
+fun ReactionsScreen(navigate: (Route) -> Unit = {}) {
     var query by remember { mutableStateOf("") }
     var category by remember { mutableStateOf("全部") }
     var type by remember { mutableStateOf("全部类型") }
@@ -91,7 +95,7 @@ fun ReactionsScreen() {
         }
     }
     Column(Modifier.fillMaxSize()) {
-        ScreenHeader("反应方程式", "共 ${ChemData.reactions.size} 条 · 当前 ${filtered.size} 条")
+        ScreenHeader("反应方程式", "共 ${ChemData.reactions.size} 条 · 当前 ${filtered.size} 条 · 点卡片看配平/ΔH/例题")
         Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜方程式 / 物质 / 描述")
         }
@@ -108,9 +112,9 @@ fun ReactionsScreen() {
                 verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 itemsIndexed(filtered, key = { _, r -> r.id }) { i, r ->
-                    StaggeredIn(i) { ReactionCard(r) }
+                    StaggeredIn(i) { ReactionCard(r, navigate) }
                 }
-                item { Spacer(Modifier.height(16.dp)) }
+                item { Spacer(Modifier.height(32.dp)) }
             }
         }
     }
@@ -195,7 +199,7 @@ fun FormulasScreen() {
                 itemsIndexed(filtered, key = { _, f -> f.id }) { i, f ->
                     StaggeredIn(i) { FormulaCard(f) }
                 }
-                item { Spacer(Modifier.height(16.dp)) }
+                item { Spacer(Modifier.height(32.dp)) }
             }
         }
     }
@@ -252,7 +256,7 @@ fun KnowledgeScreen() {
                             }
                         }
                     }
-                    item { Spacer(Modifier.height(16.dp)) }
+                    item { Spacer(Modifier.height(32.dp)) }
                 }
             }
             return@Column
@@ -377,7 +381,7 @@ fun KnowledgeScreen() {
                     }
                 }
             }
-            item { Spacer(Modifier.height(16.dp)) }
+            item { Spacer(Modifier.height(32.dp)) }
         }
     }
 }
@@ -421,7 +425,7 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
                     itemsIndexed(list, key = { _, c -> c.id }) { i, c ->
                         StaggeredIn(i) { CompoundRow(c) { navigate(Route.CompoundDetail(c.id)) } }
                     }
-                    item { Spacer(Modifier.height(16.dp)) }
+                    item { Spacer(Modifier.height(32.dp)) }
                 }
             }
             "实验" -> {
@@ -434,7 +438,7 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
                     itemsIndexed(list, key = { _, e -> e.id }) { i, e ->
                         StaggeredIn(i) { ExperimentRow(e) { navigate(Route.ExperimentDetail(e.id)) } }
                     }
-                    item { Spacer(Modifier.height(16.dp)) }
+                    item { Spacer(Modifier.height(32.dp)) }
                 }
             }
             "方程式" -> {
@@ -445,9 +449,9 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     itemsIndexed(list, key = { _, r -> r.id }) { i, r ->
-                        StaggeredIn(i) { ReactionCard(r) }
+                        StaggeredIn(i) { ReactionCard(r, navigate) }
                     }
-                    item { Spacer(Modifier.height(16.dp)) }
+                    item { Spacer(Modifier.height(32.dp)) }
                 }
             }
             else -> {
@@ -460,7 +464,7 @@ fun FavoritesScreen(navigate: (Route) -> Unit) {
                     itemsIndexed(list, key = { _, f -> f.id }) { i, f ->
                         StaggeredIn(i) { FormulaCard(f) }
                     }
-                    item { Spacer(Modifier.height(16.dp)) }
+                    item { Spacer(Modifier.height(32.dp)) }
                 }
             }
         }

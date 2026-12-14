@@ -181,7 +181,7 @@ fun CalculatorScreen() {
                     color = Palette.Faint, fontSize = 12.sp, lineHeight = 18.sp
                 )
             }
-            item { Spacer(Modifier.height(16.dp)) }
+            item { Spacer(Modifier.height(32.dp)) }
         }
     }
 }
@@ -467,7 +467,7 @@ private fun CalcToolScreen(spec: CalcToolSpec) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }
 

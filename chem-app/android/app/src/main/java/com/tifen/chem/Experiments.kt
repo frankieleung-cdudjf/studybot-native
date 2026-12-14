@@ -123,7 +123,7 @@ fun ExperimentsScreen(navigate: (Route) -> Unit) {
                         ExperimentRow(e, onClick = { navigate(Route.ExperimentDetail(e.id)) })
                     }
                 }
-                item { Spacer(Modifier.height(16.dp)) }
+                item { Spacer(Modifier.height(32.dp)) }
             }
         }
     }
@@ -180,6 +180,7 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                 }
             }
         }
+        item { ExperimentEquationCard(e) }
         item {
             PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
                 Column {
@@ -218,6 +219,73 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
+    }
+}
+
+/**
+ * 实验图示下方的方程式卡：完整方程式（条件上等号）+ 离子方程式 + 现象对应。
+ * 数据字段优先，缺失时用精选兜底（ExperimentEquations.kt）；纯物理实验明确说明无反应。
+ */
+@Composable
+fun ExperimentEquationCard(e: Experiment, progress: Float? = null) {
+    val info = androidx.compose.runtime.remember(e.id, e.equations.size) {
+        experimentEquationInfo(e)
+    }
+    PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
+        Column {
+            Text("完整方程式 · 离子方程式 · 现象对应", color = Palette.Mint,
+                fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                overflow = TextOverflow.Ellipsis)
+            Spacer(Modifier.height(8.dp))
+            if (info.equations.isEmpty()) {
+                Text("本实验无化学方程式（物理过程/观察类）", color = Palette.Muted, fontSize = 14.sp)
+            } else {
+                info.equations.forEachIndexed { i, r ->
+                    if (i > 0) Spacer(Modifier.height(4.dp))
+                    EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
+                    if (r.ionicEquation.isNotBlank()) {
+                        Row(verticalAlignment = Alignment.Top) {
+                            Text("离子：", color = Palette.Faint, fontSize = 13.sp,
+                                maxLines = 1, softWrap = false)
+                            IonicEquationText(r.ionicEquation, Modifier.weight(1f), fontSize = 14f)
+                        }
+                    }
+                    if (r.note.isNotBlank()) {
+                        Text(subFormula(r.note), color = Palette.Muted, fontSize = 13.sp,
+                            lineHeight = 19.sp)
+                    }
+                }
+            }
+            val ionics = info.ionicEquations.filter { ion ->
+                info.equations.none { it.ionicEquation == ion }
+            }
+            if (ionics.isNotEmpty()) {
+                Spacer(Modifier.height(8.dp))
+                Text("离子方程式", color = Palette.Mint, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(4.dp))
+                ionics.forEach { ion ->
+                    IonicEquationText(ion, Modifier.fillMaxWidth(), fontSize = 15f)
+                    Spacer(Modifier.height(2.dp))
+                }
+            }
+            if (info.phenomenonNote.isNotBlank()) {
+                Spacer(Modifier.height(8.dp))
+                Text("现象对应", color = Palette.Amber, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(3.dp))
+                Text(subFormula(info.phenomenonNote), color = Palette.TextMain,
+                    fontSize = 14.sp, lineHeight = 21.sp)
+            }
+            if (progress != null) {
+                Spacer(Modifier.height(8.dp))
+                val stage = when {
+                    progress < 0.3f -> "当前阶段：反应刚开始，现象逐渐显现（进度 ${(progress * 100).toInt()}%）"
+                    progress < 0.75f -> "当前阶段：反应进行中，现象最明显（进度 ${(progress * 100).toInt()}%）"
+                    progress < 0.98f -> "当前阶段：接近终点，现象趋于稳定（进度 ${(progress * 100).toInt()}%）"
+                    else -> "当前阶段：反应完成，记录现象与结论（进度 100%）"
+                }
+                Text(stage, color = Palette.Teal, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+            }
+        }
     }
 }

@@ -39,28 +39,8 @@ fun buildMoleculeScene(
     scene.envIntensity = 0.95f
     scene.backgroundDim = 0.42f
 
-    // 展示台：深色圆盘底座 + 金属环（承接阴影与反射）
-    val pedestalY = -extent - 0.55f
-    scene.add(
-        MeshBuilder().apply {
-            lathe(listOf(
-                0.01f to 0f, extent * 1.25f to 0f, extent * 1.38f to 0.10f,
-                extent * 1.38f to 0.22f, extent * 1.28f to 0.30f
-            ), seg = 72)
-        }.build(),
-        GlMaterial.ofHex(0x10242E, roughness = 0.28f, metalness = 0.35f).copy(),
-        Mat.compose(ty = pedestalY), -1, "", Vec3(0f, pedestalY, 0f)
-    )
-    scene.add(
-        MeshBuilder().apply { torus(Vec3(0f, 0f, 0f), extent * 1.33f, 0.035f) }.build(),
-        GlMaterial.textured("brushed_steel", roughness = 0.7f, metalness = 1f).copy(),
-        Mat.compose(ty = pedestalY + 0.26f), -1, "", Vec3(0f, pedestalY, 0f)
-    )
-    scene.add(
-        MeshBuilder().apply { disc(Vec3(0f, pedestalY - 0.02f, 0f), extent * 4.2f, seg = 72) }.build(),
-        GlMaterial.ofHex(0x0C1A21, roughness = 0.35f, metalness = 0.1f).copy(),
-        Mat.identity(), -1, "", Vec3(0f, pedestalY, 0f)
-    )
+    // 不设展示台/地面圆盘/金属环：此前大圆盘与环在视角转动时形成怪异弧线与地面，
+    // 分子/晶体直接悬浮于渐变背景前，阴影半径仅供引擎内部使用。
 
     // 晶胞棱边（虚线段）
     if (model.isCrystal) {

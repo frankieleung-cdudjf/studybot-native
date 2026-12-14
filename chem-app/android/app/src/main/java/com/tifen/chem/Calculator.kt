@@ -247,7 +247,7 @@ fun MolarCalculatorScreen() {
                     color = Palette.Faint, fontSize = 12.sp)
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }
 

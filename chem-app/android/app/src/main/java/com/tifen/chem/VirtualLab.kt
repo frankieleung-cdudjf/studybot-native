@@ -6,6 +6,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -89,7 +91,7 @@ fun VirtualLabScreen(navigate: (Route) -> Unit) {
                 Column {
                     Text("虚拟实验模拟", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.height(4.dp))
-                    Text("${VirtualLabCatalog.all.size} 个可交互模拟 · 拖滑杆改参数，曲线/粒子/读数实时变化",
+                    Text("${VirtualLabCatalog.all.size} 个可交互模拟 · 拖滑杆改参数，曲线/粒子/读数实时变化 · 每个模拟可切换真 3D 装置",
                         color = Color.White.copy(alpha = 0.92f), fontSize = 13.sp)
                 }
             }
@@ -137,7 +139,7 @@ fun VirtualLabScreen(navigate: (Route) -> Unit) {
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }
 
@@ -157,12 +159,28 @@ fun VirtualSimScreen(id: String) {
 
 // MARK: 通用脚手架
 
+/**
+ * 虚拟实验脚手架：模拟图示（2D 曲线/粒子，参数实时计算）与真 3D 装置可切换。
+ * 真 3D 为对应课本实验的 OpenGL ES3 装置场景（逐件仪器建模），
+ * 其进度/步骤高亮与本模拟的参数和步骤引导同步；曲线与读数仍由模拟参数实时计算。
+ */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SimScaffold(
     title: String, subtitle: String, steps: List<String>,
-    canvas: @Composable () -> Unit, controls: @Composable () -> Unit
+    canvas: @Composable () -> Unit, controls: @Composable () -> Unit,
+    experimentId: String? = null, progress: Float = 0.5f
 ) {
     var step by remember { mutableIntStateOf(0) }
+    var show3D by remember { mutableStateOf(false) }
+    var yaw by remember { mutableFloatStateOf(0.55f) }
+    var pitch by remember { mutableFloatStateOf(0.42f) }
+    var zoom by remember { mutableFloatStateOf(1f) }
+    var showLabels by remember { mutableStateOf(true) }
+    var autoRotate by remember { mutableStateOf(false) }
+    val time = rememberAnimTime(true)
+    val experiment = experimentId?.let { id -> ChemData.experiments.firstOrNull { it.id == id } }
+    val config = experiment?.let { Experiment3DCatalog.configs[it.id] }
     LazyColumn(
         Modifier.fillMaxSize(),
         contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
@@ -172,17 +190,67 @@ fun SimScaffold(
             Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp))
                 .background(Palette.HeroGradient).padding(18.dp)) {
                 Column {
-                    Text(title, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
+                    Text(title, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                     Spacer(Modifier.height(4.dp))
-                    Text(subtitle, color = Color.White.copy(alpha = 0.92f), fontSize = 13.sp)
+                    Text(subtitle, color = Color.White.copy(alpha = 0.92f), fontSize = 13.sp, lineHeight = 18.sp)
+                }
+            }
+        }
+        if (experiment != null && config != null) {
+            item {
+                SegmentedRow(listOf("模拟图示（曲线/粒子）", "真 3D 装置"), if (show3D) 1 else 0) {
+                    show3D = it == 1
                 }
             }
         }
         item {
-            Box(Modifier.fillMaxWidth().height(320.dp).clip(RoundedCornerShape(26.dp))
+            Box(Modifier.fillMaxWidth().height(if (show3D) 380.dp else 320.dp)
+                .clip(RoundedCornerShape(26.dp))
                 .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))) {
-                canvas()
+                if (show3D && experiment != null && config != null) {
+                    val activeIndex = if (steps.size <= 1) 0 else
+                        step * max(experiment.apparatus.size - 1, 0) / max(steps.size - 1, 1)
+                    ExperimentSceneCanvas(
+                        experiment, config,
+                        yaw + if (autoRotate) time * 0.35f else 0f, pitch, zoom,
+                        progress.coerceIn(0f, 1f), time, activeIndex, showLabels, 15f,
+                        Modifier.fillMaxSize(),
+                        onRotate = { dx, dy ->
+                            if (autoRotate) { yaw += time * 0.35f; autoRotate = false }
+                            yaw += dx * 0.011f
+                            pitch = (pitch + dy * 0.009f).coerceIn(-0.25f, 1.25f)
+                        },
+                        onZoom = { factor -> zoom = (zoom * factor).coerceIn(0.55f, 2.8f) }
+                    )
+                    Column(
+                        Modifier.padding(12.dp).clip(RoundedCornerShape(14.dp))
+                            .background(Color.Black.copy(alpha = 0.42f))
+                            .padding(horizontal = 12.dp, vertical = 8.dp)
+                    ) {
+                        Text(experiment.name, color = Color.White, fontSize = 15.sp,
+                            fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+                        Text("真 3D 装置 · 拖动旋转 · 双指缩放 · 与下方参数/步骤同步",
+                            color = Palette.Mint, fontSize = 11.sp, fontWeight = FontWeight.Bold,
+                            maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+                    }
+                } else {
+                    canvas()
+                }
             }
+            if (show3D && experiment != null) {
+                Spacer(Modifier.height(10.dp))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ToggleChip("仪器标注", showLabels) { showLabels = !showLabels }
+                    ToggleChip("自动旋转", autoRotate) { autoRotate = !autoRotate }
+                    ToggleChip("复位视角", false) { yaw = 0.55f; pitch = 0.42f; zoom = 1f }
+                }
+            }
+        }
+        if (experiment != null) {
+            item { ExperimentEquationCard(experiment, progress = progress.coerceIn(0f, 1f)) }
         }
         item {
             PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
@@ -195,7 +263,13 @@ fun SimScaffold(
         item {
             PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("步骤引导", color = Palette.Mint, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Text("步骤引导", color = Palette.Mint, fontSize = 16.sp,
+                            fontWeight = FontWeight.ExtraBold, modifier = Modifier.weight(1f))
+                        ToggleChip("上一步", false) { step = max(0, step - 1) }
+                        Spacer(Modifier.size(8.dp))
+                        ToggleChip("下一步", false) { step = min(steps.size - 1, step + 1) }
+                    }
                     steps.forEachIndexed { i, s ->
                         Row(
                             Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
@@ -207,18 +281,22 @@ fun SimScaffold(
                                 .background(if (i == step) Palette.Teal else Palette.Surface2),
                                 contentAlignment = Alignment.Center) {
                                 Text("${i + 1}", color = if (i == step) Color(0xFF04211D) else Palette.Muted,
-                                    fontWeight = FontWeight.ExtraBold)
+                                    fontWeight = FontWeight.ExtraBold, maxLines = 1)
                             }
                             Spacer(Modifier.size(12.dp))
                             Text(s, color = Palette.TextMain, fontSize = 15.sp,
                                 fontWeight = if (i == step) FontWeight.SemiBold else FontWeight.Normal,
-                                lineHeight = 22.sp)
+                                lineHeight = 22.sp, modifier = Modifier.weight(1f))
                         }
+                    }
+                    if (experiment != null) {
+                        Text("真 3D 为课本实验「${experiment.name}」的装置场景；曲线与读数由上方参数实时计算，3D 进度与步骤高亮随之同步。",
+                            color = Palette.Faint, fontSize = 12.sp, lineHeight = 17.sp)
                     }
                 }
             }
         }
-        item { Spacer(Modifier.height(16.dp)) }
+        item { Spacer(Modifier.height(32.dp)) }
     }
 }
 
@@ -226,7 +304,9 @@ fun SimScaffold(
 fun SimSwitchRow(title: String, on: Boolean, onChange: (Boolean) -> Unit) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically) {
-        Text(title, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+        Text(title, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold,
+            maxLines = 2, lineHeight = 19.sp, modifier = Modifier.weight(1f))
+        Spacer(Modifier.size(10.dp))
         Switch(checked = on, onCheckedChange = onChange,
             colors = SwitchDefaults.colors(checkedThumbColor = Color.White, checkedTrackColor = Palette.Teal))
     }
@@ -239,10 +319,12 @@ fun SegmentedRow(options: List<String>, selected: Int, onSelect: (Int) -> Unit) 
             val sel = i == selected
             Box(Modifier.weight(1f).clip(CircleShape)
                 .background(if (sel) Palette.Teal else Palette.Surface2)
-                .clickable { onSelect(i) }.padding(vertical = 11.dp),
+                .clickable { onSelect(i) }.padding(vertical = 12.dp),
                 contentAlignment = Alignment.Center) {
                 Text(opt, color = if (sel) Color(0xFF04211D) else Palette.TextMain,
-                    fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+                    fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1,
+                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(horizontal = 6.dp))
             }
         }
     }
@@ -332,6 +414,7 @@ fun TitrationSim() {
             "锥形瓶中加 25.00 mL 待测酸与 2 滴酚酞，瓶下垫白纸。",
             "左手控制活塞逐滴加入 NaOH，右手摇瓶，近终点半滴操作。",
             "溶液由无色变为浅粉红且半分钟不褪色，记录终点体积，平行滴定 2~3 次。"),
+        experimentId = "exp-0021", progress = (vb / 50f).coerceIn(0f, 1f),
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val bx = size.width * 0.24f
@@ -389,7 +472,7 @@ fun TitrationSim() {
             ParamSliderRow("NaOH 浓度", cb, 0.02f..0.50f, String.format("%.2f mol/L", cb)) { cb = it }
             ParamSliderRow("滴加体积", vb, 0f..50f, String.format("%.1f mL", vb)) { vb = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("当前 pH", String.format("%.2f", ph(vb)), Modifier.weight(1f))
+                ReadoutChip("距等当点", String.format("%+.1f mL", vb - vEq), Modifier.weight(1f))
                 ReadoutChip("等当点体积", String.format("%.1f mL", vEq), Modifier.weight(1f))
                 ReadoutChip("酚酞颜色", if (ph(vb) < 8.2f) "无色" else if (ph(vb) < 10f) "浅粉红" else "红色", Modifier.weight(1f))
             }
@@ -414,6 +497,7 @@ fun EquilibriumSim() {
             "升高温度：平衡向吸热方向（逆反应）移动，氨产率降低但速率加快。",
             "增大压强：平衡向气体分子数减小方向（正反应）移动。",
             "工业合成氨取 400~500 ℃、10~30 MPa 并及时分离氨，兼顾速率与产率。"),
+        experimentId = "exp-0098", progress = conversion,
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val center = Offset(size.width * 0.34f, size.height * 0.52f)
@@ -441,7 +525,7 @@ fun EquilibriumSim() {
             ParamSliderRow("温度", temp, 300f..700f, String.format("%.0f ℃", temp)) { temp = it }
             ParamSliderRow("压强", pressure, 1f..60f, String.format("%.0f MPa", pressure)) { pressure = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("N₂ 转化率", "${(conversion * 100).toInt()}%", Modifier.weight(1f))
+                ReadoutChip("平衡状态", if (conversion > 0.45f) "产氨较有利" else "产氨不利", Modifier.weight(1f))
                 ReadoutChip("升温影响", "逆向移动", Modifier.weight(1f))
                 ReadoutChip("加压影响", "正向移动", Modifier.weight(1f))
             }
@@ -465,6 +549,7 @@ fun GalvanicSim() {
             "电子经外电路流向铜片（正极）：Cu²⁺ + 2e⁻ = Cu，铜片增重。",
             "盐桥中 K⁺ 移向正极区、NO₃⁻ 移向负极区，保持电中性。",
             "改变离子浓度，观察电动势按能斯特方程变化。"),
+        experimentId = "exp-0028", progress = (minutes / 60f).coerceIn(0f, 1f),
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val left = Offset(size.width * 0.27f, size.height * 0.62f)
@@ -503,7 +588,7 @@ fun GalvanicSim() {
             ParamSliderRow("lg c(Cu²⁺)", logCu, -3f..0f, String.format("%.3f mol/L", 10f.pow(logCu))) { logCu = it }
             ParamSliderRow("工作时间", minutes, 0f..60f, String.format("%.0f min", minutes)) { minutes = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("电动势 E", String.format("%.3f V", emf), Modifier.weight(1f))
+                ReadoutChip("盐桥 K⁺ 方向", "移向正极区", Modifier.weight(1f))
                 ReadoutChip("负极", "Zn 溶解", Modifier.weight(1f))
                 ReadoutChip("正极", "Cu 析出", Modifier.weight(1f))
             }
@@ -531,6 +616,7 @@ fun ElectrolysisSim() {
             "阴极得电子（还原），阳极失电子（氧化）——与原电池电极名称别混淆。",
             "按放电顺序判断产物：阳极 S²⁻>I⁻>Br⁻>Cl⁻>OH⁻；阴极 Ag⁺>Cu²⁺>H⁺>Zn²⁺…",
             "由 Q=It 与电子守恒计算析出量（法拉第定律）。"),
+        experimentId = when (kind) { 0 -> "exp-0029"; 1 -> "exp-0030"; else -> "exp-0068" }, progress = (minutes / 60f).coerceIn(0f, 1f),
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val center = Offset(size.width / 2, size.height * 0.60f)
@@ -596,6 +682,7 @@ fun GasSim() {
             "导管伸入集气瓶底部，排尽空气；排水法待气泡连续均匀再收集。",
             "验满：O₂ 带火星木条、CO₂ 燃着木条、Cl₂ 湿润淀粉碘化钾试纸。",
             "有毒气体（Cl₂、SO₂、H₂S）必须尾气吸收，防倒吸。"),
+        experimentId = when (gas) { 0 -> "exp-0058"; 1 -> "exp-0060"; 2 -> "exp-0059"; else -> "exp-0006" }, progress = (volume / 500f).coerceIn(0f, 1f),
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val gen = Offset(size.width * 0.26f, size.height * 0.62f)
@@ -627,7 +714,7 @@ fun GasSim() {
             ParamSliderRow("产气速率", rate, 2f..80f, String.format("%.0f mmol/min", rate)) { rate = it }
             ParamSliderRow("收集时间", seconds, 0f..120f, String.format("%.0f s", seconds)) { seconds = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("收集体积", "${volume.toInt()} mL", Modifier.weight(1f))
+                ReadoutChip("验满方法", when (gas) { 0 -> "带火星木条"; 1 -> "点燃爆鸣"; 2 -> "燃着木条"; else -> "淀粉KI试纸" }, Modifier.weight(1f))
                 ReadoutChip("收集方法", if (gas == 1) "向下排空气" else "向上排空气", Modifier.weight(1f))
                 ReadoutChip("状态", if (volume >= 495f) "已满" else "收集中", Modifier.weight(1f))
             }
@@ -655,6 +742,7 @@ fun FlameSim() {
             "蘸取待测盐溶液，在酒精灯外焰灼烧，观察火焰颜色。",
             "检验钾元素时透过蓝色钴玻璃滤去钠的黄光干扰。",
             "每次检验后用稀盐酸洗净铂丝再灼烧。"),
+        experimentId = "exp-0005", progress = intensity,
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val cx = size.width / 2
@@ -698,7 +786,7 @@ fun FlameSim() {
             ParamSliderRow("火焰强度", intensity, 0.15f..1f, "${(intensity * 100).toInt()}%") { intensity = it }
             SimSwitchRow("透过蓝色钴玻璃观察", cobalt) { cobalt = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("焰色", data[element][2], Modifier.weight(1f))
+                ReadoutChip("元素", data[element][0], Modifier.weight(1f))
                 ReadoutChip("特征波长", data[element][3], Modifier.weight(1f))
                 ReadoutChip("观察方式", if (cobalt) "钴玻璃" else "直接观察", Modifier.weight(1f))
             }
@@ -721,6 +809,7 @@ fun RateSim() {
             "曲线斜率即瞬时速率；温度每升高 10 ℃，速率约增大 2~4 倍。",
             "增大浓度、增大接触面积、使用催化剂均加快反应。",
             "注意：改变浓度不改变最终产气总量（锌量相同时）。"),
+        experimentId = "exp-0022", progress = (volume(60f) / 500f).coerceIn(0f, 1f),
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val flask = Offset(size.width * 0.24f, size.height * 0.60f)
@@ -785,6 +874,7 @@ fun ColloidSim() {
             "激光笔照射：胶体出现光亮通路（丁达尔效应），溶液无此现象。",
             "加入电解质中和胶粒电荷，胶体聚沉产生沉淀。",
             "胶粒带电可电泳；渗析可提纯胶体（半透膜）。"),
+        experimentId = "exp-0066", progress = (electrolyte / 12f).coerceIn(0.08f, 1f),
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val center = Offset(size.width * 0.56f, size.height * 0.56f)
@@ -818,7 +908,7 @@ fun ColloidSim() {
             ParamSliderRow("电解质加入量", electrolyte, 0f..12f, String.format("%.1f mL", electrolyte)) { electrolyte = it }
             SimSwitchRow("激光笔照射", laser) { laser = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("分散系", systemType, Modifier.weight(1f))
+                ReadoutChip("聚沉判断", if (electrolyte > 7f) "电解质过量" else "未聚沉", Modifier.weight(1f))
                 ReadoutChip("光路亮度", "${(beam * 100).toInt()}%", Modifier.weight(1f))
                 ReadoutChip("状态", if (electrolyte > 7f) "已聚沉" else "稳定胶体", Modifier.weight(1f))
             }
