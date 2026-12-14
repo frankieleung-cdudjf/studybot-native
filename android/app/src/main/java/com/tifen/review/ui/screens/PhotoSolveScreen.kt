@@ -106,7 +106,10 @@ fun PhotoSolveScreen(
     provider: String,
     apiKey: String,
     model: String,
-    onClose: () -> Unit
+    onClose: () -> Unit,
+    // v11：「再拍一页」直达相机（TakePicture），不再只是关页回首页让用户再点一遍；
+    // 默认回落 onClose 兼容旧调用方。
+    onRetakePhoto: () -> Unit = onClose
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -385,7 +388,7 @@ fun PhotoSolveScreen(
                     horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     OutlinedButton(
-                        onClick = onClose,
+                        onClick = onRetakePhoto,
                         modifier = Modifier.weight(1f).height(48.dp)
                     ) { Text("再拍一页") }
                     Button(

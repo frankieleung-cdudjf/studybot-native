@@ -83,6 +83,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -177,9 +178,12 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
     var formulaOpen by remember { mutableStateOf(false) }
     var plusOpen by remember { mutableStateOf(false) }
     // v9.6 Lane 5：拍照/相册解题已接通在线接口（逻辑未动，仅入口版式精致化）。
-    var photoSolveUri by remember { mutableStateOf<Uri?>(null) }
+    // v11：Uri 走 rememberSaveable（Uri 是 Parcelable，自动存 Bundle）——相机在前台时
+    // 本进程被系统回收/重建，pendingPhotoUri 不丢，拍完能正确进解题页，
+    // 不再出现「拍照没反应、只能改走相册」。
+    var photoSolveUri by rememberSaveable { mutableStateOf<Uri?>(null) }
     var cameraNote by remember { mutableStateOf<String?>(null) }
-    var pendingPhotoUri by remember { mutableStateOf<Uri?>(null) }
+    var pendingPhotoUri by rememberSaveable { mutableStateOf<Uri?>(null) }
     val savedApiKey by Store.apiKeyFlow(context).collectAsState(initial = "")
     val savedApiProvider by Store.apiProviderFlow(context).collectAsState(initial = "DeepSeek")
     val savedApiModel by Store.apiModelFlow(context).collectAsState(initial = "")
@@ -191,6 +195,8 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
         return FileProvider.getUriForFile(context, "com.tifen.review.fileprovider", file)
     }
 
+    // 拍照只走 TakePicture（系统相机实时拍，FileProvider 写 cacheDir）；
+    // 相册只走下方 PickVisualMedia，两条路不混、不互相兜底。
     val takePicture = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
         if (ok) {
             pendingPhotoUri?.let { photoSolveUri = it }
@@ -442,7 +448,12 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                         provider = savedApiProvider,
                         apiKey = savedApiKey,
                         model = savedApiModel,
-                        onClose = { photoSolveUri = null }
+                        onClose = { photoSolveUri = null },
+                        // v11 再拍一页：关结果页后立刻重新拉起相机（TakePicture）
+                        onRetakePhoto = {
+                            photoSolveUri = null
+                            startTakePhoto()
+                        }
                     )
                 }
             }
