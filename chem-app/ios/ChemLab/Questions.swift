@@ -235,13 +235,19 @@ final class QuestionStore {
         // ChemQuestion 容错解码保留，日后如需合并题库文件可在此恢复加载。
         questions = BuiltinQuestions.all
         isBuiltin = true
-        blobs = questions.map { q in
-            ([q.stem, q.answer, q.analysis, q.kind]
-                + q.options + q.steps + q.substances + q.reactions
-                + q.checkpoints + q.tags)
-                .joined(separator: " ")
-                .lowercased()
+        var blobList: [String] = []
+        blobList.reserveCapacity(questions.count)
+        for q in questions {
+            var fields: [String] = [q.stem, q.answer, q.analysis, q.kind]
+            fields.append(contentsOf: q.options)
+            fields.append(contentsOf: q.steps)
+            fields.append(contentsOf: q.substances)
+            fields.append(contentsOf: q.reactions)
+            fields.append(contentsOf: q.checkpoints)
+            fields.append(contentsOf: q.tags)
+            blobList.append(fields.joined(separator: " ").lowercased())
         }
+        blobs = blobList
     }
 
     var choiceCount: Int { questions.filter { $0.kind == "选择题" }.count }

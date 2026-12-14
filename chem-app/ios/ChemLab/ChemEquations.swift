@@ -251,6 +251,7 @@ enum EquationResolver {
     }
 
     /// 化合物常见反应：新字段优先；否则 relatedReactions + reactions 按分子式物种匹配
+    @MainActor
     static func compoundReactions(_ compound: Compound, store: DataStore,
                                   limit: Int = 12) -> [EquationItem] {
         if !compound.commonReactions.isEmpty {
@@ -273,6 +274,7 @@ enum EquationResolver {
     }
 
     /// 化合物离子方程式：新字段优先；否则从 reactions 的 ionicEquation 字段匹配
+    @MainActor
     static func compoundIonic(_ compound: Compound, store: DataStore) -> [EquationItem] {
         if !compound.ionicReactions.isEmpty { return dedup(compound.ionicReactions) }
         let formula = normalized(compound.formula)
@@ -285,6 +287,7 @@ enum EquationResolver {
     }
 
     /// 制备兜底：以该化合物为产物的反应（右侧物种含其分子式）
+    @MainActor
     static func preparationReactions(_ compound: Compound, store: DataStore) -> [EquationItem] {
         let formula = normalized(compound.formula)
         return Array(dedup(store.data.reactions.compactMap { r in
@@ -608,6 +611,7 @@ enum ExperimentEquationResolver {
              physicalNote: "指示剂变色源于其电离平衡移动，pH 测定为定量测量，无固定化学方程式；酸碱性判断结合溶液中 H⁺ 浓度。"),
     ]
 
+    @MainActor
     static func resolve(_ item: Experiment, store: DataStore) -> ExperimentEquations {
         var result = ExperimentEquations()
         if !item.equations.isEmpty {

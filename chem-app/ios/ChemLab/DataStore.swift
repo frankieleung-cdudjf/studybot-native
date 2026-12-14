@@ -162,7 +162,7 @@ final class DataStore: ObservableObject {
 
     // MARK: 分类（按数据动态生成，常用分类优先排前）
 
-    static func categories<T>(of items: [T], preferred: [String],
+    nonisolated static func categories<T>(of items: [T], preferred: [String],
                               key: (T) -> String) -> [String] {
         var seen: [String] = []
         for item in items {
@@ -176,13 +176,13 @@ final class DataStore: ObservableObject {
 
     // MARK: 搜索匹配（大小写/下标不敏感）
 
-    static func matches(_ query: String, in fields: [String]) -> Bool {
+    nonisolated static func matches(_ query: String, in fields: [String]) -> Bool {
         let q = normalize(query)
         if q.isEmpty { return true }
         return fields.contains { normalize($0).contains(q) }
     }
 
-    static func normalize(_ s: String) -> String {
+    nonisolated static func normalize(_ s: String) -> String {
         // 剥离横杠分数标记，搜 "mM" 或分子分母文本都能命中 \frac{m}{M}
         let stripped = s.replacingOccurrences(of: "\\frac", with: "")
             .replacingOccurrences(of: "{", with: "")

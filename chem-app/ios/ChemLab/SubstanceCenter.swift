@@ -517,9 +517,9 @@ struct SubstanceCenterView: View {
         }
     }
     private var relatedExperiments: [Experiment] {
-        Array(store.data.experiments.filter {
-            $0.name.contains(item.name) || $0.principle.contains(item.name)
-                || aliases.contains(where: { alias in alias.count >= 2 && $0.name.contains(alias) })
+        Array(store.data.experiments.filter { exp in
+            exp.name.contains(item.name) || exp.principle.contains(item.name)
+                || aliases.contains(where: { alias in alias.count >= 2 && exp.name.contains(alias) })
         }.prefix(4))
     }
     private var testPoints: [String] {
