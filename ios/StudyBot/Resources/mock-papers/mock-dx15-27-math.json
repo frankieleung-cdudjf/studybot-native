@@ -1,0 +1,309 @@
+{
+ "answerNote": "原讲义含参考解答，录入12题（题1至题4、正弦定理直接应用1题、题6、2024北京期中、2024福建三模、2021重庆期末、题7、题8、题10），逐题独立求解与原解答双验一致。跳过说明：题9为单选形式，但B、C两项均恰有一解（原解答亦作B、C），属双答，跳过；开头15°与75°三角函数值表、第三节正弦定理陈述、第五节面积公式、第六节解个数代数推导均为知识讲解、无完整设问，未录入。零题考点“正、余弦定理的证明思路”未销账：全文第三节仅陈述正弦定理及两对对边对角、未给出或考查证明思路，第六节为解个数推导，无真正考查证明思路的题目，未强行打标。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx15-27-math",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由余弦定理$\\cos A=\\frac{b^{2}+c^{2}-a^{2}}{2bc}=\\frac{25+36-16}{2\\cdot5\\cdot6}=\\frac{3}{4}$；$A$为三角形内角，$\\sin A=\\sqrt{1-\\cos^{2}A}=\\frac{\\sqrt{7}}{4}$。",
+   "answer": "$\\sin A=\\frac{\\sqrt{7}}{4}$，$\\cos A=\\frac{3}{4}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-dx15-27-math-01",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题1】在$\\triangle ABC$中，角$A,B,C$的对边$a=4,b=5,c=6$，则$\\sin A=$____，$\\cos A=$____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "同角关系"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由余弦定理$b^{2}=a^{2}+c^{2}-2ac\\cos B$得$3=9+c^{2}-3\\sqrt{3}c$，即$c^{2}-3\\sqrt{3}c+6=0$，解得$c=2\\sqrt{3}$或$c=\\sqrt{3}$，均能构成三角形。",
+   "answer": "A",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx15-27-math-02",
+   "no": "2",
+   "options": [
+    "$2\\sqrt{3}$或$\\sqrt{3}$",
+    "$2\\sqrt{3}$",
+    "$\\sqrt{3}$",
+    "$3$"
+   ],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 4,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题2】在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，若$B=\\frac{\\pi}{6},b=\\sqrt{3},a=3$，则$c=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "解的个数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$\\cos C=\\frac{a^{2}+b^{2}-c^{2}}{2ab}=\\frac{9+16-c^{2}}{2\\cdot3\\cdot4}=\\frac{2}{3}$得$c^{2}=9$，$c=3$；再由$\\cos B=\\frac{a^{2}+c^{2}-b^{2}}{2ac}=\\frac{9+9-16}{2\\cdot3\\cdot3}=\\frac{1}{9}$。",
+   "answer": "$\\frac{1}{9}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx15-27-math-03",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题3】已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，若$\\cos C=\\frac{2}{3},a=3$，且$b=4$，则$\\cos B=$____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "移项得$b^{2}+c^{2}-a^{2}=\\sqrt{3}bc$，故$\\cos A=\\frac{b^{2}+c^{2}-a^{2}}{2bc}=\\frac{\\sqrt{3}}{2}$，结合$0<A<\\pi$得$A=\\frac{\\pi}{6}$。",
+   "answer": "$\\frac{\\pi}{6}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "边角互化与齐次式处理"
+   ],
+   "id": "mock-dx15-27-math-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题4】在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$。若$a^{2}+\\sqrt{3}bc=b^{2}+c^{2}$，则$A=$____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论",
+    "边角关系"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\frac{a}{\\sin A}=\\frac{c}{\\sin C}$得$\\sin A=\\frac{a\\sin C}{c}=\\frac{\\sqrt{3}\\cdot\\frac{1}{2}}{1}=\\frac{\\sqrt{3}}{2}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-dx15-27-math-05",
+   "no": "5",
+   "options": [
+    "$\\frac{\\sqrt{3}}{2}$",
+    "$1$",
+    "$\\frac{1}{2}$",
+    "$\\frac{\\sqrt{3}}{3}$"
+   ],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 4,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【正弦定理直接应用】在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，若$c=1,a=\\sqrt{3},C=\\frac{\\pi}{6}$，则$\\sin A=$（　）",
+   "subject": "数学",
+   "tags": [
+    "正弦定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$及$\\sin A=\\sin2B=2\\sin B\\cos B$得$\\frac{6}{2\\sin B\\cos B}=\\frac{4}{\\sin B}$，约去$\\sin B$得$\\cos B=\\frac{3}{4}$。",
+   "answer": "$\\frac{3}{4}$",
+   "checkpointTags": [
+    "正弦定理",
+    "二倍角公式及其变形",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "id": "mock-dx15-27-math-06",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题6】在$\\triangle ABC$中，$A=2B,a=6,b=4$，则$\\cos B=$____。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "二倍角"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由余弦定理$b^{2}=a^{2}+c^{2}-2ac\\cos B$，代入$a=2c,b=4,\\cos60^{\\circ}=\\frac{1}{2}$得$16=4c^{2}+c^{2}-2c^{2}=3c^{2}$，故$c=\\frac{4}{\\sqrt{3}}=\\frac{4\\sqrt{3}}{3}$。",
+   "answer": "$\\frac{4\\sqrt{3}}{3}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx15-27-math-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【2024北京期中】在$\\triangle ABC$中，角$A,B,C$所对的边为$a,b,c$，已知$b=4,B=60^{\\circ}$，且$a=2c$，求$c$。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理及$\\sin C=\\sin2A=2\\sin A\\cos A$得$\\frac{2}{\\sin A}=\\frac{1}{2\\sin A\\cos A}$，故$\\cos A=\\frac{1}{4}$。再由余弦定理$a^{2}=b^{2}+c^{2}-2bc\\cos A$得$4=b^{2}+1-\\frac{1}{2}b$，即$2b^{2}-b-6=0$，解得$b=2$（负根舍去）。",
+   "answer": "$2$",
+   "checkpointTags": [
+    "正弦定理",
+    "二倍角公式及其变形",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-dx15-27-math-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【2024福建三模】在$\\triangle ABC$中，角$A,B,C$所对的边为$a,b,c$，已知$\\sin2A=\\sin C,a=2,c=1$，求$b$。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "二倍角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\sin B=\\frac{b\\sin C}{c}=\\frac{\\sqrt{2}\\cdot\\frac{\\sqrt{2}}{2}}{2}=\\frac{1}{2}$。因$c>b$，故$C>B$，得$B=30^{\\circ}$，于是$A=180^{\\circ}-45^{\\circ}-30^{\\circ}=105^{\\circ}=\\frac{7\\pi}{12}$。",
+   "answer": "$105^{\\circ}$（即$\\frac{7\\pi}{12}$）",
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-dx15-27-math-09",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 10,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【2021重庆期末】在$\\triangle ABC$中，角$A,B,C$所对的边为$a,b,c$，已知$b=\\sqrt{2},c=2,C=45^{\\circ}$，求$A$。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "大边对大角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由$S=\\frac{1}{2}ac\\sin B=\\frac{1}{2}\\cdot2\\cdot c\\cdot\\frac{\\sqrt{3}}{2}=4\\sqrt{3}$得$c=8$；再由余弦定理$b^{2}=a^{2}+c^{2}-2ac\\cos B=4+64-16=52$，故$b=2\\sqrt{13}$。",
+   "answer": "$2\\sqrt{13}$",
+   "checkpointTags": [
+    "三角形面积公式体系",
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx15-27-math-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题7】在$\\triangle ABC$中，内角$A,B,C$所对的边分别为$a,b,c$，若$a=2,B=\\frac{\\pi}{3}$，且$\\triangle ABC$的面积为$4\\sqrt{3}$，则$b=$____。",
+   "subject": "数学",
+   "tags": [
+    "面积公式",
+    "余弦定理"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$得$a=\\frac{5\\cdot\\frac{\\sqrt{3}}{2}}{\\frac{5\\sqrt{3}}{14}}=7$。由$\\cos A=\\frac{b^{2}+c^{2}-a^{2}}{2bc}=-\\frac{1}{2}$得$c^{2}+5c-24=0$，$c=3$。面积$S=\\frac{1}{2}ac\\sin B=\\frac{1}{2}\\cdot7\\cdot3\\cdot\\frac{5\\sqrt{3}}{14}=\\frac{15\\sqrt{3}}{4}$。",
+   "answer": "$\\frac{15\\sqrt{3}}{4}$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "三角形面积公式体系"
+   ],
+   "id": "mock-dx15-27-math-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题8】在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，已知$A=\\frac{2\\pi}{3},\\sin B=\\frac{5\\sqrt{3}}{14},b=5$，则$\\triangle ABC$的面积为____。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "面积公式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "高$h=b\\sin C=8\\cdot\\frac{\\sqrt{2}}{2}=4\\sqrt{2}$。已知两边一角且$C$为锐角时，两解条件为$h<c<b$，故$4\\sqrt{2}<c<8$。",
+   "answer": "$4\\sqrt{2}<c<8$",
+   "checkpointTags": [
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-dx15-27-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx15-27-math",
+   "province": "全国",
+   "score": 5,
+   "source": "解三角形讲义：正弦定理·余弦定理·解的个数",
+   "stem": "【题10】已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，$b=8,C=45^{\\circ}$。若三角形有两解，则边$c$的取值范围是____。",
+   "subject": "数学",
+   "tags": [
+    "解的个数"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}
