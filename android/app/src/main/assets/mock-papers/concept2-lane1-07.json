@@ -1,0 +1,133 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "concept2-lane1-07",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "灯泡功率60 W＝0.06 kW。由电功公式$W=Pt$得$W=0.06\\ \\text{kW}\\times5\\ \\text{h}=0.3\\ \\text{kWh}$。电费为0.3×1.2元＝0.36元。",
+   "answer": "消耗电能0.3 kWh，电费0.36元。",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "节约用电与安全用电常识",
+    "能源利用效率的概念"
+   ],
+   "id": "concept2-lane1-07-q10",
+   "no": "10",
+   "options": [],
+   "paperId": "concept2-lane1-07",
+   "province": "全国",
+   "score": 6,
+   "source": "concept2-staging/txt/07.txt 第10题（繁转简）",
+   "stem": "一个60 W的灯泡连续使用5小时。求消耗的电能（以kWh表示）；若每kWh电费1.2元，求电费。",
+   "subject": "物理",
+   "tags": [
+    "电功",
+    "电费计算"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "由电功率公式$P=UI$得工作电流$I=\\frac{P}{U}=\\frac{2000}{220}$ A≈9.1 A。保险丝额定电流须不小于正常工作电流，5 A保险丝会因焦耳热过大而熔断，故应选用13 A保险丝。",
+   "answer": "工作电流约为9.1 A，应选用13 A保险丝。",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "节约用电与安全用电常识",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R"
+   ],
+   "id": "concept2-lane1-07-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "concept2-lane1-07",
+   "province": "全国",
+   "score": 6,
+   "source": "concept2-staging/txt/07.txt 第12题（繁转简）",
+   "stem": "一个2000 W的电热水壶接在220 V的电源上。求工作电流，并说明应选用5 A还是13 A的保险丝。",
+   "subject": "物理",
+   "tags": [
+    "电功率",
+    "安全用电",
+    "保险丝"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "效率等于有用输出功率与总输入功率之比，故输出电功率$P_{出}=\\eta P_{入}=20\\%\\times200$ W＝40 W。其余能量以热等形式散失，总能量守恒。",
+   "answer": "输出电功率为40 W。",
+   "checkpointTags": [
+    "能源利用效率的概念",
+    "各种发电方式的能量转化链条",
+    "电功 W=UIt 与电功率 P=UI"
+   ],
+   "id": "concept2-lane1-07-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "concept2-lane1-07",
+   "province": "全国",
+   "score": 6,
+   "source": "concept2-staging/txt/07.txt 第19题（繁转简）",
+   "stem": "太阳能板接收的入射光功率为200 W，效率为20%。求输出的电功率。",
+   "subject": "物理",
+   "tags": [
+    "能源利用效率",
+    "太阳能发电"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "并联时两电阻两端电压均为12 V。6 Ω电阻电流$I_1=\\frac{12}{6}$ A＝2 A，功率$P_1=UI_1=12\\times2$ W＝24 W；12 Ω电阻电流$I_2=\\frac{12}{12}$ A＝1 A，功率$P_2=UI_2=12\\times1$ W＝12 W。纯电阻的电功率全部转化为热功率。",
+   "answer": "6 Ω电阻的电功率为24 W，12 Ω电阻的电功率为12 W。",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R",
+    "能量守恒定律在电路问题中的表述与应用"
+   ],
+   "id": "concept2-lane1-07-q21",
+   "no": "21",
+   "options": [],
+   "paperId": "concept2-lane1-07",
+   "province": "全国",
+   "score": 6,
+   "source": "concept2-staging/txt/07.txt 第21题（繁转简）",
+   "stem": "两个电阻6 Ω与12 Ω并联接在12 V的电源上。求每个电阻的电功率。",
+   "subject": "物理",
+   "tags": [
+    "并联电路",
+    "电功率"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "并联支路电压均为12 V。6 Ω支路电流$I_1=\\frac{12}{6}$ A＝2 A，12 Ω支路电流$I_2=\\frac{12}{12}$ A＝1 A。由电荷守恒，干路电流$I=I_1+I_2=3$ A；电源输出功率36 W，等于两电阻功率24 W与12 W之和，能量守恒。",
+   "answer": "6 Ω支路电流为2 A，12 Ω支路电流为1 A，干路电流为3 A。",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R",
+    "能量守恒定律在电路问题中的表述与应用"
+   ],
+   "id": "concept2-lane1-07-q22",
+   "no": "22",
+   "options": [],
+   "paperId": "concept2-lane1-07",
+   "province": "全国",
+   "score": 6,
+   "source": "concept2-staging/txt/07.txt 第22题（繁转简，原题承上题，题干补全条件）",
+   "stem": "两个电阻6 Ω与12 Ω并联接在12 V的电源上。求两条支路的电流及干路电流。",
+   "subject": "物理",
+   "tags": [
+    "并联电路",
+    "支路电流"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

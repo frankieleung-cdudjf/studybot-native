@@ -1,0 +1,246 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "concept2-lane1-05",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 32,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "两装置高度相同，B温标冰点到沸点的400°L对应高度同为8 cm，故每厘米对应$\\frac{400}{8}$°L＝50°L。待求点在500°L下方5 cm，温度降低5×50°L＝250°L，故为500°L－250°L＝250°L，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"70\" y=\"30\" width=\"18\" height=\"180\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"228\" r=\"16\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"60\" y1=\"40\" x2=\"98\" y2=\"40\" stroke=\"#333\"/><line x1=\"60\" y1=\"210\" x2=\"98\" y2=\"210\" stroke=\"#333\"/><text x=\"102\" y=\"45\" font-size=\"15\">100℃（沸点）</text><text x=\"102\" y=\"215\" font-size=\"15\">0℃（冰点）</text><text x=\"68\" y=\"20\" font-size=\"16\">A</text><rect x=\"250\" y=\"30\" width=\"18\" height=\"180\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"259\" cy=\"228\" r=\"16\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"240\" y1=\"40\" x2=\"278\" y2=\"40\" stroke=\"#333\"/><line x1=\"240\" y1=\"210\" x2=\"278\" y2=\"210\" stroke=\"#333\"/><line x1=\"240\" y1=\"146\" x2=\"278\" y2=\"146\" stroke=\"#c00\" stroke-width=\"2\"/><text x=\"282\" y=\"45\" font-size=\"15\">500°L</text><text x=\"282\" y=\"215\" font-size=\"15\">100°L</text><text x=\"282\" y=\"151\" font-size=\"15\" fill=\"#c00\">待求点</text><text x=\"248\" y=\"20\" font-size=\"16\">B</text><text x=\"120\" y=\"130\" font-size=\"14\">两装置高度相同</text><text x=\"120\" y=\"152\" font-size=\"14\">A的100℃与0℃高度差为8 cm</text><text x=\"120\" y=\"174\" font-size=\"14\">待求点在500°L下方5 cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"70\" y=\"30\" width=\"18\" height=\"180\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"228\" r=\"16\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"60\" y1=\"40\" x2=\"98\" y2=\"40\" stroke=\"#333\"/><line x1=\"60\" y1=\"210\" x2=\"98\" y2=\"210\" stroke=\"#333\"/><text x=\"102\" y=\"45\" font-size=\"15\">100℃（沸点）</text><text x=\"102\" y=\"215\" font-size=\"15\">0℃（冰点）</text><text x=\"68\" y=\"20\" font-size=\"16\">A</text><rect x=\"250\" y=\"30\" width=\"18\" height=\"180\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"259\" cy=\"228\" r=\"16\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"240\" y1=\"40\" x2=\"278\" y2=\"40\" stroke=\"#333\"/><line x1=\"240\" y1=\"210\" x2=\"278\" y2=\"210\" stroke=\"#333\"/><line x1=\"240\" y1=\"146\" x2=\"278\" y2=\"146\" stroke=\"#c00\" stroke-width=\"2\"/><text x=\"282\" y=\"45\" font-size=\"15\">500°L</text><text x=\"282\" y=\"215\" font-size=\"15\">100°L</text><text x=\"282\" y=\"151\" font-size=\"15\" fill=\"#c00\">待求点</text><text x=\"248\" y=\"20\" font-size=\"16\">B</text><text x=\"120\" y=\"130\" font-size=\"14\">两装置高度相同</text><text x=\"120\" y=\"152\" font-size=\"14\">A的100℃与0℃高度差为8 cm</text><text x=\"120\" y=\"174\" font-size=\"14\">待求点在500°L下方5 cm</text></svg>",
+   "id": "concept2-lane1-05-q08",
+   "no": "8",
+   "options": [
+    "A. 150°L",
+    "B. 200°L",
+    "C. 250°L",
+    "D. 350°L"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第8题（繁转简，图重绘）",
+   "stem": "A、B两支水银温度计装置高度相同，但温标不同。A温标的100℃与0℃之间的高度差为8 cm；B温标的沸点标为500°L、冰点标为100°L。则B温度计上在500°L刻度以下5 cm位置处的温度是（　）",
+   "subject": "物理",
+   "tags": [
+    "温标换算",
+    "线性插值"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "室温温度计温度高于冰水，插入后温度计放热、冰水吸热，二者达到热平衡时共同温度为6℃。冰水因吸热而升温，故其原温度低于6℃，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "热平衡与热平衡定律",
+    "温度计的测温原理",
+    "摄氏温标与热力学温标"
+   ],
+   "id": "concept2-lane1-05-q20",
+   "no": "20",
+   "options": [
+    "A. 高",
+    "B. 低",
+    "C. 相等",
+    "D. 无法判断"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第20题（繁转简）",
+   "stem": "以室温下的温度计测得一小杯冰水的温度为6℃，则冰水在未测量前的温度应较6℃为（　）",
+   "subject": "物理",
+   "tags": [
+    "热平衡",
+    "测温扰动"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "自制温标80°X对应摄氏100℃。热水高出冰点66－10＝56°X，换算为摄氏温度$t=\\frac{56}{80}\\times100$℃＝70℃，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "id": "concept2-lane1-05-q23",
+   "no": "23",
+   "options": [
+    "A. 60℃",
+    "B. 70℃",
+    "C. 80℃",
+    "D. 90℃"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第23题（繁转简）",
+   "stem": "某人自制一温度计，测得水的冰点为10°X、沸点为90°X。用此温度计测一杯热水，读数为66°X，则此热水温度约为（　）",
+   "subject": "物理",
+   "tags": [
+    "温标换算",
+    "线性插值"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "温度升高80℃时水面升高10 cm。50℃比10℃高40℃，水面应再升高$\\frac{40}{80}\\times10$ cm＝5 cm，即高出瓶塞1 cm＋5 cm＝6 cm，C正确。B项4 cm对应34℃；D项水面在瓶塞口对应2℃；A项混淆膨胀量与膨胀快慢。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "id": "concept2-lane1-05-q30",
+   "no": "30",
+   "options": [
+    "A. 水面升降是因为水比玻璃膨胀或收缩得快",
+    "B. 浸入未知温度的水中水面高出瓶塞4 cm，则水温为32℃",
+    "C. 浸入50℃的水中，水面高出瓶塞6 cm",
+    "D. 水面降至瓶塞口时，温度为0℃"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第30题（繁转简）",
+   "stem": "将插有玻璃管的锥形瓶浸入10℃的冷水中，水面高出瓶塞1 cm；再浸入90℃的水中，水面高出瓶塞11 cm。下列叙述正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "温度计原理",
+    "线性插值"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "该温标200°Y对应摄氏100℃，即摄氏温度每降低1℃，该温标降低2°Y。绝对零度比凝固点0℃低273℃，故读数为－100°Y－273×2°Y＝－646°Y，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "id": "concept2-lane1-05-q31",
+   "no": "31",
+   "options": [
+    "A. －373°Y",
+    "B. －446°Y",
+    "C. －546°Y",
+    "D. －646°Y"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第31题（繁转简）",
+   "stem": "在一大气压下，某人自订温标，规定纯水的凝固点为－100°Y、沸点为＋100°Y。则绝对零度（约为－273℃）用该温标表示为（　）",
+   "subject": "物理",
+   "tags": [
+    "绝对零度",
+    "温标换算"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "该温标250°Y对应摄氏100℃。190°Y高出凝固点150°Y，换算为$t=\\frac{150}{250}\\times100$℃＝60℃，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "id": "concept2-lane1-05-q32",
+   "no": "32",
+   "options": [
+    "A. 30℃",
+    "B. 40℃",
+    "C. 50℃",
+    "D. 60℃"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第32题（繁转简）",
+   "stem": "自制温标在一大气压下水的凝固点为40°Y、沸点为290°Y，则190°Y相当于多少摄氏度（　）",
+   "subject": "物理",
+   "tags": [
+    "温标换算",
+    "线性插值"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "该温标200°S对应摄氏100℃。－70°S高出冰点80°S，换算为$t=\\frac{80}{200}\\times100$℃＝40℃，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "id": "concept2-lane1-05-q40",
+   "no": "40",
+   "options": [
+    "A. 30℃",
+    "B. 40℃",
+    "C. 50℃",
+    "D. 60℃"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第40题（繁转简）",
+   "stem": "自制一种新温标，将一大气压下水的冰点与沸点等分为200格，冰点定义为－150°S、沸点定义为50°S。现测得一杯水为－70°S，则该温度与摄氏几度等温（　）",
+   "subject": "物理",
+   "tags": [
+    "温标换算",
+    "线性插值"
+   ],
+   "type": "选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "温度升高90℃时液柱升高30 cm。液柱17 cm比10 cm高7 cm，对应升温$\\frac{7}{30}\\times90$℃＝21℃，故温度为10℃＋21℃＝31℃，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "摄氏温标与热力学温标",
+    "两温标的换算与绝对零度",
+    "温度计的测温原理"
+   ],
+   "id": "concept2-lane1-05-q42",
+   "no": "42",
+   "options": [
+    "A. 21℃",
+    "B. 26℃",
+    "C. 31℃",
+    "D. 36℃"
+   ],
+   "paperId": "concept2-lane1-05",
+   "province": "全国",
+   "score": 4,
+   "source": "concept2-staging/txt/05.txt 选择题第42题（繁转简）",
+   "stem": "用某种油性液体作温度计材料，其熔点与沸点分别为－5℃及200℃，且热胀冷缩均匀。测10℃的水时液柱高度为10 cm，测100℃的水时液柱高度为40 cm，并以此标定刻度。若测某物体时液柱高度为17 cm，则该物体温度应为（　）",
+   "subject": "物理",
+   "tags": [
+    "温度计原理",
+    "线性插值"
+   ],
+   "type": "选择题",
+   "year": 2026
+  }
+ ]
+}

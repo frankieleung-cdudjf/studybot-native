@@ -1,0 +1,66 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "concept2-lane3-00",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 17,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "折叠后 $PT\\perp$ 平面 $QRS$，$PR$ 在该平面上的射影为 $TR$。矩形中 $QR\\perp RS$，即 $TR\\perp QR$，由三垂线定理得 $PR\\perp QR$。折叠保持长度 $PQ=5$，$QR=3$，在直角三角形 $PQR$ 中由勾股定理 $PQ^2=PR^2+QR^2$，即 $25=PR^2+9$，得 $PR=4$（长度取正）。验算：$3^2+4^2=5^2$，成立。",
+   "answer": "$4$",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"240\" y1=\"170\" x2=\"280\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"280\" y1=\"120\" x2=\"80\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"80\" y1=\"120\" x2=\"40\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"45\" x2=\"185\" y2=\"145\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"185\" y1=\"145\" x2=\"240\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"45\" x2=\"240\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"45\" x2=\"80\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"150\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"185\" cy=\"145\" r=\"2.5\" fill=\"black\"/><circle cx=\"240\" cy=\"170\" r=\"2.5\" fill=\"black\"/><circle cx=\"280\" cy=\"120\" r=\"2.5\" fill=\"black\"/><circle cx=\"80\" cy=\"120\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"170\" r=\"2.5\" fill=\"black\"/><text x=\"142\" y=\"38\" font-size=\"15\" font-family=\"serif\">P</text><text x=\"188\" y=\"162\" font-size=\"15\" font-family=\"serif\">T</text><text x=\"244\" y=\"186\" font-size=\"15\" font-family=\"serif\">R</text><text x=\"284\" y=\"118\" font-size=\"15\" font-family=\"serif\">S</text><text x=\"66\" y=\"116\" font-size=\"15\" font-family=\"serif\">Q</text><text x=\"28\" y=\"186\" font-size=\"15\" font-family=\"serif\">(QRS平面)</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"240\" y1=\"170\" x2=\"280\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"280\" y1=\"120\" x2=\"80\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"80\" y1=\"120\" x2=\"40\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"45\" x2=\"185\" y2=\"145\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"185\" y1=\"145\" x2=\"240\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"45\" x2=\"240\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"45\" x2=\"80\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"150\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"185\" cy=\"145\" r=\"2.5\" fill=\"black\"/><circle cx=\"240\" cy=\"170\" r=\"2.5\" fill=\"black\"/><circle cx=\"280\" cy=\"120\" r=\"2.5\" fill=\"black\"/><circle cx=\"80\" cy=\"120\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"170\" r=\"2.5\" fill=\"black\"/><text x=\"142\" y=\"38\" font-size=\"15\" font-family=\"serif\">P</text><text x=\"188\" y=\"162\" font-size=\"15\" font-family=\"serif\">T</text><text x=\"244\" y=\"186\" font-size=\"15\" font-family=\"serif\">R</text><text x=\"284\" y=\"118\" font-size=\"15\" font-family=\"serif\">S</text><text x=\"66\" y=\"116\" font-size=\"15\" font-family=\"serif\">Q</text><text x=\"28\" y=\"186\" font-size=\"15\" font-family=\"serif\">(QRS平面)</text></svg>",
+   "id": "concept2-00-01",
+   "no": "1",
+   "options": [],
+   "paperId": "concept2-lane3-00",
+   "province": "全国",
+   "score": 5,
+   "source": "concept2源00.txt 范例一（繁转简）",
+   "stem": "矩形 $PQRS$ 中，$PQ=5$，$QR=3$。沿对角线 $QS$ 折起，使顶点 $P$ 向平面 $QRS$ 作垂线时，垂足 $T$ 落在 $RS$ 上，则 $PR$ 的长为____。",
+   "subject": "数学",
+   "tags": [
+    "三垂线定理",
+    "折叠问题"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $OC\\perp OA$ 且 $OC\\perp OB$，得 $OC\\perp$ 平面 $OAB$。作 $OD\\perp AB$ 于 $D$，连接 $CD$；$CD$ 在平面 $OAB$ 上的射影为 $OD$，由三垂线定理得 $CD\\perp AB$，故 $\\angle CDO$ 为两平面所成锐二面角，记为 $\\theta$。$AB=\\sqrt{3^2+4^2}=5$，由面积法 $\\frac12\\cdot3\\cdot4=\\frac12\\cdot AB\\cdot OD$ 得 $OD=\\frac{12}{5}$。在直角三角形 $COD$ 中 $\\tan\\theta=\\frac{CO}{OD}=\\frac{5}{\\frac{12}{5}}=\\frac{25}{12}$。验算：$OD=2.4<OA,OB$ 合理，$\\tan\\theta>0$ 为锐角。",
+   "answer": "$\\frac{25}{12}$",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "二面角的概念与作法初步",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"70\" y1=\"180\" x2=\"230\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"180\" x2=\"120\" y2=\"110\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"120\" y1=\"110\" x2=\"230\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"45\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"45\" x2=\"120\" y2=\"110\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"45\" x2=\"230\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"180\" x2=\"160\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"70\" y1=\"45\" x2=\"160\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"70\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"230\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"120\" cy=\"110\" r=\"2.5\" fill=\"black\"/><circle cx=\"70\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"160\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"52\" y=\"196\" font-size=\"15\" font-family=\"serif\">O</text><text x=\"234\" y=\"196\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"122\" y=\"104\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"58\" y=\"38\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"164\" y=\"152\" font-size=\"15\" font-family=\"serif\">D</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"70\" y1=\"180\" x2=\"230\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"180\" x2=\"120\" y2=\"110\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"120\" y1=\"110\" x2=\"230\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"45\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"45\" x2=\"120\" y2=\"110\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"45\" x2=\"230\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"180\" x2=\"160\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"70\" y1=\"45\" x2=\"160\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"70\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"230\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"120\" cy=\"110\" r=\"2.5\" fill=\"black\"/><circle cx=\"70\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"160\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"52\" y=\"196\" font-size=\"15\" font-family=\"serif\">O</text><text x=\"234\" y=\"196\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"122\" y=\"104\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"58\" y=\"38\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"164\" y=\"152\" font-size=\"15\" font-family=\"serif\">D</text></svg>",
+   "id": "concept2-00-02",
+   "no": "2",
+   "options": [],
+   "paperId": "concept2-lane3-00",
+   "province": "全国",
+   "score": 12,
+   "source": "concept2源00.txt 范例一（繁转简）",
+   "stem": "四面体 $OABC$ 的三条棱 $OA,OB,OC$ 两两互相垂直，$OA=3$，$OB=4$，$OC=5$。求平面 $ABC$ 与平面 $OAB$ 所成锐二面角的正切值。",
+   "subject": "数学",
+   "tags": [
+    "二面角",
+    "三垂线定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

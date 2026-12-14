@@ -1,0 +1,171 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "concept2-lane3-01",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 47,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "这正是三垂线定理及其逆定理：平面内一条直线与斜线垂直，当且仅当它与斜线在平面内的射影垂直。故（1）填 $\\ell\\perp\\ell_1$，（2）填 $\\ell'\\perp\\ell_1$。两问互为逆命题，结论与条件互换，可互相验算。",
+   "answer": "（1）$\\ell\\perp\\ell_1$；（2）$\\ell'\\perp\\ell_1$",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"155\" x2=\"260\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"150\" cy=\"50\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"142\" y=\"42\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"262\" y=\"150\" font-size=\"15\" font-family=\"serif\">ℓ1</text><text x=\"180\" y=\"140\" font-size=\"15\" font-family=\"serif\">ℓ′</text><text x=\"168\" y=\"95\" font-size=\"15\" font-family=\"serif\">ℓ</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"155\" x2=\"260\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"150\" cy=\"50\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"142\" y=\"42\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"262\" y=\"150\" font-size=\"15\" font-family=\"serif\">ℓ1</text><text x=\"180\" y=\"140\" font-size=\"15\" font-family=\"serif\">ℓ′</text><text x=\"168\" y=\"95\" font-size=\"15\" font-family=\"serif\">ℓ</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "id": "concept2-01-01",
+   "no": "1",
+   "options": [],
+   "paperId": "concept2-lane3-01",
+   "province": "全国",
+   "score": 5,
+   "source": "concept2源01.txt 第1题（繁转简）",
+   "stem": "考虑直线 $\\ell$ 及其在平面 $\\pi$ 上的射影 $\\ell'$，$\\ell$ 与 $\\ell'$ 都与平面 $\\pi$ 上的直线 $\\ell_1$ 相交于同一点。（1）若 $\\ell'\\perp\\ell_1$，则____；（2）若 $\\ell\\perp\\ell_1$，则____。",
+   "subject": "数学",
+   "tags": [
+    "三垂线定理"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $B$ 是射影知 $AB\\perp$ 平面 $\\pi$，故 $\\angle ABC=90^\\circ$，$\\angle ABX=90^\\circ$。（1）$BC\\perp CX$。由勾股定理：$AB^2=AC^2-BC^2$，$BX^2=BC^2+CX^2$，$AX^2=AB^2+BX^2=AC^2+CX^2$，由勾股定理的逆定理得 $\\angle ACX=90^\\circ$，即 $\\ell\\perp\\ell_1$。（2）$AC\\perp CX$。$AB^2=AC^2-BC^2$，$AX^2=AC^2+CX^2$，$BX^2=AX^2-AB^2=CX^2+BC^2$，由逆定理得 $\\angle BCX=90^\\circ$，即 $\\ell'\\perp\\ell_1$。两部分共用同一组长度关系，互为逆推，可互相验算。",
+   "answer": "见解析",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"155\" x2=\"260\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"150\" cy=\"50\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"142\" y=\"42\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"262\" y=\"150\" font-size=\"15\" font-family=\"serif\">ℓ1</text><text x=\"180\" y=\"140\" font-size=\"15\" font-family=\"serif\">ℓ′</text><text x=\"168\" y=\"95\" font-size=\"15\" font-family=\"serif\">ℓ</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"50\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"155\" x2=\"260\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"150\" cy=\"50\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"142\" y=\"42\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"262\" y=\"150\" font-size=\"15\" font-family=\"serif\">ℓ1</text><text x=\"180\" y=\"140\" font-size=\"15\" font-family=\"serif\">ℓ′</text><text x=\"168\" y=\"95\" font-size=\"15\" font-family=\"serif\">ℓ</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "id": "concept2-01-02",
+   "no": "2",
+   "options": [],
+   "paperId": "concept2-lane3-01",
+   "province": "全国",
+   "score": 12,
+   "source": "concept2源01.txt 第2题（繁转简）",
+   "stem": "证明三垂线定理及其逆定理。设 $A$ 为直线 $\\ell$ 上平面 $\\pi$ 外一点，$B$ 为 $A$ 在平面 $\\pi$ 上的射影，$C$ 为 $\\ell,\\ell'$ 与 $\\ell_1$ 的交点，$X$ 为 $\\ell_1$ 上异于 $C$ 的一点。（1）已知 $\\ell'\\perp\\ell_1$，证明 $\\ell\\perp\\ell_1$；（2）已知 $\\ell\\perp\\ell_1$，证明 $\\ell'\\perp\\ell_1$。",
+   "subject": "数学",
+   "tags": [
+    "三垂线定理",
+    "证明"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）射影 $BC$ 与平面内直线 $PCQ$ 垂直，由三垂线定理斜线 $AC$ 也与 $PCQ$ 垂直，即 $\\angle ACP=90^\\circ$（亦即 $\\angle ACQ=90^\\circ$）。（2）斜线 $AC$ 与 $PCQ$ 垂直，由逆定理射影 $BC$ 也与之垂直，即 $\\angle BCQ=90^\\circ$（亦即 $\\angle BCP=90^\\circ$）。两问互逆，答案互换可验算。",
+   "answer": "（1）$ACP$（或 $ACQ$）；（2）$BCQ$（或 $BCP$）",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"155\" x2=\"270\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"110\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"110\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"255\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"100\" y=\"38\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"96\" y=\"150\" font-size=\"15\" font-family=\"serif\">P</text><text x=\"258\" y=\"150\" font-size=\"15\" font-family=\"serif\">Q</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"155\" x2=\"270\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"110\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"110\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"255\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"100\" y=\"38\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"96\" y=\"150\" font-size=\"15\" font-family=\"serif\">P</text><text x=\"258\" y=\"150\" font-size=\"15\" font-family=\"serif\">Q</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "id": "concept2-01-03",
+   "no": "3",
+   "options": [],
+   "paperId": "concept2-lane3-01",
+   "province": "全国",
+   "score": 5,
+   "source": "concept2源01.txt 第3题（繁转简）",
+   "stem": "已知 $BC$ 是 $AC$ 在平面 $\\pi$ 上的射影，$P,C,Q$ 三点共线，$B,C,P,Q$ 都是平面 $\\pi$ 上的点。（1）若 $\\angle BCP=90^\\circ$，则 $\\angle$____$=90^\\circ$；（2）若 $\\angle ACQ=90^\\circ$，则 $\\angle$____$=90^\\circ$。",
+   "subject": "数学",
+   "tags": [
+    "三垂线定理"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）射影 $YZ\\perp PZQ$，由三垂线定理斜线 $XZ\\perp PZQ$，即 $\\angle XZP=90^\\circ$。（2）斜线 $XZ\\perp PZQ$，由逆定理射影 $YZ\\perp PZQ$，即 $\\angle YZQ=90^\\circ$。两问互逆可验算。",
+   "answer": "（1）$XZP$（或 $XZQ$）；（2）$YZQ$（或 $YZP$）",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"155\" x2=\"270\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"110\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"110\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"255\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"100\" y=\"38\" font-size=\"15\" font-family=\"serif\">X</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">Y</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">Z</text><text x=\"96\" y=\"150\" font-size=\"15\" font-family=\"serif\">P</text><text x=\"258\" y=\"150\" font-size=\"15\" font-family=\"serif\">Q</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"40\" y1=\"180\" x2=\"90\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"130\" x2=\"290\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"290\" y1=\"130\" x2=\"280\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"150\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"155\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"45\" x2=\"220\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"90\" y1=\"155\" x2=\"270\" y2=\"155\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"110\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"220\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"110\" cy=\"155\" r=\"2.5\" fill=\"black\"/><circle cx=\"255\" cy=\"155\" r=\"2.5\" fill=\"black\"/><text x=\"100\" y=\"38\" font-size=\"15\" font-family=\"serif\">X</text><text x=\"140\" y=\"175\" font-size=\"15\" font-family=\"serif\">Y</text><text x=\"224\" y=\"150\" font-size=\"15\" font-family=\"serif\">Z</text><text x=\"96\" y=\"150\" font-size=\"15\" font-family=\"serif\">P</text><text x=\"258\" y=\"150\" font-size=\"15\" font-family=\"serif\">Q</text><text x=\"250\" y=\"200\" font-size=\"15\" font-family=\"serif\">π</text></svg>",
+   "id": "concept2-01-04",
+   "no": "4",
+   "options": [],
+   "paperId": "concept2-lane3-01",
+   "province": "全国",
+   "score": 5,
+   "source": "concept2源01.txt 第4题（繁转简）",
+   "stem": "已知 $YZ$ 是 $XZ$ 在平面 $\\pi$ 上的射影，$P,Z,Q$ 三点共线，$P,Q,Y,Z$ 都是平面 $\\pi$ 上的点。（1）若 $\\angle YZP=90^\\circ$，则 $\\angle$____$=90^\\circ$；（2）若 $\\angle XZQ=90^\\circ$，则 $\\angle$____$=90^\\circ$。",
+   "subject": "数学",
+   "tags": [
+    "三垂线定理"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "两平面的交线是 $BC$。连接 $VX$。因 $VA\\perp$ 平面 $ABC$，$VX$ 在平面 $ABC$ 上的射影是 $AX$，且 $AX\\perp BC$，由三垂线定理得 $VX\\perp BC$。于是 $XA$ 与 $XV$ 分别在两个平面内且都垂直于交线 $BC$ 于同一点 $X$，故二面角的平面角是 $\\angle VXA$。验算：平面角的顶点在交线上、两边分别在两平面内且均垂直于交线，符合定义。",
+   "answer": "$\\angle VXA$",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "二面角的概念与作法初步",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"60\" y1=\"180\" x2=\"150\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"180\" x2=\"250\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"180\" x2=\"110\" y2=\"110\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"110\" x2=\"250\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"45\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"45\" x2=\"180\" y2=\"150\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"180\" x2=\"180\" y2=\"150\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><circle cx=\"60\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"60\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"250\" cy=\"120\" r=\"2.5\" fill=\"black\"/><circle cx=\"180\" cy=\"150\" r=\"2.5\" fill=\"black\"/><text x=\"44\" y=\"196\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"50\" y=\"38\" font-size=\"15\" font-family=\"serif\">V</text><text x=\"148\" y=\"198\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"254\" y=\"118\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"186\" y=\"146\" font-size=\"15\" font-family=\"serif\">X</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"60\" y1=\"180\" x2=\"150\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"150\" y1=\"180\" x2=\"250\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"180\" x2=\"110\" y2=\"110\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"110\" x2=\"250\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"45\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"45\" x2=\"180\" y2=\"150\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"60\" y1=\"180\" x2=\"180\" y2=\"150\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><circle cx=\"60\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"60\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"150\" cy=\"180\" r=\"2.5\" fill=\"black\"/><circle cx=\"250\" cy=\"120\" r=\"2.5\" fill=\"black\"/><circle cx=\"180\" cy=\"150\" r=\"2.5\" fill=\"black\"/><text x=\"44\" y=\"196\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"50\" y=\"38\" font-size=\"15\" font-family=\"serif\">V</text><text x=\"148\" y=\"198\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"254\" y=\"118\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"186\" y=\"146\" font-size=\"15\" font-family=\"serif\">X</text></svg>",
+   "id": "concept2-01-06",
+   "no": "6",
+   "options": [],
+   "paperId": "concept2-lane3-01",
+   "province": "全国",
+   "score": 10,
+   "source": "concept2源01.txt 第6题（繁转简）",
+   "stem": "四面体 $VABC$ 中，$VA$ 垂直于平面 $ABC$，且 $AX\\perp BC$（$X$ 在 $BC$ 上）。写出平面 $VBC$ 与平面 $ABC$ 所成二面角的平面角，并说明理由。",
+   "subject": "数学",
+   "tags": [
+    "二面角",
+    "三垂线定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "两平面的交线是 $GE$。因 $AF\\perp$ 平面 $EFGH$，$AM$ 在平面 $EFGH$ 上的射影是 $FM$；已知 $FM\\perp GE$，由三垂线定理得 $AM\\perp GE$。$MF$ 与 $MA$ 分别在两个平面内且都垂直于交线 $GE$ 于同一点 $M$，故二面角的平面角是 $\\angle AMF$。验算符合二面角平面角定义：顶点 $M$ 在交线上，两边分别在两平面内且均垂直于交线。",
+   "answer": "$\\angle AMF$",
+   "checkpointTags": [
+    "三垂线定理及其应用 *",
+    "二面角的概念与作法初步",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"70\" y1=\"170\" x2=\"230\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"170\" x2=\"270\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"120\" x2=\"110\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"120\" x2=\"70\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"170\" x2=\"70\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"120\" x2=\"110\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"70\" x2=\"270\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"30\" x2=\"110\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"30\" x2=\"70\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"120\" x2=\"70\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"170\" x2=\"175\" y2=\"145\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"70\" x2=\"175\" y2=\"145\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"175\" cy=\"145\" r=\"2.5\" fill=\"black\"/><text x=\"52\" y=\"186\" font-size=\"15\" font-family=\"serif\">E</text><text x=\"232\" y=\"186\" font-size=\"15\" font-family=\"serif\">F</text><text x=\"272\" y=\"118\" font-size=\"15\" font-family=\"serif\">G</text><text x=\"88\" y=\"118\" font-size=\"15\" font-family=\"serif\">H</text><text x=\"52\" y=\"66\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"232\" y=\"66\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"272\" y=\"26\" font-size=\"15\" font-family=\"serif\">D</text><text x=\"96\" y=\"26\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"180\" y=\"142\" font-size=\"15\" font-family=\"serif\">M</text></svg>",
+   "figureNote": "示意图（重绘，不按比例），字母位置与题干对应。",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"70\" y1=\"170\" x2=\"230\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"170\" x2=\"270\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"120\" x2=\"110\" y2=\"120\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"120\" x2=\"70\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"170\" x2=\"70\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"120\" x2=\"110\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"70\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"70\" x2=\"270\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"30\" x2=\"110\" y2=\"30\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"110\" y1=\"30\" x2=\"70\" y2=\"70\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"270\" y1=\"120\" x2=\"70\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"170\" x2=\"175\" y2=\"145\" stroke=\"black\" stroke-width=\"1.5\" /><line x1=\"230\" y1=\"70\" x2=\"175\" y2=\"145\" stroke=\"black\" stroke-width=\"1.5\" /><circle cx=\"175\" cy=\"145\" r=\"2.5\" fill=\"black\"/><text x=\"52\" y=\"186\" font-size=\"15\" font-family=\"serif\">E</text><text x=\"232\" y=\"186\" font-size=\"15\" font-family=\"serif\">F</text><text x=\"272\" y=\"118\" font-size=\"15\" font-family=\"serif\">G</text><text x=\"88\" y=\"118\" font-size=\"15\" font-family=\"serif\">H</text><text x=\"52\" y=\"66\" font-size=\"15\" font-family=\"serif\">B</text><text x=\"232\" y=\"66\" font-size=\"15\" font-family=\"serif\">A</text><text x=\"272\" y=\"26\" font-size=\"15\" font-family=\"serif\">D</text><text x=\"96\" y=\"26\" font-size=\"15\" font-family=\"serif\">C</text><text x=\"180\" y=\"142\" font-size=\"15\" font-family=\"serif\">M</text></svg>",
+   "id": "concept2-01-07",
+   "no": "7",
+   "options": [],
+   "paperId": "concept2-lane3-01",
+   "province": "全国",
+   "score": 10,
+   "source": "concept2源01.txt 第7题（繁转简）",
+   "stem": "长方体 $ABCDEFGH$ 中，$EFGH$ 为下底面，顶点 $A$ 在平面 $EFGH$ 上的射影为 $F$（即 $AF$ 垂直于平面 $EFGH$），$M$ 是下底面对角线 $GE$ 上的一点且 $FM\\perp GE$。写出平面 $AGE$ 与平面 $EFGH$ 所成二面角的平面角，并说明理由。",
+   "subject": "数学",
+   "tags": [
+    "二面角",
+    "长方体"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
