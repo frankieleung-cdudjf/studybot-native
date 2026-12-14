@@ -1,0 +1,1245 @@
+{
+  "schemaVersion": 1,
+  "kind": "chemx.calcTopics",
+  "title": "化境 ChemX 复杂计算专题（双端共享数据）",
+  "sourceBase": "chem-app main e2cc2b36；本文件为 lane4 新增，不修改 chem-data.json 与任何 UI 代码",
+  "formulaNotation": {
+    "fraction": "所有除法用横杠分数写法，源码记为 \\frac{分子}{分母}，渲染为上下排版，横线只覆盖分子分母宽度",
+    "slashPolicy": "禁止用斜杠表示除法；单位用负指数写法，如 mol·L⁻¹、g·cm⁻³、g·mol⁻¹",
+    "subscripts": "化学式下标用 unicode 下标字符，如 H₂O、CO₂；电荷用上标，如 Mg²⁺、SO₄²⁻",
+    "rendererDuty": "渲染端须把 \\frac{分子}{分母} 转为横杠分数控件，不得原样显示反斜杠文本，也不得改回斜杠"
+  },
+  "schema": {
+    "description": "calcTopics 为专题数组，双端按同一 schema 渲染；audit18 为现有 18 个计算工具的审计结论，供专题入口与工具互链",
+    "topicFields": {
+      "id": "稳定英文标识，作路由与收藏键，不得随标题改名",
+      "title": "专题标题（简体中文）",
+      "subtitle": "一句话副标题",
+      "group": "分组名，用于列表聚合",
+      "difficulty": "难度或定位标签",
+      "existingToolIds": "关联的现有计算工具 id 数组，可为空（纯新增专题）",
+      "principle": "原理段落，纯文本",
+      "formulas": "公式数组，每项含 name、expression（横杠规范）、note",
+      "steps": "解题步骤字符串数组，按顺序渲染为编号列表",
+      "example": "例题对象：question 题干，solution 完整解答步骤数组，answer 最终答案",
+      "pitfalls": "易错点字符串数组",
+      "variants": "变式数组，每项含 question、answer、hint，answer 建议折叠显示",
+      "logicSpec": "双端共享计算逻辑规格：inputs 输入字段（id、label、unit），compute 计算规则文字规格，outputs 输出，guards 输入校验与提示"
+    },
+    "auditFields": {
+      "id": "现有工具 id，与双端 CalcToolCatalog 及摩尔质量入口对应",
+      "title": "工具名（审计时已去除斜杠写法）",
+      "modes": "现有模式清单",
+      "coverage": "已覆盖能力",
+      "gap": "缺口",
+      "linkedTopicIds": "本轮专题补齐的关联 id，顿号分隔，可为空"
+    }
+  },
+  "renderingNotes": [
+    "Android：本文件副本位于 assets/calc-topics.json，可直接用 assets 读取",
+    "iOS：本文件副本位于 ChemLab/Resources/calc-topics.json；打包前须由渲染 lane 把 calc-topics.json 加入 gen_pbxproj.py 的 RESOURCE_FILES 并重新生成工程，否则不会打进 App 包",
+    "专题详情页建议顺序：原理、公式卡、步骤、例题（解答可展开）、易错点、变式（答案折叠）、关联计算工具入口",
+    "logicSpec.compute 为文字规格，双端实现时须保持同一公式、同一单位与同一 guards 提示，不得各写一套"
+  ],
+  "audit18": [
+    {
+      "id": "molar",
+      "title": "摩尔质量计算",
+      "modes": [
+        "化学式解析求摩尔质量与元素质量分数"
+      ],
+      "coverage": "覆盖基础换算",
+      "gap": "无价电子、电负性、燃烧法推断",
+      "linkedTopicIds": "organic-combustion-formula、valence-electronegativity"
+    },
+    {
+      "id": "balance",
+      "title": "方程式配平器",
+      "modes": [
+        "配平",
+        "离子方程式检查"
+      ],
+      "coverage": "覆盖原子与电荷守恒检查",
+      "gap": "无守恒法解题专题（列式求未知量）",
+      "linkedTopicIds": "conservation-method"
+    },
+    {
+      "id": "redox",
+      "title": "氧化还原电子转移",
+      "modes": [
+        "化合价变化",
+        "电子总数",
+        "系数比"
+      ],
+      "coverage": "覆盖电子转移计数",
+      "gap": "无电子守恒列式解混合物问题",
+      "linkedTopicIds": "conservation-method"
+    },
+    {
+      "id": "amount",
+      "title": "物质的量综合换算",
+      "modes": [
+        "m ↔ n",
+        "N ↔ n",
+        "c·V ↔ n",
+        "微粒个数"
+      ],
+      "coverage": "覆盖基本换算",
+      "gap": "无差量法、十字交叉等方法专题",
+      "linkedTopicIds": "difference-method、cross-method"
+    },
+    {
+      "id": "empirical",
+      "title": "最简式与分子式推断",
+      "modes": [
+        "质量分数推断"
+      ],
+      "coverage": "仅由元素质量分数推断",
+      "gap": "无燃烧法（由 CO₂ 与 H₂O 质量推断）",
+      "linkedTopicIds": "organic-combustion-formula"
+    },
+    {
+      "id": "yield",
+      "title": "产率与纯度",
+      "modes": [
+        "产率",
+        "由产物求纯度",
+        "理论产量"
+      ],
+      "coverage": "覆盖产率计算",
+      "gap": "无差量法求纯度",
+      "linkedTopicIds": "difference-method"
+    },
+    {
+      "id": "ph",
+      "title": "pH 计算器",
+      "modes": [
+        "强酸",
+        "强碱",
+        "弱酸",
+        "弱碱",
+        "已知 pH",
+        "酸碱混合"
+      ],
+      "coverage": "覆盖常规 pH",
+      "gap": "缓冲体系在独立工具中，专题需整合判断流程",
+      "linkedTopicIds": "ph-and-buffer"
+    },
+    {
+      "id": "concentration",
+      "title": "浓度与稀释计算器",
+      "modes": [
+        "c = \\frac{n}{V}",
+        "稀释（留一空）",
+        "质量分数 → c",
+        "配制称量"
+      ],
+      "coverage": "覆盖浓度换算",
+      "gap": "无滴定误差方向分析",
+      "linkedTopicIds": "titration-error"
+    },
+    {
+      "id": "equilibrium",
+      "title": "平衡常数与转化率",
+      "modes": [
+        "算 K",
+        "转化率",
+        "Q 与 K",
+        "三段式"
+      ],
+      "coverage": "覆盖 K 与转化率数值计算",
+      "gap": "无等效平衡判据专题",
+      "linkedTopicIds": "equilibrium-k-conversion"
+    },
+    {
+      "id": "solubility",
+      "title": "溶解度与沉淀计算",
+      "modes": [
+        "Ksp → s",
+        "s → Ksp",
+        "沉淀判断"
+      ],
+      "coverage": "覆盖 Ksp 互算与沉淀判断",
+      "gap": "混合稀释、同离子与 pH 条件沉淀需专题强化",
+      "linkedTopicIds": "ksp-precipitation"
+    },
+    {
+      "id": "titration",
+      "title": "滴定计算",
+      "modes": [
+        "求待测浓度",
+        "求标准液体积",
+        "含量与纯度"
+      ],
+      "coverage": "覆盖滴定数值计算",
+      "gap": "无误差分析（偏高偏低判断）",
+      "linkedTopicIds": "titration-error"
+    },
+    {
+      "id": "buffer",
+      "title": "缓冲溶液 pH",
+      "modes": [
+        "已知 pKa",
+        "已知 Ka"
+      ],
+      "coverage": "覆盖缓冲公式计算",
+      "gap": "与 pH 体系判断流程未整合",
+      "linkedTopicIds": "ph-and-buffer"
+    },
+    {
+      "id": "gas",
+      "title": "气体摩尔体积计算",
+      "modes": [
+        "标准状况",
+        "PV = nRT（留一空）",
+        "密度求 M"
+      ],
+      "coverage": "覆盖气体换算",
+      "gap": "标准状况与常温常压辨析需专题强化",
+      "linkedTopicIds": "gas-molar-volume"
+    },
+    {
+      "id": "mixture",
+      "title": "混合气体与十字交叉",
+      "modes": [
+        "十字交叉",
+        "平均摩尔质量",
+        "相对密度求 M"
+      ],
+      "coverage": "覆盖十字交叉数值计算",
+      "gap": "适用条件与比值含义需专题说明",
+      "linkedTopicIds": "cross-method"
+    },
+    {
+      "id": "rate",
+      "title": "化学反应速率",
+      "modes": [
+        "速率与速率比",
+        "由 Δn 求速率"
+      ],
+      "coverage": "覆盖速率计算",
+      "gap": "本轮专题未单列，维持现状",
+      "linkedTopicIds": ""
+    },
+    {
+      "id": "thermochem",
+      "title": "反应热 ΔH",
+      "modes": [
+        "量热法",
+        "键能估算"
+      ],
+      "coverage": "覆盖反应热估算",
+      "gap": "本轮专题未单列，维持现状",
+      "linkedTopicIds": ""
+    },
+    {
+      "id": "electrochem",
+      "title": "电化学与法拉第定律",
+      "modes": [
+        "求析出质量",
+        "求通电时间",
+        "求气体体积"
+      ],
+      "coverage": "覆盖电解定量计算",
+      "gap": "电子守恒方法与之呼应",
+      "linkedTopicIds": "conservation-method"
+    },
+    {
+      "id": "crystal",
+      "title": "晶胞密度计算",
+      "modes": [
+        "求密度",
+        "求边长"
+      ],
+      "coverage": "覆盖密度与边长互算",
+      "gap": "无均摊计数与配位数专题",
+      "linkedTopicIds": "crystal-density-coordination"
+    }
+  ],
+  "calcTopics": [
+    {
+      "id": "crystal-density-coordination",
+      "title": "晶胞密度与配位数",
+      "subtitle": "均摊法数粒子、密度公式、最近邻配位",
+      "group": "结构与晶体",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "crystal"
+      ],
+      "principle": "先用均摊法数清一个晶胞实际含有的粒子数 Z（顶角占八分之一、棱上占四分之一、面上占二分之一、体内占一），再把晶胞质量与晶胞体积相除得密度。配位数指一个粒子周围最近邻的异种（或同种）粒子数，要沿空间方向数，不能只看平面图。",
+      "formulas": [
+        {
+          "name": "晶胞密度",
+          "expression": "ρ = \\frac{Z·M}{N_A·a³}",
+          "note": "Z 为每晶胞化学式单元数，M 为摩尔质量，a 为立方晶胞边长；a 用 cm 时 ρ 单位为 g·cm⁻³，1 pm = 10⁻¹⁰ cm"
+        },
+        {
+          "name": "均摊计数",
+          "expression": "N = N_顶角×\\frac{1}{8} + N_棱×\\frac{1}{4} + N_面×\\frac{1}{2} + N_体×1",
+          "note": "只适用于立方晶胞的顶角、棱、面、体四类位置"
+        },
+        {
+          "name": "由密度反求边长",
+          "expression": "a = ³√\\frac{Z·M}{N_A·ρ}",
+          "note": "开立方前先统一单位，结果常换算为 pm"
+        }
+      ],
+      "steps": [
+        "画晶胞并标出每种粒子的位置类型（顶角、棱、面、体）",
+        "用均摊法分别数出两种粒子个数，核对化学式比例",
+        "确定 Z 并把边长换算为 cm",
+        "代入密度公式，检查数量级（多数固体在 1 至 10 g·cm⁻³）",
+        "数配位数时以中心粒子为原点，沿前后、左右、上下及斜向找最近邻"
+      ],
+      "example": {
+        "question": "NaCl 晶胞为面心立方型：Cl⁻ 位于顶角和面心，Na⁺ 位于棱心和体心，边长 a = 564 pm，M(NaCl) = 58.5 g·mol⁻¹。求晶胞中 Na⁺、Cl⁻ 个数、晶体密度及 Na⁺ 的配位数。",
+        "solution": [
+          "Cl⁻ 个数 = 8×\\frac{1}{8} + 6×\\frac{1}{2} = 4；Na⁺ 个数 = 12×\\frac{1}{4} + 1 = 4，故 Z = 4",
+          "a = 564 pm = 5.64×10⁻⁸ cm，晶胞体积 V = a³ ≈ 1.79×10⁻²² cm³",
+          "ρ = \\frac{Z·M}{N_A·a³} = \\frac{4×58.5}{6.02×10²³×1.79×10⁻²²} ≈ 2.17 g·cm⁻³",
+          "以体心 Na⁺ 为中心，最近的 Cl⁻ 在上下、左右、前后共 6 个方向，配位数为 6"
+        ],
+        "answer": "Na⁺、Cl⁻ 各 4 个；ρ ≈ 2.17 g·cm⁻³；Na⁺ 配位数为 6（Cl⁻ 同样为 6）"
+      },
+      "pitfalls": [
+        "把顶角粒子整算为 1 个，Z 数错",
+        "边长 pm 未换算为 cm 就代入，密度差多个数量级",
+        "配位数只数平面内的 4 个，漏掉上下两个",
+        "Z 与单个粒子个数混淆：Z 是化学式单元数"
+      ],
+      "variants": [
+        {
+          "question": "铜为面心立方晶胞（Cu 在顶角和面心），a = 361 pm，M(Cu) = 63.5 g·mol⁻¹，求密度与 Cu 的配位数。",
+          "answer": "Z = 8×八分之一 + 6×二分之一 = 4；ρ = \\frac{4×63.5}{6.02×10²³×(3.61×10⁻⁸)³} ≈ 8.97 g·cm⁻³；面心立方配位数为 12",
+          "hint": "先数 Z，再代公式；配位数想面心立方的最近邻分布"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "z",
+            "label": "每晶胞化学式单元数 Z",
+            "unit": ""
+          },
+          {
+            "id": "molar",
+            "label": "摩尔质量 M",
+            "unit": "g·mol⁻¹"
+          },
+          {
+            "id": "edgePm",
+            "label": "晶胞边长 a",
+            "unit": "pm"
+          }
+        ],
+        "compute": "rho = Z×M 除以 (6.022×10²³×(a×10⁻¹⁰)³)，结果 g·cm⁻³；反求边长取立方根",
+        "outputs": [
+          "密度 ρ",
+          "或边长 a"
+        ],
+        "guards": [
+          "Z、M、a 必须为正数",
+          "边长单位必须标注 pm 或 cm 并自动换算"
+        ]
+      }
+    },
+    {
+      "id": "equilibrium-k-conversion",
+      "title": "化学平衡 K、转化率与等效平衡",
+      "subtitle": "三段式、平衡常数、等效平衡判据",
+      "group": "溶液与平衡",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "equilibrium"
+      ],
+      "principle": "用三段式（起始、变化、平衡）把各物质平衡浓度表示出来，再代入平衡常数表达式：生成物浓度幂之积除以反应物浓度幂之积，固体和纯液体不写入。转化率是已转化的量占起始量的比例。等效平衡看转化到同一边后各物质的量是否成比例，并结合恒温恒容或恒温恒压、气体计量数变化判断。",
+      "formulas": [
+        {
+          "name": "平衡常数",
+          "expression": "K = \\frac{c^d(D)·c^e(E)}{c^a(A)·c^b(B)}",
+          "note": "对 aA + bB ⇌ dD + eE；固体、纯液体不写入，K 只与温度有关"
+        },
+        {
+          "name": "转化率",
+          "expression": "α = \\frac{已转化的物质的量}{起始物质的量} × 100%",
+          "note": "同一反应不同反应物的转化率可以不同"
+        },
+        {
+          "name": "浓度商判据",
+          "expression": "Q < K 正向移动；Q = K 平衡；Q > K 逆向移动",
+          "note": "Q 的表达式形式与 K 相同，代入任意时刻浓度"
+        }
+      ],
+      "steps": [
+        "写方程式并标计量数，列三段式（起始、变化、平衡）",
+        "用变化量 x 表示各物质平衡量，除以体积得平衡浓度",
+        "代入 K 表达式求解，注意幂次与计量数对应",
+        "转化率用该物质自身的变化量除以自身起始量",
+        "等效平衡先把投料全部转化到同一边，再比较比例；恒温恒压且气体计量数不变时成比例即等效，计量数变化时须物质的量相等（恒温恒容）"
+      ],
+      "example": {
+        "question": "恒温恒容 1 L 密闭容器中 N₂ + 3H₂ ⇌ 2NH₃，起始 n(N₂) = 1 mol、n(H₂) = 3 mol，平衡时 n(N₂) = 0.8 mol。求 H₂ 转化率与该温度下 K。",
+        "solution": [
+          "三段式：N₂ 变化 0.2 mol，则 H₂ 变化 0.6 mol、NH₃ 生成 0.4 mol",
+          "平衡浓度：c(N₂) = 0.8 mol·L⁻¹，c(H₂) = 2.4 mol·L⁻¹，c(NH₃) = 0.4 mol·L⁻¹",
+          "α(H₂) = \\frac{0.6 mol}{3 mol} × 100% = 20%",
+          "K = \\frac{c²(NH₃)}{c(N₂)·c³(H₂)} = \\frac{0.4²}{0.8×2.4³} ≈ 0.0145"
+        ],
+        "answer": "H₂ 转化率 20%；K ≈ 0.0145"
+      },
+      "pitfalls": [
+        "K 表达式幂次写错，漏掉计量数对应的幂",
+        "把固体或纯液体浓度写入 K",
+        "转化率用错物质的起始量作分母",
+        "等效平衡不看恒容或恒压条件直接下结论",
+        "K 随投料量改变的误解：温度不变 K 不变"
+      ],
+      "variants": [
+        {
+          "question": "2SO₂ + O₂ ⇌ 2SO₃，1 L 容器起始 SO₂ 2 mol、O₂ 1 mol，平衡时 SO₃ 为 1.6 mol，求 SO₂ 转化率与 K。",
+          "answer": "SO₂ 变化 1.6 mol，转化率 80%；平衡浓度 SO₂ 0.4、O₂ 0.2、SO₃ 1.6 mol·L⁻¹，K = \\frac{1.6²}{0.4²×0.2} = 80",
+          "hint": "变化量按计量数比例推"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "initial",
+            "label": "各物质起始物质的量",
+            "unit": "mol"
+          },
+          {
+            "id": "volume",
+            "label": "容器体积",
+            "unit": "L"
+          },
+          {
+            "id": "equilibriumOne",
+            "label": "一种物质平衡量",
+            "unit": "mol"
+          }
+        ],
+        "compute": "三段式由一种物质平衡量反推变化量 x，再算各平衡浓度、K 与各转化率",
+        "outputs": [
+          "平衡常数 K",
+          "各反应物转化率"
+        ],
+        "guards": [
+          "平衡量不得超过计量数允许范围",
+          "固体与纯液体不进入 K 表达式"
+        ]
+      }
+    },
+    {
+      "id": "ksp-precipitation",
+      "title": "Ksp 与沉淀的生成、溶解",
+      "subtitle": "溶解度互算、浓度商判断、同离子效应",
+      "group": "溶液与平衡",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "solubility"
+      ],
+      "principle": "难溶电解质的饱和溶液中离子浓度幂之积为溶度积 Ksp。任意时刻的离子积 Qc 与 Ksp 比较决定沉淀生成或溶解。混合两种溶液时先算混合后（稀释后）的离子浓度再算 Qc，这是最常见的失分点。",
+      "formulas": [
+        {
+          "name": "溶度积",
+          "expression": "Ksp(A_mB_n) = c^m(Aⁿ⁺)·c^n(Bᵐ⁻)",
+          "note": "幂次等于化学式中离子个数"
+        },
+        {
+          "name": "沉淀判据",
+          "expression": "Qc > Ksp 生成沉淀；Qc = Ksp 饱和；Qc < Ksp 不生成或沉淀溶解",
+          "note": "Qc 用混合稀释后的实际浓度计算"
+        },
+        {
+          "name": "溶解度与 Ksp（AB 型）",
+          "expression": "s = √Ksp",
+          "note": "A_mB_n 型：Ksp = (m·s)^m·(n·s)^n，解出 s"
+        }
+      ],
+      "steps": [
+        "写出难溶电解质的电离方程式与 Ksp 表达式",
+        "混合问题先按总体积稀释各离子浓度",
+        "计算 Qc 并与 Ksp 比较下结论",
+        "求残余离子浓度时用 Ksp 除以已知离子浓度的幂",
+        "涉及 pH 时先由 pH 求 c(OH⁻) 或 c(H⁺) 再代入"
+      ],
+      "example": {
+        "question": "25 ℃ 时 Ksp(AgCl) = 1.8×10⁻¹⁰。将等体积的 0.001 mol·L⁻¹ AgNO₃ 溶液与 0.001 mol·L⁻¹ NaCl 溶液混合，判断是否生成沉淀，并估算沉淀后溶液中 c(Ag⁺)。",
+        "solution": [
+          "等体积混合后 c(Ag⁺) = c(Cl⁻) = 5×10⁻⁴ mol·L⁻¹",
+          "Qc = c(Ag⁺)·c(Cl⁻) = (5×10⁻⁴)² = 2.5×10⁻⁷",
+          "Qc = 2.5×10⁻⁷ > Ksp = 1.8×10⁻¹⁰，生成 AgCl 沉淀",
+          "两种离子等量沉淀，平衡时 c(Ag⁺) = c(Cl⁻) = √Ksp = √(1.8×10⁻¹⁰) ≈ 1.34×10⁻⁵ mol·L⁻¹"
+        ],
+        "answer": "生成沉淀；沉淀平衡后 c(Ag⁺) ≈ 1.34×10⁻⁵ mol·L⁻¹"
+      },
+      "pitfalls": [
+        "混合后忘记稀释，直接用原浓度算 Qc",
+        "Ksp 表达式幂次与离子个数不对应",
+        "用溶解度大小直接比较不同类型难溶物的 Ksp",
+        "忽略同离子效应：加入相同离子使溶解度减小"
+      ],
+      "variants": [
+        {
+          "question": "Ksp(Mg(OH)₂) = 5.6×10⁻¹²，溶液 pH = 11 时不生成沉淀的 c(Mg²⁺) 最大为多少？",
+          "answer": "pH = 11 时 c(OH⁻) = 10⁻³ mol·L⁻¹，c(Mg²⁺) 最大 = \\frac{Ksp}{c²(OH⁻)} = \\frac{5.6×10⁻¹²}{(10⁻³)²} = 5.6×10⁻⁶ mol·L⁻¹",
+          "hint": "先由 pH 求 c(OH⁻)，注意平方"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "ksp",
+            "label": "溶度积 Ksp",
+            "unit": ""
+          },
+          {
+            "id": "m",
+            "label": "阳离子个数 m",
+            "unit": ""
+          },
+          {
+            "id": "n",
+            "label": "阴离子个数 n",
+            "unit": ""
+          },
+          {
+            "id": "cCation",
+            "label": "混合后阳离子浓度",
+            "unit": "mol·L⁻¹"
+          },
+          {
+            "id": "cAnion",
+            "label": "混合后阴离子浓度",
+            "unit": "mol·L⁻¹"
+          }
+        ],
+        "compute": "Qc = cCation^m * cAnion^n 并与 Ksp 比较；溶解度 s 由 Ksp=(m*s)^m*(n*s)^n 解出",
+        "outputs": [
+          "是否生成沉淀",
+          "Qc 与 Ksp 的大小关系",
+          "溶解度 s"
+        ],
+        "guards": [
+          "浓度须为混合稀释后的值，界面须提示",
+          "Ksp 必须为正数"
+        ]
+      }
+    },
+    {
+      "id": "ph-and-buffer",
+      "title": "pH 计算与缓冲溶液",
+      "subtitle": "强弱酸碱、混合、缓冲公式",
+      "group": "溶液与平衡",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "ph",
+        "buffer"
+      ],
+      "principle": "先分清体系类型：强酸强碱直接由浓度求 c(H⁺) 或 c(OH⁻)；弱酸弱碱用 Ka 或 Kb 近似 c(H⁺) = √(Ka·c)；缓冲溶液（弱酸与共轭碱共存）用 Henderson-Hasselbalch 公式，pH 由 pKa 与盐酸比决定，稀释时比值不变、pH 基本不变。",
+      "formulas": [
+        {
+          "name": "pH 定义",
+          "expression": "pH = -lg c(H⁺)",
+          "note": "25 ℃ 时 pH + pOH = 14"
+        },
+        {
+          "name": "弱酸近似",
+          "expression": "c(H⁺) ≈ √(Ka·c)",
+          "note": "适用于 c 与 Ka 相差较大、电离度较小的情形"
+        },
+        {
+          "name": "缓冲公式",
+          "expression": "pH = pKa + lg \\frac{c(共轭碱)}{c(弱酸)}",
+          "note": "盐酸比越大 pH 越高；等浓度时 pH = pKa"
+        }
+      ],
+      "steps": [
+        "判断体系：强酸、强碱、弱酸、弱碱、盐溶液还是缓冲体系",
+        "强酸强碱混合先算过量的 H⁺ 或 OH⁻ 的物质的量再除以总体积",
+        "弱酸弱碱用平方根近似，并检查近似是否成立",
+        "缓冲体系直接套公式，先算盐酸浓度比再取对数",
+        "极稀强酸（浓度接近 10⁻⁷ mol·L⁻¹）要考虑水电离，pH 不能越过 7"
+      ],
+      "example": {
+        "question": "某缓冲溶液含醋酸 0.10 mol·L⁻¹、醋酸钠 0.20 mol·L⁻¹，醋酸 pKa = 4.76，求溶液 pH。",
+        "solution": [
+          "体系为弱酸与共轭碱共存的缓冲溶液，用缓冲公式",
+          "pH = pKa + lg \\frac{c(CH₃COO⁻)}{c(CH₃COOH)} = 4.76 + lg \\frac{0.20}{0.10}",
+          "lg 2 ≈ 0.30，故 pH ≈ 4.76 + 0.30 = 5.06"
+        ],
+        "answer": "pH ≈ 5.06"
+      },
+      "pitfalls": [
+        "把缓冲溶液当弱酸单独计算，忽略共轭碱",
+        "盐酸比写反，对数符号出错",
+        "酸碱混合不算过量、直接平均 pH",
+        "极稀盐酸 pH 算出大于 7 的荒谬结果",
+        "温度不是 25 ℃ 时仍用 pH + pOH = 14"
+      ],
+      "variants": [
+        {
+          "question": "醋酸 0.10 mol·L⁻¹、醋酸钠 0.05 mol·L⁻¹ 的缓冲溶液 pH 为多少（pKa = 4.76）？",
+          "answer": "pH = 4.76 + lg \\frac{0.05}{0.10} = 4.76 - 0.30 = 4.46",
+          "hint": "盐酸比小于 1，对数为负"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "pKa",
+            "label": "弱酸 pKa",
+            "unit": ""
+          },
+          {
+            "id": "cSalt",
+            "label": "共轭碱（盐）浓度",
+            "unit": "mol·L⁻¹"
+          },
+          {
+            "id": "cAcid",
+            "label": "弱酸浓度",
+            "unit": "mol·L⁻¹"
+          }
+        ],
+        "compute": "pH = pKa + log10(cSalt 除以 cAcid)；弱酸模式 c(H+)=sqrt(Ka*c)",
+        "outputs": [
+          "pH"
+        ],
+        "guards": [
+          "浓度必须为正数",
+          "盐酸比偏离 1 超过十倍时提示缓冲能力弱"
+        ]
+      }
+    },
+    {
+      "id": "titration-error",
+      "title": "滴定计算与误差分析",
+      "subtitle": "终点体积偏差的方向与大小",
+      "group": "实验与误差",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "titration"
+      ],
+      "principle": "滴定结果由标准液体积决定：待测浓度与标准液体积成正比（标准液装在滴定管中时）。凡使标准液体积读数偏大的操作，结果偏高；偏小则结果偏低。误差分析先定方向、再用相对误差公式定大小。",
+      "formulas": [
+        {
+          "name": "滴定关系",
+          "expression": "c_待测 = \\frac{c_标准·V_标准}{V_待测}（一元酸碱）",
+          "note": "多元或非一比一反应须乘计量数比"
+        },
+        {
+          "name": "相对误差",
+          "expression": "相对误差 = \\frac{V_读数 - V_真实}{V_真实} × 100%",
+          "note": "待测浓度相对误差与标准液体积相对误差相同（同方向）"
+        }
+      ],
+      "steps": [
+        "确认谁装滴定管（标准液）、谁在锥形瓶（待测液）",
+        "逐项判断操作使标准液体积偏大还是偏小",
+        "体积偏大则结果偏高，偏小则结果偏低",
+        "需要定量时用相对误差公式计算百分比",
+        "俯视或仰视读数要分清起始与终点两次读数的影响"
+      ],
+      "example": {
+        "question": "用 0.1000 mol·L⁻¹ HCl 标准液滴定 20.00 mL NaOH 溶液，真实终点体积为 20.00 mL，某次滴定终点判断过晚，读数为 20.20 mL。求 NaOH 浓度测定值的相对误差方向与大小。",
+        "solution": [
+          "c(NaOH) = \\frac{c(HCl)·V(HCl)}{V(NaOH)}，与标准液体积成正比",
+          "体积多读 0.20 mL，相对误差 = \\frac{20.20 - 20.00}{20.00} × 100% = +1.0%",
+          "测定浓度 = \\frac{0.1000×20.20}{20.00} = 0.1010 mol·L⁻¹，高于真实值 0.1000 mol·L⁻¹"
+        ],
+        "answer": "结果偏高，相对误差 +1.0%"
+      },
+      "pitfalls": [
+        "滴定管未用标准液润洗：标准液被稀释，体积偏大，结果偏高",
+        "锥形瓶用待测液润洗：待测物增多，体积偏大，结果偏高",
+        "滴定管尖嘴气泡滴定后消失：体积读数偏大，结果偏高",
+        "指示剂变色后才停、溶液挂壁未冲下等使体积偏大",
+        "把锥形瓶用水润洗误判为误差：瓶内水不改变待测物物质的量，无影响"
+      ],
+      "variants": [
+        {
+          "question": "滴定前滴定管尖嘴有气泡，滴定后气泡消失，体积读数比真实值大 0.50 mL，真实终点 20.00 mL，结果如何？",
+          "answer": "体积偏大，结果偏高，相对误差 = \\frac{0.50}{20.00} × 100% = +2.5%",
+          "hint": "气泡体积被误记为流出的标准液"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "vRead",
+            "label": "标准液体积读数",
+            "unit": "mL"
+          },
+          {
+            "id": "vTrue",
+            "label": "真实终点体积",
+            "unit": "mL"
+          }
+        ],
+        "compute": "相对误差 = (vRead-vTrue) 除以 vTrue 再乘 100%，正号偏高、负号偏低",
+        "outputs": [
+          "相对误差",
+          "偏高或偏低"
+        ],
+        "guards": [
+          "真实体积必须为正数",
+          "界面须声明标准液装在滴定管中的前提"
+        ]
+      }
+    },
+    {
+      "id": "conservation-method",
+      "title": "守恒法（原子、电荷、电子）",
+      "subtitle": "不写全方程式也能求未知量",
+      "group": "方法专题",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "balance",
+        "redox"
+      ],
+      "principle": "反应前后原子个数、电荷总数、得失电子总数都守恒。溶液中阳离子电荷总量等于阴离子电荷总量；氧化还原中氧化剂得电子总数等于还原剂失电子总数。抓住守恒列一个方程，往往比写全方程式快得多。",
+      "formulas": [
+        {
+          "name": "电荷守恒",
+          "expression": "Σ c(阳离子)×电荷数 = Σ c(阴离子)×电荷数",
+          "note": "电荷数取绝对值，如 Mg²⁺ 乘 2、SO₄²⁻ 乘 2"
+        },
+        {
+          "name": "电子守恒",
+          "expression": "氧化剂物质的量×化合价降低值×变价原子数 = 还原剂物质的量×化合价升高值×变价原子数",
+          "note": "多步反应中电子转移总量同样守恒"
+        },
+        {
+          "name": "原子守恒",
+          "expression": "反应前后每种元素原子总数相等",
+          "note": "常用于混合物组成与产物推断"
+        }
+      ],
+      "steps": [
+        "判断用哪种守恒：溶液离子用电荷守恒，氧化还原用电子守恒",
+        "把已知离子或物质的量与电荷数、变价数对应相乘",
+        "设未知量列等式求解",
+        "回代检查数量级与化学合理性"
+      ],
+      "example": {
+        "question": "某溶液中含 Na⁺ 0.10 mol·L⁻¹、Cl⁻ 0.20 mol·L⁻¹、SO₄²⁻ 0.10 mol·L⁻¹，此外只含 Mg²⁺，求 c(Mg²⁺)。",
+        "solution": [
+          "由电荷守恒：c(Na⁺) + 2c(Mg²⁺) = c(Cl⁻) + 2c(SO₄²⁻)",
+          "0.10 + 2c(Mg²⁺) = 0.20 + 2×0.10 = 0.40",
+          "2c(Mg²⁺) = 0.30，c(Mg²⁺) = \\frac{0.30}{2} = 0.15 mol·L⁻¹"
+        ],
+        "answer": "c(Mg²⁺) = 0.15 mol·L⁻¹"
+      },
+      "pitfalls": [
+        "电荷守恒漏乘电荷数，二价离子只算一份",
+        "电子守恒漏乘变价原子个数（如一个分子中两个变价原子）",
+        "把物质的量守恒误用在反应前后（分子数不守恒）"
+      ],
+      "variants": [
+        {
+          "question": "酸性条件下 KMnO₄（Mn 由 +7 价降为 +2 价）氧化草酸 H₂C₂O₄（C 由 +3 价升为 +4 价，一个分子含 2 个 C）。0.020 mol KMnO₄ 恰好完全反应需草酸多少摩尔？",
+          "answer": "得电子 0.020×5 = 0.10 mol；每摩尔草酸失电子 2×1 = 2 mol，需草酸 \\frac{0.10}{2} = 0.050 mol（两者物质的量比 2 比 5）",
+          "hint": "电子守恒，注意草酸两个碳都变价"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "knownCations",
+            "label": "已知阳离子浓度与电荷数",
+            "unit": "mol·L⁻¹"
+          },
+          {
+            "id": "knownAnions",
+            "label": "已知阴离子浓度与电荷数",
+            "unit": "mol·L⁻¹"
+          },
+          {
+            "id": "unknownCharge",
+            "label": "未知离子电荷数",
+            "unit": ""
+          }
+        ],
+        "compute": "未知浓度 = (阴离子电荷总量 - 已知阳离子电荷总量) 除以未知离子电荷数",
+        "outputs": [
+          "未知离子浓度"
+        ],
+        "guards": [
+          "结果为负说明离子清单不完整，须提示"
+        ]
+      }
+    },
+    {
+      "id": "difference-method",
+      "title": "差量法",
+      "subtitle": "用质量或体积差代替全过程计算",
+      "group": "方法专题",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "yield"
+      ],
+      "principle": "反应前后固体质量、气体体积等的变化量与参加反应的物质的量成正比。先由方程式算出理论差量对应多少反应物，再用实际差量按比例求解，适合混合物纯度、分解与置换类问题。",
+      "formulas": [
+        {
+          "name": "差量比例",
+          "expression": "\\frac{实际差量}{理论差量} = \\frac{实际反应量}{方程式计量量}",
+          "note": "理论差量须与方程式计量数对应，如 2 mol NaHCO₃ 分解固体质量减少 62 g"
+        }
+      ],
+      "steps": [
+        "写方程式，标出所测物理量（固体质量、气体体积等）的理论差量",
+        "测得实际差量，列比例式",
+        "解出目标物质的量或质量，再求纯度或含量",
+        "检查差量方向：减少还是增加，气体是否逸出体系"
+      ],
+      "example": {
+        "question": "10.0 g NaHCO₃ 与 Na₂CO₃ 的混合物加热至恒重，质量减少 3.1 g。已知 2NaHCO₃ 受热分解生成 Na₂CO₃、H₂O 和 CO₂，Na₂CO₃ 不分解。求混合物中 NaHCO₃ 的质量分数。",
+        "solution": [
+          "2NaHCO₃ 分解：固体由 2×84 = 168 g 变为 106 g Na₂CO₃，理论差量 = 168 - 106 = 62 g",
+          "设 NaHCO₃ 质量为 m，列比例 \\frac{m}{168 g} = \\frac{3.1 g}{62 g}",
+          "m = \\frac{168×3.1}{62} = 8.4 g，质量分数 = \\frac{8.4}{10.0} × 100% = 84%"
+        ],
+        "answer": "NaHCO₃ 质量分数为 84%"
+      },
+      "pitfalls": [
+        "理论差量与计量数不对应，少乘系数",
+        "把逸出气体的质量与固体减少量混为一谈（数值相等但概念不同）",
+        "混合物中另一成分也参与反应时仍套差量法"
+      ],
+      "variants": [
+        {
+          "question": "CuO 与 Cu 的混合物 5.0 g 用 CO 还原至恒重，固体质量减少 0.80 g（CuO 变为 Cu），求 CuO 的质量分数。",
+          "answer": "每 80 g CuO 变为 64 g Cu，差量 16 g；CuO 质量 = \\frac{80×0.80}{16} = 4.0 g，质量分数 80%",
+          "hint": "理论差量对应 1 mol CuO"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "actualDiff",
+            "label": "实际差量",
+            "unit": "g"
+          },
+          {
+            "id": "theoryDiff",
+            "label": "理论差量",
+            "unit": "g"
+          },
+          {
+            "id": "theoryAmount",
+            "label": "理论差量对应的反应物质量",
+            "unit": "g"
+          }
+        ],
+        "compute": "实际反应物质量 = theoryAmount×actualDiff 除以 theoryDiff",
+        "outputs": [
+          "反应物质量"
+        ],
+        "guards": [
+          "理论差量不得为零",
+          "差量方向须与方程式一致"
+        ]
+      }
+    },
+    {
+      "id": "cross-method",
+      "title": "十字交叉法",
+      "subtitle": "平均值求两组分比例",
+      "group": "方法专题",
+      "difficulty": "常用方法",
+      "existingToolIds": [
+        "mixture"
+      ],
+      "principle": "两种组分的某个量（摩尔质量、质量分数、同位素丰度等）的平均值介于两者之间时，两组分之比等于平均值与对方数值之差的反比。交叉相减、比值倒置，是列方程的快速形式。",
+      "formulas": [
+        {
+          "name": "十字交叉",
+          "expression": "\\frac{n(A)}{n(B)} = \\frac{M(B) - M_平均}{M_平均 - M(A)}",
+          "note": "M(A) < M_平均 < M(B)；用于平均摩尔质量时得到物质的量之比，气体即体积之比"
+        }
+      ],
+      "steps": [
+        "确认平均值确实介于两组分数值之间",
+        "交叉相减：左上减平均、平均减左下，差值写到对角",
+        "比值即两组分之比，注意分子分母不要写反",
+        "需要体积比时同温同压下物质的量比等于体积比"
+      ],
+      "example": {
+        "question": "CH₄ 与 C₂H₄ 的混合气体平均摩尔质量为 20 g·mol⁻¹，求两气体的体积比。",
+        "solution": [
+          "M(CH₄) = 16 g·mol⁻¹，M(C₂H₄) = 28 g·mol⁻¹，平均值 20 介于两者之间",
+          "十字交叉：\\frac{n(CH₄)}{n(C₂H₄)} = \\frac{28 - 20}{20 - 16} = \\frac{8}{4} = 2",
+          "同温同压体积比等于物质的量比"
+        ],
+        "answer": "V(CH₄) 与 V(C₂H₄) 之比为 2 比 1"
+      },
+      "pitfalls": [
+        "比值写反：差值要写到对角位置",
+        "平均摩尔质量交叉得到的是物质的量比，不是质量比",
+        "组分多于两种时不能直接套用",
+        "平均值不在两数值之间说明数据或假设有误"
+      ],
+      "variants": [
+        {
+          "question": "CO₂ 与 O₂ 混合气体平均摩尔质量为 40 g·mol⁻¹，求体积比。",
+          "answer": "\\frac{n(CO₂)}{n(O₂)} = \\frac{40 - 32}{44 - 40} = 2，体积比 CO₂ 与 O₂ 为 2 比 1",
+          "hint": "M(CO₂) = 44，M(O₂) = 32"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "valueA",
+            "label": "组分 A 的数值",
+            "unit": "g·mol⁻¹"
+          },
+          {
+            "id": "valueB",
+            "label": "组分 B 的数值",
+            "unit": "g·mol⁻¹"
+          },
+          {
+            "id": "average",
+            "label": "平均值",
+            "unit": "g·mol⁻¹"
+          }
+        ],
+        "compute": "nA 与 nB 之比 = (valueB-average) 除以 (average-valueA)，自动排序并标注对应组分",
+        "outputs": [
+          "两组分之比"
+        ],
+        "guards": [
+          "平均值必须介于两数值之间，否则报错提示"
+        ]
+      }
+    },
+    {
+      "id": "gas-molar-volume",
+      "title": "气体摩尔体积",
+      "subtitle": "标准状况与常温常压的区别",
+      "group": "气体与能量",
+      "difficulty": "基础必备",
+      "existingToolIds": [
+        "gas"
+      ],
+      "principle": "同温同压下气体摩尔体积相同。标准状况（0 ℃、101 kPa）约为 22.4 L·mol⁻¹，常温常压（25 ℃、101 kPa）约为 24.5 L·mol⁻¹。使用前先看条件是不是标准状况、物质在该条件下是不是气体。",
+      "formulas": [
+        {
+          "name": "物质的量与体积",
+          "expression": "n = \\frac{V}{V_m}",
+          "note": "V_m 为气体摩尔体积，标准状况取 22.4 L·mol⁻¹"
+        },
+        {
+          "name": "气体密度",
+          "expression": "ρ = \\frac{M}{V_m}",
+          "note": "标准状况下 ρ = M 除以 22.4，单位 g·L⁻¹"
+        },
+        {
+          "name": "理想气体方程",
+          "expression": "pV = nRT",
+          "note": "非标准状况时用此式或按比例换算 V_m"
+        }
+      ],
+      "steps": [
+        "先看温度压强：是否标准状况",
+        "再看物质状态：该条件下是否为气体（水、SO₃、己烷等易错）",
+        "选对 V_m 数值后用 n = V 除以 V_m 换算",
+        "求密度时用摩尔质量除以 V_m"
+      ],
+      "example": {
+        "question": "标准状况下 11.2 L CO₂ 的物质的量为多少？其密度约为多少？",
+        "solution": [
+          "n = \\frac{V}{V_m} = \\frac{11.2 L}{22.4 L·mol⁻¹} = 0.50 mol",
+          "ρ = \\frac{M}{V_m} = \\frac{44 g·mol⁻¹}{22.4 L·mol⁻¹} ≈ 1.96 g·L⁻¹"
+        ],
+        "answer": "0.50 mol；密度约 1.96 g·L⁻¹"
+      },
+      "pitfalls": [
+        "常温常压误用 22.4 L·mol⁻¹（应约 24.5 L·mol⁻¹）",
+        "标准状况下水、SO₃、HF 等不是气体仍套用",
+        "把 22.4 当作任何条件下都成立的常数",
+        "体积单位 mL 未换算为 L"
+      ],
+      "variants": [
+        {
+          "question": "25 ℃、101 kPa 下 4.9 L 某气体的物质的量约为多少？",
+          "answer": "V_m ≈ 24.5 L·mol⁻¹，n = \\frac{4.9}{24.5} = 0.20 mol",
+          "hint": "常温常压不用 22.4"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "volume",
+            "label": "气体体积 V",
+            "unit": "L"
+          },
+          {
+            "id": "condition",
+            "label": "条件（标准状况或常温常压）",
+            "unit": ""
+          }
+        ],
+        "compute": "标准状况 Vm=22.4，常温常压 Vm=24.5，n = V 除以 Vm",
+        "outputs": [
+          "物质的量 n"
+        ],
+        "guards": [
+          "界面须让用户选条件并显示所用 Vm",
+          "提示非气体物质不适用"
+        ]
+      }
+    },
+    {
+      "id": "organic-combustion-formula",
+      "title": "有机分子式推断（燃烧法）",
+      "subtitle": "由 CO₂ 与 H₂O 质量反推组成",
+      "group": "有机推断",
+      "difficulty": "高考重点",
+      "existingToolIds": [
+        "empirical"
+      ],
+      "principle": "有机物完全燃烧时碳全部变为 CO₂、氢全部变为 H₂O。由 CO₂ 质量求碳的物质的量、由 H₂O 质量求氢的物质的量，氧的量用样品总质量减去碳氢质量后求得（前提是只含碳氢氧），三者比化为最简整数比得最简式，再结合摩尔质量定分子式。",
+      "formulas": [
+        {
+          "name": "碳的物质的量",
+          "expression": "n(C) = n(CO₂) = \\frac{m(CO₂)}{44 g·mol⁻¹}",
+          "note": "完全燃烧时碳守恒"
+        },
+        {
+          "name": "氢的物质的量",
+          "expression": "n(H) = 2n(H₂O) = 2×\\frac{m(H₂O)}{18 g·mol⁻¹}",
+          "note": "一分子水含两个氢原子，勿漏乘 2"
+        },
+        {
+          "name": "氧的质量",
+          "expression": "m(O) = m(样品) - m(C) - m(H)",
+          "note": "仅当确认只含碳、氢、氧时可用差减法"
+        }
+      ],
+      "steps": [
+        "由 CO₂ 质量求 n(C)，由 H₂O 质量求 n(H)",
+        "算碳、氢质量，用样品质量差减求氧质量与 n(O)",
+        "三者物质的量比化为最简整数比得最简式",
+        "用摩尔质量除以最简式式量得倍数，写出分子式",
+        "用不饱和度或官能团信息核对合理性"
+      ],
+      "example": {
+        "question": "4.6 g 某有机物（只含碳、氢、氧，摩尔质量 46 g·mol⁻¹）完全燃烧生成 CO₂ 8.8 g、H₂O 5.4 g，求分子式。",
+        "solution": [
+          "n(C) = n(CO₂) = \\frac{8.8}{44} = 0.20 mol，m(C) = 2.4 g",
+          "n(H) = 2n(H₂O) = 2×\\frac{5.4}{18} = 0.60 mol，m(H) = 0.60 g",
+          "m(O) = 4.6 - 2.4 - 0.60 = 1.6 g，n(O) = \\frac{1.6}{16} = 0.10 mol",
+          "n(C) 与 n(H) 与 n(O) 之比 = 0.20 与 0.60 与 0.10 = 2 与 6 与 1，最简式 C₂H₆O，式量 46，与摩尔质量相等"
+        ],
+        "answer": "分子式为 C₂H₆O"
+      },
+      "pitfalls": [
+        "n(H) 漏乘 2",
+        "未确认含氧就用差减法，或样品含氮卤素仍差减",
+        "最简式与分子式混淆，不结合摩尔质量定倍数",
+        "燃烧不完全生成 CO 时碳守恒形式改变"
+      ],
+      "variants": [
+        {
+          "question": "3.0 g 只含碳氢氧的有机物（摩尔质量 60 g·mol⁻¹）完全燃烧生成 CO₂ 4.4 g、H₂O 1.8 g，求分子式。",
+          "answer": "n(C) = 0.10 mol，n(H) = 0.20 mol，m(O) = 3.0 - 1.2 - 0.20 = 1.6 g 即 n(O) = 0.10 mol，比为 1 与 2 与 1，最简式 CH₂O（式量 30），倍数为 2，分子式 C₂H₄O₂",
+          "hint": "先求最简式再乘倍数"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "sampleMass",
+            "label": "样品质量",
+            "unit": "g"
+          },
+          {
+            "id": "co2Mass",
+            "label": "CO₂ 质量",
+            "unit": "g"
+          },
+          {
+            "id": "h2oMass",
+            "label": "H₂O 质量",
+            "unit": "g"
+          },
+          {
+            "id": "molarMass",
+            "label": "摩尔质量（可选）",
+            "unit": "g·mol⁻¹"
+          }
+        ],
+        "compute": "nC = mCO2 除以 44，nH = 2×mH2O 除以 18，mO=样品-12nC-nH，nO = mO 除以 16，比值化整得最简式，再按摩尔质量定倍数",
+        "outputs": [
+          "最简式",
+          "分子式"
+        ],
+        "guards": [
+          "mO 为负或接近零时分别提示数据矛盾或不含氧",
+          "比值化整须容忍测量误差并显示原始比"
+        ]
+      }
+    },
+    {
+      "id": "valence-electronegativity",
+      "title": "价电子与电负性",
+      "subtitle": "电子式、孤电子对、键的极性",
+      "group": "结构与晶体",
+      "difficulty": "高考重点",
+      "existingToolIds": [],
+      "principle": "价电子数决定成键与孤电子对：主族元素价电子数等于最外层电子数。分子中总价电子数减去成键电子数，余下成对分布为孤电子对，影响空间构型与键角。电负性衡量原子吸引电子能力，差值越大键的极性越强，一般差值大于约 1.7 倾向形成离子键。",
+      "formulas": [
+        {
+          "name": "孤电子对数",
+          "expression": "孤电子对数 = \\frac{中心原子价电子数 + 配位原子提供电子数 - 成键电子数}{2}",
+          "note": "氢、卤素各提供 1 个，氧、硫按 0 计（高中常用算法）"
+        },
+        {
+          "name": "电负性顺序（常用）",
+          "expression": "F > O > N > Cl > Br > I > S > C > H > 金属",
+          "note": "同周期从左到右增大，同主族从上到下减小"
+        }
+      ],
+      "steps": [
+        "数中心原子价电子数与配位原子提供电子数",
+        "算孤电子对数，结合成键数判断空间构型",
+        "比较电负性差判断键极性与电子偏向",
+        "键角比较时先看孤电子对排斥，再看电负性影响"
+      ],
+      "example": {
+        "question": "NH₃ 分子中氮原子的孤电子对数为多少？空间构型与键角特点如何？HCl 与 HBr 中哪种键极性更强？",
+        "solution": [
+          "氮价电子数为 5，3 个氢各提供 1 个，成键电子数为 6",
+          "孤电子对数 = \\frac{5 + 3 - 6}{2} = 1",
+          "3 个成键对加 1 个孤电子对，空间构型为三角锥形，孤电子对排斥使键角小于 109.5°，约为 107.3°",
+          "电负性 Cl 大于 Br，H 与 Cl 电负性差更大，HCl 键极性更强"
+        ],
+        "answer": "孤电子对 1 对，三角锥形，键角约 107.3°；HCl 键极性强于 HBr"
+      },
+      "pitfalls": [
+        "把价电子数与核外电子总数混淆",
+        "孤电子对计算中氧、硫提供电子数误计",
+        "电负性与金属性、非金属性概念混用",
+        "只看电负性差就断定离子键，忽略极化等例外"
+      ],
+      "variants": [
+        {
+          "question": "H₂O 中氧的孤电子对数为多少？键角与 NH₃ 相比如何？",
+          "answer": "孤电子对数 = \\frac{6 + 2 - 4}{2} = 2；两对孤电子对排斥更强，键角约 104.5°，小于 NH₃ 的 107.3°",
+          "hint": "孤电子对越多，键角被压缩越明显"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "centerValence",
+            "label": "中心原子价电子数",
+            "unit": ""
+          },
+          {
+            "id": "ligandElectrons",
+            "label": "配位原子提供电子数",
+            "unit": ""
+          },
+          {
+            "id": "bondElectrons",
+            "label": "成键电子数",
+            "unit": ""
+          }
+        ],
+        "compute": "孤电子对数 = (centerValence+ligandElectrons-bondElectrons) 除以 2，须为非负整数",
+        "outputs": [
+          "孤电子对数"
+        ],
+        "guards": [
+          "结果非整数时提示输入有误",
+          "电负性比较为规则表查询，不做数值拟合"
+        ]
+      }
+    },
+    {
+      "id": "crystal-melting-boiling",
+      "title": "晶体熔沸点比较",
+      "subtitle": "先分晶体类型，再比作用力",
+      "group": "结构与晶体",
+      "difficulty": "高考重点",
+      "existingToolIds": [],
+      "principle": "比较熔沸点先分晶体类型：一般共价晶体最高，离子晶体次之，分子晶体最低，金属晶体跨度大需单独看。同一类型内再比作用力强弱：离子晶体看晶格能（离子电荷越大、半径越小越强），分子晶体看分子间作用力（相对分子质量越大色散力越强，氢键额外增强），共价晶体看共价键强弱。",
+      "formulas": [
+        {
+          "name": "比较顺序（一般规律）",
+          "expression": "共价晶体 > 离子晶体 > 分子晶体",
+          "note": "金属晶体熔点跨度大，如钨极高、汞为液体，须具体判断"
+        },
+        {
+          "name": "晶格能趋势",
+          "expression": "离子电荷越大、离子半径越小，晶格能越大，熔点越高",
+          "note": "如 MgO 熔点高于 NaCl"
+        },
+        {
+          "name": "分子间作用力趋势",
+          "expression": "组成结构相似时相对分子质量越大，沸点越高；含氢键者显著升高",
+          "note": "如 I₂ > Br₂ > Cl₂，HF 沸点反常高"
+        }
+      ],
+      "steps": [
+        "先判断每种物质的晶体类型",
+        "不同类型按一般顺序比较，金属晶体单独查",
+        "同为离子晶体比离子电荷与半径",
+        "同为分子晶体比相对分子质量与氢键",
+        "写结论时给出理由链，不只给顺序"
+      ],
+      "example": {
+        "question": "比较 MgO、NaCl、I₂、Cl₂ 的熔点高低并说明理由。",
+        "solution": [
+          "MgO 与 NaCl 为离子晶体，I₂ 与 Cl₂ 为分子晶体，离子晶体熔点整体高于分子晶体",
+          "Mg²⁺ 与 O²⁻ 电荷数均为 2 且半径较小，晶格能大于 NaCl，MgO 熔点高于 NaCl",
+          "I₂ 相对分子质量大于 Cl₂，分子间作用力更强，I₂ 熔点高于 Cl₂"
+        ],
+        "answer": "熔点 MgO > NaCl > I₂ > Cl₂"
+      },
+      "pitfalls": [
+        "不分晶体类型直接比相对分子质量",
+        "把分子内共价键强弱当作分子晶体熔沸点决定因素",
+        "忽略氢键使 HF、H₂O、NH₃ 沸点反常升高",
+        "金属晶体一概而论，忽略汞等低熔点金属"
+      ],
+      "variants": [
+        {
+          "question": "比较 HF、HCl、HBr 的沸点高低。",
+          "answer": "HF 分子间有氢键沸点最高；HCl 与 HBr 无氢键，HBr 相对分子质量大、分子间作用力强，故沸点 HF > HBr > HCl",
+          "hint": "先看氢键，再看相对分子质量"
+        }
+      ],
+      "logicSpec": {
+        "inputs": [
+          {
+            "id": "substances",
+            "label": "待比较物质及其晶体类型",
+            "unit": ""
+          }
+        ],
+        "compute": "规则引擎：先按晶体类型排序，同类型内按晶格能趋势或分子间作用力趋势排序，输出顺序与理由",
+        "outputs": [
+          "熔沸点顺序",
+          "理由链"
+        ],
+        "guards": [
+          "金属晶体与例外情形须标注需查具体数据",
+          "不得把一般规律表述为绝对结论"
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "existingToolsAudited": 18,
+    "existingModes": 51,
+    "calcTopics": 12,
+    "examples": 12,
+    "variants": 12,
+    "formulas": 30
+  }
+}
