@@ -26,6 +26,7 @@ import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Calculate
 import androidx.compose.material.icons.filled.CompareArrows
 import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Factory
 import androidx.compose.material.icons.filled.Functions
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Science
@@ -60,7 +61,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
     val searchResults = remember(query, ChemData.compounds.size, ChemData.reactions.size) {
         searchSubstances(query, limit = 8)
     }
-    // 功能分类宫格（8 大类，一眼分清）：物质中心/反应/实验3D/专题/计算/题库/周期表/考点全覆盖
+    // 功能分类宫格（9 大类，一眼分清）：物质中心/反应/实验3D/工业反应/专题/计算/题库/周期表/考点全覆盖
     val entries = listOf(
         GridEntry("物质中心", "${ChemData.compounds.size} 种物质 · 全部反应", Icons.Filled.Science,
             listOf(Color(0xFF0D9488), Color(0xFF2DD4BF)), Route.SubstanceHub),
@@ -68,6 +69,8 @@ fun HomeScreen(navigate: (Route) -> Unit) {
             listOf(Color(0xFF7C3AED), Color(0xFFC084FC)), Route.Reactions),
         GridEntry("实验 3D", "${ChemData.experiments.size} 实验装置 · 虚拟模拟", Icons.Outlined.Biotech,
             listOf(Color(0xFF2563EB), Color(0xFF38BDF8)), Route.Experiment3DHub),
+        GridEntry("工业反应", "${IndustrialData.themes.size} 主题 · 流程题/3D全过程", Icons.Filled.Factory,
+            listOf(Color(0xFFEA580C), Color(0xFFF59E0B)), Route.IndustrialHub),
         GridEntry("专题精讲", "价电子·晶体·平衡·有机·计算", Icons.AutoMirrored.Filled.MenuBook,
             listOf(Color(0xFFB45309), Color(0xFFF59E0B)), Route.TopicHub),
         GridEntry("计算工具", "18 个工具 · 公式速查", Icons.Filled.Calculate,
@@ -157,7 +160,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
         }
         item {
             Column(Modifier.padding(horizontal = 20.dp)) {
-                SectionTitle("功能分类", trailing = "8 大类")
+                SectionTitle("功能分类", trailing = "9 大类")
                 Spacer(Modifier.height(12.dp))
                 entries.chunked(2).forEach { rowEntries ->
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {

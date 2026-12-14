@@ -9,6 +9,7 @@ import android.content.res.AssetManager
 import android.util.Log
 import com.tifen.chem.buildSceneComponents
 import com.tifen.chem.lerpHex
+import com.tifen.chem.shortSceneLabel
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.max
@@ -1381,9 +1382,9 @@ fun buildExperimentScene(
         // 仪器标签（广告牌 + 引线）
         val labelY = comp.pos.y + labelHeight(comp.kind) * comp.scale
         scene.labels.add(GlLabel(
-            text = comp.name,
+            text = shortSceneLabel(comp.name),
             anchor = Vec3(comp.pos.x, labelY, comp.pos.z),
-            heightWorld = 0.26f,
+            heightWorld = 0.24f,
             style = GlLabel.STYLE_PILL,
             compId = comp.id,
             leaderTo = Vec3(comp.pos.x, comp.pos.y + 1.05f * comp.scale, comp.pos.z)

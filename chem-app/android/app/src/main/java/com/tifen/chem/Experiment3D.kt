@@ -417,6 +417,36 @@ fun Experiment3DScreen(id: String) {
             }
         }
         item {
+            // 3D 下方全过程详情解析：仪器作用/步骤/产物/考场可能问题（模型只留简标）
+            val detailSteps = remember(item.id, config.template) {
+                experimentProcessSteps(item, config)
+            }
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                ProcessDetailSection(
+                    title = "全过程详情解析",
+                    steps = detailSteps,
+                    activeStep = min(step, detailSteps.size - 1),
+                    onStepSelect = { step = it; syncProgress() }
+                )
+                PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
+                    Column {
+                        Text("仪器作用速查", color = Palette.Mint, fontSize = 16.sp,
+                            fontWeight = FontWeight.ExtraBold)
+                        Spacer(Modifier.height(8.dp))
+                        experimentApparatusGuide(item).forEach { (name, function) ->
+                            Row(Modifier.padding(vertical = 3.dp)) {
+                                Text(name, color = Palette.TextMain, fontSize = 14.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    modifier = Modifier.weight(0.42f))
+                                Text(function, color = Palette.Muted, fontSize = 13.sp,
+                                    lineHeight = 19.sp, modifier = Modifier.weight(0.58f))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        item {
             PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text("参数调节 · 实时读数", color = Palette.Mint, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)

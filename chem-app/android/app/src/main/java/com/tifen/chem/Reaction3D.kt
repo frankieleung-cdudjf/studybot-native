@@ -285,7 +285,7 @@ fun Reaction3DEntryCard(
     Spacer(Modifier.size(2.dp))
     Box(Modifier.fillMaxWidth()) {
         Text(
-            "课本方程式与高考偏门反应均已落实 3D 入口；画质/帧率可在设置中调节防发烫。",
+            "课本方程式与高考偏门反应均已落实 3D 入口；3D 下方有仪器作用/步骤/产物/考场问题全过程详情解析，画质/帧率可调节防发烫。",
             color = Palette.Faint, fontSize = 12.sp, lineHeight = 17.sp
         )
     }

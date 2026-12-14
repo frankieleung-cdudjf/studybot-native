@@ -77,6 +77,9 @@ sealed interface Route {
     data class SubstanceDetail(val key: String) : Route
     data class ReactionDetail(val equation: String, val condition: String) : Route
     data object QuestionBank : Route
+    data object IndustrialHub : Route
+    data class IndustrialTheme(val id: String) : Route
+    data class IndustrialQuestion(val id: String) : Route
     data object Settings : Route
     data class MoleculeDetail(val id: String) : Route
     data class VirtualSim(val id: String) : Route
@@ -101,6 +104,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         ChemData.load(this)
+        IndustrialData.load(this)
         Favorites.init(this)
         ProgressStore.init(this)
         AppSettings.init(this)
@@ -119,6 +123,7 @@ fun ChemApp() {
     val context = LocalContext.current
     LaunchedEffect(Unit) {
         ChemData.load(context)
+        IndustrialData.load(context)
         Favorites.init(context)
         ProgressStore.init(context)
         AppSettings.init(context)
@@ -147,6 +152,7 @@ fun ChemApp() {
         is Route.MoleculeDetail, is Route.VirtualSim, is Route.Experiment3D -> Route.Experiments
         Route.TopicHub, is Route.TopicDetail, Route.Reactions, is Route.ReactionDetail,
         Route.QuestionBank, Route.Calculator, Route.Formulas, Route.Knowledge,
+        Route.IndustrialHub, is Route.IndustrialTheme, is Route.IndustrialQuestion,
         Route.Settings -> Route.Home
         else -> if (isTabRoot) current else Route.Home
     }
@@ -210,6 +216,9 @@ fun ChemApp() {
                     is Route.SubstanceDetail -> SubstanceDetailScreen(route.key, navigate)
                     is Route.ReactionDetail -> ReactionDetailScreen(route.equation, route.condition, navigate)
                     Route.QuestionBank -> QuestionBankScreen()
+                    Route.IndustrialHub -> IndustrialHubScreen(navigate)
+                    is Route.IndustrialTheme -> IndustrialThemeScreen(route.id, navigate)
+                    is Route.IndustrialQuestion -> IndustrialQuestionScreen(route.id, navigate)
                     Route.Settings -> SettingsScreen(navigate)
                     is Route.TopicDetail -> TopicDetailScreen(route.id, navigate)
                     is Route.MoleculeDetail -> MoleculeDetailScreen(route.id)
@@ -238,6 +247,9 @@ private fun routeTitle(route: Route): String = when (route) {
     is Route.SubstanceDetail -> "物质中心"
     is Route.ReactionDetail -> "反应详情"
     Route.QuestionBank -> "题库"
+    Route.IndustrialHub -> "工业反应"
+    is Route.IndustrialTheme -> "工业反应"
+    is Route.IndustrialQuestion -> "工业流程题"
     Route.Settings -> "设置"
     is Route.TopicDetail -> "专题精讲"
     is Route.MoleculeDetail -> "3D 模型详情"
