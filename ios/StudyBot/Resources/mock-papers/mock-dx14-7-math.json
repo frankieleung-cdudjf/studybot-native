@@ -1,0 +1,710 @@
+{
+ "answerNote": "原文件无参考答案，25题均为独立求解后自做答案并逐题复核。未录入题说明：题型2第3题钝角最大边$c$取6或6.5均成立、题型3第4题等边与等腰两选项同真、题型3第5题A与C两选项同真，均按多解跳过；其余未录入为超过每文件25题上限的取舍。本文件无正、余弦定理证明思路题，零题考点未命中，未强行打标。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx14-7-math",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\cos C=-\\cos(A+B)=-\\frac{1}{3}$，由余弦定理$c^{2}=a^{2}+b^{2}-2ab\\cos C=9+4+4=17$，故$c=\\sqrt{17}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-01",
+   "no": "1",
+   "options": [
+    "$4$",
+    "$\\sqrt{15}$",
+    "$3$",
+    "$\\sqrt{17}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022·高一课时练习）在$\\triangle ABC$中，$a,b,c$分别为角$A,B,C$的对边，若$a=3,b=2,\\cos(A+B)=\\frac{1}{3}$，则$c=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "诱导公式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$BC^{2}=AB^{2}+AC^{2}-2\\cdot AB\\cdot AC\\cos A=1+4-\\frac{10}{3}=\\frac{5}{3}$，故$BC=\\frac{\\sqrt{15}}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-02",
+   "no": "2",
+   "options": [
+    "$1$",
+    "$\\frac{\\sqrt{5}}{2}$",
+    "$\\frac{\\sqrt{5}}{3}$",
+    "$\\frac{\\sqrt{15}}{3}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2024上·云南玉溪·高二统考期末）在$\\triangle ABC$中，$AB=1,AC=2,\\cos A=\\frac{5}{6}$，则$BC=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$c^{2}=4+16-2\\cdot2\\cdot4\\cdot\\frac{1}{4}=16$，$c=4$，周长为$2+4+4=10$。",
+   "answer": "B",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-03",
+   "no": "3",
+   "options": [
+    "9",
+    "10",
+    "12",
+    "14"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022下·河南郑州·高一统考期中）已知$\\triangle ABC$中，角$A,B,C$所对的边分别为$a,b,c$。若$a=2,b=4,\\cos C=\\frac{1}{4}$，则$\\triangle ABC$的周长为（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "周长"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由余弦定理$7=9+c^{2}-2\\cdot3c\\cos60^{\\circ}$，得$c^{2}-3c+2=0$，解得$c=1$或$c=2$，两解均可构成三角形。",
+   "answer": "C",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-04",
+   "no": "4",
+   "options": [
+    "1",
+    "2",
+    "1或2",
+    "2或3"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023下·安徽滁州·高一阶段练习）在$\\triangle ABC$中，$a=3,b=\\sqrt{7},B=60^{\\circ}$，则$c$等于（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "解的个数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$a=5k,b=6k,c=7k$，$\\cos C=\\frac{25k^{2}+36k^{2}-49k^{2}}{2\\cdot5k\\cdot6k}=\\frac{1}{5}$，故$\\sin C=\\frac{2\\sqrt{6}}{5}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-05",
+   "no": "5",
+   "options": [
+    "$\\frac{5}{7}$",
+    "$\\frac{19}{35}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{2\\sqrt{6}}{5}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021下·福建泉州·高一阶段练习）已知$\\triangle ABC$的内角$A,B,C$所对的边分别为$a,b,c$，若$a:b:c=5:6:7$，则$\\sin C=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论",
+    "边长比例"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$BC=x$，则$AC=\\sqrt{2}x$。由余弦定理$\\cos A=\\frac{4+2x^{2}-x^{2}}{4\\sqrt{2}x}$，面积$S=\\frac{1}{2}\\cdot2\\cdot\\sqrt{2}x\\sin A$，化简得$S^{2}=4-\\frac{(x^{2}-4)^{2}}{4}$，当$x=2$时$S$最大，为$2$。",
+   "answer": "C",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "三角形面积公式体系",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-dx14-7-math-06",
+   "no": "6",
+   "options": [
+    "$\\frac{3\\sqrt{2}}{2}$",
+    "4",
+    "2",
+    "$2\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023下·黑龙江大庆·高一阶段练习）满足条件$AB=2,AC=\\sqrt{2}BC$的三角形$ABC$的面积的最大值是（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "面积最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "最大角对边为$6k$，其余弦值为$\\frac{16k^{2}+25k^{2}-36k^{2}}{2\\cdot4k\\cdot5k}=\\frac{1}{8}$。",
+   "answer": "$\\frac{1}{8}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "判断三角形的形状"
+   ],
+   "id": "mock-dx14-7-math-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 5,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021上·天津河西·高三统考期中）记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，若$a:b:c=4:5:6$，则三个内角中最大角的余弦值为____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论",
+    "最大角"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$c^{2}=6+(1+\\sqrt{3})^{2}-2\\sqrt{6}(1+\\sqrt{3})\\cos45^{\\circ}=4$，故$c=2$。再由$\\cos A=\\frac{b^{2}+c^{2}-a^{2}}{2bc}=\\frac{1}{2}$，得$\\angle A=60^{\\circ}$。",
+   "answer": "$c=2,\\angle A=60^{\\circ}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-dx14-7-math-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 10,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023·全国·高一课堂例题）在$\\triangle ABC$中，已知$a=\\sqrt{6},b=1+\\sqrt{3},\\angle C=45^{\\circ}$，求$c$和$\\angle A$。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "解三角形"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理$\\sin A=2\\sin B\\cos C$，而$\\sin A=\\sin(B+C)=\\sin B\\cos C+\\cos B\\sin C$，得$\\sin(C-B)=0$，故$B=C$，为等腰三角形。",
+   "answer": "B",
+   "checkpointTags": [
+    "正弦定理",
+    "判断三角形的形状",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "id": "mock-dx14-7-math-09",
+   "no": "9",
+   "options": [
+    "钝角三角形",
+    "等腰三角形",
+    "直角三角形",
+    "锐角三角形"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2020上·江西·高二阶段练习）在$\\triangle ABC$中，$a,b,c$分别是内角$A,B,C$的对边，若$a=2b\\cos C$，则$\\triangle ABC$的形状是（　）",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "判断形状"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "边长与对应高成反比，三边之比为$7:15:20$。最大边满足$7^{2}+15^{2}=274<20^{2}$，故最大角为钝角，为钝角三角形。",
+   "answer": "C",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "判断三角形的形状",
+    "三角形面积公式体系"
+   ],
+   "id": "mock-dx14-7-math-10",
+   "no": "10",
+   "options": [
+    "锐角三角形",
+    "直角三角形",
+    "钝角三角形",
+    "不存在这样的三角形"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021上·四川成都·高三阶段练习）$\\triangle ABC$中三边上的高依次为$\\frac{1}{7},\\frac{1}{15},\\frac{1}{20}$，则$\\triangle ABC$为（　）",
+   "subject": "数学",
+   "tags": [
+    "面积法",
+    "判断形状"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a^{2}+b^{2}-c^{2}<0$等价于$\\cos C<0$，即$C$为钝角，可推出三角形为钝角三角形；反之钝角也可能是$A$或$B$，故为充分不必要条件。",
+   "answer": "A",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "判断三角形的形状",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-11",
+   "no": "11",
+   "options": [
+    "充分不必要条件",
+    "必要不充分条件",
+    "充要条件",
+    "既不充分也不必要条件"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022上·全国·高三校联考开学考试）已知$\\triangle ABC$的内角$A,B,C$的对边分别是$a,b,c$，则“$a^{2}+b^{2}-c^{2}<0$”是“$\\triangle ABC$是钝角三角形”的（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论",
+    "充分必要条件"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos C=\\frac{\\sqrt{3}}{2}$，$C=30^{\\circ}$；由正弦定理$a:b=1:\\sqrt{3}$。设$b=\\sqrt{3}a$，代入$c^{2}=a^{2}+b^{2}-2ab\\cos C$得$3=a^{2}$，$a=\\sqrt{3},b=3$，周长为$3+2\\sqrt{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-12",
+   "no": "12",
+   "options": [
+    "$3+3\\sqrt{3}$",
+    "$2\\sqrt{3}$",
+    "$3+2\\sqrt{3}$",
+    "$3+\\sqrt{3}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023上·河南平顶山·高二校联考期中）已知$a,b,c$分别为$\\triangle ABC$三个内角$A,B,C$的对边，$\\sin A:\\sin B=1:\\sqrt{3},c=2\\cos C=\\sqrt{3}$，则$\\triangle ABC$的周长为（　）",
+   "subject": "数学",
+   "tags": [
+    "边角互化",
+    "周长"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理边角互化得$b(2b+a)+(2a+b)a=2c^{2}$，即$a^{2}+b^{2}-c^{2}=-ab$，故$\\cos C=-\\frac{1}{2}$，$C=\\frac{2\\pi}{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "id": "mock-dx14-7-math-13",
+   "no": "13",
+   "options": [
+    "$\\frac{\\pi}{6}$",
+    "$\\frac{\\pi}{3}$",
+    "$\\frac{2\\pi}{3}$",
+    "$\\frac{5\\pi}{6}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023上·广东阳江·高三阶段练习）在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，且$b(2\\sin B+\\sin A)+(2a+b)\\sin A=2c\\sin C$，则$C=$（　）",
+   "subject": "数学",
+   "tags": [
+    "边角互化",
+    "余弦定理推论"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$b^{2}=16+3-2\\cdot4\\cdot\\sqrt{3}\\cos30^{\\circ}=7$，$b=\\sqrt{7}$。由正弦定理$\\sin C=\\frac{c\\sin B}{b}=\\frac{\\sqrt{21}}{14}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-14",
+   "no": "14",
+   "options": [
+    "$\\frac{\\sqrt{21}}{14}$",
+    "$\\frac{\\sqrt{11}}{14}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{\\sqrt{3}}{4}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021上·黑龙江双鸭山·高二开学考试）在$\\triangle ABC$中，内角$A,B,C$所对的边为$a,b,c$，若$a=4,c=\\sqrt{3},B=30^{\\circ}$，则$\\sin C$的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "正弦定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos B=\\frac{a^{2}+c^{2}-b^{2}}{2ac}=\\frac{2}{\\sqrt{5}}$。设$BM=x$，在$\\triangle BCM$中由余弦定理$x^{2}=9+x^{2}-6x\\cos B$，得$x=\\frac{3\\sqrt{5}}{4}$，故$AM=3\\sqrt{5}-x=\\frac{9\\sqrt{5}}{4}$，比值为$\\frac{3}{4}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-dx14-7-math-15",
+   "no": "15",
+   "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{2}{3}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2020·吉林·校联考模拟预测）在$\\triangle ABC$中，内角$A,B,C$所对的边分别为$a,b,c$，且$a=3,b=3\\sqrt{2},c=3\\sqrt{5}$。若点$M$在$AB$边上，且$BM=CM$，则$\\frac{AM}{AB}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "等腰三角形"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$b^{2}=a^{2}+c^{2}-2ac\\cos\\frac{\\pi}{3}=a^{2}+c^{2}-ac$，结合$b^{2}=ac$得$(a-c)^{2}=0$，$a=c$，故$A=B=\\frac{\\pi}{3}$，$\\sin A=\\frac{\\sqrt{3}}{2}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "等比中项与等比数列的性质",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-16",
+   "no": "16",
+   "options": [
+    "0",
+    "$\\frac{1}{2}$",
+    "$\\frac{\\sqrt{2}}{2}$",
+    "$\\frac{\\sqrt{3}}{2}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021下·江苏南通·高一统考阶段练习）在$\\triangle ABC$中，角$A,B,C$所对的边的长分别为$a,b,c$，若$B=\\frac{\\pi}{3},b^{2}=ac$，则$\\sin A=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "等比中项"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "整理得$b^{2}+c^{2}-a^{2}=\\sqrt{2}bc$，故$\\cos A=\\frac{\\sqrt{2}}{2}$，$A=45^{\\circ}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-17",
+   "no": "17",
+   "options": [
+    "$135^{\\circ}$",
+    "$60^{\\circ}$或$120^{\\circ}$",
+    "$45^{\\circ}$",
+    "$135^{\\circ}$或$45^{\\circ}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022·高一课时练习）在$\\triangle ABC$中，$a,b,c$分别是角$A,B,C$的对边，若$a^{2}-b^{2}=c^{2}-\\sqrt{2}bc$，则角$A$等于（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "中间角对边为$7$，其余弦值为$\\frac{25+64-49}{2\\cdot5\\cdot8}=\\frac{1}{2}$，中间角为$60^{\\circ}$，故最大角与最小角之和为$120^{\\circ}=\\frac{2\\pi}{3}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "判断三角形的形状"
+   ],
+   "id": "mock-dx14-7-math-18",
+   "no": "18",
+   "options": [
+    "$\\frac{\\pi}{2}$",
+    "$\\frac{2\\pi}{3}$",
+    "$\\frac{3\\pi}{4}$",
+    "$\\frac{5\\pi}{6}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021下·江苏扬州·高一阶段练习）若$\\triangle ABC$的三条边长分别为$5,7,8$，则$\\triangle ABC$的最大角与最小角之和为（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论",
+    "内角和"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos A=\\frac{9+4-7}{2\\cdot3\\cdot2}=\\frac{1}{2}$，故$A=60^{\\circ}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-19",
+   "no": "19",
+   "options": [
+    "$30^{\\circ}$",
+    "$60^{\\circ}$",
+    "$45^{\\circ}$",
+    "$90^{\\circ}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 4,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023下·高一单元测试）在$\\triangle ABC$中，若$a=\\sqrt{7},b=3,c=2$，则$A=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$c=2$时$3^{2}>2^{2}+2^{2}$，为钝角三角形；$c=4$时$4^{2}>2^{2}+3^{2}$且$2+3>4$，为钝角三角形；$c=3$或$c=\\sqrt{10}$时三边平方均满足最大边平方小于另两边平方和，为锐角三角形。故选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "判断三角形的形状",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-20",
+   "no": "20",
+   "options": [
+    "2",
+    "3",
+    "$\\sqrt{10}$",
+    "4"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 6,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2021·高一课时练习）若$\\triangle ABC$为钝角三角形，且$a=2,b=3$，则边$c$的长度可以为（　）",
+   "subject": "数学",
+   "tags": [
+    "钝角三角形",
+    "三边关系"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a^{2}+c^{2}-b^{2}=2ac\\cos B$，代入得$2ac\\cos B\\tan B=\\sqrt{3}ac$，即$\\sin B=\\frac{\\sqrt{3}}{2}$，故$B=60^{\\circ}$或$120^{\\circ}$。",
+   "answer": "BD",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "解三角形与三角恒等变换的综合",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-21",
+   "no": "21",
+   "options": [
+    "$30^{\\circ}$",
+    "$60^{\\circ}$",
+    "$150^{\\circ}$",
+    "$120^{\\circ}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 6,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022·高一课时练习）在$\\triangle ABC$中，$a,b,c$为三个内角$A,B,C$的对边，若$(a^{2}+c^{2}-b^{2})\\tan B=\\sqrt{3}ac$，则角$B=$（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理推论",
+    "同角三角函数"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由余弦定理$a^{2}=b^{2}+c^{2}-2bc\\cos A$与已知式得$\\frac{c}{b}=1+2\\cos A>0$，故$A<\\frac{2\\pi}{3}$，排除$\\frac{3\\pi}{4}$；其余三个角均可取到相应的正的边长比并构成三角形，如$A=\\frac{\\pi}{4}$时$B=\\frac{\\pi}{8}$，$A=\\frac{7\\pi}{12}$时$B=\\frac{7\\pi}{24}$，$A=\\frac{\\pi}{6}$时$B=\\frac{\\pi}{12}$，均满足正弦定理的边比。故选BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-dx14-7-math-22",
+   "no": "22",
+   "options": [
+    "$\\frac{3\\pi}{4}$",
+    "$\\frac{\\pi}{4}$",
+    "$\\frac{7\\pi}{12}$",
+    "$\\frac{\\pi}{6}$"
+   ],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 6,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022下·湖北·高一校联考期中）在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，若$a^{2}=b^{2}+bc$，则角$A$可能等于（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "边长比"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由余弦定理$49=64+c^{2}-2\\cdot8c\\cos60^{\\circ}$，得$c^{2}-8c+15=0$，解得$c=3$或$c=5$，均满足三边关系。",
+   "answer": "3或5",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "id": "mock-dx14-7-math-23",
+   "no": "23",
+   "options": [],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 5,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023·高一课时练习）在$\\triangle ABC$中，角$A,B,C$所对边分别为$a,b,c$。若$a=8,b=7,B=60^{\\circ}$，则$c=$____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "两解"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$BC^{2}=16+52-2\\cdot4\\cdot2\\sqrt{13}\\cdot\\left(-\\frac{2\\sqrt{13}}{13}\\right)=84$，$BC=2\\sqrt{21}$。（2）由中线长关系$AB^{2}+AC^{2}=2AD^{2}+\\frac{BC^{2}}{2}$得$AD=\\sqrt{13}$。在$\\triangle ADC$中，$\\cos\\angle ADC=\\frac{13+21-52}{2\\cdot\\sqrt{13}\\cdot\\sqrt{21}}=-\\frac{3\\sqrt{273}}{91}$。",
+   "answer": "（1）$2\\sqrt{21}$；（2）$-\\frac{3\\sqrt{273}}{91}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-dx14-7-math-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 10,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2022上·陕西延安·高二统考期中）在$\\triangle ABC$中，$AB=4,AC=2\\sqrt{13},\\cos\\angle BAC=-\\frac{2\\sqrt{13}}{13}$，$D$为线段$BC$的中点。（1）求$BC$的长；（2）求$\\cos\\angle ADC$的值。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "中线"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由正弦定理$\\sin A=4\\sin C\\cos B$，而$\\sin A=\\sin(B+C)=\\sin B\\cos C+\\cos B\\sin C$，得$\\sin B\\cos C=3\\cos B\\sin C$；由$a=4c\\cos B$知$\\cos B\\ne0$，且$C\\ne90^{\\circ}$，两边同除$\\cos B\\cos C$得$\\tan B=3\\tan C$。（2）$\\cos B=\\frac{a^{2}+4-12}{4a}$，代入$a=8\\cos B$得$a=4$。于是$\\cos A=\\frac{12+4-16}{2\\cdot2\\sqrt{3}\\cdot2}=0$，$A=90^{\\circ}$，$BC=a=4$为外接圆直径，半径为$2$，面积为$4\\pi$。",
+   "answer": "（1）见解析；（2）$4\\pi$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-dx14-7-math-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-dx14-7-math",
+   "province": "全国",
+   "score": 10,
+   "source": "6.4.3第1课时余弦定理（分层作业）",
+   "stem": "（2023下·云南文山·高一统考期末）已知在$\\triangle ABC$中，角$A,B,C$的对边长分别是$a,b,c$，$a=4c\\cos B$。（1）证明：$\\tan B=3\\tan C$；（2）若$b=2\\sqrt{3},c=2$，求$\\triangle ABC$外接圆的面积。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "外接圆"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

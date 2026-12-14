@@ -1,0 +1,712 @@
+{
+ "answerNote": "原文件含答案与解析，25题逐题独立求解与原答案双验一致。零题打标口径：题型五中须设z=x+yi把模条件转化为坐标轨迹方程的4题打“复数与参数方程思想的联系 *”；仅把高考常见综合小题（共轭与模、实轴与虚部、相等与模、多结论综合）4题打“复数在高考中的常见题型归纳”，不因专题标题给全部题强行打标。其余未录入为超过25题上限的取舍。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx14-8-math",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$z+1=(\\mathrm{i}-1)(2+\\mathrm{i})=-3+\\mathrm{i}$，$z=-4+\\mathrm{i}$，虚部为$1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-01",
+   "no": "1",
+   "options": [
+    "-1",
+    "$\\mathrm{i}$",
+    "1",
+    "$-\\mathrm{i}$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025高三·全国·专题练习）若复数$z$满足$\\frac{z+1}{\\mathrm{i}-1}=2+\\mathrm{i}$，则$z$的虚部为（　）",
+   "subject": "数学",
+   "tags": [
+    "复数运算",
+    "虚部"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{2(1+\\mathrm{i})}{(1-\\mathrm{i})(1+\\mathrm{i})}=1+\\mathrm{i}$，$\\bar{z}=1-\\mathrm{i}$，虚部为$-1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-02",
+   "no": "2",
+   "options": [
+    "1",
+    "-1",
+    "$\\mathrm{i}$",
+    "$-\\mathrm{i}$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三下·江苏盐城·阶段练习）已知复数$z$满足$z=\\frac{2}{1-\\mathrm{i}}$，则复数$\\bar{z}$的虚部为（　）",
+   "subject": "数学",
+   "tags": [
+    "共轭复数",
+    "虚部"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=a+b\\mathrm{i}$，则$a-b\\mathrm{i}=\\frac{1}{2}\\sqrt{a^{2}+b^{2}}+3\\mathrm{i}$，得$b=-3$且$a=\\frac{1}{2}\\sqrt{a^{2}+9}$，解得$a=\\sqrt{3}$，故$z=\\sqrt{3}-3\\mathrm{i}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "共轭复数及其性质",
+    "复数在高考中的常见题型归纳"
+   ],
+   "id": "mock-dx14-8-math-03",
+   "no": "3",
+   "options": [
+    "$2+3\\mathrm{i}$",
+    "$1-2\\mathrm{i}$",
+    "$-3\\mathrm{i}$",
+    "$\\sqrt{3}-3\\mathrm{i}$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高一下·全国·课后作业）复数$z$满足$\\bar{z}=\\frac{1}{2}|z|+3\\mathrm{i}$，则$z=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复数相等",
+    "共轭与模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左端化为$\\frac{9a+2}{a^{2}+1}+\\frac{9-2a}{a^{2}+1}\\mathrm{i}$，由复数相等得$\\frac{9-2a}{a^{2}+1}=1$，解得$a=-4$或$a=2$，对应$b=-2$或$b=4$。逐项检验只有$|a+b|=6$恒成立；本题为单选题形式，正确选项为D。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-04",
+   "no": "4",
+   "options": [
+    "$b=a^{2}$",
+    "$b=2a$",
+    "$a=2b$",
+    "$|a+b|=6$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三下·河北邢台·阶段练习）已知$a,b\\in\\mathbf{R}$，且$\\frac{9-2\\mathrm{i}}{a-\\mathrm{i}}=b+\\mathrm{i}$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "复数相等",
+    "参数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左端$=ab+1+(a-b)\\mathrm{i}$，故$ab+1=2$且$a-b=0$，得$ab=1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-05",
+   "no": "5",
+   "options": [
+    "-3",
+    "-1",
+    "1",
+    "3"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025·贵州毕节·二模）已知$(a-\\mathrm{i})(b+\\mathrm{i})=2$，$a,b\\in\\mathbf{R}$，则$ab=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复数相等"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "该式化简为$2a+2+(4-a)\\mathrm{i}$，为实数须$4-a=0$，故$a=4$。",
+   "answer": "D",
+   "checkpointTags": [
+    "由复数分类求参数",
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-06",
+   "no": "6",
+   "options": [
+    "-2",
+    "2",
+    "-4",
+    "4"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三上·山东济宁·开学考试）已知$\\mathrm{i}$为虚数单位，若$\\frac{(3+\\mathrm{i})(a+2\\mathrm{i})}{1+\\mathrm{i}}$为实数，则实数$a$的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "复数分类",
+    "求参数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）虚部为零：$m^{2}+5m+6=0$，得$m=-2$或$-3$。（2）实部为零且虚部不为零：$m^{2}+m-6=0$且$m^{2}+5m+6\\ne0$，得$m=2$。（3）实部小于零且虚部大于零：$m^{2}+m-6<0$且$m^{2}+5m+6>0$，得$-2<m<2$。",
+   "answer": "（1）$m=-2$或$m=-3$；（2）$m=2$；（3）$-2<m<2$",
+   "checkpointTags": [
+    "由复数分类求参数",
+    "复数的代数形式与分类",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx14-8-math-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 10,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高一下·天津西青·阶段练习）已知复数$z=m^{2}+m-6+(m^{2}+5m+6)\\mathrm{i}$（$\\mathrm{i}$为虚数单位），求适合下列条件的实数$m$的值：（1）$z$为实数；（2）$z$为纯虚数；（3）若$z$在复平面内对应的点在第二象限，求$m$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "复数分类",
+    "象限"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=a+\\mathrm{i}$，则$m=a+\\frac{3a}{a^{2}+1}+\\left(1-\\frac{3}{a^{2}+1}\\right)\\mathrm{i}$。由虚部为零得$a^{2}=2$，代入实部得$m=\\pm2\\sqrt{2}$。",
+   "answer": "$\\pm2\\sqrt{2}$",
+   "checkpointTags": [
+    "由复数分类求参数",
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三下·上海·阶段练习）已知复数$z$的虚部为$1$，且$m=z+\\frac{3}{z}$为实数，则$m=$____。",
+   "subject": "数学",
+   "tags": [
+    "复数分类",
+    "除法"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）实部为零且虚部不为零：$m^{2}-2m=0$且$m^{2}+m-6\\ne0$，得$m=0$。（2）实部、虚部均小于零：$m^{2}-2m<0$且$m^{2}+m-6<0$，得$0<m<2$。",
+   "answer": "（1）$m=0$；（2）$0<m<2$",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "由复数分类求参数",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-09",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 10,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高二下·陕西咸阳·期中）已知复数$z=(m^{2}-2m)+(m^{2}+m-6)\\mathrm{i}$所对应的点分别在（1）虚轴上；（2）第三象限。试求以上实数$m$的值或取值范围。",
+   "subject": "数学",
+   "tags": [
+    "复平面",
+    "虚轴"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "$(2-\\mathrm{i})(m+\\mathrm{i})=2m+1+(2-m)\\mathrm{i}$，在实轴上须$m=2$。此时$\\frac{2\\mathrm{i}}{1-\\mathrm{i}}=-1+\\mathrm{i}$，虚部为$1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "复数的乘、除法运算",
+    "复数在高考中的常见题型归纳"
+   ],
+   "id": "mock-dx14-8-math-10",
+   "no": "10",
+   "options": [
+    "1",
+    "$\\mathrm{i}$",
+    "-1",
+    "$-\\mathrm{i}$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2024·安徽马鞍山·一模）已知$\\mathrm{i}$为虚数单位，$m\\in\\mathbf{R}$，若复数$(2-\\mathrm{i})(m+\\mathrm{i})$在复平面内对应的点位于实轴上，则复数$\\frac{m\\mathrm{i}}{1-\\mathrm{i}}$的虚部为（　）",
+   "subject": "数学",
+   "tags": [
+    "实轴",
+    "虚部"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z_{1}+z_{2}=2028+(2a-2024)\\mathrm{i}$，虚部为零得$a=1012$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的加、减法运算",
+    "复平面与复数的点表示",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-11",
+   "no": "11",
+   "options": [
+    "1010",
+    "1011",
+    "1012",
+    "1013"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高一下·全国·课后作业）已知复数$z_{1}=5-2024\\mathrm{i},z_{2}=2023+2a\\mathrm{i}$（$a\\in\\mathbf{R}$），若$z_{1}+z_{2}$所对应的点在实轴上，则$a$的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "复数加法",
+    "实轴"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=x+y\\mathrm{i}$这一参数表示代入模条件，得$\\sqrt{(x+4)^{2}+(y-3)^{2}}=2$，平方即得轨迹方程。",
+   "answer": "$(x+4)^{2}+(y-3)^{2}=4$",
+   "checkpointTags": [
+    "复数与参数方程思想的联系 *",
+    "复数与轨迹、几何综合",
+    "复数的模"
+   ],
+   "id": "mock-dx14-8-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高二下·上海松江·阶段练习）已知复数$z=x+y\\mathrm{i}$（$x,y\\in\\mathbf{R}$），且$|z+4-3\\mathrm{i}|=2$，则$x,y$满足的轨迹方程是____。",
+   "subject": "数学",
+   "tags": [
+    "轨迹",
+    "模"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=x+y\\mathrm{i}$，条件化为$(x-\\sqrt{3})^{2}+(y-1)^{2}=1$，对应点在圆心$(\\sqrt{3},1)$、半径$1$的圆上。$|z|$为该点到原点的距离，最大值为圆心到原点距离$2$加半径$1$，即$3$。",
+   "answer": "3",
+   "checkpointTags": [
+    "复数与参数方程思想的联系 *",
+    "复数与轨迹、几何综合",
+    "复数模的最值问题"
+   ],
+   "id": "mock-dx14-8-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高一下·安徽安庆·阶段练习）若复数$z$满足$|z-\\sqrt{3}-\\mathrm{i}|=1$（$\\mathrm{i}$为虚数单位），则$|z|$的最大值为____。",
+   "subject": "数学",
+   "tags": [
+    "轨迹",
+    "模的最值"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$(|z|-1)(|z|-2)=0$，得$|z|=1$或$|z|=2$，轨迹为以原点为圆心、半径分别为$1$和$2$的两个圆。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数与轨迹、几何综合",
+    "复数的模",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx14-8-math-14",
+   "no": "14",
+   "options": [
+    "一个圆",
+    "线段",
+    "两点",
+    "两个圆"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025高一·全国·专题练习）复数$z$满足$|z|^{2}-3|z|+2=0$，则复数$z$在复平面内对应的点$Z$的轨迹为（　）",
+   "subject": "数学",
+   "tags": [
+    "轨迹",
+    "模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=x+y\\mathrm{i}$代入模条件并平方，得$(x+1)^{2}+y^{2}=(x+3)^{2}+(y-2)^{2}$，化简得$x-y+3=0$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数与参数方程思想的联系 *",
+    "复数与轨迹、几何综合",
+    "复数的模"
+   ],
+   "id": "mock-dx14-8-math-15",
+   "no": "15",
+   "options": [
+    "$x-y+3=0$",
+    "$x+y+3=0$",
+    "$5x-2y+6=0$",
+    "$5x+2y+6=0$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025·江西赣州·一模）已知复数$z$满足$|z+1|=|z+3-2\\mathrm{i}|$，且$z$在复平面内对应的点为$(x,y)$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "轨迹方程",
+    "模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z_{2}=x+y\\mathrm{i}$，第二个条件化为$(x+4)^{2}+(y-3)^{2}=4$，$z_{2}$对应点在圆心$(-4,3)$、半径$2$的圆上；$z_{1}$对应点在单位圆上。两点距离最大值为圆心距$5$加两半径$1+2$，即$8$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数与参数方程思想的联系 *",
+    "复数与轨迹、几何综合",
+    "复数模的最值问题"
+   ],
+   "id": "mock-dx14-8-math-16",
+   "no": "16",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025·辽宁·模拟预测）已知复数$z_{1},z_{2}$分别满足$|z_{1}|=1,|\\mathrm{i}z_{2}+3+4\\mathrm{i}|=2$，则$|z_{1}-z_{2}|$的最大值为（　）",
+   "subject": "数学",
+   "tags": [
+    "轨迹",
+    "模的最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{2+\\mathrm{i}}{5}=\\frac{2}{5}+\\frac{1}{5}\\mathrm{i}$，实部、虚部均大于零，在第一象限。",
+   "answer": "A",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-17",
+   "no": "17",
+   "options": [
+    "第一象限",
+    "第二象限",
+    "第三象限",
+    "第四象限"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三下·黑龙江·阶段练习）复数$z=\\frac{1}{2-\\mathrm{i}}$在复平面上所对应的点在（　）",
+   "subject": "数学",
+   "tags": [
+    "复平面",
+    "除法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=a+b\\mathrm{i}$，$a<0,b>0$。$\\mathrm{i}^{2025}=\\mathrm{i}$，$z\\mathrm{i}=-b+a\\mathrm{i}$，实部、虚部均小于零，在第三象限。",
+   "answer": "C",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx14-8-math-18",
+   "no": "18",
+   "options": [
+    "第一象限",
+    "第二象限",
+    "第三象限",
+    "第四象限"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025·辽宁锦州·二模）在复平面内，复数$z$对应的点在第二象限，则复数$z\\cdot\\mathrm{i}^{2025}$对应的点在（　）",
+   "subject": "数学",
+   "tags": [
+    "象限",
+    "乘方周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "右端$=1+2\\mathrm{i}$，$z=\\frac{1+2\\mathrm{i}}{1-\\mathrm{i}}=\\frac{-1+3\\mathrm{i}}{2}$，共轭复数为$-\\frac{1}{2}-\\frac{3}{2}\\mathrm{i}$，对应点在第三象限。",
+   "answer": "C",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx14-8-math-19",
+   "no": "19",
+   "options": [
+    "第一象限",
+    "第二象限",
+    "第三象限",
+    "第四象限"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025·贵州·二模）已知$(1-\\mathrm{i})z=\\mathrm{i}^{9}+\\mathrm{i}^{8}+\\mathrm{i}^{5}$，则复数$z$的共轭复数在复平面内对应的点位于（　）",
+   "subject": "数学",
+   "tags": [
+    "共轭复数",
+    "象限"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{1+\\mathrm{i}}{1-2\\mathrm{i}}-\\mathrm{i}=-\\frac{1}{5}-\\frac{2}{5}\\mathrm{i}$，故$|z|=\\frac{\\sqrt{5}}{5}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-20",
+   "no": "20",
+   "options": [
+    "$\\frac{\\sqrt{5}}{5}$",
+    "$\\frac{2\\sqrt{5}}{5}$",
+    "$\\frac{\\sqrt{10}}{5}$",
+    "$\\frac{1}{5}$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025高三·全国·专题练习）已知复数$z$满足$(z+\\mathrm{i})(1-2\\mathrm{i})=1+\\mathrm{i}$，则$|z|=$（　）",
+   "subject": "数学",
+   "tags": [
+    "模",
+    "除法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "方程化为$(z-1)^{2}=-4$，两根为$1+2\\mathrm{i}$与$1-2\\mathrm{i}$，差的模为$|4\\mathrm{i}|=4$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的模",
+    "在复数范围内解实系数一元二次方程",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-21",
+   "no": "21",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025高三·全国·专题练习）设复数$z_{1},z_{2}$（$z_{1}\\ne z_{2}$）是方程$z(2-z)=5$的两个根，则$|z_{1}-z_{2}|=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复数方程",
+    "模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左端$=(m^{2}-1)-2m\\mathrm{i}$，由复数相等得$m^{2}-1=3$且$-2m=4$，$m=-2$，故$|2-2\\mathrm{i}|=2\\sqrt{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的模",
+    "复数在高考中的常见题型归纳"
+   ],
+   "id": "mock-dx14-8-math-22",
+   "no": "22",
+   "options": [
+    "$\\sqrt{2}$",
+    "2",
+    "$2\\sqrt{2}$",
+    "4"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三下·山西晋中·阶段练习）若$(m-\\mathrm{i})^{2}=3+4\\mathrm{i}$（$m\\in\\mathbf{R}$），则$|2+m\\mathrm{i}|=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复数相等",
+    "模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{\\mathrm{i}}{2-\\mathrm{i}}+\\mathrm{i}=-\\frac{1}{5}+\\frac{7}{5}\\mathrm{i}$，故$\\bar{z}=-\\frac{1}{5}-\\frac{7}{5}\\mathrm{i}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-23",
+   "no": "23",
+   "options": [
+    "$\\frac{1}{5}-\\frac{1}{5}\\mathrm{i}$",
+    "$-\\frac{1}{5}-\\frac{1}{5}\\mathrm{i}$",
+    "$\\frac{1}{5}-\\frac{7}{5}\\mathrm{i}$",
+    "$-\\frac{1}{5}-\\frac{7}{5}\\mathrm{i}$"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高三下·河南焦作·阶段练习）若$\\frac{\\mathrm{i}}{z-\\mathrm{i}}=2-\\mathrm{i}$，则$\\bar{z}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "共轭复数",
+    "除法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\mathrm{i}$。$z^{2025}=\\mathrm{i}$为纯虚数，A正确；$|z+\\mathrm{i}|=2$，B正确；$z\\bar{z}=1$，C错误；$\\bar{z}+z\\mathrm{i}=-1-\\mathrm{i}$，对应点在第三象限，D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "复数运算的综合问题",
+    "复数的模",
+    "复数在高考中的常见题型归纳"
+   ],
+   "id": "mock-dx14-8-math-24",
+   "no": "24",
+   "options": [
+    "$z^{2025}$是纯虚数",
+    "$|z+\\mathrm{i}|=2$",
+    "$z\\cdot\\bar{z}=-1$",
+    "在复平面内，复数$\\bar{z}+z\\cdot\\mathrm{i}$对应的点位于第三象限"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 6,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（24-25高一下·甘肃嘉峪关·阶段练习）已知复数$z=\\frac{1+\\mathrm{i}}{1-\\mathrm{i}}$，以下结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "复数综合",
+    "模与象限"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{4\\mathrm{i}}{1+\\mathrm{i}}=2+2\\mathrm{i}$，$\\bar{z}=2-2\\mathrm{i}$，$\\frac{z}{\\bar{z}}=\\frac{1+\\mathrm{i}}{1-\\mathrm{i}}=\\mathrm{i}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx14-8-math-25",
+   "no": "25",
+   "options": [
+    "$\\mathrm{i}$",
+    "$-\\mathrm{i}$",
+    "1",
+    "-1"
+   ],
+   "paperId": "mock-dx14-8-math",
+   "province": "全国",
+   "score": 4,
+   "source": "专题1.6复数（8大核心题型）",
+   "stem": "（2025高三·全国·专题练习）若$(1+\\mathrm{i})z=4\\mathrm{i}$，其中$\\mathrm{i}$为虚数单位，则$\\frac{z}{\\bar{z}}$等于（　）",
+   "subject": "数学",
+   "tags": [
+    "共轭复数",
+    "除法"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

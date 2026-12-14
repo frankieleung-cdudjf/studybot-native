@@ -1,5 +1,5 @@
 {
- "batch": "零题销账第1批合入（2026-12-14，Victoria 15:24同意）新增23套/233题（物理233；终查重剔除1题，印刷错误与多解跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1577套、结构化1570套/22677题，距25000差2323道。三镜像已同步。语文/地理零新增。",
+ "batch": "零题销账第2批合入（2026-12-14，Victoria 15:24同意）新增21套/344题（物理139、数学137、化学18、生物50；终查重剔除1题，印刷错误与多解跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1598套、结构化1591套/23021题，距25000差1979道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -48706,24 +48706,675 @@
    "title": "能源与可持续发展练习与应用",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "测量电阻的不同方法（练习题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-0-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库9题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "测量电阻的不同方法（练习题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 9,
+   "structure": {
+    "objective": 1,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dx14-0-physics.json",
+   "subject": "物理",
+   "title": "测量电阻的不同方法（练习题）",
+   "totalScore": 90,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第十一章 电路及其应用 单元检测（A卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-17-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库18题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第十一章 电路及其应用 单元检测（A卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 12,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx14-17-physics.json",
+   "subject": "物理",
+   "title": "第十一章 电路及其应用 单元检测（A卷）",
+   "totalScore": 108,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第十二章 电能 能量守恒定律 单元检测（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-18-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库18题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第十二章 电能 能量守恒定律 单元检测（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 13,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx14-18-physics.json",
+   "subject": "物理",
+   "title": "第十二章 电能 能量守恒定律 单元检测（B卷）",
+   "totalScore": 108,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "电学实验测量方法",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-19-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库12题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "电学实验测量方法",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 12,
+   "structure": {
+    "objective": 1,
+    "subjective": 11
+   },
+   "structuredFile": "mock-dx14-19-physics.json",
+   "subject": "物理",
+   "title": "电学实验测量方法",
+   "totalScore": 120,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "电场强度（第九章静电场·高考真题汇编）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx14-1-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "电场强度（第九章静电场·高考真题汇编）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 25,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx14-1-physics.json",
+   "subject": "物理",
+   "title": "电场强度（第九章静电场·高考真题汇编）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "全反射（专题4.2·举一反三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-2-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库14题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "全反射（专题4.2·举一反三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 14,
+   "structure": {
+    "objective": 11,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dx14-2-physics.json",
+   "subject": "物理",
+   "title": "全反射（专题4.2·举一反三）",
+   "totalScore": 70,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "互感和自感（第4节·题型分组基础练）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-3-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库11题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "互感和自感（第4节·题型分组基础练）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 11,
+   "structure": {
+    "objective": 11,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx14-3-physics.json",
+   "subject": "物理",
+   "title": "互感和自感（第4节·题型分组基础练）",
+   "totalScore": 44,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "估算法（高中物理竞赛经典方法大全·九）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-4-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库6题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "估算法（高中物理竞赛经典方法大全·九）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 2,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx14-4-physics.json",
+   "subject": "物理",
+   "title": "估算法（高中物理竞赛经典方法大全·九）",
+   "totalScore": 46,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "双星、三星问题（专题7.6）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-5-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库13题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "双星、三星问题（专题7.6）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 12,
+    "subjective": 1
+   },
+   "structuredFile": "mock-dx14-5-physics.json",
+   "subject": "物理",
+   "title": "双星、三星问题（专题7.6）",
+   "totalScore": 60,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "原子结构和波粒二象性（回归课本·复习与提高A、B组）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-6-physics",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库13题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "原子结构和波粒二象性（回归课本·复习与提高A、B组）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 0,
+    "subjective": 13
+   },
+   "structuredFile": "mock-dx14-6-physics.json",
+   "subject": "物理",
+   "title": "原子结构和波粒二象性（回归课本·复习与提高A、B组）",
+   "totalScore": 104,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "专题09概率",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-10-math",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题09概率",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 15,
+    "subjective": 10
+   },
+   "structuredFile": "mock-dx14-10-math.json",
+   "subject": "数学",
+   "title": "专题09概率",
+   "totalScore": 156,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第五章一元函数的导数及其应用（5.1导数的概念及其几何意义）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-11-math",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第五章一元函数的导数及其应用（5.1导数的概念及其几何意义）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 14,
+    "subjective": 11
+   },
+   "structuredFile": "mock-dx14-11-math.json",
+   "subject": "数学",
+   "title": "第五章一元函数的导数及其应用（5.1导数的概念及其几何意义）",
+   "totalScore": 130,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第九章统计（基础题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-20-math",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库13题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第九章统计（基础题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx14-20-math.json",
+   "subject": "数学",
+   "title": "第九章统计（基础题）",
+   "totalScore": 78,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "6.4.3第1课时余弦定理（分层作业）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-7-math",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "6.4.3第1课时余弦定理（分层作业）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx14-7-math.json",
+   "subject": "数学",
+   "title": "6.4.3第1课时余弦定理（分层作业）",
+   "totalScore": 126,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "专题1.6复数（8大核心题型）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-8-math",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题1.6复数（8大核心题型）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx14-8-math.json",
+   "subject": "数学",
+   "title": "专题1.6复数（8大核心题型）",
+   "totalScore": 117,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "微专题玩转古典概型",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-9-math",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库24题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "微专题玩转古典概型",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 24,
+   "structure": {
+    "objective": 7,
+    "subjective": 17
+   },
+   "structuredFile": "mock-dx14-9-math.json",
+   "subject": "数学",
+   "title": "微专题玩转古典概型",
+   "totalScore": 199,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一上学期期末复习专题训练6——物质的量",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx14-12-chem",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库10题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一上学期期末复习专题训练6——物质的量",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 8,
+    "subjective": 2
+   },
+   "structuredFile": "mock-dx14-12-chem.json",
+   "subject": "化学",
+   "title": "高一上学期期末复习专题训练6——物质的量",
+   "totalScore": 56,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "专题47 有机物的合成与转化",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-13-chem",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库8题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题47 有机物的合成与转化",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 8,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx14-13-chem.json",
+   "subject": "化学",
+   "title": "专题47 有机物的合成与转化",
+   "totalScore": 32,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第3章第2节 DNA的结构",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-14-bio",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库9题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第3章第2节 DNA的结构",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 9,
+   "structure": {
+    "objective": 1,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dx14-14-bio.json",
+   "subject": "生物",
+   "title": "第3章第2节 DNA的结构",
+   "totalScore": 58,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "专题12 生物的进化（考点04 协同进化与生物多样性的形成）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-15-bio",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库25题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题12 生物的进化（考点04 协同进化与生物多样性的形成）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 22,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dx14-15-bio.json",
+   "subject": "生物",
+   "title": "专题12 生物的进化（考点04 协同进化与生物多样性的形成）",
+   "totalScore": 72,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "选择性必修1《稳态与调节》章末达标卷·人体的内环境与稳态",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx14-16-bio",
+   "note": "零题销账第2批合入（双验闸门，终查重后入库16题，印刷错误与多解跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "选择性必修1《稳态与调节》章末达标卷·人体的内环境与稳态",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 16,
+   "structure": {
+    "objective": 10,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx14-16-bio.json",
+   "subject": "生物",
+   "title": "选择性必修1《稳态与调节》章末达标卷·人体的内环境与稳态",
+   "totalScore": 90,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 311,
-   "structured": 4418
+   "papers": 313,
+   "structured": 4436
   },
   "数学": {
-   "papers": 358,
-   "structured": 5013
+   "papers": 364,
+   "structured": 5150
   },
   "物理": {
-   "papers": 391,
-   "structured": 4686
+   "papers": 401,
+   "structured": 4825
   },
   "生物": {
-   "papers": 299,
-   "structured": 4475
+   "papers": 302,
+   "structured": 4525
   },
   "英语": {
    "papers": 218,
@@ -48734,11 +49385,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1577,
+  "papers": 1598,
   "searchIndexEntries": 728,
-  "structuredPapers": 1570,
-  "structuredQuestions": 22677
+  "structuredPapers": 1591,
+  "structuredQuestions": 23021
  },
  "updatedAt": "2026-12-14",
- "version": 146
+ "version": 147
 }
