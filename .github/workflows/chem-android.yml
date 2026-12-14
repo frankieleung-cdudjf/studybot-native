@@ -1,0 +1,92 @@
+name: Chem Android (化境 ChemRealm)
+
+# 只构建独立化学 App 安卓端。触发路径限定 chem-app/android/，
+# 不碰 StudyBot 的 android/、ios/ 与 latest-v9 标签。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "chem-app/android/**"
+      - ".github/workflows/chem-android.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: chem-app/android
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools platforms;android-34 build-tools;34.0.0
+
+      - name: Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-chem-gradle-${{ hashFiles('chem-app/android/**/*.gradle*', 'chem-app/android/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-chem-gradle-
+
+      # 数据文件由 chem-app/shared/chem-data.json 提供，构建前同步到 assets，
+      # 保证 APK 内始终是最新真数据（本地占位文件会被覆盖）。
+      - name: Sync chem data into assets
+        run: |
+          if [ -f ../shared/chem-data.json ]; then
+            cp ../shared/chem-data.json app/src/main/assets/chem-data.json
+            echo "synced chem-data.json: $(stat -c%s app/src/main/assets/chem-data.json) bytes"
+          else
+            echo "shared/chem-data.json not found, keep bundled assets"
+          fi
+
+      - name: Build release APK
+        run: ./gradlew assembleRelease --stacktrace
+
+      - name: APK info
+        id: apk
+        run: |
+          APK=$(ls app/build/outputs/apk/release/*.apk | head -n 1)
+          echo "path=$APK" >> "$GITHUB_OUTPUT"
+          echo "size=$(stat -c%s "$APK")" >> "$GITHUB_OUTPUT"
+          echo "sha256=$(sha256sum "$APK" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          ls -lh app/build/outputs/apk/release/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChemLab-apk
+          path: chem-app/android/app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
+
+      # 签名：release 用 debug keystore（app/build.gradle.kts 中 signingConfig = debug），
+      # 与仓库 android/ 一致。Release 标签 chem-latest 专属本 App，不碰 latest-v9。
+      - name: Publish GitHub Release (chem-latest)
+        uses: ncipollo/release-action@v1
+        with:
+          tag: chem-latest
+          name: 化境 ChemRealm Android
+          allowUpdates: true
+          makeLatest: false
+          artifacts: chem-app/android/app/build/outputs/apk/release/*.apk
+          body: |
+            化境 ChemRealm 安卓原生版（Kotlin + Jetpack Compose）。
+            包名 com.tifen.chem，版本 1.0.0。
+            APK 大小：${{ steps.apk.outputs.size }} 字节
+            SHA-256：${{ steps.apk.outputs.sha256 }}
+            签名：debug keystore。

@@ -1,0 +1,346 @@
+package com.tifen.chem
+
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.outlined.StarBorder
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
+
+object Palette {
+    val Bg = Color(0xFF0B141D)
+    val BgDeep = Color(0xFF08101A)
+    val Surface = Color(0xFF15222E)
+    val Surface2 = Color(0xFF1C2E3D)
+    val Stroke = Color(0xFF24384A)
+    val Teal = Color(0xFF2DD4BF)
+    val TealDeep = Color(0xFF0D9488)
+    val Mint = Color(0xFF5EEAD4)
+    val TextMain = Color(0xFFF2F7F9)
+    val Muted = Color(0xFF93A7B5)
+    val Faint = Color(0xFF64798A)
+    val Amber = Color(0xFFFBBF24)
+    val Red = Color(0xFFF87171)
+    val HeroGradient = Brush.linearGradient(
+        listOf(Color(0xFF0F766E), Color(0xFF14B8A6), Color(0xFF2DD4BF))
+    )
+    val CardGradient = Brush.linearGradient(
+        listOf(Color(0xFF1A2E3E), Color(0xFF14222F))
+    )
+}
+
+val ChemColorScheme = darkColorScheme(
+    primary = Palette.Teal,
+    onPrimary = Color(0xFF04211D),
+    secondary = Palette.Mint,
+    background = Palette.Bg,
+    onBackground = Palette.TextMain,
+    surface = Palette.Surface,
+    onSurface = Palette.TextMain,
+    surfaceVariant = Palette.Surface2,
+    onSurfaceVariant = Palette.Muted,
+    outline = Palette.Stroke,
+    error = Palette.Red
+)
+
+/** iOS 风按压缩放回弹：按下缩到 0.96，松手 spring 弹回。 */
+@Composable
+fun Modifier.pressScale(interaction: MutableInteractionSource): Modifier {
+    val pressed by interaction.collectIsPressedAsState()
+    val scale by animateFloatAsState(
+        targetValue = if (pressed) 0.96f else 1f,
+        animationSpec = spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "pressScale"
+    )
+    return this.scale(scale)
+}
+
+/** 可点击卡片（带按压回弹、无涟漪，贴近 iOS 质感）。 */
+@Composable
+fun PressableCard(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    corner: Int = 20,
+    brush: Brush = Palette.CardGradient,
+    contentPadding: PaddingValues = PaddingValues(16.dp),
+    content: @Composable () -> Unit
+) {
+    val interaction = remember { MutableInteractionSource() }
+    Box(
+        modifier = modifier
+            .pressScale(interaction)
+            .clip(RoundedCornerShape(corner.dp))
+            .background(brush)
+            .clickable(interactionSource = interaction, indication = null) { onClick() }
+            .padding(contentPadding)
+    ) { content() }
+}
+
+/** 列表错峰淡入上移入场。index 越大延迟越久（封顶，避免长列表等太久）。 */
+@Composable
+fun StaggeredIn(index: Int, content: @Composable () -> Unit) {
+    var shown by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        delay((index.coerceAtMost(12) * 45).toLong())
+        shown = true
+    }
+    val alpha by animateFloatAsState(
+        if (shown) 1f else 0f, tween(420), label = "stagAlpha"
+    )
+    val offsetY by animateFloatAsState(
+        if (shown) 0f else 28f,
+        spring(dampingRatio = 0.85f, stiffness = Spring.StiffnessLow),
+        label = "stagOffset"
+    )
+    Box(Modifier.graphicsLayer { this.alpha = alpha; translationY = offsetY }) { content() }
+}
+
+/** 圆角胶囊搜索框。 */
+@Composable
+fun CapsuleSearch(
+    value: String,
+    onValueChange: (String) -> Unit,
+    hint: String,
+    modifier: Modifier = Modifier
+) {
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(CircleShape)
+            .background(Palette.Surface2)
+            .padding(horizontal = 16.dp, vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(Icons.Filled.Search, contentDescription = "搜索", tint = Palette.Muted, modifier = Modifier.size(20.dp))
+        Box(Modifier.weight(1f).padding(horizontal = 10.dp, vertical = 12.dp)) {
+            if (value.isEmpty()) {
+                Text(hint, color = Palette.Faint, fontSize = 15.sp)
+            }
+            BasicTextField(
+                value = value,
+                onValueChange = onValueChange,
+                singleLine = true,
+                textStyle = TextStyle(color = Palette.TextMain, fontSize = 15.sp),
+                cursorBrush = SolidColor(Palette.Teal),
+                modifier = Modifier.fillMaxWidth()
+            )
+        }
+        if (value.isNotEmpty()) {
+            IconButton(onClick = { onValueChange("") }, modifier = Modifier.size(36.dp)) {
+                Icon(Icons.Filled.Clear, contentDescription = "清空", tint = Palette.Muted, modifier = Modifier.size(18.dp))
+            }
+        }
+    }
+}
+
+/** 胶囊筛选行（分类动态生成）。 */
+@Composable
+fun CategoryCapsules(
+    categories: List<String>,
+    selected: String,
+    onSelect: (String) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    LazyRow(
+        modifier = modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        contentPadding = PaddingValues(horizontal = 20.dp)
+    ) {
+        items(categories, key = { it }) { cat ->
+            val isSel = cat == selected
+            val interaction = remember { MutableInteractionSource() }
+            Box(
+                modifier = Modifier
+                    .pressScale(interaction)
+                    .clip(CircleShape)
+                    .background(
+                        if (isSel) Palette.HeroGradient
+                        else Brush.linearGradient(listOf(Palette.Surface2, Palette.Surface2))
+                    )
+                    .clickable(interactionSource = interaction, indication = null) { onSelect(cat) }
+                    .padding(horizontal = 16.dp, vertical = 9.dp)
+            ) {
+                Text(
+                    cat,
+                    color = if (isSel) Color(0xFF04211D) else Palette.Muted,
+                    fontSize = 14.sp,
+                    fontWeight = if (isSel) FontWeight.Bold else FontWeight.Normal
+                )
+            }
+        }
+    }
+}
+
+/** 收藏星标，切换时弹跳。 */
+@Composable
+fun FavStar(fav: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier) {
+    var bounce by remember { mutableStateOf(false) }
+    val scale by animateFloatAsState(
+        targetValue = if (bounce) 1.45f else 1f,
+        animationSpec = spring(
+            dampingRatio = Spring.DampingRatioHighBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        finishedListener = { bounce = false },
+        label = "favBounce"
+    )
+    IconButton(
+        onClick = { bounce = true; onToggle() },
+        modifier = modifier.size(44.dp)
+    ) {
+        Icon(
+            imageVector = if (fav) Icons.Filled.Star else Icons.Outlined.StarBorder,
+            contentDescription = if (fav) "取消收藏" else "收藏",
+            tint = if (fav) Palette.Amber else Palette.Faint,
+            modifier = Modifier.size(24.dp).scale(scale)
+        )
+    }
+}
+
+/** 难度星级（1~5）。 */
+@Composable
+fun LevelStars(level: Int) {
+    Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+        for (i in 1..5) {
+            Icon(
+                Icons.Filled.Star,
+                contentDescription = null,
+                tint = if (i <= level) Palette.Amber else Palette.Stroke,
+                modifier = Modifier.size(15.dp)
+            )
+        }
+    }
+}
+
+@Composable
+fun SectionTitle(title: String, modifier: Modifier = Modifier, trailing: String? = null) {
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(
+            Modifier.size(width = 4.dp, height = 18.dp)
+                .clip(RoundedCornerShape(2.dp))
+                .background(Palette.HeroGradient)
+        )
+        Spacer(Modifier.size(8.dp))
+        Text(title, color = Palette.TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+        if (trailing != null) {
+            Spacer(Modifier.weight(1f))
+            Text(trailing, color = Palette.Faint, fontSize = 13.sp)
+        }
+    }
+}
+
+/** 详情页信息区块。 */
+@Composable
+fun InfoBlock(title: String, body: String) {
+    if (body.isBlank()) return
+    Column(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
+        Text(title, color = Palette.Mint, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(4.dp))
+        Text(body, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 23.sp)
+    }
+}
+
+@Composable
+fun BulletBlock(title: String, items: List<String>, numbered: Boolean = false) {
+    if (items.isEmpty()) return
+    Column(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
+        Text(title, color = Palette.Mint, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(4.dp))
+        items.forEachIndexed { i, item ->
+            Row(Modifier.padding(vertical = 2.dp)) {
+                Text(
+                    if (numbered) "${i + 1}. " else "• ",
+                    color = Palette.Teal, fontSize = 15.sp, fontWeight = FontWeight.Bold
+                )
+                Text(item, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 23.sp)
+            }
+        }
+    }
+}
+
+@Composable
+fun TagChip(text: String, color: Color = Palette.Teal) {
+    Box(
+        Modifier.clip(CircleShape)
+            .background(color.copy(alpha = 0.16f))
+            .padding(horizontal = 10.dp, vertical = 4.dp)
+    ) {
+        Text(text, color = color, fontSize = 12.sp, fontWeight = FontWeight.Medium)
+    }
+}
+
+@Composable
+fun EmptyState(text: String) {
+    Column(
+        Modifier.fillMaxWidth().padding(vertical = 48.dp, horizontal = 32.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text("🧪", fontSize = 40.sp)
+        Spacer(Modifier.height(12.dp))
+        Text(text, color = Palette.Muted, fontSize = 15.sp)
+    }
+}
+
+@Composable
+fun ScreenHeader(title: String, subtitle: String? = null) {
+    Column(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp)) {
+        Text(title, color = Palette.TextMain, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold)
+        if (subtitle != null) {
+            Spacer(Modifier.height(2.dp))
+            Text(subtitle, color = Palette.Muted, fontSize = 14.sp)
+        }
+    }
+}

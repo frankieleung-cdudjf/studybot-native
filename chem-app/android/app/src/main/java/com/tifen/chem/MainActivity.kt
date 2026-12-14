@@ -1,0 +1,244 @@
+package com.tifen.chem
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.GridView
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Science
+import androidx.compose.material.icons.outlined.Biotech
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+sealed interface Route {
+    data object Home : Route
+    data object Compounds : Route
+    data object Experiments : Route
+    data object Periodic : Route
+    data object Favorites : Route
+    data object Reactions : Route
+    data object Calculator : Route
+    data object Formulas : Route
+    data object Knowledge : Route
+    data class CompoundDetail(val id: String) : Route
+    data class ExperimentDetail(val id: String) : Route
+    data class ElementDetail(val z: Int) : Route
+}
+
+private data class Tab(val route: Route, val label: String, val icon: ImageVector)
+
+private val TABS = listOf(
+    Tab(Route.Home, "首页", Icons.Filled.Home),
+    Tab(Route.Compounds, "化合物", Icons.Filled.Science),
+    Tab(Route.Experiments, "实验", Icons.Outlined.Biotech),
+    Tab(Route.Periodic, "周期表", Icons.Filled.GridView),
+    Tab(Route.Favorites, "收藏", Icons.Filled.Favorite)
+)
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        ChemData.load(this)
+        Favorites.init(this)
+        setContent {
+            MaterialTheme(colorScheme = ChemColorScheme) {
+                Surface(Modifier.fillMaxSize(), color = Palette.Bg) {
+                    ChemApp()
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun ChemApp() {
+    val context = LocalContext.current
+    LaunchedEffect(Unit) {
+        ChemData.load(context)
+        Favorites.init(context)
+    }
+    // 简单导航栈：底部 Tab 切换重置栈，详情页压栈
+    val stack = remember { mutableStateListOf<Route>(Route.Home) }
+    val current = stack.last()
+    val navigate: (Route) -> Unit = { route ->
+        if (TABS.any { it.route == route }) {
+            stack.clear(); stack.add(route)
+        } else if (stack.last() != route) {
+            stack.add(route)
+        }
+    }
+    val back: () -> Unit = {
+        if (stack.size > 1) stack.removeAt(stack.lastIndex)
+    }
+    BackHandler(enabled = stack.size > 1) { back() }
+
+    val isTabRoot = TABS.any { it.route == current }
+    val activeTab = when (current) {
+        is Route.CompoundDetail -> Route.Compounds
+        is Route.ExperimentDetail -> Route.Experiments
+        is Route.ElementDetail -> Route.Periodic
+        else -> if (isTabRoot) current else Route.Home
+    }
+
+    Column(
+        Modifier.fillMaxSize()
+            .background(
+                Brush.verticalGradient(listOf(Palette.Bg, Palette.BgDeep))
+            )
+            .statusBarsPadding()
+    ) {
+        if (!isTabRoot) {
+            Row(
+                Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                IconButton(onClick = back, modifier = Modifier.size(44.dp)) {
+                    Icon(
+                        Icons.AutoMirrored.Filled.ArrowBack,
+                        contentDescription = "返回",
+                        tint = Palette.TextMain
+                    )
+                }
+                Text(
+                    routeTitle(current),
+                    color = Palette.TextMain, fontSize = 17.sp, fontWeight = FontWeight.Bold
+                )
+            }
+        }
+        Box(Modifier.weight(1f)) {
+            AnimatedContent(
+                targetState = current,
+                transitionSpec = {
+                    (fadeIn(tween(280)) +
+                        slideInHorizontally(spring(stiffness = 320f)) { it / 6 } +
+                        scaleIn(initialScale = 0.985f, animationSpec = tween(280)))
+                        .togetherWith(
+                            fadeOut(tween(200)) +
+                                slideOutHorizontally(tween(240)) { -it / 8 }
+                        )
+                },
+                label = "pageTransition"
+            ) { route ->
+                when (route) {
+                    Route.Home -> HomeScreen(navigate)
+                    Route.Compounds -> CompoundsScreen(navigate)
+                    Route.Experiments -> ExperimentsScreen(navigate)
+                    Route.Periodic -> PeriodicScreen(navigate)
+                    Route.Favorites -> FavoritesScreen(navigate)
+                    Route.Reactions -> ReactionsScreen()
+                    Route.Calculator -> CalculatorScreen()
+                    Route.Formulas -> FormulasScreen()
+                    Route.Knowledge -> KnowledgeScreen()
+                    is Route.CompoundDetail -> CompoundDetailScreen(route.id)
+                    is Route.ExperimentDetail -> ExperimentDetailScreen(route.id)
+                    is Route.ElementDetail -> ElementDetailScreen(route.z, navigate)
+                }
+            }
+        }
+        BottomBar(activeTab = activeTab, onSelect = navigate)
+    }
+}
+
+private fun routeTitle(route: Route): String = when (route) {
+    Route.Reactions -> "反应方程式"
+    Route.Calculator -> "摩尔质量计算"
+    Route.Formulas -> "计算公式"
+    Route.Knowledge -> "知识点"
+    is Route.CompoundDetail -> "化合物详情"
+    is Route.ExperimentDetail -> "实验详情"
+    is Route.ElementDetail -> "元素详情"
+    else -> "化境 ChemRealm"
+}
+
+@Composable
+private fun BottomBar(activeTab: Route, onSelect: (Route) -> Unit) {
+    Box(
+        Modifier.fillMaxWidth()
+            .background(Palette.BgDeep.copy(alpha = 0.96f))
+            .navigationBarsPadding()
+    ) {
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
+        ) {
+            TABS.forEach { tab ->
+                val selected = tab.route == activeTab
+                val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+                Column(
+                    modifier = Modifier.weight(1f)
+                        .pressScale(interaction)
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(
+                            if (selected) Palette.Teal.copy(alpha = 0.16f) else Color.Transparent
+                        )
+                        .clickable(interactionSource = interaction, indication = null) { onSelect(tab.route) }
+                        .padding(vertical = 7.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Icon(
+                        tab.icon,
+                        contentDescription = tab.label,
+                        tint = if (selected) Palette.Teal else Palette.Faint,
+                        modifier = Modifier.size(24.dp)
+                    )
+                    Spacer(Modifier.height(2.dp))
+                    Text(
+                        tab.label,
+                        color = if (selected) Palette.Teal else Palette.Faint,
+                        fontSize = 11.sp,
+                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
+                    )
+                }
+            }
+        }
+    }
+}
+

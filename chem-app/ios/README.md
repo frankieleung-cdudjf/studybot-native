@@ -1,0 +1,35 @@
+# 化境 ChemRealm · iOS 原生端
+
+独立高中化学专项 App（SwiftUI），与 StudyBot 完全分离。
+
+- 显示名：化境（App 内标题「化境 ChemRealm」）；Bundle ID `com.tifen.chem`；版本 1.0.0；最低 iOS 18
+- 工程：`ChemLab.xcodeproj`（scheme `ChemLab`），由 `gen_pbxproj.py` 生成
+  （确定性 UUID、经典 group；改 Swift 文件清单后重跑该脚本）
+- 图标：`make_icon.py` 生成的原创 1024 PNG（橙红渐变 + 试管 + 原子轨道椭圆与电子点）；启动图同款 Logo
+- 数据：`ChemLab/Resources/chem-data.json`，源文件为
+  `chem-app/shared/chem-data.json`，合入/构建前同步副本；
+  CI（`.github/workflows/chem-ios.yml`）构建时若 shared 真数据存在会自动覆盖同步
+- CI：push main 且 `chem-app/ios/**` 变更时，macos-15 + Xcode 16 未签名
+  archive 打包 IPA，artifact 名 `ChemLab-ipa`，发布到 `chem-latest` 标签
+  （allowUpdates，不碰 StudyBot 的 `latest-v9`）
+
+## 功能
+
+底部 Tab：首页 / 化合物 / 实验 / 周期表 / 收藏。
+
+- 首页：胶囊搜索（回车直达化合物结果）、六宫格入口、计算公式与知识点横幅、
+  常用化合物横滑、常用实验列表
+- 化合物：分类胶囊动态筛选 + 搜索 + 详情（外观/性质/用途/危害/高考要点/相关反应）+ 收藏
+- 实验方法：分类筛选 + 难度星级 + 详情（目的/原理/仪器/编号步骤/现象/结论/误差/安全/考点）+ 收藏
+- 反应方程式：无机/有机 + 类型双筛选 + 搜索 + 卡片收藏
+- 摩尔质量计算器：解析括号/结晶水/中括号化学式，元素组成与质量分数条，
+  友好报错；内置 118 元素量表兜底（真数据优先）
+- 元素周期表：18 列网格、镧锕系单独两行、分类配色、搜索高亮、点按详情
+- 计算公式：分类筛选 + 搜索 + 表达式/变量/备注/例题卡片 + 收藏
+- 知识点：册 → 章 → 考点三级展开，考点搜索与详情
+- 我的收藏：化合物/实验/方程式/公式四类，UserDefaults 持久化
+
+视觉：深色底 + 青绿渐变大卡片（App 内品牌色青绿，Logo/启动图橙红） + 彩色圆角宫格 + 胶囊搜索/筛选（原创文案与图标）；
+spring 弹性转场、卡片按压缩放回弹、列表错峰淡入上移、星标弹跳、周期表格子点按缩放；
+毛玻璃材质仅用于导航/Tab/重点控件，内容区标准材质。适配深色模式、安全区、
+44pt 热区与 Dynamic Type；大列表 LazyVStack 懒加载。

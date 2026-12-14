@@ -1,0 +1,109 @@
+name: ChemLab iOS Build
+
+# 化境 ChemRealm 独立化学 App iOS 原生端：macOS runner + Xcode 16 构建未签名 IPA，
+# 上传 artifact（ChemLab-ipa），并发布到 chem-latest 标签。
+# 注意：不要碰 StudyBot 的 latest-v9 标签。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "chem-app/ios/**"
+      - ".github/workflows/chem-ios.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-chem-ios:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        run: |
+          ls /Applications | grep -i xcode || true
+          if [ -d /Applications/Xcode_16.4.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.4.app
+          elif [ -d /Applications/Xcode_16.3.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.3.app
+          elif [ -d /Applications/Xcode_16.2.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.2.app
+          elif [ -d /Applications/Xcode_16.1.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.1.app
+          elif [ -d /Applications/Xcode_16.0.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.0.app
+          else
+            sudo xcode-select -s /Applications/Xcode.app
+          fi
+          xcodebuild -version
+          swift --version
+
+      - name: Sync chem-data.json from shared (if present)
+        run: |
+          if [ -f chem-app/shared/chem-data.json ]; then
+            cp chem-app/shared/chem-data.json chem-app/ios/ChemLab/Resources/chem-data.json
+            echo "synced chem-data.json from chem-app/shared/"
+          else
+            echo "chem-app/shared/chem-data.json not present; using bundled copy"
+          fi
+          ls -lh chem-app/ios/ChemLab/Resources/chem-data.json
+
+      - name: List project (xcodebuild -list)
+        run: |
+          cd chem-app/ios
+          xcodebuild -list -project ChemLab.xcodeproj
+
+      - name: Archive (unsigned)
+        run: |
+          cd chem-app/ios
+          xcodebuild -project ChemLab.xcodeproj \
+            -scheme ChemLab \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/ChemLab.xcarchive \
+            archive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Package unsigned IPA
+        run: |
+          cd chem-app/ios
+          APP_PATH=$(ls -d build/ChemLab.xcarchive/Products/Applications/*.app | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          rm -rf Payload ChemLab.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          /usr/bin/zip -r ChemLab.ipa Payload
+          echo "--- IPA info ---"
+          ls -lh ChemLab.ipa
+          shasum -a 256 ChemLab.ipa
+          echo "--- Bundle info ---"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "Payload/ChemLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "Payload/ChemLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "Payload/ChemLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/ChemLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/ChemLab.app/Info.plist" || true
+          ls -lh Payload/ChemLab.app/chem-data.json
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChemLab-ipa
+          path: chem-app/ios/ChemLab.ipa
+          retention-days: 30
+
+      - name: Release chem-latest
+        uses: ncipollo/release-action@v1
+        with:
+          tag: chem-latest
+          name: 化境 ChemRealm iOS latest
+          allowUpdates: true
+          makeLatest: false
+          artifacts: chem-app/ios/ChemLab.ipa
+          body: |
+            化境 ChemRealm iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
+            Bundle ID: com.tifen.chem，显示名：化境，版本：1.0.0，最低 iOS 18。

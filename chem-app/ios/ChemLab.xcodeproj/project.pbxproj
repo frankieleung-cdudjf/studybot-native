@@ -1,0 +1,301 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		BBDA24E2B5B90887AEDFF018 = {isa = PBXBuildFile; fileRef = E335E807D4BB2E3AD3B46BC5; };
+		5D758EBB47533C297CA44E27 = {isa = PBXBuildFile; fileRef = 271D488E539145E847626A93; };
+		E364B7D6C4E0AE0B7782DB99 = {isa = PBXBuildFile; fileRef = C980316CC48652811F4CBA6B; };
+		03110B8C575CB01D0CA592DF = {isa = PBXBuildFile; fileRef = 298B8A818782A7EB27DCDCB1; };
+		3E99526977AC9B5DEE2274AB = {isa = PBXBuildFile; fileRef = FBF277ABFD6D56B175DEA941; };
+		7CA4FA2B059AE4DA5E1F347B = {isa = PBXBuildFile; fileRef = EF35E300876403C713241616; };
+		5822766D6A1AF7E03E7D0FCA = {isa = PBXBuildFile; fileRef = 9AFFD24E28C467096BD7B29A; };
+		78ACD3B8F19D1F7354BA3E86 = {isa = PBXBuildFile; fileRef = EB0C6C03FFF2400548444007; };
+		B118504628085FEC273D6259 = {isa = PBXBuildFile; fileRef = 28C1047B126522DD7A79B75A; };
+		E6079CF0D7D31CF895CA26F9 = {isa = PBXBuildFile; fileRef = 41DFEE2ACDAF7F5B8BB949FE; };
+		3F95625F7470621C0B0B81D5 = {isa = PBXBuildFile; fileRef = 142A60099444BDB33FE56883; };
+		BB54F62665FF5EDC2C323636 = {isa = PBXBuildFile; fileRef = 214C083933A8F18A42DEB285; };
+		629E943729FB63E703D8F3AB = {isa = PBXBuildFile; fileRef = B6BBFCC1CFCD00A6815D32AB; };
+		21814CD4B1FED7F19EFF697B = {isa = PBXBuildFile; fileRef = E99C9BFB3D13DB183B27056A; };
+		76898759E1B1B125566BD9DE = {isa = PBXBuildFile; fileRef = 2CC4A0FE37731FFA55E85794; };
+		76CE17C40D12125EB561E02B = {isa = PBXBuildFile; fileRef = 1E327938389A9670921ABA95; };
+		F018A947732A57F22D438779 = {isa = PBXBuildFile; fileRef = E57A2BC6D765CCD9AA0049E4; };
+		F1F2DE812BC8C7441F1948A3 = {isa = PBXBuildFile; fileRef = 2EE9278DC28926A8A6C8B178; };
+		1E502299B44BE687F2251315 = {isa = PBXBuildFile; fileRef = 4289C7042C9411EB5EBF9D36; };
+		1392F8B50170CF5955EC3F36 = {isa = PBXBuildFile; fileRef = 36E97B29421E4BC828A2B044; };
+		E335E807D4BB2E3AD3B46BC5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemLabApp.swift; path = ChemLabApp.swift; sourceTree = "<group>"; };
+		271D488E539145E847626A93 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C980316CC48652811F4CBA6B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
+		298B8A818782A7EB27DCDCB1 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataStore.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		FBF277ABFD6D56B175DEA941 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Elements.swift; path = Elements.swift; sourceTree = "<group>"; };
+		EF35E300876403C713241616 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FormulaParser.swift; path = FormulaParser.swift; sourceTree = "<group>"; };
+		9AFFD24E28C467096BD7B29A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = Theme.swift; sourceTree = "<group>"; };
+		EB0C6C03FFF2400548444007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		28C1047B126522DD7A79B75A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompoundsView.swift; path = CompoundsView.swift; sourceTree = "<group>"; };
+		41DFEE2ACDAF7F5B8BB949FE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExperimentsView.swift; path = ExperimentsView.swift; sourceTree = "<group>"; };
+		142A60099444BDB33FE56883 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReactionsView.swift; path = ReactionsView.swift; sourceTree = "<group>"; };
+		214C083933A8F18A42DEB285 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FormulasView.swift; path = FormulasView.swift; sourceTree = "<group>"; };
+		B6BBFCC1CFCD00A6815D32AB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorView.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		E99C9BFB3D13DB183B27056A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicTableView.swift; path = PeriodicTableView.swift; sourceTree = "<group>"; };
+		2CC4A0FE37731FFA55E85794 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = KnowledgeView.swift; path = KnowledgeView.swift; sourceTree = "<group>"; };
+		1E327938389A9670921ABA95 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FavoritesView.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		E57A2BC6D765CCD9AA0049E4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AboutView.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		2EE9278DC28926A8A6C8B178 = {isa = PBXFileReference; lastKnownFileType = text.json; name = chem-data.json; path = chem-data.json; sourceTree = "<group>"; };
+		7E47CCBB5EC10BDDB8E1A368 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
+		36E97B29421E4BC828A2B044 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4289C7042C9411EB5EBF9D36 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		58D44CB1659CDF9DD6935F49 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChemLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCDB8CDD874656E044753FD9 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AB8435A6DF1EE38DF08B5C1 = {
+			isa = PBXGroup;
+			children = (
+				E1E7523FB4FD5EE8C41C982C,
+				4DD31AA8BA029BC28D4911D2,
+			);
+			sourceTree = "<group>";
+		};
+		4DD31AA8BA029BC28D4911D2 = {
+			isa = PBXGroup;
+			children = (
+				58D44CB1659CDF9DD6935F49,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1E7523FB4FD5EE8C41C982C = {
+			isa = PBXGroup;
+			children = (
+				E335E807D4BB2E3AD3B46BC5,
+				271D488E539145E847626A93,
+				C980316CC48652811F4CBA6B,
+				298B8A818782A7EB27DCDCB1,
+				FBF277ABFD6D56B175DEA941,
+				EF35E300876403C713241616,
+				9AFFD24E28C467096BD7B29A,
+				EB0C6C03FFF2400548444007,
+				28C1047B126522DD7A79B75A,
+				41DFEE2ACDAF7F5B8BB949FE,
+				142A60099444BDB33FE56883,
+				214C083933A8F18A42DEB285,
+				B6BBFCC1CFCD00A6815D32AB,
+				E99C9BFB3D13DB183B27056A,
+				2CC4A0FE37731FFA55E85794,
+				1E327938389A9670921ABA95,
+				E57A2BC6D765CCD9AA0049E4,
+				7E47CCBB5EC10BDDB8E1A368,
+				36E97B29421E4BC828A2B044,
+				4289C7042C9411EB5EBF9D36,
+				62FBC68B4C9F974E0C166BAA,
+			);
+			name = ChemLab;
+			path = ChemLab;
+			sourceTree = "<group>";
+		};
+		62FBC68B4C9F974E0C166BAA = {
+			isa = PBXGroup;
+			children = (
+				2EE9278DC28926A8A6C8B178,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		74DC1E373776FC62781FADBE = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A2BD3CFC44979AF1CD31B4;
+			buildPhases = (
+				CDD175ACF5E6869A9737AFE4,
+				DCDB8CDD874656E044753FD9,
+				8D68692B224FB28819E240F4,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChemLab;
+			productName = ChemLab;
+			productReference = 58D44CB1659CDF9DD6935F49;
+			productType = "com.apple.product-type.application";
+		};
+		955DDC79EF32BFD36B8BD857 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					74DC1E373776FC62781FADBE = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 050F12F82487827361BE90B7;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh-Hans,
+				Base,
+			);
+			mainGroup = 8AB8435A6DF1EE38DF08B5C1;
+			productRefGroup = 4DD31AA8BA029BC28D4911D2;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				74DC1E373776FC62781FADBE,
+			);
+		};
+		8D68692B224FB28819E240F4 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1F2DE812BC8C7441F1948A3,
+				1E502299B44BE687F2251315,
+				1392F8B50170CF5955EC3F36,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD175ACF5E6869A9737AFE4 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBDA24E2B5B90887AEDFF018,
+				5D758EBB47533C297CA44E27,
+				E364B7D6C4E0AE0B7782DB99,
+				03110B8C575CB01D0CA592DF,
+				3E99526977AC9B5DEE2274AB,
+				7CA4FA2B059AE4DA5E1F347B,
+				5822766D6A1AF7E03E7D0FCA,
+				78ACD3B8F19D1F7354BA3E86,
+				B118504628085FEC273D6259,
+				E6079CF0D7D31CF895CA26F9,
+				3F95625F7470621C0B0B81D5,
+				BB54F62665FF5EDC2C323636,
+				629E943729FB63E703D8F3AB,
+				21814CD4B1FED7F19EFF697B,
+				76898759E1B1B125566BD9DE,
+				76CE17C40D12125EB561E02B,
+				F018A947732A57F22D438779,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BE1E518E4EA1E54B10C22D8 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		4AFCE83F7FD3E8601AFD3FAB = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			};
+			name = Release;
+		};
+		0BE0D2DB0497744E1C74B476 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ChemLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		707A2F8539462FA462C683EC = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ChemLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		050F12F82487827361BE90B7 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8BE1E518E4EA1E54B10C22D8,
+				4AFCE83F7FD3E8601AFD3FAB,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A2BD3CFC44979AF1CD31B4 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BE0D2DB0497744E1C74B476,
+				707A2F8539462FA462C683EC,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 955DDC79EF32BFD36B8BD857;
+}
