@@ -1,0 +1,441 @@
+{
+ "answerNote": "原卷附答案，15题与原答案双验一致。跳过3题：第4题（超声波测速）、第7题（弹簧压缩量）、第11题（位移/时间中点速度）源文件选项中公式缺失（DOC公式对象丢失，干扰项公式无法忠实转录），按印刷错误跳过并明示。第3、9、10题缺失公式为定义式/唯一确定值，已按物理规律补全。填空与计算题分值拆分按各大题总分（14分、38分）分配。",
+ "paper": {
+  "duration": 90,
+  "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+  "province": "未注明",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2017
+ },
+ "questions": [
+  {
+   "analysis": "能否看作质点取决于大小形状对所研究问题的影响；作息表数字表示时刻；单向直线运动位移大小等于路程，但位移是矢量、路程是标量；最高点速度对应某一时刻，为瞬时速度。",
+   "answer": "D",
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "时刻与时间间隔",
+    "路程与位移的区别与联系"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-01",
+   "no": "1",
+   "options": [
+    "A. 凡轻小的物体皆可看作质点，而体积较大的物体不能看作质点",
+    "B. 作息时间表上的数字表示时间间隔",
+    "C. 物体做单向直线运动时，其位移就是路程",
+    "D. 跳水运动员起跳后，到达最高点的速度为瞬时速度"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "下列说法中正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "质点",
+    "时刻",
+    "位移与路程"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "$x$-$t$图斜率表示速度：$A$斜率恒定做匀速运动；$8\\text{s}$末位置不同；$B$斜率先正后负、绝对值先减小后增大，即先沿正方向减速、后沿负方向加速。",
+   "answer": "C",
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "由图像描述运动过程",
+    "速度的方向与位移方向的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"90\" y1=\"270\" x2=\"470\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"90\" y1=\"270\" x2=\"90\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"480\" y=\"275\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"90\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">x/m</text><line x1=\"90\" y1=\"270\" x2=\"410\" y2=\"55\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"410\" y1=\"55\" x2=\"410\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"155\" x2=\"250\" y2=\"155\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"250\" y1=\"155\" x2=\"250\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M90,270 Q170,140 250,155 Q340,175 410,270\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"330\" y=\"110\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"330\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"60\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">40</text><text x=\"60\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">20</text><text x=\"250\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"410\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">8</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"90\" y1=\"270\" x2=\"470\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"90\" y1=\"270\" x2=\"90\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"480\" y=\"275\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"90\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">x/m</text><line x1=\"90\" y1=\"270\" x2=\"410\" y2=\"55\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"410\" y1=\"55\" x2=\"410\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"155\" x2=\"250\" y2=\"155\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"250\" y1=\"155\" x2=\"250\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M90,270 Q170,140 250,155 Q340,175 410,270\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"330\" y=\"110\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"330\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"60\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">40</text><text x=\"60\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">20</text><text x=\"250\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"410\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">8</text></svg>",
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-02",
+   "no": "2",
+   "options": [
+    "A. $A$质点做匀加速直线运动",
+    "B. $A$、$B$两质点在$8\\text{s}$末相遇",
+    "C. $B$质点前$4\\text{s}$做减速运动，4秒后做加速运动",
+    "D. $B$质点先沿负方向做直线运动，后沿正方向做直线运动"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "如图所示是$A$、$B$两质点从同一地点运动的$x$-$t$图象（$A$为过原点的直线，$8\\text{s}$末$x=40\\text{m}$；$B$为曲线，$4\\text{s}$末与$A$相交于$x=20\\text{m}$处且达最高点，$8\\text{s}$末回到$x=0$），则下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "x-t图象",
+    "斜率",
+    "相遇"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "质点是理想化模型（等效替代思想），不是假设法；其余说法正确。本题选不正确的。",
+   "answer": "A",
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "瞬时速度",
+    "速度的定义与比值定义法"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-03",
+   "no": "3",
+   "options": [
+    "A. 在不需要考虑物体本身的大小和形状时，用质点来代替物体的方法叫假设法",
+    "B. 我们所学的概念，诸如平均速度、瞬时速度以及加速度等，是伽利略首先建立起来的",
+    "C. 根据速度定义式$v=\\frac{\\Delta x}{\\Delta t}$，当$\\Delta t$极短时，就可以表示物体在$t$时刻的瞬时速度，该定义应用了物理的极限法",
+    "D. 自然界的四个基本相互作用是：万有引力、电磁相互作用、弱相互作用、强相互作用"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "下列说法不正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "质点模型",
+    "极限法",
+    "伽利略"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "拉力、动力、阻力、压力、支持力按效果命名；弹力、重力、摩擦力按性质命名。",
+   "answer": "C",
+   "checkpointTags": [
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "重力、重心与重力加速度",
+    "摩擦力方向的判断（与相对运动或趋势相反）"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-05",
+   "no": "5",
+   "options": [
+    "A. ①②③④⑤",
+    "B. ①③④⑤⑥",
+    "C. ①②③④⑧",
+    "D. ②③④⑤⑧"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "下列各力中，属于根据力的效果命名的是（ ）①拉力 ②动力 ③阻力 ④压力 ⑤弹力 ⑥重力 ⑦摩擦力 ⑧支持力",
+   "subject": "物理",
+   "tags": [
+    "力的命名",
+    "效果力",
+    "性质力"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "只有形状规则且质量分布均匀的物体重心才与几何中心重合；悬挂静止时重心在绳延长线上；圆环等重心可在物体外。",
+   "answer": "D",
+   "checkpointTags": [
+    "重力、重心与重力加速度",
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-06",
+   "no": "6",
+   "options": [
+    "A. 任何有规则形状的物体，它的重心一定与它的几何中心重合",
+    "B. 用一绳子把一个物体悬挂起来，物体处于完全静止状态，该物体的重心不一定在绳子的延长线上",
+    "C. 任何物体的重心都在物体内，不可能在物体外",
+    "D. 重心与物体的形状和物体内质量分布有关"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "关于重力、重心，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "重心",
+    "重力",
+    "质量分布"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "$A$受向左拉力$F$，匀速故$C$对$A$摩擦力向右，$A$对$C$摩擦力向左；$B$水平方向不受力，无摩擦；整体受$F$向左，地面对$C$摩擦力向右，$C$对地摩擦力向左。$C$受两个摩擦力。",
+   "answer": "A",
+   "checkpointTags": [
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "整体法与隔离法的选择",
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"2\" /><rect x=\"130\" y=\"190\" width=\"260\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><rect x=\"150\" y=\"140\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"300\" y=\"140\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"185\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"335\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><line x1=\"150\" y1=\"155\" x2=\"80\" y2=\"155\" stroke=\"black\" stroke-width=\"2\" /><text x=\"70\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">F←</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"2\" /><rect x=\"130\" y=\"190\" width=\"260\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"260\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text><rect x=\"150\" y=\"140\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"300\" y=\"140\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"185\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"335\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><line x1=\"150\" y1=\"155\" x2=\"80\" y2=\"155\" stroke=\"black\" stroke-width=\"2\" /><text x=\"70\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">F←</text></svg>",
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-08",
+   "no": "8",
+   "options": [
+    "A. $A$对$C$有向左的摩擦力",
+    "B. $C$对$B$有向左的摩擦力",
+    "C. 物体$C$受到三个摩擦力作用",
+    "D. $C$对地有向右的摩擦力"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "如图所示，物体$A$、$B$叠放在物体$C$上（$A$、$B$并排放在$C$上），水平力$F$作用于$A$（方向向左），使$A$、$B$、$C$一起共同匀速运动，各接触面间的摩擦力的情况是（ ）",
+   "subject": "物理",
+   "tags": [
+    "摩擦力",
+    "整体法",
+    "隔离法"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "由$v=\\sqrt{2gh}$得速度比$\\sqrt{3}:\\sqrt{2}:1$；由$t=\\sqrt{\\frac{2h}{g}}$得时间比$\\sqrt{3}:\\sqrt{2}:1$；释放时间差分别为$(\\sqrt{3}-\\sqrt{2})\\sqrt{\\frac{2h_3}{g}}$与$(\\sqrt{2}-1)\\sqrt{\\frac{2h_3}{g}}$，前者较小。",
+   "answer": "AC",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "自由落体运动的条件与性质",
+    "重力加速度 g 的理解"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"270\" x2=\"470\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"150\" cy=\"60\" r=\"7\" fill=\"black\"/><line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><text x=\"175\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a h₁</text><circle cx=\"260\" cy=\"130\" r=\"7\" fill=\"black\"/><line x1=\"260\" y1=\"140\" x2=\"260\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><text x=\"285\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b h₂</text><circle cx=\"370\" cy=\"200\" r=\"7\" fill=\"black\"/><line x1=\"370\" y1=\"210\" x2=\"370\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><text x=\"395\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">c h₃</text><text x=\"260\" y=\"300\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">桌面</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"270\" x2=\"470\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"150\" cy=\"60\" r=\"7\" fill=\"black\"/><line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><text x=\"175\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">a h₁</text><circle cx=\"260\" cy=\"130\" r=\"7\" fill=\"black\"/><line x1=\"260\" y1=\"140\" x2=\"260\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><text x=\"285\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">b h₂</text><circle cx=\"370\" cy=\"200\" r=\"7\" fill=\"black\"/><line x1=\"370\" y1=\"210\" x2=\"370\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"3 6\"/><text x=\"395\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">c h₃</text><text x=\"260\" y=\"300\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">桌面</text></svg>",
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-09",
+   "no": "9",
+   "options": [
+    "A. 三者到达桌面时的速度之比是$\\sqrt{3}:\\sqrt{2}:1$",
+    "B. 三者运动时间之比为$3:2:1$",
+    "C. $b$与$a$开始下落的时间差小于$c$与$b$开始下落的时间差",
+    "D. $b$与$a$开始下落的时间差大于$c$与$b$开始下落的时间差"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "如图所示，在一个桌面上方有三个金属小球$a$、$b$、$c$，离桌面高度分别为$h_1:h_2:h_3=3:2:1$，若先后顺次释放$a$、$b$、$c$，三球刚好同时落到桌面上，不计空气阻力，则（ ）",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "速度比",
+    "时间比"
+   ],
+   "type": "多选",
+   "year": 2017
+  },
+  {
+   "analysis": "两者运动时间相同、加速度相同，$A$落地速度等于$v_0$，$B$最大高度等于$H$。相遇时$v_A=gt$、$v_B=v_0-gt$且位移之和为$H$，解得速度均为$\\frac{v_0}{2}$；由$v_0^2=2gH$得相遇高度$\\frac{3H}{4}$。",
+   "answer": "AB",
+   "checkpointTags": [
+    "自由落体与竖直上抛的综合计算",
+    "竖直上抛运动的全程法与分段法",
+    "追及相遇的临界条件（速度相等时距离极值）"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-10",
+   "no": "10",
+   "options": [
+    "A. 两物体相遇时，$A$、$B$两物体的速度大小均为$\\frac{v_0}{2}$",
+    "B. 两物体相遇时离地面的高度为$\\frac{3H}{4}$",
+    "C. $B$物体上升的最大高度高于$H$",
+    "D. $A$物体落地时速度小于$v_0$"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "$A$物体自高为$H$的塔顶自由下落的同时，$B$物体自塔底以初速度$v_0$竖直上抛，$B$物体上升至最高点时，$A$物体正好落地，则下面说法中正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "竖直上抛",
+    "相遇"
+   ],
+   "type": "多选",
+   "year": 2017
+  },
+  {
+   "analysis": "压力是弹力，施力物体是木块，由木块形变产生；静止在水平桌面上时其大小等于重力，但性质与施力物体均不同。",
+   "answer": "CD",
+   "checkpointTags": [
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "作用力与反作用力",
+    "相互作用力与平衡力的辨析"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-12",
+   "no": "12",
+   "options": [
+    "A. 木块对桌面的压力就是木块所受的重力，施力物体是地球",
+    "B. 木块对桌面的压力是弹力，是由于桌面发生形变而产生的",
+    "C. 木块对桌面的压力是弹力，是由于木块发生形变而产生的",
+    "D. 木块对桌面的压力在数值上等于木块的重力"
+   ],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 4,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "有一木块静止在水平桌面上，关于它的受力下面说法中正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "压力",
+    "弹力",
+    "重力"
+   ],
+   "type": "多选",
+   "year": 2017
+  },
+  {
+   "analysis": "中间时刻瞬时速度等于平均速度：$v_2=\\frac{x_1}{2T}=1.00\\text{m/s}$，$v_5=\\frac{x_3}{2T}=2.18\\text{m/s}$；由$v_5^2-v_2^2=2gx_2$得$g=\\frac{2.18^2-1.00^2}{2\\times0.1930}\\approx9.72\\text{m/s}^2$。",
+   "answer": "(1)$v_2=\\frac{x_1}{2T}$；$v_5=\\frac{x_3}{2T}$。(2)$9.72$。",
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "平均速度公式与中间时刻速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"60\" y=\"120\" width=\"400\" height=\"70\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"100\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">1</text><circle cx=\"150\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"150\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">2</text><circle cx=\"200\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"200\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">3</text><circle cx=\"320\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"320\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">4</text><circle cx=\"370\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"370\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">5</text><circle cx=\"420\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"420\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">6</text><text x=\"260\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">计数点（3、4间还有若干点）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"60\" y=\"120\" width=\"400\" height=\"70\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"100\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">1</text><circle cx=\"150\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"150\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">2</text><circle cx=\"200\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"200\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">3</text><circle cx=\"320\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"320\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">4</text><circle cx=\"370\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"370\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">5</text><circle cx=\"420\" cy=\"155\" r=\"5\" fill=\"black\"/><text x=\"420\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">6</text><text x=\"260\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">计数点（3、4间还有若干点）</text></svg>",
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 8,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "某同学让重锤做自由落体运动，利用打点计时器打出的纸带来测量当地的重力加速度。该同学在实验中得到6条纸带，如图所示为其中一条，在纸带上取6个计数点，两个相邻计数点间的时间间隔为$T=0.02\\text{s}$。其中1、2、3点相邻，4、5、6点相邻，在3点和4点之间还有若干个点。$x_1$是1、3两点的距离，$x_3$是4、6两点的距离，$x_2$是2、5两点的距离。(1)测$x_1$、$x_2$、$x_3$后，点2速度的表达式$v_2=$______。点5速度的表达式$v_5=$______。(2)该同学测得的数据是$x_1=4.00\\text{cm}$，$x_2=19.30\\text{cm}$，$x_3=8.72\\text{cm}$，根据数据求出重力加速度$g=$______$\\text{m/s}^2$（保留三位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "打点计时器",
+    "纸带",
+    "重力加速度"
+   ],
+   "type": "实验",
+   "year": 2017
+  },
+  {
+   "analysis": "$k=\\frac{F}{x}=\\frac{10}{0.04}=250\\text{N/m}$，与受力无关；$F=5\\text{N}$时$x=\\frac{5}{250}=0.02\\text{m}=2\\text{cm}$。",
+   "answer": "$250$；$250$；$2$。",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "轻绳、轻杆、轻弹簧的弹力特点",
+    "探究弹簧弹力与形变量的关系（图像法处理）"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 6,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "在弹性限度之内，一轻弹簧受到$10\\text{N}$的拉力时，它的伸长量是$4\\text{cm}$，则该弹簧劲度系数是______$\\text{N/m}$，当弹簧不受拉力时，该弹簧劲度系数是______$\\text{N/m}$，当弹簧两端受到拉力为$5\\text{N}$，弹簧的伸长量是______$\\text{cm}$。",
+   "subject": "物理",
+   "tags": [
+    "胡克定律",
+    "劲度系数",
+    "弹簧"
+   ],
+   "type": "填空",
+   "year": 2017
+  },
+  {
+   "analysis": "最大静摩擦力$f_m=\\mu mg=0.5\\times10=5\\text{N}$。$F=3\\text{N}<f_m$，物体不动，静摩擦力等于拉力$3\\text{N}$；$F=8\\text{N}>f_m$，物体滑动，滑动摩擦力$5\\text{N}$。",
+   "answer": "(1)$3\\text{N}$（静摩擦力）；(2)$5\\text{N}$（滑动摩擦力）。",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "滑动摩擦力与公式 f=μN",
+    "摩擦力大小的计算"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 8,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "质量为$1\\text{kg}$的物体，静止在水平地面；物体与地面的动摩擦因数为$0.5$，最大静摩擦力与滑动摩擦力视为相等。对物体施加一水平拉力$F$。求：(1)当拉力$F=3\\text{N}$时，地面对物体的摩擦力是多少？(2)当拉力$F=8\\text{N}$时，地面对物体的摩擦力是多少？（$g$取$10\\text{m/s}^2$）",
+   "subject": "物理",
+   "tags": [
+    "静摩擦力",
+    "滑动摩擦力",
+    "最大静摩擦力"
+   ],
+   "type": "解答",
+   "year": 2017
+  },
+  {
+   "analysis": "设下落时间为$t$，最后一秒位移$\\frac{1}{2}gt^2-\\frac{1}{2}g(t-1)^2=35\\text{m}$，解得$t=4\\text{s}$；$v=gt=40\\text{m/s}$。",
+   "answer": "下落时间$4\\text{s}$；落地速度$40\\text{m/s}$。",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "位移公式 x=v₀t+¹⁄₂at²",
+    "速度公式 v=v₀+at"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 8,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "高空抛物，是一种不文明的行为，而且会带来很大的社会危害。试计算一个自由下落的物体，它在最后一秒的位移是$35\\text{m}$时，求下落时间是多少？物体落地时的速度是多大？（$g=10\\text{m/s}^2$）",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "最后一秒位移",
+    "落地速度"
+   ],
+   "type": "解答",
+   "year": 2017
+  },
+  {
+   "analysis": "(1)由$v²-v_1^2=2as$得$v_1=\\sqrt{50^2-2\\times5\\times100}=10\\text{m/s}$。(2)由$v²=2as_1$得$s_1=\\frac{2500}{10}=250\\text{m}$。",
+   "answer": "(1)$10\\text{m/s}$；(2)$250\\text{m}$。",
+   "checkpointTags": [
+    "速度—位移公式 v²−v₀²=2ax",
+    "三个公式的选用策略",
+    "匀变速直线运动的定义与特点"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 10,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "在有些航空母舰上装有帮助飞机起飞的弹射系统。已知某型号的战斗机在跑道上加速时可能产生的最大加速度为$5.0\\text{m/s}^2$，起飞速度为$50\\text{m/s}$。求：(1)如果要求该飞机在跑道上加速$100\\text{m}$后起飞，弹射系统必须使飞机具有的初速度为多少？(2)如果不装弹射系统，要求该飞机仍能在此舰上正常起飞，该舰身长至少应多长？",
+   "subject": "物理",
+   "tags": [
+    "匀加速",
+    "弹射起飞",
+    "速度位移公式"
+   ],
+   "type": "解答",
+   "year": 2017
+  },
+  {
+   "analysis": "车速$v=108\\text{km/h}=30\\text{m/s}$。反应时间多$1.0\\text{s}$，多行$\\Delta x=30\\times1=30\\text{m}$。刹车时间$t'=\\frac{30}{8}=3.75\\text{s}$，总时间$1.5+3.75=5.25\\text{s}$。",
+   "answer": "(1)$30\\text{m}$；(2)$5.25\\text{s}$。",
+   "checkpointTags": [
+    "刹车避撞问题（先判停车时间）",
+    "速度公式 v=v₀+at",
+    "多过程匀变速问题"
+   ],
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "province": "未注明",
+   "score": 12,
+   "source": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "stem": "酒后驾车严重威胁交通安全。其主要原因是饮酒后会使人的反应时间（从发现情况到实施操作制动的时间）变长，造成反制距离（从发现情况到汽车停止的距离）变大，假定汽车以$108\\text{km/h}$的速度匀速行驶，刹车时汽车的加速度大小为$8\\text{m/s}^2$，正常人的反应时间为$0.5\\text{s}$，饮酒人的反应时间为$1.5\\text{s}$，试问：(1)驾驶员饮酒后的反制距离比正常时多几米？(2)饮酒的驾驶员从发现情况到汽车停止需多少时间？",
+   "subject": "物理",
+   "tags": [
+    "反应时间",
+    "刹车",
+    "匀减速"
+   ],
+   "type": "解答",
+   "year": 2017
+  }
+ ]
+}

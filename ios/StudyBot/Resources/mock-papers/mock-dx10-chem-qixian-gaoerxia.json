@@ -1,0 +1,743 @@
+{
+ "answerNote": "原卷年份未标注，year记0；时长按常规75分钟记。选择题9至25题有原答案并经独立求解双验一致；1至8题原文件答案缺失，为独立求解自拟参考答案。非选择题26至28题在源文件中题干残缺（26题仅存题干开头与第(1)问、27与28题题干缺失，仅存答案），无法完整转录，跳过3题；选择题25题全部转录。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx10-chem-qixian-gaoerxia",
+  "province": "河南",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2017
+ },
+ "questions": [
+  {
+   "analysis": "灯光是电子由高能态跃迁到低能态时释放能量产生的，B错误；其余正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "基态与激发态、原子光谱的成因 *",
+    "基态原子电子排布式的书写",
+    "电子云的概念与概率密度"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-01",
+   "no": "1",
+   "options": [
+    "A. 电子从较高能量的激发态跃迁到较低能量的基态时，将释放能量",
+    "B. 我们看到的灯光是原子核外电子发生跃迁吸收能量的结果",
+    "C. 电子发生跃迁时吸收或释放能量不同，光谱不同",
+    "D. 利用原子光谱的特征谱线可以鉴定元素"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列叙述错误的是",
+   "subject": "化学",
+   "tags": [
+    "电子跃迁",
+    "原子光谱",
+    "基态与激发态"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "H₃O⁺中H⁺与H₂O的氧原子形成配位键，[Cu(NH₃)₄]²⁺中Cu²⁺与NH₃形成配位键；其余微粒无配位键。",
+   "answer": "A",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "共价键的形成本质与特征（饱和性、方向性）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-02",
+   "no": "2",
+   "options": [
+    "A. ①②",
+    "B. ①③",
+    "C. ④⑤",
+    "D. ②④"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列微粒：①H₃O⁺ ②[Cu(NH₃)₄]²⁺ ③CH₃COO⁻ ④NH₃ ⑤CH₄中存在配位键的是",
+   "subject": "化学",
+   "tags": [
+    "配位键",
+    "配合物",
+    "水合氢离子"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "电负性衡量原子吸引键合电子的能力，A正确；第一电离能大不等于不反应；部分金属电负性小于1.8；同周期电负性总体递增，D所述反常不存在。",
+   "answer": "A",
+   "checkpointTags": [
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "金属性与非金属性递变的微观解释"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-03",
+   "no": "3",
+   "options": [
+    "A. 电负性是原子吸引键合电子的能力大小的一种度量",
+    "B. 第一电离能大的原子一定不能发生化学反应",
+    "C. 金属元素的电负性一定大于1.8",
+    "D. 同周期元素电负性整体逐渐增大，但第ⅡA族＞ⅢA族、第ⅤA族＞ⅥA族"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列说法中正确的是",
+   "subject": "化学",
+   "tags": [
+    "电负性",
+    "第一电离能",
+    "金属性与非金属性"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "H、Li、Na、K的第一电离能依次减小；B为依次增大；C、D中Mg与Al顺序不符合依次减小。",
+   "answer": "A",
+   "checkpointTags": [
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "元素性质的综合比较与推断"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-04",
+   "no": "4",
+   "options": [
+    "A. H、Li、Na、K",
+    "B. I、Br、Cl、F",
+    "C. Na、Mg、Al、Si",
+    "D. Si、Al、Mg、Na"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列元素的第一电离能依次减小的是",
+   "subject": "化学",
+   "tags": [
+    "第一电离能",
+    "周期律",
+    "碱金属"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "同主族相邻元素原子序数差可为2、8、18等，不可能为4。",
+   "answer": "B",
+   "checkpointTags": [
+    "周期表的结构复习（周期、族的划分依据）",
+    "由电子排布式推断区、周期、族",
+    "元素性质的综合比较与推断"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-05",
+   "no": "5",
+   "options": [
+    "A. x＋2",
+    "B. x＋4",
+    "C. x＋8",
+    "D. x＋18"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "甲、乙是元素周期表中同一主族的两种元素，若甲的原子序数为x，则乙的原子序数不可能是",
+   "subject": "化学",
+   "tags": [
+    "同主族",
+    "原子序数",
+    "周期表结构"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "Co(NH₃)₃Cl₃中3个Cl⁻均为内界配体，溶液中无游离Cl⁻，加AgNO₃不生成AgCl沉淀；其余均含外界Cl⁻。",
+   "answer": "B",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "配合物的应用（检验、提纯、电镀）*"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-06",
+   "no": "6",
+   "options": [
+    "A. [Co(NH₃)₄Cl₂]Cl",
+    "B. Co(NH₃)₃Cl₃",
+    "C. [Co(NH₃)₆]Cl₃",
+    "D. [Co(NH₃)₅Cl]Cl₂"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "向下列配合物的水溶液中加入AgNO₃溶液不能生成AgCl沉淀的是",
+   "subject": "化学",
+   "tags": [
+    "配合物",
+    "内界与外界",
+    "氯离子检验"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "第n能层含s至相应能级，2d、3f、1p不存在，5s与3d正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "能层与能级（s、p、d、f 的轨道数与最多容纳电子数）",
+    "构造原理与能量顺序（1s2s2p…、能级交错）",
+    "原子轨道的形状（s 球形、p 哑铃形）与伸展方向"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-07",
+   "no": "7",
+   "options": [
+    "A. ①②",
+    "B. ③⑤",
+    "C. ①⑤",
+    "D. ③④"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "以下能级符号正确的是：①5s ②2d ③3f ④1p ⑤3d",
+   "subject": "化学",
+   "tags": [
+    "能层",
+    "能级",
+    "原子轨道"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "按构造原理能级能量3d＞4s＞3p＞3s＞2p，D正确；A、B、C顺序均与递变规律相反或不符。",
+   "answer": "D",
+   "checkpointTags": [
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "原子半径的递变规律与微观解释"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-08",
+   "no": "8",
+   "options": [
+    "A. 原子的第一电离能：H＜Li＜Na＜K",
+    "B. 元素的电负性：Na＞Al＞P＞Cl",
+    "C. 原子半径：C＜N＜O＜F",
+    "D. 能级的能量：3d＞4s＞3p＞3s＞2p"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列排列顺序中正确的是",
+   "subject": "化学",
+   "tags": [
+    "能级能量",
+    "第一电离能",
+    "电负性",
+    "原子半径"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "A、B、C各对均为等电子体，结构相似；N₂H₄与C₂H₄价电子总数不同，不是等电子体，结构不相似。",
+   "answer": "D",
+   "checkpointTags": [
+    "等电子原理与等电子体 *",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-09",
+   "no": "9",
+   "options": [
+    "A. CO和N₂",
+    "B. O₃和NO₂⁻",
+    "C. CO₂和N₂O",
+    "D. N₂H₄和C₂H₄"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "等电子体具有相似的结构特征，以下微粒结构不相似的是",
+   "subject": "化学",
+   "tags": [
+    "等电子体",
+    "分子结构",
+    "价电子"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "同周期电负性从左到右增大、同主族从上到下减小，可得S＜N＜O＜F。",
+   "answer": "A",
+   "checkpointTags": [
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "金属性与非金属性递变的微观解释",
+    "元素性质的综合比较与推断"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-10",
+   "no": "10",
+   "options": [
+    "A. S＜N＜O＜F",
+    "B. S＜O＜N＜F",
+    "C. Si＜Na＜Mg＜Al",
+    "D. Br＜H＜Zn"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列各组元素的电负性大小顺序正确的是",
+   "subject": "化学",
+   "tags": [
+    "电负性",
+    "周期律",
+    "非金属性"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "推得A为碳、B为氮、C为氧、D为氢，X、Y、Z为CH₄、NH₃、H₂O，稳定性逐渐增强；水常温为液态；氢的电负性小于碳。",
+   "answer": "A",
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "原子半径的递变规律与微观解释"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-11",
+   "no": "11",
+   "options": [
+    "A. X、Y、Z的稳定性逐渐增强",
+    "B. A、B、C、D只能形成5种单质",
+    "C. X、Y、Z在常温下均为气态",
+    "D. A、B、C、D的电负性逐渐增大"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "A、B、C、D四种短周期元素的原子半径依次减小，A与C的核电荷数之比为3∶4，D能分别与A、B、C形成电子总数相等的分子X、Y、Z。下列叙述正确的是",
+   "subject": "化学",
+   "tags": [
+    "元素推断",
+    "原子半径",
+    "氢化物稳定性",
+    "电负性"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "碳是构成化合物种类最多的元素，位于第ⅣA族。",
+   "answer": "C",
+   "checkpointTags": [
+    "周期表的结构复习（周期、族的划分依据）",
+    "元素性质的综合比较与推断",
+    "电负性的递变规律与应用（键型判断、化合价）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-12",
+   "no": "12",
+   "options": [
+    "A. ⅡA族",
+    "B. ⅦA族",
+    "C. ⅣA族",
+    "D. ⅤA族"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "迄今为止，生成化合物的种类最多的元素位于",
+   "subject": "化学",
+   "tags": [
+    "碳元素",
+    "主族",
+    "周期表位置"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "由条件得M能层电子数为2，该元素为镁，M能层电子能量最高；L层电子数是K层的4倍。",
+   "answer": "C",
+   "checkpointTags": [
+    "能层与能级（s、p、d、f 的轨道数与最多容纳电子数）",
+    "基态原子电子排布式的书写",
+    "电子排布式与轨道表示式的正误判断"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-13",
+   "no": "13",
+   "options": [
+    "A. 具有稀有气体的原子结构",
+    "B. 含有的质子和中子数一定相等",
+    "C. M能层的电子能量最高",
+    "D. 核外L层上的电子数是K层的5倍"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "某元素的原子核外电子排布中，K能层和L能层电子数之和等于L能层和M能层的电子数之和，则该元素的原子",
+   "subject": "化学",
+   "tags": [
+    "能层",
+    "电子排布",
+    "镁元素"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "第9列为第Ⅷ族过渡元素，均为金属；第15列为ⅤA族，最外层为ns²np³；ns²还包括氦及过渡元素；第11、12列为ds区。",
+   "answer": "A",
+   "checkpointTags": [
+    "周期表的结构复习（周期、族的划分依据）",
+    "五区划分（s、p、d、ds、f 区）与各区元素特点",
+    "由电子排布式推断区、周期、族"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-14",
+   "no": "14",
+   "options": [
+    "A. 第9列元素中没有非金属",
+    "B. 第15列元素的原子最外层的电子排布是ns²np⁵",
+    "C. 最外层电子排布为ns²的元素一定在第二列",
+    "D. 第11、12列为d区的元素"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "元素周期表长周期共有18个纵行，从左到右排为18列，即碱金属是第1列，稀有气体是第18列。按这种规定，下列说法正确的是",
+   "subject": "化学",
+   "tags": [
+    "周期表列序",
+    "过渡元素",
+    "分区",
+    "电子排布"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "CH₄键角109°28′，NH₃约107°，H₂O约105°，CO₂为直线形，键角180°最大。",
+   "answer": "D",
+   "checkpointTags": [
+    "键参数（键能、键长、键角）与分子性质",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-15",
+   "no": "15",
+   "options": [
+    "A. CH₄",
+    "B. NH₃",
+    "C. H₂O",
+    "D. CO₂"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列分子中键角最大的是",
+   "subject": "化学",
+   "tags": [
+    "键角",
+    "分子构型",
+    "VSEPR"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "键能越大分子越稳定，HCl键能大于HBr故更稳定；s轨道形成的共价键无方向性；键长是成键两原子的核间距。",
+   "answer": "D",
+   "checkpointTags": [
+    "键参数（键能、键长、键角）与分子性质",
+    "键能与反应热的定量关系",
+    "共价键的形成本质与特征（饱和性、方向性）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-16",
+   "no": "16",
+   "options": [
+    "A. 键能越大，表示该分子越容易受热分解",
+    "B. 共价键都具有方向性",
+    "C. 在分子中，两个成键的原子间的距离叫键长",
+    "D. H—Cl的键能为431.8 kJ·mol⁻¹，H—Br的键能为366 kJ·mol⁻¹，这可以说明HCl比HBr分子稳定"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列说法正确的是",
+   "subject": "化学",
+   "tags": [
+    "键能",
+    "键长",
+    "共价键方向性",
+    "分子稳定性"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "X的I₂远大于I₁，最外层1个电子，常见化合价＋1；Y的I₄远大于I₃，最外层3个电子，为ⅢA族，第三周期时为铝，与冷水不剧烈反应，D错误。",
+   "answer": "D",
+   "checkpointTags": [
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "元素性质的综合比较与推断",
+    "元素化合价的周期性变化 *"
+   ],
+   "figureNote": "电离能数据表已转述入题干。",
+   "id": "mock-dx10-chem-qixian-gaoerxia-17",
+   "matchExcluded": true,
+   "no": "17",
+   "options": [
+    "A. 元素X的常见化合价是＋1",
+    "B. 元素Y是ⅢA族元素",
+    "C. 元素X与氯形成化合物时，化学式可能是XCl",
+    "D. 若元素Y处于第三周期，它可与冷水剧烈反应"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "已知X、Y是主族元素，I为电离能，单位是kJ·mol⁻¹。数据为：X的I₁、I₂、I₃、I₄依次为500、4600、6900、9500；Y的依次为580、1820、2750、11600。请根据数据判断，错误的是",
+   "subject": "化学",
+   "tags": [
+    "电离能",
+    "主族判断",
+    "化合价",
+    "铝的性质"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "硅最外层为3s²3p²，3p的2个电子分占两个轨道且自旋平行，C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "轨道表示式的书写",
+    "洪特规则（简并轨道分占、特例）",
+    "泡利原理（自旋相反）"
+   ],
+   "figureNote": "各选项轨道表示式已转述入选项。",
+   "id": "mock-dx10-chem-qixian-gaoerxia-18",
+   "matchExcluded": true,
+   "no": "18",
+   "options": [
+    "A. 3s轨道1个向上电子，3p三个轨道依次为一对电子、1个向上电子、空轨道",
+    "B. 3s轨道一对电子，3p三个轨道依次为一对电子、空轨道、空轨道",
+    "C. 3s轨道一对电子，3p三个轨道依次为1个向上电子、1个向上电子、空轨道",
+    "D. 3s轨道1个向上电子，3p三个轨道各1个向上电子"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "基态硅原子的最外能层的各能级中，电子排布的方式正确的是",
+   "subject": "化学",
+   "tags": [
+    "轨道表示式",
+    "洪特规则",
+    "硅原子"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "离核越远电子能量越高，越容易失去。",
+   "answer": "B",
+   "checkpointTags": [
+    "能层与能级（s、p、d、f 的轨道数与最多容纳电子数）",
+    "构造原理与能量顺序（1s2s2p…、能级交错）",
+    "电子云的概念与概率密度"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-19",
+   "no": "19",
+   "options": [
+    "A. 离核近的区域运动",
+    "B. 离核远的区域运动",
+    "C. 无法确定运动区域离核远近",
+    "D. 化学变化中较难失去"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "在含有多个电子的原子里，能量高的电子通常是在",
+   "subject": "化学",
+   "tags": [
+    "电子能量",
+    "能层",
+    "电子云"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "电负性越大非金属性越强、越易得电子，②④正确；电负性小表示金属性强、易失电子，①③错误。",
+   "answer": "D",
+   "checkpointTags": [
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "金属性与非金属性递变的微观解释",
+    "元素性质的综合比较与推断"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-20",
+   "no": "20",
+   "options": [
+    "A. ①③",
+    "B. ①④",
+    "C. ②③",
+    "D. ②④"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "现有下列四种说法：①元素电负性越大表示该元素的金属性越强；②元素电负性越大表示该元素的非金属性越强；③元素电负性很小表示该元素的单质不发生化学反应；④元素电负性很大表示该元素的单质在发生化学反应时一般易得到电子。其中正确的是",
+   "subject": "化学",
+   "tags": [
+    "电负性",
+    "金属性",
+    "非金属性"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "Fe³⁺与SCN⁻形成配合离子而不能大量共存；B为沉淀反应，C为氧化还原反应，A可大量共存。",
+   "answer": "D",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "离子共存问题（沉淀、气体、弱电解质、氧化还原四类）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-21",
+   "no": "21",
+   "options": [
+    "A. K⁺、Na⁺、Cl⁻、NO₃⁻",
+    "B. Mg²⁺、Ca²⁺、SO₄²⁻、OH⁻",
+    "C. Fe²⁺、Fe³⁺、H⁺、NO₃⁻",
+    "D. Ba²⁺、Fe³⁺、Cl⁻、SCN⁻"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列各组离子中因有配合离子生成而不能大量共存的是",
+   "subject": "化学",
+   "tags": [
+    "配合离子",
+    "离子共存",
+    "铁离子检验"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "钠、镁原子半径大于氧、氟，D不正确；其余符合周期律及电子层结构相同核电荷数越大半径越小。",
+   "answer": "D",
+   "checkpointTags": [
+    "原子半径的递变规律与微观解释",
+    "元素性质的综合比较与推断",
+    "电负性的递变规律与应用（键型判断、化合价）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-22",
+   "no": "22",
+   "options": [
+    "A. Na＞Be＞C＞F",
+    "B. S²⁻＞S＞O＞F",
+    "C. S²⁻＞Cl⁻＞K⁺＞Ca²⁺",
+    "D. O＞F＞Na＞Mg"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列微粒半径的大小关系，不正确的是",
+   "subject": "化学",
+   "tags": [
+    "微粒半径",
+    "周期律",
+    "离子半径"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "NCl₃中各原子均满足8电子结构；P₄键角为60°；NH₄⁺为正四面体结构；NH₃孤电子对排斥较强使键角约107°，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-23",
+   "no": "23",
+   "options": [
+    "A. NO₂、SO₂、BF₃、NCl₃分子中没有一个分子中原子的最外层电子都满足了8电子稳定结构",
+    "B. P₄和CH₄都是正四面体分子且键角都为109°28′",
+    "C. NH₄⁺离子呈平面正方形结构",
+    "D. NH₃分子中有一对未成键的孤电子对，它对成键电子的排斥作用较强"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "下列说法中正确的是",
+   "subject": "化学",
+   "tags": [
+    "孤电子对",
+    "分子构型",
+    "8电子结构",
+    "键角"
+   ],
+   "type": "单选",
+   "year": 2017
+  },
+  {
+   "analysis": "霓虹灯、激光、焰火、日光灯、焰色反应均与电子跃迁有关；棱镜分光、凸透镜聚光为折射，蒸馏与冷却结晶为物理分离。",
+   "answer": "A",
+   "checkpointTags": [
+    "基态与激发态、原子光谱的成因 *",
+    "焰色试验 *",
+    "电子云的概念与概率密度"
+   ],
+   "id": "mock-dx10-chem-qixian-gaoerxia-24",
+   "no": "24",
+   "options": [
+    "A. ①③⑥⑦⑨",
+    "B. ②④⑤⑧⑨",
+    "C. ①③⑤⑥⑦",
+    "D. ①②③⑤⑥⑦"
+   ],
+   "paperId": "mock-dx10-chem-qixian-gaoerxia",
+   "province": "河南",
+   "score": 3,
+   "source": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "stem": "以下现象与核外电子的跃迁有关的是：①霓虹灯发出有色光；②棱镜分光；③激光器产生激光；④石油蒸馏；⑤凸透镜聚光；⑥燃放的焰火，在夜空中呈现五彩缤纷的礼花；⑦日光灯通电发光；⑧冷却结晶；⑨焰色反应。",
+   "subject": "化学",
+   "tags": [
+    "电子跃迁",
+    "焰色反应",
+    "原子光谱"
+   ],
+   "type": "单选",
+   "year": 2017
+  }
+ ]
+}

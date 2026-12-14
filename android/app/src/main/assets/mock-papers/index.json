@@ -1,5 +1,5 @@
 {
- "batch": "定向第9批合入（2026-12-14，Victoria 10:31明确同意）新增8套/147题（数学76、生物20、化学19、物理32；终查重剔除1题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1504套、结构化1497套/21215题，距25000差3785道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向第10批合入（2026-12-14，Victoria 10:31同意）新增18套/437题（化学138、物理102、生物197；终查重剔除1题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1522套、结构化1515套/21652题，距25000差3348道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -46443,24 +46443,582 @@
    "title": "2024～2025学年度上期高2023级期末联考物理",
    "totalScore": 100,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2016～2017学年度高二年级第二学期期末教学质量调研化学试题（选修）（如皋）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 100,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-chem-rugao-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库22题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2016～2017学年度高二年级第二学期期末教学质量调研化学试题（选修）（如皋）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 22,
+   "structure": {
+    "objective": 15,
+    "subjective": 7
+   },
+   "structuredFile": "mock-dx10-chem-rugao-2017.json",
+   "subject": "化学",
+   "title": "2016～2017学年度高二年级第二学期期末教学质量调研化学试题（选修）（如皋）",
+   "totalScore": 120,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "天津市部分区 2016～2017学年度第二学期期末考试高二化学（理科）试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-chem-tianjin-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库24题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "天津市部分区 2016～2017学年度第二学期期末考试高二化学（理科）试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "天津",
+   "questionCount": 24,
+   "structure": {
+    "objective": 20,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx10-chem-tianjin-2017.json",
+   "subject": "化学",
+   "title": "天津市部分区 2016～2017学年度第二学期期末考试高二化学（理科）试卷",
+   "totalScore": 100,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "曾都一中、枣阳一中、宜城一中、襄州一中 2016—2017学年下学期高二期中考试化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-chem-xiangyang-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "曾都一中、枣阳一中、宜城一中、襄州一中 2016—2017学年下学期高二期中考试化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖北",
+   "questionCount": 20,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx10-chem-xiangyang-2017.json",
+   "subject": "化学",
+   "title": "曾都一中、枣阳一中、宜城一中、襄州一中 2016—2017学年下学期高二期中考试化学试题",
+   "totalScore": 97,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "清远市南阳中学高二第二学期第一次月考化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-chem-nanyang-gaoerxia",
+   "note": "定向第10批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "清远市南阳中学高二第二学期第一次月考化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 19,
+   "structure": {
+    "objective": 16,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dx10-chem-nanyang-gaoerxia.json",
+   "subject": "化学",
+   "title": "清远市南阳中学高二第二学期第一次月考化学试题",
+   "totalScore": 100,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "淇县一中高二下期第一次月考化学试卷（普通班）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-chem-qixian-gaoerxia",
+   "note": "定向第10批合入（双验闸门，终查重后入库24题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "淇县一中高二下期第一次月考化学试卷（普通班）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河南",
+   "questionCount": 24,
+   "structure": {
+    "objective": 24,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx10-chem-qixian-gaoerxia.json",
+   "subject": "化学",
+   "title": "淇县一中高二下期第一次月考化学试卷（普通班）",
+   "totalScore": 72,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "银川一中2016—2017学年度（上）高二期末考试化学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-chem-yinchuan-gaoerqimo",
+   "note": "定向第10批合入（双验闸门，终查重后入库29题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "银川一中2016—2017学年度（上）高二期末考试化学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "宁夏",
+   "questionCount": 29,
+   "structure": {
+    "objective": 25,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx10-chem-yinchuan-gaoerqimo.json",
+   "subject": "化学",
+   "title": "银川一中2016—2017学年度（上）高二期末考试化学试卷",
+   "totalScore": 100,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "长春外国语学校2016-2017学年第一学期期末考试高一年级物理试卷（理科）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx10-changchun-waiguoyu-physics-g1-2017final",
+   "note": "定向第10批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "长春外国语学校2016-2017学年第一学期期末考试高一年级物理试卷（理科）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "吉林",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx10-changchun-waiguoyu-physics-g1-2017final.json",
+   "subject": "物理",
+   "title": "长春外国语学校2016-2017学年第一学期期末考试高一年级物理试卷（理科）",
+   "totalScore": 88,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "长春五县2016-2017学年高一上学期期末物理试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx10-changchun-wuxian-physics-g1-2017final",
+   "note": "定向第10批合入（双验闸门，终查重后入库5题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "长春五县2016-2017学年高一上学期期末物理试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "吉林",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx10-changchun-wuxian-physics-g1-2017final.json",
+   "subject": "物理",
+   "title": "长春五县2016-2017学年高一上学期期末物理试题",
+   "totalScore": 20,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "银川一中2016/2017学年度（上）高一期末考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx10-yinchuan-yizhong-physics-g1-2017final",
+   "note": "定向第10批合入（双验闸门，终查重后入库23题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "银川一中2016/2017学年度（上）高一期末考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "宁夏",
+   "questionCount": 23,
+   "structure": {
+    "objective": 16,
+    "subjective": 7
+   },
+   "structuredFile": "mock-dx10-yinchuan-yizhong-physics-g1-2017final.json",
+   "subject": "物理",
+   "title": "银川一中2016/2017学年度（上）高一期末考试物理试卷",
+   "totalScore": 100,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "徐州市2016～2017学年度第二学期期末抽测高一年级物理试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx10-14-xuzhou-physics-g1-final-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "徐州市2016～2017学年度第二学期期末抽测高一年级物理试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx10-14-xuzhou-physics-g1-final-2017.json",
+   "subject": "物理",
+   "title": "徐州市2016～2017学年度第二学期期末抽测高一年级物理试题",
+   "totalScore": 100,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx10-17-xiaguan-physics-g1-midterm-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未注明",
+   "questionCount": 15,
+   "structure": {
+    "objective": 9,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx10-17-xiaguan-physics-g1-midterm-2017.json",
+   "subject": "物理",
+   "title": "下关一中2017~2018学年高一年级上学期期中考物理试卷",
+   "totalScore": 88,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "北京市西城区2017—2018学年度第一学期期末试卷高一物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 100,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx10-18-xicheng-physics-g1-final-2018",
+   "note": "定向第10批合入（双验闸门，终查重后入库26题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "北京市西城区2017—2018学年度第一学期期末试卷高一物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 26,
+   "structure": {
+    "objective": 15,
+    "subjective": 11
+   },
+   "structuredFile": "mock-dx10-18-xicheng-physics-g1-final-2018.json",
+   "subject": "物理",
+   "title": "北京市西城区2017—2018学年度第一学期期末试卷高一物理",
+   "totalScore": 120,
+   "year": 2018
+  },
+  {
+   "answerFile": {
+    "filename": "清远市博爱学校2017-2018学年度第二学期期中考试高二生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-bio-qingyuanboai-qizhong-2018",
+   "note": "定向第10批合入（双验闸门，终查重后入库34题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "清远市博爱学校2017-2018学年度第二学期期中考试高二生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 34,
+   "structure": {
+    "objective": 29,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx10-bio-qingyuanboai-qizhong-2018.json",
+   "subject": "生物",
+   "title": "清远市博爱学校2017-2018学年度第二学期期中考试高二生物试题",
+   "totalScore": 98,
+   "year": 2018
+  },
+  {
+   "answerFile": {
+    "filename": "如皋市2016～2017学年度高二年级第二学期期末教学质量调研生物试题（选修）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-bio-rugao-qimo-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库31题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "如皋市2016～2017学年度高二年级第二学期期末教学质量调研生物试题（选修）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 31,
+   "structure": {
+    "objective": 25,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx10-bio-rugao-qimo-2017.json",
+   "subject": "生物",
+   "title": "如皋市2016～2017学年度高二年级第二学期期末教学质量调研生物试题（选修）",
+   "totalScore": 103,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "曾都一中、枣阳一中、襄州一中、宜城一中2016—2017学年下学期高二期中考试生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-bio-xiangyangsi-xiao-qizhong-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库31题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "曾都一中、枣阳一中、襄州一中、宜城一中2016—2017学年下学期高二期中考试生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖北",
+   "questionCount": 31,
+   "structure": {
+    "objective": 25,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx10-bio-xiangyangsi-xiao-qizhong-2017.json",
+   "subject": "生物",
+   "title": "曾都一中、枣阳一中、襄州一中、宜城一中2016—2017学年下学期高二期中考试生物试题",
+   "totalScore": 105,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "醴陵二中、醴陵四中2017年上学期两校联考高二年级生物理科期中考试试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-bio-liling-qizhong-2017",
+   "note": "定向第10批合入（双验闸门，终查重后入库36题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "醴陵二中、醴陵四中2017年上学期两校联考高二年级生物理科期中考试试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 36,
+   "structure": {
+    "objective": 30,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx10-bio-liling-qizhong-2017.json",
+   "subject": "生物",
+   "title": "醴陵二中、醴陵四中2017年上学期两校联考高二年级生物理科期中考试试卷",
+   "totalScore": 100,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "清远市南阳中学高二第二学期第一次月考生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-bio-nanyangzhongxue-yuekao",
+   "note": "定向第10批合入（双验闸门，终查重后入库31题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "清远市南阳中学高二第二学期第一次月考生物试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 31,
+   "structure": {
+    "objective": 28,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dx10-bio-nanyangzhongxue-yuekao.json",
+   "subject": "生物",
+   "title": "清远市南阳中学高二第二学期第一次月考生物试题",
+   "totalScore": 96,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "淇县一中高二下学期第一次月考生物试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx10-bio-qixianyizhong-yuekao",
+   "note": "定向第10批合入（双验闸门，终查重后入库34题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "淇县一中高二下学期第一次月考生物试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河南",
+   "questionCount": 34,
+   "structure": {
+    "objective": 30,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx10-bio-qixianyizhong-yuekao.json",
+   "subject": "生物",
+   "title": "淇县一中高二下学期第一次月考生物试卷",
+   "totalScore": 100,
+   "year": 2017
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 296,
-   "structured": 4051
+   "papers": 302,
+   "structured": 4189
   },
   "数学": {
    "papers": 354,
    "structured": 4780
   },
   "物理": {
-   "papers": 353,
-   "structured": 4184
+   "papers": 359,
+   "structured": 4286
   },
   "生物": {
-   "papers": 283,
-   "structured": 4115
+   "papers": 289,
+   "structured": 4312
   },
   "英语": {
    "papers": 218,
@@ -46471,11 +47029,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1504,
+  "papers": 1522,
   "searchIndexEntries": 728,
-  "structuredPapers": 1497,
-  "structuredQuestions": 21215
+  "structuredPapers": 1515,
+  "structuredQuestions": 21652
  },
  "updatedAt": "2026-12-14",
- "version": 142
+ "version": 143
 }
