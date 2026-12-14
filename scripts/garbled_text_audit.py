@@ -57,9 +57,29 @@ KNOWN_LATEX = set(
     nmid nparallel because therefore sin cos tan cot sec csc log ln lg lim max min exp
     arcsin arccos arctan frac dfrac tfrac cfrac sqrt sum vec overrightarrow text mathrm
     mathbf mathit boldsymbol mathcal operatorname textbf textit mathbb left right
-    displaystyle textstyle limits nolimits bar overline hat widehat binom begin end"""
+    displaystyle textstyle limits nolimits bar overline hat widehat binom begin end
+    ell equiv uparrow downarrow rightleftharpoons colon frown cdotp gets mapsto ast
+    star oplus otimes wedge vee land lor ni setminus smallsetminus xrightarrow
+    xrightleftharpoons xlongequal overset ddot pmod underline tilde widetilde"""
     .split()
 )
+
+# Symbol 字体私用区编码残留（PDF 抽取，2026-12-14 全局整改实测 26 种）：
+# 0xF0xx 中 xx 为 Symbol 字形位，逐字核对上下文映射；\\uf06c 在英语卷
+# 为列表项目符号、物理卷为 λ，按文件区分（见 fix_global_string）。
+PRIVATE_USE_MAP = {
+    "\uf03c": "<", "\uf044": "Δ", "\uf046": "Φ", "\uf057": "Ω",
+    "\uf065": "ε", "\uf06a": "φ", "\uf06d": "μ", "\uf06e": "ν",
+    "\uf070": "π", "\uf071": "θ", "\uf072": "ρ", "\uf077": "ω",
+    "\uf083": "⇌", "\uf0a2": "′", "\uf0b4": "×", "\uf0b9": "×",
+    "\uf0bb": "≈", "\uf0d7": "×", "\uf0de": "",
+    "\uf0e6": "(", "\uf0e7": "(", "\uf0e8": "(",
+    "\uf0f6": ")", "\uf0f7": ")", "\uf0f8": ")",
+}
+PRIVATE_USE_RE = re.compile("[\ue000-\uf8ff]")
+# 控制字符残留：\\frac/\\beta/\\varphi 的首字母被 JSON 转义吃成
+# \\x0c/\\x08/\\x0b（反斜杠+控制符+余字），还原命令首字母
+CONTROL_CMD_MAP = {"\x0c": "f", "\x08": "b", "\x0b": "v"}
 
 ENTITY_RE = re.compile(r"&(?:#x[0-9a-fA-F]+|#[0-9]+|[a-zA-Z][a-zA-Z0-9]+);")
 SVG_OK_ENTITIES = {"&lt;", "&amp;"}  # XML 文本必需转义，PDF/界面渲染层已解码
@@ -136,7 +156,18 @@ def fix_math_subscripts(seg, stats):
 
     # token 前不得是字母/数字/下划线/反斜杠（防 SVG 属性、标识符、LaTeX 残段误伤；
     # 此函数只作用于 $ 外纯文本段）。A2n（数表）含小写不匹配，自动保留。
-    return re.sub(r"(?<![A-Za-z0-9_\\])[A-Za-z0-9]+(?![A-Za-z0-9])", token_rep, seg)
+    def guarded(m):
+        tok = m.group()
+        before = seg[max(0, m.start() - 4):m.start()]
+        # 来源标注「…检测T1/浙江A9协作体」是题号/联盟名非下标，
+        # 特征为单大写字母+数字且紧贴中文
+        if re.fullmatch(r"[A-Z][0-9]", tok) and re.search(r"[一-鿿]$", before):
+            return tok
+        # 纸张型号 A0-A6/B1-B6（上下文含纸/型号）非下标
+        if re.fullmatch(r"[AB][0-6]", tok) and ("纸" in seg or "型号" in seg):
+            return tok
+        return token_rep(m)
+    return re.sub(r"(?<![A-Za-z0-9_\\])[A-Za-z0-9]+(?![A-Za-z0-9])", guarded, seg)
 
 
 def fix_svg(s, stats, fix_labels=True):
@@ -158,6 +189,42 @@ def fix_svg(s, stats, fix_labels=True):
         stats["figure_label_prime"] += n
         s, n = re.subn(r">([A-Za-z])'(\([^<]*\))</text>", r">\1′\2</text>", s)
         stats["figure_label_prime"] += n
+    return s
+
+
+def fix_global_string(s, rel, stats):
+    """全字段确定性修复：控制字符命令残留、私用区 Symbol 编码、NBSP、
+    双重转义命令（\\\\frac->\\frac；cases 行分隔 \\\\ 后跟命令名是
+    三反斜杠，不在此列）。题目/选项/图示/答案/解析/公式库/讲义全覆盖。"""
+    if not isinstance(s, str) or not s:
+        return s
+    orig = s
+    for ctrl, letter in CONTROL_CMD_MAP.items():
+        # 值中是控制符本身（JSON \b/\f/\v 转义），前面没有反斜杠
+        s, n = re.subn(re.escape(ctrl), "\\\\" + letter, s)
+        stats["control_cmd"] += n
+    s, n = re.subn(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", s)
+    stats["control_char_removed"] += n
+    if PRIVATE_USE_RE.search(s):
+        def _pu(m):
+            stats["private_use"] += 1
+            if m.group() == "\uf06c":
+                # 英语卷列表项目符号 vs 物理卷波长 λ
+                return "•" if "eng" in rel or "english" in rel else "λ"
+            return PRIVATE_USE_MAP.get(m.group(), "")
+        s = PRIVATE_USE_RE.sub(_pu, s)
+    s, n = re.subn("\u00a0", " ", s)
+    stats["nbsp"] += n
+    s, n = re.subn(
+        r"(?<!\\)\\\\(frac|dfrac|tfrac|cfrac|sqrt|alpha|beta|gamma|delta|"
+        r"epsilon|theta|lambda|mu|nu|pi|rho|sigma|phi|varphi|omega|Delta|"
+        r"cdot|times|div|pm|leq|geq|leqslant|geqslant|neq|approx|infty|"
+        r"sin|cos|tan|log|ln|lg|lim|text|mathrm|mathbf|mathit|mathbb|"
+        r"begin|end|left|right|vec|sum|bar|hat|binom|in|notin|cup|cap|"
+        r"perp|parallel|rightarrow|leftarrow|to|angle|triangle|ell|equiv|"
+        r"xrightarrow|rightleftharpoons|uparrow|downarrow)(?![a-zA-Z])",
+        r"\\\1", s)
+    stats["double_escaped_cmd"] += n
     return s
 
 
@@ -218,10 +285,29 @@ def audit():
                 if ctrl:
                     hard["control_char"] += ctrl
                     note("control_char", rel + ":" + field, repr(o[:80]))
+                pu = len(PRIVATE_USE_RE.findall(o))
+                if pu:
+                    hard["private_use"] += pu
+                    note("private_use", rel + ":" + field, repr(o[:80]))
+                if "\u00a0" in o:
+                    hard["nbsp"] += o.count("\u00a0")
+                    note("nbsp", rel + ":" + field, o[:80])
+                de = len(re.findall(
+                    r"(?<!\\)\\\\(?:frac|dfrac|sqrt|alpha|beta|theta|pi|cdot|"
+                    r"times|leq|geq|leqslant|Delta|mathrm|text|begin|end|"
+                    r"left|right|sin|cos|tan|log|ln)(?![a-zA-Z])", o))
+                if de:
+                    hard["double_escaped_cmd"] += de
+                    note("double_escaped_cmd", rel + ":" + field, o[:80])
                 for m in re.finditer(r"\\([a-zA-Z]+)", o):
                     if m.group(1) not in KNOWN_LATEX:
                         # \\x / \\y / \\n 为 cases 换行或字面 \n，另行计数
                         if m.group(1) in ("x", "y") and "begin{cases}" in o:
+                            continue
+                        # cases 行分隔 \\ 后跟单字母变量（\\a<b）非命令
+                        if (len(m.group(1)) == 1 and m.start() > 0
+                                and o[m.start() - 1] == "\\"
+                                and "begin{cases}" in o):
                             continue
                         if m.group(1) == "n" and not o[m.end():m.end()+1].islower():
                             continue  # 字面 \n，literal_bs_n 单独计数
@@ -317,6 +403,33 @@ def fix():
 
     # 题目文件：JSON 级修复，按原文件格式回写（indent1/2/紧凑自动探测，
     # 往返一致才写，避免整文件重排与并行线冲突）
+    # 全局 pass：全部 shared-data JSON 每个字符串（控制字符/私用区/NBSP/
+    # 双重转义），含公式库、讲义、demo、图包、索引
+    for f in sorted(glob.glob(os.path.join(SHARED, "**/*.json"), recursive=True)):
+        rel = os.path.relpath(f, SHARED)
+        raw = open(f, encoding="utf-8").read()
+        d = json.loads(raw)
+        formats = [
+            lambda x: json.dumps(x, ensure_ascii=False, indent=1),
+            lambda x: json.dumps(x, ensure_ascii=False, indent=2),
+            lambda x: json.dumps(x, ensure_ascii=False, separators=(", ", ": ")),
+            lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")),
+        ]
+        dump = next((fn for fn in formats if fn(d) == raw.rstrip("\n")), None)
+        if dump is None:
+            continue  # 格式不可往返的文件不整写，避免重排；当前实测为 0
+        def _walk(o):
+            if isinstance(o, str):
+                return fix_global_string(o, rel, stats)
+            if isinstance(o, dict):
+                return {k: _walk(v) for k, v in o.items()}
+            if isinstance(o, list):
+                return [_walk(v) for v in o]
+            return o
+        d2 = _walk(d)
+        if d2 != d:
+            write_if_changed(f, raw, dump(d2) + ("\n" if raw.endswith("\n") else ""))
+
     reformat = 0
     for f in question_files():
         raw = open(f, encoding="utf-8").read()

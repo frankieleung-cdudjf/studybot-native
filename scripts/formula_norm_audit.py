@@ -131,6 +131,16 @@ def _rich_segment(seg, inside_dollar, stats, do_slash):
     """富文本一段（$ 内或 $ 外）。$ 外分数加 $...$ 包裹，$ 内裸 \\frac。"""
     wrap = (lambda s: s) if inside_dollar else (lambda s: "$" + s + "$")
 
+    def wrap_at(s, m):
+        # 已在 \frac{…} 花括号或 e^[…] 方括号内时不加 $（$ 塞进括号
+        # 会断公式）；裸 \frac 由渲染器 segHasLatex 解析
+        if inside_dollar:
+            return s
+        before = seg[:m.start()]
+        depth = (before.count("{") - before.count("}")
+                 + before.count("[") - before.count("]"))
+        return s if depth > 0 else "$" + s + "$"
+
     # log_(1/2) / log_½ / log_10：下标整体进 {}，底数分数真排版
     def log_paren(m):
         stats["log_sub_paren"] += 1
@@ -179,14 +189,14 @@ def _rich_segment(seg, inside_dollar, stats, do_slash):
             if not re.search(r"[0-9A-Za-zα-ωΑ-Ωπ]", a + b):
                 return m.group()
             stats["slash_paren_paren"] += 1
-            return wrap(_frac(_inner_latex(a, stats, "paren"),
-                              _inner_latex(b, stats, "paren")))
+            return wrap_at(_frac(_inner_latex(a, stats, "paren"),
+                                 _inner_latex(b, stats, "paren")), m)
         seg = re.sub(r"\(([^()]{1,40})\)/\(([^()]{1,40})\)", paren_paren, seg)
 
         # √3/2、√x/2：根号整体作分子（裸写会被读成 √(3/2) 或 √3 再除 2 的歧义）
         def sqrt_slash(m):
             stats["slash_sqrt"] += 1
-            return wrap(_frac("\\sqrt{%s}" % m.group(1), m.group(2)))
+            return wrap_at(_frac("\\sqrt{%s}" % m.group(1), m.group(2)), m)
         seg = re.sub(r"√(\d{1,3}|[A-Za-zα-ωπ])/(\d{1,3})(?![0-9/π])",
                      sqrt_slash, seg)
 
@@ -194,10 +204,10 @@ def _rich_segment(seg, inside_dollar, stats, do_slash):
         # 年月日/指数位（x^2/2 是 (x²)/2 不是 x^(2/2)）/分母带幂（1/2²、1/2^n）
         def num_slash(m):
             stats["slash_num_simple"] += 1
-            return wrap(_frac(m.group(1), m.group(2)))
+            return wrap_at(_frac(m.group(1), m.group(2)), m)
         seg = re.sub(
             r"(?<![0-9A-Za-z√/._^第])(\d{1,2})/(\d{1,2})"
-            r"(?![0-9/²³⁴^π题月日年班组卷节章课])",
+            r"(?![0-9/²³⁴^π题月日年班组卷节章课]|\.\d)",
             num_slash, seg)
 
     # 剩余 Unicode 分数字形
@@ -211,7 +221,9 @@ def _rich_segment(seg, inside_dollar, stats, do_slash):
     def caret_multi(m):
         stats["caret_multi"] += 1
         return "^{%s}" % m.group(1).replace("−", "-")
-    seg = re.sub(r"\^([−-]\d+(?:\.\d+)?|\d{2,}|\d+\.\d+|[−-][A-Za-zα-ωπ])"
+    # 不含 \d{2,}：\cos^240 是 cos²40°、3d^84s² 是 3d⁸4s²，
+    # 多位指数渲染器 scriptArg 已整段吃，数据层改 ^{240} 反而错位
+    seg = re.sub(r"\^([−-]\d+(?:\.\d+)?|\d+\.\d+|[−-][A-Za-zα-ωπ])"
                  r"(?![\d.])", caret_multi, seg)
 
     def sub_multi(m):
@@ -220,8 +232,10 @@ def _rich_segment(seg, inside_dollar, stats, do_slash):
         stats["sub_multi"] += 1
         return "%s_{%s}" % (m.group(1), m.group(2))
     seg = re.sub(r"([A-Za-z])_(\d{2,})(?!\d)", sub_multi, seg)
-    seg = re.sub(r"([A-Za-z])_(max|min|kmax|sp|out|ab|cd|[A-Z]{2})"
-                 r"(?![A-Za-z])", sub_multi, seg)
+    # 双大写下标只认电势差类 AB/BC/AC/BA/CB/CA：[A-Z]{2} 通吃会把
+    # p_AV_A（p_A·V_A）、N_AV_0、K_HB、m_AS_2 误并成一个下标
+    seg = re.sub(r"([A-Za-z])_(max|min|kmax|sp|out|ab|bc|cd|"
+                 r"AB|BC|AC|BA|CB|CA|PQ)(?![A-Za-z])", sub_multi, seg)
     return seg
 
 
@@ -439,10 +453,10 @@ def selftest():
     cases.append((rich("y=log_(1/2)x"), "y=$\\log_{\\frac{1}{2}}$x",
                   "log_(½) 类下标分数"))
     cases.append((rich("y=x^(1/2)，a^(−1)，10^-5，2^10，x^0.5"),
-                  "y=x^{\\frac{1}{2}}，a^{-1}，10^{-5}，2^{10}，x^{0.5}",
+                  "y=x^{\\frac{1}{2}}，a^{-1}，10^{-5}，2^10，x^{0.5}",
                   "指数括号/多字符错位"))
-    cases.append((rich("S_(n-1)，v_max，U_MN，a_2024，log_10 N"),
-                  "S_{n-1}，v_{max}，U_{MN}，a_{2024}，$\\log_{10}$ N",
+    cases.append((rich("S_(n-1)，v_max，U_AB，a_2024，log_10 N"),
+                  "S_{n-1}，v_{max}，U_{AB}，a_{2024}，$\\log_{10}$ N",
                   "下标括号/词下标/多位下标"))
     cases.append((rich("v=(m₁v₁+m₂v₂)/(m₁+m₂)，cosθ=√3/2，p=1/2"),
                   "v=$\\frac{m₁v₁+m₂v₂}{m₁+m₂}$，cosθ=$\\frac{\\sqrt{3}}{2}$，"

@@ -434,7 +434,7 @@
    "year": 2026
   },
   {
-   "analysis": "自做答案：(1) $f^\\prime(x)=\\frac1x-\\frac{a}{x^2}=\\frac{x-a}{x^2}$，极值点 $x=e$ 得 $a=e$；$f^\\prime<0$ 于 $(0,e)$，$f^\\prime>0$ 于 $(e,+\\infty)$。(2) $g^\\prime(x)=\\frac{x^2-ax-2a^2}{x^3}=\\frac{(x-2a)(x+a)}{x^3}$。$a=0$ 时 $g=\\ln x$ 不恒正。$a>0$ 时最小值在 $x=2a$：$g(2a)=\\ln(2a)+\\frac34>0$ 得 $a>\\frac12e^{-3/4}$。$a<0$ 时最小值在 $x=-a$：$g(-a)=\\ln(-a)>0$ 得 $a<-1$。",
+   "analysis": "自做答案：(1) $f^\\prime(x)=\\frac1x-\\frac{a}{x^2}=\\frac{x-a}{x^2}$，极值点 $x=e$ 得 $a=e$；$f^\\prime<0$ 于 $(0,e)$，$f^\\prime>0$ 于 $(e,+\\infty)$。(2) $g^\\prime(x)=\\frac{x^2-ax-2a^2}{x^3}=\\frac{(x-2a)(x+a)}{x^3}$。$a=0$ 时 $g=\\ln x$ 不恒正。$a>0$ 时最小值在 $x=2a$：$g(2a)=\\ln(2a)+\\frac34>0$ 得 $a>\\frac12e^{-\\frac{3}{4}}$。$a<0$ 时最小值在 $x=-a$：$g(-a)=\\ln(-a)>0$ 得 $a<-1$。",
    "answer": "(1) $f(x)=\\ln x+\\frac{e}{x}$，在 $(0,e)$ 上单调递减，在 $(e,+\\infty)$ 上单调递增；(2) $a<-1$ 或 $a>\\frac{1}{2}e^{-\\frac34}$",
    "checkpointTags": [
     "极值的概念与求法",

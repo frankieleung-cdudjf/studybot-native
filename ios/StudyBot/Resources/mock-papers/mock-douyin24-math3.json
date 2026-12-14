@@ -225,7 +225,7 @@
    "year": 2026
   },
   {
-   "analysis": "$AC=2$，$AB=4$。折叠后 $PC=CD=AB=4$，且由 $CD\\parallel AB$、$AB\\perp AC$ 得 $PC\\perp AC$。以 $A$ 为原点、$AB$ 为 $x$ 轴、$AC$ 为 $y$ 轴建系，则 $B(4,0,0)$，$C(0,2,0)$，设 $P(x,2,z)$。由 $PC=4$ 得 $x^2+z^2=16$；由 $PB=8$ 得 $(x-4)^2+4+z^2=64$，解得 $x=-\\frac{7}{2}$。二面角 $P$-$AC$-$B$ 的平面角可取 $\\overrightarrow{CP}=(x,0,z)$ 与 $B$ 所在一侧垂直于 $AC$ 的方向 $(1,0,0)$ 的夹角，其余弦为 $\\frac{x}{|\\overrightarrow{CP}|}=\\frac{-7/2}{4}=-\\frac{7}{8}$，选 D。",
+   "analysis": "$AC=2$，$AB=4$。折叠后 $PC=CD=AB=4$，且由 $CD\\parallel AB$、$AB\\perp AC$ 得 $PC\\perp AC$。以 $A$ 为原点、$AB$ 为 $x$ 轴、$AC$ 为 $y$ 轴建系，则 $B(4,0,0)$，$C(0,2,0)$，设 $P(x,2,z)$。由 $PC=4$ 得 $x^2+z^2=16$；由 $PB=8$ 得 $(x-4)^2+4+z^2=64$，解得 $x=-\\frac{7}{2}$。二面角 $P$-$AC$-$B$ 的平面角可取 $\\overrightarrow{CP}=(x,0,z)$ 与 $B$ 所在一侧垂直于 $AC$ 的方向 $(1,0,0)$ 的夹角，其余弦为 $\\frac{x}{|\\overrightarrow{CP}|}=\\frac{-\\frac{7}{2}}{4}=-\\frac{7}{8}$，选 D。",
    "answer": "D",
    "checkpointTags": [
     "折叠问题",

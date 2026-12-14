@@ -411,7 +411,7 @@
    "year": 2027
   },
   {
-   "analysis": "独立求解：(1) 下落时间 $t=\\sqrt{2\\times5/10}=1\\mathrm{s}$，$v=13/1=13\\mathrm{m/s}$。(2) $OB=12\\mathrm{m}$，$12=13\\times1-\\frac12a\\times1^2$ 得水平加速度 $a=2\\mathrm{m/s^2}$，$qE=ma$ 得 $E=2\\mathrm{N/C}$。(3) 两球加速度相同，以第一球为参考系第二球匀速运动，相对速度须沿 $BA$ 方向。$\\overrightarrow{BA}$ 方向单位向量为 $(-12/13,5/13)$，第二球速度最小时与相对速度垂直，解得速度大小 $5\\mathrm{m/s}$、相对速度大小 $12\\mathrm{m/s}$。相遇时间不超过第一球落地时间 $1\\mathrm{s}$，故 $AP\\le12\\mathrm{m}$；$AB=13\\mathrm{m}$，$PB\\ge1\\mathrm{m}$，最近 $1\\mathrm{m}$。",
+   "analysis": "独立求解：(1) 下落时间 $t=\\sqrt{2\\times5/10}=1\\mathrm{s}$，$v=\\frac{13}{1}=13\\mathrm{m/s}$。(2) $OB=12\\mathrm{m}$，$12=13\\times1-\\frac12a\\times1^2$ 得水平加速度 $a=2\\mathrm{m/s^2}$，$qE=ma$ 得 $E=2\\mathrm{N/C}$。(3) 两球加速度相同，以第一球为参考系第二球匀速运动，相对速度须沿 $BA$ 方向。$\\overrightarrow{BA}$ 方向单位向量为 $(-\\frac{12}{13},\\frac{5}{13})$，第二球速度最小时与相对速度垂直，解得速度大小 $5\\mathrm{m/s}$、相对速度大小 $12\\mathrm{m/s}$。相遇时间不超过第一球落地时间 $1\\mathrm{s}$，故 $AP\\le12\\mathrm{m}$；$AB=13\\mathrm{m}$，$PB\\ge1\\mathrm{m}$，最近 $1\\mathrm{m}$。",
    "answer": "(1) $13\\mathrm{m/s}$；(2) $2\\mathrm{N/C}$；(3) 最小速度 $5\\mathrm{m/s}$，$P$ 距 $B$ 最近 $1\\mathrm{m}$",
    "checkpointTags": [
     "平抛运动的特点与分解方法",

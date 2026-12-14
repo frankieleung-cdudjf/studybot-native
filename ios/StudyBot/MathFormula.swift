@@ -63,6 +63,15 @@ enum LatexParser {
         "varnothing": "∅", "nmid": "∤", "nparallel": "∦", "because": "∵", "therefore": "∴",
         // \circ 在本题库中只作角度单位（90^\circ），按度数渲染
         "circ": "°",
+        // 2026-12-14 全局符号整改：化学箭头/可逆/气体沉淀、ℓ、≡ 等此前
+        // 不在表内被静默丢弃（\\xrightarrow 条件、\\rightleftharpoons、
+        // \\uparrow/\\downarrow、\\ell、\\equiv 共百余处）。与安卓同步。
+        "ell": "ℓ", "equiv": "≡", "uparrow": "↑", "downarrow": "↓",
+        "rightleftharpoons": "⇌", "colon": ":", "frown": "⌒",
+        "cdotp": "·", "gets": "←", "mapsto": "↦", "ast": "*", "star": "⋆",
+        "oplus": "⊕", "otimes": "⊗", "wedge": "∧", "vee": "∨",
+        "land": "∧", "lor": "∨", "ni": "∋", "setminus": "∖",
+        "smallsetminus": "∖",
     ]
 
     static let blackboard: [String: String] = [
@@ -80,6 +89,8 @@ enum LatexParser {
         "text", "mathrm", "mathbf", "mathit", "boldsymbol", "mathcal",
         "operatorname", "textbf", "textit", "mathbb", "left", "right",
         "displaystyle", "textstyle", "limits", "nolimits",
+        "xrightarrow", "xrightleftharpoons", "xlongequal", "overset",
+        "ddot", "pmod", "underline", "tilde", "widetilde",
     ]
 
     static func isKnownCommand(_ name: String) -> Bool {
@@ -334,6 +345,41 @@ enum LatexParser {
                 return [.group(braced()), .text("\u{304}")]
             case "hat", "widehat":
                 return [.group(braced()), .text("\u{302}")]
+            case "tilde", "widetilde":
+                return [.group(braced()), .text("\u{303}")]
+            case "ddot":
+                return [.group(braced()), .text("\u{308}")]
+            case "underline":
+                return [.group(braced())]
+            case "overset":
+                // \overset{⌒}{AC} 弧、\overset{··}{O} 电子式：上置小字+主体
+                let over = braced()
+                return [.sup(over), .group(braced())]
+            case "xrightarrow", "xrightleftharpoons", "xlongequal":
+                // 化学条件箭头 \xrightarrow[下]{上}：条件作箭头上下标，
+                // 不再丢弃命令与条件（催化剂/电解/加热等）
+                var below: [MathNode] = []
+                if i < chars.count, chars[i] == "[" {
+                    i += 1
+                    var depth = 1
+                    var body = ""
+                    while i < chars.count, depth > 0 {
+                        if chars[i] == "[" { depth += 1 }
+                        if chars[i] == "]" { depth -= 1; if depth == 0 { break } }
+                        body.append(chars[i]); i += 1
+                    }
+                    if i < chars.count { i += 1 }
+                    below = LatexParser.parse(body)
+                }
+                let above = braced()
+                let arrow = name == "xrightarrow" ? "⟶"
+                    : (name == "xrightleftharpoons" ? "⇌" : "=")
+                var nodes: [MathNode] = [.text(arrow)]
+                if !above.isEmpty { nodes.append(.sup(above)) }
+                if !below.isEmpty { nodes.append(.sub(below)) }
+                return nodes
+            case "pmod":
+                return [.text(" (mod "), .group(braced()), .text(")")]
             case "binom":
                 let n = braced(); let k = braced()
                 return [.text("C"), .sub(k), .sup(n)]

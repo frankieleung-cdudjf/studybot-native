@@ -103,7 +103,10 @@ private val SYMBOLS = mapOf(
     "wedge" to "∧", "vee" to "∨", "land" to "∧", "lor" to "∨",
     "ni" to "∋", "setminus" to "∖", "smallsetminus" to "∖",
     // \circ 在本题库中只作角度单位（90^\circ），按度数渲染
-    "circ" to "°"
+    "circ" to "°",
+    // 2026-12-14 全局符号整改：与 iOS 同步（化学箭头/可逆/气体沉淀等）
+    "uparrow" to "↑", "downarrow" to "↓", "rightleftharpoons" to "⇌",
+    "colon" to ":", "frown" to "⌒"
 )
 
 private val BLACKBOARD = mapOf("N" to "ℕ", "Z" to "ℤ", "Q" to "ℚ", "R" to "ℝ", "C" to "ℂ")
@@ -323,6 +326,38 @@ private class Parser(private val chars: CharArray) {
             "bar", "overline" -> listOf(Node.Group(braced()), Node.Txt("\u0304"))
             "hat", "widehat" -> listOf(Node.Group(braced()), Node.Txt("\u0302"))
             "tilde", "widetilde" -> listOf(Node.Group(braced()), Node.Txt("\u0303"))
+            "ddot" -> listOf(Node.Group(braced()), Node.Txt("\u0308"))
+            "overset" -> {
+                val over = braced()
+                listOf(Node.Sup(over), Node.Group(braced()))
+            }
+            "xrightarrow", "xrightleftharpoons", "xlongequal" -> {
+                // 化学条件箭头 \xrightarrow[下]{上}：条件作上下标不丢弃
+                var below: List<Node> = emptyList()
+                if (i < chars.size && chars[i] == '[') {
+                    i++
+                    var depth = 1
+                    val body = StringBuilder()
+                    while (i < chars.size && depth > 0) {
+                        if (chars[i] == '[') depth++
+                        if (chars[i] == ']') { depth--; if (depth == 0) break }
+                        body.append(chars[i++])
+                    }
+                    if (i < chars.size) i++
+                    below = Parser(body.toString().toCharArray()).parse()
+                }
+                val above = braced()
+                val arrow = when (name) {
+                    "xrightarrow" -> "⟶"
+                    "xrightleftharpoons" -> "⇌"
+                    else -> "="
+                }
+                val nodes = mutableListOf<Node>(Node.Txt(arrow))
+                if (above.isNotEmpty()) nodes.add(Node.Sup(above))
+                if (below.isNotEmpty()) nodes.add(Node.Sub(below))
+                nodes
+            }
+            "pmod" -> listOf(Node.Txt(" (mod "), Node.Group(braced()), Node.Txt(")"))
             "binom" -> {
                 val n = braced(); val k = braced()
                 listOf(Node.Txt("C"), Node.Sub(k), Node.Sup(n))
@@ -395,7 +430,9 @@ object Latex {
         "degree|prime|le|ge|ne|leqslant|geqslant|mid|odot|complement|propto|" +
         "langle|rangle|neg|dots|cong|int|gg|ll|bmod|quad|qquad|nmid|nparallel|" +
         "because|therefore|ell|ast|star|oplus|otimes|wedge|vee|land|lor|ni|" +
-        "setminus|smallsetminus|circ)(?![A-Za-z]))")
+        "setminus|smallsetminus|circ|uparrow|downarrow|rightleftharpoons|" +
+        "colon|frown|xrightarrow|xrightleftharpoons|xlongequal|overset|ddot|" +
+        "pmod)(?![A-Za-z]))")
 
     private fun parse(raw: String): List<Node> {
         val s = DOUBLE_ESCAPED_COMMAND.replace(raw) { BS.toString() }
