@@ -504,7 +504,7 @@ struct CalcToolScreen: View {
 // MARK: - 工具目录（17 个 + 摩尔质量 = 18）
 
 enum CalcToolCatalog {
-    static func all(store: DataStore) -> [CalcToolSpec] {
+    @MainActor static func all(store: DataStore) -> [CalcToolSpec] {
         let known = Set(store.formulaParser.table.keys)
         var masses: [String: Double] = [:]
         for (symbol, info) in store.formulaParser.table { masses[symbol] = info.mass }

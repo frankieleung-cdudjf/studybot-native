@@ -193,32 +193,34 @@ struct ReadoutChips: View {
 enum SimDraw {
     static func beaker(_ ctx: inout GraphicsContext, center: CGPoint, w: Double, h: Double,
                        liquid: Color, fill: Double) {
+        let cx = Double(center.x), cy = Double(center.y)
         var outline = Path()
-        outline.move(to: CGPoint(x: center.x - w / 2, y: center.y - h / 2))
-        outline.addLine(to: CGPoint(x: center.x - w / 2 + 6, y: center.y + h / 2))
-        outline.addLine(to: CGPoint(x: center.x + w / 2 - 6, y: center.y + h / 2))
-        outline.addLine(to: CGPoint(x: center.x + w / 2, y: center.y - h / 2))
+        outline.move(to: CGPoint(x: cx - w / 2, y: cy - h / 2))
+        outline.addLine(to: CGPoint(x: cx - w / 2 + 6, y: cy + h / 2))
+        outline.addLine(to: CGPoint(x: cx + w / 2 - 6, y: cy + h / 2))
+        outline.addLine(to: CGPoint(x: cx + w / 2, y: cy - h / 2))
         ctx.fill(outline, with: .color(Color.white.opacity(0.10)))
         let lh = h * fill
-        ctx.fill(Path(CGRect(x: center.x - w / 2 + 8, y: center.y + h / 2 - lh,
+        ctx.fill(Path(CGRect(x: cx - w / 2 + 8, y: cy + h / 2 - lh,
                              width: w - 16, height: lh - 4)), with: .color(liquid.opacity(0.78)))
         ctx.stroke(outline, with: .color(Color.white.opacity(0.75)), lineWidth: 2.4)
         for i in 1...4 {
-            let y = center.y + h / 2 - h * Double(i) / 5
-            var tick = Path(); tick.move(to: CGPoint(x: center.x + w / 2 - 22, y: y))
-            tick.addLine(to: CGPoint(x: center.x + w / 2 - 8, y: y))
+            let y = cy + h / 2 - h * Double(i) / 5
+            var tick = Path(); tick.move(to: CGPoint(x: cx + w / 2 - 22, y: y))
+            tick.addLine(to: CGPoint(x: cx + w / 2 - 8, y: y))
             ctx.stroke(tick, with: .color(.white.opacity(0.55)), lineWidth: 1.4)
         }
     }
     static func particles(_ ctx: inout GraphicsContext, center: CGPoint, w: Double, h: Double,
                           count: Int, time: Double, color: Color, rising: Bool = true, label: String? = nil) {
+        let cx = Double(center.x), cy = Double(center.y)
         for i in 0..<count {
             let r1 = frac(sin(Double(i) * 127.1) * 43758.5)
             let r2 = frac(sin(Double(i) * 311.7) * 12543.2)
             let phase = frac(time * (0.18 + r2 * 0.25) + r1)
-            let x = center.x + (r1 - 0.5) * (w - 34) + sin(time * 2 + Double(i)) * 3
-            let y = rising ? center.y + h / 2 - 12 - phase * (h - 34)
-                           : center.y - h / 2 + 16 + phase * (h - 34)
+            let x = cx + (r1 - 0.5) * (w - 34) + sin(time * 2 + Double(i)) * 3
+            let y = rising ? cy + h / 2 - 12 - phase * (h - 34)
+                           : cy - h / 2 + 16 + phase * (h - 34)
             let r = 3 + r2 * 4.5
             ctx.fill(Path(ellipseIn: CGRect(x: x - r, y: y - r, width: r * 2, height: r * 2)),
                      with: .color(color.opacity(0.9 - phase * 0.35)))
@@ -300,7 +302,7 @@ struct TitrationSimView: View {
                     SimDraw.label(&ctx, weakAcid ? "CH₃COOH + 酚酞" : "HCl + 酚酞",
                                   at: CGPoint(x: bx, y: 312), size: 11)
                     // 右：pH 曲线
-                    let ox = size.width * 0.48, oy = 36.0, cw = size.width * 0.46, ch = 238.0
+                    let ox = Double(size.width) * 0.48, oy = 36.0, cw = Double(size.width) * 0.46, ch = 238.0
                     var axes = Path()
                     axes.move(to: CGPoint(x: ox, y: oy)); axes.addLine(to: CGPoint(x: ox, y: oy + ch))
                     axes.addLine(to: CGPoint(x: ox + cw, y: oy + ch))
@@ -517,7 +519,7 @@ struct ElectrolysisSimView: View {
                     let center = CGPoint(x: size.width / 2, y: size.height * 0.60)
                     let liquid: Color = kind == 0 ? .teal : (kind == 1 ? Color.white.opacity(0.4) : Color.blue.opacity(0.5))
                     SimDraw.beaker(&ctx, center: center, w: 280, h: 200, liquid: liquid, fill: 0.82)
-                    let lx = center.x - 82, rx = center.x + 82
+                    let lx = Double(center.x) - 82, rx = Double(center.x) + 82
                     ctx.fill(Path(CGRect(x: lx - 11, y: 78, width: 22, height: 196)),
                              with: .color(Color(white: 0.35)))
                     ctx.fill(Path(CGRect(x: rx - 11, y: 78, width: 22, height: 196)),
@@ -613,8 +615,8 @@ struct GasSimView: View {
                     ctx.stroke(tube, with: .color(Theme.teal.opacity(0.55)), lineWidth: 3)
                     for i in 0..<8 {
                         let ph = SimDraw.frac(t * rate / 90 + Double(i) / 8)
-                        let x = gen.x + ph * (size.width * 0.70 - gen.x)
-                        let y = (gen.y - 92) + (128 - (gen.y - 92)) * ph - sin(ph * .pi) * 42
+                        let x = Double(gen.x) + ph * (Double(size.width) * 0.70 - Double(gen.x))
+                        let y = (Double(gen.y) - 92) + (128 - (Double(gen.y) - 92)) * ph - sin(ph * .pi) * 42
                         ctx.fill(Path(ellipseIn: CGRect(x: x - 5, y: y - 5, width: 10, height: 10)),
                                  with: .color(gas == 3 ? Color.green : Theme.mint))
                     }

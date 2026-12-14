@@ -24,11 +24,11 @@ extension ChemCalc {
                                    steps: ["n = m/M = \(fmt(m)) g / \(fmt(molar)) g/mol = \(fmt(m / molar)) mol。",
                                            "物质的量是连接微观粒子与宏观质量的桥梁：m、V(气体)、c、N 都先换算成 n 再互算。"])
             }
-            let n = n!
-            guard n > 0 else { throw CalcFailure(message: "「物质的量 n」必须大于 0。") }
-            return CalcOutcome(headline: "m = \(fmt(n * molar)) g",
-                               subheadline: "n = \(fmt(n)) mol，M = \(fmt(molar)) g/mol",
-                               steps: ["m = nM = \(fmt(n)) mol × \(fmt(molar)) g/mol = \(fmt(n * molar)) g。"])
+            let nn = n!
+            guard nn > 0 else { throw CalcFailure(message: "「物质的量 n」必须大于 0。") }
+            return CalcOutcome(headline: "m = \(fmt(nn * molar)) g",
+                               subheadline: "n = \(fmt(nn)) mol，M = \(fmt(molar)) g/mol",
+                               steps: ["m = nM = \(fmt(nn)) mol × \(fmt(molar)) g/mol = \(fmt(nn * molar)) g。"])
         case 1:
             let count = try opt(v, "count", "微粒个数 N")
             let n = try opt(v, "n", "物质的量 n")
@@ -42,11 +42,11 @@ extension ChemCalc {
                                    steps: ["n = N/NA = \(fmt(count)) / 6.02×10^23 = \(fmt(count / 6.02e23)) mol。",
                                            "先说清微粒种类（分子、原子、离子、电子），NA 题一半的陷阱在这里。"])
             }
-            let n = n!
-            guard n > 0 else { throw CalcFailure(message: "「物质的量 n」必须大于 0。") }
-            return CalcOutcome(headline: "N = \(fmt(n * 6.02e23)) 个",
-                               subheadline: "n = \(fmt(n)) mol",
-                               steps: ["N = n·NA = \(fmt(n)) × 6.02×10^23 = \(fmt(n * 6.02e23)) 个。"])
+            let nn = n!
+            guard nn > 0 else { throw CalcFailure(message: "「物质的量 n」必须大于 0。") }
+            return CalcOutcome(headline: "N = \(fmt(nn * 6.02e23)) 个",
+                               subheadline: "n = \(fmt(nn)) mol",
+                               steps: ["N = n·NA = \(fmt(nn)) × 6.02×10^23 = \(fmt(nn * 6.02e23)) 个。"])
         case 2:
             let c = try opt(v, "c", "浓度 c")
             let vol = try opt(v, "vol", "溶液体积 V")

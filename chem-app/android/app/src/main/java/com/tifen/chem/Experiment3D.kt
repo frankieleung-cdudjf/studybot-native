@@ -175,7 +175,7 @@ class SceneBuilder {
         val dx = size.x / 2; val dy = size.y / 2; val dz = size.z / 2
         val c = listOf(Vec3(-dx,-dy,-dz), Vec3(dx,-dy,-dz), Vec3(dx,dy,-dz), Vec3(-dx,dy,-dz),
             Vec3(-dx,-dy,dz), Vec3(dx,-dy,dz), Vec3(dx,dy,dz), Vec3(-dx,dy,dz)).map { it + center }
-        for idx in listOf(listOf(0,1,2,3), listOf(5,4,7,6), listOf(4,0,3,7),
+        for (idx in listOf(listOf(0,1,2,3), listOf(5,4,7,6), listOf(4,0,3,7),
             listOf(1,5,6,2), listOf(3,2,6,7), listOf(4,5,1,0))) {
             faces.add(Face3(idx.map { c[it] }, hex, alpha))
         }
@@ -846,7 +846,6 @@ fun ReadoutChip(k: String, v: String, modifier: Modifier = Modifier) {
         Text(k, color = Palette.Faint, fontSize = 11.sp, maxLines = 1)
     }
 }
-package com.tifen.chem
 
 // 111 条实验逐条 3D 场景配置：模板/现象/颜色/粒子/可调参数（与 chem-data.json 的 apparatus/steps 联动建模）
 object Experiment3DCatalog {

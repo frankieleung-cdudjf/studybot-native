@@ -417,7 +417,7 @@ fun EquilibriumSim() {
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val center = Offset(size.width * 0.34f, size.height * 0.52f)
-                simBeaker(center, 190f, 230f, Color.Teal.copy(alpha = 0.35f), 0.92f)
+                simBeaker(center, 190f, 230f, Palette.Teal.copy(alpha = 0.35f), 0.92f)
                 simParticles(center, 190f, 230f, (conversion * 30).toInt(), time, Color.Green, "NH₃") { t, p, c, s -> label(this, t, p, c, s) }
                 simParticles(Offset(center.x - 34, center.y), 110f, 230f,
                     max(3, ((1 - conversion) * 12).toInt()), time * 0.8f, Color.Blue, "N₂") { t, p, c, s -> label(this, t, p, c, s) }
@@ -534,7 +534,7 @@ fun ElectrolysisSim() {
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val center = Offset(size.width / 2, size.height * 0.60f)
-                val liquid = when (kind) { 0 -> Color.Teal; 1 -> Color.White.copy(alpha = 0.4f); else -> Color.Blue.copy(alpha = 0.5f) }
+                val liquid = when (kind) { 0 -> Palette.Teal; 1 -> Color.White.copy(alpha = 0.4f); else -> Color.Blue.copy(alpha = 0.5f) }
                 simBeaker(center, 280f, 200f, liquid, 0.82f)
                 val lx = center.x - 82; val rx = center.x + 82
                 drawRect(Color.White.copy(alpha = 0.35f), Offset(lx - 11, 78f), Size(22f, 196f))
@@ -599,7 +599,7 @@ fun GasSim() {
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val gen = Offset(size.width * 0.26f, size.height * 0.62f)
-                simBeaker(gen, 150f, 175f, Color.Teal.copy(alpha = 0.55f), 0.72f)
+                simBeaker(gen, 150f, 175f, Palette.Teal.copy(alpha = 0.55f), 0.72f)
                 simParticles(gen, 150f, 175f, (rate / 2.2f).toInt(), time, Color.White) { t, p, c, s -> label(this, t, p, c, s) }
                 label(this, "发生装置", Offset(gen.x, 300f), Color.White, 11f)
                 val tube = Path().apply {
@@ -724,7 +724,7 @@ fun RateSim() {
         canvas = {
             Canvas(Modifier.fillMaxSize()) {
                 val flask = Offset(size.width * 0.24f, size.height * 0.60f)
-                simBeaker(flask, 150f, 185f, Color.Teal.copy(alpha = 0.55f), 0.74f)
+                simBeaker(flask, 150f, 185f, Palette.Teal.copy(alpha = 0.55f), 0.74f)
                 simParticles(flask, 150f, 185f, min((k * 900).toInt() + 4, 42), time, Color.White) { t, p, c, s -> label(this, t, p, c, s) }
                 label(this, "Zn + H₂SO₄", Offset(flask.x, 302f), Color.White, 11f)
                 val ox = size.width * 0.47f; val oy = 34f; val cw = size.width * 0.46f; val ch = 232f

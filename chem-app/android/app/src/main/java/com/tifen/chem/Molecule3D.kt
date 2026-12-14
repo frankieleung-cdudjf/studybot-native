@@ -449,7 +449,6 @@ fun ReadoutRow(k: String, v: String) {
         Text(v, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold)
     }
 }
-package com.tifen.chem
 
 // 分子/晶体 3D 模型数据（原创坐标建模，键长为示意比例）
 object MoleculeCatalog {
