@@ -1,26 +1,34 @@
 package com.tifen.chem
 
+import android.app.Activity
+import android.content.pm.ActivityInfo
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -28,11 +36,30 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
+
+/**
+ * 元素周期表（课本排版 1:1 还原）：
+ *  - 18 列主表 + 族标头（IA、IIA、IIIB…VIIB、VIII、IB、IIB、IIIA…VIIA、0 族）
+ *    + 左侧周期标头（一~七），镧系/锕系单独两行置于主表下方（57–71 / 89–103 占位格）。
+ *  - 分区配色同人教版课本逻辑：主族、副族、VIII 族、过渡元素区、镧系、锕系、
+ *    卤素、稀有气体、类金属（金属/非金属分界阶梯）分别着色，深色主题下提亮保证可读。
+ *  - 进入自动横屏 + 全屏（隐藏系统栏），退出页面恢复竖屏与系统栏；可手动切回竖屏。
+ *  - 功能工具栏可折叠：收起时仅右上角小按钮，不遮挡表格。
+ *  - 递变规律开关：金属性/非金属性、还原性/氧化性、原子半径、电负性、第一电离能
+ *    色阶叠加 + 方向箭头与规律说明开关；点元素进详情。
+ */
 
 fun categoryColor(category: String): Color = when {
     category.contains("碱金属") -> Color(0xFFF87171)
@@ -48,63 +75,323 @@ fun categoryColor(category: String): Color = when {
     else -> Color(0xFF64748B)
 }
 
-private fun isLanthanide(e: ChemElement) = e.z in 57..71 || e.category.contains("镧")
-private fun isActinide(e: ChemElement) = e.z in 89..103 || e.category.contains("锕")
+private fun isLanthanide(e: ChemElement) = e.z in 57..71
+private fun isActinide(e: ChemElement) = e.z in 89..103
 
+/** 族标头（课本写法）：列号 -> 族名。 */
+private val GROUP_LABELS = listOf(
+    "IA", "IIA", "IIIB", "IVB", "VB", "VIB", "VIIB", "VIII", "VIII", "VIII",
+    "IB", "IIB", "IIIA", "IVA", "VA", "VIA", "VIIA", "0"
+)
+private val PERIOD_LABELS = listOf("一", "二", "三", "四", "五", "六", "七")
+
+/** 分区判定（课本分区）：主族 / 副族 / VIII族 / 过渡 / 镧系 / 锕系 / 稀有气体。 */
+fun elementZone(e: ChemElement): String = when {
+    isLanthanide(e) -> "镧系"
+    isActinide(e) -> "锕系"
+    e.group == 18 -> "0族（稀有气体）"
+    e.group in 8..10 -> "VIII族（过渡元素）"
+    e.group in 3..7 || e.group in 11..12 -> "副族（过渡元素）"
+    else -> "主族"
+}
+
+/**
+ * 分区配色（课本分区逻辑，深色适配）：
+ * 碱金属粉红、碱土橙、副族/VIII 金黄、IB/IIB 铜青、主族非金属绿、卤素亮绿、
+ * 稀有气体蓝、类金属青、贫金属灰蓝、镧系粉、锕系紫、未知灰。
+ */
+fun zoneColor(e: ChemElement): Color = when {
+    isLanthanide(e) -> Color(0xFFF472B6)
+    isActinide(e) -> Color(0xFFC084FC)
+    e.category.contains("未知") -> Color(0xFF64748B)
+    e.group == 18 -> Color(0xFF38BDF8)
+    e.group == 17 -> Color(0xFF4ADE80)
+    e.group == 1 && e.z > 1 -> Color(0xFFFB7185)
+    e.group == 2 -> Color(0xFFFB923C)
+    e.group in 8..10 -> Color(0xFFF59E0B)
+    e.group in 3..7 -> Color(0xFFFACC15)
+    e.group in 11..12 -> Color(0xFF2DD4BF)
+    e.category.contains("类金属") -> Color(0xFF14B8A6)
+    e.category.contains("贫金属") -> Color(0xFF94A3B8)
+    e.category.contains("非金属") -> Color(0xFF34D399)
+    else -> categoryColor(e.category)
+}
+
+private val METALLOIDS = setOf("B", "Si", "Ge", "As", "Sb", "Te")
+
+// ---------- 递变规律数据（内置精选，缺失灰色不叠加） ----------
+
+enum class PeriodicTrend(val label: String) {
+    NONE("分区配色"),
+    METALLIC("金属性/非金属性"),
+    REDOX("还原性/氧化性"),
+    RADIUS("原子半径"),
+    ELECTRONEGATIVITY("电负性"),
+    IONIZATION("第一电离能")
+}
+
+private data class TrendInfo(
+    val horizontal: String, val vertical: String,
+    val lowLabel: String, val highLabel: String, val unit: String
+)
+
+private fun trendInfo(trend: PeriodicTrend): TrendInfo = when (trend) {
+    PeriodicTrend.METALLIC -> TrendInfo(
+        "同周期左→右：金属性减弱、非金属性增强",
+        "同主族上→下：金属性增强、非金属性减弱", "非金属性强", "金属性强", "")
+    PeriodicTrend.REDOX -> TrendInfo(
+        "同周期左→右：单质还原性减弱、氧化性增强",
+        "同主族上→下：单质还原性增强、氧化性减弱（卤素氧化性 F₂>Cl₂>Br₂>I₂）",
+        "氧化性强", "还原性强", "")
+    PeriodicTrend.RADIUS -> TrendInfo(
+        "同周期左→右：原子半径减小（稀有气体除外）",
+        "同主族上→下：原子半径增大", "半径小", "半径大", "pm")
+    PeriodicTrend.ELECTRONEGATIVITY -> TrendInfo(
+        "同周期左→右：电负性增大（F 最大 3.98）",
+        "同主族上→下：电负性减小", "电负性小", "电负性大", "")
+    PeriodicTrend.IONIZATION -> TrendInfo(
+        "同周期左→右：第一电离能总体增大（IIA>IIIA、VA>VIA 反常）",
+        "同主族上→下：第一电离能减小", "电离能小", "电离能大", "kJ/mol")
+    PeriodicTrend.NONE -> TrendInfo("", "", "", "", "")
+}
+
+/** 电负性（Pauling，精选常用元素）。 */
+private val ELECTRONEGATIVITY = mapOf(
+    "H" to 2.20, "Li" to 0.98, "Be" to 1.57, "B" to 2.04, "C" to 2.55, "N" to 3.04,
+    "O" to 3.44, "F" to 3.98, "Na" to 0.93, "Mg" to 1.31, "Al" to 1.61, "Si" to 1.90,
+    "P" to 2.19, "S" to 2.58, "Cl" to 3.16, "K" to 0.82, "Ca" to 1.00, "Sc" to 1.36,
+    "Ti" to 1.54, "V" to 1.63, "Cr" to 1.66, "Mn" to 1.55, "Fe" to 1.83, "Co" to 1.88,
+    "Ni" to 1.91, "Cu" to 1.90, "Zn" to 1.65, "Ga" to 1.81, "Ge" to 2.01, "As" to 2.18,
+    "Se" to 2.55, "Br" to 2.96, "Rb" to 0.82, "Sr" to 0.95, "Ag" to 1.93, "Cd" to 1.69,
+    "In" to 1.78, "Sn" to 1.96, "Sb" to 2.05, "Te" to 2.10, "I" to 2.66, "Cs" to 0.79,
+    "Ba" to 0.89, "Au" to 2.54, "Hg" to 2.00, "Pb" to 2.33, "Bi" to 2.02
+)
+
+/** 原子半径 pm（金属/共价半径近似，精选）。 */
+private val ATOMIC_RADIUS = mapOf(
+    "H" to 53.0, "He" to 31.0, "Li" to 167.0, "Be" to 112.0, "B" to 87.0, "C" to 67.0,
+    "N" to 56.0, "O" to 48.0, "F" to 42.0, "Ne" to 38.0, "Na" to 190.0, "Mg" to 145.0,
+    "Al" to 118.0, "Si" to 111.0, "P" to 98.0, "S" to 88.0, "Cl" to 79.0, "Ar" to 71.0,
+    "K" to 243.0, "Ca" to 194.0, "Sc" to 184.0, "Ti" to 176.0, "V" to 171.0, "Cr" to 166.0,
+    "Mn" to 161.0, "Fe" to 156.0, "Co" to 152.0, "Ni" to 149.0, "Cu" to 145.0, "Zn" to 142.0,
+    "Ga" to 136.0, "Ge" to 125.0, "As" to 114.0, "Se" to 103.0, "Br" to 94.0, "Kr" to 88.0,
+    "Rb" to 265.0, "Sr" to 219.0, "Ag" to 165.0, "Cd" to 161.0, "In" to 156.0, "Sn" to 145.0,
+    "Sb" to 133.0, "Te" to 123.0, "I" to 115.0, "Cs" to 298.0, "Ba" to 253.0, "Au" to 174.0,
+    "Hg" to 171.0, "Pb" to 175.0
+)
+
+/** 第一电离能 kJ/mol（精选）。 */
+private val FIRST_IONIZATION = mapOf(
+    "H" to 1312.0, "He" to 2372.0, "Li" to 520.0, "Be" to 900.0, "B" to 801.0,
+    "C" to 1086.0, "N" to 1402.0, "O" to 1314.0, "F" to 1681.0, "Ne" to 2081.0,
+    "Na" to 496.0, "Mg" to 738.0, "Al" to 578.0, "Si" to 787.0, "P" to 1012.0,
+    "S" to 1000.0, "Cl" to 1251.0, "Ar" to 1521.0, "K" to 419.0, "Ca" to 590.0,
+    "Sc" to 633.0, "Ti" to 659.0, "V" to 651.0, "Cr" to 653.0, "Mn" to 717.0,
+    "Fe" to 763.0, "Co" to 760.0, "Ni" to 737.0, "Cu" to 746.0, "Zn" to 906.0,
+    "Ga" to 579.0, "Ge" to 762.0, "As" to 947.0, "Se" to 941.0, "Br" to 1140.0,
+    "Kr" to 1351.0, "Rb" to 403.0, "Sr" to 550.0, "Ag" to 731.0, "Cd" to 868.0,
+    "In" to 558.0, "Sn" to 709.0, "Sb" to 834.0, "Te" to 869.0, "I" to 1008.0,
+    "Cs" to 376.0, "Ba" to 503.0, "Au" to 890.0, "Hg" to 1007.0, "Pb" to 716.0
+)
+
+/** 递变数值：金属性/还原性为位置定性分（0~1），其余为真实精选数据。 */
+private fun trendValue(trend: PeriodicTrend, e: ChemElement): Double? = when (trend) {
+    PeriodicTrend.NONE -> null
+    PeriodicTrend.METALLIC, PeriodicTrend.REDOX -> {
+        if (e.group == 18) 0.02
+        else ((e.period - 1) / 6.0 * 0.55 + (18 - e.group) / 17.0 * 0.45)
+            .coerceIn(0.0, 1.0)
+    }
+    PeriodicTrend.RADIUS -> ATOMIC_RADIUS[e.symbol]
+    PeriodicTrend.ELECTRONEGATIVITY ->
+        e.electronegativity.takeIf { it > 0 } ?: ELECTRONEGATIVITY[e.symbol]
+    PeriodicTrend.IONIZATION -> FIRST_IONIZATION[e.symbol]
+}
+
+private fun trendRange(trend: PeriodicTrend): ClosedFloatingPointRange<Double> = when (trend) {
+    PeriodicTrend.METALLIC, PeriodicTrend.REDOX -> 0.0..1.0
+    PeriodicTrend.RADIUS -> 30.0..300.0
+    PeriodicTrend.ELECTRONEGATIVITY -> 0.7..4.0
+    PeriodicTrend.IONIZATION -> 350.0..2400.0
+    PeriodicTrend.NONE -> 0.0..1.0
+}
+
+/** 色阶：低=蓝 → 中=青绿 → 高=红。 */
+private fun scaleColor(t: Float): Color {
+    val x = t.coerceIn(0f, 1f)
+    return if (x < 0.5f) {
+        val k = x / 0.5f
+        Color(
+            red = 0.15f + 0.05f * k, green = 0.45f + 0.35f * k, blue = 0.95f - 0.55f * k
+        )
+    } else {
+        val k = (x - 0.5f) / 0.5f
+        Color(
+            red = 0.20f + 0.75f * k, green = 0.80f - 0.45f * k, blue = 0.40f - 0.25f * k
+        )
+    }
+}
+
+// ---------- 横屏全屏 ----------
+
+/**
+ * 进入周期表自动横屏+全屏，退出恢复。
+ * landscape=false 时恢复竖屏（用户手动切回），页面销毁一律恢复。
+ */
+@Composable
+private fun LandscapeFullscreen(enabled: Boolean) {
+    val context = LocalContext.current
+    DisposableEffect(enabled) {
+        val activity = context as? Activity
+        if (activity != null) {
+            if (enabled) {
+                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+                val controller = WindowCompat.getInsetsController(activity.window, activity.window.decorView)
+                controller.systemBarsBehavior =
+                    WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+                controller.hide(WindowInsetsCompat.Type.systemBars())
+            } else {
+                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                WindowCompat.getInsetsController(activity.window, activity.window.decorView)
+                    .show(WindowInsetsCompat.Type.systemBars())
+            }
+        }
+        onDispose {
+            if (activity != null) {
+                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                WindowCompat.getInsetsController(activity.window, activity.window.decorView)
+                    .show(WindowInsetsCompat.Type.systemBars())
+            }
+        }
+    }
+}
+
+// ---------- 主屏幕 ----------
+
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun PeriodicScreen(navigate: (Route) -> Unit) {
     var query by remember { mutableStateOf("") }
+    var trend by remember { mutableStateOf(PeriodicTrend.NONE) }
+    var showScale by remember { mutableStateOf(true) }
+    var showArrows by remember { mutableStateOf(true) }
+    var toolbarExpanded by remember { mutableStateOf(true) }
+    var landscape by remember { mutableStateOf(true) }
+    LandscapeFullscreen(landscape)
+
     val elements = ChemData.elements
-    val matched = remember(query) {
+    val matched = remember(query, elements.size) {
         if (query.isBlank()) null
         else elements.filter {
             it.symbol.equals(query, true) || it.name.contains(query) ||
                 it.english.contains(query, true) || it.z.toString() == query.trim()
         }.map { it.z }.toSet()
     }
-    val legend = remember {
-        elements.map { it.category }.filter { it.isNotBlank() }.distinct()
-    }
 
-    LazyColumn(
-        Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(bottom = 24.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
-    ) {
-        item { ScreenHeader("元素周期表", "共 ${elements.size} 种元素 · 点按格子看详情") }
-        item {
-            Box(Modifier.padding(horizontal = 20.dp)) {
-                CapsuleSearch(query, { query = it }, "搜元素：符号 / 名称 / 原子序数")
-            }
-        }
+    Box(Modifier.fillMaxSize().background(Palette.Bg)) {
         if (elements.isEmpty()) {
-            item { EmptyState("元素数据加载中或暂无数据") }
+            EmptyState("元素数据加载中或暂无数据")
         } else {
-            item {
-                Box(Modifier.padding(horizontal = 10.dp)) {
-                    PeriodicGrid(elements, matched) { z -> navigate(Route.ElementDetail(z)) }
+            // 表格主体占满全屏，工具栏悬浮其上（收起不遮表）
+            BoxWithConstraints(Modifier.fillMaxSize().padding(horizontal = 6.dp, vertical = 4.dp)) {
+                // 19 列（周期标头+18 族）× 约 10.6 行（族标头+7 周期+间隔+镧锕 2 行）
+                val cellByWidth = maxWidth / 19f
+                val cellByHeight = maxHeight / 10.6f
+                val cell = if (cellByWidth < cellByHeight) cellByWidth else cellByHeight
+                Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    PeriodicGrid(elements, matched, trend, showScale, showArrows, cell) { z ->
+                        navigate(Route.ElementDetail(z))
+                    }
                 }
             }
-            if (legend.isNotEmpty()) {
-                item {
-                    Column(Modifier.padding(horizontal = 20.dp)) {
-                        SectionTitle("分类图例")
-                        Spacer(Modifier.height(10.dp))
-                        legend.chunked(3).forEach { row ->
-                            Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                                row.forEach { cat ->
-                                    Row(verticalAlignment = Alignment.CenterVertically) {
-                                        Box(Modifier.size(12.dp).clip(RoundedCornerShape(3.dp))
-                                            .background(categoryColor(cat)))
-                                        Spacer(Modifier.size(5.dp))
-                                        Text(cat, color = Palette.Muted, fontSize = 12.sp)
-                                    }
-                                }
+        }
+
+        // 可折叠工具栏
+        if (toolbarExpanded) {
+            Column(
+                Modifier.align(Alignment.TopCenter).fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 8.dp)
+                    .clip(RoundedCornerShape(20.dp))
+                    .background(Palette.BgDeep.copy(alpha = 0.94f))
+                    .border(1.dp, Palette.Stroke, RoundedCornerShape(20.dp))
+                    .padding(14.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("元素周期表", color = Palette.TextMain, fontSize = 18.sp,
+                        fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                        modifier = Modifier.weight(1f))
+                    Text("${elements.size} 种元素 · 点元素看详情", color = Palette.Faint,
+                        fontSize = 12.sp, maxLines = 1, softWrap = false)
+                    Spacer(Modifier.size(10.dp))
+                    ToggleChip("收起工具栏 ▴", false) { toolbarExpanded = false }
+                }
+                CapsuleSearch(query, { query = it }, "搜元素：符号 / 名称 / 原子序数")
+                Row(
+                    Modifier.horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    PeriodicTrend.entries.forEach { t ->
+                        ToggleChip(t.label, trend == t) { trend = t }
+                    }
+                }
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ToggleChip("色阶叠加", showScale) { showScale = !showScale }
+                    ToggleChip("递变箭头", showArrows) { showArrows = !showArrows }
+                    ToggleChip(if (landscape) "横屏全屏中 · 切竖屏" else "切横屏全屏", landscape) {
+                        landscape = !landscape
+                    }
+                }
+                if (trend != PeriodicTrend.NONE) {
+                    val info = trendInfo(trend)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(info.lowLabel, color = Palette.Muted, fontSize = 11.sp,
+                            maxLines = 1, softWrap = false)
+                        Spacer(Modifier.size(8.dp))
+                        Box(
+                            Modifier.weight(1f).height(10.dp).clip(CircleShape)
+                                .background(Brush.horizontalGradient(
+                                    listOf(scaleColor(0f), scaleColor(0.5f), scaleColor(1f))))
+                        )
+                        Spacer(Modifier.size(8.dp))
+                        Text(info.highLabel, color = Palette.Muted, fontSize = 11.sp,
+                            maxLines = 1, softWrap = false)
+                    }
+                    Text("→ ${info.horizontal}　↓ ${info.vertical}",
+                        color = Palette.Mint, fontSize = 12.sp, lineHeight = 17.sp)
+                } else {
+                    // 分区图例
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf(
+                            "碱金属" to Color(0xFFFB7185), "碱土金属" to Color(0xFFFB923C),
+                            "副族/VIII（过渡）" to Color(0xFFFACC15), "IB/IIB" to Color(0xFF2DD4BF),
+                            "主族非金属" to Color(0xFF34D399), "卤素" to Color(0xFF4ADE80),
+                            "稀有气体" to Color(0xFF38BDF8), "类金属（分界）" to Color(0xFF14B8A6),
+                            "镧系" to Color(0xFFF472B6), "锕系" to Color(0xFFC084FC)
+                        ).forEach { (label, color) ->
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Box(Modifier.size(12.dp).clip(RoundedCornerShape(3.dp))
+                                    .background(color))
+                                Spacer(Modifier.size(5.dp))
+                                Text(label, color = Palette.Muted, fontSize = 12.sp,
+                                    maxLines = 1, softWrap = false)
                             }
-                            Spacer(Modifier.height(8.dp))
                         }
                     }
                 }
+            }
+        } else {
+            Box(
+                Modifier.align(Alignment.TopEnd).padding(12.dp).clip(CircleShape)
+                    .background(Palette.BgDeep.copy(alpha = 0.88f))
+                    .border(1.dp, Palette.Stroke, CircleShape)
+                    .clickable { toolbarExpanded = true }
+                    .padding(horizontal = 16.dp, vertical = 11.dp)
+            ) {
+                Text("工具 ▾", color = Palette.Teal, fontSize = 13.sp,
+                    fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
             }
         }
     }
@@ -114,106 +401,212 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
 private fun PeriodicGrid(
     elements: List<ChemElement>,
     highlighted: Set<Int>?,
+    trend: PeriodicTrend,
+    showScale: Boolean,
+    showArrows: Boolean,
+    cell: Dp,
     onTap: (Int) -> Unit
 ) {
-    // 主表：period 1..7 × group 1..18；镧系/锕系单独两行
-    val main = elements.filter { !isLanthanide(it) && !isActinide(it) }
-        .associateBy { it.period to it.group }
-    val lanthanides = elements.filter { isLanthanide(it) }.sortedBy { it.z }
-    val actinides = elements.filter { isActinide(it) }.sortedBy { it.z }
+    val main = remember(elements.size) {
+        elements.filter { !isLanthanide(it) && !isActinide(it) }
+            .associateBy { it.period to it.group }
+    }
+    val lanthanides = remember(elements.size) {
+        elements.filter { isLanthanide(it) }.sortedBy { it.z }
+    }
+    val actinides = remember(elements.size) {
+        elements.filter { isActinide(it) }.sortedBy { it.z }
+    }
+    val info = trendInfo(trend)
 
-    BoxWithConstraints(Modifier.fillMaxWidth()) {
-        val cell = maxWidth / 18f
-        Column {
-            for (period in 1..7) {
-                Row {
-                    for (group in 1..18) {
-                        val e = main[period to group]
-                        Box(Modifier.size(cell).padding(1.dp)) {
-                            when {
-                                e != null -> ElementCell(e, highlighted, onTap)
-                                period == 6 && group == 3 && lanthanides.isNotEmpty() ->
-                                    PlaceholderCell("57–71", "镧系", categoryColor("镧系"))
-                                period == 7 && group == 3 && actinides.isNotEmpty() ->
-                                    PlaceholderCell("89–103", "锕系", categoryColor("锕系"))
-                                else -> Spacer(Modifier.fillMaxSize())
-                            }
+    Column {
+        // 递变箭头（横向）：表头上方
+        if (showArrows && trend != PeriodicTrend.NONE) {
+            Row(Modifier.width(cell * 19f), verticalAlignment = Alignment.CenterVertically) {
+                Spacer(Modifier.width(cell))
+                Text("⟶  ${info.horizontal}", color = Palette.Amber, fontSize = 12.sp,
+                    fontWeight = FontWeight.Bold, maxLines = 1,
+                    overflow = TextOverflow.Ellipsis)
+            }
+            Spacer(Modifier.height(2.dp))
+        }
+        // 族标头行
+        Row {
+            Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
+                Text("周期\\族", color = Palette.Faint, fontSize = 9.sp,
+                    fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
+            }
+            GROUP_LABELS.forEach { label ->
+                Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
+                    Text(label, color = Palette.Mint, fontSize = 11.sp,
+                        fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center,
+                        maxLines = 1, softWrap = false)
+                }
+            }
+        }
+        // 主表 7 周期
+        for (period in 1..7) {
+            Row {
+                Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text(PERIOD_LABELS[period - 1], color = Palette.Mint, fontSize = 13.sp,
+                            fontWeight = FontWeight.ExtraBold, maxLines = 1)
+                        if (showArrows && trend != PeriodicTrend.NONE && period == 4) {
+                            Text("↓", color = Palette.Amber, fontSize = 12.sp,
+                                fontWeight = FontWeight.ExtraBold, maxLines = 1)
                         }
                     }
                 }
-            }
-            if (lanthanides.isNotEmpty() || actinides.isNotEmpty()) {
-                Spacer(Modifier.height(cell * 0.45f))
-                listOf(lanthanides, actinides).forEach { rowElements ->
-                    if (rowElements.isNotEmpty()) {
-                        Row {
-                            // 前两列留空，f 区从第 3 列起排
-                            Spacer(Modifier.size(cell * 2f))
-                            rowElements.take(15).forEach { e ->
-                                Box(Modifier.size(cell).padding(1.dp)) {
-                                    ElementCell(e, highlighted, onTap)
-                                }
-                            }
-                            Spacer(Modifier.size(cell))
+                for (group in 1..18) {
+                    val e = main[period to group]
+                    Box(Modifier.size(cell).padding(1.dp)) {
+                        when {
+                            e != null -> ElementCell(e, highlighted, trend, showScale, cell, onTap)
+                            period == 6 && group == 3 && lanthanides.isNotEmpty() ->
+                                PlaceholderCell("57–71", "镧系", Color(0xFFF472B6), cell)
+                            period == 7 && group == 3 && actinides.isNotEmpty() ->
+                                PlaceholderCell("89–103", "锕系", Color(0xFFC084FC), cell)
+                            else -> Spacer(Modifier.fillMaxSize())
                         }
                     }
                 }
             }
         }
+        // 镧系 / 锕系行（课本置于主表下方，前空两列对齐 IIIB）
+        if (lanthanides.isNotEmpty() || actinides.isNotEmpty()) {
+            Spacer(Modifier.height(cell * 0.35f))
+            listOf("镧系" to lanthanides, "锕系" to actinides).forEach { (label, rowElements) ->
+                if (rowElements.isNotEmpty()) {
+                    Row {
+                        Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
+                            Text(label, color = Palette.Mint, fontSize = 11.sp,
+                                fontWeight = FontWeight.ExtraBold, maxLines = 1, softWrap = false)
+                        }
+                        Spacer(Modifier.size(cell * 2f))
+                        rowElements.take(15).forEach { e ->
+                            Box(Modifier.size(cell).padding(1.dp)) {
+                                ElementCell(e, highlighted, trend, showScale, cell, onTap)
+                            }
+                        }
+                        Spacer(Modifier.size(cell))
+                    }
+                }
+            }
+        }
+        if (showArrows && trend != PeriodicTrend.NONE) {
+            Spacer(Modifier.height(4.dp))
+            Text("↓  ${info.vertical}", color = Palette.Amber, fontSize = 12.sp,
+                fontWeight = FontWeight.Bold, maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.width(cell * 19f).padding(start = cell))
+        }
     }
 }
 
 @Composable
-private fun ElementCell(e: ChemElement, highlighted: Set<Int>?, onTap: (Int) -> Unit) {
-    val color = categoryColor(e.category)
+private fun ElementCell(
+    e: ChemElement, highlighted: Set<Int>?, trend: PeriodicTrend,
+    showScale: Boolean, cell: Dp, onTap: (Int) -> Unit
+) {
+    val zone = zoneColor(e)
     val dimmed = highlighted != null && e.z !in highlighted
     val interaction = remember { MutableInteractionSource() }
+    val value = if (trend != PeriodicTrend.NONE && showScale) trendValue(trend, e) else null
+    val range = trendRange(trend)
+    val bg = when {
+        dimmed -> zone.copy(alpha = 0.08f)
+        value != null -> scaleColor(
+            ((value - range.start) / (range.endInclusive - range.start)).toFloat()
+        ).copy(alpha = 0.88f)
+        trend != PeriodicTrend.NONE && showScale -> Color(0xFF334155).copy(alpha = 0.55f)
+        else -> zone.copy(alpha = 0.32f)
+    }
+    val onScale = value != null && !dimmed
+    val symbolColor = when {
+        dimmed -> Palette.Faint
+        onScale -> Color.White
+        else -> zone
+    }
+    val subColor = when {
+        dimmed -> Palette.Faint
+        onScale -> Color.White.copy(alpha = 0.92f)
+        else -> Palette.TextMain
+    }
+    val showMass = cell >= 46.dp && e.mass > 0
+    val showValue = onScale && cell >= 46.dp &&
+        trend !in listOf(PeriodicTrend.METALLIC, PeriodicTrend.REDOX)
     Box(
         modifier = Modifier.fillMaxSize()
             .pressScale(interaction)
             .clip(RoundedCornerShape(5.dp))
-            .background(color.copy(alpha = if (dimmed) 0.10f else 0.30f))
+            .background(bg)
+            .then(
+                if (e.symbol in METALLOIDS && !dimmed)
+                    Modifier.border(1.6.dp, Color(0xFF14B8A6), RoundedCornerShape(5.dp))
+                else Modifier
+            )
             .clickable(interactionSource = interaction, indication = null) { onTap(e.z) }
-            .padding(2.dp),
-        contentAlignment = Alignment.Center
+            .padding(horizontal = 2.dp, vertical = 1.dp)
     ) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Column(Modifier.fillMaxSize()) {
             Text(
-                e.z.toString(),
-                color = if (dimmed) Palette.Faint else Palette.Muted,
-                fontSize = 7.sp, lineHeight = 8.sp, textAlign = TextAlign.Center
+                e.z.toString(), color = if (dimmed) Palette.Faint else subColor.copy(alpha = 0.85f),
+                fontSize = if (cell >= 46.dp) 9.sp else 7.sp, lineHeight = 10.sp, maxLines = 1
             )
             Text(
-                e.symbol,
-                color = if (dimmed) Palette.Faint else color,
-                fontSize = 12.sp, lineHeight = 14.sp,
-                fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center
+                e.symbol, color = symbolColor,
+                fontSize = if (cell >= 46.dp) 17.sp else 12.sp,
+                lineHeight = if (cell >= 46.dp) 19.sp else 14.sp,
+                fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center,
+                maxLines = 1, softWrap = false,
+                modifier = Modifier.fillMaxWidth()
             )
             Text(
-                e.name,
-                color = if (dimmed) Palette.Faint else Palette.TextMain,
-                fontSize = 8.sp, lineHeight = 9.sp, textAlign = TextAlign.Center, maxLines = 1
+                e.name, color = subColor,
+                fontSize = if (cell >= 46.dp) 11.sp else 8.sp, lineHeight = 12.sp,
+                textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
+                modifier = Modifier.fillMaxWidth()
             )
+            if (showValue && value != null) {
+                Text(
+                    trimNum(value), color = subColor, fontSize = 9.sp, lineHeight = 10.sp,
+                    textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
+                    modifier = Modifier.fillMaxWidth()
+                )
+            } else if (showMass) {
+                Text(
+                    trimNum(e.mass), color = subColor.copy(alpha = 0.8f),
+                    fontSize = 9.sp, lineHeight = 10.sp,
+                    textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
+                    modifier = Modifier.fillMaxWidth()
+                )
+            }
         }
     }
 }
 
 @Composable
-private fun PlaceholderCell(range: String, label: String, color: Color) {
+private fun PlaceholderCell(range: String, label: String, color: Color, cell: Dp) {
     Box(
         Modifier.fillMaxSize().clip(RoundedCornerShape(5.dp))
-            .background(color.copy(alpha = 0.16f)).padding(2.dp),
+            .background(color.copy(alpha = 0.20f))
+            .border(1.dp, color.copy(alpha = 0.6f), RoundedCornerShape(5.dp))
+            .padding(2.dp),
         contentAlignment = Alignment.Center
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(range, color = Palette.Muted, fontSize = 6.sp, lineHeight = 7.sp,
-                textAlign = TextAlign.Center)
-            Text(label, color = color, fontSize = 9.sp, lineHeight = 11.sp,
-                fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
+            Text(range, color = Palette.Muted,
+                fontSize = if (cell >= 46.dp) 9.sp else 6.sp, lineHeight = 10.sp,
+                textAlign = TextAlign.Center, maxLines = 1, softWrap = false)
+            Text(label, color = color,
+                fontSize = if (cell >= 46.dp) 13.sp else 9.sp, lineHeight = 15.sp,
+                fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, maxLines = 1)
+            Text("↓", color = color, fontSize = 10.sp, lineHeight = 11.sp, maxLines = 1)
         }
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
     val e = ChemData.elements.firstOrNull { it.z == z }
@@ -221,7 +614,8 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
         EmptyState("未找到该元素")
         return
     }
-    val color = categoryColor(e.category)
+    val color = zoneColor(e)
+    val groupLabel = GROUP_LABELS.getOrNull(e.group - 1) ?: ""
     LazyColumn(
         Modifier.fillMaxSize(),
         contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
@@ -229,9 +623,7 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
     ) {
         item {
             PressableCard(onClick = {}, corner = 26,
-                brush = androidx.compose.ui.graphics.Brush.linearGradient(
-                    listOf(color.copy(alpha = 0.55f), Palette.Surface)
-                ),
+                brush = Brush.linearGradient(listOf(color.copy(alpha = 0.55f), Palette.Surface)),
                 contentPadding = PaddingValues(22.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Box(
@@ -249,12 +641,19 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                     Spacer(Modifier.size(18.dp))
                     Column(Modifier.weight(1f)) {
                         Text(e.name, color = Palette.TextMain, fontSize = 26.sp,
-                            fontWeight = FontWeight.ExtraBold)
+                            fontWeight = FontWeight.ExtraBold, maxLines = 1,
+                            overflow = TextOverflow.Ellipsis)
                         if (e.english.isNotBlank()) {
-                            Text(e.english, color = Palette.Muted, fontSize = 15.sp)
+                            Text(e.english, color = Palette.Muted, fontSize = 15.sp, maxLines = 1,
+                                overflow = TextOverflow.Ellipsis)
                         }
                         Spacer(Modifier.height(8.dp))
-                        if (e.category.isNotBlank()) TagChip(e.category, color)
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            if (e.category.isNotBlank()) TagChip(e.category, color)
+                            TagChip(elementZone(e), Palette.Mint)
+                            if (groupLabel.isNotBlank()) TagChip("$groupLabel 族", Palette.Amber)
+                        }
                     }
                 }
             }
@@ -264,20 +663,33 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                 Column {
                     InfoBlock("原子序数", e.z.toString())
                     InfoBlock("相对原子质量", if (e.mass > 0) trimNum(e.mass) else "")
-                    InfoBlock("周期 / 族", buildString {
+                    InfoBlock("周期 / 族 / 分区", buildString {
                         if (e.period > 0) append("第 ${e.period} 周期")
-                        if (e.group > 0) {
-                            if (isNotEmpty()) append(" · ")
-                            append("第 ${e.group} 族")
-                        }
+                        if (groupLabel.isNotBlank()) append(" · $groupLabel 族")
+                        append(" · ${elementZone(e)}")
                     })
                     InfoBlock("电子排布", e.electronConfig)
+                    if (e.valenceElectrons > 0) InfoBlock("价电子数", e.valenceElectrons.toString())
+                    if (e.oxidationStates.isNotBlank()) InfoBlock("常见化合价", e.oxidationStates)
+                    val en = e.electronegativity.takeIf { it > 0 } ?: ELECTRONEGATIVITY[e.symbol]
+                    if (en != null) InfoBlock("电负性", trimNum(en))
+                    ATOMIC_RADIUS[e.symbol]?.let { InfoBlock("原子半径", "${trimNum(it)} pm（近似）") }
+                    FIRST_IONIZATION[e.symbol]?.let {
+                        InfoBlock("第一电离能", "${trimNum(it)} kJ/mol")
+                    }
                     InfoBlock("性质", e.properties)
                 }
             }
         }
         item {
-            // 相邻元素快捷跳转
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                ToggleChip("价电子专题", false) { navigate(Route.TopicDetail("valence")) }
+                ToggleChip("物质中心搜 ${e.symbol}", false) { navigate(Route.SubstanceHub) }
+                ToggleChip("返回周期表", false) { navigate(Route.Periodic) }
+            }
+        }
+        item {
             val prev = ChemData.elements.firstOrNull { it.z == z - 1 }
             val next = ChemData.elements.firstOrNull { it.z == z + 1 }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -286,7 +698,8 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                         PressableCard(onClick = { navigate(Route.ElementDetail(prev.z)) },
                             corner = 18, contentPadding = PaddingValues(14.dp)) {
                             Text("← ${prev.z} ${prev.symbol} ${prev.name}",
-                                color = Palette.Muted, fontSize = 14.sp)
+                                color = Palette.Muted, fontSize = 14.sp, maxLines = 1,
+                                overflow = TextOverflow.Ellipsis)
                         }
                     }
                 }
@@ -295,7 +708,8 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                         PressableCard(onClick = { navigate(Route.ElementDetail(next.z)) },
                             corner = 18, contentPadding = PaddingValues(14.dp)) {
                             Text("${next.z} ${next.symbol} ${next.name} →",
-                                color = Palette.Muted, fontSize = 14.sp)
+                                color = Palette.Muted, fontSize = 14.sp, maxLines = 1,
+                                overflow = TextOverflow.Ellipsis)
                         }
                     }
                 }
