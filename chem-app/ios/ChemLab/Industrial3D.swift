@@ -618,8 +618,11 @@ final class IndustrialSceneController: ChemSceneController {
         let current = currentIndex
         for i in units.indices {
             let target = min(max(progress - Double(i) + 1, 0), 1)
-            spring(&units[i].reveal, &units[i].velocity,
-                   target: target, dt: dt)
+            var reveal = units[i].reveal
+            var velocity = units[i].velocity
+            spring(&reveal, &velocity, target: target, dt: dt)
+            units[i].reveal = reveal
+            units[i].velocity = velocity
             let r = units[i].reveal
             let clamped = min(max(r, 0), 1.08)
             let scale = max(0.001, 0.25 + 0.75 * clamped)
@@ -678,8 +681,11 @@ final class IndustrialSceneController: ChemSceneController {
         // 管路随下游装置生成而长出
         for i in pipes.indices {
             let target = min(max(progress - Double(i), 0), 1)
-            spring(&pipes[i].reveal, &pipes[i].velocity,
-                   target: target, dt: dt)
+            var reveal = pipes[i].reveal
+            var velocity = pipes[i].velocity
+            spring(&reveal, &velocity, target: target, dt: dt)
+            pipes[i].reveal = reveal
+            pipes[i].velocity = velocity
             let r = min(max(pipes[i].reveal, 0), 1)
             pipes[i].node.opacity = CGFloat(r)
             pipes[i].node.scale = SCNVector3(
