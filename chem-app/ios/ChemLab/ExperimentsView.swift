@@ -174,6 +174,7 @@ struct ExperimentDetailView: View {
                 DetailSection(title: "误差分析", icon: "chart.line.uptrend.xyaxis", text: item.errors).staggered(7)
                 DetailSection(title: "安全提示", icon: "shield.lefthalf.filled", text: item.safety).staggered(8)
                 BulletSection(title: "高考考点", icon: "target", items: item.examPoints).staggered(9)
+                ExamAnalysisSection(experimentId: item.id).staggered(10)
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
