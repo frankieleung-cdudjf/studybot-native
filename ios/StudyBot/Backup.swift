@@ -738,7 +738,7 @@ enum BackupStore {
                              prefix: String = "StudyBot备份") throws -> URL {
         let file = BackupEngine.makeFile(
             data: currentData(favorites: favorites, downloads: downloads),
-            appVersion: appVersion(), platform: "ios", exportedAt: Date())
+            appVersion: appVersion(), platform: DeviceAdapt.isMac ? "macCatalyst" : "ios", exportedAt: Date())
         let stamp = DateFormatter()
         stamp.dateFormat = "yyyyMMdd-HHmmss"
         let url = backupsDir().appendingPathComponent("\(prefix)-\(stamp.string(from: Date())).json")

@@ -1,21 +1,28 @@
-name: macOS StudyBot Build
+name: macOS StudyBot Build (Mac Catalyst)
 
-# StudyBot Mac 原生端：macos-15 runner + Xcode 16 构建未签名 .app，zip 后上传 artifact，
-# 并发布到本仓库 studybot-mac-latest 标签。不碰 latest-v9 / chem-latest。
+# StudyBot Mac 版 v12：由 iOS 工程经 Mac Catalyst 与手机端同源全量复刻
+# （考点多级展开/五段式、真题模拟题库、考点匹配、PDF/Word、内置浏览器、
+# 拍照解题、真 3D、JSON 备份全带上），仅做 Mac 窗口比例与操作逻辑适配。
+# ad-hoc 签名 .app（Apple Silicon 未签名无法执行），zip 发布 studybot-mac-latest。
+# 不碰 latest-v9 / chem-latest。旧 macos/ 原生空壳工程不再参与构建。
 
 on:
   push:
-    branches: [main, "studybot-v11-mac"]
+    branches: [main]
     paths:
-      - "macos/**"
+      - "ios/**"
       - ".github/workflows/macos.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: studybot-mac-latest
+  cancel-in-progress: false
+
 jobs:
-  build-macos:
+  build-macos-catalyst:
     runs-on: macos-26
     steps:
       - name: Checkout
@@ -24,28 +31,21 @@ jobs:
       - name: Select Xcode 16
         run: |
           ls /Applications | grep -i xcode || true
-          if [ -d /Applications/Xcode_16.4.app ]; then
-            sudo xcode-select -s /Applications/Xcode_16.4.app
-          elif [ -d /Applications/Xcode_16.3.app ]; then
-            sudo xcode-select -s /Applications/Xcode_16.3.app
-          elif [ -d /Applications/Xcode_16.2.app ]; then
-            sudo xcode-select -s /Applications/Xcode_16.2.app
-          elif [ -d /Applications/Xcode_16.1.app ]; then
-            sudo xcode-select -s /Applications/Xcode_16.1.app
-          elif [ -d /Applications/Xcode_16.0.app ]; then
-            sudo xcode-select -s /Applications/Xcode_16.0.app
-          else
-            sudo xcode-select -s /Applications/Xcode.app
-          fi
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_${v}.app" ]; then
+              sudo xcode-select -s "/Applications/Xcode_${v}.app"; break
+            fi
+          done
           xcodebuild -version
           swift --version
 
-      - name: Validate bundled question packs (8996 + 119 = 9115)
+      - name: Validate bundled data (source tree, full phone parity)
         run: |
-          python3 - <<'PY'
-          import glob, json, os
-          packs = sorted(glob.glob("macos/StudyBotMac/Resources/exercise-packs/*.json"))
-          assert len(packs) == 15, f"expected 15 packs, got {len(packs)}"
+          cat > /tmp/check_data.py <<'PY'
+          import glob, json, sys
+          root = sys.argv[1]
+          packs = sorted(glob.glob(f"{root}/exercise-packs/*.json"))
+          assert len(packs) == 15, f"exercise packs: {len(packs)}"
           total = 0
           for f in packs:
               data = json.load(open(f))
@@ -53,56 +53,84 @@ jobs:
               for q in data:
                   assert q.get("id") and q.get("stem") and "answer" in q and "analysis" in q, (f, q.get("id"))
               total += len(data)
-              print(os.path.basename(f), len(data))
           assert total == 8996, total
-          vector = json.load(open("macos/StudyBotMac/Resources/vector-bank.json"))
+          vector = json.load(open(f"{root}/vector-bank.json"))
           assert len(vector) == 119, len(vector)
-          print("packs", total, "+ vector", len(vector), "=", total + len(vector))
+          mock = glob.glob(f"{root}/mock-papers/*.json")
+          assert len(mock) == 1638, len(mock)
+          mock_q = sum(len(json.load(open(f)).get("questions", [])) for f in mock)
+          assert mock_q == 23834, mock_q
+          structured = glob.glob(f"{root}/papers-structured/*.json")
+          assert len(structured) == 211, len(structured)
+          assert len(json.load(open(f"{root}/papers-index.json"))) == 2027
+          assert len(json.load(open(f"{root}/review-lessons.json"))["lessons"]) == 2503
+          catalog = json.load(open(f"{root}/review-catalog.json"))
+          assert len(catalog["subjects"]) == 5 and len(catalog["modules"]) == 463
+          assert json.load(open(f"{root}/formulas.json"))["count"] == 140
+          assert len(glob.glob(f"{root}/demo-packs/*.json")) == 19
+          print(f"OK {root}: exercises {total}+{len(vector)}={total+len(vector)}, "
+                f"mock {len(mock)} files/{mock_q} q, structured {len(structured)}, lessons 2503")
           PY
+          python3 /tmp/check_data.py ios/StudyBot/Resources
 
       - name: List project (xcodebuild -list)
         run: |
-          cd macos
-          xcodebuild -list -project StudyBotMac.xcodeproj
+          cd ios
+          xcodebuild -list -project StudyBot.xcodeproj
 
-      - name: Build (unsigned)
+      - name: Build Mac Catalyst (ad-hoc signed)
         run: |
-          cd macos
-          xcodebuild -project StudyBotMac.xcodeproj \
-            -scheme StudyBotMac \
+          cd ios
+          xcodebuild -project StudyBot.xcodeproj \
+            -scheme StudyBot \
             -configuration Release \
-            -destination 'generic/platform=macOS' \
-            -derivedDataPath build/DerivedData \
+            -destination 'generic/platform=macOS,variant=Mac Catalyst' \
+            -derivedDataPath build/DerivedDataCatalyst \
             build \
-            CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGN_IDENTITY="" \
-            CODE_SIGNING_REQUIRED=NO
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="-" \
+            DEVELOPMENT_TEAM=""
 
-      - name: Package unsigned .app zip
+      - name: Verify bundle, signature, archs and bundled data
         run: |
-          cd macos
-          APP_PATH=$(ls -d build/DerivedData/Build/Products/Release/*.app | head -n 1)
+          cd ios
+          APP_PATH=$(ls -d build/DerivedDataCatalyst/Build/Products/Release-maccatalyst/*.app | head -n 1)
           echo "APP_PATH=$APP_PATH"
-          test -d "$APP_PATH"
-          echo "--- bundled exercise packs ---"
-          ls "$APP_PATH/Contents/Resources/exercise-packs" | wc -l
-          ls "$APP_PATH/Contents/Resources/exercise-packs"
+          test -d "$APP_PATH/Contents/Resources/exercise-packs"
+          python3 /tmp/check_data.py "$APP_PATH/Contents/Resources"
+          echo "--- Bundle info ---"
+          PLIST="$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$PLIST"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$PLIST")" = "com.tifen.review"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleSupportedPlatforms" "$PLIST" | grep -q MacOSX
+          echo "--- Signature (ad-hoc required for Apple Silicon) ---"
+          codesign --verify --deep --strict --verbose=2 "$APP_PATH"
+          codesign -dv "$APP_PATH" 2>&1 | grep -E "Identifier|Signature"
+          codesign -d --entitlements - "$APP_PATH" 2>/dev/null | grep -q "app-sandbox"
+          echo "--- Archs ---"
+          EXE="$APP_PATH/Contents/MacOS/$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$PLIST")"
+          ARCHS=$(lipo -archs "$EXE"); echo "$ARCHS"
+          echo "$ARCHS" | grep -qw arm64 && echo "$ARCHS" | grep -qw x86_64
+          echo "APP_PATH=$APP_PATH" >> "$GITHUB_ENV"
+
+      - name: Package .app zip
+        run: |
+          cd ios
           rm -f StudyBotMac.zip
           /usr/bin/ditto -c -k --keepParent "$APP_PATH" StudyBotMac.zip
-          echo "--- zip info ---"
           ls -lh StudyBotMac.zip
-          shasum -a 256 StudyBotMac.zip
-          echo "--- Bundle info ---"
-          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$APP_PATH/Contents/Info.plist"
-          /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "$APP_PATH/Contents/Info.plist"
-          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP_PATH/Contents/Info.plist"
-          /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" "$APP_PATH/Contents/Info.plist"
+          shasum -a 256 StudyBotMac.zip | tee StudyBotMac.zip.sha256
 
       - name: Upload .app zip artifact
         uses: actions/upload-artifact@v4
         with:
-          name: StudyBotMac-app
-          path: macos/StudyBotMac.zip
+          name: StudyBotMac-catalyst-app
+          path: |
+            ios/StudyBotMac.zip
+            ios/StudyBotMac.zip.sha256
           retention-days: 30
 
       - name: Release studybot-mac-latest
@@ -111,9 +139,15 @@ jobs:
           tag_name: studybot-mac-latest
           name: StudyBot Mac latest
           body: |
-            StudyBot Mac 原生版（SwiftUI，macOS 14+，未签名 .app zip）。
-            首次打开如被 Gatekeeper 拦截：右键 App → 打开，或在「系统设置 → 隐私与安全性」允许。
-            习题 9115 道（15 包 8996 + 向量库 119）全部随包离线。
-            Bundle ID: com.tifen.review.mac，版本：11.0.0。详见 macos/README.md。
-          files: macos/StudyBotMac.zip
+            StudyBot Mac 版 v12.0.0（Mac Catalyst，与手机端同源全量复刻，macOS 15+，ad-hoc 签名 .app zip，未公证）。
+            考点册→章→模块→二级考点多级展开与五段式、真题/模拟题库、考点匹配、PDF/Word 查看、
+            内置浏览器（WKWebView）、拍照解题（摄像头/相册/拖放）、真 3D 演示、JSON 备份恢复全带上；
+            ⌘1–⌘5 切 Tab，窗口默认 1180×820 可缩放。
+            首次打开如被 Gatekeeper 拦截：右键 App → 打开；或终端执行
+            xattr -dr com.apple.quarantine /Applications/StudyBot.app
+            习题 9115 道（15 包 8996 + 向量库 119）、模拟卷 1638 套 23834 题、
+            结构化真题 211、复习考点 2503，全部随包离线。Bundle ID: com.tifen.review。
+          files: |
+            ios/StudyBotMac.zip
+            ios/StudyBotMac.zip.sha256
           fail_on_unmatched_files: true

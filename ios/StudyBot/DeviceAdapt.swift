@@ -19,6 +19,15 @@ enum DeviceSizeClass: Equatable {
 }
 
 enum DeviceAdapt {
+    /// Mac Catalyst（与手机端同源全量复刻，仅窗口比例/操作逻辑适配）
+    static var isMac: Bool {
+        #if targetEnvironment(macCatalyst)
+        return true
+        #else
+        return false
+        #endif
+    }
+
     /// 当前 keyWindow（多场景下取第一个 keyWindow；取不到时退回 UIScreen）
     static var keyWindow: UIWindow? {
         UIApplication.shared.connectedScenes
@@ -95,7 +104,7 @@ enum DeviceAdapt {
         let size = screenSize
         let label: String
         switch sizeClass {
-        case .proMax: label = "Pro Max 大屏"
+        case .proMax: label = isMac ? "Mac 窗口" : "Pro Max 大屏"
         case .large: label = "大屏"
         case .standard: label = "标准屏"
         case .compact: label = "小屏"

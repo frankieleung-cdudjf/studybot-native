@@ -9,6 +9,7 @@ import UIKit
 import PhotosUI
 import AVFoundation
 import WebKit
+import UniformTypeIdentifiers
 
 struct HomeView: View {
     @EnvironmentObject private var store: DataStore
@@ -1210,17 +1211,30 @@ struct PhotoSolveView: View {
                     if picker == .library {
                         PhotoPickerView(image: $pendingImage, message: $statusMessage)
                     } else {
+                        #if targetEnvironment(macCatalyst)
+                        // UIImagePickerController(.camera) 在 Mac 不可用，
+                        // 改 AVCaptureSession 自建取景拍摄（摄像头真可用）。
+                        MacCameraView(image: $pendingImage, message: $statusMessage)
+                            .frame(minWidth: 720, minHeight: 540)
+                        #else
                         CameraPickerView(image: $pendingImage, denied: $cameraDenied,
                                          message: $statusMessage)
+                        #endif
                     }
                 }
                 .id(picker.id)
             }
             .alert("无法使用相机", isPresented: $cameraDenied) {
                 Button("去设置开启") {
+                    #if targetEnvironment(macCatalyst)
+                    if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Camera") {
+                        UIApplication.shared.open(url)
+                    }
+                    #else
                     if let url = URL(string: UIApplication.openSettingsURLString) {
                         UIApplication.shared.open(url)
                     }
+                    #endif
                 }
                 Button("取消", role: .cancel) {}
             } message: {
@@ -1233,6 +1247,15 @@ struct PhotoSolveView: View {
                 Button("取消", role: .cancel) {}
             } message: {
                 Text("当前设备没有可用相机，请改用相册选择照片解题。")
+            }
+            .onDrop(of: [.image], isTargeted: nil) { providers in
+                guard cropSourceImage == nil, let provider = providers.first,
+                      provider.canLoadObject(ofClass: UIImage.self) else { return false }
+                provider.loadObject(ofClass: UIImage.self) { obj, _ in
+                    guard let img = obj as? UIImage else { return }
+                    Task { @MainActor in pendingImage = img }
+                }
+                return true
             }
             .onChange(of: pendingImage) { _, newImage in
                 // 新图先进入框选页，不直接解题
@@ -1451,10 +1474,12 @@ struct PhotoSolveView: View {
     /// 相机不可用/无权限提示保留，取消后 activePicker 自动回 nil 可重选。
     private func presentPicker(source: PhotoSource) {
         if source == .camera {
+            #if !targetEnvironment(macCatalyst)
             guard UIImagePickerController.isSourceTypeAvailable(.camera) else {
                 cameraUnavailable = true
                 return
             }
+            #endif
             // 权限提前申请：无权限不弹相机，直接提示去设置
             CameraPickerView.requestAccess { granted in
                 Task { @MainActor in
@@ -1951,3 +1976,122 @@ struct CameraPickerView: UIViewControllerRepresentable {
         AVCaptureDevice.requestAccess(for: .video, completionHandler: completion)
     }
 }
+
+#if targetEnvironment(macCatalyst)
+// MARK: - Mac 相机（AVCaptureSession 取景 + 拍摄，替代不可用的 UIImagePickerController.camera）
+struct MacCameraView: View {
+    @Binding var image: UIImage?
+    @Binding var message: String
+    @Environment(\.dismiss) private var dismiss
+    @StateObject private var controller = MacCameraController()
+    @State private var failed = false
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ZStack {
+                Color.black
+                MacCameraPreview(session: controller.session)
+                if failed {
+                    Text("无法启动摄像头，请确认已在系统设置中允许 StudyBot 使用相机，或改用相册 / 拖放图片。")
+                        .foregroundStyle(.white).multilineTextAlignment(.center).padding()
+                }
+            }
+            HStack(spacing: 16) {
+                Button("取消") { dismiss() }
+                Spacer()
+                Button {
+                    controller.capture { img in
+                        if let img {
+                            image = img
+                            dismiss()
+                        } else {
+                            message = "拍照失败，未获取到图片，请重试。"
+                            dismiss()
+                        }
+                    }
+                } label: {
+                    Label("拍摄", systemImage: "camera.fill")
+                        .frame(minWidth: 120, minHeight: 44)
+                }
+                .buttonStyle(GlassProminentButtonStyle())
+                .disabled(failed)
+                .keyboardShortcut(.defaultAction)
+                Spacer()
+                Color.clear.frame(width: 44, height: 1)
+            }
+            .padding(12)
+        }
+        .onAppear { controller.start { ok in failed = !ok } }
+        .onDisappear { controller.stop() }
+    }
+}
+
+final class MacCameraController: NSObject, ObservableObject, AVCapturePhotoCaptureDelegate {
+    let session = AVCaptureSession()
+    private let photoOutput = AVCapturePhotoOutput()
+    private let queue = DispatchQueue(label: "studybot.mac.camera")
+    private var completion: ((UIImage?) -> Void)?
+    private var configured = false
+
+    func start(onReady: @escaping (Bool) -> Void) {
+        queue.async { [self] in
+            if !configured {
+                session.beginConfiguration()
+                session.sessionPreset = .photo
+                guard let device = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .unspecified)
+                        ?? AVCaptureDevice.default(for: .video),
+                      let input = try? AVCaptureDeviceInput(device: device),
+                      session.canAddInput(input), session.canAddOutput(photoOutput) else {
+                    session.commitConfiguration()
+                    DispatchQueue.main.async { onReady(false) }
+                    return
+                }
+                session.addInput(input)
+                session.addOutput(photoOutput)
+                session.commitConfiguration()
+                configured = true
+            }
+            if !session.isRunning { session.startRunning() }
+            DispatchQueue.main.async { onReady(true) }
+        }
+    }
+
+    func stop() {
+        queue.async { [self] in
+            if session.isRunning { session.stopRunning() }
+        }
+    }
+
+    func capture(completion: @escaping (UIImage?) -> Void) {
+        self.completion = completion
+        photoOutput.capturePhoto(with: AVCapturePhotoSettings(), delegate: self)
+    }
+
+    func photoOutput(_ output: AVCapturePhotoOutput,
+                     didFinishProcessingPhoto photo: AVCapturePhoto,
+                     error: Error?) {
+        let img = photo.fileDataRepresentation().flatMap { UIImage(data: $0) }
+        let done = completion
+        completion = nil
+        DispatchQueue.main.async { done?(img) }
+    }
+}
+
+struct MacCameraPreview: UIViewRepresentable {
+    var session: AVCaptureSession
+
+    func makeUIView(context: Context) -> PreviewView {
+        let view = PreviewView()
+        view.previewLayer.session = session
+        view.previewLayer.videoGravity = .resizeAspectFill
+        return view
+    }
+
+    func updateUIView(_ uiView: PreviewView, context: Context) {}
+
+    final class PreviewView: UIView {
+        override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
+        var previewLayer: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
+    }
+}
+#endif

@@ -1,7 +1,7 @@
 # StudyBot v9 — iOS 原生端（SwiftUI）
 
 iOS 27 HIG / Liquid Glass 规范：iOS SwiftUI 原生重构，Xcode 16+，iOS 18+，
-Bundle ID `com.tifen.review`，显示名 StudyBot，版本 9.2.0（构建 3）。
+Bundle ID `com.tifen.review`，显示名 StudyBot，版本 12.0.0（构建 6）；同一工程经 Mac Catalyst 出 Mac 版（macOS 15+）。
 未签名 IPA，SideStore 自签安装。本目录只含 iOS 工程，绝不动 `android/`、
 `shared-data/` 与 v8.3 混合版（`../app/`）。
 

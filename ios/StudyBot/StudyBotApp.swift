@@ -13,13 +13,21 @@ enum OrientationLock {
     static var mask: UIInterfaceOrientationMask = .allButUpsideDown
 
     static func enterLandscape() {
+        #if targetEnvironment(macCatalyst)
+        return // Mac 无旋转概念，3D 全屏走窗口尺寸
+        #else
         mask = .landscape
         request(.landscapeRight)
+        #endif
     }
 
     static func exitToPortrait() {
+        #if targetEnvironment(macCatalyst)
+        return
+        #else
         mask = .allButUpsideDown
         request(.portrait)
+        #endif
     }
 
     private static func request(_ orientations: UIInterfaceOrientationMask) {
@@ -57,7 +65,13 @@ struct StudyBotApp: App {
                 .environmentObject(store)
                 .environmentObject(favorites)
                 .environmentObject(downloads)
+                .frame(minWidth: DeviceAdapt.isMac ? 900 : nil,
+                       minHeight: DeviceAdapt.isMac ? 640 : nil)
         }
+        #if targetEnvironment(macCatalyst)
+        .defaultSize(width: 1180, height: 820)
+        .windowResizability(.contentMinSize)
+        #endif
     }
 }
 
@@ -191,6 +205,18 @@ struct ContentView: View {
         }
         .onChange(of: selection) { _, _ in tabVisibility.resetForTabChange() }
         .background(GlassBackground())
+        .background {
+            // Mac 操作逻辑：⌘1–⌘5 切 Tab（手机端无键盘，不生效）
+            Group {
+                Button("") { selection = .home }.keyboardShortcut("1", modifiers: .command)
+                Button("") { selection = .exercises }.keyboardShortcut("2", modifiers: .command)
+                Button("") { selection = .textbooks }.keyboardShortcut("3", modifiers: .command)
+                Button("") { selection = .search }.keyboardShortcut("4", modifiers: .command)
+                Button("") { selection = .profile }.keyboardShortcut("5", modifiers: .command)
+            }
+            .opacity(0)
+            .accessibilityHidden(true)
+        }
     }
 }
 

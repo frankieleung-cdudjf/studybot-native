@@ -8,6 +8,7 @@ import UIKit
 import SafariServices
 import UniformTypeIdentifiers
 import PDFKit
+import WebKit
 
 // MARK: - 教材
 
@@ -74,6 +75,11 @@ struct TextbookView: View {
                         }
                     }
                     .swipeActions {
+                        Button(role: .destructive) { favorites.removeTextbook(tb.id) } label: {
+                            Label("删除", systemImage: "trash")
+                        }
+                    }
+                    .contextMenu {
                         Button(role: .destructive) { favorites.removeTextbook(tb.id) } label: {
                             Label("删除", systemImage: "trash")
                         }
@@ -272,7 +278,9 @@ struct BrowserHomeView: View {
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
                     .disabled(address.trimmingCharacters(in: .whitespaces).isEmpty)
-                Text("在 App 内用系统浏览器打开（SFSafariViewController）：视频全屏 / 横屏 / 倍速由系统提供；Bing / 百度结果页不再被 X-Frame-Options 拦截。")
+                Text(DeviceAdapt.isMac
+                     ? "在 App 内置浏览器打开（WKWebView）：前进 / 后退 / 刷新 / 新窗口 / 下载到「下载」文件夹均在 App 内完成。"
+                     : "在 App 内用系统浏览器打开（SFSafariViewController）：视频全屏 / 横屏 / 倍速由系统提供；Bing / 百度结果页不再被 X-Frame-Options 拦截。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: SBSectionHeader(title: "文件下载")) {
@@ -347,9 +355,16 @@ struct BrowserHomeView: View {
         .navigationTitle("内置浏览器")
         .glassNavBar()
         .sheet(item: $safariURL) { url in
+            #if targetEnvironment(macCatalyst)
+            // SFSafariViewController 在 Catalyst 会跳出到默认浏览器并留空白 sheet，
+            // Mac 改用 WKWebView 内置浏览器（功能与手机端一致）。
+            MacBrowserView(url: url)
+                .frame(minWidth: 900, minHeight: 640)
+            #else
             SafariView(url: url)
                 .ignoresSafeArea()
                 .sbSheetStyle()
+            #endif
         }
         .alert("下载", isPresented: $showDownloadAlert) {
             Button("好的", role: .cancel) {}
@@ -400,6 +415,148 @@ struct BrowserHomeView: View {
 extension URL: Identifiable {
     public var id: String { absoluteString }
 }
+
+
+#if targetEnvironment(macCatalyst)
+// MARK: - Mac 内置浏览器（WKWebView，前进/后退/刷新/新窗口/下载）
+struct MacBrowserView: View {
+    var url: URL
+    @Environment(\.dismiss) private var dismiss
+    @StateObject private var model = MacWebModel()
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack(spacing: 8) {
+                Button { model.goBack() } label: { Image(systemName: "chevron.left") }
+                    .disabled(!model.canGoBack).help("后退")
+                Button { model.goForward() } label: { Image(systemName: "chevron.right") }
+                    .disabled(!model.canGoForward).help("前进")
+                Button { model.reload() } label: { Image(systemName: "arrow.clockwise") }
+                    .help("刷新")
+                Text(model.currentURL?.absoluteString ?? url.absoluteString)
+                    .lineLimit(1).truncationMode(.middle)
+                    .font(.callout).foregroundStyle(.secondary)
+                    .textSelection(.enabled)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                if model.isLoading { ProgressView().controlSize(.small) }
+                Button("在默认浏览器打开") {
+                    if let u = model.currentURL { UIApplication.shared.open(u) }
+                }
+                Button("完成") { dismiss() }
+                    .keyboardShortcut(.defaultAction)
+            }
+            .padding(10)
+            Divider()
+            MacWebView(url: url, model: model)
+        }
+    }
+}
+
+final class MacWebModel: ObservableObject {
+    @Published var canGoBack = false
+    @Published var canGoForward = false
+    @Published var isLoading = false
+    @Published var currentURL: URL?
+    weak var webView: WKWebView?
+    func goBack() { webView?.goBack() }
+    func goForward() { webView?.goForward() }
+    func reload() { webView?.reload() }
+    func sync() {
+        canGoBack = webView?.canGoBack ?? false
+        canGoForward = webView?.canGoForward ?? false
+        isLoading = webView?.isLoading ?? false
+        currentURL = webView?.url
+    }
+}
+
+struct MacWebView: UIViewRepresentable {
+    var url: URL
+    @ObservedObject var model: MacWebModel
+
+    func makeCoordinator() -> Coordinator { Coordinator(model: model) }
+
+    func makeUIView(context: Context) -> WKWebView {
+        let config = WKWebViewConfiguration()
+        config.allowsInlineMediaPlayback = true
+        config.mediaTypesRequiringUserActionForPlayback = []
+        let webView = WKWebView(frame: .zero, configuration: config)
+        webView.navigationDelegate = context.coordinator
+        webView.uiDelegate = context.coordinator
+        webView.allowsBackForwardNavigationGestures = true
+        webView.customUserAgent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15"
+        model.webView = webView
+        webView.load(URLRequest(url: url))
+        return webView
+    }
+
+    func updateUIView(_ uiView: WKWebView, context: Context) {}
+
+    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate {
+        let model: MacWebModel
+        init(model: MacWebModel) { self.model = model }
+
+        func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) { model.sync() }
+        func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) { model.sync() }
+        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) { model.sync() }
+        func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) { model.sync() }
+        func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) { model.sync() }
+
+        func webView(_ webView: WKWebView,
+                     decidePolicyFor navigationAction: WKNavigationAction,
+                     decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+            if navigationAction.shouldPerformDownload {
+                decisionHandler(.download)
+            } else {
+                decisionHandler(.allow)
+            }
+        }
+
+        func webView(_ webView: WKWebView,
+                     decidePolicyFor navigationResponse: WKNavigationResponse,
+                     decisionHandler: @escaping (WKNavigationResponsePolicy) -> Void) {
+            decisionHandler(navigationResponse.canShowMIMEType ? .allow : .download)
+        }
+
+        func webView(_ webView: WKWebView, navigationAction: WKNavigationAction,
+                     didBecome download: WKDownload) {
+            download.delegate = self
+        }
+
+        func webView(_ webView: WKWebView, navigationResponse: WKNavigationResponse,
+                     didBecome download: WKDownload) {
+            download.delegate = self
+        }
+
+        // target=_blank 新窗口在同一 WebView 内打开，不跳出 App
+        func webView(_ webView: WKWebView,
+                     createWebViewWith configuration: WKWebViewConfiguration,
+                     for navigationAction: WKNavigationAction,
+                     windowFeatures: WKWindowFeatures) -> WKWebView? {
+            if navigationAction.targetFrame == nil, let u = navigationAction.request.url {
+                webView.load(URLRequest(url: u))
+            }
+            return nil
+        }
+
+        func download(_ download: WKDownload,
+                      decideDestinationUsing response: URLResponse,
+                      suggestedFilename: String,
+                      completionHandler: @escaping (URL?) -> Void) {
+            let downloads = FileManager.default.urls(for: .downloadsDirectory, in: .userDomainMask).first
+                ?? FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+            var dest = downloads.appendingPathComponent(suggestedFilename)
+            var n = 1
+            while FileManager.default.fileExists(atPath: dest.path) {
+                let ext = dest.pathExtension
+                let base = dest.deletingPathExtension().lastPathComponent
+                dest = downloads.appendingPathComponent(ext.isEmpty ? "\(base) (\(n))" : "\(base) (\(n)).\(ext)")
+                n += 1
+            }
+            completionHandler(dest)
+        }
+    }
+}
+#endif
 
 struct SafariView: UIViewControllerRepresentable {
     var url: URL
@@ -646,6 +803,11 @@ struct GeneratedSetsView: View {
                         Label("删除", systemImage: "trash")
                     }
                 }
+                .contextMenu {
+                    Button(role: .destructive) { favorites.removeGeneratedSet(set.id) } label: {
+                        Label("删除", systemImage: "trash")
+                    }
+                }
                 .frame(minHeight: 44)
             }
             }
@@ -861,7 +1023,7 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: SBSectionHeader(title: "关于")) {
-                Text("StudyBot v\(appVersion)（构建 \(appBuild)）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
+                Text("StudyBot v\(appVersion)（构建 \(appBuild)）· \(DeviceAdapt.isMac ? "macOS 15+ · Mac Catalyst 与手机端同源" : "iOS 18+ · SwiftUI 原生")。Bundle ID：com.tifen.review。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }

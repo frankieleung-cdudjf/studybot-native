@@ -1,3 +1,9 @@
+# StudyBot Mac（旧原生版，已退役）
+
+> v12 起 Mac 版改为 iOS 工程经 Mac Catalyst 与手机端同源全量复刻，
+> 构建见 `.github/workflows/macos.yml`（产物发布到 `studybot-mac-latest`）。
+> 本目录旧原生空壳版不再参与构建，仅保留历史参考。
+
 # StudyBot Mac
 
 原生 SwiftUI macOS 14+ 桌面版（`NavigationSplitView` 侧边栏 + 系统 material 观感；
