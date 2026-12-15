@@ -18,6 +18,12 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
     private var lastTime: Double = 0
     private var appliedZoom: Double?
     private var appliedResetToken: Int?
+    // 钻进视角（慢工线 B）：相机路径状态机 + 当前 orbit 焦点。
+    // 仅微观场景启用；其余控制器 rig 恒 idle，行为与此前完全一致。
+    let diveRig = DiveCameraRig()
+    private(set) var diveFocus = Vec3(x: 0, y: 0, z: 0)
+    /// 钻进阶段变化回调（主线程派发，SwiftUI 层据此禁用/恢复手势）
+    var onDivePhaseChanged: ((DivePhase) -> Void)?
 
     init(worldOffsetY: Double = 0.25) {
         stage = Chem3D.makeStage(worldOffsetY: worldOffsetY)
@@ -28,8 +34,46 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
         Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
                            elevation: defaultElevation, distance: defaultDistance)
     }
+    // MARK: 钻进相机（推近穿玻璃 → 表面 orbit → 返回宏观）
+
+    /// 当前相机位姿（钻进/返回的路径起点，含用户已拖动的视角）
+    func currentDivePose() -> DivePose {
+        DivePose(position: Vec3(cameraNode.position), focus: diveFocus)
+    }
+    /// 全景位姿（返回宏观的落点）
+    func overviewDivePose() -> DivePose {
+        let d = defaultDistance
+        return DivePose(
+            position: Vec3(x: d * cos(defaultElevation) * sin(defaultAzimuth),
+                           y: d * sin(defaultElevation),
+                           z: d * cos(defaultElevation) * cos(defaultAzimuth)),
+            focus: Vec3(x: 0, y: 0, z: 0))
+    }
+    /// 应用钻进位姿：位置 + 朝向焦点 + 近裁面动态调整 + FOV 呼吸
+    /// （过渡中段略放大营造推近速度感，落点恢复 40° 不晕）
+    func applyDivePose(_ pose: DivePose) {
+        diveFocus = pose.focus
+        cameraNode.position = v3(pose.position)
+        cameraNode.look(at: v3(pose.focus))
+        if let camera = cameraNode.camera {
+            let dist = (pose.position - pose.focus).length
+            camera.zNear = DiveCameraRig.zNear(distance: dist)
+            let breathe = diveRig.isTransitioning
+                ? 6 * sin(.pi * diveRig.transitionProgress) : 0
+            camera.fieldOfView = CGFloat(40 + breathe)
+        }
+    }
+    /// 通知阶段变化（renderer 线程 → 主线程，SwiftUI 安全）
+    func notifyDivePhase() {
+        let phase = diveRig.phase
+        let callback = onDivePhaseChanged
+        DispatchQueue.main.async { callback?(phase) }
+    }
+
     /// 缩放滑杆（值变化时才动相机，不与双指缩放打架）+ 复位视角
     func applyCamera(zoom: Double, resetToken: Int) {
+        // 钻进中/已钻进时相机归钻进状态机与表面 orbit，不被滑杆抢走
+        guard diveRig.phase == .idle else { return }
         if appliedResetToken != resetToken {
             let first = appliedResetToken == nil
             appliedResetToken = resetToken
@@ -57,6 +101,12 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
         lastTime = time
         if autoRotate, let node = rotateNode {
             node.eulerAngles.y += Float(dt * 0.45)
+        }
+        // 钻进过渡：状态机逐帧给位姿（easeInOut 贝塞尔路径），
+        // 结束瞬间通知 SwiftUI 恢复手势并把 orbit 中心切到表面
+        if diveRig.isTransitioning, let pose = diveRig.update(dt: dt) {
+            applyDivePose(pose)
+            if !diveRig.isTransitioning { notifyDivePhase() }
         }
         tick(time: time, dt: dt)
     }
