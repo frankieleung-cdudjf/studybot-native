@@ -68,14 +68,31 @@ enum ObjCatalog {
         "gas_jar.obj", "reagent_bottle.obj", "condenser.obj", "alcohol_lamp.obj",
         "stand.obj", "balance.obj", "crucible.obj", "evaporating_dish.obj",
         "thermometer.obj", "dropper.obj", "mortar.obj", "cell.obj",
+        // 电化学标杆新器材（盐桥/石墨电极/铁钉镀件/铅蓄电池/直流电源）
+        "salt_bridge.obj", "graphite_electrode.obj", "iron_nail.obj",
+        "lead_acid_cell.obj", "dc_power_supply.obj",
     ]
 
-    /// 全部 usemtl 名（18 个：12 基础 + 6 变体）
+    /// 电化学新器材按名取 spec（DIY/电化学场景引用；kind 映射保持原有）
+    static func spec(file: String) -> ObjSpec? {
+        switch file {
+        case "salt_bridge.obj": return ObjSpec(file: file, targetHeight: 1.55, liftY: 0.55, labelHeight: 2.35)
+        case "graphite_electrode.obj": return ObjSpec(file: file, targetHeight: 1.85, liftY: 0.35, labelHeight: 2.45)
+        case "iron_nail.obj": return ObjSpec(file: file, targetHeight: 1.75, liftY: 0.35, labelHeight: 2.35)
+        case "lead_acid_cell.obj": return ObjSpec(file: file, targetHeight: 1.95, labelHeight: 2.30)
+        case "dc_power_supply.obj": return ObjSpec(file: file, targetHeight: 1.25, labelHeight: 1.60)
+        default: return nil
+        }
+    }
+
+    /// 全部 usemtl 名（25 个：18 基础 + 7 变体，含电化学新材质）
     static let knownMaterials: Set<String> = [
         "bench", "brushed_steel", "cast_iron", "glass", "rubber", "ceramic",
         "cork", "copper", "zinc", "teal_plastic", "paper_label", "wood",
         "frosted_glass", "amber_glass", "liquid_blue", "liquid_amber",
         "dark_marking", "mercury_red",
+        "liquid", "graphite", "platinum", "iron", "lead_plate",
+        "lead_dioxide", "agar_gel",
     ]
 }
 

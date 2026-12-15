@@ -38,7 +38,10 @@ enum Chem3D {
     private static var imageCache: [String: UIImage?] = [:]
     static func textureImage(_ fileName: String) -> UIImage? {
         // 缓存键含降采样档位，切换画质后自动按新档位重建
-        let maxDim = RenderSettings.shared.textureMaxDimension
+        // 环境 IBL 豁免降采样至 2048：条形高光与暗场层次靠它，降到 1024 会糊
+        let maxDim = fileName == "environment_lab.png"
+            ? max(RenderSettings.shared.textureMaxDimension, 2048)
+            : RenderSettings.shared.textureMaxDimension
         let key = "\(fileName)@\(Int(maxDim))"
         if let cached = imageCache[key] { return cached }
         let base = (fileName as NSString).deletingPathExtension
@@ -98,8 +101,9 @@ enum Chem3D {
         switch name {
         case "frosted_glass": variant = ("glass", 0xF5FAFA, 0.48, 0.52)
         case "amber_glass":   variant = ("glass", 0x6B330B, 0.38, 0.14)
-        case "liquid_blue":   variant = ("glass", 0x1A57C7, 0.58, 0.16)
-        case "liquid_amber":  variant = ("glass", 0xB86B1A, 0.62, 0.16)
+        case "liquid_blue":   variant = ("liquid", 0x1A57C7, 0.58, 0.16)
+        case "liquid_amber":  variant = ("liquid", 0xB86B1A, 0.62, 0.16)
+        case "lead_dioxide":  variant = ("lead_plate", 0x6B4D38, 1.0, 0.68)
         case "dark_marking":  variant = ("rubber", 0x8C8C94, 1.0, 0.72)
         case "mercury_red":   variant = ("glass", 0xC70D0B, 0.92, 0.20)
         default:              variant = nil
@@ -119,6 +123,12 @@ enum Chem3D {
         case "teal_plastic":  spec = (0x0F766E, 0.42, 0.0, 1)
         case "paper_label":   spec = (0xF7F3E8, 0.86, 0.0, 1)
         case "wood":          spec = (0x9A6B43, 0.72, 0.0, 1)
+        case "liquid":        spec = (0xBFE3F2, 0.08, 0.0, 1)
+        case "graphite":      spec = (0x2A2D33, 0.42, 0.65, 1)
+        case "platinum":      spec = (0xD6DEE6, 0.16, 1.0, 1)
+        case "iron":          spec = (0x6E7884, 0.38, 0.94, 1)
+        case "lead_plate":    spec = (0x707882, 0.62, 0.68, 1)
+        case "agar_gel":      spec = (0xE8D9B0, 0.35, 0.0, 1)
         default:              spec = (0x94A3B8, 0.5, 0.0, 1)
         }
         let m = SCNMaterial()
@@ -148,6 +158,20 @@ enum Chem3D {
             prop.mipFilter = .linear
             prop.minificationFilter = .linear
             prop.magnificationFilter = .linear
+        }
+        if name == "liquid" || name == "agar_gel" {
+            // 可染色液体/盐桥琼脂：半透明体积感 + 清漆表面高光
+            m.transparency = name == "liquid" ? 0.55 : 0.72
+            m.blendMode = .alpha
+            m.isDoubleSided = true
+            m.writesToDepthBuffer = false
+            m.fresnelExponent = 1.8
+            if let env = environmentImage {
+                m.reflective.contents = env
+                m.reflective.intensity = 0.8
+            }
+            m.clearCoat.contents = 1.0
+            m.clearCoatRoughness.contents = 0.08
         }
         if name == "glass" {
             // 双壁玻璃：低粗糙 PBR + 透明度 + 环境反射近似折射/菲涅尔
