@@ -129,10 +129,14 @@ object ObjModelCache {
     fun load(assets: AssetManager?, file: String): ObjModel? {
         if (assets == null) return null
         if (cache.containsKey(file)) return cache[file]
+        // 流式逐行解析（不再 readLines 整文件入内存）；catch Throwable 含
+        // OutOfMemoryError——旧版只 catch Exception，OOM 直接闪退。失败回退程序化建模。
         val model = try {
-            assets.open("models3d/$file").bufferedReader().use { parse(file, it.readLines()) }
-        } catch (e: Exception) {
-            Log.w(TAG, "OBJ load failed $file: ${e.message}")
+            assets.open("models3d/$file").bufferedReader().use { reader ->
+                parse(file, generateSequence { reader.readLine() }.asIterable())
+            }
+        } catch (t: Throwable) {
+            Log.w(TAG, "OBJ load failed $file: ${t.message}")
             null
         }
         if (model != null) {
@@ -148,11 +152,23 @@ object ObjModelCache {
         return model
     }
 
-    /** 纯解析（可单测）：lines 为 OBJ 全文行 */
-    fun parse(file: String, lines: List<String>): ObjModel? {
-        val pos = ArrayList<Float>(8192)   // x,y,z
-        val uv = ArrayList<Float>(8192)    // u,v
-        val nor = ArrayList<Float>(8192)   // x,y,z
+    /** 原始类型可增长缓冲：避免 ArrayList<Float> 装箱（大模型数十万个 Float 对象）。 */
+    private class FloatBuf(cap: Int = 8192) {
+        var a = FloatArray(cap); var size = 0; private set
+        fun add(v: Float) { if (size == a.size) a = a.copyOf(a.size * 2); a[size++] = v }
+        operator fun get(i: Int): Float = a[i]
+    }
+    private class IntBuf(cap: Int = 8192) {
+        var a = IntArray(cap); var size = 0; private set
+        fun add(v: Int) { if (size == a.size) a = a.copyOf(a.size * 2); a[size++] = v }
+        operator fun get(i: Int): Int = a[i]
+    }
+
+    /** 纯解析（可单测）：lines 可为流式 Iterable，逐行消费不整文件驻留 */
+    fun parse(file: String, lines: Iterable<String>): ObjModel? {
+        val pos = FloatBuf()   // x,y,z
+        val uv = FloatBuf()    // u,v
+        val nor = FloatBuf()   // x,y,z
         var group = "default"
         var material = "glass"
         // (group, material) -> 部件构建器，保持出现顺序
@@ -201,7 +217,7 @@ object ObjModelCache {
                 else -> Unit // o/mtllib/s/注释等忽略
             }
         }
-        if (builders.isEmpty() || pos.isEmpty()) return null
+        if (builders.isEmpty() || pos.size == 0) return null
         val parts = builders.values.mapNotNull { it.build() }
         if (parts.isEmpty()) return null
         return ObjModel(
@@ -226,11 +242,11 @@ object ObjModelCache {
     }
 
     private class PartBuilder(val group: String, val materialName: String) {
-        private val verts = ArrayList<Float>(4096)  // pos3+nor3+uv2，暂不含切线
-        private val idx = ArrayList<Int>(8192)
+        private val verts = FloatBuf(4096)  // pos3+nor3+uv2，暂不含切线
+        private val idx = IntBuf()
         private val dedup = HashMap<Long, Int>()
 
-        fun addCorner(c: IntArray, pos: List<Float>, uv: List<Float>, nor: List<Float>) {
+        fun addCorner(c: IntArray, pos: FloatBuf, uv: FloatBuf, nor: FloatBuf) {
             val vi = c[0]; val ti = c[1]; val ni = c[2]
             if (vi < 0 || vi * 3 + 2 >= pos.size) return
             // 索引 < 2^21 时打包去重（资产最大 44,117 顶点）
@@ -307,7 +323,7 @@ object ObjModelCache {
                 out[o + 8] = tx; out[o + 9] = ty; out[o + 10] = tz
                 out[o + 11] = if (tan[v * 4 + 3] < 0f) -1f else 1f
             }
-            val indices = IntArray(idx.size) { idx[it] }
+            val indices = idx.a.copyOf(idx.size)
             return ObjPart(group, materialName, MeshData(out, indices))
         }
     }

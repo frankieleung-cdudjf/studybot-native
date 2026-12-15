@@ -37,6 +37,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -58,31 +59,52 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 
+/**
+ * 全局调色板（外观三档）：isDark 为 Compose 状态，MainActivity 按
+ * AppSettings.appearance（跟随系统/浅/深）写入；各颜色为 getter，
+ * 读取处自动订阅、切换即全页重组。3D 舞台不读 Palette 背景，恒深色。
+ */
 object Palette {
-    val Bg = Color(0xFF0B141D)
-    val BgDeep = Color(0xFF08101A)
-    val Surface = Color(0xFF15222E)
-    val Surface2 = Color(0xFF1C2E3D)
-    val Stroke = Color(0xFF24384A)
-    val Teal = Color(0xFF2DD4BF)
-    val TealDeep = Color(0xFF0D9488)
-    val Mint = Color(0xFF5EEAD4)
-    val TextMain = Color(0xFFF2F7F9)
-    val Muted = Color(0xFF93A7B5)
-    val Faint = Color(0xFF64798A)
-    val Amber = Color(0xFFFBBF24)
-    val Red = Color(0xFFF87171)
-    val HeroGradient = Brush.linearGradient(
+    var isDark by mutableStateOf(true)
+
+    val Bg: Color get() = if (isDark) Color(0xFF0B141D) else Color(0xFFF3F7F9)
+    val BgDeep: Color get() = if (isDark) Color(0xFF08101A) else Color(0xFFE7EEF2)
+    val Surface: Color get() = if (isDark) Color(0xFF15222E) else Color(0xFFFFFFFF)
+    val Surface2: Color get() = if (isDark) Color(0xFF1C2E3D) else Color(0xFFE4EDF2)
+    val Stroke: Color get() = if (isDark) Color(0xFF24384A) else Color(0xFFCBD9E2)
+    val Teal: Color get() = if (isDark) Color(0xFF2DD4BF) else Color(0xFF0D9488)
+    val TealDeep: Color get() = if (isDark) Color(0xFF0D9488) else Color(0xFF0F766E)
+    val Mint: Color get() = if (isDark) Color(0xFF5EEAD4) else Color(0xFF0F766E)
+    val TextMain: Color get() = if (isDark) Color(0xFFF2F7F9) else Color(0xFF12212B)
+    val Muted: Color get() = if (isDark) Color(0xFF93A7B5) else Color(0xFF4E6779)
+    val Faint: Color get() = if (isDark) Color(0xFF64798A) else Color(0xFF74899A)
+    val Amber: Color get() = if (isDark) Color(0xFFFBBF24) else Color(0xFFB45309)
+    val Red: Color get() = if (isDark) Color(0xFFF87171) else Color(0xFFDC2626)
+    val HeroGradient: Brush get() = Brush.linearGradient(
         listOf(Color(0xFF0F766E), Color(0xFF14B8A6), Color(0xFF2DD4BF))
     )
-    val CardGradient = Brush.linearGradient(
-        listOf(Color(0xFF1A2E3E), Color(0xFF14222F))
+    val CardGradient: Brush get() = Brush.linearGradient(
+        if (isDark) listOf(Color(0xFF1A2E3E), Color(0xFF14222F))
+        else listOf(Color(0xFFFFFFFF), Color(0xFFEFF5F8))
     )
 }
 
-val ChemColorScheme = darkColorScheme(
+/** Material 配色随外观切换；调用前 Palette.isDark 须已写入目标值。 */
+fun chemColorScheme(dark: Boolean) = if (dark) darkColorScheme(
     primary = Palette.Teal,
     onPrimary = Color(0xFF04211D),
+    secondary = Palette.Mint,
+    background = Palette.Bg,
+    onBackground = Palette.TextMain,
+    surface = Palette.Surface,
+    onSurface = Palette.TextMain,
+    surfaceVariant = Palette.Surface2,
+    onSurfaceVariant = Palette.Muted,
+    outline = Palette.Stroke,
+    error = Palette.Red
+) else lightColorScheme(
+    primary = Palette.Teal,
+    onPrimary = Color(0xFFFFFFFF),
     secondary = Palette.Mint,
     background = Palette.Bg,
     onBackground = Palette.TextMain,

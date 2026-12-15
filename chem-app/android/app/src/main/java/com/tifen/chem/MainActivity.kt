@@ -11,6 +11,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -38,6 +39,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
@@ -105,7 +107,22 @@ class MainActivity : ComponentActivity() {
         ProgressStore.init(this)
         AppSettings.init(this)
         setContent {
-            MaterialTheme(colorScheme = ChemColorScheme) {
+            // 外观三档：跟随系统（默认）/浅色/深色；系统深浅变化时
+            // isSystemInDarkTheme 随配置更新（manifest 已声明 uiMode 不重建）。
+            val systemDark = isSystemInDarkTheme()
+            val dark = when (AppSettings.appearance) {
+                AppearanceMode.SYSTEM -> systemDark
+                AppearanceMode.LIGHT -> false
+                AppearanceMode.DARK -> true
+            }
+            Palette.isDark = dark
+            SideEffect {
+                val controller = androidx.core.view.WindowCompat
+                    .getInsetsController(window, window.decorView)
+                controller.isAppearanceLightStatusBars = !dark
+                controller.isAppearanceLightNavigationBars = !dark
+            }
+            MaterialTheme(colorScheme = chemColorScheme(dark)) {
                 Surface(Modifier.fillMaxSize(), color = Palette.Bg) {
                     ChemApp()
                 }

@@ -31,7 +31,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.withFrameMillis
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -177,10 +179,59 @@ fun ExperimentSceneCanvas(
 ) {
     val assets = LocalContext.current.assets
     val preset = AppSettings.effectivePreset()
-    val scene = remember(item.id, preset) {
-        com.tifen.chem.gl3d.MeshLod.factor = preset.lodFactor
-        buildExperimentScene(item, config, assets)
+    // 闪退修复：场景构建（含 OBJ 解析，最大单件 7.1MB/7.6 万面、多件合计
+    // 可达数十万面）旧版在主线程 remember{} 同步执行，点击即卡死/OOM；
+    // 现后台构建 + 深色舞台加载占位，失败给重试而非闪退。
+    var retry by remember(item.id) { mutableIntStateOf(0) }
+    val sceneState = produceState<Result<com.tifen.chem.gl3d.GlScene>?>(
+        null, item.id, preset, retry
+    ) {
+        value = null
+        value = try {
+            Result.success(
+                kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                    com.tifen.chem.gl3d.MeshLod.factor = preset.lodFactor
+                    buildExperimentScene(item, config, assets)
+                }
+            )
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
     }
+    val sceneResult = sceneState.value
+    if (sceneResult == null || sceneResult.isFailure) {
+        Box(
+            modifier.background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D)))),
+            contentAlignment = Alignment.Center
+        ) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier.padding(24.dp)) {
+                if (sceneResult == null) {
+                    Text("3D 装置加载中…", color = Color.White, fontSize = 15.sp,
+                        fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.height(12.dp))
+                    LinearProgressIndicator(color = Color(0xFF2DD4BF))
+                } else {
+                    Text("3D 装置加载失败", color = Color.White, fontSize = 15.sp,
+                        fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.height(8.dp))
+                    Text("下方步骤与解析可正常阅读。", color = Color(0xFFB9D6DE),
+                        fontSize = 13.sp)
+                    Spacer(Modifier.height(14.dp))
+                    Box(
+                        Modifier.clip(CircleShape).background(Color(0xFF14B8A6))
+                            .clickable { retry++ }
+                            .padding(horizontal = 20.dp, vertical = 11.dp)
+                    ) {
+                        Text("重试加载", color = Color(0xFF04211D), fontSize = 14.sp,
+                            fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+        }
+        return
+    }
+    val scene = sceneResult.getOrThrow()
     val heating = config.template in listOf("heating", "distillation", "flame") ||
         item.apparatus.any { it.contains("酒精灯") || it.contains("喷灯") }
     GlSceneView(
@@ -298,16 +349,19 @@ fun Experiment3DScreen(id: String) {
     LaunchedEffect(playing, speed) {
         // 一条龙连续时间轴：60fps 按真实 dt 推进，progress 单调连续，
         // 步骤由进度派生，液体/粒子/产物丝滑演化，绝不跳步回退。
-        var last = System.nanoTime()
+        // vsync 帧驱动 + 真实 dt（旧版 delay(16) 与刷新率不对齐，动画顿挫）
+        var last = -1L
         while (playing) {
-            delay(16)
-            val now = System.nanoTime()
-            val dt = min((now - last) / 1e9f, 0.05f)
-            last = now
-            val duration = max(steps.size, 1) * 3.2f
-            progress = min(progress + dt * speed / duration, 1f)
-            step = min(steps.size - 1, (progress * max(steps.size, 1)).toInt())
-            if (progress >= 1f) playing = false
+            withFrameMillis { frame ->
+                if (last >= 0) {
+                    val dt = min((frame - last) / 1000f, 0.05f)
+                    val duration = max(steps.size, 1) * 3.2f
+                    progress = min(progress + dt * speed / duration, 1f)
+                    step = min(steps.size - 1, (progress * max(steps.size, 1)).toInt())
+                    if (progress >= 1f) playing = false
+                }
+                last = frame
+            }
         }
     }
 
@@ -321,7 +375,9 @@ fun Experiment3DScreen(id: String) {
                 Modifier.fillMaxWidth().height(400.dp).clip(RoundedCornerShape(26.dp))
                     .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
             ) {
-                ExperimentSceneCanvas(item, config, yaw + if (autoRotate) time * 0.35f else 0f,
+                // 全屏时卸载内嵌 GL 表面：旧版双 GLSurfaceView/双引擎并存，
+                // 纹理与网格显存翻倍，是闪退来源之一。
+                if (!fullscreen) ExperimentSceneCanvas(item, config, yaw + if (autoRotate) time * 0.35f else 0f,
                     pitch, zoom, progress, time, activeIndex, showLabels, amount,
                     Modifier.fillMaxSize(), panTarget,
                     onRotate = { dx, dy ->

@@ -116,17 +116,25 @@ fun lerpHex(a: Int, b: Int, t: Float): Int {
     return (ch(16) shl 16) or (ch(8) shl 8) or ch(0)
 }
 
-/** 动画时钟（秒），供粒子/火焰/自动旋转使用 */
+/**
+ * 动画时钟（秒），供粒子/火焰/自动旋转使用。
+ * 状态更新封顶约 60fps：120Hz 屏旧版每 8.3ms 触发整页重组，
+ * 与 GL 节流叠加造成顿挫与发烫；时间本身按真实帧时刻连续推进不跳变。
+ */
 @Composable
 fun rememberAnimTime(running: Boolean = true): Float {
     var time by remember { mutableFloatStateOf(0f) }
     LaunchedEffect(running) {
         if (!running) return@LaunchedEffect
         var start = -1L
+        var lastEmit = -1L
         while (true) {
             withFrameMillis { frame ->
-                if (start < 0) start = frame
-                time = (frame - start) / 1000f
+                if (start < 0) { start = frame; lastEmit = frame }
+                if (frame - lastEmit >= 15L) {
+                    lastEmit = frame
+                    time = (frame - start) / 1000f
+                }
             }
         }
     }
@@ -183,9 +191,25 @@ fun MoleculeCanvas(
     onTap: ((androidx.compose.ui.geometry.Offset) -> Unit)? = null
 ) {
     val preset = AppSettings.effectivePreset()
-    val scene = remember(model.id, mode, showBonds, preset) {
-        com.tifen.chem.gl3d.MeshLod.factor = preset.lodFactor
-        buildMoleculeScene(model, mode, showBonds)
+    // 后台构建场景（晶胞大模型程序化网格不堵主线程），占位保持深色舞台
+    val sceneState = produceState<com.tifen.chem.gl3d.GlScene?>(
+        null, model.id, mode, showBonds, preset
+    ) {
+        value = null
+        value = try {
+            withContext(Dispatchers.Default) {
+                com.tifen.chem.gl3d.MeshLod.factor = preset.lodFactor
+                buildMoleculeScene(model, mode, showBonds)
+            }
+        } catch (t: Throwable) { null }
+    }
+    val scene = sceneState.value
+    if (scene == null) {
+        Box(modifier.background(Color(0xFF031A21)), contentAlignment = Alignment.Center) {
+            Text("3D 模型加载中…", color = Color.White, fontSize = 14.sp,
+                fontWeight = FontWeight.Bold)
+        }
+        return
     }
     val extent = moleculeExtent(model)
     val time = rememberAnimTime(true)
@@ -311,7 +335,7 @@ fun MoleculeDetailScreen(id: String) {
                     .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
                     .onSizeChanged { viewSize = it }
             ) {
-                MoleculeCanvas(model, mode, effectiveYaw, pitch, zoom,
+                if (!fullscreen) MoleculeCanvas(model, mode, effectiveYaw, pitch, zoom,
                     showLabels, showBonds, selected, Modifier.fillMaxSize(), panTarget,
                     onRotate = { dx, dy ->
                         if (autoRotate) { yaw = effectiveYaw; autoRotate = false }

@@ -58,22 +58,39 @@ enum class QualityPreset(
     val defaultFpsCap: Int,
     val description: String
 ) {
+    // vivo X100 等机型点 3D 闪退修复（2026-12-15）：默认均衡降一档负荷——
+    // 无 MSAA、渲染 80%、阴影 512；精细档纹理 2048 但 MSAA 封顶 2×、阴影 1024、
+    // 帧率封顶 60。纹理缓存上限只约束非当前场景套，场景内材质钉住不淘汰，
+    // 避免旧版缓存 6 套 < 场景 8~12 套时每帧删/重解码贴图的抖动与 OOM。
     POWER_SAVER(
-        "省电", 512, 0, 0.65f, 512, 4, 1500, 0.45f, 2f, 4, 30,
-        "纹理 512 · 无 MSAA · 渲染 65% · 阴影 512 隔帧 · 粒子 1500 · 30fps，最凉快省电"
+        "省电", 512, 0, 0.65f, 512, 4, 1200, 0.45f, 2f, 4, 30,
+        "纹理 512 · 无 MSAA · 渲染 65% · 阴影 512 隔帧 · 粒子 1200 · 30fps，最凉快省电"
     ),
     BALANCED(
-        "均衡", 1024, 2, 0.85f, 1024, 2, 3500, 0.7f, 4f, 6, 60,
-        "纹理 1024 · 2×MSAA · 渲染 85% · 阴影 1024 · 粒子 3500 · 60fps，推荐日常使用"
+        "均衡", 1024, 0, 0.80f, 512, 2, 2500, 0.7f, 4f, 8, 60,
+        "纹理 1024（粗糙/金属 512）· 无 MSAA · 渲染 80% · 阴影 512 · 粒子 2500 · 60fps，推荐日常使用"
     ),
     FINE(
-        "精细", 2048, 4, 1.0f, 2048, 1, 8192, 1.0f, 8f, 10, 120,
-        "纹理 2048 · 4×MSAA · 原生分辨率 · 阴影 2048 每帧 · 粒子 8192，画质拉满更耗电"
+        "精细", 2048, 2, 0.92f, 1024, 1, 5000, 1.0f, 8f, 8, 60,
+        "纹理 2048（粗糙/金属 1024）· 2×MSAA · 渲染 92% · 阴影 1024 · 粒子 5000 · 60fps，更耗电"
     )
+}
+
+/** 外观三档：跟随系统（默认）/ 浅色 / 深色。3D 舞台恒为深色，不受影响。 */
+enum class AppearanceMode(val label: String) {
+    SYSTEM("跟随系统"), LIGHT("浅色"), DARK("深色")
 }
 
 object AppSettings {
     private const val PREFS = "chem_settings"
+
+    var appearance by mutableStateOf(AppearanceMode.SYSTEM)
+        private set
+    /**
+     * 本次运行安全模式：GL 初始化/绘制抛错后置位，effectivePreset 强制省电档，
+     * 重试时以最低负荷重建表面，避免同一负荷反复闪退。不持久化。
+     */
+    @Volatile var sessionSafeMode: Boolean = false
 
     var preset by mutableStateOf(QualityPreset.BALANCED)
         private set
@@ -95,6 +112,11 @@ object AppSettings {
         fpsCapOverride = prefs.getInt("fpsCap", 0)
         lowPowerMode = prefs.getBoolean("lowPower", false)
         thermalAutoDegrade = prefs.getBoolean("thermalDegrade", true)
+        appearance = AppearanceMode.entries.firstOrNull {
+            it.name == prefs.getString("appearance", null)
+        } ?: AppearanceMode.SYSTEM
+        // 旧版存的 90/120fps 覆盖一律钳到 60（帧率封顶，防发烫与驱动过载）
+        if (fpsCapOverride > 60) fpsCapOverride = 60
     }
 
     private fun persist() {
@@ -103,24 +125,26 @@ object AppSettings {
             ?.putInt("fpsCap", fpsCapOverride)
             ?.putBoolean("lowPower", lowPowerMode)
             ?.putBoolean("thermalDegrade", thermalAutoDegrade)
+            ?.putString("appearance", appearance.name)
             ?.apply()
     }
 
     fun updatePreset(value: QualityPreset) { preset = value; persist() }
+    fun updateAppearance(value: AppearanceMode) { appearance = value; persist() }
     fun setFpsCap(value: Int) { fpsCapOverride = value; persist() }
     fun setLowPower(value: Boolean) { lowPowerMode = value; persist() }
     fun updateThermalAutoDegrade(value: Boolean) { thermalAutoDegrade = value; persist() }
 
     /** 实际生效画质：低功耗模式强制省电档。 */
     fun effectivePreset(): QualityPreset =
-        if (lowPowerMode) QualityPreset.POWER_SAVER else preset
+        if (lowPowerMode || sessionSafeMode) QualityPreset.POWER_SAVER else preset
 
     /** 实际帧率上限：低功耗 30；否则手动覆盖优先，再跟随预设。 */
     fun effectiveFpsCap(): Int = when {
-        lowPowerMode -> 30
+        lowPowerMode || sessionSafeMode -> 30
         fpsCapOverride > 0 -> fpsCapOverride
         else -> preset.defaultFpsCap
-    }
+    }.coerceAtMost(60)
 
     /**
      * 过热自动降帧系数：系统热状态 moderate 以上时把帧率上限减半/降至 20，
@@ -146,14 +170,18 @@ object AppSettings {
         .put("fpsCap", fpsCapOverride)
         .put("lowPower", lowPowerMode)
         .put("thermalDegrade", thermalAutoDegrade)
+        .put("appearance", appearance.name)
 
     fun importJson(obj: JSONObject): Boolean {
         val p = QualityPreset.entries.firstOrNull { it.name == obj.optString("preset") }
             ?: return false
         preset = p
         fpsCapOverride = obj.optInt("fpsCap", 0).let {
-            if (it in listOf(0, 30, 60, 90, 120)) it else 0
+            if (it in listOf(0, 30, 60)) it else 0
         }
+        appearance = AppearanceMode.entries.firstOrNull {
+            it.name == obj.optString("appearance")
+        } ?: AppearanceMode.SYSTEM
         lowPowerMode = obj.optBoolean("lowPower", false)
         thermalAutoDegrade = obj.optBoolean("thermalDegrade", true)
         persist()
@@ -207,7 +235,24 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
         contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        item { ScreenHeader("设置", "3D 画质与防发烫 · 进度备份 · 收藏与数据") }
+        item { ScreenHeader("设置", "外观 · 3D 画质与防发烫 · 进度备份 · 收藏与数据") }
+        item {
+            SettingsCard("外观") {
+                Text(
+                    "跟随系统为默认；浅色/深色立即生效并记住。3D 实验舞台保持深色，仪器与粒子更醒目。",
+                    color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp
+                )
+                Spacer(Modifier.height(10.dp))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    AppearanceMode.entries.forEach { mode ->
+                        ToggleChip(mode.label, AppSettings.appearance == mode) {
+                            AppSettings.updateAppearance(mode)
+                        }
+                    }
+                }
+            }
+        }
         if (message.isNotBlank()) {
             item {
                 PressableCard(onClick = {}, corner = 18, contentPadding = PaddingValues(16.dp)) {
@@ -242,7 +287,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                     ToggleChip("跟随画质", AppSettings.fpsCapOverride == 0) {
                         AppSettings.setFpsCap(0)
                     }
-                    listOf(30, 60, 90, 120).forEach { fps ->
+                    listOf(30, 60).forEach { fps ->
                         ToggleChip("${fps}fps", AppSettings.fpsCapOverride == fps) {
                             AppSettings.setFpsCap(fps)
                         }

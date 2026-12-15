@@ -92,12 +92,19 @@ private fun rememberPlaybackTime(playing: Boolean, autoRotate: Boolean, speed: F
     LaunchedEffect(playing, autoRotate, speed) {
         if (!playing && !autoRotate) return@LaunchedEffect
         var last = -1L
+        var lastEmit = -1L
+        var pending = 0f
         while (true) {
             withFrameMillis { frame ->
                 if (last >= 0) {
-                    val dt = (frame - last) / 1000f
-                    time += dt * if (playing) speed else 1f
-                }
+                    pending += (frame - last) / 1000f * if (playing) speed else 1f
+                    // 状态更新封顶约 60fps，时间按真实 dt 累计连续不跳变
+                    if (frame - lastEmit >= 15L) {
+                        lastEmit = frame
+                        time += pending
+                        pending = 0f
+                    }
+                } else lastEmit = frame
                 last = frame
             }
         }
@@ -114,10 +121,19 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
     }
     val n = steps.size
     val preset = AppSettings.effectivePreset()
-    val scene = remember(theme.id, preset, steps.size) {
-        MeshLod.factor = preset.lodFactor
-        buildIndustrialScene(theme)
+    // 后台构建工业场景，不堵主线程（与实验 3D 同一闪退修复）
+    val sceneState = androidx.compose.runtime.produceState<com.tifen.chem.gl3d.GlScene?>(
+        null, theme.id, preset, steps.size
+    ) {
+        value = null
+        value = try {
+            kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                MeshLod.factor = preset.lodFactor
+                buildIndustrialScene(theme)
+            }
+        } catch (t: Throwable) { null }
     }
+    val scene = sceneState.value
     var yaw by remember(theme.id) { mutableFloatStateOf(0.42f) }
     var pitch by remember(theme.id) { mutableFloatStateOf(0.4f) }
     var zoom by remember(theme.id) { mutableFloatStateOf(1f) }
@@ -155,7 +171,12 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
     val progress = playback.progress(n)
 
     val canvas: @Composable (Modifier) -> Unit = { modifier ->
-        GlSceneView(
+        if (scene == null) {
+            Box(modifier.background(Color(0xFF031A21)), contentAlignment = Alignment.Center) {
+                Text("3D 全过程加载中…", color = Color.White, fontSize = 14.sp,
+                    fontWeight = FontWeight.Bold)
+            }
+        } else GlSceneView(
             scene = scene,
             yaw = yaw + if (autoRotate) time * 0.3f else 0f,
             pitch = pitch,
@@ -185,7 +206,7 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
             Modifier.fillMaxWidth().height(400.dp).clip(RoundedCornerShape(26.dp))
                 .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
         ) {
-            canvas(Modifier.fillMaxSize())
+            if (!fullscreen) canvas(Modifier.fillMaxSize())
             Column(
                 Modifier.padding(12.dp).clip(RoundedCornerShape(14.dp))
                     .background(Color.Black.copy(alpha = 0.42f))
@@ -359,7 +380,7 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
                         ToggleChip("省电模式", AppSettings.lowPowerMode) {
                             AppSettings.setLowPower(!AppSettings.lowPowerMode)
                         }
-                        listOf(0 to "帧率跟随", 30 to "30fps", 60 to "60fps", 90 to "90fps", 120 to "120fps")
+                        listOf(0 to "帧率跟随", 30 to "30fps", 60 to "60fps")
                             .forEach { (cap, label) ->
                                 ToggleChip(label, AppSettings.fpsCapOverride == cap) {
                                     AppSettings.setFpsCap(cap)

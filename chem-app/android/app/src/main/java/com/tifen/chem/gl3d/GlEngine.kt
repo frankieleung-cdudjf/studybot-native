@@ -39,9 +39,18 @@ class TextureStore(
     private val context: Context,
     private val preset: QualityPreset = AppSettings.effectivePreset()
 ) {
-    // 按需加载 + LRU 淘汰（lane7）：旧版启动即载入全部 12 套 2048² PBR 贴图，
-    // 显存/内存占用极大是发烫闪退主因；现只载当前场景用到的材质套并按画质降采样。
+    // 闪退修复（2026-12-15，vivo X100 点任何 3D 闪退）：
+    // 旧版在 GL 线程首帧 drawItem 内同步解码每套 4 张 PNG，场景 8~12 套材质
+    // 远超均衡档缓存上限 6 套，LRU 把本帧还要用的套删掉、下一帧重新解码，
+    // 首帧数十次 2048² 解码 + 反复删/建纹理 -> OOM/驱动崩溃。
+    // 现：①解码在单线程后台执行，GL 线程每帧至多上传 2 张，未就绪先用纯色
+    // 回退，贴图逐套淡入式补齐；②当前场景材质套钉住（pinSceneSets）永不
+    // 淘汰，缓存上限只约束场景外残留套；③roughness/metalness 降一档采样
+    // （单通道信息，半分辨率无感），无 metalness 文件的套不再尝试打开；
+    // ④全程 catch Throwable（含 OOM），失败回退纯色不闪退。
     private val sets = LinkedHashMap<String, TextureSet>(16, 0.75f, true)
+    private val pinned = HashSet<String>()
+    private val requested = HashSet<String>()
     private var fallbackAlbedo = 0
     private var fallbackNormal = 0
     private var fallbackWhite = 0
@@ -50,52 +59,127 @@ class TextureStore(
     val loadedSets = ArrayList<String>()
     val missingSets = ArrayList<String>()
 
+    private class Decoded(val setName: String, val channel: Int, val bitmap: Bitmap?,
+                          val srgb: Boolean, val clampV: Boolean)
+    private val uploadQueue = java.util.concurrent.ConcurrentLinkedQueue<Decoded>()
+    @Volatile private var released = false
+    private val decodeExecutor = java.util.concurrent.Executors.newSingleThreadExecutor { r ->
+        Thread(r, "chem-tex-decode").apply { isDaemon = true }
+    }
+
     companion object {
         val KNOWN_SETS = listOf(
             "bench", "brushed_steel", "cast_iron", "glass", "rubber", "ceramic", "cork",
             "copper", "zinc", "teal_plastic", "paper_label", "wood"
         )
+        /** 只有这 4 套资产带 metalness 图，其余直接用白色回退，不再开不存在的文件。 */
+        private val METAL_SETS = setOf("brushed_steel", "cast_iron", "copper", "zinc")
+        private const val ENV_KEY = "__env__"
     }
 
     fun init() {
         fallbackAlbedo = solidTexture(255, 255, 255, 255, srgb = true)
         fallbackNormal = solidTexture(128, 128, 255, 255, srgb = false)
         fallbackWhite = solidTexture(255, 255, 255, 255, srgb = false)
-        // 环境图单独载入（背景/IBL 每帧都用），同样按画质降采样
-        val env = loadAsset("textures3d/environment_lab.png", srgb = true, clampV = true)
-        if (env != 0) {
-            envTexture = env; envFromAsset = true
-        } else {
-            envTexture = proceduralEnvironment()
-        }
-        Log.i(TAG, "textures lazy preset=${preset.label} max=${preset.textureMaxSize} envFromAsset=$envFromAsset")
+        // 环境图：先程序化占位，后台解码完成后在 pollUploads 里替换
+        envTexture = proceduralEnvironment()
+        requestDecode(ENV_KEY, 0, "textures3d/environment_lab.png", srgb = true,
+            clampV = true, maxSize = preset.textureMaxSize)
+        Log.i(TAG, "textures async preset=${preset.label} max=${preset.textureMaxSize}")
     }
 
-    /** 按需取材质套：首次用到才解码上传；超过缓存上限淘汰最久未用套并释放显存。 */
+    /** 钉住当前场景用到的材质套：帧内/场景内永不淘汰，杜绝删-重解码抖动。 */
+    fun pinSceneSets(names: Collection<String>) {
+        pinned.clear(); pinned.addAll(names)
+        evictOverflow(keep = null)
+    }
+
+    /**
+     * 取材质套：已上传返回真贴图；未就绪返回纯色回退并排队后台解码，
+     * 上传完成后自动替换（sets 内条目更新）。永不阻塞 GL 线程解码。
+     */
     fun set(name: String?): TextureSet {
         if (name == null || name !in KNOWN_SETS) {
             return TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
         }
         sets[name]?.let { return it }
-        val albedo = loadAsset("textures3d/${name}_albedo.png", srgb = true)
-        val normal = loadAsset("textures3d/${name}_normal.png", srgb = false)
-        val rough = loadAsset("textures3d/${name}_roughness.png", srgb = false)
-        val metal = loadAsset("textures3d/${name}_metalness.png", srgb = false)
-        if (albedo != 0) loadedSets.add(name) else missingSets.add(name)
-        val set = TextureSet(
-            if (albedo != 0) albedo else fallbackAlbedo,
-            if (normal != 0) normal else fallbackNormal,
-            if (rough != 0) rough else fallbackWhite,
-            if (metal != 0) metal else fallbackWhite
-        )
-        sets[name] = set
-        while (sets.size > preset.textureCacheSets) {
-            val eldestKey = sets.keys.firstOrNull { it != name } ?: break
+        val placeholder = TextureSet(fallbackAlbedo, fallbackNormal, fallbackWhite, fallbackWhite)
+        sets[name] = placeholder
+        if (requested.add(name)) {
+            val half = max(256, preset.textureMaxSize / 2)
+            requestDecode(name, 0, "textures3d/${name}_albedo.png", true, false, preset.textureMaxSize)
+            requestDecode(name, 1, "textures3d/${name}_normal.png", false, false, preset.textureMaxSize)
+            requestDecode(name, 2, "textures3d/${name}_roughness.png", false, false, half)
+            if (name in METAL_SETS) {
+                requestDecode(name, 3, "textures3d/${name}_metalness.png", false, false, half)
+            }
+        }
+        evictOverflow(keep = name)
+        return placeholder
+    }
+
+    private fun requestDecode(setName: String, channel: Int, path: String,
+                              srgb: Boolean, clampV: Boolean, maxSize: Int) {
+        try {
+            decodeExecutor.execute {
+                if (released) return@execute
+                val bmp = decodeAsset(path, maxSize)
+                if (released) { bmp?.recycle(); return@execute }
+                uploadQueue.add(Decoded(setName, channel, bmp, srgb, clampV))
+            }
+        } catch (t: Throwable) {
+            Log.w(TAG, "texture decode queue failed $path: ${t.message}")
+        }
+    }
+
+    /**
+     * GL 线程每帧调用：至多上传 budget 张已解码贴图，把解码/上传尖峰摊到
+     * 多帧，动画不卡顿。返回是否还有待上传（宿主可据此继续请求帧）。
+     */
+    fun pollUploads(budget: Int = 2): Boolean {
+        var done = 0
+        while (done < budget) {
+            val d = uploadQueue.poll() ?: break
+            done++
+            val bmp = d.bitmap
+            if (bmp == null) {
+                if (d.setName != ENV_KEY && d.channel == 0) missingSets.add(d.setName)
+                continue
+            }
+            if (released) { bmp.recycle(); continue }
+            val id = try { uploadBitmap(bmp, d.srgb, d.clampV) } catch (t: Throwable) {
+                Log.w(TAG, "texture upload failed ${d.setName}/${d.channel}: ${t.message}"); 0
+            }
+            bmp.recycle()
+            if (id == 0) continue
+            if (d.setName == ENV_KEY) {
+                if (envTexture != 0) GLES30.glDeleteTextures(1, intArrayOf(envTexture), 0)
+                envTexture = id; envFromAsset = true
+                continue
+            }
+            val cur = sets[d.setName]
+            if (cur == null) { // 已被淘汰：直接删，避免泄漏
+                GLES30.glDeleteTextures(1, intArrayOf(id), 0); continue
+            }
+            sets[d.setName] = when (d.channel) {
+                0 -> TextureSet(id, cur.normal, cur.roughness, cur.metalness)
+                1 -> TextureSet(cur.albedo, id, cur.roughness, cur.metalness)
+                2 -> TextureSet(cur.albedo, cur.normal, id, cur.metalness)
+                else -> TextureSet(cur.albedo, cur.normal, cur.roughness, id)
+            }
+            if (d.channel == 0 && d.setName !in loadedSets) loadedSets.add(d.setName)
+        }
+        return uploadQueue.isNotEmpty()
+    }
+
+    private fun evictOverflow(keep: String?) {
+        while (sets.size > preset.textureCacheSets + pinned.size) {
+            val eldestKey = sets.keys.firstOrNull { it != keep && it !in pinned } ?: break
             val evicted = sets.remove(eldestKey) ?: break
+            requested.remove(eldestKey)
             deleteTextureSet(evicted)
             Log.i(TAG, "texture LRU evict $eldestKey (cache=${sets.size})")
         }
-        return set
     }
 
     private fun deleteTextureSet(set: TextureSet) {
@@ -105,45 +189,47 @@ class TextureStore(
         if (ids.isNotEmpty()) GLES30.glDeleteTextures(ids.size, ids, 0)
     }
 
-    /** 释放全部纹理（离开 3D 页/上下文销毁前在 GL 线程调用）。 */
+    /** 释放全部纹理并停解码线程（离开 3D 页/上下文销毁前在 GL 线程调用）。 */
     fun release() {
+        released = true
+        try { decodeExecutor.shutdownNow() } catch (t: Throwable) { /* ignore */ }
+        while (true) {
+            val d = uploadQueue.poll() ?: break
+            d.bitmap?.recycle()
+        }
         for (set in sets.values) deleteTextureSet(set)
-        sets.clear()
+        sets.clear(); pinned.clear(); requested.clear()
         val rest = intArrayOf(fallbackAlbedo, fallbackNormal, fallbackWhite, envTexture)
             .filter { it != 0 }.distinct().toIntArray()
         if (rest.isNotEmpty()) GLES30.glDeleteTextures(rest.size, rest, 0)
         fallbackAlbedo = 0; fallbackNormal = 0; fallbackWhite = 0; envTexture = 0
     }
 
-    private fun loadAsset(path: String, srgb: Boolean, clampV: Boolean = false): Int {
-        // 先读尺寸再按画质上限降采样解码，避免 2048² 原图整张进内存
-        val bitmap = try {
+    /** 后台线程解码：先读尺寸再按上限降采样；OOM 等 Throwable 一律回退 null。 */
+    private fun decodeAsset(path: String, maxSize: Int): Bitmap? {
+        return try {
             val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
             context.assets.open(path).use { BitmapFactory.decodeStream(it, null, bounds) }
+            if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
             var sample = 1
             var w = bounds.outWidth; var h = bounds.outHeight
-            while (w / 2 >= preset.textureMaxSize || h / 2 >= preset.textureMaxSize) {
-                // 只要任一边降采样后仍不小于上限就继续，避免过度缩小
-                if (max(w, h) / 2 < preset.textureMaxSize) break
-                sample *= 2; w /= 2; h /= 2
-            }
+            while (max(w, h) / 2 >= maxSize) { sample *= 2; w /= 2; h /= 2 }
             val opts = BitmapFactory.Options().apply {
                 inSampleSize = sample
                 inPreferredConfig = Bitmap.Config.ARGB_8888
             }
             context.assets.open(path).use { BitmapFactory.decodeStream(it, null, opts) }
-        } catch (e: Exception) {
+        } catch (t: Throwable) {
+            Log.w(TAG, "texture decode failed $path: ${t.message}")
             null
-        } ?: return 0
-        val id = uploadBitmap(bitmap, srgb, clampV)
-        bitmap.recycle()
-        return id
+        }
     }
 
     private fun uploadBitmap(bitmap: Bitmap, srgb: Boolean, clampV: Boolean = false): Int {
         val ids = IntArray(1)
         GLES30.glGenTextures(1, ids, 0)
         val id = ids[0]
+        if (id == 0) return 0
         GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, id)
         GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_S, GLES30.GL_REPEAT)
         GLES30.glTexParameteri(
@@ -169,7 +255,7 @@ class TextureStore(
     }
 
     /**
-     * 程序化实验室环境（environment_lab.png 缺失时的 IBL/背景回退）：
+     * 程序化实验室环境（environment_lab.png 解码完成前的占位/缺失回退）：
      * 深青墙面 + 顶部灯带 + 两扇亮窗 + 台面反光，sRGB 等距柱状图。
      */
     private fun proceduralEnvironment(): Int {
@@ -187,7 +273,6 @@ class TextureStore(
                     v < 0.62f -> { r = 0.16f; g = 0.42f; b = 0.44f }          // 墙面高光带
                     else -> { r = 0.05f; g = 0.13f; b = 0.15f }                // 地面
                 }
-                // 两扇窗（亮斑）与一盏暖灯
                 fun blob(cu: Float, cv: Float, rad: Float, cr: Float, cg: Float, cb: Float, strength: Float) {
                     var du = kotlin.math.abs(u - cu); if (du > 0.5f) du = 1f - du
                     val dv = (v - cv) * 2f
@@ -238,7 +323,9 @@ private fun compileProgram(vert: String, frag: String, name: String): Program {
         val status = IntArray(1)
         GLES30.glGetShaderiv(s, GLES30.GL_COMPILE_STATUS, status, 0)
         if (status[0] == 0) {
-            Log.e(TAG, "$name shader compile failed: ${GLES30.glGetShaderInfoLog(s)}")
+            val log = GLES30.glGetShaderInfoLog(s)
+            Log.e(TAG, "$name shader compile failed: $log")
+            throw IllegalStateException("shader $name compile failed: $log")
         }
         return s
     }
@@ -248,7 +335,11 @@ private fun compileProgram(vert: String, frag: String, name: String): Program {
     GLES30.glLinkProgram(p)
     val status = IntArray(1)
     GLES30.glGetProgramiv(p, GLES30.GL_LINK_STATUS, status, 0)
-    if (status[0] == 0) Log.e(TAG, "$name program link failed: ${GLES30.glGetProgramInfoLog(p)}")
+    if (status[0] == 0) {
+        val log = GLES30.glGetProgramInfoLog(p)
+        Log.e(TAG, "$name program link failed: $log")
+        throw IllegalStateException("program $name link failed: $log")
+    }
     return Program(p)
 }
 
@@ -274,12 +365,25 @@ class GlEngine(private val context: Context) {
     private var shadowTex = 0
     private val shadowSize = preset.shadowSize
     private var frameCounter = 0L
+    private val opaqueBuf = ArrayList<DrawItem>(128)
+    private val transparentBuf = ArrayList<DrawItem>(128)
     private var shadowDirty = true
+    private var shadowOk = false
 
     private var particleVao = 0
     private var particleVbo = 0
     private val maxParticles = 8192
     private val particleData = FloatArray(maxParticles * 9) // pos3 color4 size kind
+    private val particleUploadBuf: FloatBuffer = ByteBuffer.allocateDirect(maxParticles * 9 * 4)
+        .order(ByteOrder.nativeOrder()).asFloatBuffer()
+    private val labelUploadBuf: FloatBuffer = ByteBuffer.allocateDirect(6 * 5 * 4)
+        .order(ByteOrder.nativeOrder()).asFloatBuffer()
+    private var lineDataBuf = FloatArray(64 * 2 * 7)
+    private val lineUploadBuf: FloatBuffer = ByteBuffer.allocateDirect(512 * 7 * 4)
+        .order(ByteOrder.nativeOrder()).asFloatBuffer()
+    private val labelQuad = FloatArray(6 * 5)
+    private var lastHex = Int.MIN_VALUE
+    private var lastHexLinear = FloatArray(3)
 
     private var labelVao = 0
     private var labelVbo = 0
@@ -336,6 +440,12 @@ class GlEngine(private val context: Context) {
         }
         scene = newScene
         shadowDirty = true
+        // 钉住本场景全部材质套，帧内永不被 LRU 淘汰（旧版闪退/抖动根因之一）
+        if (::textures.isInitialized) {
+            textures.pinSceneSets(
+                newScene?.items?.mapNotNull { it.material.texSet }?.toSet() ?: emptySet()
+            )
+        }
     }
 
     /**
@@ -390,7 +500,8 @@ class GlEngine(private val context: Context) {
         GLES30.glDrawBuffers(1, intArrayOf(GLES30.GL_NONE), 0)
         GLES30.glReadBuffer(GLES30.GL_NONE)
         val status = GLES30.glCheckFramebufferStatus(GLES30.GL_FRAMEBUFFER)
-        if (status != GLES30.GL_FRAMEBUFFER_COMPLETE) Log.e(TAG, "shadow FBO incomplete: $status")
+        shadowOk = status == GLES30.GL_FRAMEBUFFER_COMPLETE
+        if (!shadowOk) Log.e(TAG, "shadow FBO incomplete: $status (shadows disabled, no crash)")
         GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0)
     }
 
@@ -470,8 +581,14 @@ class GlEngine(private val context: Context) {
     private val dirLightDir = Vec3(-0.45f, -0.85f, -0.35f).normalized()
     private val dirLightColor = floatArrayOf(2.6f, 2.55f, 2.4f)
 
+    /** 是否仍有贴图在后台解码/待上传（宿主据此保持请求帧直至补齐）。 */
+    @Volatile var texturesPending: Boolean = false
+        private set
+
     fun draw() {
         if (!initialized) return
+        // 每帧至多上传 2 张后台解码完成的贴图，摊平首帧尖峰保丝滑
+        texturesPending = textures.pollUploads(2)
         val sc = scene
         GLES30.glViewport(0, 0, width, height)
         if (sc == null) {
@@ -506,7 +623,7 @@ class GlEngine(private val context: Context) {
         // 阴影隔帧更新（省电档 4 帧一次）：静态/慢动画下阴影变化肉眼难辨，
         // 却省下整遍深度渲染，是降发热的关键一刀；换场景时强制刷新。
         frameCounter++
-        if (shadowDirty || frameCounter % preset.shadowEveryFrames == 0L) {
+        if (shadowOk && (shadowDirty || frameCounter % preset.shadowEveryFrames == 0L)) {
             renderShadow(sc, lightVP)
             shadowDirty = false
         }
@@ -525,11 +642,20 @@ class GlEngine(private val context: Context) {
         pbr.use()
         bindCommonUniforms(sc, view, proj, lightVP, eye)
 
-        val visible = sc.items.filter { it.visible }
-        val opaque = visible.filter { !it.material.transparent }
-            .sortedBy { (it.sortCenter - eye).length }
-        val transparent = visible.filter { it.material.transparent }
-            .sortedByDescending { (it.sortCenter - eye).length + it.sortBias }
+        // 复用列表与距离缓存，避免每帧 filter/sortedBy 与 Vec3 分配（GC 抖动）
+        opaqueBuf.clear(); transparentBuf.clear()
+        for (item in sc.items) {
+            if (!item.visible) continue
+            val dx = item.sortCenter.x - eye.x
+            val dy = item.sortCenter.y - eye.y
+            val dz = item.sortCenter.z - eye.z
+            item.sortDist = kotlin.math.sqrt(dx * dx + dy * dy + dz * dz)
+            if (item.material.transparent) transparentBuf.add(item) else opaqueBuf.add(item)
+        }
+        opaqueBuf.sortBy { it.sortDist }
+        transparentBuf.sortByDescending { it.sortDist + it.sortBias }
+        val opaque = opaqueBuf
+        val transparent = transparentBuf
 
         for (item in opaque) drawItem(item)
         // 透明：玻璃/液体后到前混合，不写深度（避免互相遮挡伪影）
@@ -706,8 +832,8 @@ class GlEngine(private val context: Context) {
         GLES30.glEnable(GLES30.GL_DEPTH_TEST)
         GLES30.glBindVertexArray(particleVao)
         GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, particleVbo)
-        val buf: FloatBuffer = ByteBuffer.allocateDirect(n * 9 * 4)
-            .order(ByteOrder.nativeOrder()).asFloatBuffer()
+        val buf = particleUploadBuf
+        buf.clear()
         buf.put(particleData, start * 9, n * 9); buf.position(0)
         GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, n * 9 * 4, buf)
         GLES30.glDrawArrays(GLES30.GL_POINTS, 0, n)
@@ -718,7 +844,9 @@ class GlEngine(private val context: Context) {
         count: Int, pos: Vec3, hex: Int, alpha: Float, size: Float, kind: Float
     ): Int {
         if (count >= min(maxParticles, preset.particleBudget)) return count
-        val c = hexToLinear(hex)
+        // 颜色线性化缓存：旧版每粒子分配 FloatArray + pow，数千粒子/帧纯浪费
+        if (hex != lastHex) { lastHex = hex; lastHexLinear = hexToLinear(hex) }
+        val c = lastHexLinear
         val o = count * 9
         particleData[o] = pos.x; particleData[o + 1] = pos.y; particleData[o + 2] = pos.z
         particleData[o + 3] = c[0]; particleData[o + 4] = c[1]; particleData[o + 5] = c[2]
@@ -930,8 +1058,11 @@ class GlEngine(private val context: Context) {
         GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE_MINUS_SRC_ALPHA)
         GLES30.glDepthMask(false)
 
-        // 引线
-        val lineData = FloatArray(labels.size * 2 * 7)
+        // 引线（复用缓冲，容量不足才扩）
+        if (lineDataBuf.size < labels.size * 2 * 7) {
+            lineDataBuf = FloatArray(labels.size * 2 * 7)
+        }
+        val lineData = lineDataBuf
         var lineCount = 0
         for (label in labels) {
             val to = label.leaderTo ?: continue
@@ -951,10 +1082,10 @@ class GlEngine(private val context: Context) {
             GLES30.glEnable(GLES30.GL_DEPTH_TEST)
             GLES30.glBindVertexArray(lineVao)
             GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, lineVbo)
-            val buf: FloatBuffer = ByteBuffer.allocateDirect(lineCount * 7 * 4)
-                .order(ByteOrder.nativeOrder()).asFloatBuffer()
-            buf.put(lineData, 0, lineCount * 7); buf.position(0)
-            GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, lineCount * 7 * 4, buf)
+            val buf = lineUploadBuf
+            buf.clear()
+            buf.put(lineData, 0, min(lineCount, 512) * 7); buf.position(0)
+            GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, min(lineCount, 512) * 7 * 4, buf)
             GLES30.glLineWidth(1.5f)
             GLES30.glDrawArrays(GLES30.GL_LINES, 0, lineCount)
         }
@@ -969,27 +1100,27 @@ class GlEngine(private val context: Context) {
             val halfH = label.heightWorld / 2f
             val halfW = halfH * aspect
             val c = label.anchor
-            val corners = listOf(
-                (c - right * halfW - up * halfH) to (0f to 1f),
-                (c + right * halfW - up * halfH) to (1f to 1f),
-                (c + right * halfW + up * halfH) to (1f to 0f),
-                (c - right * halfW - up * halfH) to (0f to 1f),
-                (c + right * halfW + up * halfH) to (1f to 0f),
-                (c - right * halfW + up * halfH) to (0f to 0f)
-            )
-            val data = FloatArray(6 * 5)
-            corners.forEachIndexed { i, (p, uv) ->
-                data[i * 5] = p.x; data[i * 5 + 1] = p.y; data[i * 5 + 2] = p.z
-                data[i * 5 + 3] = uv.first; data[i * 5 + 4] = uv.second
+            // 复用四边形缓冲，逐角标量计算（旧版每标签每帧建 listOf/Pair/Vec3）
+            val data = labelQuad
+            val rx = right.x * halfW; val ry = right.y * halfW; val rz = right.z * halfW
+            val ux = up.x * halfH; val uy = up.y * halfH; val uz = up.z * halfH
+            fun corner(i: Int, sr: Float, su: Float, u: Float, v: Float) {
+                data[i * 5] = c.x + sr * rx + su * ux
+                data[i * 5 + 1] = c.y + sr * ry + su * uy
+                data[i * 5 + 2] = c.z + sr * rz + su * uz
+                data[i * 5 + 3] = u; data[i * 5 + 4] = v
             }
+            corner(0, -1f, -1f, 0f, 1f); corner(1, 1f, -1f, 1f, 1f)
+            corner(2, 1f, 1f, 1f, 0f); corner(3, -1f, -1f, 0f, 1f)
+            corner(4, 1f, 1f, 1f, 0f); corner(5, -1f, 1f, 0f, 0f)
             // 原子标签不被球体遮挡；仪器标签保留深度（被装置挡住更真实）
             if (label.style == GlLabel.STYLE_ATOM) GLES30.glDisable(GLES30.GL_DEPTH_TEST)
             else GLES30.glEnable(GLES30.GL_DEPTH_TEST)
             GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, texId)
             GLES30.glBindVertexArray(labelVao)
             GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, labelVbo)
-            val buf: FloatBuffer = ByteBuffer.allocateDirect(data.size * 4)
-                .order(ByteOrder.nativeOrder()).asFloatBuffer()
+            val buf = labelUploadBuf
+            buf.clear()
             buf.put(data); buf.position(0)
             GLES30.glBufferSubData(GLES30.GL_ARRAY_BUFFER, 0, data.size * 4, buf)
             GLES30.glDrawArrays(GLES30.GL_TRIANGLES, 0, 6)

@@ -90,6 +90,8 @@ class DrawItem(
     var sortCenter: Vec3 = Vec3(0f, 0f, 0f)
     /** 透明排序偏置：正值先画（液体），负值后画（玻璃外壁） */
     var sortBias: Float = 0f
+    /** 每帧排序距离缓存（引擎写入，避免每帧 Vec3 分配） */
+    var sortDist: Float = 0f
 }
 
 /** 广告牌文字标签（仪器名/元素符号），纹理由引擎按文字生成并缓存 */
