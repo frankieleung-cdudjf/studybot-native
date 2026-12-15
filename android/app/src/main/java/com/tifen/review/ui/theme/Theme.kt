@@ -113,8 +113,35 @@ private val StudyBotShapes = Shapes(
     extraLarge = RoundedCornerShape(32.dp)
 )
 
+/**
+ * 外观三档（2026-12-15）：跟随系统（默认）/ 浅色 / 深色。
+ * [storageValue] 落 DataStore（Store.APPEARANCE）；未知/旧值一律回落跟随系统，
+ * 不破坏已有数据。外观是本机偏好，不进跨端备份 canonical（与搜集科目同口径）。
+ */
+enum class AppearanceMode(val storageValue: String, val label: String) {
+    SYSTEM("system", "跟随系统"),
+    LIGHT("light", "浅色"),
+    DARK("dark", "深色");
+
+    /** 结合系统当前深浅，解析出实际是否深色。 */
+    fun resolveDark(systemDark: Boolean): Boolean = when (this) {
+        SYSTEM -> systemDark
+        LIGHT -> false
+        DARK -> true
+    }
+
+    companion object {
+        fun fromStorage(value: String?): AppearanceMode =
+            entries.firstOrNull { it.storageValue == value } ?: SYSTEM
+    }
+}
+
 @Composable
-fun StudyBotTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+fun StudyBotTheme(
+    mode: AppearanceMode = AppearanceMode.SYSTEM,
+    darkTheme: Boolean = mode.resolveDark(isSystemInDarkTheme()),
+    content: @Composable () -> Unit
+) {
     MaterialTheme(
         colorScheme = if (darkTheme) DarkColors else LightColors,
         typography = StudyBotTypography,

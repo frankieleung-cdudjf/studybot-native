@@ -72,7 +72,7 @@ fun TextbookScreen(onNavigate: (String) -> Unit) {
         LazyColumn(Modifier.weight(1f)) {
             item { SectionTitle("已导入（${books.size} 本，存在应用私有目录）") }
             if (books.isEmpty()) item { EmptyHint("书架还是空的，点上方“导入 PDF / Word”从文件里选一本。") }
-            items(books) { file ->
+            items(books, key = { it.absolutePath }) { file ->
                 Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)) {
                     Text(file.name, style = MaterialTheme.typography.titleSmall)
                     Text("${file.length() / 1024} KB", style = MaterialTheme.typography.bodySmall)

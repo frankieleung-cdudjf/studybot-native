@@ -10,9 +10,15 @@
 //   - 留白令牌：页面边距 20dp、卡片内距 16~20dp、分区距 24dp，全 App 一致。
 package com.tifen.review.ui
 
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -21,12 +27,16 @@ import androidx.compose.foundation.interaction.InteractionSource
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -34,13 +44,20 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardColors
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextField
+import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -55,6 +72,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
@@ -75,6 +97,9 @@ fun <T> uiSpring() = spring<T>(
     dampingRatio = 0.82f,
     stiffness = Spring.StiffnessMediumLow
 )
+
+/** 页面转场弹簧：比通用 uiSpring 更利落（短而顺），详情页横滑/Tab 淡入共用。 */
+fun <T> pageSpring() = spring<T>(dampingRatio = 0.92f, stiffness = 720f)
 
 /** 按压弹簧缩放：与 clickable 的 ripple 叠加使用。 */
 @Composable
@@ -281,3 +306,159 @@ fun glassNavBarContainerColor(): Color =
 @Composable
 fun glassNavIndicatorColor(): Color =
     MaterialTheme.colorScheme.primary.copy(alpha = 0.16f)
+
+/**
+ * 苹果风分段控件：胶囊轨道 + 弹簧滑动的选中 pill（外观三档/搜索页签/科目共用）。
+ * 选项等宽；选中文字加粗。高度 44dp 满足热区。
+ */
+@Composable
+fun SegmentedControl(
+    options: List<String>,
+    selectedIndex: Int,
+    onSelect: (Int) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    if (options.isEmpty()) return
+    val safeIndex = selectedIndex.coerceIn(0, options.lastIndex)
+    BoxWithConstraints(
+        modifier = modifier
+            .fillMaxWidth()
+            .height(44.dp)
+            .clip(RoundedCornerShape(22.dp))
+            .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.72f))
+            .padding(3.dp)
+    ) {
+        val segWidth = maxWidth / options.size
+        val pillOffset by animateDpAsState(
+            targetValue = segWidth * safeIndex,
+            animationSpec = spring(dampingRatio = 0.86f, stiffness = 620f),
+            label = "segmented-pill"
+        )
+        Box(
+            Modifier
+                .offset(x = pillOffset)
+                .width(segWidth)
+                .fillMaxHeight()
+                .shadow(3.dp, RoundedCornerShape(19.dp), spotColor = Color.Black.copy(alpha = 0.12f))
+                .clip(RoundedCornerShape(19.dp))
+                .background(MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.96f))
+        )
+        Row(Modifier.fillMaxSize()) {
+            options.forEachIndexed { i, label ->
+                Box(
+                    Modifier
+                        .width(segWidth)
+                        .fillMaxHeight()
+                        .clip(RoundedCornerShape(19.dp))
+                        .pressable { onSelect(i) }
+                        .semantics { contentDescription = label },
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        label,
+                        style = MaterialTheme.typography.labelLarge.copy(
+                            fontWeight = if (i == safeIndex) FontWeight.Bold else FontWeight.Medium
+                        ),
+                        color = if (i == safeIndex) MaterialTheme.colorScheme.onSurface
+                        else MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.padding(horizontal = 4.dp)
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** 苹果风胶囊搜索框：填充式全圆角 + 放大镜 + 一键清空（有内容时弹簧出现）。 */
+@Composable
+fun CapsuleSearchField(
+    value: String,
+    onValueChange: (String) -> Unit,
+    placeholder: String,
+    modifier: Modifier = Modifier,
+    singleLine: Boolean = true
+) {
+    TextField(
+        value = value,
+        onValueChange = onValueChange,
+        placeholder = {
+            Text(placeholder, style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1,
+                overflow = TextOverflow.Ellipsis)
+        },
+        leadingIcon = {
+            Icon(Icons.Filled.Search, contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant)
+        },
+        trailingIcon = {
+            AnimatedVisibility(
+                visible = value.isNotEmpty(),
+                enter = fadeIn(pageSpring()),
+                exit = fadeOut(pageSpring())
+            ) {
+                IconButton(onClick = { onValueChange("") }) {
+                    Icon(Icons.Filled.Close, contentDescription = "清空",
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        },
+        singleLine = singleLine,
+        shape = RoundedCornerShape(24.dp),
+        colors = TextFieldDefaults.colors(
+            focusedContainerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.85f),
+            unfocusedContainerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f),
+            focusedIndicatorColor = Color.Transparent,
+            unfocusedIndicatorColor = Color.Transparent,
+            disabledIndicatorColor = Color.Transparent
+        ),
+        modifier = modifier.fillMaxWidth()
+    )
+}
+
+/**
+ * 状态横幅：成功（青）/ 失败（红）/ 提示（蓝）分组卡，弹簧展开收起，可关闭。
+ * 搜集页导入/删除/转录结果统一走这里，不再裸 Text 混在列表里。
+ */
+@Composable
+fun StatusBanner(
+    text: String?,
+    isError: Boolean = false,
+    onDismiss: (() -> Unit)? = null,
+    modifier: Modifier = Modifier
+) {
+    AnimatedVisibility(
+        visible = !text.isNullOrBlank(),
+        enter = expandVertically(pageSpring()) + fadeIn(pageSpring()),
+        exit = shrinkVertically(pageSpring()) + fadeOut(pageSpring()),
+        modifier = modifier
+    ) {
+        val container = if (isError) MaterialTheme.colorScheme.errorContainer
+        else MaterialTheme.colorScheme.tertiaryContainer
+        val content = if (isError) MaterialTheme.colorScheme.onErrorContainer
+        else MaterialTheme.colorScheme.onTertiaryContainer
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(UiTokens.cardRadius))
+                .background(container.copy(alpha = 0.92f))
+                .padding(start = 14.dp, end = 6.dp, top = 10.dp, bottom = 10.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Icon(
+                if (isError) Icons.Filled.ErrorOutline else Icons.Filled.CheckCircle,
+                contentDescription = null, tint = content, modifier = Modifier.size(20.dp)
+            )
+            Spacer(Modifier.width(8.dp))
+            Text(text.orEmpty(), style = MaterialTheme.typography.bodyMedium,
+                color = content, modifier = Modifier.weight(1f))
+            if (onDismiss != null) {
+                IconButton(onClick = onDismiss, modifier = Modifier.size(40.dp)) {
+                    Icon(Icons.Filled.Close, contentDescription = "关闭提示", tint = content)
+                }
+            }
+        }
+    }
+}

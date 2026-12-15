@@ -49,7 +49,16 @@ import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.QuestionCard
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Inbox
+import androidx.compose.runtime.produceState
+import com.tifen.review.data.LocalBank
+import com.tifen.review.ui.CapsuleSearchField
+import com.tifen.review.ui.GroupedCard
+import com.tifen.review.ui.GroupedRow
 import com.tifen.review.ui.ScreenTitle
+import com.tifen.review.ui.SegmentedControl
+import com.tifen.review.ui.UiTokens
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.Dispatchers
@@ -73,29 +82,32 @@ private val synthJson = Json { ignoreUnknownKeys = true }
 @Composable
 fun SearchScreen(onNavigate: (String) -> Unit) {
     var tab by remember { mutableStateOf(0) } // 0 真题搜索 1 真题演练 2 考点匹配
+    val context = LocalContext.current
+    // 待入库角标：文件计数走后台，不在组合期碰磁盘
+    val pendingCount by produceState(initialValue = 0) {
+        value = withContext(Dispatchers.IO) {
+            try { LocalBank.pendingFiles(context).size } catch (e: Exception) { 0 }
+        }
+    }
     Column(Modifier.fillMaxSize()) {
         ScreenTitle("搜索")
-        Row(Modifier.padding(horizontal = 20.dp)) {
-            listOf("真题搜索", "真题演练", "考点匹配").forEachIndexed { i, label ->
-                Button(
-                    onClick = { tab = i },
-                    modifier = Modifier.padding(end = 6.dp).height(44.dp)
-                ) { Text(label) }
-            }
-        }
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
-            verticalAlignment = Alignment.CenterVertically
+        SegmentedControl(
+            options = listOf("真题搜索", "真题演练", "考点匹配"),
+            selectedIndex = tab,
+            onSelect = { tab = it },
+            modifier = Modifier.padding(horizontal = UiTokens.screenPadding)
+        )
+        // 搜集入口：分组卡整行可点（苹果风），待入库数一眼可见
+        GroupedCard(
+            Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 10.dp)
         ) {
-            Button(
-                onClick = { onNavigate("collect") },
-                modifier = Modifier.height(48.dp).padding(end = 8.dp)
-            ) { Text("搜集入库") }
-            Text(
-                "自己搜到的公开试卷，下载后一键转录进本机题库",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.weight(1f)
+            GroupedRow(
+                title = "搜集入库",
+                subtitle = "自己搜到的公开试卷，下载后一键转录进本机题库",
+                icon = Icons.Filled.Inbox,
+                trailingText = if (pendingCount > 0) "待入库 $pendingCount" else null,
+                showDivider = false,
+                onClick = { onNavigate("collect") }
             )
         }
         when (tab) {
@@ -219,12 +231,11 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
     }
 
     Column(Modifier.fillMaxSize()) {
-        OutlinedTextField(
+        CapsuleSearchField(
             value = query,
             onValueChange = { query = it },
-            label = { Text("搜真题：年份 / 省份 / 科目 / 关键词，如 2025 新高考II卷 数学") },
-            singleLine = true,
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
+            placeholder = "搜真题：年份 / 省份 / 科目 / 关键词",
+            modifier = Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 8.dp)
         )
         Text(
             "命中 ${results.size} 套，按年份倒序",
@@ -234,7 +245,12 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
         LazyColumn(Modifier.weight(1f)) {
             if (results.isEmpty()) item { EmptyHint("没有匹配的试卷，换个关键词试试。") }
             items(results, key = { it.id }) { paper ->
-                val file = DownloadDirs.downloadedPaper(context, paper)
+                val state0 = dlState[paper.id]
+                val file by produceState<File?>(initialValue = null, paper.id, state0) {
+                    value = withContext(Dispatchers.IO) {
+                        DownloadDirs.downloadedPaper(context, paper)
+                    }
+                }
                 val state = dlState[paper.id]
                 val answer = Repo.answerFor(paper)
                 val structuredPaper = Repo.previewPaperByEntryId[paper.id]
@@ -594,7 +610,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
             )
         }
         if (papers.isEmpty()) item { EmptyHint("结构化真题未加载，请检查 assets/papers-structured/。") }
-        items(papers) { p ->
+        items(papers, key = { it.id }) { p ->
             Card(
                 Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                 colors = glassCardColors(),
@@ -820,12 +836,11 @@ private fun MatchingTab() {
     }
 
     Column(Modifier.fillMaxSize()) {
-        OutlinedTextField(
+        CapsuleSearchField(
             value = query,
             onValueChange = { query = it },
-            label = { Text("考点关键词，如 异面直线夹角 / 椭圆动点 / 弦长") },
-            singleLine = true,
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
+            placeholder = "考点关键词，如 异面直线夹角 / 椭圆动点 / 弦长",
+            modifier = Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 8.dp)
         )
         LazyRow(Modifier.padding(horizontal = 16.dp)) {
             lazyItems(listOf("全部", "数学", "英语", "物理", "化学", "生物")) { subj ->

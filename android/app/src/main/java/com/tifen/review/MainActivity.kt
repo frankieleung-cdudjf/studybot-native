@@ -12,6 +12,8 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutHorizontally
@@ -44,7 +46,9 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -54,8 +58,10 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import androidx.core.view.WindowCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
@@ -65,7 +71,9 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.tifen.review.data.Repo
+import com.tifen.review.data.Store
 import com.tifen.review.ui.GlassBackgroundBox
+import com.tifen.review.ui.pageSpring
 import com.tifen.review.ui.uiSpring
 import com.tifen.review.ui.LoadingView
 import com.tifen.review.ui.glassNavBarContainerColor
@@ -81,6 +89,7 @@ import com.tifen.review.ui.screens.ProfileScreen
 import com.tifen.review.ui.screens.SearchScreen
 import com.tifen.review.ui.screens.SettingsScreen
 import com.tifen.review.ui.screens.TextbookScreen
+import com.tifen.review.ui.theme.AppearanceMode
 import com.tifen.review.ui.theme.StudyBotTheme
 import kotlinx.coroutines.delay
 
@@ -105,7 +114,22 @@ class MainActivity : ComponentActivity() {
         splash.setKeepOnScreenCondition { loading }
         super.onCreate(savedInstanceState)
         setContent {
-            StudyBotTheme {
+            // 外观三档：DataStore 持久化，默认跟随系统；首帧未读到前按系统渲染开屏，
+            // 读到后整棵树（含玻璃背景/状态栏图标）一起切换，不闪错色首页。
+            val appearanceRaw by Store.appearanceFlow(this).collectAsState(initial = null)
+            val systemDark = isSystemInDarkTheme()
+            val appearance = AppearanceMode.fromStorage(appearanceRaw)
+            val darkTheme = appearance.resolveDark(systemDark)
+            val view = LocalView.current
+            SideEffect {
+                val window = (view.context as? android.app.Activity)?.window
+                if (window != null) {
+                    val controller = WindowCompat.getInsetsController(window, view)
+                    controller.isAppearanceLightStatusBars = !darkTheme
+                    controller.isAppearanceLightNavigationBars = !darkTheme
+                }
+            }
+            StudyBotTheme(mode = appearance, darkTheme = darkTheme) {
                 var dataReady by remember { mutableStateOf(false) }
                 var showSplash by remember { mutableStateOf(true) }
                 val context = LocalContext.current
@@ -133,11 +157,11 @@ class MainActivity : ComponentActivity() {
                 }
 
                 if (showSplash) {
-                    SplashContent()
+                    SplashContent(isDark = darkTheme)
                 } else if (!dataReady) {
                     LoadingView("正在加载复习数据…")
                 } else {
-                    MainNav()
+                    MainNav(isDark = darkTheme)
                 }
             }
         }
@@ -146,7 +170,7 @@ class MainActivity : ComponentActivity() {
 
 /** Compose 开屏：StudyBot Logo 缩放淡入（弹簧动画），约 1.0s 后过渡首页。 */
 @Composable
-private fun SplashContent() {
+private fun SplashContent(isDark: Boolean) {
     val scale by animateFloatAsState(
         targetValue = 1f,
         animationSpec = spring(stiffness = Spring.StiffnessLow, dampingRatio = Spring.DampingRatioMediumBouncy),
@@ -154,7 +178,7 @@ private fun SplashContent() {
     )
     val alpha by animateFloatAsState(targetValue = 1f, animationSpec = spring(stiffness = Spring.StiffnessLow), label = "splash-alpha")
     // 开屏与全 App 同语言：渐变网格底 + 大字 Logo（弹簧缩放淡入，时长逻辑未动）
-    GlassBackgroundBox(isDark = isSystemInDarkTheme()) {
+    GlassBackgroundBox(isDark = isDark) {
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(
@@ -175,7 +199,7 @@ private fun SplashContent() {
 }
 
 @Composable
-private fun MainNav() {
+private fun MainNav(isDark: Boolean) {
     val navController = rememberNavController()
     val backStack by navController.currentBackStackEntryAsState()
     val currentRoute = backStack?.destination?.route
@@ -187,7 +211,7 @@ private fun MainNav() {
     val showBottomBar = TABS.any { it.route == currentRoute } && !homeDetailOpen
 
     // v9.1：底层铺玻璃渐变背景（与 v8.3 / iOS 同款色值），半透明胶囊与卡片有东西可透。
-    GlassBackgroundBox(isDark = isSystemInDarkTheme()) {
+    GlassBackgroundBox(isDark = isDark) {
     Scaffold(
         // v9.1：容器透明，露出底层玻璃渐变背景；内容区仍由 innerPadding 顶在导航栏上方，不被遮挡。
         containerColor = Color.Transparent,
@@ -223,7 +247,16 @@ private fun MainNav() {
                                         restoreState = true
                                     }
                                 },
-                                icon = { Icon(tab.icon, contentDescription = tab.label) },
+                                icon = {
+                                    val selected = currentRoute == tab.route
+                                    val iconScale by animateFloatAsState(
+                                        targetValue = if (selected) 1.12f else 1f,
+                                        animationSpec = spring(dampingRatio = 0.55f, stiffness = Spring.StiffnessMedium),
+                                        label = "tab-icon-scale"
+                                    )
+                                    Icon(tab.icon, contentDescription = tab.label,
+                                        modifier = Modifier.scale(iconScale))
+                                },
                                 label = { Text(tab.label, style = MaterialTheme.typography.labelMedium) },
                                 colors = NavigationBarItemDefaults.colors(
                                     indicatorColor = glassNavIndicatorColor()
@@ -239,17 +272,48 @@ private fun MainNav() {
             navController = navController,
             startDestination = "home",
             modifier = Modifier.padding(innerPadding),
-            // 统一弹簧转场：前进左滑、返回右滑（详情 sheet 感的横向层级）
-            enterTransition = { slideInHorizontally(uiSpring()) { it / 5 } + fadeIn(uiSpring()) },
-            exitTransition = { slideOutHorizontally(uiSpring()) { -it / 5 } + fadeOut(uiSpring()) },
-            popEnterTransition = { slideInHorizontally(uiSpring()) { -it / 5 } + fadeIn(uiSpring()) },
-            popExitTransition = { slideOutHorizontally(uiSpring()) { it / 5 } + fadeOut(uiSpring()) }
+            // 转场分层（短而顺）：默认详情横滑（前进左滑/返回右滑）；
+            // 五个 Tab 之间改淡入+微缩放（见下方 tabFade），不再整页横移。
+            enterTransition = { slideInHorizontally(pageSpring()) { it / 6 } + fadeIn(pageSpring()) },
+            exitTransition = { slideOutHorizontally(pageSpring()) { -it / 8 } + fadeOut(pageSpring()) },
+            popEnterTransition = { slideInHorizontally(pageSpring()) { -it / 6 } + fadeIn(pageSpring()) },
+            popExitTransition = { slideOutHorizontally(pageSpring()) { it / 8 } + fadeOut(pageSpring()) }
         ) {
-            composable("home") { HomeScreen(onNavigate = { navController.navigate(it) }, onDetailChanged = { homeDetailOpen = it }) }
-            composable("exercises") { ExerciseScreen() }
-            composable("textbook") { TextbookScreen(onNavigate = { navController.navigate(it) }) }
-            composable("search") { SearchScreen(onNavigate = { navController.navigate(it) }) }
-            composable("profile") { ProfileScreen(onNavigate = { navController.navigate(it) }) }
+            composable(
+                "home",
+                enterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                exitTransition = { fadeOut(pageSpring()) + scaleOut(pageSpring(), targetScale = 0.995f) },
+                popEnterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                popExitTransition = { fadeOut(pageSpring()) }
+            ) { HomeScreen(onNavigate = { navController.navigate(it) }, onDetailChanged = { homeDetailOpen = it }) }
+            composable(
+                "exercises",
+                enterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                exitTransition = { fadeOut(pageSpring()) + scaleOut(pageSpring(), targetScale = 0.995f) },
+                popEnterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                popExitTransition = { fadeOut(pageSpring()) }
+            ) { ExerciseScreen() }
+            composable(
+                "textbook",
+                enterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                exitTransition = { fadeOut(pageSpring()) + scaleOut(pageSpring(), targetScale = 0.995f) },
+                popEnterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                popExitTransition = { fadeOut(pageSpring()) }
+            ) { TextbookScreen(onNavigate = { navController.navigate(it) }) }
+            composable(
+                "search",
+                enterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                exitTransition = { fadeOut(pageSpring()) + scaleOut(pageSpring(), targetScale = 0.995f) },
+                popEnterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                popExitTransition = { fadeOut(pageSpring()) }
+            ) { SearchScreen(onNavigate = { navController.navigate(it) }) }
+            composable(
+                "profile",
+                enterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                exitTransition = { fadeOut(pageSpring()) + scaleOut(pageSpring(), targetScale = 0.995f) },
+                popEnterTransition = { fadeIn(pageSpring()) + scaleIn(pageSpring(), initialScale = 0.985f) },
+                popExitTransition = { fadeOut(pageSpring()) }
+            ) { ProfileScreen(onNavigate = { navController.navigate(it) }) }
             composable("demos") { DemoScreen() }
             composable("collect") { CollectIngestScreen(onNavigate = { navController.navigate(it) }) }
             composable(

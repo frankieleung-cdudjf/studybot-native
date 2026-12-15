@@ -7,6 +7,7 @@ import android.graphics.pdf.PdfRenderer
 import android.net.Uri
 import android.os.ParcelFileDescriptor
 import java.io.File
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
@@ -111,7 +112,8 @@ subject: String,
 provider: String,
 apiKey: String,
 model: String,
-onProgress: (String) -> Unit
+onProgress: (String) -> Unit,
+shouldContinue: () -> Boolean = { true }
 ): IngestReport {
 if (subject!in COLLECT_SUBJECTS) {
 return IngestReport(file.name, error = "科目「$subject」不在搜集入库范围内（只收数学/英语/物理/化学/生物）。")
@@ -119,16 +121,51 @@ return IngestReport(file.name, error = "科目「$subject」不在搜集入库�
 if (apiKey.isBlank()) {
 return IngestReport(file.name, error = "尚未配置 API Key：请先到“我的 → 设置”填自己的 DeepSeek / 豆包 API Key，再回来转录入库。")
 }
+var pdfPfd: ParcelFileDescriptor? = null
+var pdfRenderer: PdfRenderer? = null
 return try {
-val pages = withContext(Dispatchers.IO) { loadPages(context, file)}
-if (pages.isEmpty()) {
+val pageCount: Int
+when (file.extension.lowercase()) {
+"pdf" -> {
+val opened = withContext(Dispatchers.IO) {
+val pfd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)
+try {
+val renderer = PdfRenderer(pfd)
+if (renderer.pageCount > MAX_PDF_PAGES) {
+val count = renderer.pageCount
+renderer.close(); pfd.close()
+throw IllegalStateException(
+"PDF 共 $count 页，超过单次转录上限 $MAX_PDF_PAGES 页，" +
+"请拆分后再入库（避免单次调用过久与费用失控）。")
+}
+pfd to renderer
+} catch (e: Exception) {
+try { pfd.close() } catch (_: Exception) {}
+throw e
+}
+}
+pdfPfd = opened.first; pdfRenderer = opened.second
+pageCount = opened.second.pageCount
+}
+"jpg", "jpeg", "png", "webp" -> pageCount = 1
+else -> throw IllegalStateException("只支持 PDF / JPG / PNG / WebP，${file.name} 不在支持范围内。")
+}
+if (pageCount <= 0) {
 return IngestReport(file.name, error = "没能读出任何页面（文件损坏或格式不支持）。")
 }
-// 第一遍：逐页转录
+// 第一遍：逐页转录（渲染一页→转录一页→回收位图，内存只驻留一页）
 val transcribed = mutableListOf<TranscribedQuestion>()
 val answerKey = mutableMapOf<Int, Pair<String, String>>() // 题号 -> (原答案, 解析)
-for ((index, bitmap) in pages.withIndex()) {
-onProgress("正在转录 ${file.name} 第 ${index + 1}/${pages.size} 页…")
+for (index in 0 until pageCount) {
+if (!shouldContinue()) throw CancellationException("cancelled")
+val bitmap = withContext(Dispatchers.IO) {
+val renderer = pdfRenderer
+if (renderer != null) renderPdfPage(renderer, index)
+else PhotoSolveService.loadAndCompressBitmap(context, Uri.fromFile(file))
+?: throw IllegalStateException("图片读取失败：${file.name}（文件损坏或格式不支持）")
+}
+try {
+onProgress("正在转录 ${file.name} 第 ${index + 1}/$pageCount 页…")
 val ocr = try {
 PhotoSolveService.recognizeText(bitmap)
 } catch (e: Exception) {
@@ -141,13 +178,15 @@ unclearReason = "第 ${index + 1} 页 OCR 未识别出文字（DeepSeek 只用 O
 )
 continue
 }
-val imageB64 = if (provider == "豆包") PhotoSolveService.bitmapToBase64(bitmap) else null
+val imageB64 = if (provider == "豆包") {
+withContext(Dispatchers.Default) { PhotoSolveService.bitmapToBase64(bitmap) }
+} else null
 val userText = "科目：$subject\n这是第 ${index + 1} 页。OCR 文字如下：\n" +
 ocr.ifBlank { "（OCR 无文字，请直接看图转录）"}
 val raw = PhotoSolveService.chatText(
 provider, apiKey, model, transcribeSystemPrompt(subject), userText, imageB64
 )
-val pageQuestions = parseTranscribed(raw, index + 1)
+val pageQuestions = withContext(Dispatchers.Default) { parseTranscribed(raw, index + 1) }
 if (pageQuestions.isEmpty()) {
 transcribed += TranscribedQuestion(
 no = 0, page = index + 1, unclear = true,
@@ -164,6 +203,9 @@ q.analysis.ifBlank { old?.second?: ""}
 transcribed += q
 }
 }
+} finally {
+if (!bitmap.isRecycled) bitmap.recycle()
+}
 }
 // 答案页回填
 val merged = transcribed.map { q ->
@@ -175,9 +217,14 @@ analysis = q.analysis.ifBlank { key.second}
 )
 } else q
 }
-finishIngest(context, file, subject, provider, apiKey, model, merged, onProgress)
+finishIngest(context, file, subject, provider, apiKey, model, merged, onProgress, shouldContinue)
+} catch (e: CancellationException) {
+IngestReport(file.name, error = "已取消转录：本文件未入库新题（此前已入库的其他文件不受影响）。")
 } catch (e: Exception) {
 IngestReport(file.name, error = e.message?: "转录入库失败（未知错误）")
+} finally {
+try { pdfRenderer?.close() } catch (_: Exception) {}
+try { pdfPfd?.close() } catch (_: Exception) {}
 }
 }
 
@@ -189,19 +236,23 @@ provider: String,
 apiKey: String,
 model: String,
 questions: List<TranscribedQuestion>,
-onProgress: (String) -> Unit
+onProgress: (String) -> Unit,
+shouldContinue: () -> Boolean = { true }
 ): IngestReport {
 val results = mutableListOf<IngestItemResult>()
 val candidates = mutableListOf<TranscribedQuestion>()
-// 查重池：内置匹配池 + 本机库的归一化题干
-val existingKeys = HashSet<String>()
-val existingStems = mutableListOf<String>()
+// 查重池：内置匹配池 + 本机库的归一化题干（两万余题归一化走 Default，不卡 UI/动画）
+val (existingKeys, existingStems) = withContext(Dispatchers.Default) {
+val keys = HashSet<String>()
+val stems = mutableListOf<String>()
 for (q in Repo.allDoable()) {
 val k = normalizedStemKey(q.stem)
 if (k.isNotEmpty()) {
-existingKeys += k
-if (k.length >= 40) existingStems += k
+keys += k
+if (k.length >= 40) stems += k
 }
+}
+keys to stems
 }
 val seenInBatch = HashSet<String>()
 for (q in questions) {
@@ -234,6 +285,7 @@ return IngestReport(file.name, results)
 val solved = HashMap<Int, SolvedAnswer>()
 var offset = 0
 while (offset < candidates.size) {
+if (!shouldContinue()) throw CancellationException("cancelled")
 val chunk = candidates.subList(offset, minOf(offset + SOLVE_CHUNK, candidates.size))
 onProgress("正在独立求解复核 ${file.name}：第 ${offset + 1}–${offset + chunk.size} 题 / 共 ${candidates.size} 题…")
 val userText = buildString {
@@ -245,7 +297,7 @@ if (q.options.isNotEmpty()) append("\n").append(q.options.joinToString("\n"))
 }
 }
 val raw = PhotoSolveService.chatText(provider, apiKey, model, solveSystemPrompt, userText)
-solved.putAll(parseSolved(raw))
+solved.putAll(withContext(Dispatchers.Default) { parseSolved(raw) })
 offset += chunk.size
 }
 // 对照与入库
@@ -317,6 +369,7 @@ append("。")
 }
 }
 }
+if (!shouldContinue()) throw CancellationException("cancelled")
 if (toStore.isNotEmpty()) {
 withContext(Dispatchers.IO) { LocalBank.addAll(context, toStore)}
 Repo.refreshLocalQuestions(context)
@@ -355,30 +408,9 @@ return Repo.catalog.modules.filter { it.subject == key}
 .flatMap { m -> m.points.map { it.name}}
 }
 
-// ---------- 页图加载：PDF 逐页渲染 / 图片读图 ----------
-private fun loadPages(context: Context, file: File): List<Bitmap> {
-return when (file.extension.lowercase()) {
-"pdf" -> renderPdfPages(file)
-"jpg", "jpeg", "png", "webp" -> {
-val bmp = PhotoSolveService.loadAndCompressBitmap(context, Uri.fromFile(file))
-?: throw IllegalStateException("图片读取失败：${file.name}（文件损坏或格式不支持）")
-listOf(bmp)
-}
-else -> throw IllegalStateException("只支持 PDF / JPG / PNG / WebP，${file.name} 不在支持范围内。")
-}
-}
-
-private fun renderPdfPages(file: File): List<Bitmap> {
-ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY).use { pfd ->
-PdfRenderer(pfd).use { renderer ->
-if (renderer.pageCount > MAX_PDF_PAGES) {
-throw IllegalStateException(
-"PDF 共 ${renderer.pageCount} 页，超过单次转录上限 $MAX_PDF_PAGES 页，" +
-"请拆分后再入库（避免单次调用过久与费用失控）。")
-}
-val pages = mutableListOf<Bitmap>()
-for (i in 0 until renderer.pageCount) {
-renderer.openPage(i).use { page ->
+// ---------- 页图加载：PDF 逐页渲染 / 图片读图（流式，一次一页） ----------
+private fun renderPdfPage(renderer: PdfRenderer, index: Int): Bitmap {
+renderer.openPage(index).use { page ->
 // 长边渲染到约 1600px，与拍照解题压缩口径一致，OCR 与视觉都够清晰
 val scale = 1600f / maxOf(page.width, page.height).coerceAtLeast(1)
 val w = (page.width * scale).toInt().coerceAtLeast(1)
@@ -386,11 +418,7 @@ val h = (page.height * scale).toInt().coerceAtLeast(1)
 val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
 bmp.eraseColor(Color.WHITE)
 page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
-pages += bmp
-}
-}
-return pages
-}
+return bmp
 }
 }
 

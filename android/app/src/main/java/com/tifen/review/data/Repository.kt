@@ -337,6 +337,7 @@ object Store {
     val API_PROVIDER = stringPreferencesKey("photo_solve_provider") // DeepSeek | 豆包
     val API_MODEL = stringPreferencesKey("photo_solve_model") // 可空，空时按服务商取默认值
     val COLLECT_SUBJECT = stringPreferencesKey("collect_ingest_subject") // 搜集入库上次科目
+    val APPEARANCE = stringPreferencesKey("appearance_mode") // system|light|dark，默认 system（跟随系统）
     // v9.52 备份恢复专用保留键：本端无原生 UI 的跨端字段在此保存，导出时并入、导入时写入，不丢失。
     val STUDIED = stringPreferencesKey("studied_modules_json") // [moduleId,...]（iOS 已学模块）
     val TEXTBOOKS_JSON = stringPreferencesKey("textbooks_json")
@@ -376,6 +377,12 @@ object Store {
     fun apiModelFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_MODEL] ?: "" }
     fun collectSubjectFlow(ctx: Context): Flow<String> =
         ctx.dataStore.data.map { it[COLLECT_SUBJECT]?.takeIf { s -> s in COLLECT_SUBJECTS } ?: "数学" }
+
+    /** 外观三档原始值（system|light|dark）；未知/缺失回落 system。UI 层映射 AppearanceMode。 */
+    fun appearanceFlow(ctx: Context): Flow<String> =
+        ctx.dataStore.data.map {
+            it[APPEARANCE]?.takeIf { v -> v == "system" || v == "light" || v == "dark" } ?: "system"
+        }
 
     suspend fun toggle(ctx: Context, key: Preferences.Key<Set<String>>, id: String) {
         ctx.dataStore.edit { prefs ->
@@ -420,6 +427,12 @@ object Store {
 
     suspend fun setCollectSubject(ctx: Context, subject: String) {
         if (subject in COLLECT_SUBJECTS) ctx.dataStore.edit { it[COLLECT_SUBJECT] = subject }
+    }
+
+    suspend fun setAppearance(ctx: Context, value: String) {
+        if (value == "system" || value == "light" || value == "dark") {
+            ctx.dataStore.edit { it[APPEARANCE] = value }
+        }
     }
 
     suspend fun saveSynthetic(ctx: Context, jsonText: String) {

@@ -171,7 +171,7 @@ fun ExerciseScreen() {
                     EmptyHint("题库清单未加载（assets/question-manifest.json 缺失或解析失败）。")
                 }
             }
-            items(manifest.downloadable) { entry ->
+            items(manifest.downloadable, key = { it.id }) { entry ->
                 val state = downloadState[entry.id]
                 val file = entry.downloadUrl?.let { File(DownloadDirs.bankDir(context), "${entry.id}.json") }
                 val done = file?.exists() == true && (file.length() > 0)

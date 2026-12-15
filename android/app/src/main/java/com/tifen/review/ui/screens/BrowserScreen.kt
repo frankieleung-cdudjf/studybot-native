@@ -98,7 +98,7 @@ fun BrowserScreen(initialQuery: String = "") {
         LazyColumn(Modifier.weight(1f)) {
             item { SectionTitle("收藏（${bookmarks.size}）") }
             if (bookmarks.isEmpty()) item { EmptyHint("暂无收藏。在下方历史里点“收藏”即可加入。") }
-            items(bookmarks.toList()) { url ->
+            items(bookmarks.toList(), key = { it }) { url ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)) {
                     Text(url, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
                     TextButton(onClick = { openUrl(url) }, modifier = Modifier.height(44.dp)) { Text("打开") }
@@ -110,7 +110,7 @@ fun BrowserScreen(initialQuery: String = "") {
             }
             item { SectionTitle("历史（${history.size} 条）") }
             if (history.isEmpty()) item { EmptyHint("暂无浏览历史。") }
-            items(history.toList().reversed()) { url ->
+            items(history.toList().reversed(), key = { it }) { url ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)) {
                     Text(url, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
                     TextButton(onClick = { openUrl(url) }, modifier = Modifier.height(44.dp)) { Text("打开") }

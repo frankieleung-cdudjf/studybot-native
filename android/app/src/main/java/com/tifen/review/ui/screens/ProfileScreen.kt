@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.material3.AlertDialog
@@ -41,7 +42,11 @@ import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.QuestionCard
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
+import com.tifen.review.ui.GroupedCard
 import com.tifen.review.ui.ScreenTitle
+import com.tifen.review.ui.SegmentedControl
+import com.tifen.review.ui.UiTokens
+import com.tifen.review.ui.theme.AppearanceMode
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.Dispatchers
@@ -76,14 +81,13 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
 
     Column(Modifier.fillMaxSize()) {
         ScreenTitle("我的")
-        Row(Modifier.padding(horizontal = 20.dp)) {
-            listOf("收藏", "错题", "试卷收藏", "合成套题", "下载管理").forEach { s ->
-                Button(
-                    onClick = { section = s },
-                    modifier = Modifier.padding(end = 4.dp).height(44.dp)
-                ) { Text(s) }
-            }
-        }
+        val sections = listOf("收藏", "错题", "试卷收藏", "合成套题", "下载管理")
+        SegmentedControl(
+            options = sections,
+            selectedIndex = sections.indexOf(section).coerceAtLeast(0),
+            onSelect = { section = sections[it] },
+            modifier = Modifier.padding(horizontal = UiTokens.screenPadding)
+        )
         Button(
             onClick = { onNavigate("settings") },
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).height(48.dp)
@@ -143,7 +147,7 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
                         )
                     }
-                    items(synthetic) { s ->
+                    itemsIndexed(synthetic, key = { index, it -> "$index-${it.file}" }) { _, s ->
                         val f = File(s.file)
                         Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)) {
                             Text(s.name, style = MaterialTheme.typography.titleSmall)
@@ -245,6 +249,8 @@ fun SettingsScreen() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val engine by Store.engineFlow(context).collectAsState(initial = "bing")
+    val appearanceRaw by Store.appearanceFlow(context).collectAsState(initial = "system")
+    val appearance = AppearanceMode.fromStorage(appearanceRaw)
     val savedKey by Store.apiKeyFlow(context).collectAsState(initial = "")
     var apiKey by remember { mutableStateOf("") }
     var apiKeyLoaded by remember { mutableStateOf(false) }
@@ -346,35 +352,56 @@ fun SettingsScreen() {
 
     LazyColumn(Modifier.fillMaxSize()) {
         item {
-            Column(Modifier.padding(16.dp)) {
-                Text("设置", style = MaterialTheme.typography.headlineMedium)
+            Column(Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 16.dp)) {
+                Text("设置", style = MaterialTheme.typography.headlineLarge)
                 Spacer(Modifier.height(16.dp))
-                Text("默认搜索引擎", style = MaterialTheme.typography.titleMedium)
-                Row {
-                    Button(
-                        onClick = { scope.launch { Store.setEngine(context, "bing") } },
-                        modifier = Modifier.height(44.dp).padding(end = 8.dp)
-                    ) { Text(if (engine == "bing") "必应 ✓" else "必应") }
-                    Button(
-                        onClick = { scope.launch { Store.setEngine(context, "baidu") } },
-                        modifier = Modifier.height(44.dp)
-                    ) { Text(if (engine == "baidu") "百度 ✓" else "百度") }
+                // 外观三档：跟随系统（默认）/ 浅色 / 深色，全页即时跟随并持久化
+                Text("外观", style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.height(8.dp))
+                GroupedCard {
+                    Column(Modifier.padding(UiTokens.cardPadding)) {
+                        SegmentedControl(
+                            options = AppearanceMode.entries.map { it.label },
+                            selectedIndex = AppearanceMode.entries.indexOf(appearance),
+                            onSelect = { idx ->
+                                scope.launch {
+                                    Store.setAppearance(context, AppearanceMode.entries[idx].storageValue)
+                                }
+                            }
+                        )
+                        Text(
+                            when (appearance) {
+                                AppearanceMode.SYSTEM -> "当前跟随系统深浅色，系统切换时 App 自动跟随。"
+                                AppearanceMode.LIGHT -> "当前固定浅色，不随系统变化。"
+                                AppearanceMode.DARK -> "当前固定深色，不随系统变化。"
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(top = 10.dp)
+                        )
+                    }
                 }
+                Spacer(Modifier.height(20.dp))
+                Text("默认搜索引擎", style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.height(8.dp))
+                SegmentedControl(
+                    options = listOf("必应", "百度"),
+                    selectedIndex = if (engine == "baidu") 1 else 0,
+                    onSelect = { scope.launch { Store.setEngine(context, if (it == 1) "baidu" else "bing") } }
+                )
                 Spacer(Modifier.height(16.dp))
                 Text("拍照解题 API Key（可选，存在本机，不上传）", style = MaterialTheme.typography.titleMedium)
                 Text("填入自己的 DeepSeek / 豆包 API Key 后，拍照/相册解题会真正调用在线接口，按高考答题卡标准给出完整解析；不填则解题页会明确提示来这里填写。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图。", style = MaterialTheme.typography.bodySmall)
                 Spacer(Modifier.height(8.dp))
                 Text("服务商", style = MaterialTheme.typography.titleSmall)
-                Row {
-                    Button(
-                        onClick = { scope.launch { Store.setApiProvider(context, "DeepSeek") } },
-                        modifier = Modifier.height(44.dp).padding(end = 8.dp)
-                    ) { Text(if (savedProvider == "DeepSeek") "DeepSeek ✓" else "DeepSeek") }
-                    Button(
-                        onClick = { scope.launch { Store.setApiProvider(context, "豆包") } },
-                        modifier = Modifier.height(44.dp)
-                    ) { Text(if (savedProvider == "豆包") "豆包 ✓" else "豆包") }
-                }
+                SegmentedControl(
+                    options = listOf("DeepSeek", "豆包"),
+                    selectedIndex = if (savedProvider == "豆包") 1 else 0,
+                    onSelect = {
+                        scope.launch { Store.setApiProvider(context, if (it == 1) "豆包" else "DeepSeek") }
+                    },
+                    modifier = Modifier.padding(top = 6.dp)
+                )
                 OutlinedTextField(
                     value = apiKey,
                     onValueChange = { apiKey = it; saved = false },

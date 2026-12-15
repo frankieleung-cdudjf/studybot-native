@@ -283,9 +283,26 @@ object LocalBank {
                 target = File(dir, "$stem ($n).$ext")
                 n++
             }
+            // 流式复制并限额：provider 不报大小时也不能无界写满存储，超限删半成品
+            val maxBytes = 100L * 1024 * 1024
+            var copied = 0L
+            var overflow = false
             ctx.contentResolver.openInputStream(uri)?.use { input ->
-                target.outputStream().use { output -> input.copyTo(output) }
+                target.outputStream().use { output ->
+                    val buf = ByteArray(64 * 1024)
+                    while (true) {
+                        val n = input.read(buf)
+                        if (n < 0) break
+                        copied += n
+                        if (copied > maxBytes) { overflow = true; break }
+                        output.write(buf, 0, n)
+                    }
+                }
             } ?: return "导入失败：无法读取该文件。"
+            if (overflow) {
+                target.delete()
+                return "文件过大，超过 100MB 上限，未导入。"
+            }
             if (target.length() == 0L) {
                 target.delete()
                 return "导入失败：文件为空。"
