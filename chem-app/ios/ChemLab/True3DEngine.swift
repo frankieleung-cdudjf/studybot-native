@@ -4,7 +4,7 @@ import UIKit
 
 // MARK: - 化境真 3D 引擎（SceneKit / PBR）
 // 实验装置、分子/晶体、虚拟实验共用：
-//  · SCNView + allowsCameraControl 自由视角/缩放，multisampling4X 抗锯齿
+//  · SCNView + allowsCameraControl 自由视角/缩放，multisampling2X 抗锯齿（封顶，防发烫）
 //  · SCNCamera wantsHDR + bloom/vignetting 色调映射，方向光 shadow map 阴影
 //  · scene.lightingEnvironment IBL 环境光（Textures3D/environment_lab.png，缺失回退）
 //  · PBR 材质（lightingModel = .physicallyBased）：albedo/normal/roughness/metalness
@@ -131,7 +131,7 @@ enum Chem3D {
         }
         if let normal = textureImage("\(texName)_normal.png") {
             m.normal.contents = normal
-            m.normal.intensity = 0.85
+            m.normal.intensity = 1.0
         }
         if let rough = textureImage("\(texName)_roughness.png") {
             m.roughness.contents = rough
@@ -151,14 +151,14 @@ enum Chem3D {
         }
         if name == "glass" {
             // 双壁玻璃：低粗糙 PBR + 透明度 + 环境反射近似折射/菲涅尔
-            m.transparency = 0.16
+            m.transparency = 0.13
             m.blendMode = .alpha
             m.isDoubleSided = true
             m.writesToDepthBuffer = false
-            m.fresnelExponent = 2.0
+            m.fresnelExponent = 1.6
             if let env = environmentImage {
                 m.reflective.contents = env
-                m.reflective.intensity = 0.55
+                m.reflective.intensity = 0.9
             }
             m.clearCoat.contents = 1.0
             m.clearCoatRoughness.contents = 0.06
@@ -175,7 +175,7 @@ enum Chem3D {
                 m.fresnelExponent = 2.0
                 if let env = environmentImage {
                     m.reflective.contents = env
-                    m.reflective.intensity = 0.5
+                    m.reflective.intensity = 0.75
                 }
                 m.clearCoat.contents = 0.9
                 m.clearCoatRoughness.contents = 0.1
@@ -184,6 +184,12 @@ enum Chem3D {
         if name == "ceramic" || name == "teal_plastic" {
             m.clearCoat.contents = 0.55
             m.clearCoatRoughness.contents = 0.28
+        }
+        // 金属极板/钢架 CG 质感：环境反射拉满，锌/铜/钢一眼可辨
+        if ["copper", "zinc", "brushed_steel", "cast_iron"].contains(texName),
+           let env = environmentImage {
+            m.reflective.contents = env
+            m.reflective.intensity = texName == "cast_iron" ? 0.4 : 0.7
         }
         materialCache[name] = m
         return m
@@ -205,6 +211,10 @@ enum Chem3D {
             m.emission.contents = uiColor(hex)
             m.emission.intensity = emissive
         }
+        if metalness > 0.5, let env = environmentImage {
+            m.reflective.contents = env
+            m.reflective.intensity = 0.6
+        }
         materialCache[key] = m
         return m
     }
@@ -214,14 +224,20 @@ enum Chem3D {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
         m.diffuse.contents = uiColor(hex, alpha: alpha)
-        m.roughness.contents = 0.08
+        m.roughness.contents = 0.05
         m.metalness.contents = 0.0
         m.transparency = alpha
         m.blendMode = .alpha
         m.emission.contents = uiColor(hex)
-        m.emission.intensity = 0.10
-        m.clearCoat.contents = 0.8
-        m.clearCoatRoughness.contents = 0.1
+        m.emission.intensity = 0.12
+        // 液体体积感：清漆液面高光 + 环境反射，半透明里仍有厚度
+        m.clearCoat.contents = 1.0
+        m.clearCoatRoughness.contents = 0.05
+        m.fresnelExponent = 1.8
+        if let env = environmentImage {
+            m.reflective.contents = env
+            m.reflective.intensity = 0.65
+        }
         return m
     }
 
@@ -237,16 +253,44 @@ enum Chem3D {
         var keyLight: SCNNode
     }
 
+    /// 舞台背景贴图：纵向深海渐变 + 中央青绿辉光 + 底部暗角，营造景深
+    static func stageBackgroundTexture(hex: UInt32) -> UIImage {
+        LabelKit.texture("stage-bg-\(hex)", size: CGSize(width: 512, height: 512)) { ctx, size in
+            let colors = [uiColor(0x0B3642).cgColor, uiColor(hex).cgColor,
+                          uiColor(0x02090D).cgColor] as CFArray
+            if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                                     colors: colors, locations: [0, 0.55, 1]) {
+                ctx.drawLinearGradient(grad, start: .zero,
+                                       end: CGPoint(x: 0, y: size.height),
+                                       options: [])
+            }
+            let glow = [UIColor(red: 0.10, green: 0.85, blue: 0.70, alpha: 0.30).cgColor,
+                        UIColor(red: 0.10, green: 0.85, blue: 0.70, alpha: 0).cgColor] as CFArray
+            if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                                     colors: glow, locations: [0, 1]) {
+                ctx.drawRadialGradient(
+                    grad,
+                    startCenter: CGPoint(x: size.width * 0.5, y: size.height * 0.42),
+                    startRadius: 0,
+                    endCenter: CGPoint(x: size.width * 0.5, y: size.height * 0.42),
+                    endRadius: size.width * 0.62, options: [])
+            }
+        }
+    }
+
     static func makeStage(worldOffsetY: Double = 0.25,
                           backgroundHex: UInt32 = deepHex) -> Stage {
         let scene = SCNScene()
         if let env = environmentImage {
             scene.lightingEnvironment.contents = env
-            scene.lightingEnvironment.intensity = 0.62
-            scene.background.contents = env
-        } else {
-            scene.background.contents = uiColor(backgroundHex)
+            scene.lightingEnvironment.intensity = 0.95
         }
+        // CG 舞台背景：深海渐变 + 中央辉光（景深感），IBL 只负责照明反射
+        scene.background.contents = stageBackgroundTexture(hex: backgroundHex)
+        scene.fogColor = uiColor(0x04161C)
+        scene.fogStartDistance = 15
+        scene.fogEndDistance = 32
+        scene.fogDensityExponent = 1.4
         let world = SCNNode()
         world.position = v3(0, worldOffsetY, 0)
         scene.rootNode.addChildNode(world)
@@ -260,10 +304,10 @@ enum Chem3D {
         camera.exposureOffset = 0.05
         camera.minimumExposure = -0.6
         camera.maximumExposure = 1.4
-        camera.bloomIntensity = RenderSettings.shared.hdrEnabled ? 0.32 : 0
-        camera.bloomThreshold = 0.82
+        camera.bloomIntensity = RenderSettings.shared.hdrEnabled ? 0.42 : 0
+        camera.bloomThreshold = 0.75
         camera.bloomBlurRadius = 7
-        camera.vignettingIntensity = 0.28
+        camera.vignettingIntensity = 0.34
         camera.vignettingPower = 0.55
         let cameraNode = SCNNode()
         cameraNode.camera = camera
@@ -274,16 +318,16 @@ enum Chem3D {
         // 主光：方向光 + shadow map
         let key = SCNLight()
         key.type = .directional
-        key.intensity = 1250
+        key.intensity = 1420
         key.color = uiColor(0xFFF2E0)
         key.castsShadow = RenderSettings.shared.effectiveShadows
         key.shadowMode = .deferred
         let shadowSize = RenderSettings.shared.shadowMapSize
         key.shadowMapSize = CGSize(width: shadowSize, height: shadowSize)
-        key.shadowRadius = 4
+        key.shadowRadius = 6
         key.shadowBias = 0.004
-        key.shadowSampleCount = RenderSettings.shared.effectiveLOD >= 2 ? 16 : 8
-        key.shadowColor = UIColor(white: 0, alpha: 0.42)
+        key.shadowSampleCount = 8  // 封顶 8 采样，柔和靠半径不靠采样堆
+        key.shadowColor = UIColor(white: 0, alpha: 0.5)
         key.orthographicScale = 6.0
         key.zNear = 1
         key.zFar = 40
@@ -296,7 +340,7 @@ enum Chem3D {
         // 补光（冷色，无阴影）+ 轮廓光
         let fill = SCNLight()
         fill.type = .directional
-        fill.intensity = 340
+        fill.intensity = 430
         fill.color = uiColor(0xBFE8FF)
         let fillNode = SCNNode()
         fillNode.light = fill
@@ -306,7 +350,7 @@ enum Chem3D {
 
         let rim = SCNLight()
         rim.type = .directional
-        rim.intensity = 520
+        rim.intensity = 690
         rim.color = uiColor(0x9FF5E2)
         let rimNode = SCNNode()
         rimNode.light = rim
@@ -328,7 +372,7 @@ enum Chem3D {
     }
 
     static func configure(_ view: SCNView, stage: Stage, interactive: Bool,
-                          antialiasing: SCNAntialiasingMode = .multisampling4X) {
+                          antialiasing: SCNAntialiasingMode = .multisampling2X) {
         view.scene = stage.scene
         view.pointOfView = stage.cameraNode
         view.allowsCameraControl = interactive
@@ -338,7 +382,7 @@ enum Chem3D {
             : (aaCap >= 2 ? .multisampling2X : .none)
         view.isJitteringEnabled = false
         view.backgroundColor = uiColor(deepHex)
-        view.preferredFramesPerSecond = RenderSettings.shared.effectiveFPS
+        view.preferredFramesPerSecond = min(RenderSettings.shared.effectiveFPS, 60)
         view.showsStatistics = false
         if interactive {
             view.defaultCameraController.interactionMode = .orbitTurntable

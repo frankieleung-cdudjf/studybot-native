@@ -235,6 +235,32 @@ final class ApparatusBuilder {
         color(0xFFFFFF, roughness: 0.4, emissive: 0.38, weight: 0.4)
     }
 
+    /// 接触阴影盘：径向渐变暗盘贴在台面，仪器「站稳」不漂浮
+    func addContactShadow() {
+        let tex = LabelKit.texture("contact-shadow", size: CGSize(width: 256, height: 256)) { ctx, _ in
+            let colors = [UIColor.black.withAlphaComponent(0.55).cgColor,
+                          UIColor.black.withAlphaComponent(0).cgColor] as CFArray
+            if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                                     colors: colors, locations: [0.25, 1]) {
+                ctx.drawRadialGradient(grad, startCenter: CGPoint(x: 128, y: 128),
+                                       startRadius: 0,
+                                       endCenter: CGPoint(x: 128, y: 128),
+                                       endRadius: 126, options: [])
+            }
+        }
+        let m = SCNMaterial()
+        m.lightingModel = .constant
+        m.diffuse.contents = tex
+        m.blendMode = .alpha
+        m.writesToDepthBuffer = false
+        let r = comp.isMain ? 1.05 : 0.8
+        let disc = NodeKit.node(GeoCache.plane(r * 2, r * 2), m,
+                                at: Vec3(x: 0, y: 0.012, z: 0), castShadow: false)
+        disc.eulerAngles = v3(-.pi / 2, 0, 0)
+        disc.renderingOrder = 1
+        build.root.addChildNode(disc)
+    }
+
     @discardableResult
     func add(_ node: SCNNode, to parent: SCNNode? = nil) -> SCNNode {
         (parent ?? build.root).addChildNode(node)
@@ -2047,6 +2073,7 @@ enum ApparatusFactory {
                       heating: Bool) -> ComponentBuild {
         let builder = ApparatusBuilder(comp: comp, liquidHex: liquidHex, heating: heating)
         builder.buildKind()
+        builder.addContactShadow()
         return builder.build
     }
     /// 仪器单位高度（标签定位用）：OBJ 仪器取 ObjCatalog，其余程序化估高

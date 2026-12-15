@@ -107,6 +107,10 @@ struct Experiment3DView: View {
     @State private var amount = 15.0
     @State private var speed = 1.0
     @State private var fullscreen = false
+    @State private var labMode: LabViewMode = .macro
+    @State private var electroReversed = false
+    @State private var wireConnected = true
+    @State private var fastForward = false
 
     private var config: ExperimentSceneConfig {
         configOverride ?? Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
@@ -174,6 +178,13 @@ struct Experiment3DView: View {
         ScrollView {
             LazyVStack(spacing: 14) {
                 sceneCard
+                if DiyLabStore.isElectro(item, config: config) {
+                    ElectroControlsView(item: item, config: config,
+                                        reversed: $electroReversed,
+                                        wireConnected: $wireConnected)
+                }
+                RevealCardsView(reveals: DiyLabStore.resolvedReveal(
+                    for: item, config: config))
                 // 3D 下方全过程详情解析区：模型内仅仪器简标，仪器作用/
                 // 操作/现象/产物/方程式与考场视角 examAngles 在下方分步卡
                 // （实验 3D 与反应 3D 场景共用，与 3D 当前步同步、点卡跳步）
@@ -215,6 +226,7 @@ struct Experiment3DView: View {
                 last = now
                 guard playing else { break }
                 let duration = Double(max(steps.count, 1)) * 3.2
+                    / (fastForward ? 4 : 1)
                 progress = min(progress + dt * speed / duration, 1)
                 step = min(steps.count - 1,
                            Int(progress * Double(max(steps.count, 1))))
@@ -239,51 +251,20 @@ struct Experiment3DView: View {
     }
 
     private var sceneCard: some View {
-        ZStack(alignment: .topLeading) {
-            ExperimentScene3DView(item: item, config: config,
-                                  progress: progress, activeIndex: activeIndex,
-                                  showLabels: showLabels, autoRotate: autoRotate,
-                                  amount: amount, paramValue: param,
-                                  resetToken: resetToken,
-                                  isActive: isActive && scenePhase == .active && !fullscreen)
-                .frame(height: 400)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(item.name).font(.headline).foregroundStyle(.white)
-                    .fixedSize(horizontal: false, vertical: true)
-                Text("\(item.category) · \(item.apparatus.count) 件仪器逐件建模 · 拖动旋转 · 双指缩放")
-                    .font(.caption.weight(.semibold)).foregroundStyle(Theme.mint)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .padding(14)
-            .background(.black.opacity(0.35),
-                        in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-            .padding(10)
-            .allowsHitTesting(false)
-            VStack {
-                Spacer()
-                HStack {
-                    Label(config.particleLabel, systemImage: "atom")
-                        .font(.caption2.weight(.bold)).foregroundStyle(.white.opacity(0.92))
-                        .lineLimit(1).minimumScaleFactor(0.8)
-                    Spacer()
-                    Text("步骤 \(step + 1)/\(steps.count) · \(activeApparatus)")
-                        .font(.caption2.weight(.bold)).foregroundStyle(Theme.amber)
-                        .lineLimit(1)
-                }
-                .padding(.horizontal, 12).padding(.vertical, 8)
-                .background(.black.opacity(0.35),
-                            in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-                .padding(10)
-                .allowsHitTesting(false)
-            }
-        }
-        .background(LinearGradient(colors: [Color(red: 0.01, green: 0.09, blue: 0.12),
-                                            Color(red: 0.02, green: 0.20, blue: 0.22)],
-                                   startPoint: .topLeading, endPoint: .bottomTrailing),
-                    in: RoundedRectangle(cornerRadius: 26, style: .continuous))
-        .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
-            .stroke(Theme.teal.opacity(0.35), lineWidth: 1))
+        DiyStageCard(
+            item: item, config: config,
+            micro: DiyLabStore.resolvedMicro(
+                for: item, config: config,
+                equation: equations.ionic.first?.equation
+                    ?? equations.chemical.first?.equation ?? ""),
+            mode: $labMode, progress: progress, activeIndex: activeIndex,
+            showLabels: showLabels, autoRotate: autoRotate,
+            amount: amount, paramValue: param,
+            resetToken: resetToken,
+            isActive: isActive && scenePhase == .active && !fullscreen,
+            electroReversed: electroReversed, wireConnected: wireConnected,
+            microSpeed: speed * (fastForward ? 3.2 : 1),
+            stepText: "步骤 \(step + 1)/\(steps.count) · \(activeApparatus)")
     }
 
     private var stepsCard: some View {
@@ -376,6 +357,17 @@ struct Experiment3DView: View {
                 ControlChip(title: "全屏横屏", icon: "arrow.up.left.and.arrow.down.right") {
                     fullscreen = true
                 }
+                ControlChip(title: "快进", icon: "forward.fill",
+                            isOn: fastForward) {
+                    fastForward.toggle()
+                    if fastForward { playing = true }
+                }
+                ControlChip(title: "换一杯新的", icon: "arrow.counterclockwise") {
+                    step = 0
+                    progress = 0.04
+                    resetToken += 1
+                    playing = true
+                }
             }
         }.chemCard()
     }
@@ -388,13 +380,31 @@ struct Experiment3DView: View {
     private var fullscreenView: some View {
         ZStack(alignment: .topTrailing) {
             Color.black.ignoresSafeArea()
-            ExperimentScene3DView(item: item, config: config,
-                                  progress: progress, activeIndex: activeIndex,
-                                  showLabels: showLabels, autoRotate: autoRotate,
-                                  amount: amount, paramValue: param,
-                                  resetToken: resetToken,
-                                  isActive: scenePhase == .active)
-                .ignoresSafeArea()
+            Group {
+                if labMode == .macro {
+                    ExperimentScene3DView(
+                        item: item, config: config, progress: progress,
+                        activeIndex: activeIndex, showLabels: showLabels,
+                        autoRotate: autoRotate, amount: amount,
+                        paramValue: param, resetToken: resetToken,
+                        isActive: scenePhase == .active,
+                        electroReversed: electroReversed,
+                        wireConnected: wireConnected)
+                } else {
+                    MicroScene3DView(
+                        micro: DiyLabStore.resolvedMicro(
+                            for: item, config: config,
+                            equation: equations.ionic.first?.equation
+                                ?? equations.chemical.first?.equation ?? ""),
+                        isElectro: DiyLabStore.isElectro(item, config: config),
+                        electroReversed: electroReversed,
+                        wireConnected: wireConnected,
+                        speed: speed * (fastForward ? 3.2 : 1),
+                        resetToken: resetToken,
+                        isActive: scenePhase == .active)
+                }
+            }
+            .ignoresSafeArea()
             VStack(alignment: .leading, spacing: 4) {
                 Text(item.name).font(.headline).foregroundStyle(.white)
                 Text("步骤 \(step + 1)/\(steps.count)：\(steps[min(step, steps.count - 1)])")

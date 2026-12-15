@@ -5,13 +5,16 @@ import SwiftUI
 @main
 struct ChemLabApp: App {
     @StateObject private var store = DataStore()
+    /// 外观三档：跟随系统（默认）/ 浅色 / 深色，设置页可调并持久化
+    @AppStorage(AppearanceMode.storageKey) private var appearanceRaw =
+        AppearanceMode.system.rawValue
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environmentObject(store)
-                // 全 App 锁定深色：与系统浅色/深色无关，杜绝浅色洗白与深浅不一致
-                .preferredColorScheme(.dark)
+                .preferredColorScheme(
+                    AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
         }
     }
 }

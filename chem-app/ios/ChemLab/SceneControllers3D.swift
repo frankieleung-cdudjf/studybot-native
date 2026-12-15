@@ -172,6 +172,11 @@ final class ExperimentSceneController: ChemSceneController {
     private var phenomenonColorSystems: [SCNParticleSystem] = []
     private var electrons: [SCNNode] = []
     private var ions: [(SCNNode, Bool, Double, Double)] = []
+    private var wireMaterial: SCNMaterial?
+    /// 电化学相位：断开导线冻结、充/放电（反接）反向，粒子流向随之反转/停止
+    private var electroPhase = 0.0
+    private var electroReversed = false
+    private var wireConnected = true
     private var gasMolecules: [SCNNode] = []
     private var gasPath: [Vec3] = []
     private var beamNode: SCNNode?
@@ -268,6 +273,9 @@ final class ExperimentSceneController: ChemSceneController {
         }
         if config.template == "galvanic" || config.template == "electrolysis" {
             let wireMat = Chem3D.clone(Chem3D.material("copper"))
+            wireMat.emission.contents = uiColor(Chem3D.amberHex)
+            wireMat.emission.intensity = 0.35
+            wireMaterial = wireMat
             let y = main.pos.y + 2.35 * main.scale
             let path = [Vec3(x: main.pos.x - 0.56, y: y, z: main.pos.z),
                         Vec3(x: main.pos.x, y: y + 0.62, z: main.pos.z),
@@ -436,9 +444,13 @@ final class ExperimentSceneController: ChemSceneController {
 
     // MARK: 状态应用（SwiftUI updateUIView， 主线程）
     func apply(progress: Double, activeIndex: Int, showLabels: Bool,
-               amount: Double, paramValue: Double) {
+               amount: Double, paramValue: Double,
+               electroReversed: Bool = false, wireConnected: Bool = true) {
         self.progress = progress
         self.amount = amount
+        self.electroReversed = electroReversed
+        self.wireConnected = wireConnected
+        wireMaterial?.emission.intensity = wireConnected ? 0.35 : 0.0
         let liquidHex = liquidHexNow
         for b in builds {
             let isMain = b.comp.isMain
@@ -563,21 +575,31 @@ final class ExperimentSceneController: ChemSceneController {
         if let light = sparkLight?.light {
             light.intensity = CGFloat(10 + 22 * progress * (0.88 + 0.12 * sin(time * 3.1)))
         }
-        // 电子沿导线、离子向两极迁移
+        // 电子沿导线、离子向两极迁移：相位驱动——断开冻结、反接反向
+        if wireConnected {
+            electroPhase += dt * (electroReversed ? -1 : 1)
+        }
         if let main = mainBuild, !electrons.isEmpty {
             let c = main.comp
             let y = c.pos.y + 2.35 * c.scale
             for (i, e) in electrons.enumerated() {
-                let t = (time * 0.42 + Double(i) / Double(electrons.count))
+                e.isHidden = !wireConnected
+                var t = (electroPhase * 0.42 + Double(i) / Double(electrons.count))
                     .truncatingRemainder(dividingBy: 1)
+                if t < 0 { t += 1 }
                 let angle = Double.pi * (1 - t)
                 e.position = v3(c.pos.x + cos(angle) * 0.56,
                                 y + sin(angle) * 0.62, c.pos.z)
+                let pulse = wireConnected ? 1.0 + 0.18 * sin(time * 6 + Double(i)) : 1.0
+                e.scale = v3(pulse, pulse, pulse)
             }
             for (node, toLeft, offset, level) in ions {
-                let t = (time * 0.26 + offset).truncatingRemainder(dividingBy: 1)
+                var t = (electroPhase * 0.26 + offset)
+                    .truncatingRemainder(dividingBy: 1)
+                if t < 0 { t += 1 }
                 let x = c.pos.x + (toLeft ? (0.42 - t * 0.84) : (-0.42 + t * 0.84)) * c.scale
                 node.position = v3(x, c.pos.y + level * c.scale, c.pos.z + 0.18)
+                node.opacity = wireConnected ? 1 : 0.45
             }
         }
         // 气体分子沿导管
@@ -1193,7 +1215,7 @@ final class ChemViewCoordinator: NSObject {
 }
 
 private func makeSceneView(controller: ChemSceneController, interactive: Bool,
-                           antialiasing: SCNAntialiasingMode = .multisampling4X) -> SCNView {
+                           antialiasing: SCNAntialiasingMode = .multisampling2X) -> SCNView {
     let view = SCNView()
     Chem3D.configure(view, stage: controller.stage, interactive: interactive,
                      antialiasing: antialiasing)
@@ -1201,7 +1223,7 @@ private func makeSceneView(controller: ChemSceneController, interactive: Bool,
     return view
 }
 private func attach(_ view: SCNView, controller: ChemSceneController, interactive: Bool,
-                    antialiasing: SCNAntialiasingMode = .multisampling4X) {
+                    antialiasing: SCNAntialiasingMode = .multisampling2X) {
     Chem3D.configure(view, stage: controller.stage, interactive: interactive,
                      antialiasing: antialiasing)
     view.delegate = controller
@@ -1223,6 +1245,9 @@ struct ExperimentScene3DView: UIViewRepresentable {
     var paramValue: Double
     var resetToken: Int
     var isActive: Bool
+    /// 电化学：充/放电（反接）与导线通断，默认放电/正接 + 接通
+    var electroReversed: Bool = false
+    var wireConnected: Bool = true
 
     func makeCoordinator() -> ChemViewCoordinator { ChemViewCoordinator() }
 
@@ -1243,7 +1268,9 @@ struct ExperimentScene3DView: UIViewRepresentable {
         guard let controller else { return }
         controller.autoRotate = autoRotate
         controller.apply(progress: progress, activeIndex: activeIndex,
-                         showLabels: showLabels, amount: amount, paramValue: paramValue)
+                         showLabels: showLabels, amount: amount, paramValue: paramValue,
+                         electroReversed: electroReversed,
+                         wireConnected: wireConnected)
         controller.applyCamera(zoom: 1, resetToken: resetToken)
         setPlaying(view, active: isActive)
     }
@@ -1279,7 +1306,7 @@ struct MoleculeScene3DView: UIViewRepresentable {
         context.coordinator.molecule = controller
         context.coordinator.onSelectAtom = onSelectAtom
         let view = makeSceneView(controller: controller, interactive: interactive,
-                                 antialiasing: interactive ? .multisampling4X
+                                 antialiasing: interactive ? .multisampling2X
                                                            : .multisampling2X)
         context.coordinator.sceneView = view
         if interactive {
@@ -1297,7 +1324,7 @@ struct MoleculeScene3DView: UIViewRepresentable {
             controller = MoleculeSceneController(model: model)
             context.coordinator.molecule = controller
             attach(view, controller: controller!, interactive: interactive,
-                   antialiasing: interactive ? .multisampling4X : .multisampling2X)
+                   antialiasing: interactive ? .multisampling2X : .multisampling2X)
         }
         guard let controller else { return }
         controller.autoRotate = autoRotate && interactive

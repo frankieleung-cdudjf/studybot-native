@@ -19,7 +19,7 @@ enum RenderQuality: String, CaseIterable {
         switch self {
         case .smooth: return "60 帧 · 纹理减半 · 低 LOD，适合长时间刷题看模型"
         case .balanced: return "60 帧 · 纹理 75% · 中 LOD，默认推荐"
-        case .fine: return "最高 120 帧 · 原始纹理 · 高 LOD，画面最细腻"
+        case .fine: return "60 帧上限 · 原始纹理 · 高 LOD，画面最细腻不发烫"
         case .lowPower: return "30 帧 · 纹理减半 · 粒子与阴影大幅削减，最省电防发烫"
         }
     }
@@ -31,7 +31,7 @@ final class RenderSettings: ObservableObject {
     @Published var quality: RenderQuality {
         didSet { persist(); clearRenderCaches() }
     }
-    /// 帧率上限覆盖（0 = 跟随画质档；30 / 60 / 120）
+    /// 帧率上限覆盖（0 = 跟随画质档；30 / 60，硬上限 60）
     @Published var fpsCap: Int { didSet { persist() } }
     /// 纹理缩放覆盖（0 = 跟随画质档；0.5 / 0.75 / 1.0）
     @Published var textureScale: Double {
@@ -122,13 +122,14 @@ final class RenderSettings: ObservableObject {
         } else {
             switch quality {
             case .smooth, .balanced: fps = 60
-            case .fine: fps = 120
+            case .fine: fps = 60
             case .lowPower: fps = 30
             }
         }
         if powerSaving { fps = min(fps, 30) }
         if thermalLevel >= 1 { fps = min(fps, 30) }
-        return fps
+        // 硬上限 60 帧：CG 质感靠材质/光影而非高刷，防发烫优先
+        return min(fps, 60)
     }
 
     var effectiveTextureScale: Double {
@@ -185,18 +186,14 @@ final class RenderSettings: ObservableObject {
         shadowsEnabled && !powerSaving && thermalLevel < 2
     }
     var shadowMapSize: CGFloat {
-        switch effectiveLOD {
-        case 0: return 1024
-        case 1: return 2048
-        default: return 2048
-        }
+        // 1024 封顶 + 接触阴影贴图补层次，不用 2048 大阴影图换发热
+        effectiveLOD == 0 ? 768 : 1024
     }
-    /// 抗锯齿档位上限（0 关 / 2 / 4）
+    /// 抗锯齿档位上限（0 关 / 2，封顶 2x 防发烫）
     var antialiasingCap: Int {
         if powerSaving || thermalLevel >= 1 { return 0 }
         switch quality {
-        case .smooth: return 2
-        case .balanced, .fine: return 4
+        case .smooth, .balanced, .fine: return 2
         case .lowPower: return 0
         }
     }
@@ -514,6 +511,8 @@ struct SettingsView: View {
     @EnvironmentObject private var store: DataStore
     @ObservedObject private var render = RenderSettings.shared
     @ObservedObject private var progress = ProgressStore.shared
+    @AppStorage(AppearanceMode.storageKey) private var appearanceRaw =
+        AppearanceMode.system.rawValue
 
     @State private var exporting = false
     @State private var importing = false
@@ -524,11 +523,12 @@ struct SettingsView: View {
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
-                qualitySection.staggered(0)
-                performanceSection.staggered(1)
-                progressSection.staggered(2)
-                backupSection.staggered(3)
-                aboutSection.staggered(4)
+                appearanceSection.staggered(0)
+                qualitySection.staggered(1)
+                performanceSection.staggered(2)
+                progressSection.staggered(3)
+                backupSection.staggered(4)
+                aboutSection.staggered(5)
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
@@ -573,6 +573,61 @@ struct SettingsView: View {
         } message: {
             Text(alertMessage ?? "")
         }
+    }
+
+    // MARK: 外观三档（跟随系统 / 浅色 / 深色）
+
+    private var appearanceSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Label("外观", systemImage: "circle.lefthalf.filled")
+                .font(.headline).foregroundStyle(Theme.teal)
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 10),
+                                GridItem(.flexible(), spacing: 10),
+                                GridItem(.flexible(), spacing: 10)], spacing: 10) {
+                ForEach(AppearanceMode.allCases, id: \.self) { mode in
+                    let selected = appearanceRaw == mode.rawValue
+                    Button {
+                        withAnimation(.spring(response: 0.4, dampingFraction: 0.78)) {
+                            appearanceRaw = mode.rawValue
+                        }
+                    } label: {
+                        VStack(spacing: 6) {
+                            Image(systemName: mode.icon)
+                                .font(.title3)
+                                .foregroundStyle(selected ? Color.white : Theme.teal)
+                            Text(mode.label)
+                                .font(.subheadline.weight(.bold))
+                                .foregroundStyle(selected ? Color.white : Color.primary)
+                                .lineLimit(1).minimumScaleFactor(0.8)
+                            if selected {
+                                Image(systemName: "checkmark.circle.fill")
+                                    .font(.caption).foregroundStyle(.white)
+                            }
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 84)
+                        .padding(.vertical, 8)
+                        .background(selected
+                                    ? AnyShapeStyle(Theme.heroGradient)
+                                    : AnyShapeStyle(Theme.cardMuted),
+                                    in: RoundedRectangle(cornerRadius: 16,
+                                                         style: .continuous))
+                        .overlay(RoundedRectangle(cornerRadius: 16,
+                                                  style: .continuous)
+                            .stroke(selected ? Color.clear : Theme.cardStroke,
+                                    lineWidth: 1))
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.96))
+                    .accessibilityLabel("外观：\(mode.label)")
+                    .accessibilityAddTraits(selected ? [.isSelected] : [])
+                }
+            }
+            Text((AppearanceMode(rawValue: appearanceRaw) ?? .system).note
+                 + "。3D 实验舞台保持深色 CG 质感，页面随外观切换。")
+                .font(.footnote).foregroundStyle(.secondary).lineSpacing(3)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .chemCard()
     }
 
     // MARK: 画质分档
@@ -652,7 +707,7 @@ struct SettingsView: View {
             Divider()
             VStack(alignment: .leading, spacing: 8) {
                 Text("帧率上限").font(.subheadline.weight(.semibold))
-                ChipRow(options: ["跟随画质", "30 帧", "60 帧", "120 帧"],
+                ChipRow(options: ["跟随画质", "30 帧", "60 帧"],
                         selection: fpsBinding)
             }
             .padding(.vertical, 6)
@@ -714,12 +769,11 @@ struct SettingsView: View {
         Binding(get: {
             switch render.fpsCap {
             case 30: return "30 帧"
-            case 60: return "60 帧"
-            case 120: return "120 帧"
+            case 60, 120: return "60 帧"  // 旧存档 120 归一到 60
             default: return "跟随画质"
             }
         }, set: { value in
-            render.fpsCap = ["30 帧": 30, "60 帧": 60, "120 帧": 120][value] ?? 0
+            render.fpsCap = ["30 帧": 30, "60 帧": 60][value] ?? 0
         })
     }
     private var textureBinding: Binding<String> {

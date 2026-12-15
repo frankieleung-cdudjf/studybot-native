@@ -1,25 +1,86 @@
 import SwiftUI
 import UIKit
 
-/// 原创视觉语言：深色底 + 青绿渐变大卡片 + 彩色圆角宫格 + 胶囊搜索/筛选。
+/// 外观三档：跟随系统（默认）/ 浅色 / 深色。设置页选择、@AppStorage 持久化，
+/// ChemLabApp 以 preferredColorScheme 应用（跟随系统 = nil）。
+enum AppearanceMode: String, CaseIterable {
+    case system, light, dark
+
+    static let storageKey = "chem.appearance.mode"
+
+    var label: String {
+        switch self {
+        case .system: return "跟随系统"
+        case .light: return "浅色"
+        case .dark: return "深色"
+        }
+    }
+    var icon: String {
+        switch self {
+        case .system: return "circle.lefthalf.filled"
+        case .light: return "sun.max.fill"
+        case .dark: return "moon.fill"
+        }
+    }
+    var note: String {
+        switch self {
+        case .system: return "随 iPhone 系统外观自动切换"
+        case .light: return "清爽浅底 · 深字 · 青绿强调"
+        case .dark: return "深海墨绿 · 护眼沉浸"
+        }
+    }
+    var colorScheme: ColorScheme? {
+        switch self {
+        case .system: return nil
+        case .light: return .light
+        case .dark: return .dark
+        }
+    }
+}
+
+/// 原创视觉语言：青绿渐变大卡片 + 彩色圆角宫格 + 胶囊搜索/筛选。
+/// 页面 chrome（背景/卡片/描边/强调色）随外观自适应：浅色为清爽浅底+白卡+深字，
+/// 深色保持深海墨绿；3D 舞台本身恒为深色 CG 舞台（像游戏场景），不随外观洗白。
 /// 液态玻璃（毛玻璃材质）只用于导航栏 / Tab 栏 / 重点控件，内容区用标准材质卡片。
 /// 部署目标 iOS 18，无 iOS 26 的 glassEffect API，故以 ultraThinMaterial 实现同等层次。
 enum Theme {
-    static let teal = Color(red: 0.05, green: 0.78, blue: 0.66)
+    /// 随 colorScheme 自适应的动态色（UIColor trait 解析，浅/深各一套）
+    private static func adaptive(light: (CGFloat, CGFloat, CGFloat, CGFloat),
+                                 dark: (CGFloat, CGFloat, CGFloat, CGFloat)) -> Color {
+        Color(uiColor: UIColor { trait in
+            let c = trait.userInterfaceStyle == .dark ? dark : light
+            return UIColor(red: c.0, green: c.1, blue: c.2, alpha: c.3)
+        })
+    }
+
+    /// 主强调青绿：浅色下压深保证白底可读，深色下保持明亮
+    static let teal = adaptive(light: (0.00, 0.52, 0.45, 1),
+                               dark: (0.05, 0.78, 0.66, 1))
+    /// 薄荷亮色：主要用于深色 3D 舞台叠层与渐变，恒定明亮
     static let mint = Color(red: 0.35, green: 0.92, blue: 0.72)
     static let deepTeal = Color(red: 0.02, green: 0.45, blue: 0.50)
-    static let amber = Color(red: 1.00, green: 0.72, blue: 0.25)
+    /// 琥珀：浅色下压深成焦糖色保证可读，深色下保持明亮
+    static let amber = adaptive(light: (0.82, 0.50, 0.04, 1),
+                                dark: (1.00, 0.72, 0.25, 1))
 
     static var heroGradient: LinearGradient {
-        LinearGradient(colors: [deepTeal, teal, mint],
+        LinearGradient(colors: [deepTeal,
+                                Color(red: 0.05, green: 0.78, blue: 0.66), mint],
                        startPoint: .topLeading, endPoint: .bottomTrailing)
     }
 
-    /// 全 App 锁定深色（preferredColorScheme(.dark) + UIUserInterfaceStyle=Dark），
-    /// 背景/卡片恒为深海墨绿，不随系统浅色洗白，保证深浅一致。
-    static let background = Color(red: 0.02, green: 0.07, blue: 0.09)
-    static let card = Color(red: 0.06, green: 0.13, blue: 0.15)
-    static let cardStroke = Color.white.opacity(0.09)
+    /// 页面底：浅色清爽浅灰绿，深色深海墨绿
+    static let background = adaptive(light: (0.93, 0.97, 0.95, 1),
+                                     dark: (0.02, 0.07, 0.09, 1))
+    /// 卡片：浅色纯白（与浅底拉开层次、不洗白），深色墨绿卡
+    static let card = adaptive(light: (1.00, 1.00, 1.00, 1),
+                               dark: (0.06, 0.13, 0.15, 1))
+    /// 次级填充（胶囊未选态等）：浅色浅灰绿，深色略亮于卡片
+    static let cardMuted = adaptive(light: (0.90, 0.95, 0.93, 1),
+                                    dark: (0.09, 0.18, 0.20, 1))
+    /// 卡片描边：浅色下可见的青灰描边，深色下微光描边
+    static let cardStroke = adaptive(light: (0.04, 0.30, 0.28, 0.16),
+                                     dark: (1.00, 1.00, 1.00, 0.09))
 
     static let corner: CGFloat = 20
 
@@ -594,6 +655,8 @@ struct ParamSliderRow: View {
     @Binding var value: Double
     var range: ClosedRange<Double>
     var valueText: String
+    /// 可选步进（如浓度 0.1 mol/L 一档）；nil 为连续滑杆
+    var step: Double? = nil
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack(alignment: .firstTextBaseline) {
@@ -605,7 +668,13 @@ struct ParamSliderRow: View {
                     .foregroundStyle(Theme.teal)
                     .lineLimit(1)
             }
-            Slider(value: $value, in: range)
+            Group {
+                if let step, step > 0 {
+                    Slider(value: $value, in: range, step: step)
+                } else {
+                    Slider(value: $value, in: range)
+                }
+            }
                 .tint(Theme.teal)
                 .frame(minHeight: 36)
                 .accessibilityLabel(title)

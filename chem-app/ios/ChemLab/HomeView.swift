@@ -201,7 +201,7 @@ struct HomeView: View {
     private var gridSection: some View {
         VStack(alignment: .leading, spacing: 12) {
             SectionTitle(title: "分类入口",
-                         subtitle: "物质、反应、实验、专题、计算、例题、周期表、收藏")
+                         subtitle: "物质、反应、实验、专题、计算、例题、周期表、收藏，DIY 自己搭装置")
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10),
                                      count: 4),
                       spacing: 10) {
@@ -221,6 +221,7 @@ struct HomeView: View {
                          icon: "square.grid.3x3.fill", index: 0) { PeriodicTableView() }
                 gridTile(title: "收藏", subtitle: "\(store.favoriteCount) 条",
                          icon: "star.fill", index: 1) { FavoritesView() }
+                diyGridTile
             }
         }
     }
@@ -257,6 +258,42 @@ struct HomeView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(PressableStyle(scale: 0.94))
+    }
+
+    /// DIY 实验台宫格入口（整行宽 tile：七大类自己搭装置）
+    private var diyGridTile: some View {
+        NavigationLink {
+            DiyLabHubView()
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "hammer.fill")
+                    .font(.title2).foregroundStyle(.white)
+                    .frame(width: 52, height: 52)
+                    .background(.white.opacity(0.22),
+                                in: RoundedRectangle(cornerRadius: 16,
+                                                     style: .continuous))
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("DIY 实验台")
+                        .font(.headline).foregroundStyle(.white)
+                    Text("七大类自己搭装置 · 宏观/微观一键切换 · \(store.data.experiments.count) 个实验可上手")
+                        .font(.footnote).foregroundStyle(.white.opacity(0.92))
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 4)
+                Image(systemName: "play.circle.fill")
+                    .font(.title2).foregroundStyle(.white)
+            }
+            .padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Theme.tileGradient(2),
+                        in: RoundedRectangle(cornerRadius: Theme.corner,
+                                             style: .continuous))
+            .shadow(color: .purple.opacity(0.28), radius: 12, x: 0, y: 6)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressableStyle(scale: 0.97))
+        .gridCellColumns(4)
+        .accessibilityLabel("打开 DIY 实验台")
     }
 
     // MARK: 工业反应专区入口（主题 3D 全过程 + 高考流程题库）
