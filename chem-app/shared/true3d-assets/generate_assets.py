@@ -844,6 +844,84 @@ def box(center, size, R=None):
         part.f.append((idx[0], idx[1], idx[2])); part.f.append((idx[0], idx[2], idx[3]))
     return part
 
+def beveled_box(center, size, bev=0.003, R=None):
+    """倒角盒（手工建模轮次）：12 条棱与 8 个角全部切角，棱面单独法线吃高光，
+    杜绝锐边方盒的假 3D 感。bev 自动钳制到最小半边长的 45%。"""
+    hx, hy, hz = (s / 2 for s in size)
+    b = min(bev, 0.45 * min(hx, hy, hz))
+    # 每个角 3 个切点：沿三轴各内缩 b
+    pts = {}
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            for sz in (-1, 1):
+                pts[(sx, sy, sz, 'x')] = (sx * hx, sy * (hy - b), sz * (hz - b))
+                pts[(sx, sy, sz, 'y')] = (sx * (hx - b), sy * hy, sz * (hz - b))
+                pts[(sx, sy, sz, 'z')] = (sx * (hx - b), sy * (hy - b), sz * hz)
+    faces = []
+    # 6 个主面（八边形）
+    for axis, sgn in ((0, 1), (0, -1), (1, 1), (1, -1), (2, 1), (2, -1)):
+        others = [a for a in range(3) if a != axis]
+        ring = []
+        for s1, s2 in ((1, 1), (1, -1), (-1, -1), (-1, 1)):
+            for lead in (0, 1):
+                signs = [0, 0, 0]; signs[axis] = sgn
+                signs[others[0]] = s1; signs[others[1]] = s2
+                key_axis = 'xyz'[others[lead]]
+                ring.append(pts[(signs[0], signs[1], signs[2], key_axis)])
+        # 按角度排序保证环序（投影到主面平面）
+        cen = tuple(sum(p[a] for p in ring) / len(ring) for a in range(3))
+        ring.sort(key=lambda p: math.atan2(p[others[1]] - cen[others[1]],
+                                           p[others[0]] - cen[others[0]]))
+        if sgn < 0:
+            ring.reverse()
+        faces.append(ring)
+    # 12 条棱的倒角面
+    for axis in range(3):
+        others = [a for a in range(3) if a != axis]
+        for s1 in (-1, 1):
+            for s2 in (-1, 1):
+                quad = []
+                for sa in (-1, 1):
+                    for lead in (0, 1):
+                        signs = [0, 0, 0]; signs[axis] = sa
+                        signs[others[0]] = s1; signs[others[1]] = s2
+                        quad.append(pts[(signs[0], signs[1], signs[2],
+                                         'xyz'[others[lead]])])
+                faces.append([quad[0], quad[1], quad[3], quad[2]])
+    # 8 个角三角面
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            for sz in (-1, 1):
+                faces.append([pts[(sx, sy, sz, 'x')], pts[(sx, sy, sz, 'y')],
+                              pts[(sx, sy, sz, 'z')]])
+    part = Part()
+    for face in faces:
+        # 法线由面心方向判定朝向，统一外翻
+        cen = tuple(sum(p[a] for p in face) / len(face) for a in range(3))
+        n = _norm(_cross(_sub(face[1], face[0]), _sub(face[2], face[0])))
+        if _dot(n, cen) < 0:
+            face = list(reversed(face)); n = _mul(n, -1)
+        idx = []
+        for p in face:
+            pp, nn = p, n
+            if R is not None:
+                pp = tuple(sum(R[i][j] * p[j] for j in range(3)) for i in range(3))
+                nn = tuple(sum(R[i][j] * n[j] for j in range(3)) for i in range(3))
+            idx.append(part.add_v(_add(center, pp),
+                                  (p[0] * 6 + 0.5, p[1] * 6 + 0.5), nn))
+        for k in range(1, len(idx) - 1):
+            part.f.append((idx[0], idx[k], idx[k + 1]))
+    return part
+
+def knurl_ring(model, center, radius, height, count, material, group,
+               tooth=(0.0022, 0.0022)):
+    """滚花/防滑齿环：旋钮、灯芯座、活塞手柄的真实机加工细节。"""
+    for k in range(count):
+        a = k * 2 * math.pi / count
+        model.add(box((center[0] + radius * math.cos(a), center[1],
+                       center[2] + radius * math.sin(a)),
+                      (tooth[0], height, tooth[1]), R=Ry(-a)), material, group)
+
 def sphere(center, radii, seg=96, rings=48, phi0=0.0, phi1=math.pi):
     """椭球（phi 自 +Y 极角），可取部分作穹顶/帽。"""
     seg, rings = _seg(seg), _seg(rings)
@@ -1012,7 +1090,7 @@ def stopcock(model, y, tube_r, group='stopcock'):
     model.add(cylinder((-tube_r - 0.010, y, 0), (-tube_r - 0.003, y, 0),
                        tube_r + 0.0016, seg=96), 'frosted_glass', group + '_plug_tail')
     hx = tube_r + 0.020
-    model.add(box((hx, y, 0), (0.007, 0.034, 0.011)), 'teal_plastic', group + '_handle')
+    model.add(beveled_box((hx, y, 0), (0.007, 0.034, 0.011), bev=0.0025), 'teal_plastic', group + '_handle')
     model.add(sphere((hx, y + 0.017, 0), (0.0055, 0.0055, 0.007), seg=96, rings=24),
               'teal_plastic', group + '_handle')
     model.add(sphere((hx, y - 0.017, 0), (0.0055, 0.0055, 0.007), seg=96, rings=24),
@@ -1028,6 +1106,8 @@ def build_models():
     tick_marks(m, 0.042, [0.018 + i * 0.0085 for i in range(10)])
     m.add(arc_band(0.042, 0.052, 0.020, math.pi / 2 + 1.15, 0.55, thick=0.00035),
           'frosted_glass', 'frosted_label_patch')
+    m.add(torus((0, 0.004, 0), 0.0405, 0.0022, seg=128, tube_seg=14), 'glass', 'base_punt_ring')
+    m.add(torus((0, 0.1035, 0), 0.0412, 0.0016, seg=128, tube_seg=12), 'glass', 'rim_bead')
     models.append(m)
     # 2 试管 ------------------------------------------------------------
     m = Model('test_tube', '试管', '圆底双壁试管：半球底、外翻卷边口',
@@ -1038,6 +1118,9 @@ def build_models():
     prof += [(0.0076, 0.140), (0.0076, 0.012)]
     prof += arc_pts(0.0, 0.012, 0.0076, 0, -math.pi / 2, 10)[1:]
     m.add(lathe(prof, seg=128), 'glass', 'double_wall_body')
+    m.add(torus((0, 0.1455, 0), 0.0092, 0.0015, seg=96, tube_seg=12), 'glass', 'rim_bead')
+    m.add(arc_band(0.009, 0.108, 0.024, math.pi / 2, 1.7, thick=0.0003),
+          'frosted_glass', 'frosted_label_patch')
     models.append(m)
     # 3 锥形瓶 ----------------------------------------------------------
     m = Model('conical_flask', '锥形瓶', '250 mL 锥形瓶：锥体双壁、圆肩过渡、直颈卷边、刻度',
@@ -1058,6 +1141,8 @@ def build_models():
         r_at = 0.042 - (y - 0.006) * 0.30
         m.add(arc_band(r_at, y, 0.0009, math.pi / 2, 0.8 if i % 2 == 0 else 0.5),
               'dark_marking', 'graduation_ticks')
+    m.add(torus((0, 0.004, 0), 0.0405, 0.0020, seg=128, tube_seg=14), 'glass', 'base_ring')
+    m.add(torus((0, 0.1385, 0), 0.0162, 0.0015, seg=96, tube_seg=12), 'glass', 'neck_rim_bead')
     models.append(m)
     # 4 圆底烧瓶 --------------------------------------------------------
     m = Model('round_flask', '圆底烧瓶', '球体双壁圆底烧瓶 + 直颈磨口 + 软木垫圈',
@@ -1097,6 +1182,9 @@ def build_models():
     stopper = [(0.0, 0.150), (0.0078, 0.150), (0.0088, 0.170), (0.0135, 0.174),
                (0.0135, 0.180), (0.010, 0.186), (0.0, 0.187)]
     m.add(lathe(stopper, seg=96), 'frosted_glass', 'ground_glass_stopper')
+    m.add(torus((0, 0.004, 0), 0.0355, 0.0019, seg=128, tube_seg=14), 'glass', 'base_ring')
+    m.add(torus((0, 0.181, 0), 0.0132, 0.0014, seg=96, tube_seg=10),
+          'frosted_glass', 'stopper_grip_ring')
     models.append(m)
     # 6 滴定管 ----------------------------------------------------------
     m = Model('burette', '滴定管', '50 mL 酸式滴定管：长管双壁、51 道刻度环几何、活塞、尖嘴、上口喇叭',
@@ -1116,6 +1204,7 @@ def build_models():
             m.add(arc_band(0.0072, y - 0.0035, 0.0008, math.pi / 2, 1.5),
                   'dark_marking', 'graduation_long_ticks')
     stopcock(m, 0.062, 0.0042)
+    m.add(torus((0, 0.046, 0), 0.0040, 0.0011, seg=64, tube_seg=10), 'glass', 'tip_bead')
     models.append(m)
     # 7 漏斗 ------------------------------------------------------------
     m = Model('funnel', '漏斗', '60 度锥形漏斗：双壁锥体、卷边、长颈管、内壁导流棱',
@@ -1133,6 +1222,8 @@ def build_models():
         p1 = (0.005 * math.cos(th), 0.098, 0.005 * math.sin(th))
         p2 = (0.040 * math.cos(th), 0.136, 0.040 * math.sin(th))
         m.add(cylinder(p1, p2, 0.0011, 0.0011, seg=96), 'glass', 'inner_ribs')
+    m.add(torus((0, 0.1415, 0), 0.0452, 0.0018, seg=128, tube_seg=12), 'glass', 'rim_bead')
+    m.add(torus((0, 0.004, 0), 0.0030, 0.0009, seg=64, tube_seg=10), 'glass', 'stem_tip_bead')
     models.append(m)
     # 8 分液漏斗 --------------------------------------------------------
     m = Model('sep_funnel', '分液漏斗', '梨形分液漏斗：双壁球体、上口磨口塞、下活塞与尖嘴管',
@@ -1180,6 +1271,11 @@ def build_models():
     m.add(lathe(label_prof, seg=48, v_mode='y', theta0=math.pi / 2 - 0.95,
                 theta1=math.pi / 2 + 0.95, closed_caps=True, u_full=False),
           'paper_label', 'curved_paper_label')
+    for ly in (0.028, 0.080):
+        m.add(arc_band(0.0349, ly, 0.0016, math.pi / 2, 1.9, thick=0.0003),
+              'dark_marking', 'label_border_rules')
+    m.add(torus((0, 0.100, 0), 0.0305, 0.0018, seg=128, tube_seg=12),
+          'amber_glass', 'shoulder_ring')
     models.append(m)
     # 11 冷凝管 ---------------------------------------------------------
     m = Model('condenser', '冷凝管', '直形冷凝管：内管贯通、外套管双壁、上下斜支管带宝塔纹、磨口接头、冷却水层',
@@ -1212,6 +1308,8 @@ def build_models():
           'frosted_glass', 'ground_joint_top')
     m.add(cylinder((0, 0.004, 0), (0, 0.028, 0), 0.0088, seg=96, caps=False),
           'frosted_glass', 'ground_joint_bottom')
+    for jy in (0.078, 0.292):
+        m.add(torus((0, jy, 0), 0.0232, 0.0017, seg=128, tube_seg=12), 'glass', 'jacket_end_rings')
     models.append(m)
     # 12 酒精灯 ---------------------------------------------------------
     m = Model('alcohol_lamp', '酒精灯', '玻璃灯体带燃料液面、铜灯芯座、棉灯芯焦头、旁置玻璃灯帽',
@@ -1243,13 +1341,16 @@ def build_models():
     cap += arc_pts(0.013, 0.034, 0.018, 0, math.pi / 2, 8)[1:]
     cap.append((0.0, 0.052))
     m.add(lathe(cap, seg=128), 'glass', 'glass_cap_beside', t=(0.082, 0, 0.012))
+    knurl_ring(m, (0, 0.082, 0), 0.0122, 0.014, 28, 'copper', 'wick_holder_knurl',
+               tooth=(0.0016, 0.0016))
+    m.add(torus((0, 0.004, 0), 0.0348, 0.0020, seg=128, tube_seg=14), 'glass', 'base_ring')
     models.append(m)
     # 13 铁架台 ---------------------------------------------------------
     m = Model('stand', '铁架台', '实验台面石材板（可隐藏分组）+ 铸铁底座（叠层）+ 不锈钢杆 + 铁圈 + 双爪夹（螺杆螺纹/翼形旋钮/软木衬垫）',
               '固定/支撑加热装置；bench + cast_iron + brushed_steel + cork')
     m.add(box((0, -0.013, 0), (0.310, 0.026, 0.210)), 'bench', 'bench_top_slab')
-    m.add(box((0, 0.009, 0), (0.210, 0.018, 0.135)), 'cast_iron', 'cast_iron_base')
-    m.add(box((0, 0.021, 0), (0.190, 0.008, 0.118)), 'cast_iron', 'cast_iron_base_step')
+    m.add(beveled_box((0, 0.009, 0), (0.210, 0.018, 0.135), bev=0.006), 'cast_iron', 'cast_iron_base')
+    m.add(beveled_box((0, 0.021, 0), (0.190, 0.008, 0.118), bev=0.003), 'cast_iron', 'cast_iron_base_step')
     for sx in (-1, 1):
         for sz in (-1, 1):
             m.add(cylinder((sx * 0.092, 0.0, sz * 0.054), (sx * 0.092, 0.004, sz * 0.054),
@@ -1267,13 +1368,16 @@ def build_models():
           'cast_iron', 'iron_ring')
     m.add(cylinder((rod_x, ring_y, 0), (ring_cx - 0.048, ring_y, 0), 0.0042, seg=96),
           'cast_iron', 'iron_ring_arm')
-    m.add(box((rod_x, ring_y, 0), (0.030, 0.028, 0.030)), 'cast_iron', 'bosshead_ring')
+    m.add(beveled_box((rod_x, ring_y, 0), (0.030, 0.028, 0.030), bev=0.004), 'cast_iron', 'bosshead_ring')
     m.add(cylinder((rod_x, ring_y, -0.030), (rod_x, ring_y, -0.016), 0.004, seg=96),
           'brushed_steel', 'bosshead_screw')
     m.add(box((rod_x, ring_y, -0.034), (0.030, 0.009, 0.007)), 'teal_plastic', 'bosshead_wing_knob')
     # 双爪夹（上方）：横臂、固定爪/活动爪弧形爪片、螺杆与旋钮
     clamp_y = 0.470
-    m.add(box((rod_x, clamp_y, 0), (0.030, 0.028, 0.030)), 'cast_iron', 'bosshead_clamp')
+    m.add(beveled_box((rod_x, clamp_y, 0), (0.030, 0.028, 0.030), bev=0.004), 'cast_iron', 'bosshead_clamp')
+    for cy in (0.052, 0.600):
+        m.add(cylinder((rod_x, cy, 0), (rod_x, cy + 0.010, 0), 0.0082, seg=64),
+              'cast_iron', 'rod_collars')
     m.add(cylinder((rod_x, clamp_y, 0), (0.005, clamp_y, 0), 0.0045, seg=96),
           'brushed_steel', 'clamp_arm')
     for sgn, grp in ((1, 'clamp_jaw_fixed'), (-1, 'clamp_jaw_moving')):
@@ -1354,6 +1458,7 @@ def build_models():
               'dark_marking', 'scale_ticks')
     m.add(torus((0, 0.312, 0), 0.0075, 0.0016, axis=(0, 0, 1), seg=96, tube_seg=16),
           'glass', 'hanging_ring')
+    m.add(torus((0, 0.034, 0), 0.0060, 0.0013, seg=64, tube_seg=10), 'glass', 'bulb_neck_ring')
     models.append(m)
     # 17 胶头滴管 -------------------------------------------------------
     m = Model('dropper', '胶头滴管', '玻璃滴管：锥形尖嘴双壁、管内液柱、橡胶胶帽带防滑棱',
@@ -1376,6 +1481,7 @@ def build_models():
                     seg=128, tube_seg=10), 'rubber', 'bulb_grip_rings')
     m.add(sphere((0, -0.0035, 0), (0.0022, 0.0032, 0.0022), seg=96, rings=24),
           'liquid_blue', 'hanging_droplet')
+    m.add(torus((0, 0.052, 0), 0.0045, 0.0010, seg=64, tube_seg=10), 'glass', 'shoulder_ring')
     models.append(m)
     # 18 研钵 -----------------------------------------------------------
     m = Model('mortar', '研钵', '陶瓷研钵：厚壁碗、底足、导流嘴；旁置斜放研杵（杵头+柄）',
@@ -1400,8 +1506,8 @@ def build_models():
     # 19 托盘天平 -------------------------------------------------------
     m = Model('balance', '托盘天平', '托盘天平：木底座、钢立柱、横梁、指针刻度盘、双盘三链悬挂、调平螺脚、砝码组',
               '称量；wood + brushed_steel + cast_iron')
-    m.add(box((0, 0.014, 0), (0.340, 0.028, 0.150)), 'wood', 'wooden_base')
-    m.add(box((0, 0.032, 0), (0.310, 0.008, 0.126)), 'wood', 'wooden_base_step')
+    m.add(beveled_box((0, 0.014, 0), (0.340, 0.028, 0.150), bev=0.007), 'wood', 'wooden_base')
+    m.add(beveled_box((0, 0.032, 0), (0.310, 0.008, 0.126), bev=0.003), 'wood', 'wooden_base_step')
     for sx in (-1, 1):
         for sz in (-1, 1):
             m.add(cylinder((sx * 0.150, 0.004, sz * 0.058), (sx * 0.150, 0.014, sz * 0.058),
@@ -1470,8 +1576,15 @@ def build_models():
     liquid = [(0.0, 0.006), (0.053, 0.006), (0.0545, 0.020), (0.0545, 0.082), (0.0, 0.082)]
     m.add(lathe(liquid, seg=128), 'liquid_blue', 'electrolyte')
     for sx, mat_name, grp in ((-1, 'zinc', 'zinc_electrode'), (1, 'copper', 'copper_electrode')):
-        m.add(box((sx * 0.034, 0.072, 0), (0.004, 0.128, 0.046)), mat_name, grp)
-        m.add(box((sx * 0.034, 0.012, 0), (0.006, 0.010, 0.050)), mat_name, grp + '_foot')
+        m.add(beveled_box((sx * 0.034, 0.072, 0), (0.004, 0.128, 0.046), bev=0.0016), mat_name, grp)
+        m.add(beveled_box((sx * 0.034, 0.012, 0), (0.006, 0.010, 0.050), bev=0.002), mat_name, grp + '_foot')
+        m.add(cylinder((sx * 0.034, 0.133, 0), (sx * 0.034, 0.137, 0), 0.0075, seg=64),
+              'brushed_steel', grp + '_terminal_washer')
+        if sx < 0:  # 锌片溶解蚀坑（浸液区小凹点，手工排布非随机撒点）
+            for py, pz in ((0.030, -0.014), (0.045, 0.008), (0.058, -0.006),
+                           (0.036, 0.016), (0.068, 0.012), (0.052, -0.017)):
+                m.add(sphere((sx * 0.034 - 0.0022, py, pz), (0.0012, 0.0026, 0.0026),
+                             seg=32, rings=16), 'zinc', grp + '_dissolution_pits')
         m.add(cylinder((sx * 0.034, 0.136, 0), (sx * 0.034, 0.150, 0), 0.004, seg=96),
               'brushed_steel', grp + '_terminal_post')
         m.add(cylinder((sx * 0.034, 0.144, 0), (sx * 0.034, 0.152, 0), 0.008, seg=96),
@@ -1492,7 +1605,7 @@ def build_models():
         wire_pts.append((-0.034 + 0.068 * t, 0.152 + 0.055 * math.sin(math.pi * t)
                          - 0.018 * math.sin(2 * math.pi * t), 0.030))
     m.add(tube_curve(wire_pts, 0.0018, seg=24), 'copper', 'external_wire')
-    m.add(box((0, 0.205, 0.030), (0.030, 0.020, 0.012)), 'teal_plastic', 'load_resistor')
+    m.add(beveled_box((0, 0.205, 0.030), (0.030, 0.020, 0.012), bev=0.003), 'teal_plastic', 'load_resistor')
     for sx in (-1, 1):
         m.add(cylinder((sx * 0.015, 0.205, 0.030), (sx * 0.024, 0.205, 0.030),
                        0.0016, seg=96), 'copper', 'load_leads')
@@ -1528,6 +1641,11 @@ def build_models():
               R=Rz(math.radians(-24))), 'brushed_steel', 'alligator_clip')
     m.add(box((0.146, 0.133, 0.047), (0.026, 0.012, 0.016),
               R=Rz(math.radians(-24))), 'mercury_red', 'clip_handle')
+    knurl_ring(m, (0, 0.138, 0), 0.0064, 0.018, 20, 'copper', 'collar_knurl',
+               tooth=(0.0013, 0.0013))
+    for k in range(5):
+        m.add(box((0.160 + k * 0.0030, 0.119 - k * 0.0013, 0.047), (0.0016, 0.0035, 0.012),
+                  R=Rz(math.radians(-24))), 'brushed_steel', 'clip_teeth')
     models.append(m)
     # 23 铁钉（镀铜实验） -----------------------------------------------
     m = Model('iron_nail', '铁钉', '铁钉：尖头钉身、扁圆钉头，上半段镀铜层与液面分界环',
@@ -1542,11 +1660,13 @@ def build_models():
     m.add(lathe(coat, seg=96), 'copper', 'copper_coating')
     m.add(torus((0, 0.070, 0), 0.0033, 0.0007, seg=64, tube_seg=10),
           'liquid', 'meniscus_ring')
+    for ry in (0.086, 0.094):
+        m.add(torus((0, ry, 0), 0.00315, 0.00055, seg=64, tube_seg=8), 'iron', 'shaft_grip_rings')
     models.append(m)
     # 24 铅蓄电池 -------------------------------------------------------
     m = Model('lead_acid_cell', '铅蓄电池', '铅蓄电池单格：透明槽、Pb/PbO2 网格极板组、隔板、硫酸电解液与接线柱',
               '铅蓄电池充放电；glass + lead_plate + liquid + paper_label')
-    m.add(box((0, 0.004, 0), (0.150, 0.008, 0.096)), 'teal_plastic', 'case_base')
+    m.add(beveled_box((0, 0.004, 0), (0.150, 0.008, 0.096), bev=0.003), 'teal_plastic', 'case_base')
     for sx in (-1, 1):
         m.add(box((sx * 0.073, 0.075, 0), (0.004, 0.150, 0.096)), 'glass', 'case_walls')
     for sz in (-1, 1):
@@ -1569,7 +1689,15 @@ def build_models():
         if i < 3:
             m.add(box((px + 0.016, 0.080, 0), (0.002, 0.108, 0.070)),
                   'paper_label', 'separators')
-    m.add(box((0, 0.154, 0), (0.154, 0.010, 0.100)), 'teal_plastic', 'case_lid')
+    m.add(beveled_box((0, 0.154, 0), (0.154, 0.010, 0.100), bev=0.004), 'teal_plastic', 'case_lid')
+    for vx in (-0.032, 0.0, 0.032):  # 加液口旋盖（真实铅蓄电池结构）
+        m.add(cylinder((vx, 0.159, 0.030), (vx, 0.168, 0.030), 0.009, seg=48),
+              'teal_plastic', 'filler_caps')
+        knurl_ring(m, (vx, 0.1635, 0.030), 0.0092, 0.008, 16, 'teal_plastic',
+                   'filler_cap_knurl', tooth=(0.0014, 0.0014))
+    for k in range(5):
+        m.add(box((-0.056 + k * 0.028, 0.160, -0.032), (0.016, 0.003, 0.020)),
+              'teal_plastic', 'lid_ribs')
     for sx, cap in ((-1, 'dark_marking'), (1, 'mercury_red')):
         m.add(cylinder((sx * 0.048, 0.158, 0), (sx * 0.048, 0.182, 0), 0.007, seg=64),
               'lead_plate', 'terminal_posts')
@@ -1579,7 +1707,10 @@ def build_models():
     # 25 直流电源 -------------------------------------------------------
     m = Model('dc_power_supply', '直流电源', '学生直流电源：机箱、电压表盘、调节旋钮、正负接线柱与电源开关',
               '电化学外电路供电；teal_plastic + paper_label + rubber')
-    m.add(box((0, 0.065, 0), (0.190, 0.130, 0.140)), 'teal_plastic', 'chassis')
+    m.add(beveled_box((0, 0.065, 0), (0.190, 0.130, 0.140), bev=0.008), 'teal_plastic', 'chassis')
+    m.add(beveled_box((0, 0.068, 0.071), (0.176, 0.112, 0.002), bev=0.001),
+          'teal_plastic', 'front_panel')
+    # 注：不加提手，避免撑高包围盒改变场景组装缩放（线 C 锚点按旧 bbox）
     m.add(box((0, 0.132, 0), (0.196, 0.006, 0.146)), 'rubber', 'top_trim')
     for sx in (-1, 1):
         for sz in (-1, 1):
@@ -1601,6 +1732,7 @@ def build_models():
                       (0.003, 0.003, 0.018)), 'rubber', 'knob_grips')
         m.add(cylinder((kx, 0.096, 0.092), (kx, 0.096, 0.096), 0.006, seg=48),
               'brushed_steel', 'knob_caps')
+        m.add(box((kx, 0.108, 0.093), (0.0022, 0.010, 0.002)), 'paper_label', 'knob_pointer_marks')
     for sx, cap in ((-1, 'dark_marking'), (1, 'mercury_red')):
         tx = sx * 0.055
         m.add(cylinder((tx, 0.038, 0.070), (tx, 0.038, 0.090), 0.008, seg=64), cap,
@@ -1937,6 +2069,8 @@ def sha256_of(path):
 def main():
     ap = argparse.ArgumentParser(description='生成化境ChemX 真 3D 资产')
     ap.add_argument('--out', default=ROOT, help='输出目录（默认脚本所在目录）')
+    ap.add_argument('--models-only', action='store_true',
+                    help='只重生成 models/（手工建模轮次，不重跑贴图/环境图）')
     args = ap.parse_args()
     out_dir = os.path.abspath(args.out)
     os.makedirs(os.path.join(out_dir, 'textures'), exist_ok=True)
@@ -1945,6 +2079,20 @@ def main():
         import shutil; shutil.copyfile(__file__, os.path.join(out_dir, 'generate_assets.py'))
     import shutil as _sh; _sh.rmtree(os.path.join(out_dir, '__pycache__'), ignore_errors=True)
     t_start = time.time()
+    if args.models_only:
+        print('[models-only] 跳过贴图与环境图，只重生成模型', flush=True)
+        models = build_models()
+        models_dir = os.path.join(out_dir, 'models')
+        write_mtl(models_dir)
+        for model in models:
+            path = write_obj(model, models_dir)
+            v = verify_obj(path)
+            print(f"  model {model.name}: {v['vertices']}v {v['faces']}f "
+                  f"{os.path.getsize(path)/1e6:.2f} MB parts={len(model.parts)}", flush=True)
+            assert v['bad_face_refs'] == 0 and v['degenerate_faces'] == 0, model.name
+            assert v['vertices'] == v['uvs'] == v['normals'], model.name
+        print(f'models-only 完成，总面数 {sum(len(m.f) for m in models)}')
+        return
     print(f'[1/5] PBR 贴图集 {S}x{S}（{len(MATERIALS)} 材质）...', flush=True)
     tex_entries = build_textures(out_dir)
     print('[2/5] 环境图 IBL ...', flush=True)
