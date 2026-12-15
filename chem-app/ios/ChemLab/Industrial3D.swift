@@ -62,7 +62,7 @@ final class IndustrialSceneController: ChemSceneController {
 
     init(theme: IndustrialTheme) {
         self.theme = theme
-        super.init(worldOffsetY: 0.1)
+        super.init(worldOffsetY: 0.1, preset: .industrial)
         let n = max(theme.steps.count, 1)
         defaultAzimuth = 0.30
         defaultElevation = 0.30
@@ -767,10 +767,11 @@ private struct IndustrialScene3DView: UIViewRepresentable {
                          showLabels: showLabels, follow: follow)
         controller.applyCamera(zoom: 1, resetToken: resetToken)
         // 画质档联动防发烫：帧率上限 + 抗锯齿随档位/温度实时同步
-        view.preferredFramesPerSecond = RenderSettings.shared.effectiveFPS
-        let aaCap = RenderSettings.shared.antialiasingCap
-        view.antialiasingMode = aaCap >= 4 ? .multisampling2X
-            : (aaCap >= 2 ? .multisampling2X : .none)
+        // 红线硬封顶：60fps / MSAA ≤2x（与 Chem3D.configure 一致）
+        view.preferredFramesPerSecond = min(
+            RenderSettings.shared.effectiveFPS, 60)
+        view.antialiasingMode = RenderSettings.shared.antialiasingCap >= 2
+            ? .multisampling2X : .none
         view.isPlaying = isActive
         view.rendersContinuously = isActive
     }

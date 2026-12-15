@@ -219,6 +219,11 @@ final class RenderSettings: ObservableObject {
         }
     }
     var hdrEnabled: Bool { !powerSaving && thermalLevel == 0 }
+    /// 定制着色器（玻璃/液体/拉丝金属/表盘）开关：每像素少量
+    /// pow/sin 无新增采样，serious 发烫保留保质感；critical
+    /// 发烫时新建材质不再挂着色器（与 HDR/Bloom 同降档线）。
+    /// 已建材质不热切换，画质/温度恢复后清缓存重建时生效。
+    var shaderEffectsEnabled: Bool { thermalLevel < 2 }
 
     func clearRenderCaches() {
         Chem3D.clearAllCaches()

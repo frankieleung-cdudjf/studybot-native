@@ -28,12 +28,20 @@ final class LiquidHandle {
         self.interior = interior
         self.maxLevel = maxLevel
         boxBase = nil
+        // 液体体积着色器按容器真实内壁高度重嵌深度衰减常量
+        // （仅配置时换串；逐帧 setFill 只换几何不重编译着色器）
+        if let first = interior.first {
+            ChemShaderKit.applyLiquid(material, baseY: first.1,
+                                      topY: maxLevel)
+        }
         lastFillQ = -1
         setFill(fill, force: true)
     }
     /// 盒体液体（电解槽等）
     func configureBox(baseY: Double, width: Double, depth: Double, maxHeight: Double) {
         boxBase = (baseY, width, depth, maxHeight)
+        // 盒体液体几何为单位盒缩放，局部 Y 恒 -0.5…0.5
+        ChemShaderKit.applyLiquid(material, baseY: -0.5, topY: 0.5)
         node.geometry = GeoCache.withMaterial(GeoCache.box(width, 1, depth, chamfer: 0.01),
                                               material)
         lastFillQ = -1
@@ -244,10 +252,11 @@ final class ApparatusBuilder {
     /// 接触阴影盘：径向渐变暗盘贴在台面，仪器「站稳」不漂浮
     func addContactShadow() {
         let tex = LabelKit.texture("contact-shadow", size: CGSize(width: 256, height: 256)) { ctx, _ in
-            let colors = [UIColor.black.withAlphaComponent(0.55).cgColor,
+            let colors = [UIColor.black.withAlphaComponent(0.66).cgColor,
+                          UIColor.black.withAlphaComponent(0.34).cgColor,
                           UIColor.black.withAlphaComponent(0).cgColor] as CFArray
             if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
-                                     colors: colors, locations: [0.25, 1]) {
+                                     colors: colors, locations: [0.18, 0.55, 1]) {
                 ctx.drawRadialGradient(grad, startCenter: CGPoint(x: 128, y: 128),
                                        startRadius: 0,
                                        endCenter: CGPoint(x: 128, y: 128),
@@ -258,13 +267,21 @@ final class ApparatusBuilder {
         m.lightingModel = .constant
         m.diffuse.contents = tex
         m.blendMode = .alpha
+        m.readsFromDepthBuffer = true
         m.writesToDepthBuffer = false
-        let r = comp.isMain ? 1.05 : 0.8
-        let disc = NodeKit.node(GeoCache.plane(r * 2, r * 2), m,
-                                at: Vec3(x: 0, y: 0.012, z: 0), castShadow: false)
-        disc.eulerAngles = v3(-.pi / 2, 0, 0)
-        disc.renderingOrder = 1
-        build.root.addChildNode(disc)
+        // 双层接触阴影：外层宽柔晕 + 内层紧实暗核，仪器与台面
+        // 的接触点压得住、不漂浮（与 shadow map 方向阴影叠加）
+        let r = comp.isMain ? 1.12 : 0.86
+        for (scale, y, alpha) in [(1.0, 0.010, 0.85), (0.62, 0.014, 1.0)] {
+            let layerMat = Chem3D.clone(m)
+            layerMat.transparency = CGFloat(alpha)
+            let disc = NodeKit.node(
+                GeoCache.plane(r * 2 * scale, r * 2 * scale), layerMat,
+                at: Vec3(x: 0, y: y, z: 0), castShadow: false)
+            disc.eulerAngles = v3(-.pi / 2, 0, 0)
+            disc.renderingOrder = ChemRenderLayer.contactShadow.rawValue
+            build.root.addChildNode(disc)
+        }
     }
 
     @discardableResult
@@ -1273,9 +1290,9 @@ extension ApparatusBuilder {
                                                 y: (size.height - ts.height) / 2),
                                     withAttributes: attrs)
         }
-        let m = SCNMaterial(); m.lightingModel = .physicallyBased
-        m.diffuse.contents = tex; m.roughness.contents = 0.25
-        m.emission.contents = tex; m.emission.intensity = 0.8
+        let m = Chem3D.displayMaterial(texture: tex,
+                                       emissionIntensity: 1.0,
+                                       warm: false)
         let screen = add(NodeKit.node(GeoCache.plane(0.52, 0.21), m,
                                       at: Vec3(x: 0.36, y: 0.30, z: 0.505), castShadow: false))
         screen.eulerAngles = v3(-0.12, 0, 0)
@@ -1487,9 +1504,11 @@ extension ApparatusBuilder {
                                             width: 26, height: 26)).fill()
             }
         }
-        let m = SCNMaterial(); m.lightingModel = .physicallyBased
-        m.diffuse.contents = tex; m.roughness.contents = 0.22
-        m.emission.contents = tex; m.emission.intensity = 0.45
+        // 表盘暖光自发光：指针表盘暖背光 / pH 数显冷背光，
+        // 暗场可读 + 玻璃盖清漆反光（displayMaterial 统一）
+        let m = Chem3D.displayMaterial(
+            texture: tex, emissionIntensity: isPH ? 0.95 : 0.85,
+            warm: !isPH)
         add(NodeKit.node(GeoCache.plane(0.78, 0.50), m, at: Vec3(x: 0, y: 0.86, z: 0.34),
                          castShadow: false))
         cyl(Vec3(x: 0.32, y: 0.34, z: 0.33), Vec3(x: 0.32, y: 0.34, z: 0.46), 0.11, iron)
@@ -1637,6 +1656,13 @@ extension ApparatusBuilder {
             : name.contains("石墨") ? color(0x27272A, roughness: 0.55, metalness: 0.3)
             : name.contains("镁") ? color(0xD6DEE6, roughness: 0.35, metalness: 0.9)
             : iron
+        // 电极拉丝高光保底：命名金属已挂着色器，石墨（弱档）/
+        // 镁条在此补挂，保证所有电极板/棒都有各向异性感条纹
+        if name.contains("石墨") {
+            ChemShaderKit.applyBrushedMetal(plateMat, strength: 0.55)
+        } else if name.contains("镁") {
+            ChemShaderKit.applyBrushedMetal(plateMat, strength: 0.9)
+        }
         if name.contains("石墨") {
             // 石墨电极：圆棒 + 铜套环 + 接线柱
             cyl(Vec3(x: 0, y: 0.10, z: 0), Vec3(x: 0, y: 1.95, z: 0), 0.11, plateMat)
@@ -1681,9 +1707,9 @@ extension ApparatusBuilder {
                 .foregroundColor: uiColor(0x5EEAD4)]
             ("直流电源 DC" as NSString).draw(at: CGPoint(x: 24, y: 102), withAttributes: a2)
         }
-        let m = SCNMaterial(); m.lightingModel = .physicallyBased
-        m.diffuse.contents = tex; m.roughness.contents = 0.25
-        m.emission.contents = tex; m.emission.intensity = 0.7
+        let m = Chem3D.displayMaterial(texture: tex,
+                                       emissionIntensity: 1.05,
+                                       warm: true)
         add(NodeKit.node(GeoCache.plane(0.62, 0.29), m, at: Vec3(x: -0.16, y: 0.66, z: 0.45),
                          castShadow: false))
         cyl(Vec3(x: 0.38, y: 0.66, z: 0.44), Vec3(x: 0.38, y: 0.66, z: 0.58), 0.11, iron)
