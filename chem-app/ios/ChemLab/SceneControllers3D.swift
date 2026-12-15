@@ -25,8 +25,9 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
     /// 钻进阶段变化回调（主线程派发，SwiftUI 层据此禁用/恢复手势）
     var onDivePhaseChanged: ((DivePhase) -> Void)?
 
-    init(worldOffsetY: Double = 0.25) {
-        stage = Chem3D.makeStage(worldOffsetY: worldOffsetY)
+    init(worldOffsetY: Double = 0.25,
+         preset: ChemLightingPreset = .bench) {
+        stage = Chem3D.makeStage(worldOffsetY: worldOffsetY, preset: preset)
         super.init()
         rotateNode = stage.world
     }
@@ -249,7 +250,18 @@ final class ExperimentSceneController: ChemSceneController {
     init(item: Experiment, config: ExperimentSceneConfig) {
         self.item = item
         self.config = config
-        super.init(worldOffsetY: 0.25)
+        // 逐场景调光：按模板/分类/是否加热选光照预设（数据表在
+        // ChemLightingPreset.forExperiment，电化学/气体/加热/
+        // 滴定/分离/平衡各一套三点光+辉光+雾效+Bloom）
+        let heatingScene = config.template == "heating"
+            || config.template == "distillation"
+            || config.template == "flame"
+            || item.apparatus.contains(where: {
+                $0.contains("酒精灯") || $0.contains("喷灯") })
+        super.init(worldOffsetY: 0.25,
+                   preset: .forExperiment(template: config.template,
+                                          category: item.category,
+                                          heating: heatingScene))
         defaultAzimuth = 0.42
         defaultElevation = 0.34
         defaultDistance = 11.6
@@ -549,7 +561,7 @@ final class ExperimentSceneController: ChemSceneController {
                 let group = SCNNode()
                 let ball = NodeKit.node(GeoCache.sphere(radius: 0.085, segments: 28),
                                         Chem3D.clone(Chem3D.colorMaterial(
-                                            Chem3D.amberHex, roughness: 0.3, emissive: 0.9)),
+                                            Chem3D.amberHex, roughness: 0.3, emissive: 1.5)),
                                         at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
                 group.addChildNode(ball)
                 let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
@@ -591,7 +603,9 @@ final class ExperimentSceneController: ChemSceneController {
         self.electroReversed = electroReversed
         self.wireConnected = wireConnected
         for mat in wireMaterials {
-            mat.emission.intensity = wireConnected ? 0.35 : 0.0
+            // 导线电子发光：接通时琥珀辉光越过 Bloom 阈值，
+            // 断开即熄（与电子粒子冻结/反向同一状态机）
+            mat.emission.intensity = wireConnected ? 0.62 : 0.0
         }
         let liquidHex = liquidHexNow
         for b in builds {
@@ -784,7 +798,7 @@ final class MoleculeSceneController: ChemSceneController {
 
     init(model: MoleculeModel) {
         self.model = model
-        super.init(worldOffsetY: 0)
+        super.init(worldOffsetY: 0, preset: .molecule)
         let extent = max(model.atoms.map { $0.pos.length }.max() ?? 1, 0.8)
         defaultAzimuth = 0.7
         defaultElevation = 0.42
@@ -994,7 +1008,16 @@ final class VirtualSceneController: ChemSceneController {
     init(kind: VirtualSceneKind, params: VirtualSceneParams) {
         self.kind = kind
         self.params = params
-        super.init(worldOffsetY: 0.30)
+        // 虚拟实验逐原型调光：原电池/电解=电化学、气体=气体、
+        // 焰色=加热、胶体=分离（丁达尔光束靠轮廓光衬）
+        let preset: ChemLightingPreset
+        switch kind {
+        case .galvanic, .electrolysis: preset = .electrochemistry
+        case .gas: preset = .gas
+        case .flame: preset = .heating
+        case .colloid: preset = .separation
+        }
+        super.init(worldOffsetY: 0.30, preset: preset)
         defaultAzimuth = 0.38
         defaultElevation = 0.32
         defaultDistance = 9.4
@@ -1058,7 +1081,7 @@ final class VirtualSceneController: ChemSceneController {
             group.addChildNode(NodeKit.node(
                 GeoCache.sphere(radius: 0.085, segments: 28),
                 Chem3D.clone(Chem3D.colorMaterial(Chem3D.amberHex, roughness: 0.3,
-                                                  emissive: 0.9)),
+                                                  emissive: 1.5)),
                 at: Vec3(x: 0, y: 0, z: 0), castShadow: false))
             let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
             tag.position = v3(0, 0.17, 0)

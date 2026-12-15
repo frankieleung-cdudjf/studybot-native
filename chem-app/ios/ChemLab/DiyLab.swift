@@ -1575,7 +1575,8 @@ final class MicroSceneController: ChemSceneController {
         self.isElectro = isElectro
         self.divePlan = divePlan
             ?? DiveResolver.genericPlan(isElectro: isElectro, micro: micro)
-        super.init(worldOffsetY: 0)
+        super.init(worldOffsetY: 0,
+                   preset: isElectro ? .electrochemistry : .micro)
         defaultAzimuth = 0.20
         defaultElevation = 0.24
         defaultDistance = 10.4
@@ -1592,7 +1593,8 @@ final class MicroSceneController: ChemSceneController {
         self.reversed = reversed
         self.wireConnected = wireConnected
         self.speed = speed
-        wireMaterial?.emission.intensity = wireConnected ? 0.45 : 0
+        // 导线电子发光（接通起辉/断开熄灭，与电子流向同状态）
+        wireMaterial?.emission.intensity = wireConnected ? 0.62 : 0
         if circuitChanged { refreshCaption() }
         if !didDolly {
             didDolly = true

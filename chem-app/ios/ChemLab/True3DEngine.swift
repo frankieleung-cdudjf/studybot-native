@@ -115,10 +115,13 @@ enum Chem3D {
         let parent = SCNNode()
         parent.position = v3(pos)
         parent.name = name
-        // 后壁：只画背面（远离相机的那层壁），排在粒子/液体之前
+        // 后壁：只画背面（远离相机的那层壁），排在粒子/液体之前。
+        // 着色器换后壁档：更冷更暗、中心更透、边缘弱辉光（双层壁
+        // 纵深靠前后壁明暗/色温差拉开，不靠加厚 alpha 糊成实心）
         let backMat = clone(material(materialName))
         applyTransparentPolicy(backMat)
         backMat.cullMode = .front
+        ChemShaderKit.applyGlass(backMat, variant: materialName, wall: .back)
         let back = NodeKit.node(geometry, backMat,
                                 at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
         ChemRenderLayer.glassBack.apply(to: back)
@@ -127,6 +130,7 @@ enum Chem3D {
         let frontMat = clone(material(materialName))
         applyTransparentPolicy(frontMat)
         frontMat.cullMode = .back
+        ChemShaderKit.applyGlass(frontMat, variant: materialName, wall: .front)
         let front = NodeKit.node(geometry, frontMat,
                                  at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
         ChemRenderLayer.glassFront.apply(to: front)
@@ -261,6 +265,12 @@ enum Chem3D {
             prop.minificationFilter = .linear
             prop.magnificationFilter = .linear
         }
+        if name == "liquid" {
+            // 命名液体同液体体积着色器（深度衰减/液面高光环/弯月面），
+            // 高度范围未知时用 0…1.6 近似，逐件液体走 liquidMaterial
+            // + LiquidHandle.configure 时按真实内壁高度重嵌常量
+            ChemShaderKit.applyLiquid(m, baseY: 0, topY: 1.6)
+        }
         if name == "liquid" || name == "agar_gel" {
             // 可染色液体/盐桥琼脂：半透明体积感 + 清漆表面高光。
             // 单面剔除（原双面）：双面时前后壁各叠一层 alpha，
@@ -282,9 +292,13 @@ enum Chem3D {
             // 外壁前半+内壁后半两层，不再四层叠白；需后壁严格排在
             // 粒子/液体前时用 glassNode 两层近似。宿主节点 order
             // 应为 ChemRenderLayer.glassFront。
-            m.transparency = 0.15
+            // 基础透明度 0.20 配合着色器 alpha 整形：中心有效
+            // alpha≈0.08（近乎全透、看清溶液内粒子），边缘
+            // ≈0.48（轮廓/壁厚读得出来），不再整面一层均匀灰雾
+            m.transparency = 0.20
             applyTransparentPolicy(m)
             m.fresnelExponent = 1.6
+            ChemShaderKit.applyGlass(m, variant: "glass", wall: .front)
             if let env = environmentImage {
                 m.reflective.contents = env
                 m.reflective.intensity = 0.55
@@ -311,6 +325,11 @@ enum Chem3D {
                 }
                 m.clearCoat.contents = 0.9
                 m.clearCoatRoughness.contents = 0.1
+                if variant.base == "glass" {
+                    ChemShaderKit.applyGlass(m, variant: name, wall: .front)
+                } else if variant.base == "liquid" {
+                    ChemShaderKit.applyLiquid(m, baseY: 0, topY: 1.6)
+                }
             } else {
                 // 不透明变体（lead_dioxide/dark_marking）：写深度
                 applyOpaquePolicy(m)
@@ -325,6 +344,23 @@ enum Chem3D {
            let env = environmentImage {
             m.reflective.contents = env
             m.reflective.intensity = texName == "cast_iron" ? 0.4 : 0.7
+        }
+        if ["platinum", "iron", "lead_plate"].contains(texName),
+           let env = environmentImage {
+            m.reflective.contents = env
+            m.reflective.intensity = texName == "platinum" ? 0.85 : 0.6
+        }
+        // 拉丝各向异性感高光（着色器）：电极板/棒/钢架竖向细纹 +
+        // 拉长条形高光，石墨弱档（哑光层状感）、铸铁最弱
+        switch texName {
+        case "copper", "zinc", "brushed_steel", "platinum", "iron":
+            ChemShaderKit.applyBrushedMetal(m, strength: 1.0)
+        case "lead_plate", "graphite":
+            ChemShaderKit.applyBrushedMetal(m, strength: 0.55)
+        case "cast_iron":
+            ChemShaderKit.applyBrushedMetal(m, strength: 0.35)
+        default:
+            break
         }
         if m.transparency >= 1 {
             // 其余命名材质（电极/仪器/台面）为不透明层：显式写深度，
@@ -363,6 +399,11 @@ enum Chem3D {
             m.reflective.contents = env
             m.reflective.intensity = 0.6
         }
+        // 纯色金属（镁条/电极件等）同拉丝高光；镜面级低粗糙
+        // （银镜 roughness 0.12）豁免，避免细纹把镜面打毛
+        if metalness >= 0.85, roughness >= 0.18 {
+            ChemShaderKit.applyBrushedMetal(m, strength: 0.9)
+        }
         materialCache[key] = m
         return m
     }
@@ -399,6 +440,31 @@ enum Chem3D {
             m.reflective.contents = env
             m.reflective.intensity = 0.45
         }
+        // 体积感着色器：深度衰减（深处更暗更饱和）+ 液面高光环
+        // + 弯月面亮带。默认高度 0…1.6，LiquidHandle.configure
+        // 时按容器真实内壁重嵌（只在配置时换串，不逐帧重编译）
+        ChemShaderKit.applyLiquid(m, baseY: 0, topY: 1.6)
+        return m
+    }
+
+    /// 表盘/数显自发光材质：贴图同时作 diffuse 与 emission，
+    /// 暖色背光 + 中心辉光/边缘压暗（着色器）+ 玻璃盖清漆，
+    /// 暗场里表盘自己发光可读，亮部刚好越过 Bloom 阈值起辉
+    static func displayMaterial(texture: UIImage,
+                                emissionIntensity: CGFloat = 0.85,
+                                warm: Bool = true) -> SCNMaterial {
+        let m = SCNMaterial()
+        m.lightingModel = .physicallyBased
+        m.diffuse.contents = texture
+        m.roughness.contents = 0.22
+        m.metalness.contents = 0
+        m.emission.contents = texture
+        m.emission.intensity = emissionIntensity
+        m.clearCoat.contents = 1.0
+        m.clearCoatRoughness.contents = 0.08
+        m.readsFromDepthBuffer = true
+        m.writesToDepthBuffer = true
+        ChemShaderKit.applyDisplay(m, warm: warm)
         return m
     }
 
@@ -412,12 +478,21 @@ enum Chem3D {
         var world: SCNNode          // 内容根（兴趣中心对齐原点，供 orbit 旋转）
         var cameraNode: SCNNode
         var keyLight: SCNNode
+        var fillLight: SCNNode
+        var rimLight: SCNNode
+        var accentLight: SCNNode    // 场景点光（火焰暖光/电子辉光等）
+        var preset: ChemLightingPreset
     }
 
-    /// 舞台背景贴图：纵向深海渐变 + 中央青绿辉光 + 底部暗角，营造景深
-    static func stageBackgroundTexture(hex: UInt32) -> UIImage {
-        LabelKit.texture("stage-bg-\(hex)", size: CGSize(width: 512, height: 512)) { ctx, size in
-            let colors = [uiColor(0x0B3642).cgColor, uiColor(hex).cgColor,
+    /// 舞台背景贴图：纵向深海渐变 + 中央微辉光 + 底部暗角，营造景深。
+    /// 辉光色/强度/中心高按场景预设（电化学偏青、加热偏橙……），
+    /// 512² 一次生成缓存复用，macOS 大屏拉伸为平滑渐变不崩不糊边。
+    static func stageBackgroundTexture(_ preset: ChemLightingPreset) -> UIImage {
+        let key = "stage-bg-\(preset.backgroundHex)-\(preset.glowHex)"
+            + "-\(preset.glowAlpha)-\(preset.glowCenterY)"
+        return LabelKit.texture(key, size: CGSize(width: 512, height: 512)) { ctx, size in
+            let colors = [uiColor(0x0B3642).cgColor,
+                          uiColor(preset.backgroundHex).cgColor,
                           uiColor(0x02090D).cgColor] as CFArray
             if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
                                      colors: colors, locations: [0, 0.55, 1]) {
@@ -425,111 +500,137 @@ enum Chem3D {
                                        end: CGPoint(x: 0, y: size.height),
                                        options: [])
             }
-            let glow = [UIColor(red: 0.10, green: 0.85, blue: 0.70, alpha: 0.30).cgColor,
-                        UIColor(red: 0.10, green: 0.85, blue: 0.70, alpha: 0).cgColor] as CFArray
+            let glowColor = uiColor(preset.glowHex)
+            let glow = [glowColor.withAlphaComponent(preset.glowAlpha).cgColor,
+                        glowColor.withAlphaComponent(0).cgColor] as CFArray
             if let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(),
                                      colors: glow, locations: [0, 1]) {
-                ctx.drawRadialGradient(
-                    grad,
-                    startCenter: CGPoint(x: size.width * 0.5, y: size.height * 0.42),
-                    startRadius: 0,
-                    endCenter: CGPoint(x: size.width * 0.5, y: size.height * 0.42),
-                    endRadius: size.width * 0.62, options: [])
+                let center = CGPoint(x: size.width * 0.5,
+                                     y: size.height * preset.glowCenterY)
+                ctx.drawRadialGradient(grad, startCenter: center, startRadius: 0,
+                                       endCenter: center,
+                                       endRadius: size.width * 0.62, options: [])
             }
         }
     }
 
+    /// 逐场景调光入口：preset 决定三点光/点光/IBL/背景辉光/雾效/
+    /// 曝光/Bloom/暗角/阴影全部参数（数据表见 ChemLightingPreset）。
+    /// 红线不变：阴影图 ≤1024、采样 ≤8、HDR/Bloom 随发热/低功耗
+    /// 降档关闭、帧率与 MSAA 在 configure 里封顶 60fps/2x。
+    /// 全部为 SceneKit 跨端 API（iOS/macOS Catalyst 同源同参数），
+    /// 雾效/辉光按世界距离而非屏幕像素，大屏窗口不放大不崩。
     static func makeStage(worldOffsetY: Double = 0.25,
-                          backgroundHex: UInt32 = deepHex) -> Stage {
+                          preset: ChemLightingPreset = .bench) -> Stage {
+        let p = preset
         let scene = SCNScene()
         if let env = environmentImage {
             scene.lightingEnvironment.contents = env
-            scene.lightingEnvironment.intensity = 0.78
+            scene.lightingEnvironment.intensity = p.iblIntensity
         }
-        // CG 舞台背景：深海渐变 + 中央辉光（景深感），IBL 只负责照明反射
-        scene.background.contents = stageBackgroundTexture(hex: backgroundHex)
-        scene.fogColor = uiColor(0x04161C)
-        scene.fogStartDistance = 15
-        scene.fogEndDistance = 32
-        scene.fogDensityExponent = 1.4
+        // CG 舞台背景：深海渐变 + 中央微辉光（景深感），IBL 只负责照明反射
+        scene.background.contents = stageBackgroundTexture(p)
+        scene.fogColor = uiColor(p.fogHex)
+        scene.fogStartDistance = p.fogStart
+        scene.fogEndDistance = p.fogEnd
+        scene.fogDensityExponent = p.fogExponent
         let world = SCNNode()
         world.position = v3(0, worldOffsetY, 0)
         scene.rootNode.addChildNode(world)
 
-        // 相机：HDR + bloom + 暗角（tonemapping 近似）
+        // 相机：HDR + Bloom + 暗角 + 曝光（色调映射近似）。
+        // Bloom 阈值抬到只让自发光（电子/火焰/表盘/导线）起辉，
+        // 玻璃高光不糊成白雾；曝光略压保暗场舞台层次
         let camera = SCNCamera()
         camera.fieldOfView = 40
         camera.zNear = 0.1
         camera.zFar = 80
         camera.wantsHDR = RenderSettings.shared.hdrEnabled
-        camera.exposureOffset = -0.08
-        camera.minimumExposure = -0.6
-        camera.maximumExposure = 1.4
-        camera.bloomIntensity = RenderSettings.shared.hdrEnabled ? 0.26 : 0
-        camera.bloomThreshold = 0.75
-        camera.bloomBlurRadius = 7
-        camera.vignettingIntensity = 0.34
-        camera.vignettingPower = 0.55
+        camera.exposureOffset = p.exposureOffset
+        camera.minimumExposure = -0.7
+        camera.maximumExposure = 1.2
+        camera.bloomIntensity = RenderSettings.shared.hdrEnabled
+            ? p.bloomIntensity : 0
+        camera.bloomThreshold = p.bloomThreshold
+        camera.bloomBlurRadius = p.bloomBlurRadius
+        camera.vignettingIntensity = p.vignetteIntensity
+        camera.vignettingPower = p.vignettePower
         let cameraNode = SCNNode()
         cameraNode.camera = camera
         cameraNode.position = v3(4.4, 3.4, 10.4)
         cameraNode.look(at: SCNVector3(0, 0, 0))
         scene.rootNode.addChildNode(cameraNode)
 
-        // 主光：方向光 + shadow map
+        // 主光：暖白方向光 + shadow map（唯一投影光，防多阴影发热）
         let key = SCNLight()
         key.type = .directional
-        key.intensity = 1120
-        key.color = uiColor(0xFFF2E0)
+        key.intensity = p.keyIntensity
+        key.color = uiColor(p.keyHex)
         key.castsShadow = RenderSettings.shared.effectiveShadows
         key.shadowMode = .deferred
-        let shadowSize = RenderSettings.shared.shadowMapSize
+        let shadowSize = min(RenderSettings.shared.shadowMapSize, 1024)
         key.shadowMapSize = CGSize(width: shadowSize, height: shadowSize)
-        key.shadowRadius = 6
+        key.shadowRadius = p.shadowRadius
         key.shadowBias = 0.004
         key.shadowSampleCount = 8  // 封顶 8 采样，柔和靠半径不靠采样堆
-        key.shadowColor = UIColor(white: 0, alpha: 0.5)
-        key.orthographicScale = 6.0
+        key.shadowColor = UIColor(white: 0, alpha: p.shadowAlpha)
+        key.orthographicScale = p.shadowOrthoScale
         key.zNear = 1
         key.zFar = 40
         let keyNode = SCNNode()
         keyNode.light = key
-        keyNode.position = v3(6.5, 9.5, 6.0)
+        keyNode.position = v3(p.keyPosition)
         keyNode.look(at: SCNVector3(0, -0.4, 0))
         scene.rootNode.addChildNode(keyNode)
 
-        // 补光（冷色，无阴影）+ 轮廓光
+        // 补光（冷色，无阴影，压暗保暗场）+ 轮廓光（勾玻璃/电极边）
         let fill = SCNLight()
         fill.type = .directional
-        fill.intensity = 290
-        fill.color = uiColor(0xBFE8FF)
+        fill.intensity = p.fillIntensity
+        fill.color = uiColor(p.fillHex)
         let fillNode = SCNNode()
         fillNode.light = fill
-        fillNode.position = v3(-7, 3.5, 4.5)
+        fillNode.position = v3(p.fillPosition)
         fillNode.look(at: SCNVector3(0, 0, 0))
         scene.rootNode.addChildNode(fillNode)
 
         let rim = SCNLight()
         rim.type = .directional
-        rim.intensity = 520
-        rim.color = uiColor(0x9FF5E2)
+        rim.intensity = p.rimIntensity
+        rim.color = uiColor(p.rimHex)
         let rimNode = SCNNode()
         rimNode.light = rim
-        rimNode.position = v3(-2.5, 5.5, -8)
+        rimNode.position = v3(p.rimPosition)
         rimNode.look(at: SCNVector3(0, 0.4, 0))
         scene.rootNode.addChildNode(rimNode)
+
+        // 场景点光（无阴影）：加热火焰暖光 / 电化学电子辉光 /
+        // 台面微反弹。衰减封顶 8.5 世界单位，不照亮背景墙抢戏
+        let accent = SCNLight()
+        accent.type = .omni
+        accent.intensity = p.accentIntensity
+        accent.color = uiColor(p.accentHex)
+        accent.attenuationStartDistance = 0.5
+        accent.attenuationEndDistance = 8.5
+        accent.castsShadow = false
+        let accentNode = SCNNode()
+        accentNode.light = accent
+        accentNode.position = v3(p.accentPosition)
+        scene.rootNode.addChildNode(accentNode)
 
         // 无环境图时用弱环境光兜底，避免 PBR 全黑
         if environmentImage == nil {
             let amb = SCNLight()
             amb.type = .ambient
-            amb.intensity = 260
+            amb.intensity = 220
             amb.color = uiColor(0xCFE8EC)
             let ambNode = SCNNode()
             ambNode.light = amb
             scene.rootNode.addChildNode(ambNode)
         }
-        return Stage(scene: scene, world: world, cameraNode: cameraNode, keyLight: keyNode)
+        return Stage(scene: scene, world: world, cameraNode: cameraNode,
+                     keyLight: keyNode, fillLight: fillNode,
+                     rimLight: rimNode, accentLight: accentNode, preset: p)
     }
 
     static func configure(_ view: SCNView, stage: Stage, interactive: Bool,
@@ -541,9 +642,10 @@ enum Chem3D {
         // orbitTurntable + inertia 两端一致，帧率/MSAA 红线见下方钳制。
         view.allowsCameraControl = interactive
         view.autoenablesDefaultLighting = false
+        // 红线硬封顶：MSAA ≤2x（调用方传 4x 也压回 2x）、60fps
         let aaCap = RenderSettings.shared.antialiasingCap
-        view.antialiasingMode = aaCap >= 4 ? antialiasing
-            : (aaCap >= 2 ? .multisampling2X : .none)
+        _ = antialiasing
+        view.antialiasingMode = aaCap >= 2 ? .multisampling2X : .none
         view.isJitteringEnabled = false
         view.backgroundColor = uiColor(deepHex)
         view.preferredFramesPerSecond = min(RenderSettings.shared.effectiveFPS, 60)
@@ -572,6 +674,458 @@ enum Chem3D {
             apply()
             SCNTransaction.commit()
         } else { apply() }
+    }
+}
+
+// MARK: - 定制着色器（慢工线 B：逐场景调光 + 材质/着色器）
+//
+// 全部走 SCNMaterial.shaderModifiers（SceneKit 跨端 API，iOS 与
+// macOS Catalyst 同源同效果，无 iOS 专有 API）。设计约束：
+//  · 常量直接嵌进着色器字符串，不用 #pragma arguments uniform——
+//    材质模板被 clone() 大量复制，嵌常量保证副本参数不丢、不回零
+//    （uniform 值经 KVC 存储，复制语义不可靠，丢了玻璃会全透消失）。
+//  · 只用 .geometry（传局部坐标/法线 varying）与 .surface
+//    （改 diffuse/emission/roughness）两个入口，变量均为 SceneKit
+//    文档化字段（_geometry.position/normal、_surface.normal/view/
+//    diffuse/emission/roughness/diffuseTexcoord）。
+//  · 每像素只做少量 pow/sin，无纹理采样新增、无循环，60fps 预算内；
+//    设备 critical 发烫时 RenderSettings.shaderEffectsEnabled=false，
+//    新建材质不再挂着色器（画质切换/发烫恢复后清缓存重建）。
+//  · 不改渲染分层与深度策略：玻璃/液体仍单面剔除、读深度不写深度，
+//    着色器只整形颜色与 alpha，透视叠加顺序不变。
+
+enum ChemShaderKit {
+    private static var enabled: Bool {
+        RenderSettings.shared.shaderEffectsEnabled
+    }
+    /// 常量格式化：固定小数点，保证 GLSL 字面量合法（1 → "1.0000"）
+    private static func f(_ v: Double) -> String {
+        String(format: "%.4f", v)
+    }
+    private static func vec3(_ hex: UInt32, scale: Double = 1) -> String {
+        let r = Double((hex >> 16) & 0xFF) / 255 * scale
+        let g = Double((hex >> 8) & 0xFF) / 255 * scale
+        let b = Double(hex & 0xFF) / 255 * scale
+        return "vec3(\(f(r)), \(f(g)), \(f(b)))"
+    }
+
+    // MARK: 玻璃（Fresnel 边缘高光 / 双层壁 / 环境条形反射 / 透射近似）
+
+    enum GlassWall { case front, back }
+
+    /// 玻璃着色器。variant: glass / frosted_glass / amber_glass /
+    /// mercury_red（汞柱近不透明，只给弱边缘不整形 alpha）。
+    /// wall: 前壁亮而锐、后壁冷而暗——双层壁纵深靠明暗色温差，
+    /// 中心 alpha 低（透射感：看清溶液内离子）、边缘 alpha 高
+    /// （壁厚/轮廓），另加两条假摄影棚柔光箱条形反射模拟环境。
+    static func applyGlass(_ m: SCNMaterial, variant: String,
+                           wall: GlassWall) {
+        guard enabled else { return }
+        // (边缘辉光强度, 中心 alpha 系数, 边缘 alpha 系数,
+        //  条形反射强度, 边缘色, 厚壁染色)
+        let spec: (rim: Double, center: Double, edge: Double,
+                   strip: Double, rimHex: UInt32, tintHex: UInt32)
+        switch (variant, wall) {
+        case ("frosted_glass", .front):
+            spec = (0.30, 0.88, 1.45, 0.18, 0xE8FBFF, 0xDFF3F5)
+        case ("frosted_glass", .back):
+            spec = (0.18, 0.80, 1.25, 0.10, 0xBFE3EA, 0xCFE8EC)
+        case ("amber_glass", .front):
+            spec = (0.55, 0.55, 2.10, 0.40, 0xFFC98A, 0x8A4A12)
+        case ("amber_glass", .back):
+            spec = (0.32, 0.45, 1.70, 0.22, 0xD99A55, 0x6B330B)
+        case ("mercury_red", _):
+            spec = (0.22, 1.00, 1.00, 0.30, 0xFF9A8A, 0xC70D0B)
+        case (_, .back):
+            spec = (0.42, 0.34, 1.65, 0.30, 0x9FD8E8, 0xBFE9F2)
+        default:  // glass 前壁
+            spec = (0.72, 0.40, 2.40, 0.55, 0xCFF6FF, 0xD9F2FF)
+        }
+        let surface = """
+        #pragma body
+        vec3 chemN = normalize(_surface.normal);
+        vec3 chemV = normalize(_surface.view);
+        float chemNdv = clamp(dot(chemN, chemV), 0.0, 1.0);
+        float chemFres = pow(1.0 - chemNdv, 3.0);
+        float chemFresSoft = pow(1.0 - chemNdv, 1.6);
+        vec3 chemRefl = reflect(-chemV, chemN);
+        float chemStrip = pow(clamp(dot(chemRefl,
+            normalize(vec3(-0.45, 0.55, 0.70))), 0.0, 1.0), 24.0);
+        float chemStrip2 = pow(clamp(dot(chemRefl,
+            normalize(vec3(0.65, 0.25, 0.55))), 0.0, 1.0), 48.0);
+        _surface.emission.rgb += \(vec3(spec.rimHex)) * chemFres
+            * \(f(spec.rim))
+            + vec3(0.85, 0.97, 1.0)
+            * (chemStrip * \(f(spec.strip))
+               + chemStrip2 * \(f(spec.strip * 0.6)));
+        _surface.diffuse.rgb = mix(_surface.diffuse.rgb,
+            \(vec3(spec.tintHex)), chemFresSoft * 0.35);
+        _surface.diffuse.a = clamp(_surface.diffuse.a
+            * mix(\(f(spec.center)), \(f(spec.edge)), chemFresSoft),
+            0.0, 1.0);
+        _surface.roughness = clamp(_surface.roughness
+            + chemFres * 0.04, 0.02, 1.0);
+        """
+        m.shaderModifiers = [.surface: surface]
+    }
+
+    // MARK: 液体体积感（深度衰减 / 液面高光环 / 弯月面）
+
+    /// 液体着色器。baseY/topY 为容器内壁底/满液面局部高度，
+    /// 嵌常量（LiquidHandle.configure 时按真实内壁重挂，逐帧
+    /// setFill 不换串不重编译）。深度衰减：深处更暗、更饱和、
+    /// 略更不透明；液面（法线朝上）给 Fresnel 高光环；弯月面
+    /// 倾斜带给亮带，模拟表面张力爬壁的反光圈。
+    static func applyLiquid(_ m: SCNMaterial, baseY: Double, topY: Double) {
+        guard enabled else { return }
+        let span = max(topY - baseY, 0.05)
+        let geometry = """
+        #pragma declaration
+        varying float chemLocalY;
+        varying vec3 chemLocalNormal;
+        #pragma body
+        chemLocalY = _geometry.position.y;
+        chemLocalNormal = _geometry.normal;
+        """
+        let surface = """
+        #pragma declaration
+        varying float chemLocalY;
+        varying vec3 chemLocalNormal;
+        #pragma body
+        float chemH = clamp((chemLocalY - \(f(baseY))) / \(f(span)),
+                            0.0, 1.0);
+        vec3 chemBase = _surface.diffuse.rgb;
+        float chemLuma = dot(chemBase, vec3(0.299, 0.587, 0.114));
+        vec3 chemDeep = mix(vec3(chemLuma), chemBase, 1.38) * 0.68;
+        vec3 chemShallow = mix(vec3(chemLuma), chemBase, 1.08) * 1.06;
+        _surface.diffuse.rgb = mix(chemDeep, chemShallow,
+                                   pow(chemH, 0.75));
+        _surface.diffuse.a = clamp(_surface.diffuse.a
+            * mix(1.12, 0.94, chemH), 0.0, 1.0);
+        vec3 chemN = normalize(_surface.normal);
+        vec3 chemV = normalize(_surface.view);
+        float chemFres = pow(1.0 - clamp(dot(chemN, chemV), 0.0, 1.0),
+                             2.4);
+        float chemUp = clamp(normalize(chemLocalNormal).y, 0.0, 1.0);
+        float chemSurface = smoothstep(0.82, 0.97, chemUp);
+        float chemMeniscus = smoothstep(0.22, 0.60, chemUp)
+            * (1.0 - smoothstep(0.82, 0.97, chemUp))
+            * smoothstep(0.55, 0.92, chemH);
+        _surface.emission.rgb += chemBase
+            * (chemSurface * (0.10 + chemFres * 0.55)
+               + chemMeniscus * 0.38)
+            + vec3(0.90, 0.98, 1.0)
+            * (chemSurface * chemFres * 0.30
+               + chemMeniscus * chemFres * 0.22);
+        _surface.roughness = clamp(_surface.roughness
+            - chemSurface * 0.03, 0.02, 1.0);
+        """
+        m.shaderModifiers = [.geometry: geometry, .surface: surface]
+    }
+
+    // MARK: 金属电极（拉丝 / 各向异性感条形高光）
+
+    /// 拉丝金属着色器：沿局部 X 的细密竖纹调制粗糙度与高光，
+    /// 条形反射被细纹打碎拉长，近似各向异性（SceneKit PBR 无
+    /// 原生 anisotropy 通道）；边缘 Fresnel 用本体色回亮，
+    /// 铜/锌/钢在暗场里靠高光形状而非仅靠颜色区分。
+    static func applyBrushedMetal(_ m: SCNMaterial, strength: Double) {
+        guard enabled else { return }
+        let geometry = """
+        #pragma declaration
+        varying vec3 chemLocalPos;
+        #pragma body
+        chemLocalPos = _geometry.position.xyz;
+        """
+        let surface = """
+        #pragma declaration
+        varying vec3 chemLocalPos;
+        #pragma body
+        float chemGrain = sin(chemLocalPos.x * 190.0
+            + sin(chemLocalPos.y * 7.0) * 1.6) * 0.5 + 0.5;
+        float chemGrain2 = sin(chemLocalPos.x * 47.0
+            + chemLocalPos.y * 3.0) * 0.5 + 0.5;
+        _surface.roughness = clamp(_surface.roughness
+            + (chemGrain - 0.5) * \(f(0.13 * strength))
+            + (chemGrain2 - 0.5) * \(f(0.07 * strength)),
+            0.05, 1.0);
+        vec3 chemN = normalize(_surface.normal);
+        vec3 chemV = normalize(_surface.view);
+        float chemFres = pow(1.0 - clamp(dot(chemN, chemV), 0.0, 1.0),
+                             3.0);
+        vec3 chemRefl = reflect(-chemV, chemN);
+        float chemStrip = pow(clamp(dot(chemRefl,
+            normalize(vec3(-0.40, 0.62, 0.68))), 0.0, 1.0), 18.0);
+        _surface.emission.rgb += _surface.diffuse.rgb
+            * (chemFres * \(f(0.20 * strength))
+               + chemStrip * \(f(0.34 * strength))
+               * (0.55 + chemGrain * 0.65));
+        """
+        m.shaderModifiers = [.geometry: geometry, .surface: surface]
+    }
+
+    // MARK: 表盘 / 数显自发光
+
+    /// 表盘背光着色器：中心暖辉光、边缘压暗（LCD/表盘玻璃罩
+    /// 的光衰减），配合 emission 贴图与清漆盖，暗场可读且
+    /// 亮部越过 Bloom 阈值。warm=false 时为冷色数显（天平/pH）。
+    static func applyDisplay(_ m: SCNMaterial, warm: Bool) {
+        guard enabled else { return }
+        let glow = warm ? "vec3(1.0, 0.72, 0.42)" : "vec3(0.45, 0.95, 0.90)"
+        let surface = """
+        #pragma body
+        vec2 chemUV = _surface.diffuseTexcoord - vec2(0.5);
+        float chemCenter = clamp(1.0 - dot(chemUV, chemUV) * 2.6,
+                                 0.0, 1.0);
+        _surface.emission.rgb *= 0.82 + chemCenter * 0.38;
+        _surface.emission.rgb += \(glow) * chemCenter * 0.055;
+        _surface.diffuse.rgb *= 0.90 + chemCenter * 0.16;
+        """
+        m.shaderModifiers = [.surface: surface]
+    }
+}
+
+// MARK: - 逐场景光照预设（调光数据表）
+//
+// 暗场舞台基调：暖主光（右上）+ 冷补光（左前，压暗）+ 青绿轮廓光
+// （后方勾边）+ 场景点光 + 低 IBL + 中央微辉光背景 + 雾效景深。
+// 每原型一套：电化学（青冷+电子辉光）、气体（补光抬高看气泡）、
+// 加热（暖橙点光+Bloom 强）、滴定（亮而中性保读数）、分离/萃取、
+// 速率/平衡/量热、分子晶体（小场景近雾）、微观钻进、工业（宽幅
+// 阴影覆盖+远雾）。数值即调光结论，改光只改本表不散落各场景。
+
+struct ChemLightingPreset {
+    var keyIntensity: CGFloat
+    var keyHex: UInt32
+    var keyPosition: Vec3
+    var fillIntensity: CGFloat
+    var fillHex: UInt32
+    var fillPosition: Vec3
+    var rimIntensity: CGFloat
+    var rimHex: UInt32
+    var rimPosition: Vec3
+    var accentIntensity: CGFloat
+    var accentHex: UInt32
+    var accentPosition: Vec3
+    var iblIntensity: CGFloat
+    var backgroundHex: UInt32
+    var glowHex: UInt32
+    var glowAlpha: CGFloat
+    var glowCenterY: CGFloat
+    var fogHex: UInt32
+    var fogStart: CGFloat
+    var fogEnd: CGFloat
+    var fogExponent: CGFloat
+    var exposureOffset: CGFloat
+    var bloomIntensity: CGFloat
+    var bloomThreshold: CGFloat
+    var bloomBlurRadius: CGFloat
+    var vignetteIntensity: CGFloat
+    var vignettePower: CGFloat
+    var shadowRadius: CGFloat
+    var shadowAlpha: CGFloat
+    var shadowOrthoScale: CGFloat
+
+    /// 通用实验台（默认）：暗场三点光基准档
+    static let bench = ChemLightingPreset(
+        keyIntensity: 1250, keyHex: 0xFFF1DC,
+        keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
+        fillIntensity: 185, fillHex: 0xBFE8FF,
+        fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
+        rimIntensity: 660, rimHex: 0x9FF5E2,
+        rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
+        accentIntensity: 6, accentHex: 0xFFD9A8,
+        accentPosition: Vec3(x: 0, y: 0.6, z: 2.2),
+        iblIntensity: 0.55, backgroundHex: 0x06222A,
+        glowHex: 0x1AD9B2, glowAlpha: 0.30, glowCenterY: 0.42,
+        fogHex: 0x04161C, fogStart: 13, fogEnd: 30, fogExponent: 1.6,
+        exposureOffset: -0.15, bloomIntensity: 0.32,
+        bloomThreshold: 0.82, bloomBlurRadius: 9,
+        vignetteIntensity: 0.42, vignettePower: 0.62,
+        shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 6.0)
+
+    /// 电化学：冷青舞台，表盘暖光与电子辉光成对比，轮廓光最强
+    /// 勾电极板边，点光模拟外电路辉光
+    static let electrochemistry = ChemLightingPreset(
+        keyIntensity: 1180, keyHex: 0xFFF4E2,
+        keyPosition: Vec3(x: 6.0, y: 9.0, z: 6.5),
+        fillIntensity: 150, fillHex: 0xA8DCFF,
+        fillPosition: Vec3(x: -7, y: 3.0, z: 4.5),
+        rimIntensity: 820, rimHex: 0x7DF0DC,
+        rimPosition: Vec3(x: -3.0, y: 6.0, z: -8),
+        accentIntensity: 15, accentHex: 0xFFB84D,
+        accentPosition: Vec3(x: 0, y: 1.0, z: 1.8),
+        iblIntensity: 0.48, backgroundHex: 0x052028,
+        glowHex: 0x14C8DC, glowAlpha: 0.34, glowCenterY: 0.40,
+        fogHex: 0x03141A, fogStart: 13, fogEnd: 29, fogExponent: 1.7,
+        exposureOffset: -0.18, bloomIntensity: 0.40,
+        bloomThreshold: 0.78, bloomBlurRadius: 10,
+        vignetteIntensity: 0.46, vignettePower: 0.66,
+        shadowRadius: 7, shadowAlpha: 0.58, shadowOrthoScale: 6.0)
+
+    /// 气体制备/收集：补光与 IBL 抬高，气泡与导管内气体分子
+    /// 在暗部也读得清，辉光偏绿呼应气体氛围
+    static let gas = ChemLightingPreset(
+        keyIntensity: 1220, keyHex: 0xFFF6E4,
+        keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
+        fillIntensity: 300, fillHex: 0xCFF2E4,
+        fillPosition: Vec3(x: -7, y: 4.0, z: 5.0),
+        rimIntensity: 720, rimHex: 0xA8F5C8,
+        rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
+        accentIntensity: 8, accentHex: 0xD8FFD0,
+        accentPosition: Vec3(x: 0, y: 1.2, z: 2.0),
+        iblIntensity: 0.62, backgroundHex: 0x06241E,
+        glowHex: 0x2AD98A, glowAlpha: 0.30, glowCenterY: 0.42,
+        fogHex: 0x041A14, fogStart: 13.5, fogEnd: 31, fogExponent: 1.5,
+        exposureOffset: -0.10, bloomIntensity: 0.30,
+        bloomThreshold: 0.84, bloomBlurRadius: 8,
+        vignetteIntensity: 0.38, vignettePower: 0.58,
+        shadowRadius: 7, shadowAlpha: 0.52, shadowOrthoScale: 6.0)
+
+    /// 加热/焰色：主光压暗转暖，橙色点光贴台面模拟火焰照亮
+    /// 器壁，Bloom 阈值最低让火焰/焰芯起辉，暗角最重聚光
+    static let heating = ChemLightingPreset(
+        keyIntensity: 1020, keyHex: 0xFFE8C8,
+        keyPosition: Vec3(x: 6.5, y: 9.0, z: 6.0),
+        fillIntensity: 130, fillHex: 0xB8D8F0,
+        fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
+        rimIntensity: 560, rimHex: 0xFFD9A8,
+        rimPosition: Vec3(x: -2.5, y: 5.0, z: -8),
+        accentIntensity: 30, accentHex: 0xFF9A3C,
+        accentPosition: Vec3(x: 0, y: -0.4, z: 1.6),
+        iblIntensity: 0.42, backgroundHex: 0x1E1408,
+        glowHex: 0xF59E0B, glowAlpha: 0.32, glowCenterY: 0.48,
+        fogHex: 0x140E06, fogStart: 12.5, fogEnd: 28, fogExponent: 1.7,
+        exposureOffset: -0.20, bloomIntensity: 0.44,
+        bloomThreshold: 0.72, bloomBlurRadius: 11,
+        vignetteIntensity: 0.50, vignettePower: 0.70,
+        shadowRadius: 8, shadowAlpha: 0.60, shadowOrthoScale: 6.0)
+
+    /// 滴定/定量：全场最亮最中性，刻度与弯月面读数优先，
+    /// Bloom/暗角压到最低不干扰终点变色判断
+    static let titration = ChemLightingPreset(
+        keyIntensity: 1380, keyHex: 0xFFFBF2,
+        keyPosition: Vec3(x: 6.0, y: 10.0, z: 6.5),
+        fillIntensity: 380, fillHex: 0xD8F0FF,
+        fillPosition: Vec3(x: -7, y: 4.5, z: 5.5),
+        rimIntensity: 520, rimHex: 0xB8F0E4,
+        rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
+        accentIntensity: 8, accentHex: 0xFFF2D8,
+        accentPosition: Vec3(x: 0, y: 1.4, z: 2.4),
+        iblIntensity: 0.72, backgroundHex: 0x0A2A30,
+        glowHex: 0x3AD9C8, glowAlpha: 0.24, glowCenterY: 0.42,
+        fogHex: 0x06202A, fogStart: 14.5, fogEnd: 33, fogExponent: 1.4,
+        exposureOffset: 0.0, bloomIntensity: 0.18,
+        bloomThreshold: 0.88, bloomBlurRadius: 7,
+        vignetteIntensity: 0.28, vignettePower: 0.50,
+        shadowRadius: 6, shadowAlpha: 0.48, shadowOrthoScale: 6.0)
+
+    /// 分离/萃取/蒸馏/胶体：青绿轮廓突出分层界面与冷凝管
+    static let separation = ChemLightingPreset(
+        keyIntensity: 1200, keyHex: 0xFFF2DE,
+        keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
+        fillIntensity: 220, fillHex: 0xBFE8FF,
+        fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
+        rimIntensity: 780, rimHex: 0x6EE7D8,
+        rimPosition: Vec3(x: -3.0, y: 6.0, z: -8),
+        accentIntensity: 9, accentHex: 0xA8F0DC,
+        accentPosition: Vec3(x: 0, y: 0.8, z: 2.0),
+        iblIntensity: 0.54, backgroundHex: 0x06222A,
+        glowHex: 0x14B8A6, glowAlpha: 0.32, glowCenterY: 0.42,
+        fogHex: 0x04161C, fogStart: 13, fogEnd: 30, fogExponent: 1.6,
+        exposureOffset: -0.14, bloomIntensity: 0.30,
+        bloomThreshold: 0.83, bloomBlurRadius: 9,
+        vignetteIntensity: 0.42, vignettePower: 0.62,
+        shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 6.0)
+
+    /// 速率/平衡/量热：琥珀与青对比，温度/颜色变化读数优先
+    static let equilibrium = ChemLightingPreset(
+        keyIntensity: 1210, keyHex: 0xFFF0D8,
+        keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
+        fillIntensity: 210, fillHex: 0xC4E4FF,
+        fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
+        rimIntensity: 680, rimHex: 0xFFC98A,
+        rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
+        accentIntensity: 12, accentHex: 0xFFB84D,
+        accentPosition: Vec3(x: 0, y: 0.8, z: 2.0),
+        iblIntensity: 0.52, backgroundHex: 0x14202A,
+        glowHex: 0xF59E0B, glowAlpha: 0.26, glowCenterY: 0.44,
+        fogHex: 0x0A161E, fogStart: 13, fogEnd: 30, fogExponent: 1.6,
+        exposureOffset: -0.14, bloomIntensity: 0.32,
+        bloomThreshold: 0.82, bloomBlurRadius: 9,
+        vignetteIntensity: 0.42, vignettePower: 0.62,
+        shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 6.0)
+
+    /// 分子/晶体：小场景近距离，雾效拉近只压背景，阴影覆盖
+    /// 收小换精度（仍 ≤1024），轮廓光勾球棍/晶胞棱边
+    static let molecule = ChemLightingPreset(
+        keyIntensity: 1300, keyHex: 0xFFF4E4,
+        keyPosition: Vec3(x: 5.0, y: 7.5, z: 5.5),
+        fillIntensity: 240, fillHex: 0xBFE8FF,
+        fillPosition: Vec3(x: -6, y: 3.0, z: 4.5),
+        rimIntensity: 760, rimHex: 0x9FF5E2,
+        rimPosition: Vec3(x: -2.0, y: 4.5, z: -7),
+        accentIntensity: 5, accentHex: 0xFFE1A8,
+        accentPosition: Vec3(x: 0, y: 0.5, z: 2.0),
+        iblIntensity: 0.60, backgroundHex: 0x05202A,
+        glowHex: 0x1AD9B2, glowAlpha: 0.36, glowCenterY: 0.44,
+        fogHex: 0x03141A, fogStart: 9, fogEnd: 22, fogExponent: 1.8,
+        exposureOffset: -0.12, bloomIntensity: 0.30,
+        bloomThreshold: 0.84, bloomBlurRadius: 8,
+        vignetteIntensity: 0.46, vignettePower: 0.66,
+        shadowRadius: 6, shadowAlpha: 0.55, shadowOrthoScale: 3.6)
+
+    /// 微观钻进：身份离子/电极表面特写，点光贴近溶液区，
+    /// Bloom 让离子标签与电子辉光起晕，雾只压远景玻璃
+    static let micro = ChemLightingPreset(
+        keyIntensity: 1160, keyHex: 0xFFF2DE,
+        keyPosition: Vec3(x: 6.0, y: 9.0, z: 6.5),
+        fillIntensity: 200, fillHex: 0xA8DCFF,
+        fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
+        rimIntensity: 800, rimHex: 0x7DF0DC,
+        rimPosition: Vec3(x: -3.0, y: 6.0, z: -8),
+        accentIntensity: 13, accentHex: 0x6EE7D8,
+        accentPosition: Vec3(x: 0, y: 0.6, z: 2.0),
+        iblIntensity: 0.50, backgroundHex: 0x052028,
+        glowHex: 0x14C8DC, glowAlpha: 0.34, glowCenterY: 0.42,
+        fogHex: 0x03141A, fogStart: 12, fogEnd: 28, fogExponent: 1.7,
+        exposureOffset: -0.16, bloomIntensity: 0.38,
+        bloomThreshold: 0.79, bloomBlurRadius: 10,
+        vignetteIntensity: 0.46, vignettePower: 0.66,
+        shadowRadius: 7, shadowAlpha: 0.58, shadowOrthoScale: 5.2)
+
+    /// 工业全过程：宽幅流水线，阴影覆盖放宽（图仍 1024），
+    /// 雾效拉远让远端装置渐隐出纵深，相机横移不穿雾墙
+    static let industrial = ChemLightingPreset(
+        keyIntensity: 1240, keyHex: 0xFFF1DC,
+        keyPosition: Vec3(x: 7.0, y: 10.0, z: 6.5),
+        fillIntensity: 230, fillHex: 0xBFE8FF,
+        fillPosition: Vec3(x: -8, y: 4.0, z: 5.0),
+        rimIntensity: 700, rimHex: 0x9FF5E2,
+        rimPosition: Vec3(x: -3.0, y: 6.0, z: -9),
+        accentIntensity: 10, accentHex: 0xFFD9A8,
+        accentPosition: Vec3(x: 0, y: 1.6, z: 2.6),
+        iblIntensity: 0.52, backgroundHex: 0x06222A,
+        glowHex: 0x1AD9B2, glowAlpha: 0.28, glowCenterY: 0.40,
+        fogHex: 0x04161C, fogStart: 16, fogEnd: 38, fogExponent: 1.5,
+        exposureOffset: -0.14, bloomIntensity: 0.32,
+        bloomThreshold: 0.82, bloomBlurRadius: 9,
+        vignetteIntensity: 0.40, vignettePower: 0.60,
+        shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 9.0)
+
+    /// 实验模板/分类 → 预设（逐场景调光分发，唯一映射处）
+    static func forExperiment(template: String, category: String,
+                              heating: Bool) -> ChemLightingPreset {
+        if category.contains("电化学") { return .electrochemistry }
+        switch template {
+        case "gasPrep": return .gas
+        case "heating", "flame": return .heating
+        case "titration", "calorimetry": return .titration
+        case "separation", "extraction", "distillation":
+            return .separation
+        case "rate", "equilibrium": return .equilibrium
+        default: return heating ? .heating : .bench
+        }
     }
 }
 
