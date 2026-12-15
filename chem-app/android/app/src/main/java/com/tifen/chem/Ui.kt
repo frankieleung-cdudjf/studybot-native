@@ -135,14 +135,14 @@ fun PressableCard(
 fun StaggeredIn(index: Int, content: @Composable () -> Unit) {
     var shown by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) {
-        delay((index.coerceAtMost(12) * 45).toLong())
+        delay((index.coerceAtMost(6) * 20).toLong())  // 短延迟防切页重影
         shown = true
     }
     val alpha by animateFloatAsState(
-        if (shown) 1f else 0f, tween(420), label = "stagAlpha"
+        if (shown) 1f else 0f, tween(220), label = "stagAlpha"
     )
     val offsetY by animateFloatAsState(
-        if (shown) 0f else 28f,
+        if (shown) 0f else 10f,
         spring(dampingRatio = 0.85f, stiffness = Spring.StiffnessLow),
         label = "stagOffset"
     )

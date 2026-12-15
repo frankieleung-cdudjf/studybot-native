@@ -268,7 +268,7 @@ fun Experiment3DScreen(id: String) {
     var zoom by remember { mutableFloatStateOf(1f) }
     var step by remember { mutableIntStateOf(0) }
     var playing by remember { mutableStateOf(false) }
-    var progress by remember { mutableFloatStateOf(0.15f) }
+    var progress by remember { mutableFloatStateOf(0.06f) }
     var showLabels by remember { mutableStateOf(true) }
     var autoRotate by remember { mutableStateOf(false) }
     var panTarget by remember { mutableStateOf(Vec3(0f, 0f, 0f)) }
@@ -292,18 +292,22 @@ fun Experiment3DScreen(id: String) {
         else -> "反应进度" to "${(progress * 100).toInt()}%"
     }
     fun syncProgress() {
-        progress = if (steps.size <= 1) 0.6f else 0.12f + 0.83f * step / (steps.size - 1)
+        // 跳步落到该步片段中段，播放从此处连续往下演（一条龙不回退）
+        progress = (step + 0.35f) / max(steps.size, 1)
     }
     LaunchedEffect(playing, speed) {
+        // 一条龙连续时间轴：60fps 按真实 dt 推进，progress 单调连续，
+        // 步骤由进度派生，液体/粒子/产物丝滑演化，绝不跳步回退。
+        var last = System.nanoTime()
         while (playing) {
-            delay(90)
-            progress += 0.012f * speed
-            if (progress >= 1f) {
-                if (step < steps.size - 1) {
-                    step += 1
-                    progress = step.toFloat() / max(steps.size, 1)
-                } else { progress = 1f; playing = false }
-            }
+            delay(16)
+            val now = System.nanoTime()
+            val dt = min((now - last) / 1e9f, 0.05f)
+            last = now
+            val duration = max(steps.size, 1) * 3.2f
+            progress = min(progress + dt * speed / duration, 1f)
+            step = min(steps.size - 1, (progress * max(steps.size, 1)).toInt())
+            if (progress >= 1f) playing = false
         }
     }
 

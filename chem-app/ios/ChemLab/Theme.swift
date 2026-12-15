@@ -15,30 +15,11 @@ enum Theme {
                        startPoint: .topLeading, endPoint: .bottomTrailing)
     }
 
-    /// 深色为深海墨绿底，浅色为薄荷白底（深色模式适配）
-    static var background: Color {
-        Color(UIColor { trait in
-            trait.userInterfaceStyle == .dark
-                ? UIColor(red: 0.02, green: 0.07, blue: 0.09, alpha: 1)
-                : UIColor(red: 0.94, green: 0.98, blue: 0.97, alpha: 1)
-        })
-    }
-
-    static var card: Color {
-        Color(UIColor { trait in
-            trait.userInterfaceStyle == .dark
-                ? UIColor(red: 0.06, green: 0.13, blue: 0.15, alpha: 1)
-                : UIColor.white
-        })
-    }
-
-    static var cardStroke: Color {
-        Color(UIColor { trait in
-            trait.userInterfaceStyle == .dark
-                ? UIColor.white.withAlphaComponent(0.09)
-                : UIColor.black.withAlphaComponent(0.06)
-        })
-    }
+    /// 全 App 锁定深色（preferredColorScheme(.dark) + UIUserInterfaceStyle=Dark），
+    /// 背景/卡片恒为深海墨绿，不随系统浅色洗白，保证深浅一致。
+    static let background = Color(red: 0.02, green: 0.07, blue: 0.09)
+    static let card = Color(red: 0.06, green: 0.13, blue: 0.15)
+    static let cardStroke = Color.white.opacity(0.09)
 
     static let corner: CGFloat = 20
 
@@ -120,10 +101,11 @@ struct StaggeredAppear: ViewModifier {
     func body(content: Content) -> some View {
         content
             .opacity(shown ? 1 : 0)
-            .offset(y: shown ? 0 : 18)
+            .offset(y: shown ? 0 : 8)
             .onAppear {
-                withAnimation(.spring(response: 0.55, dampingFraction: 0.82)
-                    .delay(Double(min(index, 14)) * 0.045)) {
+                // 短动画+小延迟：切 Tab 时不再与上一页叠成重影
+                withAnimation(.spring(response: 0.34, dampingFraction: 0.86)
+                    .delay(Double(min(index, 6)) * 0.02)) {
                     shown = true
                 }
             }
@@ -403,7 +385,7 @@ indirect enum ChemToken {
         var cur = ""
         for ch in t {
             cur.append(ch)
-            if "，。；：、,. ;:".contains(ch) || cur.count >= 12 {
+            if "，。；：、,. ;:".contains(ch) || cur.count >= 8 {
                 out.append(cur); cur = ""
             }
         }

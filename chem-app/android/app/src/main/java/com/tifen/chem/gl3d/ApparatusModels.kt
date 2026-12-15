@@ -1498,12 +1498,14 @@ fun buildExperimentScene(
         }
     }
 
-    // 步骤高亮环（地面，移动到当前仪器）
-    val ring = scene.add(MeshBuilder().apply {
-        torus(Vec3(0f, 0f, 0f), 0.85f, 0.035f, segIn = 72, tubeSegIn = 12)
-    }.build(), GlMaterial.emissiveOf(0xFBBF24, 1.6f).copy(),
-        Mat.compose(ty = -1.44f), -1, "highlightRing", Vec3(0f, -1.44f, 0f))
-    ring.material.castShadow = false
+    // 无高亮圆环/圆弧：物料流粒子由当前仪器连续流向主反应器（一条龙）
+    val flowParticles = (0 until 16).map {
+        scene.add(MeshBuilder().apply {
+            sphere(Vec3(0f, 0f, 0f), 0.055f, 20, 14)
+        }.build(), GlMaterial.emissiveOf(config.colorEnd, 1.1f).copy(),
+            Mat.compose(ty = -10f), -1, "flowParticle", Vec3(0f, -10f, 0f))
+            .also { item -> item.material.castShadow = false; item.visible = false }
+    }
 
     // 单场景面数统计（性能核对：OBJ 本体 + 程序化动态层）
     val totalFaces = scene.items.sumOf { it.mesh.indices.size / 3 }
@@ -1525,18 +1527,27 @@ fun buildExperimentScene(
             label.highlighted = label.compId == st.activeIndex
         }
         val active = comps.firstOrNull { it.id == st.activeIndex }
-        if (active != null) {
-            val pulse = 1f + 0.05f * sin(st.time * 4.2f)
-            ring.model = Mat.compose(
-                tx = active.pos.x, ty = -1.44f, tz = active.pos.z,
-                sx = active.scale * pulse, sy = 1f, sz = active.scale * pulse
-            )
-            ring.visible = true
-        } else {
-            ring.visible = false
+        val mainComp = comps.firstOrNull { it.isMain }
+        val flowing = active != null && mainComp != null && active.id != mainComp.id &&
+            st.progress > 0.02f && st.progress < 0.99f
+        flowParticles.forEachIndexed { i, node ->
+            node.visible = flowing
+            if (flowing && active != null && mainComp != null) {
+                val a = Vec3(active.pos.x, active.pos.y + 1.55f * active.scale, active.pos.z)
+                val b = Vec3(mainComp.pos.x, mainComp.pos.y + 1.85f * mainComp.scale, mainComp.pos.z)
+                val mid = Vec3((a.x + b.x) / 2, max(a.y, b.y) + 0.55f, (a.z + b.z) / 2)
+                val t = (st.time * 0.38f + i.toFloat() / flowParticles.size) % 1f
+                val u = 1f - t
+                val px = u * u * a.x + 2 * u * t * mid.x + t * t * b.x
+                val py = u * u * a.y + 2 * u * t * mid.y + t * t * b.y
+                val pz = u * u * a.z + 2 * u * t * mid.z + t * t * b.z
+                val s = 0.55f + 0.65f * sin(t * Math.PI.toFloat())
+                node.model = Mat.compose(tx = px, ty = py, tz = pz, sx = s, sy = s, sz = s)
+                node.sortCenter = Vec3(px, py, pz)
+            }
         }
         if (sc.pointLightPos != null) {
-            sc.pointLightIntensity = (2.2f + 0.7f * sin(st.time * 13f)) *
+            sc.pointLightIntensity = (2.2f + 0.25f * sin(st.time * 3.1f)) *
                 if (st.progress > 0.03f) 1f else 0.25f
         }
     }

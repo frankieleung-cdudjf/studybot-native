@@ -763,7 +763,7 @@ class GlEngine(private val context: Context) {
                 ParticleKind.CRYSTALS -> {
                     pos = Vec3(pos.x, o.y + r2 * em.rise * progress, pos.z)
                     size = em.size * (0.5f + progress * r3)
-                    alpha = 0.65f + 0.35f * sin(time * 3f + i * 1.7f)
+                    alpha = 0.82f + 0.13f * sin(time * 1.6f + i * 1.7f)
                     kind = 2f
                 }
                 ParticleKind.SPARKS -> {
@@ -785,7 +785,7 @@ class GlEngine(private val context: Context) {
                     val ang = r1 * 2f * PI.toFloat()
                     pos = Vec3(o.x + cos(ang) * em.spread, o.y + r2 * em.rise,
                         o.z + sin(ang) * em.spread)
-                    alpha = 0.55f + 0.45f * sin(time * 4f + i * 2.3f); kind = 2f
+                    alpha = 0.82f + 0.13f * sin(time * 1.8f + i * 2.3f); kind = 2f
                 }
                 ParticleKind.LAYERS -> {
                     pos = Vec3(pos.x, o.y + if (i % 2 == 0) r2 * em.rise * 0.4f

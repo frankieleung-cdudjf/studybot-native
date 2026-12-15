@@ -166,8 +166,8 @@ final class ExperimentSceneController: ChemSceneController {
     private let content = SCNNode()
     private var builds: [ComponentBuild] = []
     private var labels: [(SCNNode, Int, String)] = []
-    private var highlightRing: SCNNode!
-    private var ringMaterial: SCNMaterial!
+    private var highlightWeights: [Double] = []   // 仪器高亮权重（平滑交叉淡化，无圆环）
+    private var flowParticles: [SCNNode] = []     // 物料流粒子（当前仪器→主反应器）
     private var phenomenonSystems: [(SCNParticleSystem, CGFloat)] = []
     private var phenomenonColorSystems: [SCNParticleSystem] = []
     private var electrons: [SCNNode] = []
@@ -216,16 +216,24 @@ final class ExperimentSceneController: ChemSceneController {
             content.addChildNode(label)
             labels.append((label, comp.id, comp.name))
         }
-        // 步骤高亮环
-        ringMaterial = Chem3D.clone(Chem3D.colorMaterial(Chem3D.amberHex, roughness: 0.4,
-                                                         alpha: 0.9, emissive: 1.2))
-        ringMaterial.blendMode = .alpha
-        ringMaterial.writesToDepthBuffer = false
-        highlightRing = NodeKit.node(GeoCache.torus(ring: 1, pipe: 0.035), ringMaterial,
-                                     at: Vec3(x: 0, y: -1.42, z: 0), castShadow: false)
-        highlightRing.eulerAngles = v3(.pi / 2, 0, 0)
-        highlightRing.renderingOrder = 30
-        content.addChildNode(highlightRing)
+        // 无高亮圆环/圆弧：当前仪器只靠材质辉光平滑淡入淡出指示
+        highlightWeights = Array(repeating: 0, count: builds.count)
+        for b in builds {
+            for (mat, _) in b.materials {
+                mat.emission.contents = uiColor(Chem3D.amberHex)
+                mat.emission.intensity = 0
+            }
+        }
+        // 物料流粒子：一条龙演化时物料由当前仪器连续流向主反应器
+        for _ in 0..<16 {
+            let s = NodeKit.node(GeoCache.sphere(radius: 0.055, segments: 20),
+                                 Chem3D.clone(Chem3D.colorMaterial(
+                                    config.colorEnd, roughness: 0.3, emissive: 0.85)),
+                                 at: Vec3(x: 0, y: -10, z: 0), castShadow: false)
+            s.isHidden = true
+            content.addChildNode(s)
+            flowParticles.append(s)
+        }
         buildConnections(comps: comps)
         buildPhenomenon()
         buildElectroFlow()
@@ -494,40 +502,48 @@ final class ExperimentSceneController: ChemSceneController {
         // 标签显隐 + 步骤高亮切换
         for (label, _, _) in labels { label.isHidden = !showLabels }
         if activeIndex != self.activeIndex {
-            if builds.indices.contains(self.activeIndex) {
-                for (mat, _) in builds[self.activeIndex].materials {
-                    mat.emission.intensity = 0
-                }
-            }
             self.activeIndex = activeIndex
             for (label, id, name) in labels {
                 if let geo = label.geometry {
                     geo.materials = [LabelKit.plateMaterial(name, active: id == activeIndex)]
                 }
             }
-            if builds.indices.contains(activeIndex) {
-                let comp = builds[activeIndex].comp
-                highlightRing.position = v3(comp.pos.x, -1.42, comp.pos.z)
-                let r = 0.98 * comp.scale
-                highlightRing.scale = v3(r, r, r)
-                for (mat, _) in builds[activeIndex].materials {
-                    mat.emission.contents = uiColor(Chem3D.amberHex)
-                }
-            }
         }
     }
 
     override func tick(time: Double, dt: Double) {
-        // 步骤高亮 emissive 脉冲 + 高亮环呼吸
-        if builds.indices.contains(activeIndex) {
-            let pulse = 0.30 + 0.24 * sin(time * 4.2)
-            for (mat, weight) in builds[activeIndex].materials {
-                mat.emission.intensity = CGFloat(pulse * weight)
+        // 仪器高亮平滑交叉淡化（恒定辉光，不脉冲、不闪烁、无圆环）
+        if highlightWeights.count == builds.count {
+            let k = min(1, dt * 5)
+            for i in builds.indices {
+                let target = i == activeIndex ? 1.0 : 0.0
+                highlightWeights[i] += (target - highlightWeights[i]) * k
+                for (mat, weight) in builds[i].materials {
+                    mat.emission.intensity = CGFloat(0.30 * highlightWeights[i] * weight)
+                }
             }
-            let comp = builds[activeIndex].comp
-            let r = 0.98 * comp.scale * (1 + 0.045 * sin(time * 4.2))
-            highlightRing.scale = v3(r, r, r)
-            ringMaterial.transparency = CGFloat(0.72 + 0.28 * sin(time * 4.2))
+        }
+        // 物料一条龙：粒子由当前仪器连续流向主反应器（无弧线轨迹绘制）
+        if let main = mainBuild, builds.indices.contains(activeIndex) {
+            let from = builds[activeIndex].comp
+            let to = main.comp
+            let flowing = from.id != to.id && progress > 0.02 && progress < 0.99
+            let a = Vec3(x: from.pos.x, y: from.pos.y + 1.55 * from.scale, z: from.pos.z)
+            let b = Vec3(x: to.pos.x, y: to.pos.y + 1.85 * to.scale, z: to.pos.z)
+            let mid = Vec3(x: (a.x + b.x) / 2, y: max(a.y, b.y) + 0.55, z: (a.z + b.z) / 2)
+            for (i, node) in flowParticles.enumerated() {
+                node.isHidden = !flowing
+                guard flowing else { continue }
+                let t = (time * 0.38 + Double(i) / Double(flowParticles.count))
+                    .truncatingRemainder(dividingBy: 1)
+                let u = 1 - t
+                node.position = v3(u * u * a.x + 2 * u * t * mid.x + t * t * b.x,
+                                   u * u * a.y + 2 * u * t * mid.y + t * t * b.y,
+                                   u * u * a.z + 2 * u * t * mid.z + t * t * b.z)
+                let s = 0.55 + 0.65 * sin(t * .pi)
+                node.scale = v3(s, s, s)
+                node.opacity = CGFloat(sin(t * .pi))
+            }
         }
         for b in builds {
             b.flame?.flicker(time: time, phase: Double(b.comp.id) * 1.7)
@@ -545,7 +561,7 @@ final class ExperimentSceneController: ChemSceneController {
             }
         }
         if let light = sparkLight?.light {
-            light.intensity = CGFloat(10 + 22 * progress * (0.7 + 0.3 * sin(time * 17)))
+            light.intensity = CGFloat(10 + 22 * progress * (0.88 + 0.12 * sin(time * 3.1)))
         }
         // 电子沿导线、离子向两极迁移
         if let main = mainBuild, !electrons.isEmpty {
@@ -741,24 +757,13 @@ final class MoleculeSceneController: ChemSceneController {
                     mat.emission.intensity = 0.05
                 }
             }
-            if let s = selected, model.atoms.indices.contains(s) {
-                let atom = model.atoms[s]
-                selectionRing.position = v3(atom.pos)
-                let r = atomRadius(atom.el, mode: mode) + 0.17
-                selectionRing.scale = v3(r, r, r)
-                selectionRing.isHidden = false
-            } else {
-                selectionRing.isHidden = true
-            }
+            // 选中只靠原子辉光（上方 emission），不画圆环/圆弧
+            selectionRing.isHidden = true
         }
     }
 
     override func tick(time: Double, dt: Double) {
-        if let s = selected, model.atoms.indices.contains(s), !selectionRing.isHidden {
-            let base = atomRadius(model.atoms[s].el, mode: mode) + 0.17
-            let r = base * (1 + 0.07 * sin(time * 4.5))
-            selectionRing.scale = v3(r, r, r)
-        }
+        // 无圆环脉冲：选中辉光恒定，不闪烁
     }
 
     /// 点选原子（hitTest 真 3D 球体）

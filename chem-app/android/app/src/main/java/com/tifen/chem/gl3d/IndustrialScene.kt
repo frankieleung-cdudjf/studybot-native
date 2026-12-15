@@ -460,18 +460,12 @@ fun buildIndustrialScene(theme: IndustrialTheme): GlScene {
         for ((core, step) in glowCores) {
             val active = step == st.activeIndex
             core.material.emissiveIntensity =
-                (if (active) 1.5f + 0.45f * sin(st.time * 4.5f) else 0.75f) *
-                    reveal(step)
+                (if (active) 1.5f else 0.75f) * reveal(step)
         }
         val active = st.activeIndex.coerceIn(0, n - 1)
-        val pulse = 1f + 0.05f * sin(st.time * 4.2f)
-        highlightRing.model = Mat.compose(
-            tx = stationX(active), ty = IND_BASE_Y + 0.06f, tz = 0f,
-            sx = pulse, sy = 1f, sz = pulse
-        )
-        highlightRing.visible = reveal(active) > 0.2f
+        highlightRing.visible = false   // 无高亮圆环/圆弧闪烁
         sc.pointLightPos = Vec3(stationX(active), stationTops[active].y + 1.15f, 1.1f)
-        sc.pointLightIntensity = 1.7f + 0.5f * sin(st.time * 3.1f)
+        sc.pointLightIntensity = 1.85f
     }
     return scene
 }

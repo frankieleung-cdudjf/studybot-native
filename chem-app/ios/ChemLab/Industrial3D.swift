@@ -630,13 +630,11 @@ final class IndustrialSceneController: ChemSceneController {
             units[i].node.opacity = CGFloat(min(max(r, 0), 1))
             units[i].node.position.y = Float(-1.45 - (1 - min(max(r, 0), 1)) * 0.55)
             units[i].node.isHidden = r < 0.01
-            // 当前步辉光脉冲
+            // 当前步恒定辉光（无圆环脉冲/闪烁），随生成进度平滑淡入
             let isCurrent = i == current && r > 0.55
-            let pulse = isCurrent
-                ? 0.55 + 0.35 * sin(time * 4.2) : 0
-            units[i].glowMaterial.transparency = CGFloat(pulse)
-            let glowScale = isCurrent ? 1 + 0.05 * sin(time * 4.2) : 1
-            units[i].glow.scale = v3(glowScale, glowScale, glowScale)
+            let glowAlpha = isCurrent ? 0.42 * min(max((r - 0.55) / 0.45, 0), 1) : 0
+            units[i].glowMaterial.transparency = CGFloat(glowAlpha)
+            units[i].glow.scale = v3(1, 1, 1)
             // 液位随进料量变化
             if let liquid = units[i].liquid {
                 let level = 0.45 + 0.75 * params.feed

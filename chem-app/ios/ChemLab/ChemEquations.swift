@@ -111,21 +111,49 @@ struct EquationText: View {
     var body: some View {
         let p = EquationParser.parse(equation: item.equation, condition: item.condition)
         let size = min(fontSize * scale, fontSize * 1.5)
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(alignment: .center, spacing: 8) {
+        // 杜绝横向滚动藏尾（曾出现 2NaCl 只露 2Na）：先逐级缩字号适宽，
+        // 仍放不下则等号后换行，方程式永远完整可见、不截断。
+        ViewThatFits(in: .horizontal) {
+            equationRow(p, size: size)
+            equationRow(p, size: size * 0.88)
+            equationRow(p, size: size * 0.76)
+            equationRow(p, size: size * 0.66)
+            VStack(alignment: .leading, spacing: 4) {
                 Text(p.left)
-                    .font(.system(size: size, weight: .semibold, design: .rounded))
-                equalsSign(condition: p.condition, reversible: p.reversible, size: size)
-                if !p.right.isEmpty {
-                    Text(p.right)
-                        .font(.system(size: size, weight: .semibold, design: .rounded))
+                    .font(.system(size: size * 0.82, weight: .semibold, design: .rounded))
+                    .fixedSize(horizontal: false, vertical: true)
+                HStack(alignment: .center, spacing: 8) {
+                    equalsSign(condition: p.condition, reversible: p.reversible,
+                               size: size * 0.82)
+                    if !p.right.isEmpty {
+                        Text(p.right)
+                            .font(.system(size: size * 0.82, weight: .semibold,
+                                          design: .rounded))
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
             }
-            .padding(.vertical, 2)
-            .fixedSize(horizontal: true, vertical: false)
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .combine)
         .accessibilityLabel(accessibilityText(p))
+    }
+
+    private func equationRow(_ p: EquationParser.Parsed, size: CGFloat) -> some View {
+        HStack(alignment: .center, spacing: 8) {
+            Text(p.left)
+                .font(.system(size: size, weight: .semibold, design: .rounded))
+                .lineLimit(1)
+            equalsSign(condition: p.condition, reversible: p.reversible, size: size)
+            if !p.right.isEmpty {
+                Text(p.right)
+                    .font(.system(size: size, weight: .semibold, design: .rounded))
+                    .lineLimit(1)
+            }
+        }
+        .padding(.vertical, 2)
+        .fixedSize(horizontal: true, vertical: false)
     }
 
     private func accessibilityText(_ p: EquationParser.Parsed) -> String {

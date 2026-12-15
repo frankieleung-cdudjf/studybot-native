@@ -135,10 +135,9 @@ fun buildMoleculeScene(
         if (sel in model.atoms.indices) {
             val atom = model.atoms[sel]
             val r = atomRadius(atom.el, mode) * 1.22f
-            val pulse = 1f + 0.04f * kotlin.math.sin(st.time * 4.5f)
             shell.model = Mat.compose(
                 tx = atom.x, ty = atom.y, tz = atom.z,
-                sx = r * pulse, sy = r * pulse, sz = r * pulse
+                sx = r, sy = r, sz = r
             )
             shell.sortCenter = atom.pos
             shell.visible = true

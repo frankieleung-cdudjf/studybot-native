@@ -207,10 +207,9 @@ void main() {
 
     vec3 color = Lo + uEmissive * uEmissiveIntensity;
 
-    // 步骤高亮脉冲
+    // 步骤高亮恒定辉光（不脉冲、不闪烁）
     if (uHighlight > 0.001) {
-        float pulse = 0.55 + 0.45 * sin(uTime * 4.2);
-        color += vec3(1.0, 0.62, 0.12) * uHighlight * pulse * 0.35;
+        color += vec3(1.0, 0.62, 0.12) * uHighlight * 0.22;
     }
 
     // 玻璃：菲涅尔决定不透明度，边缘与掠射角更实

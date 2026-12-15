@@ -100,7 +100,7 @@ struct Experiment3DView: View {
     @State private var isActive = false
     @State private var step = 0
     @State private var playing = false
-    @State private var progress = 0.15
+    @State private var progress = 0.06
     @State private var showLabels = true
     @State private var autoRotate = false
     @State private var param: Double = 0
@@ -204,17 +204,21 @@ struct Experiment3DView: View {
         .onDisappear { isActive = false }
         .fullScreenCover(isPresented: $fullscreen) { fullscreenView }
         .task(id: playing) {
+            // 一条龙连续时间轴：60fps 按真实 dt 推进，progress 全程单调连续，
+            // 步骤由进度派生，液体/粒子/产物随之丝滑演化，绝不跳步回退。
             guard playing else { return }
+            var last = Date()
             while playing && !Task.isCancelled {
-                try? await Task.sleep(nanoseconds: 90_000_000)
-                progress += 0.012 * speed
-                if progress >= 1 {
-                    progress = 1
-                    if step < steps.count - 1 {
-                        step += 1
-                        progress = Double(step) / Double(max(steps.count, 1))
-                    } else { playing = false }
-                }
+                try? await Task.sleep(nanoseconds: 16_666_667)
+                let now = Date()
+                let dt = min(now.timeIntervalSince(last), 0.05)
+                last = now
+                guard playing else { break }
+                let duration = Double(max(steps.count, 1)) * 3.2
+                progress = min(progress + dt * speed / duration, 1)
+                step = min(steps.count - 1,
+                           Int(progress * Double(max(steps.count, 1))))
+                if progress >= 1 { playing = false }
             }
         }
     }
@@ -290,8 +294,8 @@ struct Experiment3DView: View {
                 Spacer()
                 Button {
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
-                        if !playing, step >= steps.count - 1, progress >= 1 {
-                            step = 0; syncProgress()
+                        if !playing, progress >= 1 {
+                            step = 0; progress = 0
                         }
                         playing.toggle()
                     }
@@ -418,7 +422,8 @@ struct Experiment3DView: View {
     }
 
     private func syncProgress() {
-        progress = steps.count <= 1 ? 0.6 : 0.12 + 0.83 * Double(step) / Double(steps.count - 1)
+        // 跳步落到该步片段中段，播放时从此处连续往下演（一条龙不回退）
+        progress = (Double(step) + 0.35) / Double(max(steps.count, 1))
     }
 }
 

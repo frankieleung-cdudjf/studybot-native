@@ -71,6 +71,5 @@ struct RootView: View {
         .tint(Theme.teal)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)
-        .animation(.spring(response: 0.45, dampingFraction: 0.85), value: tab)
     }
 }

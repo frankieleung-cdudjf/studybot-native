@@ -6,6 +6,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -55,7 +56,7 @@ import androidx.core.view.WindowInsetsControllerCompat
  *    + 左侧周期标头（一~七），镧系/锕系单独两行置于主表下方（57–71 / 89–103 占位格）。
  *  - 分区配色同人教版课本逻辑：主族、副族、VIII 族、过渡元素区、镧系、锕系、
  *    卤素、稀有气体、类金属（金属/非金属分界阶梯）分别着色，深色主题下提亮保证可读。
- *  - 进入自动横屏 + 全屏（隐藏系统栏），退出页面恢复竖屏与系统栏；可手动切回竖屏。
+ *  - 默认竖屏（点 Tab 不自动旋转/全屏），点「横屏」按钮才横屏全屏，再点切回竖屏。
  *  - 功能工具栏可折叠：收起时仅右上角小按钮，不遮挡表格。
  *  - 递变规律开关：金属性/非金属性、还原性/氧化性、原子半径、电负性、第一电离能
  *    色阶叠加 + 方向箭头与规律说明开关；点元素进详情。
@@ -235,8 +236,8 @@ private fun scaleColor(t: Float): Color {
 // ---------- 横屏全屏 ----------
 
 /**
- * 进入周期表自动横屏+全屏，退出恢复。
- * landscape=false 时恢复竖屏（用户手动切回），页面销毁一律恢复。
+ * 仅用户点「横屏」后才横屏+全屏；默认竖屏不自动旋转。
+ * landscape=false 恢复竖屏与系统栏，页面销毁一律恢复。
  */
 @Composable
 private fun LandscapeFullscreen(enabled: Boolean) {
@@ -251,14 +252,14 @@ private fun LandscapeFullscreen(enabled: Boolean) {
                     WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
                 controller.hide(WindowInsetsCompat.Type.systemBars())
             } else {
-                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
                 WindowCompat.getInsetsController(activity.window, activity.window.decorView)
                     .show(WindowInsetsCompat.Type.systemBars())
             }
         }
         onDispose {
             if (activity != null) {
-                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
                 WindowCompat.getInsetsController(activity.window, activity.window.decorView)
                     .show(WindowInsetsCompat.Type.systemBars())
             }
@@ -275,8 +276,8 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
     var trend by remember { mutableStateOf(PeriodicTrend.NONE) }
     var showScale by remember { mutableStateOf(true) }
     var showArrows by remember { mutableStateOf(true) }
-    var toolbarExpanded by remember { mutableStateOf(true) }
-    var landscape by remember { mutableStateOf(true) }
+    var toolbarExpanded by remember { mutableStateOf(false) }
+    var landscape by remember { mutableStateOf(false) }   // 默认竖屏
     LandscapeFullscreen(landscape)
 
     val elements = ChemData.elements
@@ -294,13 +295,29 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
         } else {
             // 表格主体占满全屏，工具栏悬浮其上（收起不遮表）
             BoxWithConstraints(Modifier.fillMaxSize().padding(horizontal = 6.dp, vertical = 4.dp)) {
-                // 19 列（周期标头+18 族）× 约 10.6 行（族标头+7 周期+间隔+镧锕 2 行）
-                val cellByWidth = maxWidth / 19f
-                val cellByHeight = maxHeight / 10.6f
-                val cell = if (cellByWidth < cellByHeight) cellByWidth else cellByHeight
-                Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    PeriodicGrid(elements, matched, trend, showScale, showArrows, cell) { z ->
-                        navigate(Route.ElementDetail(z))
+                if (maxWidth > maxHeight) {
+                    // 横屏：19 列 × 约 10.6 行一屏适宽适高，不裁切不错位
+                    val cellByWidth = maxWidth / 19f
+                    val cellByHeight = maxHeight / 10.6f
+                    val cell = if (cellByWidth < cellByHeight) cellByWidth else cellByHeight
+                    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                        PeriodicGrid(elements, matched, trend, showScale, showArrows, cell) { z ->
+                            navigate(Route.ElementDetail(z))
+                        }
+                    }
+                } else {
+                    // 竖屏默认：格宽保底可读（约屏宽 1/12），双向滚动看全表，
+                    // 不把 19 列硬挤进竖屏导致字被裁；点「横屏」一屏看全。
+                    val cell = maxWidth / 12f
+                    Box(
+                        Modifier.fillMaxSize()
+                            .horizontalScroll(rememberScrollState())
+                            .verticalScroll(rememberScrollState())
+                            .padding(top = 56.dp)
+                    ) {
+                        PeriodicGrid(elements, matched, trend, showScale, showArrows, cell) { z ->
+                            navigate(Route.ElementDetail(z))
+                        }
                     }
                 }
             }
@@ -339,7 +356,7 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
                     verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     ToggleChip("色阶叠加", showScale) { showScale = !showScale }
                     ToggleChip("递变箭头", showArrows) { showArrows = !showArrows }
-                    ToggleChip(if (landscape) "横屏全屏中 · 切竖屏" else "切横屏全屏", landscape) {
+                    ToggleChip(if (landscape) "竖屏" else "横屏", landscape) {
                         landscape = !landscape
                     }
                 }
@@ -383,8 +400,23 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
                 }
             }
         } else {
+            Row(
+                Modifier.align(Alignment.TopEnd).padding(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Box(
+                    Modifier.clip(CircleShape)
+                        .background(Palette.BgDeep.copy(alpha = 0.88f))
+                        .border(1.dp, Palette.Stroke, CircleShape)
+                        .clickable { landscape = !landscape }
+                        .padding(horizontal = 16.dp, vertical = 11.dp)
+                ) {
+                    Text(if (landscape) "竖屏" else "横屏", color = Palette.Teal,
+                        fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                        maxLines = 1, softWrap = false)
+                }
             Box(
-                Modifier.align(Alignment.TopEnd).padding(12.dp).clip(CircleShape)
+                Modifier.clip(CircleShape)
                     .background(Palette.BgDeep.copy(alpha = 0.88f))
                     .border(1.dp, Palette.Stroke, CircleShape)
                     .clickable { toolbarExpanded = true }
@@ -392,6 +424,7 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
             ) {
                 Text("工具 ▾", color = Palette.Teal, fontSize = 13.sp,
                     fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
+            }
             }
         }
     }

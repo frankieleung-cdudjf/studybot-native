@@ -6,7 +6,7 @@ import SwiftUI
 //      + 左侧周期标头（一至七周期）+ s / d / ds / p / f 分区带
 //      + 镧系（57–71）、锕系（89–103）下方两行，57/89 位占位格与课本一致。
 // 配色：主族 / 副族（过渡）/ 镧锕系分区配色，类金属描边示金属—非金属分界线。
-// 横屏：进入请求横屏全屏（隐藏 Tab 栏），退出恢复竖屏；功能按钮可折叠展开。
+// 横屏：默认竖屏（点 Tab 不自动旋转/全屏），点「横屏」按钮才横屏全屏，再点切回竖屏。
 // 递变：金属性/非金属性、还原性/氧化性、原子半径、电负性、第一电离能
 //      五种开关，色阶叠加 + 箭头方向说明 + 格内数值。点元素看详情。
 
@@ -149,7 +149,7 @@ struct PeriodicTableView: View {
     @State private var legendFilter: String? = nil
     @State private var trend: PeriodicTrend = .none
     @State private var panelExpanded = false
-    @State private var isFullscreen = true
+    @State private var isLandscape = false   // 默认竖屏，用户点按钮才横屏
     @State private var zoom: CGFloat = 1
 
     private let spacing: CGFloat = 3
@@ -194,7 +194,7 @@ struct PeriodicTableView: View {
                     if panelExpanded { controlPanel }
                     if trend != .none { trendBanner }
                     ScrollView([.horizontal, .vertical], showsIndicators: true) {
-                        table(width: geo.size.width)
+                        table(width: geo.size.width, height: geo.size.height)
                             .padding(10)
                     }
                 }
@@ -204,7 +204,7 @@ struct PeriodicTableView: View {
         .pageBackground()
         .navigationTitle("元素周期表")
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar(isFullscreen ? .hidden : .visible, for: .tabBar)
+        .toolbar(isLandscape ? .hidden : .visible, for: .tabBar)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 HStack(spacing: 4) {
@@ -219,27 +219,36 @@ struct PeriodicTableView: View {
                             .frame(minHeight: 44)
                     }
                     .accessibilityLabel(panelExpanded ? "收起功能按钮" : "展开功能按钮")
-                    Button {
-                        withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
-                            isFullscreen.toggle()
-                        }
-                    } label: {
-                        Image(systemName: isFullscreen
-                              ? "arrow.down.right.and.arrow.up.left"
-                              : "arrow.up.left.and.arrow.down.right")
-                            .frame(width: 44, height: 44)
+                    Button { toggleLandscape() } label: {
+                        Label(isLandscape ? "竖屏" : "横屏",
+                              systemImage: isLandscape
+                                ? "rectangle.portrait"
+                                : "rectangle.landscape.rotate")
+                            .font(.subheadline.weight(.bold))
+                            .frame(minHeight: 44)
                     }
-                    .accessibilityLabel(isFullscreen ? "退出全屏" : "全屏观看")
+                    .accessibilityLabel(isLandscape ? "切回竖屏" : "横屏观看周期表")
                 }
             }
         }
-        .onAppear { Orientation.request(.landscape) }
-        .onDisappear { Orientation.request(.portrait) }
+        // 默认竖屏：进入不自动旋转；离开一律恢复竖屏并复位状态
+        .onAppear { if !isLandscape { Orientation.request(.portrait) } }
+        .onDisappear {
+            isLandscape = false
+            Orientation.request(.portrait)
+        }
         .sheet(item: $selected) { element in
             ElementDetailView(element: element)
                 .presentationDetents([.medium, .large])
                 .presentationDragIndicator(.visible)
         }
+    }
+
+    private func toggleLandscape() {
+        withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
+            isLandscape.toggle()
+        }
+        Orientation.request(isLandscape ? .landscape : .portrait)
     }
 
     // MARK: 可折叠功能面板
@@ -287,7 +296,7 @@ struct PeriodicTableView: View {
                 .font(.subheadline.weight(.bold)).foregroundStyle(Theme.teal)
                 .frame(minWidth: 52, minHeight: 44)
                 Text(query.isEmpty && legendFilter == nil
-                     ? "\(store.elements.count) 种元素 · 横屏观看，点元素看详情"
+                     ? "\(store.elements.count) 种元素 · 点「横屏」看全表，点元素看详情"
                      : "高亮 \(matchCount) 种元素")
                     .font(.footnote).foregroundStyle(.secondary)
                     .lineLimit(1)
@@ -346,6 +355,20 @@ struct PeriodicTableView: View {
     }
 
     private var floatingButtons: some View {
+        HStack(spacing: 10) {
+            Button { toggleLandscape() } label: {
+                Label(isLandscape ? "竖屏" : "横屏",
+                      systemImage: isLandscape
+                        ? "rectangle.portrait" : "rectangle.landscape.rotate")
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 16)
+                    .frame(minHeight: 48)
+                    .background(Theme.deepTeal, in: Capsule())
+                    .shadow(color: .black.opacity(0.25), radius: 10, x: 0, y: 4)
+            }
+            .buttonStyle(PressableStyle(scale: 0.94))
+            .accessibilityLabel(isLandscape ? "切回竖屏" : "横屏观看周期表")
         Button {
             withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
                 panelExpanded.toggle()
@@ -361,8 +384,10 @@ struct PeriodicTableView: View {
                 .shadow(color: .black.opacity(0.25), radius: 10, x: 0, y: 4)
         }
         .buttonStyle(PressableStyle(scale: 0.94))
-        .padding(16)
         .accessibilityLabel(panelExpanded ? "收起功能按钮" : "展开功能按钮")
+        }
+        .padding(16)
+        .padding(.bottom, isLandscape ? 0 : 8)
     }
 
     // MARK: 递变箭头说明条 + 色阶图例
@@ -405,10 +430,16 @@ struct PeriodicTableView: View {
 
     // MARK: 课本表格（族标头 + 周期标头 + 分区带 + 元素格）
 
-    private func table(width: CGFloat) -> some View {
-        // 适宽：周期标头窄列 + 18 列元素格；zoom 放大后双向滚动
+    private func table(width: CGFloat, height: CGFloat) -> some View {
+        // 适宽精确扣除：滚动区 padding 20 + 卡片 padding 16 + 标头 + 18 道间距，
+        // 杜绝横屏时整表宽于屏幕、左右裁切错位。竖屏格宽保底 34 可横滑，
+        // 横屏再按高度封顶，整表一屏看全。
         let headerW: CGFloat = 34
-        let fitCell = max(30, (width - 20 - headerW - spacing * 18) / 18)
+        let fitByWidth = (width - 36 - headerW - spacing * 18) / 18
+        let isWide = width > height
+        let fitByHeight = (height - 150) / (10 * 1.18 + 2)
+        let fitCell = isWide ? min(fitByWidth, max(fitByHeight, 24))
+                             : max(fitByWidth, 34)
         let cellW = fitCell * zoom
         let cellH = cellW * 1.18
         let map = byPosition

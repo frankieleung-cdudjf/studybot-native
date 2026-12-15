@@ -6,13 +6,9 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.AnimatedContent
-import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
-import androidx.compose.animation.scaleIn
-import androidx.compose.animation.slideInHorizontally
-import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -188,13 +184,8 @@ fun ChemApp() {
             AnimatedContent(
                 targetState = current,
                 transitionSpec = {
-                    (fadeIn(tween(280)) +
-                        slideInHorizontally(spring(stiffness = 320f)) { it / 6 } +
-                        scaleIn(initialScale = 0.985f, animationSpec = tween(280)))
-                        .togetherWith(
-                            fadeOut(tween(200)) +
-                                slideOutHorizontally(tween(240)) { -it / 8 }
-                        )
+                    // 短淡入、无滑动缩放叠加：切页不再两页重影
+                    fadeIn(tween(160)).togetherWith(fadeOut(tween(90)))
                 },
                 label = "pageTransition"
             ) { route ->

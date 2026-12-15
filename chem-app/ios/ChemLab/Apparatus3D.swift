@@ -152,7 +152,7 @@ final class FlameHandle {
     /// 焰芯抖动（渲染循环调用）
     func flicker(time: Double, phase: Double) {
         guard !core.isHidden else { return }
-        let f = 1 + 0.10 * sin(time * 11 + phase) + 0.05 * sin(time * 23 + phase * 2)
+        let f = 1 + 0.045 * sin(time * 5.5 + phase) + 0.02 * sin(time * 9 + phase * 2)  // 火焰柔和摆动，不闪烁
         let s = core.scale.x
         core.scale = SCNVector3(s, s * Float(f), s)
         core.eulerAngles = v3(0.03 * sin(time * 7 + phase), 0, 0.05 * sin(time * 9 + phase))
