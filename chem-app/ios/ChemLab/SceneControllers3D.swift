@@ -173,6 +173,11 @@ final class ExperimentSceneController: ChemSceneController {
     private var electrons: [SCNNode] = []
     private var ions: [(SCNNode, Bool, Double, Double)] = []
     private var wireMaterial: SCNMaterial?
+    private var wireMaterials: [SCNMaterial] = []
+    private var labelLeaderNodes: [SCNNode] = []
+    /// 逐场景手工组装计划（SceneAssembly 注册表）：布局/真连接/标签引线/取景
+    private var assembly = SceneAssemblyPlan()
+    private var electronPathPoints: [Vec3] = []
     /// 电化学相位：断开导线冻结、充/放电（反接）反向，粒子流向随之反转/停止
     private var electroPhase = 0.0
     private var electroReversed = false
@@ -206,20 +211,56 @@ final class ExperimentSceneController: ChemSceneController {
         addLabSet(to: world)
         world.addChildNode(content)
         rotateNode = content
-        let comps = buildSceneComponents(item)
+        var comps = buildSceneComponents(item)
+        // 手工组装计划覆盖散布布局：位置/缩放/朝向逐件按注册表
+        assembly = SceneAssembly.plan(item: item, config: config, comps: comps)
+        defaultAzimuth = assembly.cameraAzimuth
+        defaultElevation = assembly.cameraElevation
+        defaultDistance = assembly.cameraDistance
+        for i in comps.indices {
+            if let p = assembly.placements[comps[i].id] {
+                comps[i].pos = p.pos
+                comps[i].scale = p.scale
+            }
+        }
         let liquidHex = lerpHex(config.colorStart, config.colorEnd, progress)
         for comp in comps {
             let b = ApparatusFactory.build(
                 comp, liquidHex: comp.isMain ? liquidHex : config.colorStart,
-                heating: heating)
+                heating: heating, assembled: true)
+            if let p = assembly.placements[comp.id] {
+                let xyz = p.resolvedScaleXYZ
+                b.root.scale = v3(xyz.x, xyz.y, xyz.z)
+                b.root.eulerAngles = v3(p.pitch, p.yaw, p.roll)
+                b.root.isHidden = p.hidden
+            }
             content.addChildNode(b.root)
             builds.append(b)
-            let label = LabelKit.plateNode(comp.name, active: false, height: 0.30)
-            label.position = v3(comp.pos.x,
-                                comp.pos.y + (b.height + 0.34) * comp.scale,
-                                comp.pos.z)
-            content.addChildNode(label)
-            labels.append((label, comp.id, comp.name))
+        }
+        // 克隆件（第二根石墨电极 / 盐桥第二烧杯）：共享几何材质，独立放置
+        for clone in assembly.clones {
+            guard let src = builds.first(where: { $0.comp.id == clone.sourceId })
+            else { continue }
+            let node = src.root.clone()
+            let p = clone.placement
+            node.position = v3(p.pos)
+            let xyz = p.resolvedScaleXYZ
+            node.scale = v3(xyz.x, xyz.y, xyz.z)
+            node.eulerAngles = v3(p.pitch, p.yaw, p.roll)
+            node.isHidden = p.hidden
+            content.addChildNode(node)
+            if let text = clone.labelText, let anchor = clone.labelAnchor,
+               let plate = clone.labelPlate {
+                addLabelPlate(text: text, compId: clone.sourceId,
+                              anchor: anchor, plate: plate)
+            }
+        }
+        // 标签牌 + 细引线指向部件锚点（不堆在模型上）
+        for label in assembly.labels {
+            guard let comp = comps.first(where: { $0.id == label.compId })
+            else { continue }
+            addLabelPlate(text: comp.name, compId: comp.id,
+                          anchor: label.anchor, plate: label.plate)
         }
         // 无高亮圆环/圆弧：当前仪器只靠材质辉光平滑淡入淡出指示
         highlightWeights = Array(repeating: 0, count: builds.count)
@@ -244,45 +285,86 @@ final class ExperimentSceneController: ChemSceneController {
         buildElectroFlow()
     }
 
+    /// 标签牌 + 引线（细线 + 锚点小球），显隐随 showLabels
+    private func addLabelPlate(text: String, compId: Int,
+                               anchor: Vec3, plate: Vec3) {
+        let label = LabelKit.plateNode(text, active: false, height: 0.26)
+        label.position = v3(plate)
+        content.addChildNode(label)
+        labels.append((label, compId, text))
+        let leaderMat = Chem3D.clone(Chem3D.colorMaterial(
+            Chem3D.mintHex, roughness: 0.5, alpha: 0.75, emissive: 0.55))
+        leaderMat.writesToDepthBuffer = false
+        let leader = NodeKit.cylinderBetween(anchor, plate, radius: 0.011,
+                                             mat: leaderMat, radial: 10)
+        leader.castsShadow = false
+        leader.renderingOrder = 38
+        content.addChildNode(leader)
+        labelLeaderNodes.append(leader)
+        let dot = NodeKit.node(GeoCache.sphere(radius: 0.032, segments: 16),
+                               leaderMat, at: anchor, castShadow: false)
+        dot.renderingOrder = 38
+        content.addChildNode(dot)
+        labelLeaderNodes.append(dot)
+    }
+
+    /// 真连接渲染：导线/导管/支架端点全部来自组装计划锚点，不悬空不散布
     private func buildConnections(comps: [SceneComponent]) {
-        guard let main = comps.first(where: { $0.isMain }) else { return }
-        let glassMat = Chem3D.clone(Chem3D.material("glass"))
-        if ["gasPrep", "distillation", "extraction"].contains(config.template) {
-            let target = comps.first(where: { ($0.kind == .gasJar || $0.kind == .conical) && !$0.isMain })
-                ?? comps.last
-            if let t = target, t.id != main.id {
-                let start = Vec3(x: main.pos.x + 0.25, y: main.pos.y + 2.0 * main.scale, z: main.pos.z)
-                let mid = Vec3(x: (main.pos.x + t.pos.x) / 2,
-                               y: main.pos.y + 2.65 * main.scale,
-                               z: (main.pos.z + t.pos.z) / 2)
-                let end = Vec3(x: t.pos.x, y: t.pos.y + 1.35 * t.scale, z: t.pos.z)
-                let path = [start, mid, end]
-                let tube = NodeKit.node(GeoCache.tube(points: path, radius: 0.07, radial: 36),
-                                        glassMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
-                content.addChildNode(tube)
-                gasPath = GeoCache.catmullRom(path, perSegment: 16)
-                for _ in 0..<9 {
-                    let s = NodeKit.node(GeoCache.sphere(radius: 0.075, segments: 24),
-                                         Chem3D.clone(Chem3D.colorMaterial(
-                                            config.colorEnd, roughness: 0.3, emissive: 0.7)),
-                                         at: start, castShadow: false)
-                    content.addChildNode(s)
-                    gasMolecules.append(s)
+        for conn in assembly.connections {
+            let mat: SCNMaterial
+            let radial: Int
+            switch conn.kind {
+            case .wireBlack:
+                mat = Chem3D.clone(Chem3D.colorMaterial(0x1F2937, roughness: 0.55))
+                mat.emission.contents = uiColor(Chem3D.amberHex)
+                mat.emission.intensity = 0.18
+                wireMaterials.append(mat)
+                if wireMaterial == nil { wireMaterial = mat }
+                radial = 20
+            case .wireRed:
+                mat = Chem3D.clone(Chem3D.colorMaterial(0xB91C1C, roughness: 0.55))
+                mat.emission.contents = uiColor(Chem3D.amberHex)
+                mat.emission.intensity = 0.18
+                wireMaterials.append(mat)
+                if wireMaterial == nil { wireMaterial = mat }
+                radial = 20
+            case .glassTube:
+                mat = Chem3D.clone(Chem3D.material("glass"))
+                radial = 28
+            case .rubberTube:
+                mat = Chem3D.clone(Chem3D.material("rubber"))
+                radial = 24
+            case .support, .clampArm:
+                mat = Chem3D.clone(Chem3D.material("cast_iron"))
+                radial = 16
+            }
+            if conn.kind == .support || conn.kind == .clampArm {
+                for i in 0..<(conn.points.count - 1) {
+                    content.addChildNode(NodeKit.cylinderBetween(
+                        conn.points[i], conn.points[i + 1],
+                        radius: conn.radius, mat: mat, radial: radial))
                 }
+            } else {
+                let node = NodeKit.node(
+                    GeoCache.tube(points: conn.points, radius: conn.radius,
+                                  radial: radial),
+                    mat, at: Vec3(x: 0, y: 0, z: 0),
+                    castShadow: conn.kind != .glassTube)
+                if conn.kind == .glassTube { node.renderingOrder = 10 }
+                content.addChildNode(node)
             }
         }
-        if config.template == "galvanic" || config.template == "electrolysis" {
-            let wireMat = Chem3D.clone(Chem3D.material("copper"))
-            wireMat.emission.contents = uiColor(Chem3D.amberHex)
-            wireMat.emission.intensity = 0.35
-            wireMaterial = wireMat
-            let y = main.pos.y + 2.35 * main.scale
-            let path = [Vec3(x: main.pos.x - 0.56, y: y, z: main.pos.z),
-                        Vec3(x: main.pos.x, y: y + 0.62, z: main.pos.z),
-                        Vec3(x: main.pos.x + 0.56, y: y, z: main.pos.z)]
-            content.addChildNode(NodeKit.node(
-                GeoCache.tube(points: path, radius: 0.038, radial: 24),
-                wireMat, at: Vec3(x: 0, y: 0, z: 0)))
+        // 气体分子沿导管真路径流动
+        if assembly.gasPath.count > 2 {
+            gasPath = GeoCache.catmullRom(assembly.gasPath, perSegment: 16)
+            for _ in 0..<9 {
+                let s = NodeKit.node(GeoCache.sphere(radius: 0.075, segments: 24),
+                                     Chem3D.clone(Chem3D.colorMaterial(
+                                        config.colorEnd, roughness: 0.3, emissive: 0.7)),
+                                     at: assembly.gasPath[0], castShadow: false)
+                content.addChildNode(s)
+                gasMolecules.append(s)
+            }
         }
     }
 
@@ -407,38 +489,46 @@ final class ExperimentSceneController: ChemSceneController {
     }
     private var liquidHexNow: UInt32 { lerpHex(config.colorStart, config.colorEnd, progress) }
 
+    /// 电子沿真导线路径、离子在溶液区内带身份标签迁移（组装计划驱动；
+    /// 无外电路的场景如金属腐蚀不画电子流）
     private func buildElectroFlow() {
-        guard config.template == "galvanic" || config.template == "electrolysis",
-              let main = mainBuild else { return }
-        let c = main.comp
-        for _ in 0..<10 {
-            let group = SCNNode()
-            let ball = NodeKit.node(GeoCache.sphere(radius: 0.085, segments: 28),
-                                    Chem3D.clone(Chem3D.colorMaterial(
-                                        Chem3D.amberHex, roughness: 0.3, emissive: 0.9)),
-                                    at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
-            group.addChildNode(ball)
-            let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
-            tag.position = v3(0, 0.17, 0)
-            group.addChildNode(tag)
-            group.position = v3(c.pos.x, c.pos.y + 2.6, c.pos.z)
-            content.addChildNode(group)
-            electrons.append(group)
+        if assembly.electronPath.count > 1 {
+            electronPathPoints = GeoCache.catmullRom(assembly.electronPath,
+                                                     perSegment: 20)
+            for _ in 0..<10 {
+                let group = SCNNode()
+                let ball = NodeKit.node(GeoCache.sphere(radius: 0.085, segments: 28),
+                                        Chem3D.clone(Chem3D.colorMaterial(
+                                            Chem3D.amberHex, roughness: 0.3, emissive: 0.9)),
+                                        at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+                group.addChildNode(ball)
+                let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
+                tag.position = v3(0, 0.17, 0)
+                group.addChildNode(tag)
+                group.position = v3(assembly.electronPath[0])
+                content.addChildNode(group)
+                electrons.append(group)
+            }
         }
+        guard !assembly.ionZones.isEmpty else { return }
         for i in 0..<12 {
-            let toLeft = i % 2 == 0
+            let cation = i % 2 == 0
             let group = SCNNode()
             let ball = NodeKit.node(GeoCache.sphere(radius: 0.105, segments: 28),
                                     Chem3D.clone(Chem3D.colorMaterial(
-                                        toLeft ? 0x2563EB : 0xDC2626,
+                                        cation ? 0x2563EB : 0xDC2626,
                                         roughness: 0.3, emissive: 0.45)),
                                     at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
             group.addChildNode(ball)
-            let tag = LabelKit.plateNode(toLeft ? "+" : "−", active: false, height: 0.15)
+            let tag = LabelKit.plateNode(
+                cation ? assembly.cationLabel : assembly.anionLabel,
+                active: false, height: 0.15)
             tag.position = v3(0, 0.19, 0)
             group.addChildNode(tag)
             content.addChildNode(group)
-            ions.append((group, toLeft, Double(i) / 12, 0.35 + Double(i % 4) * 0.24))
+            // (节点, 是否阳离子, 相位偏移, 高度层 0..1)
+            ions.append((group, cation, Double(i) / 12,
+                         Double(i % 4) / 3))
         }
     }
 
@@ -450,7 +540,9 @@ final class ExperimentSceneController: ChemSceneController {
         self.amount = amount
         self.electroReversed = electroReversed
         self.wireConnected = wireConnected
-        wireMaterial?.emission.intensity = wireConnected ? 0.35 : 0.0
+        for mat in wireMaterials {
+            mat.emission.intensity = wireConnected ? 0.35 : 0.0
+        }
         let liquidHex = liquidHexNow
         for b in builds {
             let isMain = b.comp.isMain
@@ -513,6 +605,7 @@ final class ExperimentSceneController: ChemSceneController {
         }
         // 标签显隐 + 步骤高亮切换
         for (label, _, _) in labels { label.isHidden = !showLabels }
+        for node in labelLeaderNodes { node.isHidden = !showLabels }
         if activeIndex != self.activeIndex {
             self.activeIndex = activeIndex
             for (label, id, name) in labels {
@@ -539,7 +632,10 @@ final class ExperimentSceneController: ChemSceneController {
         if let main = mainBuild, builds.indices.contains(activeIndex) {
             let from = builds[activeIndex].comp
             let to = main.comp
-            let flowing = from.id != to.id && progress > 0.02 && progress < 0.99
+            let assembledIn = [.electrode, .meter, .power, .tube, .wire]
+                .contains(from.kind)
+            let flowing = from.id != to.id && !assembledIn
+                && progress > 0.02 && progress < 0.99
             let a = Vec3(x: from.pos.x, y: from.pos.y + 1.55 * from.scale, z: from.pos.z)
             let b = Vec3(x: to.pos.x, y: to.pos.y + 1.85 * to.scale, z: to.pos.z)
             let mid = Vec3(x: (a.x + b.x) / 2, y: max(a.y, b.y) + 0.55, z: (a.z + b.z) / 2)
@@ -562,7 +658,7 @@ final class ExperimentSceneController: ChemSceneController {
             if let drop = b.drop {
                 let phase = (time * 0.65 + Double(b.comp.id) * 0.37)
                     .truncatingRemainder(dividingBy: 1)
-                drop.position.y = Float(0.24 - phase * 0.42)
+                drop.position.y = Float(b.dropBaseY - phase * 0.42)
                 let s = 0.7 + 0.5 * sin(phase * .pi)
                 drop.scale = v3(0.8 * s, 1.25 * s, 0.8 * s)
                 drop.isHidden = progress < 0.03
@@ -575,30 +671,37 @@ final class ExperimentSceneController: ChemSceneController {
         if let light = sparkLight?.light {
             light.intensity = CGFloat(10 + 22 * progress * (0.88 + 0.12 * sin(time * 3.1)))
         }
-        // 电子沿导线、离子向两极迁移：相位驱动——断开冻结、反接反向
+        // 电子沿真导线路径、离子在溶液区内向两极迁移：
+        // 相位驱动——断开冻结、充/放电（反接）反向，身份不变
         if wireConnected {
             electroPhase += dt * (electroReversed ? -1 : 1)
         }
-        if let main = mainBuild, !electrons.isEmpty {
-            let c = main.comp
-            let y = c.pos.y + 2.35 * c.scale
+        if electronPathPoints.count > 1 {
             for (i, e) in electrons.enumerated() {
                 e.isHidden = !wireConnected
-                var t = (electroPhase * 0.42 + Double(i) / Double(electrons.count))
+                var t = (electroPhase * 0.30 + Double(i) / Double(electrons.count))
                     .truncatingRemainder(dividingBy: 1)
                 if t < 0 { t += 1 }
-                let angle = Double.pi * (1 - t)
-                e.position = v3(c.pos.x + cos(angle) * 0.56,
-                                y + sin(angle) * 0.62, c.pos.z)
+                let idx = min(Int(t * Double(electronPathPoints.count - 1)),
+                              electronPathPoints.count - 1)
+                e.position = v3(electronPathPoints[idx])
                 let pulse = wireConnected ? 1.0 + 0.18 * sin(time * 6 + Double(i)) : 1.0
                 e.scale = v3(pulse, pulse, pulse)
             }
-            for (node, toLeft, offset, level) in ions {
+        }
+        if !assembly.ionZones.isEmpty {
+            for (i, ion) in ions.enumerated() {
+                let (node, cation, offset, level) = ion
+                let zone = assembly.ionZones[i % assembly.ionZones.count]
                 var t = (electroPhase * 0.26 + offset)
                     .truncatingRemainder(dividingBy: 1)
                 if t < 0 { t += 1 }
-                let x = c.pos.x + (toLeft ? (0.42 - t * 0.84) : (-0.42 + t * 0.84)) * c.scale
-                node.position = v3(x, c.pos.y + level * c.scale, c.pos.z + 0.18)
+                // 阳离子向右极（阴极/正极）、阴离子向左极迁移
+                let x = zone.centerX + (cation
+                    ? (-zone.halfSpan + t * 2 * zone.halfSpan)
+                    : (zone.halfSpan - t * 2 * zone.halfSpan))
+                let y = zone.baseY + level * max(zone.topY - zone.baseY, 0.1)
+                node.position = v3(x, y, zone.z)
                 node.opacity = wireConnected ? 1 : 0.45
             }
         }

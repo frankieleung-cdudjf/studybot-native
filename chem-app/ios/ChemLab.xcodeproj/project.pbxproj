@@ -29,6 +29,7 @@
 		8FDDCC51601E0BDB33EF1F9F = {isa = PBXBuildFile; fileRef = 43713E73022292F7D272CFA8; };
 		01FB98FDC048000989A9E9A4 = {isa = PBXBuildFile; fileRef = 70D6DAD9252D6596423A7B60; };
 		045B0FB710DCC4D4C21AFC7B = {isa = PBXBuildFile; fileRef = E1DAF03B7EC88B1BEC61BA9A; };
+		56DC38E22AE27BED0DED03C0 = {isa = PBXBuildFile; fileRef = DCAC3AB8415B7FDB13ABEA38; };
 		6B820E8B1282F14F96AE9DB8 = {isa = PBXBuildFile; fileRef = C1424A3A404F20C1549251E7; };
 		223F5065CCF460B34E87A5F1 = {isa = PBXBuildFile; fileRef = 2AE22AF369082F6B20B93C4F; };
 		AB67E16D5D298DCA2B663A4A = {isa = PBXBuildFile; fileRef = EF5DCC5443B80982EE3B9F44; };
@@ -74,6 +75,7 @@
 		43713E73022292F7D272CFA8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Apparatus3D.swift; path = Apparatus3D.swift; sourceTree = "<group>"; };
 		70D6DAD9252D6596423A7B60 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ObjModels3D.swift; path = ObjModels3D.swift; sourceTree = "<group>"; };
 		E1DAF03B7EC88B1BEC61BA9A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneControllers3D.swift; path = SceneControllers3D.swift; sourceTree = "<group>"; };
+		DCAC3AB8415B7FDB13ABEA38 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneAssembly.swift; path = SceneAssembly.swift; sourceTree = "<group>"; };
 		C1424A3A404F20C1549251E7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemCalculators.swift; path = ChemCalculators.swift; sourceTree = "<group>"; };
 		2AE22AF369082F6B20B93C4F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemCalculatorsExtra.swift; path = ChemCalculatorsExtra.swift; sourceTree = "<group>"; };
 		EF5DCC5443B80982EE3B9F44 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorToolsView.swift; path = CalculatorToolsView.swift; sourceTree = "<group>"; };
@@ -147,6 +149,7 @@
 				43713E73022292F7D272CFA8,
 				70D6DAD9252D6596423A7B60,
 				E1DAF03B7EC88B1BEC61BA9A,
+				DCAC3AB8415B7FDB13ABEA38,
 				C1424A3A404F20C1549251E7,
 				2AE22AF369082F6B20B93C4F,
 				EF5DCC5443B80982EE3B9F44,
@@ -270,6 +273,7 @@
 				8FDDCC51601E0BDB33EF1F9F,
 				01FB98FDC048000989A9E9A4,
 				045B0FB710DCC4D4C21AFC7B,
+				56DC38E22AE27BED0DED03C0,
 				6B820E8B1282F14F96AE9DB8,
 				223F5065CCF460B34E87A5F1,
 				AB67E16D5D298DCA2B663A4A,

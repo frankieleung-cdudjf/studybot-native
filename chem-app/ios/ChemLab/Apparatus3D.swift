@@ -177,6 +177,7 @@ final class ComponentBuild {
     var deposit: SCNNode?                             // 电极析出层
     var column: SCNNode?                              // 温度计液柱
     var drop: SCNNode?                                // 滴定液滴
+    var dropBaseY: Double = 0.24                      // 液滴动画起始高度
     var particles: [(SCNParticleSystem, CGFloat, String)] = []  // 蒸汽/冷凝滴等
     init(comp: SceneComponent) {
         self.comp = comp
@@ -192,12 +193,17 @@ final class ApparatusBuilder {
     let build: ComponentBuild
     let liquidHex: UInt32
     let heating: Bool
+    /// 手工组装场景（SceneAssembly）：电解槽只建槽体、冷凝管/漏斗不自带
+    /// 接收容器、电源不垂落假导线——电极/接收瓶/真导线由组装计划提供。
+    let assembled: Bool
     private var matCache: [String: SCNMaterial] = [:]
 
-    init(comp: SceneComponent, liquidHex: UInt32, heating: Bool) {
+    init(comp: SceneComponent, liquidHex: UInt32, heating: Bool,
+         assembled: Bool = false) {
         build = ComponentBuild(comp: comp)
         self.liquidHex = liquidHex
         self.heating = heating
+        self.assembled = assembled
     }
     var comp: SceneComponent { build.comp }
     var name: String { comp.name }
@@ -431,6 +437,7 @@ extension ApparatusBuilder {
 
     /// 语义变体不走 OBJ（程序化版有专属造型）：水槽/激光笔/秒表/量筒等
     var objExcluded: Bool {
+        if assembled && comp.kind == .cell { return true }
         switch comp.kind {
         case .beaker: return name.contains("水槽") || name.contains("层析缸")
         case .lamp: return name.contains("激光") || name.contains("光源")
@@ -572,14 +579,21 @@ extension ApparatusBuilder {
             clamp.eulerAngles = v3(.pi / 2, 0, 0)
             liquid(interior: [(0.030, 0.55), (0.050, 0.80), (0.050, 2.42)],
                    maxLevel: 2.35, hex: liquidHex, alpha: 0.8, parent: g, fill: 0.85)
+            // 管体抬升：尖嘴悬于锥形瓶口上方（组装锚点 buretteTip y≈1.17）
+            g.position = v3(spec.offsetX, spec.liftY + 0.82, 0)
+            build.height = 4.02
             let drop = sphere(0.05, color(liquidHex, roughness: 0.1, alpha: 0.9,
                                           emissive: 0.2),
-                              at: Vec3(x: 0, y: 0.24, z: 0))
+                              at: Vec3(x: 0, y: 1.06, z: 0))
             drop.scale = v3(0.8, 1.25, 0.8)
             build.drop = drop
+            build.dropBaseY = 1.06
         case .funnel, .sepFunnel:
             ringStand(height: comp.kind == .sepFunnel ? 1.05 : 1.35)
-            let recv = SCNNode(); add(recv)
+            // 茎尖抬升至接收容器口内（组装锚点 funnelTip）
+            g.position = v3(spec.offsetX,
+                            spec.liftY + (comp.kind == .sepFunnel ? 0.55 : 0.35), 0)
+            let recv = SCNNode(); if !assembled { add(recv) }
             lathe([(0.001, 0), (0.40, 0), (0.44, 0.05), (0.44, 0.72),
                    (0.47, 0.78), (0.38, 0.78), (0.38, 0.10), (0.001, 0.06)],
                   glass, parent: recv, shadow: false)
@@ -641,7 +655,8 @@ extension ApparatusBuilder {
             emitter.addParticleSystem(drip)
             g.addChildNode(emitter)
             build.particles.append((drip, 26, "drip"))
-            let recv = SCNNode(); recv.position = v3(1.05, 0, 0.10); add(recv)
+            let recv = SCNNode(); recv.position = v3(1.05, 0, 0.10)
+            if !assembled { add(recv) }
             lathe([(0.001, 0), (0.42, 0), (0.47, 0.05), (0.23, 0.66), (0.23, 0.92),
                    (0.26, 0.98), (0.18, 0.98), (0.18, 0.68), (0.40, 0.10), (0.001, 0.06)],
                   glass, parent: recv, shadow: false)
@@ -910,7 +925,7 @@ extension ApparatusBuilder {
                                      at: Vec3(x: 0.05, y: 1.95, z: 0)))
         clamp.eulerAngles = v3(.pi / 2, 0, 0)
         let g = SCNNode()
-        g.position = v3(0.05, 0, 0)
+        g.position = v3(0.05, 0.85, 0)   // 管体抬升，尖嘴悬于瓶口上方
         add(g)
         lathe([(0.018, 0.30), (0.05, 0.52), (0.10, 0.66), (0.13, 0.78), (0.13, 2.28),
                (0.165, 2.36), (0.10, 2.36), (0.095, 0.82), (0.06, 0.62),
@@ -936,7 +951,8 @@ extension ApparatusBuilder {
                           at: Vec3(x: 0, y: 0.24, z: 0), parent: g)
         drop.scale = v3(0.8, 1.25, 0.8)
         build.drop = drop
-        build.height = 2.95
+        build.dropBaseY = 1.09
+        build.height = 3.80
     }
 
     func ringStand(height: Double) {
@@ -955,7 +971,7 @@ extension ApparatusBuilder {
     func buildFunnel() {
         if comp.kind == .sepFunnel {
             ringStand(height: 1.02)
-            let g = SCNNode(); g.position = v3(0.05, 0, 0); add(g)
+            let g = SCNNode(); g.position = v3(0.05, 0.62, 0); add(g)
             var profile: [(Double, Double)] = [(0.045, 0.18), (0.05, 0.55), (0.16, 0.78)]
             for i in 0...12 {
                 let t = Double(i) / 12 * 2.5
@@ -981,15 +997,16 @@ extension ApparatusBuilder {
                 at: Vec3(x: 0.27, y: 0.66, z: 0), parent: g)
             lathe([(0.11, 0), (0.14, 0.12), (0.19, 0.18), (0.001, 0.24)], cork,
                   at: Vec3(x: 0, y: 1.88, z: 0), parent: g)
-            // 下方接收锥形瓶
-            let recv = SCNNode(); recv.position = v3(0.05, 0, 0); add(recv)
+            // 下方接收锥形瓶（组装场景由清单锥形瓶/烧杯充当，不重复）
+            let recv = SCNNode(); recv.position = v3(0.05, 0, 0)
+            if !assembled { add(recv) }
             lathe([(0.001, 0), (0.42, 0), (0.47, 0.05), (0.22, 0.62), (0.22, 0.84),
                    (0.25, 0.90), (0.18, 0.90), (0.18, 0.64), (0.40, 0.10), (0.001, 0.06)],
                   glass, parent: recv, shadow: false)
             build.height = 2.35
         } else {
             ringStand(height: 1.18)
-            let g = SCNNode(); g.position = v3(0.05, 0, 0); add(g)
+            let g = SCNNode(); g.position = v3(0.05, 0.60, 0); add(g)
             lathe([(0.055, 0.30), (0.06, 0.95), (0.58, 1.62), (0.62, 1.68), (0.56, 1.66),
                    (0.045, 1.00), (0.04, 0.36)], glass, parent: g, shadow: false)
             // 滤纸锥（纸质贴图）
@@ -1001,7 +1018,8 @@ extension ApparatusBuilder {
             film.setFill(0.6, force: true)
             add(film.node, to: g)
             build.liquids.append(film)
-            let recv = SCNNode(); recv.position = v3(0.05, 0, 0); add(recv)
+            let recv = SCNNode(); recv.position = v3(0.05, 0, 0)
+            if !assembled { add(recv) }
             lathe([(0.001, 0), (0.40, 0), (0.44, 0.05), (0.44, 0.78), (0.47, 0.84),
                    (0.38, 0.84), (0.38, 0.10), (0.001, 0.06)], glass, parent: recv, shadow: false)
             liquid(interior: [(0.36, 0.07), (0.36, 0.72)], maxLevel: 0.66,
@@ -1112,8 +1130,9 @@ extension ApparatusBuilder {
         emitter.addParticleSystem(drip)
         g.addChildNode(emitter)
         build.particles.append((drip, 26, "drip"))
-        // 接收锥形瓶（右下）
-        let recv = SCNNode(); recv.position = v3(1.05, 0, 0.1); add(recv)
+        // 接收锥形瓶（右下；组装场景由清单锥形瓶充当，不重复）
+        let recv = SCNNode(); recv.position = v3(1.05, 0, 0.1)
+        if !assembled { add(recv) }
         lathe([(0.001, 0), (0.44, 0), (0.49, 0.06), (0.24, 0.70), (0.24, 0.95),
                (0.27, 1.01), (0.19, 1.01), (0.19, 0.72), (0.42, 0.12), (0.001, 0.07)],
               glass, parent: recv, shadow: false)
@@ -1476,9 +1495,10 @@ extension ApparatusBuilder {
         cyl(Vec3(x: 0.32, y: 0.34, z: 0.33), Vec3(x: 0.32, y: 0.34, z: 0.46), 0.11, iron)
         box(Vec3(x: 0.05, y: 0.16, z: 0.03), color(0xF59E0B, roughness: 0.5),
             at: Vec3(x: 0.32, y: 0.40, z: 0.47))
-        cyl(Vec3(x: -0.34, y: 0.30, z: 0.33), Vec3(x: -0.34, y: 0.30, z: 0.46), 0.07,
+        // 端子：黑左（负极）/ 红右（正极），与组装导线锚点一致不交叉
+        cyl(Vec3(x: -0.34, y: 0.30, z: 0.33), Vec3(x: -0.34, y: 0.30, z: 0.46), 0.07, iron)
+        cyl(Vec3(x: -0.12, y: 0.30, z: 0.33), Vec3(x: -0.12, y: 0.30, z: 0.46), 0.07,
             color(0xDC2626, roughness: 0.4))
-        cyl(Vec3(x: -0.12, y: 0.30, z: 0.33), Vec3(x: -0.12, y: 0.30, z: 0.46), 0.07, iron)
         if isPH {  // pH 电极探头 + 线缆
             tubePath([Vec3(x: -0.34, y: 0.30, z: 0.46), Vec3(x: -0.75, y: 0.55, z: 0.55),
                       Vec3(x: -0.82, y: 1.05, z: 0.35)], 0.032, rubber)
@@ -1557,7 +1577,16 @@ extension ApparatusBuilder {
                             (Vec3(x: 0.10, y: 0.07, z: 1.04), Vec3(x: -0.78, y: 1.36, z: 0))] {
             box(size, tealPlastic, at: pos, parent: g)
         }
-        // 两极板 + 接线柱 + 析出层
+        // 两极板 + 接线柱 + 析出层（组装场景电极由清单电极件插槽，不内置）
+        if assembled {
+            let deposit = box(Vec3(x: 0.05, y: 0.85, z: 0.60),
+                              color(0xD97706, roughness: 0.55, metalness: 0.85),
+                              at: Vec3(x: 0.355, y: 0.55, z: 0), parent: g)
+            deposit.scale = v3(1, 0.15, 1)
+            build.deposit = deposit
+            build.height = 1.65
+            return
+        }
         let leftMat = name.contains("平衡") ? steel : zinc
         box(Vec3(x: 0.13, y: 1.45, z: 0.66), leftMat, at: Vec3(x: -0.45, y: 0.95, z: 0), parent: g)
         box(Vec3(x: 0.13, y: 1.45, z: 0.66), copper, at: Vec3(x: 0.45, y: 0.95, z: 0), parent: g)
@@ -1601,22 +1630,35 @@ extension ApparatusBuilder {
             build.height = 1.0
             return
         }
-        // 电极板插入小烧杯
-        lathe([(0.001, 0), (0.42, 0), (0.47, 0.05), (0.47, 0.85), (0.50, 0.91),
-               (0.41, 0.91), (0.41, 0.12), (0.001, 0.07)], glass, shadow: false)
-        let (hex, alpha) = reagentColor(name, fallback: liquidHex)
-        liquid(interior: [(0.39, 0.08), (0.39, 0.82)], maxLevel: 0.78,
-               hex: hex, alpha: alpha)
+        // 电极板本体（插入主反应器溶液，不再自带小烧杯造成套娃）；
+        // 几何与组装锚点一致：板底 0.095 / 板顶 1.945 / 接线球 2.18
         let plateMat: SCNMaterial = name.contains("铜") ? copper
             : name.contains("锌") ? zinc
             : name.contains("石墨") ? color(0x27272A, roughness: 0.55, metalness: 0.3)
             : name.contains("镁") ? color(0xD6DEE6, roughness: 0.35, metalness: 0.9)
             : iron
-        let plate = box(Vec3(x: 0.42, y: 1.45, z: 0.09), plateMat, at: Vec3(x: 0, y: 0.95, z: 0))
-        plate.eulerAngles = v3(0, 0.35, 0.05)
-        box(Vec3(x: 0.20, y: 0.14, z: 0.20), iron, at: Vec3(x: 0, y: 1.72, z: 0))
-        sphere(0.075, color(0xDC2626, roughness: 0.4), at: Vec3(x: 0, y: 1.86, z: 0))
-        build.height = 2.1
+        if name.contains("石墨") {
+            // 石墨电极：圆棒 + 铜套环 + 接线柱
+            cyl(Vec3(x: 0, y: 0.10, z: 0), Vec3(x: 0, y: 1.95, z: 0), 0.11, plateMat)
+            cyl(Vec3(x: 0, y: 1.72, z: 0), Vec3(x: 0, y: 1.95, z: 0), 0.145, copper)
+        } else {
+            let plate = box(Vec3(x: 0.46, y: 1.85, z: 0.08), plateMat,
+                            at: Vec3(x: 0, y: 1.02, z: 0), chamfer: 0.015)
+            plate.eulerAngles = v3(0, 0.18, 0)
+            if name.contains("粗铜") {
+                // 粗铜表面粗糙阳极泥斑
+                for i in 0..<7 {
+                    let spot = sphere(0.055, color(0x57534E, roughness: 0.95),
+                                      at: Vec3(x: -0.16 + seeded(i, 11) * 0.32,
+                                               y: 0.35 + seeded(i, 12) * 1.2,
+                                               z: 0.055))
+                    spot.scale = v3(1, 1, 0.45)
+                }
+            }
+        }
+        box(Vec3(x: 0.16, y: 0.22, z: 0.16), iron, at: Vec3(x: 0, y: 2.02, z: 0))
+        sphere(0.065, color(0xDC2626, roughness: 0.4), at: Vec3(x: 0, y: 2.18, z: 0))
+        build.height = 2.35
     }
 
     func buildPower() {
@@ -1650,12 +1692,7 @@ extension ApparatusBuilder {
         cyl(Vec3(x: -0.36, y: 0.24, z: 0.44), Vec3(x: -0.36, y: 0.24, z: 0.58), 0.075,
             color(0xDC2626, roughness: 0.4))
         cyl(Vec3(x: -0.08, y: 0.24, z: 0.44), Vec3(x: -0.08, y: 0.24, z: 0.58), 0.075, iron)
-        // 红黑导线垂落
-        tubePath([Vec3(x: -0.36, y: 0.24, z: 0.58), Vec3(x: -0.55, y: 0.05, z: 0.85),
-                  Vec3(x: -0.15, y: 0.03, z: 1.05)], 0.035,
-                 color(0xDC2626, roughness: 0.8))
-        tubePath([Vec3(x: -0.08, y: 0.24, z: 0.58), Vec3(x: 0.05, y: 0.04, z: 0.88),
-                  Vec3(x: 0.45, y: 0.03, z: 1.02)], 0.035, rubber)
+        // 导线由组装计划真连接（电极顶→电源端子），不垂落假导线
         build.height = 1.3
     }
 
@@ -2070,10 +2107,14 @@ extension ApparatusBuilder {
 /// 工厂入口：按组件配置构建单件仪器
 enum ApparatusFactory {
     static func build(_ comp: SceneComponent, liquidHex: UInt32,
-                      heating: Bool) -> ComponentBuild {
-        let builder = ApparatusBuilder(comp: comp, liquidHex: liquidHex, heating: heating)
+                      heating: Bool, assembled: Bool = false) -> ComponentBuild {
+        let builder = ApparatusBuilder(comp: comp, liquidHex: liquidHex,
+                                       heating: heating, assembled: assembled)
         builder.buildKind()
-        builder.addContactShadow()
+        // 抬升/插入溶液的组装件不贴台面接触阴影（避免悬空暗盘）
+        if !assembled || (comp.pos.y <= -1.25 && comp.kind != .electrode) {
+            builder.addContactShadow()
+        }
         return builder.build
     }
     /// 仪器单位高度（标签定位用）：OBJ 仪器取 ObjCatalog，其余程序化估高
