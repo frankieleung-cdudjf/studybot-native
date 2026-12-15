@@ -5,8 +5,11 @@
 
 生成内容（全部写入本脚本所在目录，或 --out 指定目录）：
   textures/   2048x2048 PBR 贴图集：<name>_albedo/_normal/_roughness[/_metalness].png
-  environment_lab.png   2048x1024 等距柱状实验室环境图（IBL）
-  models/     20 件精细仪器 OBJ（带 UV/法线）+ materials.mtl
+            （18 种材质 62 张：原 12 种 CG 化重做 + liquid/graphite/platinum/
+             iron/lead_plate/agar_gel 电化学新增）
+  environment_lab.png   2048x1024 等距柱状暗场实验室环境图（IBL，窗光+顶灯条）
+  models/     25 件精细仪器 OBJ（带 UV/法线）+ materials.mtl（原 20 件 +
+            salt_bridge/graphite_electrode/iron_nail/lead_acid_cell/dc_power_supply）
   contact-sheet.png     预览拼图
   manifest.json / README.md
 
@@ -138,6 +141,25 @@ def fingerprints(rng, rough, height, count=7, strength=0.30):
         height[sl] += mask * (ridge - 0.5) * 0.012
     return rough, height
 
+def smoothstep(x, a, b):
+    t = np.clip((x - a) / max(b - a, 1e-6), 0, 1)
+    return t * t * (3 - 2 * t)
+
+def bubble_rings(rng, count, r_range=(6, 42)):
+    """气泡环层：圆环高光圈 + 内侧暗点（液体/凝胶微气泡），可平铺靠边缘重绘。"""
+    img = Image.new('L', (S, S), 0)
+    dr = ImageDraw.Draw(img)
+    for _ in range(count):
+        cx, cy = float(rng.random() * S), float(rng.random() * S)
+        r = float(rng.uniform(*r_range)); wdt = max(1, int(r * 0.16))
+        val = int(rng.integers(120, 256))
+        for ox in (-S, 0, S):
+            for oy in (-S, 0, S):
+                dr.ellipse([cx + ox - r, cy + oy - r, cx + ox + r, cy + oy + r],
+                           outline=val, width=wdt)
+    return blur(np.asarray(img, np.float32) / 255.0, 1)
+
+
 def lerp_color(c1, c2, t):
     c1 = np.array(c1, np.float32); c2 = np.array(c2, np.float32)
     return c1[None, None, :] + (c2 - c1)[None, None, :] * t[:, :, None]
@@ -155,153 +177,162 @@ def height_to_normal(height, strength):
 
 def save_png(arr, path):
     img = Image.fromarray(np.clip(arr * 255 + 0.5, 0, 255).astype(np.uint8))
-    img.save(path, compress_level=5)
+    img.save(path, compress_level=9)
     return img
 
 # ---------------------------------------------------------------- 材质构建
-# 每个构建器返回 dict(albedo, height, roughness, metalness|None, normal_strength)
+# CG 化原则（v2）：表面做干净——高频噪声大幅收敛，细节只留有结构的方向性
+# 拉丝/晶面/气泡/划痕；质感靠 roughness 对比（抛光带 vs 哑光区）与暗场 IBL
+# 的条形高光，而不是靠噪点。附带收益：PNG 体积显著下降。
+# 每个构建器返回 dict(albedo, height, roughness, metalness|None, ns)
 def mat_bench(rng):
-    grain = fbm(rng, 6, 6); fine = fbm(rng, 96, 3)
-    vein = np.clip(ridged(fbm(rng, 3, 5)) - 0.86, 0, 1) * 6
-    alb = lerp_color((0.055, 0.058, 0.065), (0.13, 0.135, 0.15), grain)
-    alb = shade(alb, 0.90 + 0.18 * fine)
-    alb += vein[:, :, None] * np.array([0.045, 0.048, 0.052], np.float32)
-    sp = speckles(rng, 26000, 1)                       # 矿物颗粒（石英/云母亮点）
-    alb += sp[:, :, None] * np.array([0.16, 0.15, 0.13], np.float32)
-    sp2 = speckles(rng, 9000, 1)
-    alb += sp2[:, :, None] * np.array([0.05, 0.06, 0.08], np.float32)
-    scr = blur(strokes(rng, 260, 0, 55, (60, 700)), 1)  # 使用划痕
-    alb += scr[:, :, None] * 0.10
-    stain = np.clip(fbm(rng, 2, 4) - 0.62, 0, 1) * 1.6  # 试剂渍
-    alb = alb * (1 - stain[:, :, None] * 0.35) + stain[:, :, None] * np.array([0.03, 0.035, 0.02], np.float32)
-    height = grain * 0.010 + fine * 0.006 + sp * 0.004 - scr * 0.006 - vein * 0.003
-    rough = 0.34 + 0.30 * fbm(rng, 5, 5) + scr * 0.18 + stain * 0.22 - vein * 0.08
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=450)
+    # 深色哑光实验台：近黑蓝灰环氧石材，抛光磨损区给微反射，衬托发光粒子
+    cloud = fbm(rng, 3, 4); grain = fbm(rng, 24, 3)
+    vein = np.clip(ridged(fbm(rng, 3, 4)) - 0.90, 0, 1) * 8
+    alb = lerp_color((0.030, 0.034, 0.042), (0.075, 0.082, 0.098), cloud)
+    alb = shade(alb, 0.94 + 0.10 * grain)
+    alb += vein[:, :, None] * np.array([0.030, 0.034, 0.040], np.float32)
+    sp = speckles(rng, 3200, 1)                        # 稀疏矿物亮点（云母）
+    alb += sp[:, :, None] * np.array([0.10, 0.10, 0.09], np.float32)
+    scr = blur(strokes(rng, 70, 0, 55, (80, 620)), 1)
+    alb += scr[:, :, None] * 0.05
+    polish = smoothstep(fbm(rng, 2, 4), 0.52, 0.78)   # 长期使用抛光区
+    height = cloud * 0.004 + grain * 0.0025 - scr * 0.003 - vein * 0.0015
+    rough = 0.46 - 0.26 * polish + 0.10 * grain + scr * 0.14 - vein * 0.05
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=220)
 
 def mat_brushed_steel(rng):
-    streak = fbm(rng, 220, 4, aniso=0.012)             # 沿 V 的拉丝（横向高频）
-    streak2 = fbm(rng, 60, 4, aniso=0.03)
-    smudge = fbm(rng, 3, 4)
-    alb = lerp_color((0.42, 0.44, 0.47), (0.62, 0.64, 0.67), streak * 0.7 + streak2 * 0.3)
-    alb = shade(alb, 0.92 + 0.13 * smudge)
-    scr = blur(strokes(rng, 180, 90, 4, (80, 900)), 1)  # 沿拉丝方向的划痕
-    alb += scr[:, :, None] * 0.08
-    height = streak * 0.006 + streak2 * 0.004 - scr * 0.004
-    rough = 0.24 + 0.22 * streak + 0.16 * smudge + scr * 0.10
-    metal = 0.96 - 0.14 * np.clip(smudge - 0.6, 0, 1) * 2
-    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=610)
+    # 拉丝不锈钢：方向性细拉丝 + 抛光带，条形高光拉得开
+    streak = fbm(rng, 260, 3, aniso=0.010)
+    streak2 = fbm(rng, 48, 3, aniso=0.025)
+    band = fbm(rng, 6, 3, aniso=0.06)                  # 沿轴向的明暗带
+    alb = lerp_color((0.46, 0.49, 0.54), (0.66, 0.69, 0.73),
+                     streak * 0.55 + streak2 * 0.45)
+    alb = shade(alb, 0.95 + 0.09 * band)
+    scr = blur(strokes(rng, 60, 90, 3, (120, 900)), 1)
+    alb += scr[:, :, None] * 0.06
+    height = streak * 0.0035 + streak2 * 0.002 - scr * 0.002
+    rough = 0.20 + 0.20 * streak + 0.12 * streak2 - 0.07 * band + scr * 0.08
+    metal = 0.97 - 0.08 * smoothstep(band, 0.68, 0.92)
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=300)
 
 def mat_cast_iron(rng):
-    f1, edge, cid = voronoi(rng, 90)
-    pits = np.clip(1 - f1 * 2.6, 0, 1) ** 2             # 砂眼凹坑
-    grain = fbm(rng, 48, 5); coarse = fbm(rng, 6, 5)
-    rust = np.clip(fbm(rng, 4, 5) - 0.58, 0, 1) * 2.2
-    alb = lerp_color((0.13, 0.13, 0.135), (0.24, 0.24, 0.25), grain * 0.6 + coarse * 0.4)
-    alb = shade(alb, 1 - pits * 0.45)
-    alb = alb * (1 - rust[:, :, None] * 0.75) + rust[:, :, None] * np.array([0.30, 0.16, 0.08], np.float32)
-    sp = speckles(rng, 14000, 1)
-    alb += sp[:, :, None] * 0.05
-    height = grain * 0.014 + coarse * 0.010 - pits * 0.020 + rust * 0.006
-    rough = 0.58 + 0.30 * grain + pits * 0.18 + rust * 0.22
-    metal = 0.92 - rust * 0.62 - pits * 0.15
-    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=310)
+    # 铸铁：深石墨黑、细砂眼、锈只做稀疏雀斑，边缘磨损亮点
+    f1, edge, cid = voronoi(rng, 100)
+    pits = np.clip(1 - f1 * 3.4, 0, 1) ** 2
+    grain = fbm(rng, 26, 3); coarse = fbm(rng, 5, 4)
+    rust = smoothstep(fbm(rng, 7, 5), 0.66, 0.86) * 0.85
+    alb = lerp_color((0.085, 0.088, 0.095), (0.17, 0.17, 0.18),
+                     grain * 0.38 + coarse * 0.62)
+    alb = shade(alb, 1 - pits * 0.38)
+    alb = alb * (1 - rust[:, :, None] * 0.8) + \
+        rust[:, :, None] * np.array([0.26, 0.14, 0.07], np.float32)
+    sp = speckles(rng, 2600, 1)
+    alb += sp[:, :, None] * 0.07                       # 磨损露铁亮点
+    height = grain * 0.004 + coarse * 0.004 - pits * 0.008 + rust * 0.003
+    rough = 0.52 + 0.24 * grain + pits * 0.16 + rust * 0.26
+    metal = 0.93 - rust * 0.66 - pits * 0.12
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=210)
 
 def mat_glass(rng):
-    tint = fbm(rng, 3, 4); dust = speckles(rng, 5000, 1)
-    alb = lerp_color((0.94, 0.965, 0.97), (0.985, 0.995, 1.0), tint)
-    alb = shade(alb, 1 - dust * 0.05)
-    scr = blur(strokes(rng, 420, 0, 80, (30, 520)), 1)  # 微划痕
-    alb += scr[:, :, None] * 0.012
-    rough = 0.045 + 0.05 * fbm(rng, 5, 4) + scr * 0.16 + dust * 0.10
-    height = scr * -0.0022 + fbm(rng, 24, 3) * 0.0012
-    rough, height = fingerprints(rng, rough, height, count=9, strength=0.30)
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=460)
+    # 玻璃：极干净，仅两枚淡指纹 + 稀疏微划痕，粗糙度近镜面
+    tint = fbm(rng, 3, 3)
+    alb = lerp_color((0.955, 0.978, 0.988), (0.99, 0.997, 1.0), tint)
+    scr = blur(strokes(rng, 90, 0, 80, (40, 460)), 1)
+    alb += scr[:, :, None] * 0.008
+    rough = 0.032 + 0.028 * fbm(rng, 4, 3) + scr * 0.13
+    height = scr * -0.0012 + fbm(rng, 16, 2) * 0.0006
+    rough, height = fingerprints(rng, rough, height, count=2, strength=0.13)
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=200)
 
 def mat_rubber(rng):
-    grain = fbm(rng, 110, 4); f1, edge, cid = voronoi(rng, 160)
-    mold = np.clip(edge * 6, 0, 1)                      # 模具细纹
-    scuff = blur(strokes(rng, 150, 0, 70, (40, 420)), 2)
-    alb = lerp_color((0.05, 0.05, 0.053), (0.11, 0.11, 0.115), grain)
-    alb = shade(alb, 0.85 + 0.3 * mold)
-    alb += scuff[:, :, None] * 0.055
-    bloom = np.clip(fbm(rng, 4, 4) - 0.66, 0, 1) * 1.8  # 喷霜发白
-    alb += bloom[:, :, None] * 0.045
-    height = grain * 0.010 + mold * 0.004 - scuff * 0.003
-    rough = 0.80 + 0.15 * grain + bloom * 0.08 - scuff * 0.10
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=275)
+    grain = fbm(rng, 56, 2); sheen = fbm(rng, 3, 3)
+    scuff = blur(strokes(rng, 60, 0, 70, (60, 420)), 2)
+    alb = lerp_color((0.038, 0.039, 0.043), (0.075, 0.077, 0.083), grain)
+    alb = shade(alb, 0.94 + 0.12 * sheen)
+    alb += scuff[:, :, None] * 0.035
+    height = grain * 0.0028 - scuff * 0.002
+    rough = 0.68 + 0.18 * grain - 0.10 * sheen - scuff * 0.08
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=150)
 
 def mat_ceramic(rng):
-    peel = fbm(rng, 40, 4)                              # 釉面橘皮
-    craze = np.clip(ridged(fbm(rng, 7, 5)) - 0.93, 0, 1) * 10   # 开片细纹
-    tint = fbm(rng, 3, 4)
-    alb = lerp_color((0.90, 0.905, 0.89), (0.97, 0.97, 0.955), tint)
-    alb = shade(alb, 1 - craze * 0.10)
-    sp = speckles(rng, 3500, 1)
-    alb -= sp[:, :, None] * np.array([0.10, 0.08, 0.05], np.float32)
-    height = peel * 0.0035 - craze * 0.002
-    rough = 0.10 + 0.16 * peel + craze * 0.22 + sp * 0.15
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=1980)
+    # 陶瓷釉面：高光泽白釉，橘皮极淡，靠低粗糙度出 CG 高光
+    peel = fbm(rng, 30, 3); tint = fbm(rng, 3, 3)
+    craze = np.clip(ridged(fbm(rng, 6, 4)) - 0.955, 0, 1) * 14
+    alb = lerp_color((0.925, 0.93, 0.918), (0.975, 0.978, 0.968), tint)
+    alb = shade(alb, 1 - craze * 0.06)
+    sp = speckles(rng, 900, 1)
+    alb -= sp[:, :, None] * np.array([0.06, 0.05, 0.03], np.float32)
+    height = peel * 0.0018 - craze * 0.001
+    rough = 0.075 + 0.085 * peel + craze * 0.16 + sp * 0.10
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=360)
 
 def mat_cork(rng):
     f1, edge, cid = voronoi(rng, 92)
-    pores = np.clip(1 - f1 * 2.2, 0, 1) ** 1.6          # 孔隙
-    grain = fbm(rng, 36, 5)
-    alb = lerp_color((0.52, 0.38, 0.24), (0.72, 0.56, 0.38), cid * 0.55 + grain * 0.45)
-    alb = shade(alb, 1 - pores * 0.68)
-    dark = np.clip(fbm(rng, 9, 4) - 0.62, 0, 1) * 1.8
-    alb = shade(alb, 1 - dark * 0.35)
-    height = grain * 0.012 - pores * 0.026 + cid * 0.004
-    rough = 0.82 + 0.20 * grain + pores * 0.06
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=180)
+    pores = np.clip(1 - f1 * 2.4, 0, 1) ** 1.6
+    grain = fbm(rng, 24, 3)
+    alb = lerp_color((0.50, 0.37, 0.235), (0.70, 0.545, 0.375),
+                     cid * 0.5 + grain * 0.5)
+    alb = shade(alb, 1 - pores * 0.55)
+    dark = smoothstep(fbm(rng, 8, 3), 0.62, 0.85)
+    alb = shade(alb, 1 - dark * 0.26)
+    height = grain * 0.008 - pores * 0.018 + cid * 0.003
+    rough = 0.80 + 0.16 * grain + pores * 0.05
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=170)
 
 def mat_copper(rng):
-    streak = fbm(rng, 160, 4, aniso=0.02)
-    oxide = np.clip(fbm(rng, 4, 6) - 0.55, 0, 1) * 2.4  # 氧化斑
-    verd = np.clip(fbm(rng, 6, 5) - 0.68, 0, 1) * 2.6   # 铜绿
-    alb = lerp_color((0.55, 0.26, 0.14), (0.78, 0.42, 0.24), streak)
-    alb = alb * (1 - oxide[:, :, None] * 0.8) + oxide[:, :, None] * np.array([0.30, 0.17, 0.10], np.float32)
-    alb = alb * (1 - verd[:, :, None] * 0.85) + verd[:, :, None] * np.array([0.22, 0.52, 0.45], np.float32)
-    scr = blur(strokes(rng, 160, 90, 5, (60, 760)), 1)
-    alb += scr[:, :, None] * np.array([0.10, 0.05, 0.02], np.float32)
-    height = streak * 0.005 + oxide * 0.006 + verd * 0.008 - scr * 0.003
-    rough = 0.28 + 0.20 * streak + oxide * 0.34 + verd * 0.40
-    metal = 0.98 - oxide * 0.55 - verd * 0.80
-    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=940)
-
-def mat_zinc(rng):
-    f1, edge, cid = voronoi(rng, 46)                    # 结晶晶粒（锌花）
-    facet = 0.35 + 0.65 * cid
-    streak = fbm(rng, 90, 3, aniso=0.05)
-    whiterust = np.clip(fbm(rng, 5, 5) - 0.60, 0, 1) * 2.2
-    alb = lerp_color((0.38, 0.42, 0.47), (0.62, 0.66, 0.70), facet * 0.75 + streak * 0.25)
-    alb = shade(alb, 0.72 + 0.28 * np.clip(edge * 5, 0, 1))
-    alb = alb * (1 - whiterust[:, :, None] * 0.8) + whiterust[:, :, None] * np.array([0.80, 0.82, 0.80], np.float32)
-    height = cid * 0.006 + streak * 0.003 - np.clip(1 - edge * 5, 0, 1) * 0.005 + whiterust * 0.005
-    rough = 0.42 + 0.28 * (1 - facet) + whiterust * 0.38
-    metal = 0.95 - whiterust * 0.72
+    # 铜电极：饱和红铜 + 方向拉丝抛光带，氧化薄膜带虹彩，铜绿仅坑内雀斑
+    streak = fbm(rng, 200, 3, aniso=0.014)
+    band = fbm(rng, 5, 3, aniso=0.05)
+    oxide = smoothstep(fbm(rng, 4, 4), 0.58, 0.84)
+    verd = smoothstep(fbm(rng, 11, 4), 0.74, 0.92) * 0.8
+    alb = lerp_color((0.52, 0.235, 0.125), (0.80, 0.43, 0.24),
+                     streak * 0.6 + band * 0.4)
+    alb = alb * (1 - oxide[:, :, None] * 0.55) + \
+        oxide[:, :, None] * np.array([0.34, 0.18, 0.20], np.float32)  # 紫褐氧化膜
+    alb = alb * (1 - verd[:, :, None] * 0.85) + \
+        verd[:, :, None] * np.array([0.20, 0.50, 0.43], np.float32)
+    scr = blur(strokes(rng, 70, 90, 4, (80, 800)), 1)
+    alb += scr[:, :, None] * np.array([0.09, 0.045, 0.02], np.float32)
+    height = streak * 0.003 + oxide * 0.003 + verd * 0.004 - scr * 0.002
+    rough = 0.17 + 0.17 * streak + oxide * 0.26 + verd * 0.34 - 0.05 * band
+    metal = 0.98 - oxide * 0.42 - verd * 0.78
     return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=320)
 
+def mat_zinc(rng):
+    # 锌电极：锌花晶面做含蓄（旧版马赛克过重），缎面光泽 + 淡白锈
+    f1, edge, cid = voronoi(rng, 40)
+    facet = 0.62 + 0.38 * cid
+    streak = fbm(rng, 110, 3, aniso=0.03)
+    whiterust = smoothstep(fbm(rng, 5, 4), 0.64, 0.88) * 0.75
+    alb = lerp_color((0.44, 0.48, 0.53), (0.64, 0.68, 0.72),
+                     facet * 0.62 + streak * 0.38)
+    alb = shade(alb, 0.90 + 0.10 * np.clip(edge * 5, 0, 1))
+    alb = alb * (1 - whiterust[:, :, None] * 0.75) + \
+        whiterust[:, :, None] * np.array([0.78, 0.80, 0.78], np.float32)
+    height = cid * 0.0035 + streak * 0.002 - np.clip(1 - edge * 5, 0, 1) * 0.0025 \
+        + whiterust * 0.003
+    rough = 0.32 + 0.20 * (1 - facet) + 0.10 * streak + whiterust * 0.34
+    metal = 0.96 - whiterust * 0.68
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=220)
+
 def mat_teal_plastic(rng):
-    grain = fbm(rng, 150, 3)                            # 细咬花纹
-    flow = fbm(rng, 8, 4, aniso=0.25)                   # 注塑流痕
-    alb = lerp_color((0.015, 0.30, 0.34), (0.03, 0.42, 0.46), flow * 0.7 + grain * 0.3)
-    scr = blur(strokes(rng, 220, 0, 65, (30, 480)), 1)
-    alb += scr[:, :, None] * np.array([0.05, 0.10, 0.10], np.float32)
-    scuff = np.clip(fbm(rng, 6, 4) - 0.64, 0, 1) * 1.7
-    alb += scuff[:, :, None] * np.array([0.03, 0.06, 0.06], np.float32)
-    height = grain * 0.0045 + flow * 0.002 - scr * 0.0025
-    rough = 0.30 + 0.20 * grain + scr * 0.16 + scuff * 0.20
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=860)
+    grain = fbm(rng, 130, 2); flow = fbm(rng, 7, 3, aniso=0.22)
+    alb = lerp_color((0.012, 0.27, 0.31), (0.025, 0.40, 0.45),
+                     flow * 0.75 + grain * 0.25)
+    scr = blur(strokes(rng, 80, 0, 65, (40, 460)), 1)
+    alb += scr[:, :, None] * np.array([0.04, 0.08, 0.08], np.float32)
+    height = grain * 0.0028 + flow * 0.0015 - scr * 0.0018
+    rough = 0.24 + 0.15 * grain + scr * 0.13 - 0.05 * flow
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=260)
 
 def mat_paper_label(rng):
-    fiber = fbm(rng, 130, 3, aniso=0.35)
-    pulp = fbm(rng, 22, 4)
-    alb = lerp_color((0.86, 0.84, 0.78), (0.95, 0.94, 0.90), pulp * 0.6 + fiber * 0.4)
-    fib = blur(strokes(rng, 2600, 0, 90, (14, 90)), 0) / 1.0   # 纸纤维
-    alb = shade(alb, 1 - np.clip(fib, 0, 1) * 0.10)
-    stain = np.clip(fbm(rng, 3, 4) - 0.66, 0, 1) * 1.8
-    alb = alb * (1 - stain[:, :, None] * 0.5) + stain[:, :, None] * np.array([0.78, 0.68, 0.50], np.float32)
-    # 印刷版式：边框 + 横线 + 红色竖线（标签面，UV 0..1 整面使用）
+    fiber = fbm(rng, 110, 2, aniso=0.35); pulp = fbm(rng, 18, 3)
+    alb = lerp_color((0.875, 0.855, 0.795), (0.95, 0.94, 0.90),
+                     pulp * 0.65 + fiber * 0.35)
+    stain = smoothstep(fbm(rng, 3, 3), 0.68, 0.9) * 0.7
+    alb = alb * (1 - stain[:, :, None] * 0.45) + \
+        stain[:, :, None] * np.array([0.78, 0.68, 0.50], np.float32)
     img = Image.fromarray(np.clip(alb * 255, 0, 255).astype(np.uint8))
     dr = ImageDraw.Draw(img)
     dr.rectangle([70, 70, S - 71, S - 71], outline=(52, 64, 88), width=10)
@@ -311,57 +342,139 @@ def mat_paper_label(rng):
         dr.line([190, y, S - 190, y], fill=(120, 140, 170), width=4)
     dr.line([330, 190, 330, S - 190], fill=(178, 84, 84), width=5)
     alb = np.asarray(img, np.float32) / 255.0
-    alb = shade(alb, 0.97 + 0.05 * fiber)               # 印刷后仍透纸纹
-    height = fiber * 0.004 + pulp * 0.003 - np.clip(fib, 0, 1) * 0.0015
-    rough = 0.78 + 0.20 * fiber + stain * 0.05
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=730)
+    alb = shade(alb, 0.985 + 0.025 * fiber)
+    height = fiber * 0.0025 + pulp * 0.002
+    rough = 0.74 + 0.16 * fiber + stain * 0.05
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=240)
 
 def mat_wood(rng):
-    warp = fbm(rng, 4, 5)
+    warp = fbm(rng, 4, 4)
     xx = np.arange(S, dtype=np.float32)[None, :] / S
-    rings = 0.5 + 0.5 * np.sin((xx * 46 + warp * 3.2) * 2 * math.pi)   # 年轮（沿 V 向）
-    rings = rings ** 1.6
-    grain = fbm(rng, 160, 4, aniso=0.015)               # 纵向木纤维
-    alb = lerp_color((0.36, 0.23, 0.13), (0.62, 0.44, 0.27), rings * 0.65 + grain * 0.35)
-    pore = speckles(rng, 20000, 1) * (0.4 + 0.6 * rings)
-    alb = shade(alb, 1 - pore * 0.28)
-    for _ in range(4):                                  # 木节
-        r = int(rng.integers(60, 130))
-        cx, cy = int(rng.integers(r + 40, S - r - 40)), int(rng.integers(r + 40, S - r - 40))
-        yy, xxx = np.mgrid[-r:r, -r:r].astype(np.float32)
-        d = np.sqrt((xxx * 1.0) ** 2 + (yy * 0.55) ** 2)
-        knot = np.clip(1 - d / r, 0, 1)
-        kr = 0.5 + 0.5 * np.sin(d * 0.32)
-        sl = np.s_[cy - r:cy + r, cx - r:cx + r]
-        alb[sl] = alb[sl] * (1 - knot[:, :, None] * 0.75) + \
-            knot[:, :, None] * (np.array([0.30, 0.19, 0.10], np.float32) * (0.6 + 0.7 * kr[:, :, None]))
-    seam = np.zeros((S, S), np.float32)                 # 拼板缝（每 512px 一块板）
+    rings = (0.5 + 0.5 * np.sin((xx * 40 + warp * 2.6) * 2 * math.pi)) ** 1.5
+    grain = fbm(rng, 180, 3, aniso=0.012)
+    alb = lerp_color((0.34, 0.215, 0.12), (0.60, 0.42, 0.255),
+                     rings * 0.58 + grain * 0.42)
+    pore = speckles(rng, 7000, 1) * (0.35 + 0.65 * rings)
+    alb = shade(alb, 1 - pore * 0.20)
+    seam = np.zeros((S, S), np.float32)
     for x in (0, 512, 1024, 1536):
         seam[:, max(0, x - 2):x + 3] = 1.0
     seam = blur(seam, 1)
-    alb = shade(alb, 1 - seam * 0.55)
-    scr = blur(strokes(rng, 140, 90, 6, (60, 640)), 1)
+    alb = shade(alb, 1 - seam * 0.45)
+    scr = blur(strokes(rng, 60, 90, 6, (80, 640)), 1)
+    alb += scr[:, :, None] * 0.04
+    height = rings * 0.004 + grain * 0.0035 - pore * 0.0025 - seam * 0.007
+    rough = 0.46 + 0.22 * (1 - rings) + seam * 0.14 + scr * 0.10
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=240)
+
+# ---- 电化学新增材质（v2）----
+def mat_liquid(rng):
+    # 液体（可染色基底）：近白淡青 albedo 供 multiply 着色；液面波纹 +
+    # 微气泡环进法线/粗糙度，表面张力高光靠极低粗糙度 + IBL 条光
+    tint = fbm(rng, 3, 3); wave = fbm(rng, 9, 3)
+    alb = lerp_color((0.90, 0.955, 0.985), (0.965, 0.99, 1.0), tint)
+    bub = bubble_rings(rng, 260, (5, 34))
+    bub_big = bubble_rings(rng, 46, (30, 78))
+    alb += (bub * 0.5 + bub_big * 0.6)[:, :, None] * 0.035
+    height = wave * 0.0022 + bub * 0.0016 + bub_big * 0.0026
+    rough = 0.038 + 0.030 * wave + bub * 0.10 + bub_big * 0.13
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=300)
+
+def mat_graphite(rng):
+    # 石墨电极：深灰层状鳞片、半金属光泽，沿轴向的片层条纹
+    flake = fbm(rng, 110, 2, aniso=0.02)
+    layer = fbm(rng, 26, 3, aniso=0.10)
+    alb = lerp_color((0.055, 0.058, 0.066), (0.16, 0.165, 0.18),
+                     flake * 0.55 + layer * 0.45)
+    sp = speckles(rng, 5000, 1)
+    alb += sp[:, :, None] * 0.10                       # 鳞片闪点
+    scr = blur(strokes(rng, 90, 90, 5, (60, 700)), 1)
     alb += scr[:, :, None] * 0.05
-    height = rings * 0.006 + grain * 0.005 - pore * 0.004 - seam * 0.010 - scr * 0.003
-    rough = 0.52 + 0.26 * (1 - rings) + seam * 0.18 + scr * 0.12
-    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=435)
+    height = flake * 0.004 + layer * 0.003 - scr * 0.002
+    rough = 0.34 + 0.22 * flake - 0.08 * layer + scr * 0.08
+    metal = 0.52 + 0.30 * layer - 0.18 * flake
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=300)
+
+def mat_platinum(rng):
+    # 铂电极：亮冷银、细拉丝、低粗糙度镜面带（惰性电极标杆高光）
+    streak = fbm(rng, 280, 3, aniso=0.009)
+    band = fbm(rng, 5, 3, aniso=0.05)
+    alb = lerp_color((0.62, 0.65, 0.70), (0.82, 0.85, 0.89),
+                     streak * 0.5 + band * 0.5)
+    scr = blur(strokes(rng, 40, 90, 3, (100, 800)), 1)
+    alb += scr[:, :, None] * 0.05
+    height = streak * 0.0022 - scr * 0.0015
+    rough = 0.11 + 0.13 * streak - 0.04 * band + scr * 0.07
+    metal = 0.985 - 0.11 * smoothstep(band, 0.60, 0.95) - 0.03 * streak
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=240)
+
+def mat_iron(rng):
+    # 铁电极/铁钉：蓝灰铁、细锈雀斑、划痕露亮铁（镀铜实验基底）
+    streak = fbm(rng, 130, 3, aniso=0.02)
+    grain = fbm(rng, 36, 4)
+    rust = smoothstep(fbm(rng, 9, 5), 0.68, 0.88) * 0.9
+    alb = lerp_color((0.30, 0.33, 0.38), (0.50, 0.53, 0.58),
+                     streak * 0.5 + grain * 0.5)
+    alb = alb * (1 - rust[:, :, None] * 0.85) + \
+        rust[:, :, None] * np.array([0.32, 0.17, 0.085], np.float32)
+    scr = blur(strokes(rng, 110, 90, 6, (60, 760)), 1)
+    alb += scr[:, :, None] * np.array([0.13, 0.13, 0.12], np.float32)
+    height = streak * 0.003 + grain * 0.004 + rust * 0.004 - scr * 0.0025
+    rough = 0.30 + 0.20 * streak + 0.12 * grain + rust * 0.34 - scr * 0.10
+    metal = 0.94 - rust * 0.72
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=300)
+
+def mat_lead_plate(rng):
+    # 铅蓄电池极板：铅灰多孔膏体、竖向涂膏条纹（PbO2 正极靠 tint 变体）
+    pore = fbm(rng, 72, 3); streak = fbm(rng, 48, 3, aniso=0.03)
+    cloud = fbm(rng, 4, 4)
+    alb = lerp_color((0.30, 0.32, 0.36), (0.48, 0.50, 0.54),
+                     pore * 0.45 + streak * 0.30 + cloud * 0.25)
+    sp = speckles(rng, 9000, 1)
+    alb = shade(alb, 1 - sp * 0.22)
+    sulf = smoothstep(fbm(rng, 6, 4), 0.66, 0.88) * 0.7   # 硫酸盐化白斑
+    alb = alb * (1 - sulf[:, :, None] * 0.7) + \
+        sulf[:, :, None] * np.array([0.72, 0.73, 0.71], np.float32)
+    height = pore * 0.004 + streak * 0.0025 - sp * 0.002 + sulf * 0.003
+    rough = 0.52 + 0.24 * pore + sulf * 0.22
+    metal = 0.68 - sulf * 0.45 - pore * 0.12
+    return dict(albedo=alb, height=height, roughness=rough, metalness=metal, ns=320)
+
+def mat_agar_gel(rng):
+    # 盐桥琼脂凝胶：暖白半透明感、凝胶颗粒 + 微气泡
+    tint = fbm(rng, 4, 3); gran = fbm(rng, 70, 3)
+    alb = lerp_color((0.82, 0.76, 0.62), (0.94, 0.90, 0.79),
+                     tint * 0.6 + gran * 0.4)
+    bub = bubble_rings(rng, 150, (4, 26))
+    alb += bub[:, :, None] * 0.04
+    height = gran * 0.0035 + bub * 0.0018
+    rough = 0.16 + 0.14 * gran + bub * 0.08
+    return dict(albedo=alb, height=height, roughness=rough, metalness=None, ns=260)
 
 MATERIALS = [
     # name, builder, 中文名, 用途
-    ('bench',         mat_bench,         '深色实验台石材', '实验台面/桌面大面，耐酸碱环氧树脂石材质感'),
+    ('bench',         mat_bench,         '深色实验台石材', '实验台面/舞台大面，深色哑光+抛光微反射，衬托发光粒子'),
     ('brushed_steel', mat_brushed_steel, '拉丝不锈钢',     '铁架台杆、夹具、天平梁柱、金属件'),
     ('cast_iron',     mat_cast_iron,     '铸铁',           '铁架台底座、铁圈、重型支架'),
-    ('glass',         mat_glass,         '玻璃',           '全部玻璃器皿（配合透明/折射材质，albedo 近白）'),
-    ('rubber',        mat_rubber,        '橡胶',           '胶头滴管胶帽、塞子、垫脚、软管'),
+    ('glass',         mat_glass,         '玻璃',           '全部玻璃器皿（配合透明/折射材质，albedo 近白，极干净）'),
+    ('rubber',        mat_rubber,        '橡胶',           '胶头滴管胶帽、塞子、垫脚、软管、导线绝缘皮'),
     ('ceramic',       mat_ceramic,       '陶瓷釉面',       '坩埚、蒸发皿、研钵、燃烧匙'),
     ('cork',          mat_cork,          '软木',           '瓶塞、圆底烧瓶垫圈、夹子衬垫'),
     ('copper',        mat_copper,        '铜',             '铜电极、导线、酒精灯灯芯座、铜片'),
-    ('zinc',          mat_zinc,          '锌',             '锌电极、锌粒/锌片（结晶锌花）'),
-    ('teal_plastic',  mat_teal_plastic,  '青色塑料',       '活塞手柄、试剂瓶盖、塑料夹具、洗瓶'),
+    ('zinc',          mat_zinc,          '锌',             '锌电极、锌粒/锌片（锌花晶面）'),
+    ('teal_plastic',  mat_teal_plastic,  '青色塑料',       '活塞手柄、试剂瓶盖、塑料夹具、洗瓶、电源外壳'),
     ('paper_label',   mat_paper_label,   '纸标签',         '试剂瓶标签、温度计刻度背板（UV 整面 0..1）'),
     ('wood',          mat_wood,          '木材',           '天平台座、试管架、木垫块'),
+    ('liquid',        mat_liquid,        '液体（可染色）', '电解液/溶液液面：波纹+微气泡，multiply 着色复用'),
+    ('graphite',      mat_graphite,      '石墨',           '石墨电极棒、碳棒（层状鳞片半金属）'),
+    ('platinum',      mat_platinum,      '铂',             '铂电极/铂丝（亮冷银低粗糙度）'),
+    ('iron',          mat_iron,          '铁',             '铁电极、铁钉镀件（细锈雀斑+划痕露亮铁）'),
+    ('lead_plate',    mat_lead_plate,    '铅极板',         '铅蓄电池极板膏体（PbO2 正极用 tint 变体）'),
+    ('agar_gel',      mat_agar_gel,      '琼脂凝胶',       '盐桥琼脂芯、凝胶电解质'),
 ]
-METALS = {'brushed_steel', 'cast_iron', 'copper', 'zinc'}
+METALS = {'brushed_steel', 'cast_iron', 'copper', 'zinc',
+          'graphite', 'platinum', 'iron', 'lead_plate'}
+
 
 def build_textures(out_dir):
     tex_dir = os.path.join(out_dir, 'textures'); os.makedirs(tex_dir, exist_ok=True)
@@ -369,8 +482,7 @@ def build_textures(out_dir):
     for i, (name, builder, cn, usage) in enumerate(MATERIALS):
         rng = np.random.default_rng(SEED + i * 7919)
         t0 = time.time(); m = builder(rng)
-        dither = (rng.random((S, S, 1), dtype=np.float32) - 0.5) / 255.0
-        maps = {'albedo': np.clip(m['albedo'] + dither, 0, 1),
+        maps = {'albedo': np.clip(m['albedo'], 0, 1),
                 'normal': height_to_normal(m['height'], m['ns']),
                 'roughness': np.clip(m['roughness'], 0.02, 1.0)}
         if name in METALS:
@@ -391,91 +503,118 @@ def build_textures(out_dir):
 
 # ---------------------------------------------------------------- 环境图 IBL
 def build_environment(out_dir):
-    """2048x1024 等距柱状实验室：窗光、顶灯、台面反射带、试剂架剪影。"""
+    """2048x1024 等距柱状暗场实验室（CG 舞台光）：深青灰墙面、左侧大窗主光、
+    天花三条灯带（给玻璃/金属拉出条形高光）、右侧暖色实践光、深色台面
+    反射带。亮部贴近纯白、暗部保留层次（不死黑），全部形状横向环绕绘制
+    保证左右接缝无痕。LDR PNG 无法存 >1 亮度，动态范围感靠明暗比实现，
+    运行时再以 lightingEnvironment.intensity 放大。"""
     W, H = 2048, 1024
     rng = np.random.default_rng(SEED + 4242)
     yy = np.arange(H, dtype=np.float32)[:, None] / H
     xx = np.arange(W, dtype=np.float32)[None, :] / W
-    # 垂直分层：天花 / 墙面 / 台面 / 地面；水平方向窗光余弦调制（保证左右接缝连续）
+    # 垂直分层（暗场）：天花深灰 -> 墙面深青灰 -> 台面近黑 -> 地面暗反射
     img = np.zeros((H, W, 3), np.float32)
-    bands = [(0.00, (0.62, 0.64, 0.66)), (0.16, (0.78, 0.80, 0.80)),
-             (0.52, (0.72, 0.74, 0.73)), (0.56, (0.16, 0.17, 0.19)),
-             (0.66, (0.10, 0.11, 0.12)), (0.72, (0.42, 0.43, 0.44)),
-             (1.00, (0.30, 0.31, 0.32))]
+    bands = [(0.00, (0.055, 0.065, 0.075)), (0.14, (0.10, 0.12, 0.135)),
+             (0.50, (0.13, 0.16, 0.175)), (0.555, (0.045, 0.052, 0.060)),
+             (0.64, (0.028, 0.033, 0.040)), (0.70, (0.075, 0.085, 0.095)),
+             (1.00, (0.035, 0.040, 0.048))]
     for (y0, c0), (y1, c1) in zip(bands, bands[1:]):
         m = (yy >= y0) & (yy < y1)
         t = np.clip((yy - y0) / max(y1 - y0, 1e-6), 0, 1)
+        t = t * t * (3 - 2 * t)
         col = np.array(c0, np.float32) * (1 - t) + np.array(c1, np.float32) * t
         img += m[:, :, None] * col[:, None, :]
-    daylight = 0.82 + 0.38 * np.cos((xx - 0.30) * 2 * math.pi) ** 2
-    img *= daylight[:, :, None] * np.array([1.02, 1.0, 0.94], np.float32)
+    # 窗光方向性：左侧（u≈0.22）最亮，向右衰减；余弦保证接缝连续
+    daylight = 0.72 + 0.85 * np.maximum(0.0, np.cos((xx - 0.22) * 2 * math.pi)) ** 1.6
+    img *= daylight[:, :, None] * np.array([0.96, 1.0, 1.05], np.float32)
+    # 右侧暖色实践光晕（u≈0.78）
+    warm = np.exp(-((np.minimum(np.abs(xx - 0.78), 1 - np.abs(xx - 0.78))) / 0.13) ** 2)
+    img += (warm * np.exp(-((yy - 0.34) / 0.20) ** 2))[:, :, None] * \
+        np.array([0.16, 0.085, 0.03], np.float32)
     pil = Image.fromarray(np.clip(img * 255, 0, 255).astype(np.uint8))
     dr = ImageDraw.Draw(pil, 'RGBA')
-    # 窗户（左侧主光源）：亮面 + 窗框 + 远景楼宇剪影
-    for wx in (300, 560, 820):
-        dr.rectangle([wx, 190, wx + 220, 540], fill=(238, 246, 252, 255))
-        for i in range(5):
-            bx = wx + 12 + i * 44
-            bh = int(rng.integers(70, 190))
-            dr.rectangle([bx, 540 - bh, bx + 34, 540], fill=(168, 188, 204, 160))
+
+    def rect(x0, y0, x1, y1, **kw):                    # 横向环绕绘制
+        for ox in (-W, 0, W):
+            dr.rectangle([x0 + ox, y0, x1 + ox, y1], **kw)
+
+    def rrect(x0, y0, x1, y1, r, **kw):
+        for ox in (-W, 0, W):
+            dr.rounded_rectangle([x0 + ox, y0, x1 + ox, y1], r, **kw)
+
+    def line(x0, y0, x1, y1, **kw):
+        for ox in (-W, 0, W):
+            dr.line([x0 + ox, y0, x1 + ox, y1], **kw)
+
+    # 左侧大窗阵列（主光源）：近纯白冷光 + 深色窗框 + 远景楼宇淡剪影
+    for wx in (170, 452, 734):
+        rect(wx, 150, wx + 252, 548, fill=(246, 252, 255, 255))
+        for i in range(5):                             # 楼宇剪影（低对比）
+            bx = wx + 14 + i * 50
+            bh = int(rng.integers(80, 210))
+            rect(bx, 548 - bh, bx + 38, 548, fill=(196, 216, 230, 120))
         for i in range(1, 4):
-            dr.line([wx + i * 55, 190, wx + i * 55, 540], fill=(90, 96, 102, 255), width=7)
-        dr.line([wx, 365, wx + 220, 365], fill=(90, 96, 102, 255), width=7)
-        dr.rectangle([wx, 190, wx + 220, 540], outline=(70, 76, 82, 255), width=10)
-    # 天花灯带（透视收缩的灯盘阵列）
-    for row, (ly, lh, lw) in enumerate([(36, 26, 300), (92, 20, 240), (138, 15, 190)]):
-        for lx in range(-100, W, 430):
-            off = row * 70
-            dr.rounded_rectangle([lx + off, ly, lx + off + lw, ly + lh], 8,
-                                 fill=(252, 250, 240, 255))
-    # 通风柜（右侧）
-    dr.rectangle([1420, 210, 1830, 560], fill=(196, 202, 204, 255))
-    dr.rectangle([1460, 250, 1790, 500], fill=(120, 140, 148, 255))
-    dr.rectangle([1460, 250, 1790, 330], fill=(214, 228, 232, 200))
-    dr.line([1460, 500, 1790, 500], fill=(60, 66, 70, 255), width=8)
-    # 试剂架 + 瓶子剪影（背面墙）
-    bottle_cols = [(150, 90, 40), (60, 110, 130), (90, 130, 80), (170, 170, 175), (120, 70, 90)]
-    for shelf_y in (300, 410, 520):
-        dr.rectangle([60, shelf_y + 64, 280, shelf_y + 74], fill=(96, 100, 104, 255))
-        dr.rectangle([1860, shelf_y + 64, 2040, shelf_y + 74], fill=(96, 100, 104, 255))
-        for base_x, span in ((66, 208), (1866, 168)):
-            x = base_x
-            while x < base_x + span - 22:
-                bw = int(rng.integers(16, 34)); bh = int(rng.integers(38, 64))
+            line(wx + i * 63, 150, wx + i * 63, 548, fill=(26, 32, 38, 255), width=9)
+        line(wx, 349, wx + 252, 349, fill=(26, 32, 38, 255), width=9)
+        for ox in (-W, 0, W):
+            dr.rectangle([wx + ox, 150, wx + 252 + ox, 548],
+                         outline=(18, 24, 30, 255), width=12)
+    # 窗光在墙/台面上的溢光
+    rrect(120, 548, 1060, 600, 24, fill=(190, 220, 240, 46))
+    # 天花灯带：三条长条灯（条形高光来源），近白微暖，带柔光晕
+    for ly, lh in ((52, 17), (104, 13), (148, 10)):
+        for lx in (-260, 420, 1100, 1780):
+            rrect(lx - 26, ly - 16, lx + 486, ly + lh + 16, 22,
+                  fill=(255, 246, 224, 34))
+            rrect(lx, ly, lx + 460, ly + lh, lh // 2, fill=(255, 251, 238, 255))
+    # 右侧通风柜剪影（暗，玻璃面带窗光反射斜带）
+    rect(1480, 190, 1880, 562, fill=(52, 62, 70, 255))
+    rect(1522, 232, 1838, 506, fill=(30, 42, 50, 255))
+    for ox in (-W, 0, W):
+        dr.polygon([(1560 + ox, 506), (1700 + ox, 232), (1790 + ox, 232),
+                    (1650 + ox, 506)], fill=(150, 190, 210, 52))
+    line(1522, 506, 1838, 506, fill=(16, 20, 24, 255), width=8)
+    # 背面试剂架剪影（跨接缝处一架，验证环绕绘制）：暗瓶 + 轮廓光边
+    bottle_cols = [(92, 58, 34), (40, 74, 88), (54, 84, 58), (104, 108, 112),
+                   (76, 48, 62)]
+    for base_x in (-120, 1960):
+        for shelf_y in (292, 404, 516):
+            rect(base_x, shelf_y + 62, base_x + 240, shelf_y + 72,
+                 fill=(30, 36, 42, 255))
+            x = base_x + 6
+            while x < base_x + 240 - 24:
+                bw = int(rng.integers(18, 36)); bh = int(rng.integers(40, 62))
                 c = bottle_cols[int(rng.integers(0, len(bottle_cols)))]
-                dr.rounded_rectangle([x, shelf_y + 64 - bh, x + bw, shelf_y + 64], 4, fill=c + (235,))
-                dr.rectangle([x + bw // 3, shelf_y + 52 - bh, x + 2 * bw // 3, shelf_y + 64 - bh],
-                             fill=c + (235,))
-                x += bw + int(rng.integers(3, 10))
-    # 白板
-    dr.rectangle([1080, 230, 1380, 470], fill=(240, 242, 240, 255), outline=(120, 126, 130, 255), width=6)
-    for i in range(6):
-        y = 268 + i * 32
-        dr.line([1110, y, 1110 + int(rng.integers(140, 240)), y], fill=(140, 160, 190, 170), width=5)
-    # 台面反射带：窗光与顶灯在深色台面上的拉长高光
-    for rx, rw, alpha in ((330, 190, 66), (590, 190, 60), (850, 190, 52),
-                          (120, 260, 30), (1500, 300, 34), (1900, 200, 28)):
-        dr.rounded_rectangle([rx, 588, rx + rw, 632], 20, fill=(225, 238, 248, alpha))
-    # 台面上的器皿剪影（烧杯/瓶）
-    for gx, gw, gh in ((420, 54, 84), (700, 40, 66), (1180, 62, 92), (1620, 46, 74), (1960, 52, 80)):
-        dr.rounded_rectangle([gx, 578 - gh, gx + gw, 578], 6, fill=(170, 200, 210, 120),
-                             outline=(230, 242, 246, 170), width=3)
-    pil = pil.filter(ImageFilter.GaussianBlur(2.2))
+                rrect(x, shelf_y + 62 - bh, x + bw, shelf_y + 62, 5, fill=c + (255,))
+                rect(x + bw // 3, shelf_y + 50 - bh, x + 2 * bw // 3,
+                     shelf_y + 62 - bh, fill=c + (255,))
+                line(x + 2, shelf_y + 62 - bh, x + 2, shelf_y + 60,
+                     fill=(205, 228, 242, 90), width=2)   # 瓶身轮廓光
+                x += bw + int(rng.integers(4, 11))
+    # 台面反射带：窗与灯带在深色台面上的拉长高光（微反射舞台感）
+    for rx, rw, alpha in ((210, 210, 74), (492, 210, 66), (774, 210, 56),
+                          (60, 300, 30), (1560, 300, 34), (1900, 240, 26)):
+        rrect(rx, 588, rx + rw, 628, 20, fill=(215, 238, 250, alpha))
+    for lx in (-260, 420, 1100, 1780):                 # 灯带倒影细线
+        rrect(lx + 30, 652, lx + 430, 660, 4, fill=(255, 246, 224, 56))
+    # 台面器皿剪影（暗玻璃 + 亮轮廓）
+    for gx, gw, gh in ((430, 56, 92), (716, 42, 72), (1220, 64, 100),
+                       (1660, 48, 80), (1980, 54, 88)):
+        rrect(gx, 578 - gh, gx + gw, 578, 7, fill=(70, 100, 114, 130),
+              outline=(220, 240, 248, 150), width=3)
+    pil = pil.filter(ImageFilter.GaussianBlur(1.4))
     arr = np.asarray(pil, np.float32) / 255.0
-    arr += (rng.random(arr.shape, dtype=np.float32) - 0.5) * 0.012
-    # 左右接缝羽化，保证等距柱状环绕连续
-    blend = 64
-    left = arr[:, :blend].copy(); right = arr[:, -blend:].copy()
-    t = (np.arange(blend, dtype=np.float32) / blend)[None, :, None]
-    arr[:, :blend] = left * (0.5 + 0.5 * t) + right[:, ::-1] * (0.5 - 0.5 * t)
-    arr[:, -blend:] = right * (0.5 + 0.5 * t[:, ::-1]) + left[:, ::-1] * (0.5 - 0.5 * t[:, ::-1])
+    # 极轻微抖动防色带（幅度远小于旧版，不产生可见噪点）
+    arr += (rng.random(arr.shape, dtype=np.float32) - 0.5) * 0.004
     path = os.path.join(out_dir, 'environment_lab.png')
     save_png(np.clip(arr, 0, 1), path)
     print(f'  environment_lab.png: {os.path.getsize(path)/1e6:.2f} MB', flush=True)
     return {'file': 'environment_lab.png', 'bytes': os.path.getsize(path),
             'width': W, 'height': H, 'mode': 'RGB',
-            'usage': '等距柱状环境图，供 IBL/反射探针：左侧窗光主光源、顶灯阵列、'
-                     '深色台面反射带、通风柜与试剂架；左右接缝已羽化可环绕'}
+            'usage': '等距柱状暗场实验室环境图，供 IBL/反射探针：左侧大窗主光、'
+                     '天花三条灯带（条形高光）、右侧暖色实践光、深色台面反射带；'
+                     '亮部近纯白、暗部保留层次，环绕绘制接缝无痕'}
+
 
 # ---------------------------------------------------------------- 网格基础
 class Part:
@@ -1316,10 +1455,128 @@ def build_models():
         m.add(cylinder((sx * 0.015, 0.205, 0.030), (sx * 0.024, 0.205, 0.030),
                        0.0016, seg=96), 'copper', 'load_leads')
     models.append(m)
+    # 21 盐桥（独立件） -------------------------------------------------
+    m = Model('salt_bridge', '盐桥', '倒 U 形玻璃盐桥：双壁感管体、琼脂凝胶芯、两端棉塞与磨口塞环',
+              '原电池离子通道；glass + agar_gel + paper_label')
+    bridge_pts = []
+    for i in range(49):
+        a = math.pi * i / 48
+        bridge_pts.append((-0.052 * math.cos(a), 0.012 + 0.128 * math.sin(a) ** 0.70, 0))
+    m.add(tube_curve(bridge_pts, 0.0072, seg=48), 'glass', 'u_tube_glass')
+    m.add(tube_curve(bridge_pts[2:-2], 0.0054, seg=40), 'agar_gel', 'agar_gel_core')
+    for sx in (-1, 1):
+        m.add(cylinder((sx * 0.052, 0.0, 0), (sx * 0.052, 0.020, 0), 0.0060, seg=64),
+              'paper_label', 'cotton_plugs')
+        m.add(torus((sx * 0.052, 0.024, 0), 0.0072, 0.0016, seg=64, tube_seg=12),
+              'frosted_glass', 'ground_rings')
+    models.append(m)
+    # 22 石墨电极 -------------------------------------------------------
+    m = Model('graphite_electrode', '石墨电极', '石墨棒电极：圆头碳棒、铜导线、鳄鱼夹与绝缘手柄',
+              '电解惰性电极；graphite + copper + rubber')
+    rod = [(0.0, 0.0), (0.0042, 0.0)]
+    rod += smooth_profile([(0.0042, 0.0), (0.0052, 0.010), (0.0052, 0.150),
+                           (0.0046, 0.162), (0.0, 0.166)], 5)[1:]
+    m.add(lathe(rod, seg=96), 'graphite', 'graphite_rod')
+    m.add(cylinder((0, 0.128, 0), (0, 0.148, 0), 0.0062, seg=64),
+          'copper', 'copper_collar')
+    wire_pts = [(0.0, 0.140, 0.0), (0.030, 0.158, 0.012), (0.075, 0.162, 0.030),
+                (0.120, 0.150, 0.042), (0.152, 0.128, 0.046)]
+    m.add(tube_curve(wire_pts, 0.0026, seg=24), 'rubber', 'insulated_lead')
+    m.add(box((0.160, 0.122, 0.047), (0.034, 0.010, 0.014),
+              R=Rz(math.radians(-24))), 'brushed_steel', 'alligator_clip')
+    m.add(box((0.146, 0.133, 0.047), (0.026, 0.012, 0.016),
+              R=Rz(math.radians(-24))), 'mercury_red', 'clip_handle')
+    models.append(m)
+    # 23 铁钉（镀铜实验） -----------------------------------------------
+    m = Model('iron_nail', '铁钉', '铁钉：尖头钉身、扁圆钉头，上半段镀铜层与液面分界环',
+              '铁钉镀铜/置换演示；iron + copper')
+    nail = [(0.0, 0.0), (0.0009, 0.004), (0.0026, 0.028), (0.0031, 0.052),
+            (0.0031, 0.104)]
+    nail += arc_pts(0.0068, 0.1065, 0.0037, math.pi, 0, 8)[1:]  # 钉头下沿
+    nail += [(0.0105, 0.1102), (0.0098, 0.1135), (0.0, 0.1145)]
+    m.add(lathe(nail, seg=96), 'iron', 'nail_body')
+    coat = [(0.00335, 0.030), (0.00335, 0.068), (0.0029, 0.070), (0.0029, 0.032),
+            (0.00335, 0.030)]
+    m.add(lathe(coat, seg=96), 'copper', 'copper_coating')
+    m.add(torus((0, 0.070, 0), 0.0033, 0.0007, seg=64, tube_seg=10),
+          'liquid', 'meniscus_ring')
+    models.append(m)
+    # 24 铅蓄电池 -------------------------------------------------------
+    m = Model('lead_acid_cell', '铅蓄电池', '铅蓄电池单格：透明槽、Pb/PbO2 网格极板组、隔板、硫酸电解液与接线柱',
+              '铅蓄电池充放电；glass + lead_plate + liquid + paper_label')
+    m.add(box((0, 0.004, 0), (0.150, 0.008, 0.096)), 'teal_plastic', 'case_base')
+    for sx in (-1, 1):
+        m.add(box((sx * 0.073, 0.075, 0), (0.004, 0.150, 0.096)), 'glass', 'case_walls')
+    for sz in (-1, 1):
+        m.add(box((0, 0.075, sz * 0.046), (0.150, 0.150, 0.004)), 'glass', 'case_walls')
+    m.add(box((0, 0.066, 0), (0.140, 0.118, 0.086)), 'liquid', 'sulfuric_acid')
+    for i, px in enumerate((-0.048, -0.016, 0.016, 0.048)):
+        mat_name = 'lead_plate' if i % 2 == 0 else 'lead_dioxide'
+        grp = 'pb_plates' if i % 2 == 0 else 'pbo2_plates'
+        # 网格极板：边框 + 横竖筋条（真实铅栅结构，非整块板）
+        m.add(box((px, 0.138, 0), (0.005, 0.008, 0.072)), mat_name, grp)
+        m.add(box((px, 0.030, 0), (0.005, 0.008, 0.072)), mat_name, grp)
+        for gz in (-0.034, 0.034):
+            m.add(box((px, 0.084, gz), (0.005, 0.116, 0.006)), mat_name, grp)
+        for k in range(5):
+            m.add(box((px, 0.084, -0.024 + k * 0.012), (0.0035, 0.104, 0.0035)),
+                  mat_name, grp + '_grid')
+        for k in range(6):
+            m.add(box((px, 0.040 + k * 0.018, 0), (0.0035, 0.0035, 0.066)),
+                  mat_name, grp + '_grid')
+        if i < 3:
+            m.add(box((px + 0.016, 0.080, 0), (0.002, 0.108, 0.070)),
+                  'paper_label', 'separators')
+    m.add(box((0, 0.154, 0), (0.154, 0.010, 0.100)), 'teal_plastic', 'case_lid')
+    for sx, cap in ((-1, 'dark_marking'), (1, 'mercury_red')):
+        m.add(cylinder((sx * 0.048, 0.158, 0), (sx * 0.048, 0.182, 0), 0.007, seg=64),
+              'lead_plate', 'terminal_posts')
+        m.add(cylinder((sx * 0.048, 0.176, 0), (sx * 0.048, 0.186, 0), 0.010, seg=64),
+              cap, 'terminal_caps')
+    models.append(m)
+    # 25 直流电源 -------------------------------------------------------
+    m = Model('dc_power_supply', '直流电源', '学生直流电源：机箱、电压表盘、调节旋钮、正负接线柱与电源开关',
+              '电化学外电路供电；teal_plastic + paper_label + rubber')
+    m.add(box((0, 0.065, 0), (0.190, 0.130, 0.140)), 'teal_plastic', 'chassis')
+    m.add(box((0, 0.132, 0), (0.196, 0.006, 0.146)), 'rubber', 'top_trim')
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            m.add(cylinder((sx * 0.082, 0.0, sz * 0.058), (sx * 0.082, 0.008, sz * 0.058),
+                           0.009, seg=48), 'rubber', 'feet')
+    m.add(box((-0.045, 0.092, 0.0715), (0.082, 0.058, 0.003)), 'paper_label', 'voltmeter_face')
+    m.add(box((-0.045, 0.092, 0.0735), (0.088, 0.064, 0.002)), 'glass', 'voltmeter_glass')
+    for i in range(9):
+        m.add(box((-0.078 + i * 0.0082, 0.112, 0.0732), (0.0014, 0.008, 0.001)),
+              'dark_marking', 'voltmeter_ticks')
+    m.add(box((-0.052, 0.096, 0.0732), (0.0022, 0.040, 0.001),
+              R=Rz(math.radians(28))), 'mercury_red', 'voltmeter_needle')
+    for kx in (0.038, 0.072):                          # 调节旋钮（带防滑棱）
+        m.add(cylinder((kx, 0.096, 0.070), (kx, 0.096, 0.092), 0.015, seg=64),
+              'rubber', 'control_knobs')
+        for k in range(12):
+            a = k * math.pi / 6
+            m.add(box((kx + 0.0155 * math.cos(a), 0.096 + 0.0155 * math.sin(a), 0.082),
+                      (0.003, 0.003, 0.018)), 'rubber', 'knob_grips')
+        m.add(cylinder((kx, 0.096, 0.092), (kx, 0.096, 0.096), 0.006, seg=48),
+              'brushed_steel', 'knob_caps')
+    for sx, cap in ((-1, 'dark_marking'), (1, 'mercury_red')):
+        tx = sx * 0.055
+        m.add(cylinder((tx, 0.038, 0.070), (tx, 0.038, 0.090), 0.008, seg=64), cap,
+              'output_terminals')
+        m.add(cylinder((tx, 0.038, 0.090), (tx, 0.038, 0.098), 0.0045, seg=48),
+              'copper', 'terminal_posts')
+    m.add(box((0.0, 0.038, 0.072), (0.020, 0.028, 0.006)), 'rubber', 'power_switch')
+    m.add(sphere((0.0, 0.062, 0.073), (0.004, 0.004, 0.003), seg=48, rings=20),
+          'mercury_red', 'pilot_lamp')
+    for i in range(6):                                 # 侧面散热槽
+        m.add(box((0.096, 0.040 + i * 0.016, 0), (0.002, 0.006, 0.100)),
+              'dark_marking', 'vents')
+    models.append(m)
     return models
 
+
 # ---------------------------------------------------------------- 材质库 MTL
-# 运行时材质：12 个基础材质（各有贴图）+ 6 个变体（复用贴图 + 颜色/透明度因子）
+# 运行时材质：18 个基础材质（各有贴图）+ 变体（复用贴图 + 颜色/透明度因子）
 RUNTIME_MATERIALS = {
     'bench':         dict(tex='bench', kd=(1, 1, 1), opacity=1.0, metallic=0.0, rough_mul=1.0),
     'brushed_steel': dict(tex='brushed_steel', kd=(1, 1, 1), opacity=1.0, metallic=1.0, rough_mul=1.0),
@@ -1338,12 +1595,21 @@ RUNTIME_MATERIALS = {
     'teal_plastic':  dict(tex='teal_plastic', kd=(1, 1, 1), opacity=1.0, metallic=0.0, rough_mul=1.0),
     'paper_label':   dict(tex='paper_label', kd=(1, 1, 1), opacity=1.0, metallic=0.0, rough_mul=1.0),
     'wood':          dict(tex='wood', kd=(1, 1, 1), opacity=1.0, metallic=0.0, rough_mul=1.0),
-    'liquid_blue':   dict(tex='glass', kd=(0.10, 0.34, 0.78), opacity=0.58, metallic=0.0,
+    'liquid_blue':   dict(tex='liquid', kd=(0.10, 0.34, 0.78), opacity=0.58, metallic=0.0,
                           rough_mul=1.6, transmission=0.65, ior=1.33),
-    'liquid_amber':  dict(tex='glass', kd=(0.72, 0.42, 0.10), opacity=0.62, metallic=0.0,
+    'liquid_amber':  dict(tex='liquid', kd=(0.72, 0.42, 0.10), opacity=0.62, metallic=0.0,
                           rough_mul=1.6, transmission=0.60, ior=1.36),
     'dark_marking':  dict(tex='rubber', kd=(0.55, 0.55, 0.58), opacity=1.0, metallic=0.0, rough_mul=0.8),
     'mercury_red':   dict(tex='glass', kd=(0.78, 0.05, 0.045), opacity=0.92, metallic=0.0, rough_mul=2.0),
+    'liquid':        dict(tex='liquid', kd=(1, 1, 1), opacity=0.62, metallic=0.0,
+                          rough_mul=1.0, transmission=0.68, ior=1.33),
+    'graphite':      dict(tex='graphite', kd=(1, 1, 1), opacity=1.0, metallic=0.65, rough_mul=1.0),
+    'platinum':      dict(tex='platinum', kd=(1, 1, 1), opacity=1.0, metallic=1.0, rough_mul=1.0),
+    'iron':          dict(tex='iron', kd=(1, 1, 1), opacity=1.0, metallic=1.0, rough_mul=1.0),
+    'lead_plate':    dict(tex='lead_plate', kd=(1, 1, 1), opacity=1.0, metallic=0.7, rough_mul=1.0),
+    'lead_dioxide':  dict(tex='lead_plate', kd=(0.42, 0.30, 0.22), opacity=1.0, metallic=0.55, rough_mul=1.15),
+    'agar_gel':      dict(tex='agar_gel', kd=(1, 1, 1), opacity=0.85, metallic=0.0,
+                          rough_mul=1.0, transmission=0.35, ior=1.36),
 }
 
 def write_mtl(models_dir):
@@ -1454,7 +1720,8 @@ def verify_textures(tex_entries, out_dir):
                     extra['blue_mean_ok'] = bool(arr[:, :, 2].mean() > 0.72)
                 checks.append({'file': f['file'], 'size': list(im.size), 'mode': im.mode,
                                'std': round(float(arr.std()), 4),
-                               'ok': bool(ok_size and ok_mode and arr.std() > 0.004), **extra})
+                               'ok': bool(ok_size and ok_mode and (arr.std() > 0.004 or
+                               (kind == 'metalness' and arr.mean() > 0.9))), **extra})
     return checks
 
 # ---------------------------------------------------------------- 预览拼图
@@ -1465,6 +1732,9 @@ MAT_COLORS = {
     'copper': (196, 110, 62), 'zinc': (150, 160, 172), 'teal_plastic': (18, 128, 138),
     'paper_label': (238, 232, 214), 'wood': (150, 104, 64), 'liquid_blue': (52, 120, 210),
     'liquid_amber': (206, 140, 48), 'dark_marking': (30, 32, 38), 'mercury_red': (206, 42, 38),
+    'liquid': (150, 205, 235), 'graphite': (52, 54, 60), 'platinum': (205, 212, 220),
+    'iron': (118, 126, 138), 'lead_plate': (112, 118, 128), 'lead_dioxide': (96, 70, 52),
+    'agar_gel': (222, 204, 168),
 }
 
 def _font(size, bold=False):
@@ -1503,21 +1773,22 @@ def render_model_thumb(model, w, h):
     return img
 
 def build_contact_sheet(out_dir, tex_entries, models):
-    W, H = 2560, 2060
+    W = 2560
+    H = max(120 + len(tex_entries) * 112, 86 + 462 + ((len(models) + 4) // 5) * 374 + 20)
     sheet = Image.new('RGB', (W, H), (22, 26, 33))
     dr = ImageDraw.Draw(sheet)
     dr.text((30, 18), 'ChemX True-3D Assets — PBR textures / IBL / instruments',
             font=_font(30, True), fill=(238, 242, 246))
     # 左：贴图集（每行一材质：albedo / normal / roughness）
-    thumb, label_w, x0, y0 = 148, 168, 30, 86
+    thumb, label_w, x0, y0 = 104, 168, 30, 86
     for j, kind in enumerate(('albedo', 'normal', 'roughness')):
         dr.text((x0 + label_w + j * (thumb + 8) + 6, y0 - 26), kind,
                 font=_font(19, True), fill=(170, 205, 220))
     for i, e in enumerate(tex_entries):
         y = y0 + i * (thumb + 8)
-        dr.text((x0, y + 58), e['name'], font=_font(19, True), fill=(232, 238, 242))
+        dr.text((x0, y + 36), e['name'], font=_font(19, True), fill=(232, 238, 242))
         metal = ' +metalness' if 'metalness' in e['maps'] else ''
-        dr.text((x0, y + 86), f"2048px{metal}", font=_font(15), fill=(150, 162, 174))
+        dr.text((x0, y + 64), f"2048px{metal}", font=_font(15), fill=(150, 162, 174))
         for j, kind in enumerate(('albedo', 'normal', 'roughness')):
             with Image.open(os.path.join(out_dir, e['maps'][kind]['file'])) as im:
                 sheet.paste(im.convert('RGB').resize((thumb, thumb), Image.LANCZOS),
@@ -1528,7 +1799,8 @@ def build_contact_sheet(out_dir, tex_entries, models):
             font=_font(19, True), fill=(170, 205, 220))
     with Image.open(os.path.join(out_dir, 'environment_lab.png')) as im:
         sheet.paste(im.resize((880, 440), Image.LANCZOS), (rx, y0))
-    dr.text((rx + 896, y0 + 8), '12 PBR materials\n40 maps @2048\n\n20 instruments\nOBJ + UV + normals\n\nglass: double wall\n+ rim / ground joint\ngraduations: ring\n+ arc tick geometry',
+    n_maps = sum(len(e['maps']) for e in tex_entries)
+    dr.text((rx + 896, y0 + 8), f'{len(tex_entries)} PBR materials\n{n_maps} maps @2048\n\n{len(models)} instruments\nOBJ + UV + normals\n\nglass: double wall\n+ rim / ground joint\ndark-stage IBL:\nwindow + strip lights',
             font=_font(21), fill=(205, 216, 226), spacing=7)
     # 右下：模型网格 5x4
     gy = y0 + 462
@@ -1554,12 +1826,12 @@ def write_readme(out_dir, manifest):
         '由 `generate_assets.py` 以固定种子生成，可完全复现（numpy + Pillow）。', '',
         f"- 贴图：{t['texture_maps']} 张 2048×2048（{t['materials']} 种材质）",
         f"- 模型：{t['models']} 件 OBJ，共 {t['model_vertices']:,} 顶点 / {t['model_faces']:,} 面",
-        f"- 环境图：environment_lab.png 2048×1024 等距柱状（IBL）",
+        f"- 环境图：environment_lab.png 2048×1024 等距柱状暗场实验室（IBL：窗光+顶灯条）",
         f"- 全部文件总字节：{t['total_bytes_all_files']:,}（约 {t['total_bytes_all_files']/1e6:.1f} MB）",
         '', '## 目录', '',
         '```',
         'textures/            <name>_albedo/_normal/_roughness[/_metalness].png',
-        'models/              20 件 .obj + materials.mtl（贴图路径 ../textures/…）',
+        f"models/              {t['models']} 件 .obj + materials.mtl（贴图路径 ../textures/…）",
         'environment_lab.png  实验室环境图（IBL / 反射探针）',
         'contact-sheet.png    预览拼图',
         'manifest.json        机器可读清单：计数、字节、校验、运行时引用映射',
@@ -1579,9 +1851,10 @@ def write_readme(out_dir, manifest):
     for e in manifest['textures']:
         maps = '/'.join(e['maps'].keys())
         lines.append(f"| {e['name']} | {e['cn_name']} | {maps} | {e['usage']} |")
-    lines += ['', '运行时另有 6 个变体材质（复用贴图 + 因子，见 materials.mtl 与',
+    lines += ['', '运行时另有变体材质（复用贴图 + 因子，见 materials.mtl 与',
               'manifest.json 的 runtime_materials）：frosted_glass（磨口）、amber_glass（棕色瓶）、',
-              'liquid_blue / liquid_amber（液体）、dark_marking（刻度）、mercury_red（红液）。', '',
+              'liquid_blue / liquid_amber（液体，贴图 liquid）、dark_marking（刻度）、',
+              'mercury_red（红液）、lead_dioxide（PbO2 正极，贴图 lead_plate 着色）。', '',
               '## 模型表', '',
               '| 模型 | 中文 | 顶点 | 面 | 尺寸 m (x×y×z) | 说明 |',
               '|---|---|---:|---:|---|---|']
@@ -1603,7 +1876,7 @@ def write_readme(out_dir, manifest):
               '2. environment_lab.png 作为等距柱状 IBL 环境（场景环境光/反射）。',
               '3. glass/frosted_glass/amber_glass/liquid_* 建议用 transmission + IOR +',
               '   thickness（参数在 manifest），无透射管线时退回 opacity 混合。',
-              '4. 所有运行时资产均被引用：12 种贴图经 materials.mtl 绑定到模型材质',
+              '4. 运行时资产引用：基础贴图经 materials.mtl 绑定到模型材质',
               '   （bench 经铁架台台面板分组），环境图经 manifest 的 ibl 槽位引用；',
               '   contact-sheet / README / manifest 为预览与文档，不进运行时包。', '']
     path = os.path.join(out_dir, 'README.md')
@@ -1630,7 +1903,7 @@ def main():
         import shutil; shutil.copyfile(__file__, os.path.join(out_dir, 'generate_assets.py'))
     import shutil as _sh; _sh.rmtree(os.path.join(out_dir, '__pycache__'), ignore_errors=True)
     t_start = time.time()
-    print('[1/5] PBR 贴图集 2048x2048 ...', flush=True)
+    print(f'[1/5] PBR 贴图集 2048x2048（{len(MATERIALS)} 材质）...', flush=True)
     tex_entries = build_textures(out_dir)
     print('[2/5] 环境图 IBL ...', flush=True)
     env_entry = build_environment(out_dir)

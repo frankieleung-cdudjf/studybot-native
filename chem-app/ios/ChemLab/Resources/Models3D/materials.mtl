@@ -166,9 +166,9 @@ Ks 0.350 0.350 0.350
 Ns 220
 d 0.58
 illum 2
-map_Kd ../textures/glass_albedo.png
-norm ../textures/glass_normal.png
-map_Pr ../textures/glass_roughness.png
+map_Kd ../textures/liquid_albedo.png
+norm ../textures/liquid_normal.png
+map_Pr ../textures/liquid_roughness.png
 
 newmtl liquid_amber
 Ka 0.050 0.050 0.050
@@ -177,9 +177,9 @@ Ks 0.350 0.350 0.350
 Ns 220
 d 0.62
 illum 2
-map_Kd ../textures/glass_albedo.png
-norm ../textures/glass_normal.png
-map_Pr ../textures/glass_roughness.png
+map_Kd ../textures/liquid_albedo.png
+norm ../textures/liquid_normal.png
+map_Pr ../textures/liquid_roughness.png
 
 newmtl dark_marking
 Ka 0.050 0.050 0.050
@@ -202,3 +202,85 @@ illum 2
 map_Kd ../textures/glass_albedo.png
 norm ../textures/glass_normal.png
 map_Pr ../textures/glass_roughness.png
+
+newmtl liquid
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.62
+illum 2
+map_Kd ../textures/liquid_albedo.png
+norm ../textures/liquid_normal.png
+map_Pr ../textures/liquid_roughness.png
+
+newmtl graphite
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/graphite_albedo.png
+norm ../textures/graphite_normal.png
+map_Pr ../textures/graphite_roughness.png
+map_Pm ../textures/graphite_metalness.png
+
+newmtl platinum
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/platinum_albedo.png
+norm ../textures/platinum_normal.png
+map_Pr ../textures/platinum_roughness.png
+map_Pm ../textures/platinum_metalness.png
+
+newmtl iron
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/iron_albedo.png
+norm ../textures/iron_normal.png
+map_Pr ../textures/iron_roughness.png
+map_Pm ../textures/iron_metalness.png
+
+newmtl lead_plate
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/lead_plate_albedo.png
+norm ../textures/lead_plate_normal.png
+map_Pr ../textures/lead_plate_roughness.png
+map_Pm ../textures/lead_plate_metalness.png
+
+newmtl lead_dioxide
+Ka 0.050 0.050 0.050
+Kd 0.420 0.300 0.220
+Ks 0.900 0.900 0.900
+Ns 90
+d 1.00
+illum 2
+map_Kd ../textures/lead_plate_albedo.png
+norm ../textures/lead_plate_normal.png
+map_Pr ../textures/lead_plate_roughness.png
+map_Pm ../textures/lead_plate_metalness.png
+
+newmtl agar_gel
+Ka 0.050 0.050 0.050
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ns 220
+d 0.85
+illum 2
+map_Kd ../textures/agar_gel_albedo.png
+norm ../textures/agar_gel_normal.png
+map_Pr ../textures/agar_gel_roughness.png
