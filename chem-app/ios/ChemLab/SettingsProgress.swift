@@ -17,10 +17,10 @@ enum RenderQuality: String, CaseIterable {
 
     var note: String {
         switch self {
-        case .smooth: return "60 帧 · 纹理减半 · 低 LOD，适合长时间刷题看模型"
-        case .balanced: return "60 帧 · 纹理 75% · 中 LOD，默认推荐"
-        case .fine: return "60 帧上限 · 原始纹理 · 高 LOD，画面最细腻不发烫"
-        case .lowPower: return "30 帧 · 纹理减半 · 粒子与阴影大幅削减，最省电防发烫"
+        case .smooth: return "60 帧 · 纹理上限 1024 · 低 LOD，适合长时间刷题看模型"
+        case .balanced: return "60 帧 · 纹理上限 2048 高清 · 中 LOD，默认推荐"
+        case .fine: return "60 帧上限 · 纹理上限 4096 吃满高清资产 · 高 LOD，画面最细腻"
+        case .lowPower: return "30 帧 · 纹理上限 1024 · 粒子与阴影大幅削减，最省电防发烫"
         }
     }
 }
@@ -33,7 +33,8 @@ final class RenderSettings: ObservableObject {
     }
     /// 帧率上限覆盖（0 = 跟随画质档；30 / 60，硬上限 60）
     @Published var fpsCap: Int { didSet { persist() } }
-    /// 纹理缩放覆盖（0 = 跟随画质档；0.5 / 0.75 / 1.0）
+    /// 纹理上限覆盖（0 = 跟随画质档；0.5→1024 / 0.75→2048 / 1.0→4096，
+    /// 存档值沿用旧比例以兼容已保存设置，语义为长边上限档位）
     @Published var textureScale: Double {
         didSet { persist(); clearRenderCaches() }
     }
@@ -93,9 +94,9 @@ final class RenderSettings: ObservableObject {
     private func updateThermalNote() {
         switch ProcessInfo.processInfo.thermalState {
         case .serious:
-            thermalNote = "设备温度偏高，已自动降帧与削减粒子防发烫。"
+            thermalNote = "设备温度偏高，已自动降帧、纹理封顶 1024 并削减粒子防发烫。"
         case .critical:
-            thermalNote = "设备温度过高，已自动切到最低渲染负载防发烫。"
+            thermalNote = "设备温度过高，已自动切到最低渲染负载（纹理封顶 512）防发烫。"
         default:
             thermalNote = ""
         }
@@ -132,20 +133,40 @@ final class RenderSettings: ObservableObject {
         return min(fps, 60)
     }
 
-    var effectiveTextureScale: Double {
-        var scale = textureScale > 0 ? textureScale : {
-            switch quality {
-            case .smooth, .lowPower: return 0.5
-            case .balanced: return 0.75
-            case .fine: return 1.0
-            }
-        }()
-        if powerSaving { scale = min(scale, 0.5) }
-        return scale
-    }
-    /// 纹理降采样目标边长（px）
+    /// 纹理降采样目标边长（px，长边上限）：吃满高清资产——
+    /// 精细 4096 / 均衡（默认）2048 / 流畅 1024 / 低功耗 1024；
+    /// 单项覆盖 0.5→1024、0.75→2048、1.0→4096（存档兼容旧比例）。
+    /// 封顶红线：低功耗封顶 1024、发烫 serious 封顶 1024、
+    /// critical 封顶 512（覆盖与画质档都不得突破）。
     var textureMaxDimension: CGFloat {
-        CGFloat(1024 * effectiveTextureScale)
+        var cap: CGFloat
+        if textureScale > 0 {
+            cap = textureScale <= 0.5 ? 1024 : (textureScale < 1 ? 2048 : 4096)
+        } else {
+            switch quality {
+            case .smooth, .lowPower: cap = 1024
+            case .balanced: cap = 2048
+            case .fine: cap = 4096
+            }
+        }
+        if powerSaving { cap = min(cap, 1024) }
+        if thermalLevel == 1 { cap = min(cap, 1024) }
+        if thermalLevel >= 2 { cap = min(cap, 512) }
+        return cap
+    }
+    /// 环境 IBL 图上限：豁免普通纹理降采样保暗场层次——均衡档保
+    /// 2048、精细档 4096x2048 环境图吃满 4096；但低功耗/发烫封顶
+    /// 不豁免（与 textureMaxDimension 同红线）。
+    var environmentTextureMaxDimension: CGFloat {
+        var cap = max(textureMaxDimension, 2048)
+        if powerSaving { cap = min(cap, 1024) }
+        if thermalLevel == 1 { cap = min(cap, 1024) }
+        if thermalLevel >= 2 { cap = min(cap, 512) }
+        return cap
+    }
+    /// 生效纹理上限占 4096 原始资产的比例（设置页展示/旧调用兼容）
+    var effectiveTextureScale: Double {
+        Double(textureMaxDimension) / 4096
     }
 
     var effectiveLOD: Int {
@@ -680,7 +701,7 @@ struct SettingsView: View {
                     .foregroundStyle(Color.orange)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            Text("当前生效：\(render.effectiveFPS) 帧上限 · 纹理 \(Int(render.effectiveTextureScale * 100))% · LOD \(["低", "中", "高"][render.effectiveLOD]) · 粒子 \(Int(render.particleScale * 100))% · 阴影\(render.effectiveShadows ? "开" : "关")。切换画质会释放模型缓存，下次打开 3D 时按新档位重建。")
+            Text("当前生效：\(render.effectiveFPS) 帧上限 · 纹理上限 \(Int(render.textureMaxDimension))px · LOD \(["低", "中", "高"][render.effectiveLOD]) · 粒子 \(Int(render.particleScale * 100))% · 阴影\(render.effectiveShadows ? "开" : "关")。切换画质会释放模型缓存，下次打开 3D 时按新档位重建。")
                 .font(.footnote).foregroundStyle(.secondary).lineSpacing(3)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -696,7 +717,7 @@ struct SettingsView: View {
                 .padding(.bottom, 4)
 
             settingRow(title: "低功耗模式",
-                       subtitle: "强制 30 帧、纹理减半、削减粒子与阴影") {
+                       subtitle: "强制 30 帧、纹理封顶 1024、削减粒子与阴影") {
                 Toggle("", isOn: $render.lowPowerMode).labelsHidden()
             }
             Divider()
@@ -712,8 +733,8 @@ struct SettingsView: View {
             }
             .padding(.vertical, 6)
             VStack(alignment: .leading, spacing: 8) {
-                Text("纹理降采样").font(.subheadline.weight(.semibold))
-                ChipRow(options: ["跟随画质", "50%", "75%", "原始"],
+                Text("纹理上限（长边 px）").font(.subheadline.weight(.semibold))
+                ChipRow(options: ["跟随画质", "1024", "2048", "4096 原始"],
                         selection: textureBinding)
             }
             .padding(.vertical, 6)
@@ -777,15 +798,17 @@ struct SettingsView: View {
         })
     }
     private var textureBinding: Binding<String> {
+        // 存档值沿用旧比例（0.5/0.75/1.0），映射为上限 1024/2048/4096
         Binding(get: {
             switch render.textureScale {
-            case 0.5: return "50%"
-            case 0.75: return "75%"
-            case 1.0: return "原始"
+            case 0.5: return "1024"
+            case 0.75: return "2048"
+            case 1.0: return "4096 原始"
             default: return "跟随画质"
             }
         }, set: { value in
-            render.textureScale = ["50%": 0.5, "75%": 0.75, "原始": 1.0][value] ?? 0
+            render.textureScale = ["1024": 0.5, "2048": 0.75,
+                                   "4096 原始": 1.0][value] ?? 0
         })
     }
     private var lodBinding: Binding<String> {
