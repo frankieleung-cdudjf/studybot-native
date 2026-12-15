@@ -24,7 +24,7 @@ enum AppearanceMode: String, CaseIterable {
     }
     var note: String {
         switch self {
-        case .system: return "随 iPhone 系统外观自动切换"
+        case .system: return "随系统外观自动切换（iPhone / Mac）"
         case .light: return "清爽浅底 · 深字 · 青绿强调"
         case .dark: return "深海墨绿 · 护眼沉浸"
         }
@@ -601,11 +601,17 @@ struct ChemFlowLayout: Layout {
 /// 横屏全屏请求（全屏演示用；退出时恢复竖屏）
 enum Orientation {
     static func request(_ mask: UIInterfaceOrientationMask) {
+        #if targetEnvironment(macCatalyst)
+        // Mac 窗口自由缩放、无设备方向：周期表默认竖屏/点按横屏是
+        // iOS 规则，Mac 宽窗直接适宽全表，绝不强制改窗口比例。
+        return
+        #else
         guard let scene = UIApplication.shared.connectedScenes
             .compactMap({ $0 as? UIWindowScene }).first else { return }
         scene.requestGeometryUpdate(.iOS(interfaceOrientations: mask))
         scene.keyWindow?.rootViewController?
             .setNeedsUpdateOfSupportedInterfaceOrientations()
+        #endif
     }
 }
 

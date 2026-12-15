@@ -767,7 +767,7 @@ private struct IndustrialScene3DView: UIViewRepresentable {
                          showLabels: showLabels, follow: follow)
         controller.applyCamera(zoom: 1, resetToken: resetToken)
         // 画质档联动防发烫：帧率上限 + 抗锯齿随档位/温度实时同步
-        view.preferredFramesPerSecond = RenderSettings.shared.effectiveFPS
+        view.preferredFramesPerSecond = min(RenderSettings.shared.effectiveFPS, 60)
         let aaCap = RenderSettings.shared.antialiasingCap
         view.antialiasingMode = aaCap >= 4 ? .multisampling2X
             : (aaCap >= 2 ? .multisampling2X : .none)

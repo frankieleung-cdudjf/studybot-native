@@ -1,0 +1,126 @@
+name: ChemLab macOS (Catalyst) Build
+
+# 化境ChemX Mac 端（线D）：与 iOS 同一工程 Mac Catalyst 同源构建，
+# macos-15 runner + Xcode 16 未签名构建 .app，ad-hoc 签名后 ditto 打 zip，
+# 上传 artifact（ChemLab-mac-app），并发布到 chem-mac-latest 标签。
+# 不碰 chem-latest（iOS）/ latest-v9 / studybot-mac-latest。
+# 最低 macOS 15.0（与 iOS 18 对应，MACOSX_DEPLOYMENT_TARGET=15.0）。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "chem-app/ios/**"
+      - ".github/workflows/chem-macos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-chem-macos:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        run: |
+          ls /Applications | grep -i xcode || true
+          if [ -d /Applications/Xcode_16.4.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.4.app
+          elif [ -d /Applications/Xcode_16.3.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.3.app
+          elif [ -d /Applications/Xcode_16.2.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.2.app
+          elif [ -d /Applications/Xcode_16.1.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.1.app
+          elif [ -d /Applications/Xcode_16.0.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.0.app
+          else
+            sudo xcode-select -s /Applications/Xcode.app
+          fi
+          xcodebuild -version
+          swift --version
+
+      - name: Sync chem-data.json from shared (if present)
+        run: |
+          if [ -f chem-app/shared/chem-data.json ]; then
+            cp chem-app/shared/chem-data.json chem-app/ios/ChemLab/Resources/chem-data.json
+            echo "synced chem-data.json from chem-app/shared/"
+          else
+            echo "chem-app/shared/chem-data.json not present; using bundled copy"
+          fi
+          ls -lh chem-app/ios/ChemLab/Resources/chem-data.json
+
+      - name: List project and verify Catalyst settings
+        run: |
+          cd chem-app/ios
+          xcodebuild -list -project ChemLab.xcodeproj
+          xcodebuild -project ChemLab.xcodeproj -scheme ChemLab \
+            -configuration Release \
+            -destination 'generic/platform=macOS,variant=Mac Catalyst' \
+            -showBuildSettings > /tmp/chem-mac-settings.txt
+          grep -E "SUPPORTS_MACCATALYST|MACOSX_DEPLOYMENT_TARGET|PRODUCT_BUNDLE_IDENTIFIER|TARGETED_DEVICE_FAMILY" \
+            /tmp/chem-mac-settings.txt | sort -u
+          grep -q "SUPPORTS_MACCATALYST = YES" /tmp/chem-mac-settings.txt
+          grep -q "MACOSX_DEPLOYMENT_TARGET = 15.0" /tmp/chem-mac-settings.txt
+
+      - name: Build Mac Catalyst (unsigned)
+        run: |
+          cd chem-app/ios
+          xcodebuild -project ChemLab.xcodeproj \
+            -scheme ChemLab \
+            -configuration Release \
+            -destination 'generic/platform=macOS,variant=Mac Catalyst' \
+            -derivedDataPath build-mac/DerivedData \
+            build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Package unsigned .app zip (ad-hoc signed)
+        run: |
+          cd chem-app/ios
+          APP_PATH=$(ls -d build-mac/DerivedData/Build/Products/Release-maccatalyst/*.app | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          test -d "$APP_PATH"
+          echo "--- Bundle info ---"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP_PATH/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" "$APP_PATH/Contents/Info.plist"
+          echo "--- Executable arch ---"
+          file "$APP_PATH/Contents/MacOS/ChemLab"
+          echo "--- Bundled data ---"
+          ls -lh "$APP_PATH/Contents/Resources/chem-data.json"
+          # Apple Silicon 要求至少 ad-hoc 签名才能启动 arm64 二进制；
+          # 无开发者证书时整包 ad-hoc 签（不改变未签名/自用性质）。
+          codesign --force --deep --sign - "$APP_PATH"
+          codesign -dv "$APP_PATH" 2>&1 | head -n 20
+          rm -f ChemLab-macOS.zip
+          /usr/bin/ditto -c -k --keepParent "$APP_PATH" ChemLab-macOS.zip
+          echo "--- zip info ---"
+          ls -lh ChemLab-macOS.zip
+          shasum -a 256 ChemLab-macOS.zip
+
+      - name: Upload .app zip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChemLab-mac-app
+          path: chem-app/ios/ChemLab-macOS.zip
+          retention-days: 30
+
+      - name: Release chem-mac-latest
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: chem-mac-latest
+          name: 化境ChemX macOS latest
+          body: |
+            化境ChemX Mac 版（Mac Catalyst 与 iOS 同源，未签名/ad-hoc 签名 .app zip，最低 macOS 15）。
+            首次打开如被 Gatekeeper 拦截：右键 App → 打开，或在「系统设置 → 隐私与安全性」允许；
+            仍提示损坏时在终端执行 xattr -dr com.apple.quarantine /Applications/ChemLab.app 后再打开。
+            Bundle ID: com.tifen.chem（与 iOS 相同），显示名：化境ChemX，版本：1.0.0。
+            快捷键：⌘1 首页 / ⌘2 化合物 / ⌘3 实验 / ⌘4 元素周期表 / ⌘5 收藏；菜单栏可切外观三档。
+          files: chem-app/ios/ChemLab-macOS.zip
+          fail_on_unmatched_files: true

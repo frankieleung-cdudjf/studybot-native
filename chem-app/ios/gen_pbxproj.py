@@ -338,6 +338,13 @@ tgt_common = {
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.chem",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",
+    # Mac Catalyst 同源（线D）：iOS 18 <-> macOS 15；不派生 bundle id，
+    # 与 iOS 同 com.tifen.chem；关闭 Designed for iPad 避免双入口混淆
+    "SUPPORTS_MACCATALYST": "YES",
+    "SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD": "NO",
+    "DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER": "NO",
+    "MACOSX_DEPLOYMENT_TARGET": "15.0",
+    "ENABLE_HARDENED_RUNTIME": "YES",
     "SWIFT_VERSION": "5.0",
     "TARGETED_DEVICE_FAMILY": '"1,2"',
 }

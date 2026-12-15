@@ -17,6 +17,9 @@
 - CI：push main 且 `chem-app/ios/**` 变更时，macos-15 + Xcode 16 未签名
   archive 打包 IPA，artifact 名 `ChemLab-ipa`，发布到 `chem-latest` 标签
   （allowUpdates，不碰 StudyBot 的 `latest-v9`）
+- macOS：Mac Catalyst 同源（最低 macOS 15，⌘1...⌘5 切 Tab、菜单栏切外观、
+  鼠标拖拽 orbit），CI `.github/workflows/chem-macos.yml` 出未签名
+  `ChemLab-macOS.zip` 发布到 `chem-mac-latest`；详见 `MACOS-CATALYST.md`
 
 ## 功能
 

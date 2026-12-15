@@ -536,6 +536,9 @@ enum Chem3D {
                           antialiasing: SCNAntialiasingMode = .multisampling2X) {
         view.scene = stage.scene
         view.pointOfView = stage.cameraNode
+        // 鼠标 orbit（Mac Catalyst）：allowsCameraControl 在 Mac 上即
+        // 鼠标拖拽旋转 / 滚轮缩放 / Option 拖拽平移，与触摸同一入口；
+        // orbitTurntable + inertia 两端一致，帧率/MSAA 红线见下方钳制。
         view.allowsCameraControl = interactive
         view.autoenablesDefaultLighting = false
         let aaCap = RenderSettings.shared.antialiasingCap

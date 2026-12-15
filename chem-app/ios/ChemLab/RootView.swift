@@ -7,6 +7,16 @@ struct RootView: View {
     @State private var tab = 0
 
     var body: some View {
+        #if targetEnvironment(macCatalyst)
+        // Mac 窗口最小尺寸：保证周期表 18 列与 3D 详情不被压扁；
+        // 配合 WindowGroup defaultSize 1280x860 / contentMinSize。
+        tabContent.frame(minWidth: 960, minHeight: 640)
+        #else
+        tabContent
+        #endif
+    }
+
+    private var tabContent: some View {
         TabView(selection: $tab) {
             NavigationStack { HomeView() }
                 .tabItem { Label("首页", systemImage: "house.fill") }
@@ -71,5 +81,13 @@ struct RootView: View {
         .tint(Theme.teal)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)
+        // Mac 菜单 ⌘1...⌘5 切 Tab（ChemLabApp.commands 发通知）
+        .onReceive(NotificationCenter.default.publisher(
+            for: ChemLabApp.selectTabNotification)) { note in
+            if let index = note.object as? Int,
+               (0...4).contains(index) {
+                tab = index
+            }
+        }
     }
 }
