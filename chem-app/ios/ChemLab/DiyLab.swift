@@ -2311,10 +2311,9 @@ struct MicroScene3DView: UIViewRepresentable {
             ? (controller.diveRig.target?.focus ?? Vec3(x: 0, y: 0, z: 0))
             : Vec3(x: 0, y: 0, z: 0)
         view.defaultCameraController.target = v3(focus)
-        view.defaultCameraController.minimumDistance =
-            phase == .dived ? 1.2 : 2.5
-        view.defaultCameraController.maximumDistance =
-            phase == .dived ? 8 : 20
+        // SCNCameraController 无 minimumDistance/maximumDistance
+        // （CI 首编译实测）；距离钳制靠钻进落点与 orbit 中心，
+        // 不再调用不存在的 API。
     }
 
     static func dismantleUIView(_ view: SCNView, coordinator: Coordinator) {
