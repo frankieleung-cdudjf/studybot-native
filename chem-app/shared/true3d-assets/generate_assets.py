@@ -4,10 +4,10 @@
 化境ChemX 真 3D 资产生成器（原创程序化资产，无第三方素材）。
 
 生成内容（全部写入本脚本所在目录，或 --out 指定目录）：
-  textures/   2048x2048 PBR 贴图集：<name>_albedo/_normal/_roughness[/_metalness].png
+  textures/   4096x4096 PBR 贴图集：<name>_albedo/_normal/_roughness[/_metalness].png
             （18 种材质 62 张：原 12 种 CG 化重做 + liquid/graphite/platinum/
              iron/lead_plate/agar_gel 电化学新增）
-  environment_lab.png   2048x1024 等距柱状暗场实验室环境图（IBL，窗光+顶灯条）
+  environment_lab.png   4096x2048 等距柱状暗场实验室环境图（IBL，窗光+顶灯条）
   models/     25 件精细仪器 OBJ（带 UV/法线）+ materials.mtl（原 20 件 +
             salt_bridge/graphite_electrode/iron_nail/lead_acid_cell/dc_power_supply）
   contact-sheet.png     预览拼图
@@ -18,7 +18,10 @@
     （图像行向下，v 轴向上，故 Ny 与行向导数同号；凸起顶部绿通道亮。）
   - roughness / metalness 为单通道灰度图（L 模式），albedo / normal 为 RGB。
   - 拉丝/木纹方向沿纹理 V 轴，映射到回转体与杆件时沿其轴向。
-  - 模型单位为米，Y 轴向上，原点在底座中心；回转体分段 >= 96。
+  - 模型单位为米，Y 轴向上，原点在底座中心；回转体分段 >= 144（原 96-128 经 SEG_SCALE=1.5 加密）。
+  - 贴图 4096：像素级参数（划痕长宽/模糊半径/指纹/气泡/标签版式）以 2048 为
+    参考尺度经 SCALE=S/2048 缩放保持物理尺度，fbm 多加一层倍频程补高频细节，
+    法线强度同步乘 SCALE 抵消逐像素梯度减半。
   - 固定种子，完全可复现：python3 generate_assets.py
 依赖：numpy、Pillow。
 """
@@ -27,7 +30,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 SEED = 20261214
-S = 2048                      # 贴图边长
+S = 4096                      # 贴图边长（高清拉满）
+SCALE = S / 2048              # 像素级参数的参考尺度乘子（2048 为基准）
+SEG_SCALE = 1.5               # 模型回转/扫掠分段加密倍率（尺寸/原点/命名不变）
+PROFILE_SCALE = 1.5           # 剖面圆弧/Catmull-Rom 采样加密倍率
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 噪声工具
@@ -59,7 +65,11 @@ def value_noise(rng, fx, fy=None, shape=(S, S)):
     return top + (bot - top) * sy[:, None]
 
 def fbm(rng, base=4, octaves=5, gain=0.55, aniso=1.0, shape=(S, S)):
-    """分形噪声 0..1。aniso>1 表示纵向频率更高（横向拉长的纹理）。"""
+    """分形噪声 0..1。aniso>1 表示纵向频率更高（横向拉长的纹理）。
+    频率以格子数计、与分辨率无关（物理尺度自动保持）；S>2048 时多加一层
+    倍频程，让 4096 真正多一层高频细节而不是把旧图放大。"""
+    if S > 2048:
+        octaves += 1
     total = np.zeros(shape, np.float32); amp, norm = 1.0, 0.0
     fx, fy = base, max(1, int(round(base * aniso)))
     for _ in range(octaves):
@@ -71,7 +81,8 @@ def ridged(n):
     return 1.0 - np.abs(2.0 * n - 1.0)
 
 def blur(a, r):
-    """可平铺盒式模糊（累积和实现）。"""
+    """可平铺盒式模糊（累积和实现）。r 以 2048 参考像素计，内部按 SCALE 缩放。"""
+    r = int(round(r * SCALE))
     if r <= 0:
         return a
     for axis in (0, 1):
@@ -107,27 +118,30 @@ def voronoi(rng, cells):
     return np.sqrt(f1) / cell, (np.sqrt(f2) - np.sqrt(f1)) / cell, best
 
 def strokes(rng, count, angle_deg, spread_deg, len_range, width=1, shape=(S, S)):
-    """随机划痕/纤维线条层 0..1（方向带抖动）。"""
+    """随机划痕/纤维线条层 0..1（方向带抖动）。len_range/width 以 2048 参考像素计。
+    数量不变：单条面积随 SCALE^2 增长，覆盖率与 2048 时一致。"""
     img = Image.new('L', (shape[1], shape[0]), 0)
     dr = ImageDraw.Draw(img)
     for _ in range(count):
         x, y = rng.random(2) * shape[1], rng.random(2)[0] * shape[0]
         x = float(rng.random() * shape[1]); y = float(rng.random() * shape[0])
         ang = math.radians(angle_deg + rng.normal(0, spread_deg))
-        ln = float(rng.uniform(*len_range))
+        ln = float(rng.uniform(*len_range)) * SCALE
         dr.line([x, y, x + ln * math.cos(ang), y + ln * math.sin(ang)],
-                fill=int(rng.integers(90, 256)), width=width)
+                fill=int(rng.integers(90, 256)),
+                width=max(1, int(round(width * SCALE))))
     return np.asarray(img, np.float32) / 255.0
 
 def speckles(rng, count, radius=1):
     a = np.zeros((S, S), np.float32)
     a[rng.integers(0, S, count), rng.integers(0, S, count)] = 1.0
-    return np.clip(blur(a, radius) * (2 * radius + 1) ** 2 * 0.55, 0, 1)
+    ra = int(round(radius * SCALE))            # blur 内部缩放，归一化用实际半径
+    return np.clip(blur(a, radius) * (2 * ra + 1) ** 2 * 0.55, 0, 1)
 
 def fingerprints(rng, rough, height, count=7, strength=0.30):
     """在粗糙度/高度上压入指纹状同心脊纹（椭圆掩膜）。"""
     for _ in range(count):
-        r = int(rng.integers(70, 150))
+        r = int(rng.integers(70, 150) * SCALE)
         cx, cy = int(rng.integers(r, S - r)), int(rng.integers(r, S - r))
         yy, xx = np.mgrid[-r:r, -r:r].astype(np.float32)
         ang = rng.uniform(0, math.pi)
@@ -135,7 +149,7 @@ def fingerprints(rng, rough, height, count=7, strength=0.30):
         v = (-xx * math.sin(ang) + yy * math.cos(ang)) * 1.35
         d = np.sqrt(u * u + v * v)
         mask = np.clip(1 - d / r, 0, 1) ** 1.5
-        ridge = 0.5 + 0.5 * np.sin(d * 0.55 + 2.2 * np.sin(u * 0.02))
+        ridge = 0.5 + 0.5 * np.sin(d * 0.55 / SCALE + 2.2 * np.sin(u * 0.02 / SCALE))
         sl = np.s_[cy - r:cy + r, cx - r:cx + r]
         rough[sl] += mask * ridge * strength
         height[sl] += mask * (ridge - 0.5) * 0.012
@@ -151,7 +165,7 @@ def bubble_rings(rng, count, r_range=(6, 42)):
     dr = ImageDraw.Draw(img)
     for _ in range(count):
         cx, cy = float(rng.random() * S), float(rng.random() * S)
-        r = float(rng.uniform(*r_range)); wdt = max(1, int(r * 0.16))
+        r = float(rng.uniform(*r_range)) * SCALE; wdt = max(1, int(r * 0.16))
         val = int(rng.integers(120, 256))
         for ox in (-S, 0, S):
             for oy in (-S, 0, S):
@@ -335,12 +349,17 @@ def mat_paper_label(rng):
         stain[:, :, None] * np.array([0.78, 0.68, 0.50], np.float32)
     img = Image.fromarray(np.clip(alb * 255, 0, 255).astype(np.uint8))
     dr = ImageDraw.Draw(img)
-    dr.rectangle([70, 70, S - 71, S - 71], outline=(52, 64, 88), width=10)
-    dr.rectangle([104, 104, S - 105, S - 105], outline=(52, 64, 88), width=3)
+    k = SCALE                                   # 版式坐标以 2048 为参考缩放
+    dr.rectangle([70*k, 70*k, S - 71*k, S - 71*k], outline=(52, 64, 88),
+                 width=max(1, int(round(10*k))))
+    dr.rectangle([104*k, 104*k, S - 105*k, S - 105*k], outline=(52, 64, 88),
+                 width=max(1, int(round(3*k))))
     for i in range(9):
-        y = 420 + i * 168
-        dr.line([190, y, S - 190, y], fill=(120, 140, 170), width=4)
-    dr.line([330, 190, 330, S - 190], fill=(178, 84, 84), width=5)
+        y = (420 + i * 168) * k
+        dr.line([190*k, y, S - 190*k, y], fill=(120, 140, 170),
+                width=max(1, int(round(4*k))))
+    dr.line([330*k, 190*k, 330*k, S - 190*k], fill=(178, 84, 84),
+            width=max(1, int(round(5*k))))
     alb = np.asarray(img, np.float32) / 255.0
     alb = shade(alb, 0.985 + 0.025 * fiber)
     height = fiber * 0.0025 + pulp * 0.002
@@ -357,8 +376,9 @@ def mat_wood(rng):
     pore = speckles(rng, 7000, 1) * (0.35 + 0.65 * rings)
     alb = shade(alb, 1 - pore * 0.20)
     seam = np.zeros((S, S), np.float32)
-    for x in (0, 512, 1024, 1536):
-        seam[:, max(0, x - 2):x + 3] = 1.0
+    half = int(round(2 * SCALE))
+    for x in (0, S // 4, S // 2, 3 * S // 4):
+        seam[:, max(0, x - half):x + half + 1] = 1.0
     seam = blur(seam, 1)
     alb = shade(alb, 1 - seam * 0.45)
     scr = blur(strokes(rng, 60, 90, 6, (80, 640)), 1)
@@ -483,7 +503,7 @@ def build_textures(out_dir):
         rng = np.random.default_rng(SEED + i * 7919)
         t0 = time.time(); m = builder(rng)
         maps = {'albedo': np.clip(m['albedo'], 0, 1),
-                'normal': height_to_normal(m['height'], m['ns']),
+                'normal': height_to_normal(m['height'], m['ns'] * SCALE),  # 逐像素梯度随分辨率减半，强度同步放大
                 'roughness': np.clip(m['roughness'], 0.02, 1.0)}
         if name in METALS:
             maps['metalness'] = np.clip(m['metalness'], 0, 1)
@@ -496,19 +516,20 @@ def build_textures(out_dir):
                            'mean': round(float(arr.mean()), 4),
                            'std': round(float(arr.std()), 4)}
         entries.append({'name': name, 'cn_name': cn, 'usage': usage,
-                        'normal_strength': m['ns'], 'maps': files})
+                        'normal_strength': m['ns'] * SCALE, 'maps': files})
         print(f'  texture {name}: {sum(f["bytes"] for f in files.values())/1e6:.2f} MB '
               f'({time.time()-t0:.1f}s)', flush=True)
     return entries
 
 # ---------------------------------------------------------------- 环境图 IBL
 def build_environment(out_dir):
-    """2048x1024 等距柱状暗场实验室（CG 舞台光）：深青灰墙面、左侧大窗主光、
+    """4096x2048 等距柱状暗场实验室（CG 舞台光）：深青灰墙面、左侧大窗主光、
     天花三条灯带（给玻璃/金属拉出条形高光）、右侧暖色实践光、深色台面
     反射带。亮部贴近纯白、暗部保留层次（不死黑），全部形状横向环绕绘制
     保证左右接缝无痕。LDR PNG 无法存 >1 亮度，动态范围感靠明暗比实现，
     运行时再以 lightingEnvironment.intensity 放大。"""
-    W, H = 2048, 1024
+    W, H = S, S // 2         # 4096x2048
+    k = W / 2048              # 绘制坐标以 2048x1024 为参考、内部缩放
     rng = np.random.default_rng(SEED + 4242)
     yy = np.arange(H, dtype=np.float32)[:, None] / H
     xx = np.arange(W, dtype=np.float32)[None, :] / W
@@ -534,17 +555,23 @@ def build_environment(out_dir):
     pil = Image.fromarray(np.clip(img * 255, 0, 255).astype(np.uint8))
     dr = ImageDraw.Draw(pil, 'RGBA')
 
-    def rect(x0, y0, x1, y1, **kw):                    # 横向环绕绘制
+    def _kw(kw):
+        if 'width' in kw:
+            kw = dict(kw, width=max(1, int(round(kw['width'] * k))))
+        return kw
+
+    def rect(x0, y0, x1, y1, **kw):                    # 横向环绕绘制（参考坐标）
         for ox in (-W, 0, W):
-            dr.rectangle([x0 + ox, y0, x1 + ox, y1], **kw)
+            dr.rectangle([x0 * k + ox, y0 * k, x1 * k + ox, y1 * k], **_kw(kw))
 
     def rrect(x0, y0, x1, y1, r, **kw):
         for ox in (-W, 0, W):
-            dr.rounded_rectangle([x0 + ox, y0, x1 + ox, y1], r, **kw)
+            dr.rounded_rectangle([x0 * k + ox, y0 * k, x1 * k + ox, y1 * k],
+                                 r * k, **_kw(kw))
 
     def line(x0, y0, x1, y1, **kw):
         for ox in (-W, 0, W):
-            dr.line([x0 + ox, y0, x1 + ox, y1], **kw)
+            dr.line([x0 * k + ox, y0 * k, x1 * k + ox, y1 * k], **_kw(kw))
 
     # 左侧大窗阵列（主光源）：近纯白冷光 + 深色窗框 + 远景楼宇淡剪影
     for wx in (170, 452, 734):
@@ -556,9 +583,7 @@ def build_environment(out_dir):
         for i in range(1, 4):
             line(wx + i * 63, 150, wx + i * 63, 548, fill=(26, 32, 38, 255), width=9)
         line(wx, 349, wx + 252, 349, fill=(26, 32, 38, 255), width=9)
-        for ox in (-W, 0, W):
-            dr.rectangle([wx + ox, 150, wx + 252 + ox, 548],
-                         outline=(18, 24, 30, 255), width=12)
+        rect(wx, 150, wx + 252, 548, outline=(18, 24, 30, 255), width=12)
     # 窗光在墙/台面上的溢光
     rrect(120, 548, 1060, 600, 24, fill=(190, 220, 240, 46))
     # 天花灯带：三条长条灯（条形高光来源），近白微暖，带柔光晕
@@ -571,13 +596,14 @@ def build_environment(out_dir):
     rect(1480, 190, 1880, 562, fill=(52, 62, 70, 255))
     rect(1522, 232, 1838, 506, fill=(30, 42, 50, 255))
     for ox in (-W, 0, W):
-        dr.polygon([(1560 + ox, 506), (1700 + ox, 232), (1790 + ox, 232),
-                    (1650 + ox, 506)], fill=(150, 190, 210, 52))
+        dr.polygon([(1560 * k + ox, 506 * k), (1700 * k + ox, 232 * k),
+                    (1790 * k + ox, 232 * k), (1650 * k + ox, 506 * k)],
+                   fill=(150, 190, 210, 52))
     line(1522, 506, 1838, 506, fill=(16, 20, 24, 255), width=8)
     # 背面试剂架剪影（跨接缝处一架，验证环绕绘制）：暗瓶 + 轮廓光边
     bottle_cols = [(92, 58, 34), (40, 74, 88), (54, 84, 58), (104, 108, 112),
                    (76, 48, 62)]
-    for base_x in (-120, 1960):
+    for base_x in (1960,):   # 单架环绕绘制跨接缝，避免两套随机瓶列在接缝处错位
         for shelf_y in (292, 404, 516):
             rect(base_x, shelf_y + 62, base_x + 240, shelf_y + 72,
                  fill=(30, 36, 42, 255))
@@ -602,7 +628,13 @@ def build_environment(out_dir):
                        (1660, 48, 80), (1980, 54, 88)):
         rrect(gx, 578 - gh, gx + gw, 578, 7, fill=(70, 100, 114, 130),
               outline=(220, 240, 248, 150), width=3)
-    pil = pil.filter(ImageFilter.GaussianBlur(1.4))
+    # 环绕感知模糊：左右各垫 wrap 条带再模糊裁回，否则接缝列邻域缺失产生色差
+    pad = 32
+    canvas = Image.new('RGB', (W + 2 * pad, H))
+    canvas.paste(pil.crop((W - pad, 0, W, H)), (0, 0))
+    canvas.paste(pil, (pad, 0))
+    canvas.paste(pil.crop((0, 0, pad, H)), (W + pad, 0))
+    pil = canvas.filter(ImageFilter.GaussianBlur(1.4 * k)).crop((pad, 0, pad + W, H))
     arr = np.asarray(pil, np.float32) / 255.0
     # 极轻微抖动防色带（幅度远小于旧版，不产生可见噪点）
     arr += (rng.random(arr.shape, dtype=np.float32) - 0.5) * 0.004
@@ -663,10 +695,14 @@ def _norm(a):
     ln = math.sqrt(_dot(a, a)) or 1.0
     return tuple(x / ln for x in a)
 
+def _seg(n):
+    return max(3, int(round(n * SEG_SCALE)))
+
 def lathe(profile, seg=128, v_mode='y', deform=None, theta0=0.0, theta1=2 * math.pi,
           closed_caps=False, u_full=True):
     """回转体。profile 为 (r,y) 剖面线，遍历方向须使材料内侧在左（外法线取切线右侧）。
     双壁玻璃器皿的剖面即：外底中心 -> 外壁上行 -> 卷边 -> 内壁下行 -> 内底中心。"""
+    seg = _seg(seg)
     part = Part()
     ys = [p[1] for p in profile]; ymin, ymax = min(ys), max(ys)
     arc_len = [0.0]
@@ -721,11 +757,13 @@ def lathe(profile, seg=128, v_mode='y', deform=None, theta0=0.0, theta1=2 * math
 
 def arc_pts(cr, cy, rad, a0, a1, n):
     """(r,y) 平面圆弧点列，角度自 +r 轴起逆时针。"""
+    n = max(2, int(round(n * PROFILE_SCALE)))
     return [(cr + rad * math.cos(a0 + (a1 - a0) * i / n),
              cy + rad * math.sin(a0 + (a1 - a0) * i / n)) for i in range(n + 1)]
 
 def smooth_profile(pts, per=6):
     """Catmull-Rom 平滑剖面控制点。"""
+    per = max(2, int(round(per * PROFILE_SCALE)))
     if len(pts) < 3:
         return pts
     ext = [pts[0]] + list(pts) + [pts[-1]]
@@ -741,6 +779,7 @@ def smooth_profile(pts, per=6):
     return [(max(r, 0.0), y) for r, y in out]
 
 def cylinder(p1, p2, r1, r2=None, seg=96, caps=True, rings=1):
+    seg = _seg(seg)
     r2 = r1 if r2 is None else r2
     part = Part()
     axis = _norm(_sub(p2, p1))
@@ -807,6 +846,7 @@ def box(center, size, R=None):
 
 def sphere(center, radii, seg=96, rings=48, phi0=0.0, phi1=math.pi):
     """椭球（phi 自 +Y 极角），可取部分作穹顶/帽。"""
+    seg, rings = _seg(seg), _seg(rings)
     part = Part(); rx, ry, rz = radii
     rows = []
     for i in range(rings + 1):
@@ -834,6 +874,7 @@ def sphere(center, radii, seg=96, rings=48, phi0=0.0, phi1=math.pi):
     return part
 
 def torus(center, R, r, axis=(0, 1, 0), seg=96, tube_seg=20, arc=2 * math.pi, phase=0.0):
+    seg, tube_seg = _seg(seg), _seg(tube_seg)
     part = Part()
     axis = _norm(axis)
     helper = (0, 1, 0) if abs(axis[1]) < 0.9 else (1, 0, 0)
@@ -859,6 +900,7 @@ def torus(center, R, r, axis=(0, 1, 0), seg=96, tube_seg=20, arc=2 * math.pi, ph
 
 def tube_curve(points, r, seg=24, r_end=None):
     """沿折线/曲线扫掠圆管（导线、盐桥、螺纹、链条）。"""
+    seg = _seg(seg)
     part = Part()
     pts = [tuple(p) for p in points]
     tangents = []
@@ -906,7 +948,7 @@ def polyhedron(verts, faces):
 def arc_band(r, y, h, theta_c, width, thick=0.00045, seg=None):
     """贴在圆柱面上的弧形刻度带（带厚度与端面）。"""
     profile = [(r, y), (r + thick, y), (r + thick, y + h), (r, y + h), (r, y)]
-    seg = seg or max(6, int(96 * width / (2 * math.pi)))
+    seg = seg or max(6, int(96 * SEG_SCALE * width / (2 * math.pi)))
     return lathe(profile, seg=seg, v_mode='arc', theta0=theta_c - width / 2,
                  theta1=theta_c + width / 2, closed_caps=True)
 
@@ -1788,19 +1830,19 @@ def build_contact_sheet(out_dir, tex_entries, models):
         y = y0 + i * (thumb + 8)
         dr.text((x0, y + 36), e['name'], font=_font(19, True), fill=(232, 238, 242))
         metal = ' +metalness' if 'metalness' in e['maps'] else ''
-        dr.text((x0, y + 64), f"2048px{metal}", font=_font(15), fill=(150, 162, 174))
+        dr.text((x0, y + 64), f"{S}px{metal}", font=_font(15), fill=(150, 162, 174))
         for j, kind in enumerate(('albedo', 'normal', 'roughness')):
             with Image.open(os.path.join(out_dir, e['maps'][kind]['file'])) as im:
                 sheet.paste(im.convert('RGB').resize((thumb, thumb), Image.LANCZOS),
                             (x0 + label_w + j * (thumb + 8), y))
     # 右上：环境图
     rx = x0 + label_w + 3 * (thumb + 8) + 36
-    dr.text((rx, y0 - 26), 'environment_lab.png  2048x1024 equirect IBL',
+    dr.text((rx, y0 - 26), f'environment_lab.png  {S}x{S//2} equirect IBL',
             font=_font(19, True), fill=(170, 205, 220))
     with Image.open(os.path.join(out_dir, 'environment_lab.png')) as im:
         sheet.paste(im.resize((880, 440), Image.LANCZOS), (rx, y0))
     n_maps = sum(len(e['maps']) for e in tex_entries)
-    dr.text((rx + 896, y0 + 8), f'{len(tex_entries)} PBR materials\n{n_maps} maps @2048\n\n{len(models)} instruments\nOBJ + UV + normals\n\nglass: double wall\n+ rim / ground joint\ndark-stage IBL:\nwindow + strip lights',
+    dr.text((rx + 896, y0 + 8), f'{len(tex_entries)} PBR materials\n{n_maps} maps @{S}\n\n{len(models)} instruments\nOBJ + UV + normals\n\nglass: double wall\n+ rim / ground joint\ndark-stage IBL:\nwindow + strip lights',
             font=_font(21), fill=(205, 216, 226), spacing=7)
     # 右下：模型网格 5x4
     gy = y0 + 462
@@ -1824,9 +1866,9 @@ def write_readme(out_dir, manifest):
         '# 化境ChemX 真 3D 资产库', '',
         '原创程序化生成的 PBR 贴图、实验室 IBL 环境图与精细仪器 OBJ 模型库，',
         '由 `generate_assets.py` 以固定种子生成，可完全复现（numpy + Pillow）。', '',
-        f"- 贴图：{t['texture_maps']} 张 2048×2048（{t['materials']} 种材质）",
+        f"- 贴图：{t['texture_maps']} 张 {S}×{S}（{t['materials']} 种材质）",
         f"- 模型：{t['models']} 件 OBJ，共 {t['model_vertices']:,} 顶点 / {t['model_faces']:,} 面",
-        f"- 环境图：environment_lab.png 2048×1024 等距柱状暗场实验室（IBL：窗光+顶灯条）",
+        f"- 环境图：environment_lab.png {S}×{S//2} 等距柱状暗场实验室（IBL：窗光+顶灯条）",
         f"- 全部文件总字节：{t['total_bytes_all_files']:,}（约 {t['total_bytes_all_files']/1e6:.1f} MB）",
         '', '## 目录', '',
         '```',
@@ -1864,7 +1906,7 @@ def write_readme(out_dir, manifest):
                      f"| {size} | {m['description']} |")
     lines += ['', '## 模型约定', '',
               '- 单位米，Y 轴向上，原点在底座中心（滴管液滴、铁架台台面板略低于原点）。',
-              '- 回转体分段 96–128；玻璃器皿为双壁剖面（壁厚 + 卷边/磨口），非单面壳。',
+              '- 回转体分段 144–192（SEG_SCALE=1.5 加密，尺寸/原点/部件名不变）；玻璃器皿为双壁剖面（壁厚 + 卷边/磨口），非单面壳。',
               '- 刻度为真实几何：滴定管 51 道刻度环 + 长刻度弧带，其余器皿为弧形刻度齿。',
               '- 每个部件为独立分组（g），材质以 usemtl 引用 materials.mtl；',
               '  铁架台的 bench_top_slab 分组可按场景需要隐藏。',
@@ -1903,7 +1945,7 @@ def main():
         import shutil; shutil.copyfile(__file__, os.path.join(out_dir, 'generate_assets.py'))
     import shutil as _sh; _sh.rmtree(os.path.join(out_dir, '__pycache__'), ignore_errors=True)
     t_start = time.time()
-    print(f'[1/5] PBR 贴图集 2048x2048（{len(MATERIALS)} 材质）...', flush=True)
+    print(f'[1/5] PBR 贴图集 {S}x{S}（{len(MATERIALS)} 材质）...', flush=True)
     tex_entries = build_textures(out_dir)
     print('[2/5] 环境图 IBL ...', flush=True)
     env_entry = build_environment(out_dir)
@@ -1940,12 +1982,12 @@ def main():
             'texture_size_px': S, 'normal_space': 'tangent-space OpenGL Y+ (from heightfield)',
             'roughness_metalness_channels': 'single-channel grayscale (L)',
             'model_units': 'meters', 'model_up_axis': 'Y',
-            'lathe_segments': '96-128', 'glassware': 'double-wall profile with wall thickness + rolled/ground rim',
+            'lathe_segments': '144-192 (SEG_SCALE=1.5)', 'glassware': 'double-wall profile with wall thickness + rolled/ground rim',
         },
         'textures': tex_entries,
         'environment': env_entry,
         'ibl': {'slot': 'scene_environment', 'file': 'environment_lab.png',
-                'projection': 'equirectangular', 'width': 2048, 'height': 1024},
+                'projection': 'equirectangular', 'width': env_entry['width'], 'height': env_entry['height']},
         'runtime_materials': {
             name: {'texture_set': p['tex'],
                    'maps': {k: f"textures/{p['tex']}_{k}.png" for k in

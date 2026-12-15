@@ -11,6 +11,12 @@ import UIKit
 //    贴图约定 Resources/Textures3D/<name>_albedo.png 等，缺失时回退纯色参数不崩溃
 //  · 回转体（lathe）72 段、管路沿路径扫掠、几何/材质/贴图缓存复用
 //  · SCNParticleSystem 现象粒子（火焰/气泡/沉淀/火花/烟雾/光束…）
+//  · 真透视分层 ChemRenderLayer：不透明(写深度) → 玻璃后壁 → 溶液内身份
+//    离子球 → 液体体积 → 液面 → 玻璃前壁 → 标签牌；透明层一律
+//    readsFromDepthBuffer=true / writesToDepthBuffer=false，液体/玻璃单面
+//    剔除（cullMode）避免双面叠加发白成实心柱、遮死溶液内粒子
+//  · 身份离子球 Chem3D.ionField：固定离子配色 + 标签牌 + 定向拖尾 +
+//    轨迹相位驱动（暂停/冻结/反向），场景级预算按画质/发热自动削减
 
 // MARK: 基础换算
 
@@ -28,19 +34,115 @@ extension Vec3 {
     static func + (a: Vec3, b: SCNVector3) -> Vec3 { a + Vec3(b) }
 }
 
+/// 真透视渲染分层（renderingOrder 统一常量，全引擎/各场景共用）。
+///
+/// 绘制顺序即透视叠加顺序（小 → 大）：
+/// 不透明电极/仪器(0，写深度) → 接触阴影(1) → 玻璃后壁(2) →
+/// 离子拖尾(3) → 溶液内身份离子球(4，不透明写深度) → 液体体积(6) →
+/// 液面/气相(7) → 现象辉光(8) → 玻璃前壁(10) → 光束(16) →
+/// 选中环(32) → 标签牌(40)。
+///
+/// 数值刻意与既有场景硬编码兼容（液体 4/6、气相 7、辉光 8、玻璃
+/// 10/12、光束 16、选中环 32、标签 40），旧场景不改也大体成立；
+/// 新代码一律用本常量，勿再写裸数字。5、9 为预留间隔。
+///
+/// 深度策略（统一，勿单点发明）：
+///  · 不透明层（电极/仪器/离子球本体）：reads=true、writes=true，
+///    靠深度缓冲互相遮挡，离子球在电极后会被正确挡住。
+///  · 一切透明层（玻璃/液体/液面/拖尾/标签/辉光）：blendMode=.alpha、
+///    reads=true、writes=false——只被不透明物遮挡，彼此靠
+///    renderingOrder 决定叠加先后，绝不互相写深度把后面的层剔掉。
+///  · 玻璃/液体单面剔除（isDoubleSided=false + cullMode=.back 只画
+///    正面）：双面透明会让前后壁各叠一层 alpha，液体发白成实心柱、
+///    粒子被糊死。双壁 lathe 截面（外壁→rim→内壁）单节点 cull .back
+///    恰好只剩「外壁前半 + 内壁后半」= 前壁+后壁两层；需要后壁严格
+///    排在粒子/液体之前时用 Chem3D.glassNode 两层近似（后壁子节点
+///    cull .front 只画背面、order=glassBack，前壁 cull .back、
+///    order=glassFront），单壁闭合几何（圆柱/球/OBJ 瓶体）此近似
+///    精确，双壁 lathe 则四层叠加（玻璃 alpha 低，可接受）。
+enum ChemRenderLayer: Int {
+    case opaque = 0          // 电极/仪器/台面等不透明物
+    case contactShadow = 1   // 地面接触阴影贴图
+    case glassBack = 2       // 玻璃后壁（两层近似的后层）
+    case ionTrail = 3        // 身份离子定向拖尾残影
+    case ion = 4             // 溶液内身份离子球本体（不透明）
+    case liquidVolume = 6    // 液体体积
+    case liquidSurface = 7   // 液面高光层 / 气相体积
+    case phenomenon = 8      // 火焰/辉光等现象粒子宿主节点
+    case glassFront = 10     // 玻璃前壁（单节点玻璃也用此层）
+    case beam = 16           // 光束/激光
+    case selectionRing = 32  // 选中高亮环
+    case label = 40          // 身份/仪器标签牌（最上层，保证可读）
+
+    /// 把分层写到节点（宿主节点与几何节点同值即可，子节点各自生效）
+    func apply(to node: SCNNode) { node.renderingOrder = rawValue }
+}
+
 enum Chem3D {
     static let amberHex: UInt32 = 0xF59E0B
     static let mintHex: UInt32 = 0x5EEAD4
     static let tealHex: UInt32 = 0x14B8A6
     static let deepHex: UInt32 = 0x06222A
 
+    /// 透明层统一深度策略：alpha 混合、读深度、不写深度。
+    /// doubleSided 仅标签牌/薄片类需要；玻璃/液体保持单面防叠白。
+    static func applyTransparentPolicy(_ m: SCNMaterial,
+                                       doubleSided: Bool = false) {
+        m.blendMode = .alpha
+        m.readsFromDepthBuffer = true
+        m.writesToDepthBuffer = false
+        m.isDoubleSided = doubleSided
+        if !doubleSided { m.cullMode = .back }
+    }
+
+    /// 不透明层统一深度策略：读+写深度（电极/仪器/离子球本体）。
+    static func applyOpaquePolicy(_ m: SCNMaterial) {
+        m.blendMode = .alpha
+        m.transparency = 1
+        m.readsFromDepthBuffer = true
+        m.writesToDepthBuffer = true
+        m.isDoubleSided = false
+        m.cullMode = .back
+    }
+
+    /// 玻璃两层近似节点：同一几何拆后壁/前壁两子节点，分别排在
+    /// 粒子+液体之前/之后，实现真透视叠加（后壁 → 粒子 → 液体 →
+    /// 前壁）。materialName 可传 glass/amber_glass/frosted_glass。
+    /// 返回父节点（order=opaque 仅作容器，子节点各带分层）。
+    static func glassNode(geometry: SCNGeometry, at pos: Vec3,
+                          materialName: String = "glass",
+                          name: String? = nil) -> SCNNode {
+        let parent = SCNNode()
+        parent.position = v3(pos)
+        parent.name = name
+        // 后壁：只画背面（远离相机的那层壁），排在粒子/液体之前
+        let backMat = clone(material(materialName))
+        applyTransparentPolicy(backMat)
+        backMat.cullMode = .front
+        let back = NodeKit.node(geometry, backMat,
+                                at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+        ChemRenderLayer.glassBack.apply(to: back)
+        parent.addChildNode(back)
+        // 前壁：只画正面，排在液体/液面之后，菲涅尔高光罩在最外层
+        let frontMat = clone(material(materialName))
+        applyTransparentPolicy(frontMat)
+        frontMat.cullMode = .back
+        let front = NodeKit.node(geometry, frontMat,
+                                 at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+        ChemRenderLayer.glassFront.apply(to: front)
+        parent.addChildNode(front)
+        return parent
+    }
+
     // MARK: 贴图加载（Bundle/Textures3D 文件夹引用，兼容平铺与 Resources 子目录）
     private static var imageCache: [String: UIImage?] = [:]
     static func textureImage(_ fileName: String) -> UIImage? {
         // 缓存键含降采样档位，切换画质后自动按新档位重建
-        // 环境 IBL 豁免降采样至 2048：条形高光与暗场层次靠它，降到 1024 会糊
+        // 环境 IBL 豁免：条形高光与暗场层次靠它。均衡档保 2048、精细档
+        // 4096x2048 环境图吃满 4096；低功耗/发烫封顶同样作用于环境图
+        // （见 RenderSettings.environmentTextureMaxDimension），不豁免发热。
         let maxDim = fileName == "environment_lab.png"
-            ? max(RenderSettings.shared.textureMaxDimension, 2048)
+            ? RenderSettings.shared.environmentTextureMaxDimension
             : RenderSettings.shared.textureMaxDimension
         let key = "\(fileName)@\(Int(maxDim))"
         if let cached = imageCache[key] { return cached }
@@ -160,11 +262,12 @@ enum Chem3D {
             prop.magnificationFilter = .linear
         }
         if name == "liquid" || name == "agar_gel" {
-            // 可染色液体/盐桥琼脂：半透明体积感 + 清漆表面高光
-            m.transparency = name == "liquid" ? 0.55 : 0.72
-            m.blendMode = .alpha
-            m.isDoubleSided = true
-            m.writesToDepthBuffer = false
+            // 可染色液体/盐桥琼脂：半透明体积感 + 清漆表面高光。
+            // 单面剔除（原双面）：双面时前后壁各叠一层 alpha，
+            // 0.55 叠成 ~0.80 发白实心柱且糊死溶液内粒子；单面后
+            // 液体层（liquidVolume）只给粒子罩一层溶液色，粒子可见。
+            m.transparency = name == "liquid" ? 0.50 : 0.66
+            applyTransparentPolicy(m)
             m.fresnelExponent = 1.8
             if let env = environmentImage {
                 m.reflective.contents = env
@@ -174,11 +277,13 @@ enum Chem3D {
             m.clearCoatRoughness.contents = 0.08
         }
         if name == "glass" {
-            // 双壁玻璃：低粗糙 PBR + 透明度 + 环境反射近似折射/菲涅尔
-            m.transparency = 0.13
-            m.blendMode = .alpha
-            m.isDoubleSided = true
-            m.writesToDepthBuffer = false
+            // 玻璃：低粗糙 PBR + 低透明度 + 环境反射近似折射/菲涅尔。
+            // 单面剔除（原双面）：双壁 lathe 单节点 cull .back 只剩
+            // 外壁前半+内壁后半两层，不再四层叠白；需后壁严格排在
+            // 粒子/液体前时用 glassNode 两层近似。宿主节点 order
+            // 应为 ChemRenderLayer.glassFront。
+            m.transparency = 0.15
+            applyTransparentPolicy(m)
             m.fresnelExponent = 1.6
             if let env = environmentImage {
                 m.reflective.contents = env
@@ -192,10 +297,13 @@ enum Chem3D {
             m.multiply.contents = uiColor(variant.tint)
             m.roughness.contents = variant.roughness
             if variant.opacity < 1 {
+                // 变体透明层（磨砂/棕色玻璃、蓝/琥珀液体、汞柱）同
+                // 统一策略：单面剔除防双面叠白、读深度不写深度。
+                // 例外 mercury_red(0.92) 近不透明：写深度，让其后的
+                // 液面/玻璃前壁被正确遮挡（宿主 order=liquidVolume）。
                 m.transparency = variant.opacity
-                m.blendMode = .alpha
-                m.isDoubleSided = true
-                m.writesToDepthBuffer = false
+                applyTransparentPolicy(m)
+                if variant.opacity >= 0.9 { m.writesToDepthBuffer = true }
                 m.fresnelExponent = 2.0
                 if let env = environmentImage {
                     m.reflective.contents = env
@@ -203,6 +311,9 @@ enum Chem3D {
                 }
                 m.clearCoat.contents = 0.9
                 m.clearCoatRoughness.contents = 0.1
+            } else {
+                // 不透明变体（lead_dioxide/dark_marking）：写深度
+                applyOpaquePolicy(m)
             }
         }
         if name == "ceramic" || name == "teal_plastic" {
@@ -214,6 +325,12 @@ enum Chem3D {
            let env = environmentImage {
             m.reflective.contents = env
             m.reflective.intensity = texName == "cast_iron" ? 0.4 : 0.7
+        }
+        if m.transparency >= 1 {
+            // 其余命名材质（电极/仪器/台面）为不透明层：显式写深度，
+            // 保证溶液内离子球/液体被电极正确遮挡（不靠默认值默契）
+            m.readsFromDepthBuffer = true
+            m.writesToDepthBuffer = true
         }
         materialCache[name] = m
         return m
@@ -230,7 +347,14 @@ enum Chem3D {
         m.diffuse.contents = uiColor(hex, alpha: alpha)
         m.roughness.contents = roughness
         m.metalness.contents = metalness
-        if alpha < 1 { m.blendMode = .alpha }
+        if alpha < 1 {
+            // 半透明纯色同透明层策略：读深度不写深度，避免把其后
+            // 绘制的液体/玻璃/标签错误剔掉（原默认写深度是隐患）
+            applyTransparentPolicy(m)
+        } else {
+            m.readsFromDepthBuffer = true
+            m.writesToDepthBuffer = true
+        }
         if emissive > 0 {
             m.emission.contents = uiColor(hex)
             m.emission.intensity = emissive
@@ -243,24 +367,37 @@ enum Chem3D {
         return m
     }
 
-    /// 液体材质（每件仪器独立实例：颜色/液面随进度动画）
+    /// 液体材质（每件仪器独立实例：颜色/液面随进度动画）。
+    /// 宿主节点 order 应为 ChemRenderLayer.liquidVolume（液面高光
+    /// 层用 liquidSurface），排在离子球之后、玻璃前壁之前。
+    ///
+    /// alpha 语义：沿用旧调用方的不透明度（主液体常传 0.86），但
+    /// 实际 transparency 封顶 0.62——旧实现 diffuse alpha 与
+    /// transparency 双乘（0.86²≈0.74）且默认双面，前后壁叠加后
+    /// 复合不透明度 ~0.93，液体发白成实心柱、溶液内粒子全被糊死。
+    /// 现改为单面剔除 + diffuse 不带 alpha（避免双乘）+ 封顶，
+    /// 粒子（order ion=4）只被罩一层溶液色，身份仍可辨；低 alpha
+    /// 调用（微观溶液 0.30、气相 0.34）原样保留不放大。
+    /// 注：LiquidHandle.setColor 会重设 diffuse alpha 与 transparency，
+    /// 其复合值 alpha²（0.72→0.52、0.78→0.61）仍在可见区间内。
     static func liquidMaterial(_ hex: UInt32, alpha: CGFloat = 0.86) -> SCNMaterial {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
-        m.diffuse.contents = uiColor(hex, alpha: alpha)
+        m.diffuse.contents = uiColor(hex)
         m.roughness.contents = 0.05
         m.metalness.contents = 0.0
-        m.transparency = alpha
-        m.blendMode = .alpha
+        m.transparency = min(max(alpha, 0), 0.62)
+        applyTransparentPolicy(m)
         m.emission.contents = uiColor(hex)
-        m.emission.intensity = 0.12
-        // 液体体积感：清漆液面高光 + 环境反射，半透明里仍有厚度
+        m.emission.intensity = 0.05
+        // 液体体积感：清漆液面高光 + 环境反射（强度下调防发白），
+        // 半透明里仍有厚度
         m.clearCoat.contents = 1.0
         m.clearCoatRoughness.contents = 0.05
         m.fresnelExponent = 1.8
         if let env = environmentImage {
             m.reflective.contents = env
-            m.reflective.intensity = 0.65
+            m.reflective.intensity = 0.45
         }
         return m
     }
@@ -771,13 +908,14 @@ enum LabelKit {
         mat.lightingModel = .constant
         mat.diffuse.contents = img
         mat.transparency = 0.96
-        mat.blendMode = .alpha
-        mat.isDoubleSided = true
-        mat.writesToDepthBuffer = false
+        // 标签牌透明层策略：双面（billboard 薄片）、读深度（被电极
+        // 等不透明物正确遮挡）、不写深度；order=label 最上层，
+        // 罩在玻璃前壁之上保证身份可读
+        Chem3D.applyTransparentPolicy(mat, doubleSided: true)
         let n = NodeKit.node(GeoCache.plane(w, h), mat, at: Vec3(x: 0, y: 0, z: 0),
                              castShadow: false)
         n.constraints = [SCNBillboardConstraint()]
-        n.renderingOrder = 40
+        ChemRenderLayer.label.apply(to: n)
         return n
     }
     static func plateMaterial(_ text: String, active: Bool) -> SCNMaterial {
@@ -786,14 +924,16 @@ enum LabelKit {
         mat.lightingModel = .constant
         mat.diffuse.contents = img
         mat.transparency = 0.96
-        mat.blendMode = .alpha
-        mat.isDoubleSided = true
-        mat.writesToDepthBuffer = false
+        Chem3D.applyTransparentPolicy(mat, doubleSided: true)
         return mat
     }
 }
 
 // MARK: - 粒子系统工厂
+// 现象粒子（火焰/气泡/沉淀…）走 SCNParticleSystem，出生率已按
+// RenderSettings.particleScale 缩放；宿主节点 order 应为
+// ChemRenderLayer.phenomenon（溶液内气泡可用 liquidSurface）。
+// 身份离子球不用本工厂（无身份/拖尾/定向轨迹），见文件末尾 ionField。
 
 enum ParticleKit {
     private static var dotImage: UIImage?
@@ -946,5 +1086,535 @@ enum ParticleKit {
         inner.blend = .additive
         inner.emitterRadius = 0.055 * scale
         return (system(outer), system(inner))
+    }
+}
+
+// MARK: - 身份离子球系统（溶液内定向迁移 / 微观世界共用）
+//
+// 参考标准：暗场 + 玻璃真透视 + 溶液内带身份标签的离子球定向迁移。
+// 与 ParticleKit 的区别：每颗球有固定身份配色、标签牌、定向拖尾与
+// 化学语义轨迹（向阴极/向阳极/溶解/沉淀/气体上升/扩散/电子沿导线/
+// 反应汇聚），相位驱动，支持暂停/冻结/反向（充放电反接整体掉头）。
+//
+// 用法：
+//   let field = Chem3D.ionField(
+//       specs: [IonSpec(label: "Zn²⁺", count: 10, trajectory: .dissolve),
+//               IonSpec(label: "SO₄²⁻", count: 10, trajectory: .toAnode),
+//               IonSpec(label: "e⁻", count: 9, trajectory: .electronWire)],
+//       region: IonRegion(center: Vec3(x: 0, y: 0, z: 0),
+//                         halfExtents: Vec3(x: 1.65, y: 1.15, z: 0.8)))
+//   world.addChildNode(field.node)
+//   // 场景 tick 里：field.update(dt: dt)；或 field.startAutoDrive()
+//   // 反接：field.setReversed(true)；冻结讲解：field.freeze()
+//
+// 坐标约定：region 局部坐标，阴极在 +x 侧、阳极在 -x 侧（与既有
+// 微观场景 toCathode 左→右一致）；电子导线在 region 上方弧线。
+// 宏观烧杯内使用时传 radiusScale ≈ 0.3~0.4 缩小球径。
+
+/// 离子轨迹类型（rawValue 与 diy-lab.json 的 trajectory 字符串一致，
+/// 既有数据可直接 IonTrajectory(raw:) 映射）
+enum IonTrajectory: String, CaseIterable {
+    case toCathode     // 阳离子向阴极（-x → +x）
+    case toAnode       // 阴离子向阳极（+x → -x）
+    case dissolve      // 负极溶解：自阳极表面脱离扩散入溶液
+    case precipitate   // 沉淀：自上而下沉降汇聚
+    case gasUp         // 气体上升：自下而上、体积胀大
+    case diffuse       // 扩散/溶剂分子无规则游走
+    case electronWire  // 电子沿外电路导线弧线迁移
+    case react         // 反应汇聚：两侧粒子向中心相遇
+
+    /// 容错解析：数据层字符串/中文别名 → 轨迹，未知回退 diffuse
+    init(raw: String) {
+        switch raw {
+        case "toCathode", "cathode", "向阴极": self = .toCathode
+        case "toAnode", "anode", "向阳极": self = .toAnode
+        case "dissolve", "溶解": self = .dissolve
+        case "precipitate", "沉淀": self = .precipitate
+        case "gasUp", "gas", "气体上升": self = .gasUp
+        case "electronWire", "electron", "电子导线": self = .electronWire
+        case "react", "反应": self = .react
+        default: self = .diffuse
+        }
+    }
+
+    /// 相位速率（每秒走完整条轨迹的比例，沿用既有微观场景手感）
+    var speedFactor: Double {
+        switch self {
+        case .electronWire: return 0.17
+        case .toCathode, .toAnode: return 0.115
+        case .gasUp: return 0.15
+        case .diffuse: return 0.075
+        case .dissolve, .precipitate, .react: return 0.10
+        }
+    }
+    /// 端点淡入淡出（溶解/沉降/产气/反应不硬跳）
+    var needsEndpointFade: Bool {
+        switch self {
+        case .dissolve, .precipitate, .gasUp, .react: return true
+        case .toCathode, .toAnode, .diffuse, .electronWire: return false
+        }
+    }
+}
+
+/// 离子身份（固定配色/球径/发光，全 App 一致，学生靠颜色认离子）
+struct IonIdentity {
+    var hex: UInt32
+    var radius: Double       // 基准球径（微观场景尺度，宏观靠 radiusScale 缩）
+    var emission: CGFloat    // 自发光强度（暗场中身份可辨；电子最亮）
+    var metalness: CGFloat
+    var isElectron: Bool
+    var isWater: Bool        // H2O 红白双球简化
+}
+
+/// 一种离子的投放规格
+struct IonSpec {
+    var label: String                 // 身份标签，如 Zn²⁺ / SO₄²⁻ / e⁻
+    var count: Int                    // 请求颗数（超预算按比例削减）
+    var trajectory: IonTrajectory
+    var colorHex: UInt32? = nil       // 覆盖固定配色（数据层 colorHex 优先时传）
+    var radius: Double? = nil         // 覆盖基准球径
+    var labeledCount: Int = 3         // 带身份标签牌的颗数（每种前 N 个）
+    var speed: Double = 1             // 本种粒子速率倍率
+
+    init(label: String, count: Int = 8, trajectory: IonTrajectory = .diffuse,
+         colorHex: UInt32? = nil, radius: Double? = nil,
+         labeledCount: Int = 3, speed: Double = 1) {
+        self.label = label
+        self.count = count
+        self.trajectory = trajectory
+        self.colorHex = colorHex
+        self.radius = radius
+        self.labeledCount = labeledCount
+        self.speed = speed
+    }
+    /// 数据层便捷构造：trajectory 字符串 + "#F59E0B" 式颜色串
+    init(label: String, count: Int = 8, trajectoryRaw: String,
+         colorHexString: String? = nil, labeledCount: Int = 3) {
+        self.init(label: label, count: count,
+                  trajectory: IonTrajectory(raw: trajectoryRaw),
+                  colorHex: colorHexString.flatMap(Chem3D.parseHexColor),
+                  labeledCount: labeledCount)
+    }
+}
+
+/// 离子活动区域（溶液体积的包围盒，局部坐标；node 置于 center）
+struct IonRegion {
+    var center: Vec3
+    var halfExtents: Vec3             // (半宽 x, 半高 y, 半深 z)
+    var wireLift: Double? = nil       // 电子导线弧高（默认半高×0.55）
+
+    init(center: Vec3, halfExtents: Vec3, wireLift: Double? = nil) {
+        self.center = center
+        self.halfExtents = halfExtents
+        self.wireLift = wireLift
+    }
+    init(center: Vec3, halfWidth: Double, halfHeight: Double,
+         halfDepth: Double, wireLift: Double? = nil) {
+        self.init(center: center,
+                  halfExtents: Vec3(x: halfWidth, y: halfHeight, z: halfDepth),
+                  wireLift: wireLift)
+    }
+}
+
+extension Chem3D {
+    /// "#F59E0B" / "F59E0B" → 0xF59E0B（数据层颜色串解析）
+    static func parseHexColor(_ raw: String) -> UInt32? {
+        let s = raw.trimmingCharacters(in: .whitespaces)
+            .replacingOccurrences(of: "#", with: "")
+        guard s.count == 6, let v = UInt32(s, radix: 16) else { return nil }
+        return v
+    }
+
+    /// 标签归一化：Unicode 上下标/电荷 → 平文键
+    /// （Zn²⁺→Zn2+、SO₄²⁻→SO42-、e⁻→e-、SO4^2-→SO42-、[Cu(NH3)4]2+ 去括号）
+    static func normalizedIonLabel(_ label: String) -> String {
+        var out = ""
+        for ch in label {
+            switch ch {
+            case "⁰", "₀": out.append("0")
+            case "¹", "₁": out.append("1")
+            case "²", "₂": out.append("2")
+            case "³", "₃": out.append("3")
+            case "⁴", "₄": out.append("4")
+            case "⁵", "₅": out.append("5")
+            case "⁶", "₆": out.append("6")
+            case "⁷", "₇": out.append("7")
+            case "⁸", "₈": out.append("8")
+            case "⁹", "₉": out.append("9")
+            case "⁺": out.append("+")
+            case "⁻", "−", "–": out.append("-")
+            case " ", "^", "[", "]", "(", ")", "·": continue
+            default: out.append(ch)
+            }
+        }
+        return out
+    }
+
+    /// 固定离子身份表（颜色全 App 锁定，勿随场景漂移）：
+    /// H+红 OH-蓝紫 SO4²-紫 Cu2+蓝 Zn2+灰蓝 Cl-绿 Na+/K+紫 NO3-橙
+    /// Ag+银 Fe2+浅绿 Fe3+棕黄 e-琥珀发光 CO3²-天蓝 MnO4-紫红
+    /// Cr2O7²-橙 S2-黄 I-深紫 Br-棕 …未知标签按哈希取调色板（确定性）。
+    static func ionIdentity(forLabel label: String) -> IonIdentity {
+        // (hex, 半径, emission, metalness)
+        let table: [String: (UInt32, Double, CGFloat, CGFloat)] = [
+            "H+": (0xEF4444, 0.11, 0.50, 0), "OH-": (0x6366F1, 0.14, 0.45, 0),
+            "SO42-": (0xA855F7, 0.19, 0.40, 0), "Cu2+": (0x2563EB, 0.15, 0.45, 0),
+            "Zn2+": (0x7C93AD, 0.15, 0.40, 0.25), "Cl-": (0x22C55E, 0.17, 0.40, 0),
+            "Na+": (0x8B5CF6, 0.14, 0.40, 0), "K+": (0xA78BFA, 0.16, 0.40, 0),
+            "NO3-": (0xF97316, 0.18, 0.40, 0), "Ag+": (0xE5E7EB, 0.15, 0.35, 0.85),
+            "Fe2+": (0x86EFAC, 0.15, 0.40, 0), "Fe3+": (0xB45309, 0.15, 0.40, 0),
+            "CO32-": (0x38BDF8, 0.19, 0.40, 0), "HCO3-": (0x7DD3FC, 0.18, 0.40, 0),
+            "Ba2+": (0xA3E635, 0.17, 0.40, 0), "Ca2+": (0xF1F5F9, 0.16, 0.35, 0),
+            "Al3+": (0xC0C8D4, 0.13, 0.35, 0.30), "NH4+": (0xFACC15, 0.17, 0.40, 0),
+            "MnO4-": (0xD946EF, 0.19, 0.50, 0), "Cr2O72-": (0xEA580C, 0.20, 0.45, 0),
+            "S2-": (0xFDE047, 0.17, 0.40, 0), "I-": (0x6D28D9, 0.19, 0.40, 0),
+            "Br-": (0x92400E, 0.18, 0.40, 0), "Mg2+": (0xE2E8F0, 0.14, 0.35, 0),
+            "Pb2+": (0x94A3B8, 0.17, 0.35, 0.30), "Cr3+": (0x16A34A, 0.14, 0.40, 0),
+            "Ni2+": (0x34D399, 0.14, 0.40, 0), "Co2+": (0xF472B6, 0.14, 0.40, 0),
+            "Sn2+": (0xA8A29E, 0.16, 0.35, 0.30), "Hg2+": (0xD4D4D8, 0.16, 0.35, 0.40),
+            "F-": (0xA7F3D0, 0.13, 0.40, 0), "O2-": (0xF87171, 0.14, 0.40, 0),
+            "SO32-": (0xC084FC, 0.18, 0.40, 0), "HSO4-": (0xB794F6, 0.18, 0.40, 0),
+            "PO43-": (0xFB923C, 0.19, 0.40, 0), "CH3COO-": (0xFBBF24, 0.19, 0.40, 0),
+            "C2O42-": (0x2DD4BF, 0.19, 0.40, 0), "SCN-": (0xF43F5E, 0.18, 0.40, 0),
+            "H2O": (0xEF4444, 0.15, 0.35, 0), "H2": (0xF8FAFC, 0.12, 0.35, 0),
+            "O2": (0xF87171, 0.13, 0.40, 0), "CO2": (0x94A3B8, 0.15, 0.35, 0),
+            "NH3": (0x60A5FA, 0.15, 0.40, 0), "Cl2": (0xA3E635, 0.15, 0.40, 0),
+            "Br2": (0x7C2D12, 0.16, 0.40, 0), "I2": (0x581C87, 0.17, 0.40, 0),
+            "SO2": (0xFDE68A, 0.16, 0.40, 0), "NO2": (0xB45309, 0.15, 0.40, 0),
+            "H2S": (0xFDE047, 0.15, 0.40, 0), "CH4": (0xE7E5E4, 0.15, 0.35, 0),
+            "CO": (0xD6D3D1, 0.14, 0.35, 0), "NO": (0x93C5FD, 0.14, 0.40, 0),
+            "H2O2": (0xFBCFE8, 0.15, 0.40, 0),
+            "阳离子": (0xF59E0B, 0.15, 0.45, 0), "阴离子": (0x38BDF8, 0.16, 0.45, 0),
+            "金属离子": (0x7C93AD, 0.15, 0.40, 0.25),
+        ]
+        let key = normalizedIonLabel(label)
+        if key == "e-" || key == "电子" {
+            return IonIdentity(hex: amberHex, radius: 0.09, emission: 1.25,
+                               metalness: 0, isElectron: true, isWater: false)
+        }
+        if let hit = table[key] {
+            return IonIdentity(hex: hit.0, radius: hit.1, emission: hit.2,
+                               metalness: hit.3, isElectron: false,
+                               isWater: key == "H2O")
+        }
+        // 未知身份：确定性哈希调色板（同标签永远同色，不随机漂移）
+        let palette: [UInt32] = [0x38BDF8, 0xF59E0B, 0x34D399, 0xF472B6,
+                                 0xA78BFA, 0xFB923C, 0x2DD4BF, 0xFACC15]
+        let hash = key.unicodeScalars.reduce(0) { $0 &+ Int($1.value) }
+        return IonIdentity(hex: palette[abs(hash) % palette.count], radius: 0.15,
+                           emission: 0.40, metalness: 0,
+                           isElectron: false, isWater: false)
+    }
+
+    /// 身份离子球 PBR 材质（同种共享一实例）：高光 + 清漆 + 轻微
+    /// 自发光；不透明写深度（order=ion），被电极正确遮挡、罩在
+    /// 玻璃后壁之上、被液体层罩一层溶液色后仍可辨。
+    static func ionMaterial(_ identity: IonIdentity,
+                            colorOverride: UInt32? = nil) -> SCNMaterial {
+        let hex = colorOverride ?? identity.hex
+        let m = SCNMaterial()
+        m.lightingModel = .physicallyBased
+        m.diffuse.contents = uiColor(hex)
+        m.roughness.contents = 0.18
+        m.metalness.contents = identity.metalness
+        m.emission.contents = uiColor(hex)
+        m.emission.intensity = identity.emission
+        m.clearCoat.contents = 1.0
+        m.clearCoatRoughness.contents = 0.08
+        if identity.metalness > 0.5, let env = environmentImage {
+            m.reflective.contents = env
+            m.reflective.intensity = 0.7
+        }
+        applyOpaquePolicy(m)
+        return m
+    }
+
+    /// 场景级离子预算上限（颗）：96 × particleScale（已含画质档/
+    /// 低功耗/发热降档），下限 12 保身份可读。
+    /// 参考：精细 96 / 均衡 77 / 流畅 53 / 低功耗 34 /
+    /// 均衡+发烫serious 46 / 均衡+critical 31 / 低功耗+critical 13。
+    static var ionBudgetCap: Int {
+        max(12, Int((96 * RenderSettings.shared.particleScale).rounded()))
+    }
+    /// 每颗拖尾残影数：常态 4 级渐隐，降档 2 级，极限 1 级
+    static var ionTrailCount: Int {
+        let s = RenderSettings.shared.particleScale
+        return s >= 0.5 ? 4 : (s >= 0.3 ? 2 : 1)
+    }
+    /// 全场标签牌上限（防标签糊成一片；每种默认前 3 个带牌）
+    static var ionLabelCap: Int { 24 }
+}
+
+/// 身份离子场控制句柄：持有节点树，相位驱动全部粒子。
+/// 场景 tick 调用 update(dt:)；或 startAutoDrive() 自驱动。
+/// 暂停/冻结/反向（充放电反接）/变速均只改相位推进，不重建节点。
+final class IonFieldHandle {
+    let node = SCNNode()
+    let region: IonRegion
+    private(set) var requestedCount = 0   // 调用方请求总颗数
+    private(set) var particleCount = 0    // 预算削减后实际颗数
+    private(set) var budgetCap = 0        // 本次生效预算上限
+    private(set) var labelCount = 0       // 实际标签牌数
+    private(set) var phase: Double = 0    // 全局相位（秒等效量）
+    private(set) var isPaused = false
+    private(set) var isReversed = false   // 反接：全部流向掉头
+    var speed: Double = 1                 // 全局速率倍率
+
+    private struct Particle {
+        var spec: IonSpec
+        var node: SCNNode
+        var trail: [SCNNode]
+        var seed: Double
+        var offset: Double
+    }
+    private var particles: [Particle] = []
+    private var autoDriving = false
+    private var lastElapsed: CGFloat = 0
+
+    init(specs: [IonSpec], region: IonRegion, radiusScale: Double = 1,
+         labelHeight: Double? = nil, budgetCap: Int? = nil) {
+        self.region = region
+        node.position = v3(region.center)
+        node.name = "ionField"
+        let cap = max(1, budgetCap ?? Chem3D.ionBudgetCap)
+        self.budgetCap = cap
+        requestedCount = specs.reduce(0) { $0 + max($1.count, 0) }
+        let counts = Self.distributedCounts(
+            requested: specs.map { max($0.count, 0) }, cap: cap)
+        let trailCount = Chem3D.ionTrailCount
+        var labelsLeft = Chem3D.ionLabelCap
+        for (specIndex, spec) in specs.enumerated() {
+            let count = counts[specIndex]
+            guard count > 0 else { continue }
+            let identity = Chem3D.ionIdentity(forLabel: spec.label)
+            let radius = (spec.radius ?? identity.radius) * radiusScale
+            let geo = GeoCache.sphere(radius: radius, segments: 28)
+            let mat = Chem3D.ionMaterial(identity, colorOverride: spec.colorHex)
+            // 拖尾材质：constant 常亮 + 透明层策略（读深度不写深度），
+            // 渐隐靠每级残影 node.opacity
+            let trailMat = SCNMaterial()
+            trailMat.lightingModel = .constant
+            trailMat.diffuse.contents = uiColor(spec.colorHex ?? identity.hex)
+            Chem3D.applyTransparentPolicy(trailMat)
+            for copy in 0..<count {
+                let seed = Double(specIndex * 17 + copy * 7 + 3) * 0.618
+                let ball = NodeKit.node(geo, mat, at: Vec3(x: 0, y: 0, z: 0),
+                                        castShadow: false)
+                ChemRenderLayer.ion.apply(to: ball)
+                if identity.isWater {
+                    // H2O 红白双球简化：红氧球 + 白氢帽
+                    let capNode = NodeKit.node(
+                        GeoCache.sphere(radius: radius * 0.55, segments: 20),
+                        Chem3D.ionMaterial(IonIdentity(
+                            hex: 0xF8FAFC, radius: radius * 0.55,
+                            emission: 0.30, metalness: 0,
+                            isElectron: false, isWater: false)),
+                        at: Vec3(x: radius * 0.62, y: radius * 0.62, z: 0),
+                        castShadow: false)
+                    ChemRenderLayer.ion.apply(to: capNode)
+                    ball.addChildNode(capNode)
+                }
+                if copy < spec.labeledCount, labelsLeft > 0,
+                   !spec.label.isEmpty {
+                    labelsLeft -= 1
+                    labelCount += 1
+                    let h = labelHeight ?? max(radius * 1.35, 0.13)
+                    let tag = LabelKit.plateNode(
+                        spec.label, active: identity.isElectron, height: h)
+                    tag.position = v3(0, radius + h * 0.62, 0)
+                    ball.addChildNode(tag)
+                }
+                node.addChildNode(ball)
+                var trail: [SCNNode] = []
+                for k in 0..<trailCount {
+                    let ghost = NodeKit.node(geo, trailMat,
+                                             at: Vec3(x: 0, y: 0, z: 0),
+                                             castShadow: false)
+                    let s = 0.78 - Double(k) * 0.16
+                    ghost.scale = v3(s, s, s)
+                    ghost.opacity = CGFloat(0.34 - Double(k) * 0.08)
+                    ChemRenderLayer.ionTrail.apply(to: ghost)
+                    node.addChildNode(ghost)
+                    trail.append(ghost)
+                }
+                particles.append(Particle(
+                    spec: spec, node: ball, trail: trail, seed: seed,
+                    offset: Double(copy) / Double(count)
+                        + Double(specIndex) * 0.13))
+            }
+        }
+        particleCount = particles.count
+        layout()
+    }
+
+    /// 超预算按比例削减：每种至少保留 1 颗（种类数 ≤ 上限时），
+    /// 余数按小数部分大者优先补齐，总数严格 ≤ cap。
+    static func distributedCounts(requested: [Int], cap: Int) -> [Int] {
+        let total = requested.reduce(0, +)
+        guard total > cap, total > 0 else { return requested }
+        let exact = requested.map { Double($0) * Double(cap) / Double(total) }
+        var counts = exact.map { Int($0.rounded(.down)) }
+        let active = requested.filter { $0 > 0 }.count
+        if active <= cap {
+            for i in counts.indices where requested[i] > 0 && counts[i] == 0 {
+                counts[i] = 1
+            }
+        }
+        // 先削超额（从颗数最多者削，保住每种至少 1 颗）
+        while counts.reduce(0, +) > cap {
+            guard let i = counts.indices.max(by: { counts[$0] < counts[$1] }),
+                  counts[i] > 1 else { break }
+            counts[i] -= 1
+        }
+        // 再补余数（小数部分大者优先）
+        let order = counts.indices.sorted {
+            (exact[$0] - Double(counts[$0])) > (exact[$1] - Double(counts[$1]))
+        }
+        var cursor = 0
+        while counts.reduce(0, +) < cap, !order.isEmpty {
+            counts[order[cursor % order.count]] += 1
+            cursor += 1
+        }
+        return counts
+    }
+
+    // MARK: 驱动与控制
+
+    /// 场景 tick 调用（dt 秒）。暂停时只刷新布局不推进相位。
+    func update(dt: Double) {
+        if !isPaused {
+            phase += dt * speed * (isReversed ? -1 : 1)
+        }
+        layout()
+    }
+    func setPaused(_ paused: Bool) {
+        isPaused = paused
+        layout()
+    }
+    /// 冻结讲解：暂停并（可选）跳到指定相位定格
+    func freeze(atPhase frozenPhase: Double? = nil) {
+        if let frozenPhase { phase = frozenPhase }
+        isPaused = true
+        layout()
+    }
+    func resume() { isPaused = false }
+    /// 充放电反接：全部轨迹流向整体掉头（相位反向推进）
+    func setReversed(_ reversed: Bool) { isReversed = reversed }
+
+    /// 自驱动（无场景 tick 时用）：SCNAction 每帧回调推进相位。
+    /// 节点离屏/场景暂停时动作随之暂停；与手动 update 二选一。
+    func startAutoDrive() {
+        guard !autoDriving else { return }
+        autoDriving = true
+        lastElapsed = 0
+        let action = SCNAction.customAction(duration: 3600) { [weak self] _, elapsed in
+            guard let self else { return }
+            let dt = Double(elapsed - self.lastElapsed)
+            self.lastElapsed = elapsed
+            if dt > 0, dt < 0.25 { self.update(dt: dt) }
+        }
+        node.runAction(action, forKey: "ionAutoDrive")
+    }
+    func stopAutoDrive() {
+        node.removeAction(forKey: "ionAutoDrive")
+        autoDriving = false
+    }
+
+    // MARK: 轨迹（t ∈ [0,1) 循环，region 局部坐标）
+
+    private func fract(_ v: Double) -> Double {
+        let f = v.truncatingRemainder(dividingBy: 1)
+        return f < 0 ? f + 1 : f
+    }
+    private func lane(_ seed: Double, _ salt: Double) -> Double {
+        fract(seed * salt) * 2 - 1   // -1...1 确定性车道
+    }
+
+    private func position(spec: IonSpec, t: Double, seed: Double) -> Vec3 {
+        let hx = max(region.halfExtents.x, 0.05)
+        let hy = max(region.halfExtents.y, 0.05)
+        let hz = max(region.halfExtents.z, 0.05)
+        let laneY = lane(seed, 7.13) * hy * 0.82
+        let laneZ = lane(seed, 3.71) * hz * 0.85
+        let laneX = lane(seed, 5.37) * hx * 0.82
+        let bob = hy * 0.07 * sin(t * 12 + seed * 6)
+        switch spec.trajectory {
+        case .toCathode:
+            return Vec3(x: -hx + 2 * hx * t, y: laneY + bob,
+                        z: laneZ * (1 - 0.35 * t))
+        case .toAnode:
+            return Vec3(x: hx - 2 * hx * t, y: laneY + bob,
+                        z: laneZ * (1 - 0.35 * t))
+        case .dissolve:
+            let e = 1 - (1 - t) * (1 - t)
+            return Vec3(x: -hx + (hx * 1.25 + laneX * 0.3) * e,
+                        y: laneY * (1 - 0.35 * e) + bob * e,
+                        z: laneZ * (0.7 + 0.3 * e))
+        case .precipitate:
+            let e = t * t * (3 - 2 * t)
+            return Vec3(x: laneX * (1 - 0.25 * e),
+                        y: hy - 2 * hy * e, z: laneZ * (1 - 0.25 * e))
+        case .gasUp:
+            return Vec3(x: laneX * 0.8 + hx * 0.08 * sin(t * 18 + seed * 9),
+                        y: -hy + 2 * hy * t, z: laneZ)
+        case .electronWire:
+            let lift = region.wireLift ?? hy * 0.55
+            return Vec3(x: -hx + 2 * hx * t,
+                        y: hy + lift * sin(.pi * t), z: laneZ * 0.15)
+        case .react:
+            let side = lane(seed, 9.17) >= 0 ? 1.0 : -1.0
+            let e = t * t * (3 - 2 * t)
+            return Vec3(x: side * hx * (1 - e), y: laneY * (1 - 0.6 * e) + bob,
+                        z: laneZ * (1 - e))
+        case .diffuse:
+            let a = 2 * Double.pi * (t + fract(seed))
+            return Vec3(x: hx * 0.85 * sin(a),
+                        y: hy * 0.72 * sin(a * 2 + seed),
+                        z: hz * 0.85 * cos(a))
+        }
+    }
+
+    private func layout() {
+        let running = !isPaused
+        for particle in particles {
+            let rate = particle.spec.trajectory.speedFactor
+                * particle.spec.speed
+            let t = fract(phase * rate + particle.offset)
+            particle.node.position = v3(position(spec: particle.spec, t: t,
+                                                 seed: particle.seed))
+            let fade = min(max(sin(.pi * min(max(t, 0.02), 0.98)), 0.15), 1)
+            let needsFade = particle.spec.trajectory.needsEndpointFade
+            particle.node.opacity = CGFloat(needsFade ? fade : 1)
+            if particle.spec.trajectory == .gasUp {
+                let s = 0.65 + 0.65 * t
+                particle.node.scale = v3(s, s, s)
+            } else if particle.spec.trajectory == .react {
+                let s = 1 + 0.35 * sin(.pi * t)
+                particle.node.scale = v3(s, s, s)
+            }
+            for (k, ghost) in particle.trail.enumerated() {
+                let gt = fract(t - Double(k + 1) * 0.032)
+                ghost.position = v3(position(spec: particle.spec, t: gt,
+                                             seed: particle.seed))
+                ghost.opacity = CGFloat((0.34 - Double(k) * 0.08)
+                                        * (needsFade ? fade : 1)
+                                        * (running ? 1 : 0.35))
+            }
+        }
+    }
+}
+
+extension Chem3D {
+    /// 构建身份离子场：返回控制句柄，handle.node 加入场景后
+    /// tick 调 handle.update(dt:) 或 handle.startAutoDrive()。
+    /// 颗数超场景预算（ionBudgetCap）时按比例削减、每种至少 1 颗；
+    /// budgetCap 仅供特殊场景显式覆盖（仍建议不超 ionBudgetCap）。
+    static func ionField(specs: [IonSpec], region: IonRegion,
+                         radiusScale: Double = 1,
+                         labelHeight: Double? = nil,
+                         budgetCap: Int? = nil) -> IonFieldHandle {
+        IonFieldHandle(specs: specs, region: region,
+                       radiusScale: radiusScale, labelHeight: labelHeight,
+                       budgetCap: budgetCap)
     }
 }

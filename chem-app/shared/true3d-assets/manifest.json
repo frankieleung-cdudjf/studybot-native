@@ -4,41 +4,41 @@
   "generator": "generate_assets.py",
   "seed": 20261214,
   "conventions": {
-    "texture_size_px": 2048,
+    "texture_size_px": 4096,
     "normal_space": "tangent-space OpenGL Y+ (from heightfield)",
     "roughness_metalness_channels": "single-channel grayscale (L)",
     "model_units": "meters",
     "model_up_axis": "Y",
-    "lathe_segments": "96-128",
+    "lathe_segments": "144-192 (SEG_SCALE=1.5)",
     "glassware": "double-wall profile with wall thickness + rolled/ground rim"
   },
   "textures": [
     {
       "name": "bench",
       "cn_name": "深色实验台石材",
-      "usage": "实验台面/桌面大面，耐酸碱环氧树脂石材质感",
-      "normal_strength": 450,
+      "usage": "实验台面/舞台大面，深色哑光+抛光微反射，衬托发光粒子",
+      "normal_strength": 440.0,
       "maps": {
         "albedo": {
           "file": "textures/bench_albedo.png",
-          "bytes": 3038879,
+          "bytes": 1041604,
           "mode": "RGB",
-          "mean": 0.1146,
-          "std": 0.0277
+          "mean": 0.0648,
+          "std": 0.0118
         },
         "normal": {
           "file": "textures/bench_normal.png",
-          "bytes": 5019020,
+          "bytes": 1242437,
           "mode": "RGB",
-          "mean": 0.6634,
-          "std": 0.238
+          "mean": 0.6666,
+          "std": 0.2357
         },
         "roughness": {
           "file": "textures/bench_roughness.png",
-          "bytes": 555602,
+          "bytes": 1194335,
           "mode": "L",
-          "mean": 0.4783,
-          "std": 0.0419
+          "mean": 0.3771,
+          "std": 0.0805
         }
       }
     },
@@ -46,35 +46,35 @@
       "name": "brushed_steel",
       "cn_name": "拉丝不锈钢",
       "usage": "铁架台杆、夹具、天平梁柱、金属件",
-      "normal_strength": 610,
+      "normal_strength": 600.0,
       "maps": {
         "albedo": {
           "file": "textures/brushed_steel_albedo.png",
-          "bytes": 2528116,
+          "bytes": 725475,
           "mode": "RGB",
-          "mean": 0.5342,
-          "std": 0.0306
+          "mean": 0.5886,
+          "std": 0.0355
         },
         "normal": {
           "file": "textures/brushed_steel_normal.png",
-          "bytes": 1144163,
+          "bytes": 1116450,
           "mode": "RGB",
-          "mean": 0.6647,
-          "std": 0.2371
+          "mean": 0.6664,
+          "std": 0.2359
         },
         "roughness": {
           "file": "textures/brushed_steel_roughness.png",
-          "bytes": 303004,
+          "bytes": 402605,
           "mode": "L",
-          "mean": 0.4278,
-          "std": 0.0395
+          "mean": 0.325,
+          "std": 0.0326
         },
         "metalness": {
           "file": "textures/brushed_steel_metalness.png",
-          "bytes": 71578,
+          "bytes": 22894,
           "mode": "L",
-          "mean": 0.9517,
-          "std": 0.0167
+          "mean": 0.97,
+          "std": 0.0001
         }
       }
     },
@@ -82,93 +82,93 @@
       "name": "cast_iron",
       "cn_name": "铸铁",
       "usage": "铁架台底座、铁圈、重型支架",
-      "normal_strength": 310,
+      "normal_strength": 420.0,
       "maps": {
         "albedo": {
           "file": "textures/cast_iron_albedo.png",
-          "bytes": 2859470,
+          "bytes": 3308664,
           "mode": "RGB",
-          "mean": 0.1824,
-          "std": 0.0196
+          "mean": 0.1312,
+          "std": 0.0122
         },
         "normal": {
           "file": "textures/cast_iron_normal.png",
-          "bytes": 6044291,
+          "bytes": 6744476,
           "mode": "RGB",
-          "mean": 0.6583,
-          "std": 0.2414
+          "mean": 0.6656,
+          "std": 0.2364
         },
         "roughness": {
           "file": "textures/cast_iron_roughness.png",
-          "bytes": 1348610,
+          "bytes": 2568793,
           "mode": "L",
-          "mean": 0.7513,
-          "std": 0.0502
+          "mean": 0.6461,
+          "std": 0.0405
         },
         "metalness": {
           "file": "textures/cast_iron_metalness.png",
-          "bytes": 823816,
+          "bytes": 1420297,
           "mode": "L",
-          "mean": 0.8861,
-          "std": 0.0625
+          "mean": 0.9169,
+          "std": 0.0465
         }
       }
     },
     {
       "name": "glass",
       "cn_name": "玻璃",
-      "usage": "全部玻璃器皿（配合透明/折射材质，albedo 近白）",
-      "normal_strength": 460,
+      "usage": "全部玻璃器皿（配合透明/折射材质，albedo 近白，极干净）",
+      "normal_strength": 400.0,
       "maps": {
         "albedo": {
           "file": "textures/glass_albedo.png",
-          "bytes": 2426491,
+          "bytes": 266513,
           "mode": "RGB",
-          "mean": 0.9733,
-          "std": 0.0114
+          "mean": 0.9832,
+          "std": 0.0101
         },
         "normal": {
           "file": "textures/glass_normal.png",
-          "bytes": 1173091,
+          "bytes": 769291,
           "mode": "RGB",
-          "mean": 0.6661,
-          "std": 0.2361
+          "mean": 0.6667,
+          "std": 0.2357
         },
         "roughness": {
           "file": "textures/glass_roughness.png",
-          "bytes": 365834,
+          "bytes": 228277,
           "mode": "L",
-          "mean": 0.0739,
-          "std": 0.0189
+          "mean": 0.0468,
+          "std": 0.0052
         }
       }
     },
     {
       "name": "rubber",
       "cn_name": "橡胶",
-      "usage": "胶头滴管胶帽、塞子、垫脚、软管",
-      "normal_strength": 275,
+      "usage": "胶头滴管胶帽、塞子、垫脚、软管、导线绝缘皮",
+      "normal_strength": 300.0,
       "maps": {
         "albedo": {
           "file": "textures/rubber_albedo.png",
-          "bytes": 3113523,
+          "bytes": 2011914,
           "mode": "RGB",
-          "mean": 0.0901,
-          "std": 0.0117
+          "mean": 0.0593,
+          "std": 0.0061
         },
         "normal": {
           "file": "textures/rubber_normal.png",
-          "bytes": 8472614,
+          "bytes": 1391413,
           "mode": "RGB",
-          "mean": 0.6604,
-          "std": 0.24
+          "mean": 0.6667,
+          "std": 0.2357
         },
         "roughness": {
           "file": "textures/rubber_roughness.png",
-          "bytes": 1099287,
+          "bytes": 1892216,
           "mode": "L",
-          "mean": 0.8759,
-          "std": 0.0195
+          "mean": 0.7226,
+          "std": 0.0268
         }
       }
     },
@@ -176,28 +176,28 @@
       "name": "ceramic",
       "cn_name": "陶瓷釉面",
       "usage": "坩埚、蒸发皿、研钵、燃烧匙",
-      "normal_strength": 1980,
+      "normal_strength": 720.0,
       "maps": {
         "albedo": {
           "file": "textures/ceramic_albedo.png",
-          "bytes": 2741888,
+          "bytes": 1152148,
           "mode": "RGB",
-          "mean": 0.9266,
-          "std": 0.0188
+          "mean": 0.9456,
+          "std": 0.0097
         },
         "normal": {
           "file": "textures/ceramic_normal.png",
-          "bytes": 3543309,
+          "bytes": 1565537,
           "mode": "RGB",
-          "mean": 0.6655,
-          "std": 0.2365
+          "mean": 0.6667,
+          "std": 0.2357
         },
         "roughness": {
           "file": "textures/ceramic_roughness.png",
-          "bytes": 878946,
+          "bytes": 1250998,
           "mode": "L",
-          "mean": 0.1982,
-          "std": 0.0443
+          "mean": 0.1253,
+          "std": 0.024
         }
       }
     },
@@ -205,28 +205,28 @@
       "name": "cork",
       "cn_name": "软木",
       "usage": "瓶塞、圆底烧瓶垫圈、夹子衬垫",
-      "normal_strength": 180,
+      "normal_strength": 340.0,
       "maps": {
         "albedo": {
           "file": "textures/cork_albedo.png",
-          "bytes": 4488907,
+          "bytes": 8939735,
           "mode": "RGB",
-          "mean": 0.421,
-          "std": 0.1347
+          "mean": 0.4175,
+          "std": 0.1253
         },
         "normal": {
           "file": "textures/cork_normal.png",
-          "bytes": 5869352,
+          "bytes": 12652613,
           "mode": "RGB",
-          "mean": 0.6598,
-          "std": 0.2404
+          "mean": 0.6632,
+          "std": 0.2381
         },
         "roughness": {
           "file": "textures/cork_roughness.png",
-          "bytes": 990476,
+          "bytes": 1944333,
           "mode": "L",
-          "mean": 0.9291,
-          "std": 0.0268
+          "mean": 0.8857,
+          "std": 0.0222
         }
       }
     },
@@ -234,100 +234,100 @@
       "name": "copper",
       "cn_name": "铜",
       "usage": "铜电极、导线、酒精灯灯芯座、铜片",
-      "normal_strength": 940,
+      "normal_strength": 640.0,
       "maps": {
         "albedo": {
           "file": "textures/copper_albedo.png",
-          "bytes": 2653100,
+          "bytes": 1217981,
           "mode": "RGB",
-          "mean": 0.3939,
-          "std": 0.196
+          "mean": 0.3911,
+          "std": 0.1961
         },
         "normal": {
           "file": "textures/copper_normal.png",
-          "bytes": 1441123,
+          "bytes": 1133603,
           "mode": "RGB",
-          "mean": 0.6647,
-          "std": 0.2371
+          "mean": 0.6665,
+          "std": 0.2358
         },
         "roughness": {
           "file": "textures/copper_roughness.png",
-          "bytes": 377521,
+          "bytes": 770292,
           "mode": "L",
-          "mean": 0.4051,
-          "std": 0.0524
+          "mean": 0.2567,
+          "std": 0.0525
         },
         "metalness": {
           "file": "textures/copper_metalness.png",
-          "bytes": 266511,
+          "bytes": 591532,
           "mode": "L",
-          "mean": 0.9444,
-          "std": 0.0719
+          "mean": 0.9454,
+          "std": 0.0762
         }
       }
     },
     {
       "name": "zinc",
       "cn_name": "锌",
-      "usage": "锌电极、锌粒/锌片（结晶锌花）",
-      "normal_strength": 320,
+      "usage": "锌电极、锌粒/锌片（锌花晶面）",
+      "normal_strength": 440.0,
       "maps": {
         "albedo": {
           "file": "textures/zinc_albedo.png",
-          "bytes": 3824581,
+          "bytes": 4850505,
           "mode": "RGB",
-          "mean": 0.5662,
-          "std": 0.0803
+          "mean": 0.609,
+          "std": 0.0432
         },
         "normal": {
           "file": "textures/zinc_normal.png",
-          "bytes": 3378385,
+          "bytes": 4847443,
           "mode": "RGB",
-          "mean": 0.6633,
-          "std": 0.238
+          "mean": 0.6661,
+          "std": 0.2361
         },
         "roughness": {
           "file": "textures/zinc_roughness.png",
-          "bytes": 409993,
+          "bytes": 635144,
           "mode": "L",
-          "mean": 0.5369,
-          "std": 0.071
+          "mean": 0.4091,
+          "std": 0.0282
         },
         "metalness": {
           "file": "textures/zinc_metalness.png",
-          "bytes": 289249,
+          "bytes": 166507,
           "mode": "L",
-          "mean": 0.8974,
-          "std": 0.0899
+          "mean": 0.9551,
+          "std": 0.0253
         }
       }
     },
     {
       "name": "teal_plastic",
       "cn_name": "青色塑料",
-      "usage": "活塞手柄、试剂瓶盖、塑料夹具、洗瓶",
-      "normal_strength": 860,
+      "usage": "活塞手柄、试剂瓶盖、塑料夹具、洗瓶、电源外壳",
+      "normal_strength": 520.0,
       "maps": {
         "albedo": {
           "file": "textures/teal_plastic_albedo.png",
-          "bytes": 2868642,
+          "bytes": 2914936,
           "mode": "RGB",
-          "mean": 0.2604,
-          "std": 0.1689
+          "mean": 0.245,
+          "std": 0.1614
         },
         "normal": {
           "file": "textures/teal_plastic_normal.png",
-          "bytes": 5772784,
+          "bytes": 6257111,
           "mode": "RGB",
-          "mean": 0.6646,
-          "std": 0.2371
+          "mean": 0.6666,
+          "std": 0.2357
         },
         "roughness": {
           "file": "textures/teal_plastic_roughness.png",
-          "bytes": 1319005,
+          "bytes": 2767783,
           "mode": "L",
-          "mean": 0.4044,
-          "std": 0.0303
+          "mean": 0.29,
+          "std": 0.0215
         }
       }
     },
@@ -335,28 +335,28 @@
       "name": "paper_label",
       "cn_name": "纸标签",
       "usage": "试剂瓶标签、温度计刻度背板（UV 整面 0..1）",
-      "normal_strength": 730,
+      "normal_strength": 480.0,
       "maps": {
         "albedo": {
           "file": "textures/paper_label_albedo.png",
-          "bytes": 3154520,
+          "bytes": 2583413,
           "mode": "RGB",
-          "mean": 0.8522,
-          "std": 0.1061
+          "mean": 0.8612,
+          "std": 0.1066
         },
         "normal": {
           "file": "textures/paper_label_normal.png",
-          "bytes": 3785547,
+          "bytes": 1898163,
           "mode": "RGB",
-          "mean": 0.6652,
-          "std": 0.2367
+          "mean": 0.6666,
+          "std": 0.2357
         },
         "roughness": {
           "file": "textures/paper_label_roughness.png",
-          "bytes": 868876,
+          "bytes": 1636533,
           "mode": "L",
-          "mean": 0.8806,
-          "std": 0.0275
+          "mean": 0.8202,
+          "std": 0.0221
         }
       }
     },
@@ -364,46 +364,248 @@
       "name": "wood",
       "cn_name": "木材",
       "usage": "天平台座、试管架、木垫块",
-      "normal_strength": 435,
+      "normal_strength": 480.0,
       "maps": {
         "albedo": {
           "file": "textures/wood_albedo.png",
-          "bytes": 3252086,
+          "bytes": 3245428,
           "mode": "RGB",
-          "mean": 0.3271,
-          "std": 0.1263
+          "mean": 0.3154,
+          "std": 0.1218
         },
         "normal": {
           "file": "textures/wood_normal.png",
-          "bytes": 2736814,
+          "bytes": 1928937,
           "mode": "RGB",
-          "mean": 0.6631,
-          "std": 0.2382
+          "mean": 0.6661,
+          "std": 0.2361
         },
         "roughness": {
           "file": "textures/wood_roughness.png",
-          "bytes": 690864,
+          "bytes": 1407377,
           "mode": "L",
-          "mean": 0.675,
-          "std": 0.0963
+          "mean": 0.588,
+          "std": 0.0806
+        }
+      }
+    },
+    {
+      "name": "liquid",
+      "cn_name": "液体（可染色）",
+      "usage": "电解液/溶液液面：波纹+微气泡，multiply 着色复用",
+      "normal_strength": 600.0,
+      "maps": {
+        "albedo": {
+          "file": "textures/liquid_albedo.png",
+          "bytes": 821928,
+          "mode": "RGB",
+          "mean": 0.9674,
+          "std": 0.0251
+        },
+        "normal": {
+          "file": "textures/liquid_normal.png",
+          "bytes": 1645731,
+          "mode": "RGB",
+          "mean": 0.6666,
+          "std": 0.2358
+        },
+        "roughness": {
+          "file": "textures/liquid_roughness.png",
+          "bytes": 569683,
+          "mode": "L",
+          "mean": 0.0585,
+          "std": 0.0189
+        }
+      }
+    },
+    {
+      "name": "graphite",
+      "cn_name": "石墨",
+      "usage": "石墨电极棒、碳棒（层状鳞片半金属）",
+      "normal_strength": 600.0,
+      "maps": {
+        "albedo": {
+          "file": "textures/graphite_albedo.png",
+          "bytes": 652686,
+          "mode": "RGB",
+          "mean": 0.1166,
+          "std": 0.0127
+        },
+        "normal": {
+          "file": "textures/graphite_normal.png",
+          "bytes": 679333,
+          "mode": "RGB",
+          "mean": 0.6666,
+          "std": 0.2358
+        },
+        "roughness": {
+          "file": "textures/graphite_roughness.png",
+          "bytes": 357423,
+          "mode": "L",
+          "mean": 0.4128,
+          "std": 0.0313
+        },
+        "metalness": {
+          "file": "textures/graphite_metalness.png",
+          "bytes": 525721,
+          "mode": "L",
+          "mean": 0.5822,
+          "std": 0.0466
+        }
+      }
+    },
+    {
+      "name": "platinum",
+      "cn_name": "铂",
+      "usage": "铂电极/铂丝（亮冷银低粗糙度）",
+      "normal_strength": 480.0,
+      "maps": {
+        "albedo": {
+          "file": "textures/platinum_albedo.png",
+          "bytes": 665103,
+          "mode": "RGB",
+          "mean": 0.7451,
+          "std": 0.0355
+        },
+        "normal": {
+          "file": "textures/platinum_normal.png",
+          "bytes": 686182,
+          "mode": "RGB",
+          "mean": 0.6666,
+          "std": 0.2358
+        },
+        "roughness": {
+          "file": "textures/platinum_roughness.png",
+          "bytes": 281238,
+          "mode": "L",
+          "mean": 0.1585,
+          "std": 0.0171
+        },
+        "metalness": {
+          "file": "textures/platinum_metalness.png",
+          "bytes": 85962,
+          "mode": "L",
+          "mean": 0.97,
+          "std": 0.0039
+        }
+      }
+    },
+    {
+      "name": "iron",
+      "cn_name": "铁",
+      "usage": "铁电极、铁钉镀件（细锈雀斑+划痕露亮铁）",
+      "normal_strength": 600.0,
+      "maps": {
+        "albedo": {
+          "file": "textures/iron_albedo.png",
+          "bytes": 4290028,
+          "mode": "RGB",
+          "mean": 0.4367,
+          "std": 0.038
+        },
+        "normal": {
+          "file": "textures/iron_normal.png",
+          "bytes": 5037416,
+          "mode": "RGB",
+          "mean": 0.6666,
+          "std": 0.2358
+        },
+        "roughness": {
+          "file": "textures/iron_roughness.png",
+          "bytes": 1686955,
+          "mode": "L",
+          "mean": 0.4612,
+          "std": 0.0323
+        },
+        "metalness": {
+          "file": "textures/iron_metalness.png",
+          "bytes": 189891,
+          "mode": "L",
+          "mean": 0.9365,
+          "std": 0.0276
+        }
+      }
+    },
+    {
+      "name": "lead_plate",
+      "cn_name": "铅极板",
+      "usage": "铅蓄电池极板膏体（PbO2 正极用 tint 变体）",
+      "normal_strength": 640.0,
+      "maps": {
+        "albedo": {
+          "file": "textures/lead_plate_albedo.png",
+          "bytes": 4642743,
+          "mode": "RGB",
+          "mean": 0.4219,
+          "std": 0.0387
+        },
+        "normal": {
+          "file": "textures/lead_plate_normal.png",
+          "bytes": 6721312,
+          "mode": "RGB",
+          "mean": 0.6664,
+          "std": 0.2359
+        },
+        "roughness": {
+          "file": "textures/lead_plate_roughness.png",
+          "bytes": 2702869,
+          "mode": "L",
+          "mean": 0.6418,
+          "std": 0.0331
+        },
+        "metalness": {
+          "file": "textures/lead_plate_metalness.png",
+          "bytes": 2052242,
+          "mode": "L",
+          "mean": 0.6145,
+          "std": 0.0312
+        }
+      }
+    },
+    {
+      "name": "agar_gel",
+      "cn_name": "琼脂凝胶",
+      "usage": "盐桥琼脂芯、凝胶电解质",
+      "normal_strength": 520.0,
+      "maps": {
+        "albedo": {
+          "file": "textures/agar_gel_albedo.png",
+          "bytes": 3706332,
+          "mode": "RGB",
+          "mean": 0.8043,
+          "std": 0.0749
+        },
+        "normal": {
+          "file": "textures/agar_gel_normal.png",
+          "bytes": 5517819,
+          "mode": "RGB",
+          "mean": 0.6666,
+          "std": 0.2357
+        },
+        "roughness": {
+          "file": "textures/agar_gel_roughness.png",
+          "bytes": 2240390,
+          "mode": "L",
+          "mean": 0.2301,
+          "std": 0.0181
         }
       }
     }
   ],
   "environment": {
     "file": "environment_lab.png",
-    "bytes": 2163849,
-    "width": 2048,
-    "height": 1024,
+    "bytes": 1530963,
+    "width": 4096,
+    "height": 2048,
     "mode": "RGB",
-    "usage": "等距柱状环境图，供 IBL/反射探针：左侧窗光主光源、顶灯阵列、深色台面反射带、通风柜与试剂架；左右接缝已羽化可环绕"
+    "usage": "等距柱状暗场实验室环境图，供 IBL/反射探针：左侧大窗主光、天花三条灯带（条形高光）、右侧暖色实践光、深色台面反射带；亮部近纯白、暗部保留层次，环绕绘制接缝无痕"
   },
   "ibl": {
     "slot": "scene_environment",
     "file": "environment_lab.png",
     "projection": "equirectangular",
-    "width": 2048,
-    "height": 1024
+    "width": 4096,
+    "height": 2048
   },
   "runtime_materials": {
     "bench": {
@@ -644,11 +846,11 @@
       "roughness_multiplier": 1.0
     },
     "liquid_blue": {
-      "texture_set": "glass",
+      "texture_set": "liquid",
       "maps": {
-        "albedo": "textures/glass_albedo.png",
-        "normal": "textures/glass_normal.png",
-        "roughness": "textures/glass_roughness.png"
+        "albedo": "textures/liquid_albedo.png",
+        "normal": "textures/liquid_normal.png",
+        "roughness": "textures/liquid_roughness.png"
       },
       "base_color_factor": [
         0.1,
@@ -662,11 +864,11 @@
       "ior": 1.33
     },
     "liquid_amber": {
-      "texture_set": "glass",
+      "texture_set": "liquid",
       "maps": {
-        "albedo": "textures/glass_albedo.png",
-        "normal": "textures/glass_normal.png",
-        "roughness": "textures/glass_roughness.png"
+        "albedo": "textures/liquid_albedo.png",
+        "normal": "textures/liquid_normal.png",
+        "roughness": "textures/liquid_roughness.png"
       },
       "base_color_factor": [
         0.72,
@@ -710,6 +912,127 @@
       "opacity": 0.92,
       "metallic_factor": 0.0,
       "roughness_multiplier": 2.0
+    },
+    "liquid": {
+      "texture_set": "liquid",
+      "maps": {
+        "albedo": "textures/liquid_albedo.png",
+        "normal": "textures/liquid_normal.png",
+        "roughness": "textures/liquid_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 0.62,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0,
+      "transmission": 0.68,
+      "ior": 1.33
+    },
+    "graphite": {
+      "texture_set": "graphite",
+      "maps": {
+        "albedo": "textures/graphite_albedo.png",
+        "normal": "textures/graphite_normal.png",
+        "roughness": "textures/graphite_roughness.png",
+        "metalness": "textures/graphite_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.65,
+      "roughness_multiplier": 1.0
+    },
+    "platinum": {
+      "texture_set": "platinum",
+      "maps": {
+        "albedo": "textures/platinum_albedo.png",
+        "normal": "textures/platinum_normal.png",
+        "roughness": "textures/platinum_roughness.png",
+        "metalness": "textures/platinum_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 1.0,
+      "roughness_multiplier": 1.0
+    },
+    "iron": {
+      "texture_set": "iron",
+      "maps": {
+        "albedo": "textures/iron_albedo.png",
+        "normal": "textures/iron_normal.png",
+        "roughness": "textures/iron_roughness.png",
+        "metalness": "textures/iron_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 1.0,
+      "roughness_multiplier": 1.0
+    },
+    "lead_plate": {
+      "texture_set": "lead_plate",
+      "maps": {
+        "albedo": "textures/lead_plate_albedo.png",
+        "normal": "textures/lead_plate_normal.png",
+        "roughness": "textures/lead_plate_roughness.png",
+        "metalness": "textures/lead_plate_metalness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.7,
+      "roughness_multiplier": 1.0
+    },
+    "lead_dioxide": {
+      "texture_set": "lead_plate",
+      "maps": {
+        "albedo": "textures/lead_plate_albedo.png",
+        "normal": "textures/lead_plate_normal.png",
+        "roughness": "textures/lead_plate_roughness.png",
+        "metalness": "textures/lead_plate_metalness.png"
+      },
+      "base_color_factor": [
+        0.42,
+        0.3,
+        0.22
+      ],
+      "opacity": 1.0,
+      "metallic_factor": 0.55,
+      "roughness_multiplier": 1.15
+    },
+    "agar_gel": {
+      "texture_set": "agar_gel",
+      "maps": {
+        "albedo": "textures/agar_gel_albedo.png",
+        "normal": "textures/agar_gel_normal.png",
+        "roughness": "textures/agar_gel_roughness.png"
+      },
+      "base_color_factor": [
+        1,
+        1,
+        1
+      ],
+      "opacity": 0.85,
+      "metallic_factor": 0.0,
+      "roughness_multiplier": 1.0,
+      "transmission": 0.35,
+      "ior": 1.36
     }
   },
   "models": [
@@ -717,7 +1040,7 @@
       "name": "beaker",
       "cn_name": "烧杯",
       "file": "models/beaker.obj",
-      "bytes": 460282,
+      "bytes": 962648,
       "description": "250 mL 双壁玻璃烧杯：壁厚 1.6 mm、卷边口、导流嘴、正面弧形刻度",
       "usage": "配制/加热溶液；glass 材质 + dark_marking 刻度",
       "parts": [
@@ -725,10 +1048,10 @@
         "graduation_ticks",
         "frosted_label_patch"
       ],
-      "vertices": 2929,
-      "uvs": 2929,
-      "normals": 2929,
-      "faces": 5400,
+      "vertices": 5922,
+      "uvs": 5922,
+      "normals": 5922,
+      "faces": 11176,
       "groups": [
         "double_wall_body",
         "frosted_label_patch",
@@ -742,7 +1065,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 6.686e-05,
+      "signed_volume_m3": 6.682e-05,
       "bbox_min_m": [
         -0.042,
         0.0,
@@ -750,12 +1073,12 @@
       ],
       "bbox_max_m": [
         0.049,
-        0.105,
+        0.10497,
         0.04245
       ],
       "bbox_size_m": [
         0.091,
-        0.105,
+        0.10497,
         0.08445
       ]
     },
@@ -763,16 +1086,16 @@
       "name": "test_tube",
       "cn_name": "试管",
       "file": "models/test_tube.obj",
-      "bytes": 640931,
+      "bytes": 1431783,
       "description": "圆底双壁试管：半球底、外翻卷边口",
       "usage": "少量试剂反应/加热；glass 材质",
       "parts": [
         "double_wall_body"
       ],
-      "vertices": 3872,
-      "uvs": 3872,
-      "normals": 3872,
-      "faces": 7680,
+      "vertices": 8494,
+      "uvs": 8494,
+      "normals": 8494,
+      "faces": 16896,
       "groups": [
         "double_wall_body"
       ],
@@ -782,38 +1105,38 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 1.227e-05,
+      "signed_volume_m3": 1.229e-05,
       "bbox_min_m": [
-        -0.0121,
+        -0.01207,
         0.0,
-        -0.0121
+        -0.01207
       ],
       "bbox_max_m": [
-        0.0121,
+        0.01207,
         0.1486,
-        0.0121
+        0.01207
       ],
       "bbox_size_m": [
-        0.0242,
+        0.02414,
         0.1486,
-        0.0242
+        0.02414
       ]
     },
     {
       "name": "conical_flask",
       "cn_name": "锥形瓶",
       "file": "models/conical_flask.obj",
-      "bytes": 1420759,
+      "bytes": 3272185,
       "description": "250 mL 锥形瓶：锥体双壁、圆肩过渡、直颈卷边、刻度",
       "usage": "滴定/振荡反应；glass 材质",
       "parts": [
         "double_wall_body",
         "graduation_ticks"
       ],
-      "vertices": 8504,
-      "uvs": 8504,
-      "normals": 8504,
-      "faces": 16632,
+      "vertices": 18493,
+      "uvs": 18493,
+      "normals": 18493,
+      "faces": 36408,
       "groups": [
         "double_wall_body",
         "graduation_ticks"
@@ -825,7 +1148,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 6.718e-05,
+      "signed_volume_m3": 6.742e-05,
       "bbox_min_m": [
         -0.042,
         0.0,
@@ -833,12 +1156,12 @@
       ],
       "bbox_max_m": [
         0.042,
-        0.1456,
+        0.14556,
         0.042
       ],
       "bbox_size_m": [
         0.084,
-        0.1456,
+        0.14556,
         0.084
       ]
     },
@@ -846,7 +1169,7 @@
       "name": "round_flask",
       "cn_name": "圆底烧瓶",
       "file": "models/round_flask.obj",
-      "bytes": 2004207,
+      "bytes": 3645834,
       "description": "球体双壁圆底烧瓶 + 直颈磨口 + 软木垫圈",
       "usage": "加热回流/蒸馏；glass + cork 垫圈",
       "parts": [
@@ -854,10 +1177,10 @@
         "cork_support_ring",
         "ground_joint_band"
       ],
-      "vertices": 11807,
-      "uvs": 11807,
-      "normals": 11807,
-      "faces": 22976,
+      "vertices": 20558,
+      "uvs": 20558,
+      "normals": 20558,
+      "faces": 40224,
       "groups": [
         "cork_support_ring",
         "double_wall_body",
@@ -871,7 +1194,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00011945,
+      "signed_volume_m3": 0.00011988,
       "bbox_min_m": [
         -0.04998,
         0.001,
@@ -879,12 +1202,12 @@
       ],
       "bbox_max_m": [
         0.04998,
-        0.1556,
+        0.15556,
         0.04998
       ],
       "bbox_size_m": [
         0.09996,
-        0.1546,
+        0.15456,
         0.09996
       ]
     },
@@ -892,7 +1215,7 @@
       "name": "volumetric_flask",
       "cn_name": "容量瓶",
       "file": "models/volumetric_flask.obj",
-      "bytes": 1637375,
+      "bytes": 3744855,
       "description": "平底梨形瓶体、细长颈、颈部标线环、磨口玻璃塞",
       "usage": "配制准确浓度溶液；glass + frosted_glass 塞",
       "parts": [
@@ -900,10 +1223,10 @@
         "calibration_ring",
         "ground_glass_stopper"
       ],
-      "vertices": 9777,
-      "uvs": 9777,
-      "normals": 9777,
-      "faces": 19136,
+      "vertices": 20994,
+      "uvs": 20994,
+      "normals": 20994,
+      "faces": 41376,
       "groups": [
         "calibration_ring",
         "double_wall_body",
@@ -917,28 +1240,28 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 7.224e-05,
+      "signed_volume_m3": 7.246e-05,
       "bbox_min_m": [
-        -0.03911,
+        -0.03912,
         0.0,
-        -0.03911
+        -0.03912
       ],
       "bbox_max_m": [
-        0.03911,
+        0.03912,
         0.187,
-        0.03911
+        0.03912
       ],
       "bbox_size_m": [
-        0.07821,
+        0.07824,
         0.187,
-        0.07821
+        0.07824
       ]
     },
     {
       "name": "burette",
       "cn_name": "滴定管",
       "file": "models/burette.obj",
-      "bytes": 7471178,
+      "bytes": 16414292,
       "description": "50 mL 酸式滴定管：长管双壁、51 道刻度环几何、活塞、尖嘴、上口喇叭",
       "usage": "滴定量取液体；glass + teal_plastic 活塞手柄",
       "parts": [
@@ -950,10 +1273,10 @@
         "stopcock_plug_tail",
         "stopcock_handle"
       ],
-      "vertices": 44117,
-      "uvs": 44117,
-      "normals": 44117,
-      "faces": 75636,
+      "vertices": 93285,
+      "uvs": 93285,
+      "normals": 93285,
+      "faces": 167500,
       "groups": [
         "double_wall_tube",
         "graduation_long_ticks",
@@ -972,38 +1295,38 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 4.962e-05,
+      "signed_volume_m3": 4.975e-05,
       "bbox_min_m": [
         -0.0142,
         0.0,
-        -0.014
+        -0.01396
       ],
       "bbox_max_m": [
         0.0297,
         0.61019,
-        0.014
+        0.01396
       ],
       "bbox_size_m": [
         0.0439,
         0.61019,
-        0.02799
+        0.02793
       ]
     },
     {
       "name": "funnel",
       "cn_name": "漏斗",
       "file": "models/funnel.obj",
-      "bytes": 1204154,
+      "bytes": 2803113,
       "description": "60 度锥形漏斗：双壁锥体、卷边、长颈管、内壁导流棱",
       "usage": "过滤/转移液体；glass 材质",
       "parts": [
         "double_wall_cone_and_stem",
         "inner_ribs"
       ],
-      "vertices": 7493,
-      "uvs": 7493,
-      "normals": 7493,
-      "faces": 13696,
+      "vertices": 16416,
+      "uvs": 16416,
+      "normals": 16416,
+      "faces": 30912,
       "groups": [
         "double_wall_cone_and_stem",
         "inner_ribs"
@@ -1014,28 +1337,28 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 1.478e-05,
+      "signed_volume_m3": 1.494e-05,
       "bbox_min_m": [
-        -0.04763,
+        -0.04783,
         0.0,
-        -0.04763
+        -0.04783
       ],
       "bbox_max_m": [
-        0.04763,
-        0.1456,
-        0.04763
+        0.04783,
+        0.14556,
+        0.04783
       ],
       "bbox_size_m": [
-        0.09525,
-        0.1456,
-        0.09525
+        0.09566,
+        0.14556,
+        0.09566
       ]
     },
     {
       "name": "sep_funnel",
       "cn_name": "分液漏斗",
       "file": "models/sep_funnel.obj",
-      "bytes": 2763565,
+      "bytes": 6093508,
       "description": "梨形分液漏斗：双壁球体、上口磨口塞、下活塞与尖嘴管",
       "usage": "萃取分液；glass + frosted_glass + teal_plastic",
       "parts": [
@@ -1046,10 +1369,10 @@
         "stopcock_handle",
         "ground_glass_stopper"
       ],
-      "vertices": 16082,
-      "uvs": 16082,
-      "normals": 16082,
-      "faces": 30668,
+      "vertices": 33883,
+      "uvs": 33883,
+      "normals": 33883,
+      "faces": 65580,
       "groups": [
         "double_wall_pear_body",
         "ground_glass_stopper",
@@ -1066,7 +1389,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 8.767e-05,
+      "signed_volume_m3": 8.783e-05,
       "bbox_min_m": [
         -0.03882,
         0.0,
@@ -1087,7 +1410,7 @@
       "name": "gas_jar",
       "cn_name": "集气瓶",
       "file": "models/gas_jar.obj",
-      "bytes": 903152,
+      "bytes": 1877703,
       "description": "厚壁集气瓶：磨口瓶口、毛玻璃盖片带提钮、底座环",
       "usage": "收集/贮存气体；glass + frosted_glass 盖",
       "parts": [
@@ -1096,10 +1419,10 @@
         "ground_glass_lid_with_knob",
         "base_ring"
       ],
-      "vertices": 5551,
-      "uvs": 5551,
-      "normals": 5551,
-      "faces": 10496,
+      "vertices": 11198,
+      "uvs": 11198,
+      "normals": 11198,
+      "faces": 21504,
       "groups": [
         "base_ring",
         "ground_glass_lid_with_knob",
@@ -1113,7 +1436,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00026383,
+      "signed_volume_m3": 0.00026398,
       "bbox_min_m": [
         -0.046,
         0.0,
@@ -1134,7 +1457,7 @@
       "name": "reagent_bottle",
       "cn_name": "试剂瓶",
       "file": "models/reagent_bottle.obj",
-      "bytes": 1202699,
+      "bytes": 2733725,
       "description": "棕色细口试剂瓶：圆肩、磨口塞、正面纸标签弧面片",
       "usage": "贮存试剂；amber_glass + paper_label",
       "parts": [
@@ -1142,10 +1465,10 @@
         "ground_glass_stopper",
         "curved_paper_label"
       ],
-      "vertices": 7194,
-      "uvs": 7194,
-      "normals": 7194,
-      "faces": 14152,
+      "vertices": 15579,
+      "uvs": 15579,
+      "normals": 15579,
+      "faces": 30824,
       "groups": [
         "curved_paper_label",
         "double_wall_body",
@@ -1159,28 +1482,28 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00010465,
+      "signed_volume_m3": 0.00010468,
       "bbox_min_m": [
-        -0.03452,
+        -0.03451,
         0.0,
-        -0.03452
+        -0.03451
       ],
       "bbox_max_m": [
-        0.03452,
+        0.03451,
         0.153,
         0.0349
       ],
       "bbox_size_m": [
-        0.06905,
+        0.06902,
         0.153,
-        0.06942
+        0.06941
       ]
     },
     {
       "name": "condenser",
       "cn_name": "冷凝管",
       "file": "models/condenser.obj",
-      "bytes": 1159401,
+      "bytes": 1866086,
       "description": "直形冷凝管：内管贯通、外套管双壁、上下斜支管带宝塔纹、磨口接头、冷却水层",
       "usage": "蒸馏冷凝；glass + liquid_blue 冷却水",
       "parts": [
@@ -1194,10 +1517,10 @@
         "ground_joint_top",
         "ground_joint_bottom"
       ],
-      "vertices": 7994,
-      "uvs": 7994,
-      "normals": 7994,
-      "faces": 11904,
+      "vertices": 12525,
+      "uvs": 12525,
+      "normals": 12525,
+      "faces": 19008,
       "groups": [
         "cooling_water_layer",
         "ground_joint_bottom",
@@ -1217,7 +1540,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.0003667,
+      "signed_volume_m3": 0.00036688,
       "bbox_min_m": [
         -0.0639,
         0.0,
@@ -1225,12 +1548,12 @@
       ],
       "bbox_max_m": [
         0.0639,
-        0.3802,
+        0.38016,
         0.0235
       ],
       "bbox_size_m": [
         0.12779,
-        0.3802,
+        0.38016,
         0.047
       ]
     },
@@ -1238,7 +1561,7 @@
       "name": "alcohol_lamp",
       "cn_name": "酒精灯",
       "file": "models/alcohol_lamp.obj",
-      "bytes": 2261848,
+      "bytes": 4990637,
       "description": "玻璃灯体带燃料液面、铜灯芯座、棉灯芯焦头、旁置玻璃灯帽",
       "usage": "加热热源；glass + copper + rubber(焦头)",
       "parts": [
@@ -1250,10 +1573,10 @@
         "charred_wick_tip",
         "glass_cap_beside"
       ],
-      "vertices": 13435,
-      "uvs": 13435,
-      "normals": 13435,
-      "faces": 25280,
+      "vertices": 28102,
+      "uvs": 28102,
+      "normals": 28102,
+      "faces": 53856,
       "groups": [
         "charred_wick_tip",
         "cotton_wick",
@@ -1273,11 +1596,11 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00021302,
+      "signed_volume_m3": 0.00021334,
       "bbox_min_m": [
-        -0.03728,
+        -0.0373,
         0.0,
-        -0.03728
+        -0.0373
       ],
       "bbox_max_m": [
         0.113,
@@ -1285,16 +1608,16 @@
         0.043
       ],
       "bbox_size_m": [
-        0.15029,
+        0.1503,
         0.106,
-        0.08028
+        0.0803
       ]
     },
     {
       "name": "stand",
       "cn_name": "铁架台",
       "file": "models/stand.obj",
-      "bytes": 1990126,
+      "bytes": 3719111,
       "description": "实验台面石材板（可隐藏分组）+ 铸铁底座（叠层）+ 不锈钢杆 + 铁圈 + 双爪夹（螺杆螺纹/翼形旋钮/软木衬垫）",
       "usage": "固定/支撑加热装置；bench + cast_iron + brushed_steel + cork",
       "parts": [
@@ -1321,10 +1644,10 @@
         "clamp_knob",
         "clamp_knob_ribs"
       ],
-      "vertices": 12935,
-      "uvs": 12935,
-      "normals": 12935,
-      "faces": 20296,
+      "vertices": 22757,
+      "uvs": 22757,
+      "normals": 22757,
+      "faces": 37656,
       "groups": [
         "bench_top_slab",
         "bosshead_clamp",
@@ -1360,7 +1683,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00255929,
+      "signed_volume_m3": 0.00255956,
       "bbox_min_m": [
         -0.155,
         -0.026,
@@ -1381,7 +1704,7 @@
       "name": "crucible",
       "cn_name": "坩埚",
       "file": "models/crucible.obj",
-      "bytes": 1311264,
+      "bytes": 3059694,
       "description": "陶瓷坩埚：厚壁锥杯、釉面带、旁置带提钮坩埚盖",
       "usage": "高温灼烧固体；ceramic 材质",
       "parts": [
@@ -1389,10 +1712,10 @@
         "glaze_band",
         "lid_with_knob_beside"
       ],
-      "vertices": 7873,
-      "uvs": 7873,
-      "normals": 7873,
-      "faces": 15360,
+      "vertices": 17374,
+      "uvs": 17374,
+      "normals": 17374,
+      "faces": 34176,
       "groups": [
         "glaze_band",
         "lid_with_knob_beside",
@@ -1405,7 +1728,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 8.258e-05,
+      "signed_volume_m3": 8.277e-05,
       "bbox_min_m": [
         -0.0324,
         0.0,
@@ -1413,12 +1736,12 @@
       ],
       "bbox_max_m": [
         0.112,
-        0.0564,
+        0.05636,
         0.044
       ],
       "bbox_size_m": [
         0.1444,
-        0.0564,
+        0.05636,
         0.0764
       ]
     },
@@ -1426,16 +1749,16 @@
       "name": "evaporating_dish",
       "cn_name": "蒸发皿",
       "file": "models/evaporating_dish.obj",
-      "bytes": 1213705,
+      "bytes": 2826709,
       "description": "浅口陶瓷蒸发皿：双壁弧面、导流嘴、底足环",
       "usage": "蒸发浓缩溶液；ceramic 材质",
       "parts": [
         "double_wall_dish"
       ],
-      "vertices": 7226,
-      "uvs": 7226,
-      "normals": 7226,
-      "faces": 14336,
+      "vertices": 16021,
+      "uvs": 16021,
+      "normals": 16021,
+      "faces": 31872,
       "groups": [
         "double_wall_dish"
       ],
@@ -1445,28 +1768,28 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 9.166e-05,
+      "signed_volume_m3": 9.178e-05,
       "bbox_min_m": [
-        -0.05945,
+        -0.05964,
         0.0,
-        -0.05945
+        -0.05964
       ],
       "bbox_max_m": [
-        0.06445,
-        0.0424,
-        0.05945
+        0.06464,
+        0.04236,
+        0.05964
       ],
       "bbox_size_m": [
-        0.1239,
-        0.0424,
-        0.1189
+        0.12429,
+        0.04236,
+        0.11929
       ]
     },
     {
       "name": "thermometer",
       "cn_name": "温度计",
       "file": "models/thermometer.obj",
-      "bytes": 1765204,
+      "bytes": 3959947,
       "description": "红液温度计：玻璃杆、感温泡、红色液柱、纸刻度背板与刻度齿、顶部挂环",
       "usage": "测温；glass + mercury_red + paper_label",
       "parts": [
@@ -1479,10 +1802,10 @@
         "scale_ticks",
         "hanging_ring"
       ],
-      "vertices": 10963,
-      "uvs": 10963,
-      "normals": 10963,
-      "faces": 19584,
+      "vertices": 22818,
+      "uvs": 22818,
+      "normals": 22818,
+      "faces": 42720,
       "groups": [
         "bulb",
         "capillary_above_column",
@@ -1502,7 +1825,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 2.778e-05,
+      "signed_volume_m3": 2.782e-05,
       "bbox_min_m": [
         -0.0091,
         0.0,
@@ -1523,7 +1846,7 @@
       "name": "dropper",
       "cn_name": "胶头滴管",
       "file": "models/dropper.obj",
-      "bytes": 2037866,
+      "bytes": 4564407,
       "description": "玻璃滴管：锥形尖嘴双壁、管内液柱、橡胶胶帽带防滑棱",
       "usage": "移取少量液体；glass + rubber",
       "parts": [
@@ -1533,10 +1856,10 @@
         "bulb_grip_rings",
         "hanging_droplet"
       ],
-      "vertices": 12044,
-      "uvs": 12044,
-      "normals": 12044,
-      "faces": 23104,
+      "vertices": 25542,
+      "uvs": 25542,
+      "normals": 25542,
+      "faces": 49632,
       "groups": [
         "bulb_grip_rings",
         "double_wall_pipette",
@@ -1552,7 +1875,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 2.374e-05,
+      "signed_volume_m3": 2.382e-05,
       "bbox_min_m": [
         -0.0137,
         -0.0067,
@@ -1573,7 +1896,7 @@
       "name": "mortar",
       "cn_name": "研钵",
       "file": "models/mortar.obj",
-      "bytes": 2193697,
+      "bytes": 5236299,
       "description": "陶瓷研钵：厚壁碗、底足、导流嘴；旁置斜放研杵（杵头+柄）",
       "usage": "研磨固体；ceramic 材质",
       "parts": [
@@ -1581,10 +1904,10 @@
         "glaze_band",
         "pestle_beside"
       ],
-      "vertices": 12775,
-      "uvs": 12775,
-      "normals": 12775,
-      "faces": 25088,
+      "vertices": 28954,
+      "uvs": 28954,
+      "normals": 28954,
+      "faces": 57216,
       "groups": [
         "glaze_band",
         "pestle_beside",
@@ -1597,7 +1920,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00030712,
+      "signed_volume_m3": 0.00030754,
       "bbox_min_m": [
         -0.063,
         0.0,
@@ -1605,12 +1928,12 @@
       ],
       "bbox_max_m": [
         0.19633,
-        0.0674,
+        0.06735,
         0.063
       ],
       "bbox_size_m": [
         0.25933,
-        0.0674,
+        0.06735,
         0.126
       ]
     },
@@ -1618,7 +1941,7 @@
       "name": "balance",
       "cn_name": "托盘天平",
       "file": "models/balance.obj",
-      "bytes": 5554008,
+      "bytes": 11817545,
       "description": "托盘天平：木底座、钢立柱、横梁、指针刻度盘、双盘三链悬挂、调平螺脚、砝码组",
       "usage": "称量；wood + brushed_steel + cast_iron",
       "parts": [
@@ -1642,10 +1965,10 @@
         "calibration_weights",
         "calibration_weight_knobs"
       ],
-      "vertices": 33674,
-      "uvs": 33674,
-      "normals": 33674,
-      "faces": 54956,
+      "vertices": 68444,
+      "uvs": 68444,
+      "normals": 68444,
+      "faces": 119084,
       "groups": [
         "balance_nuts",
         "beam",
@@ -1679,19 +2002,19 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.00202502,
+      "signed_volume_m3": 0.00202501,
       "bbox_min_m": [
-        -0.21771,
+        -0.21787,
         0.0,
         -0.075
       ],
       "bbox_max_m": [
-        0.21771,
+        0.21787,
         0.317,
         0.075
       ],
       "bbox_size_m": [
-        0.43541,
+        0.43573,
         0.317,
         0.15
       ]
@@ -1700,7 +2023,7 @@
       "name": "cell",
       "cn_name": "原电池",
       "file": "models/cell.obj",
-      "bytes": 1437180,
+      "bytes": 2457257,
       "description": "铜锌原电池：玻璃槽、电解液、锌片/铜片电极、盐桥 U 形管带棉塞、导线与接线柱",
       "usage": "电化学演示；glass + zinc + copper + liquid_blue",
       "parts": [
@@ -1721,10 +2044,10 @@
         "load_resistor",
         "load_leads"
       ],
-      "vertices": 9492,
-      "uvs": 9492,
-      "normals": 9492,
-      "faces": 15340,
+      "vertices": 15431,
+      "uvs": 15431,
+      "normals": 15431,
+      "faces": 25668,
       "groups": [
         "copper_electrode",
         "copper_electrode_foot",
@@ -1757,7 +2080,7 @@
       "bad_face_refs": 0,
       "degenerate_faces": 0,
       "zero_area_faces": 0,
-      "signed_volume_m3": 0.0009558,
+      "signed_volume_m3": 0.00095569,
       "bbox_min_m": [
         -0.058,
         0.0,
@@ -1773,13 +2096,302 @@
         0.21734,
         0.116
       ]
+    },
+    {
+      "name": "salt_bridge",
+      "cn_name": "盐桥",
+      "file": "models/salt_bridge.obj",
+      "bytes": 1777233,
+      "description": "倒 U 形玻璃盐桥：双壁感管体、琼脂凝胶芯、两端棉塞与磨口塞环",
+      "usage": "原电池离子通道；glass + agar_gel + paper_label",
+      "parts": [
+        "u_tube_glass",
+        "agar_gel_core",
+        "cotton_plugs",
+        "ground_rings"
+      ],
+      "vertices": 10792,
+      "uvs": 10792,
+      "normals": 10792,
+      "faces": 20136,
+      "groups": [
+        "agar_gel_core",
+        "cotton_plugs",
+        "ground_rings",
+        "u_tube_glass"
+      ],
+      "materials": [
+        "agar_gel",
+        "frosted_glass",
+        "glass",
+        "paper_label"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 7.624e-05,
+      "bbox_min_m": [
+        -0.0608,
+        0.0,
+        -0.0088
+      ],
+      "bbox_max_m": [
+        0.0608,
+        0.1472,
+        0.0088
+      ],
+      "bbox_size_m": [
+        0.1216,
+        0.1472,
+        0.0176
+      ]
+    },
+    {
+      "name": "graphite_electrode",
+      "cn_name": "石墨电极",
+      "file": "models/graphite_electrode.obj",
+      "bytes": 857804,
+      "description": "石墨棒电极：圆头碳棒、铜导线、鳄鱼夹与绝缘手柄",
+      "usage": "电解惰性电极；graphite + copper + rubber",
+      "parts": [
+        "graphite_rod",
+        "copper_collar",
+        "insulated_lead",
+        "alligator_clip",
+        "clip_handle"
+      ],
+      "vertices": 5267,
+      "uvs": 5267,
+      "normals": 5267,
+      "faces": 9984,
+      "groups": [
+        "alligator_clip",
+        "clip_handle",
+        "copper_collar",
+        "graphite_rod",
+        "insulated_lead"
+      ],
+      "materials": [
+        "brushed_steel",
+        "copper",
+        "graphite",
+        "mercury_red",
+        "rubber"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 3.002e-05,
+      "bbox_min_m": [
+        -0.0062,
+        -0.00375,
+        -0.0062
+      ],
+      "bbox_max_m": [
+        0.17756,
+        0.166,
+        0.055
+      ],
+      "bbox_size_m": [
+        0.18376,
+        0.16975,
+        0.0612
+      ]
+    },
+    {
+      "name": "iron_nail",
+      "cn_name": "铁钉",
+      "file": "models/iron_nail.obj",
+      "bytes": 793116,
+      "description": "铁钉：尖头钉身、扁圆钉头，上半段镀铜层与液面分界环",
+      "usage": "铁钉镀铜/置换演示；iron + copper",
+      "parts": [
+        "nail_body",
+        "copper_coating",
+        "meniscus_ring"
+      ],
+      "vertices": 4889,
+      "uvs": 4889,
+      "normals": 4889,
+      "faces": 9216,
+      "groups": [
+        "copper_coating",
+        "meniscus_ring",
+        "nail_body"
+      ],
+      "materials": [
+        "copper",
+        "iron",
+        "liquid"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 4.42e-06,
+      "bbox_min_m": [
+        -0.0105,
+        0.0,
+        -0.0105
+      ],
+      "bbox_max_m": [
+        0.0105,
+        0.1145,
+        0.0105
+      ],
+      "bbox_size_m": [
+        0.021,
+        0.1145,
+        0.021
+      ]
+    },
+    {
+      "name": "lead_acid_cell",
+      "cn_name": "铅蓄电池",
+      "file": "models/lead_acid_cell.obj",
+      "bytes": 356803,
+      "description": "铅蓄电池单格：透明槽、Pb/PbO2 网格极板组、隔板、硫酸电解液与接线柱",
+      "usage": "铅蓄电池充放电；glass + lead_plate + liquid + paper_label",
+      "parts": [
+        "case_base",
+        "case_walls",
+        "sulfuric_acid",
+        "pb_plates",
+        "pb_plates_grid",
+        "separators",
+        "pbo2_plates",
+        "pbo2_plates_grid",
+        "case_lid",
+        "terminal_posts",
+        "terminal_caps"
+      ],
+      "vertices": 3240,
+      "uvs": 3240,
+      "normals": 3240,
+      "faces": 2376,
+      "groups": [
+        "case_base",
+        "case_lid",
+        "case_walls",
+        "pb_plates",
+        "pb_plates_grid",
+        "pbo2_plates",
+        "pbo2_plates_grid",
+        "separators",
+        "sulfuric_acid",
+        "terminal_caps",
+        "terminal_posts"
+      ],
+      "materials": [
+        "dark_marking",
+        "glass",
+        "lead_dioxide",
+        "lead_plate",
+        "liquid",
+        "mercury_red",
+        "paper_label",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00213991,
+      "bbox_min_m": [
+        -0.077,
+        0.0,
+        -0.05
+      ],
+      "bbox_max_m": [
+        0.077,
+        0.186,
+        0.05
+      ],
+      "bbox_size_m": [
+        0.154,
+        0.186,
+        0.1
+      ]
+    },
+    {
+      "name": "dc_power_supply",
+      "cn_name": "直流电源",
+      "file": "models/dc_power_supply.obj",
+      "bytes": 939373,
+      "description": "学生直流电源：机箱、电压表盘、调节旋钮、正负接线柱与电源开关",
+      "usage": "电化学外电路供电；teal_plastic + paper_label + rubber",
+      "parts": [
+        "chassis",
+        "top_trim",
+        "feet",
+        "voltmeter_face",
+        "voltmeter_glass",
+        "voltmeter_ticks",
+        "voltmeter_needle",
+        "control_knobs",
+        "knob_grips",
+        "knob_caps",
+        "output_terminals",
+        "terminal_posts",
+        "power_switch",
+        "pilot_lamp",
+        "vents"
+      ],
+      "vertices": 7111,
+      "uvs": 7111,
+      "normals": 7111,
+      "faces": 8556,
+      "groups": [
+        "chassis",
+        "control_knobs",
+        "feet",
+        "knob_caps",
+        "knob_grips",
+        "output_terminals",
+        "pilot_lamp",
+        "power_switch",
+        "terminal_posts",
+        "top_trim",
+        "vents",
+        "voltmeter_face",
+        "voltmeter_glass",
+        "voltmeter_needle",
+        "voltmeter_ticks"
+      ],
+      "materials": [
+        "brushed_steel",
+        "copper",
+        "dark_marking",
+        "glass",
+        "mercury_red",
+        "paper_label",
+        "rubber",
+        "teal_plastic"
+      ],
+      "bad_face_refs": 0,
+      "degenerate_faces": 0,
+      "zero_area_faces": 0,
+      "signed_volume_m3": 0.00371923,
+      "bbox_min_m": [
+        -0.098,
+        0.0,
+        -0.073
+      ],
+      "bbox_max_m": [
+        0.098,
+        0.135,
+        0.098
+      ],
+      "bbox_size_m": [
+        0.196,
+        0.135,
+        0.171
+      ]
     }
   ],
   "preview": {
     "file": "contact-sheet.png",
-    "bytes": 1707178,
+    "bytes": 1043528,
     "width": 2560,
-    "height": 2060,
+    "height": 2438,
     "usage": "预览拼图（贴图/环境/模型），非运行时资产"
   },
   "verification": {
@@ -1787,18 +2399,254 @@
       {
         "file": "textures/bench_albedo.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.0278,
+        "std": 0.0118,
         "ok": true
       },
       {
         "file": "textures/bench_normal.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2357,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/bench_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0806,
+        "ok": true
+      },
+      {
+        "file": "textures/brushed_steel_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0355,
+        "ok": true
+      },
+      {
+        "file": "textures/brushed_steel_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.236,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/brushed_steel_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0326,
+        "ok": true
+      },
+      {
+        "file": "textures/brushed_steel_metalness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0001,
+        "ok": true
+      },
+      {
+        "file": "textures/cast_iron_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0123,
+        "ok": true
+      },
+      {
+        "file": "textures/cast_iron_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2364,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.997
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/cast_iron_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0405,
+        "ok": true
+      },
+      {
+        "file": "textures/cast_iron_metalness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0464,
+        "ok": true
+      },
+      {
+        "file": "textures/glass_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0102,
+        "ok": true
+      },
+      {
+        "file": "textures/glass_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2357,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/glass_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0053,
+        "ok": true
+      },
+      {
+        "file": "textures/rubber_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0062,
+        "ok": true
+      },
+      {
+        "file": "textures/rubber_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2357,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/rubber_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0268,
+        "ok": true
+      },
+      {
+        "file": "textures/ceramic_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0097,
+        "ok": true
+      },
+      {
+        "file": "textures/ceramic_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2357,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/ceramic_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0241,
+        "ok": true
+      },
+      {
+        "file": "textures/cork_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.1253,
+        "ok": true
+      },
+      {
+        "file": "textures/cork_normal.png",
+        "size": [
+          4096,
+          4096
         ],
         "mode": "RGB",
         "std": 0.2381,
@@ -1811,122 +2659,76 @@
         "blue_mean_ok": true
       },
       {
-        "file": "textures/bench_roughness.png",
+        "file": "textures/cork_roughness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.0419,
+        "std": 0.0223,
         "ok": true
       },
       {
-        "file": "textures/brushed_steel_albedo.png",
+        "file": "textures/copper_albedo.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.0306,
+        "std": 0.1961,
         "ok": true
       },
       {
-        "file": "textures/brushed_steel_normal.png",
+        "file": "textures/copper_normal.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.2372,
+        "std": 0.2359,
         "ok": true,
         "mean_rgb": [
           0.5,
           0.5,
-          0.994
+          1.0
         ],
         "blue_mean_ok": true
       },
       {
-        "file": "textures/brushed_steel_roughness.png",
+        "file": "textures/copper_roughness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.0395,
+        "std": 0.0525,
         "ok": true
       },
       {
-        "file": "textures/brushed_steel_metalness.png",
+        "file": "textures/copper_metalness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.017,
+        "std": 0.0763,
         "ok": true
       },
       {
-        "file": "textures/cast_iron_albedo.png",
+        "file": "textures/zinc_albedo.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.0196,
+        "std": 0.0432,
         "ok": true
       },
       {
-        "file": "textures/cast_iron_normal.png",
+        "file": "textures/zinc_normal.png",
         "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.2415,
-        "ok": true,
-        "mean_rgb": [
-          0.5,
-          0.5,
-          0.975
-        ],
-        "blue_mean_ok": true
-      },
-      {
-        "file": "textures/cast_iron_roughness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.0502,
-        "ok": true
-      },
-      {
-        "file": "textures/cast_iron_metalness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.0628,
-        "ok": true
-      },
-      {
-        "file": "textures/glass_albedo.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.0115,
-        "ok": true
-      },
-      {
-        "file": "textures/glass_normal.png",
-        "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
         "std": 0.2361,
@@ -1939,330 +2741,397 @@
         "blue_mean_ok": true
       },
       {
-        "file": "textures/glass_roughness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.019,
-        "ok": true
-      },
-      {
-        "file": "textures/rubber_albedo.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.0117,
-        "ok": true
-      },
-      {
-        "file": "textures/rubber_normal.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.2401,
-        "ok": true,
-        "mean_rgb": [
-          0.5,
-          0.5,
-          0.981
-        ],
-        "blue_mean_ok": true
-      },
-      {
-        "file": "textures/rubber_roughness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.0195,
-        "ok": true
-      },
-      {
-        "file": "textures/ceramic_albedo.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.0188,
-        "ok": true
-      },
-      {
-        "file": "textures/ceramic_normal.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.2366,
-        "ok": true,
-        "mean_rgb": [
-          0.5,
-          0.5,
-          0.997
-        ],
-        "blue_mean_ok": true
-      },
-      {
-        "file": "textures/ceramic_roughness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.0443,
-        "ok": true
-      },
-      {
-        "file": "textures/cork_albedo.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.1348,
-        "ok": true
-      },
-      {
-        "file": "textures/cork_normal.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.2404,
-        "ok": true,
-        "mean_rgb": [
-          0.5,
-          0.5,
-          0.98
-        ],
-        "blue_mean_ok": true
-      },
-      {
-        "file": "textures/cork_roughness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.0269,
-        "ok": true
-      },
-      {
-        "file": "textures/copper_albedo.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.196,
-        "ok": true
-      },
-      {
-        "file": "textures/copper_normal.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.2372,
-        "ok": true,
-        "mean_rgb": [
-          0.5,
-          0.5,
-          0.994
-        ],
-        "blue_mean_ok": true
-      },
-      {
-        "file": "textures/copper_roughness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.0524,
-        "ok": true
-      },
-      {
-        "file": "textures/copper_metalness.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "L",
-        "std": 0.072,
-        "ok": true
-      },
-      {
-        "file": "textures/zinc_albedo.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.0803,
-        "ok": true
-      },
-      {
-        "file": "textures/zinc_normal.png",
-        "size": [
-          2048,
-          2048
-        ],
-        "mode": "RGB",
-        "std": 0.2381,
-        "ok": true,
-        "mean_rgb": [
-          0.5,
-          0.5,
-          0.99
-        ],
-        "blue_mean_ok": true
-      },
-      {
         "file": "textures/zinc_roughness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.071,
+        "std": 0.0282,
         "ok": true
       },
       {
         "file": "textures/zinc_metalness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.0895,
+        "std": 0.0255,
         "ok": true
       },
       {
         "file": "textures/teal_plastic_albedo.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.169,
+        "std": 0.1614,
         "ok": true
       },
       {
         "file": "textures/teal_plastic_normal.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.2372,
+        "std": 0.2358,
         "ok": true,
         "mean_rgb": [
           0.5,
           0.5,
-          0.994
+          1.0
         ],
         "blue_mean_ok": true
       },
       {
         "file": "textures/teal_plastic_roughness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.0303,
+        "std": 0.0215,
         "ok": true
       },
       {
         "file": "textures/paper_label_albedo.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.1061,
+        "std": 0.1065,
         "ok": true
       },
       {
         "file": "textures/paper_label_normal.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.2369,
+        "std": 0.2357,
         "ok": true,
         "mean_rgb": [
           0.5,
           0.5,
-          0.996
+          1.0
         ],
         "blue_mean_ok": true
       },
       {
         "file": "textures/paper_label_roughness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.0275,
+        "std": 0.0221,
         "ok": true
       },
       {
         "file": "textures/wood_albedo.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.1263,
+        "std": 0.1218,
         "ok": true
       },
       {
         "file": "textures/wood_normal.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "RGB",
-        "std": 0.2382,
+        "std": 0.2363,
         "ok": true,
         "mean_rgb": [
           0.5,
           0.5,
-          0.989
+          0.999
         ],
         "blue_mean_ok": true
       },
       {
         "file": "textures/wood_roughness.png",
         "size": [
-          2048,
-          2048
+          4096,
+          4096
         ],
         "mode": "L",
-        "std": 0.0963,
+        "std": 0.0805,
+        "ok": true
+      },
+      {
+        "file": "textures/liquid_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0251,
+        "ok": true
+      },
+      {
+        "file": "textures/liquid_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2358,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/liquid_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0189,
+        "ok": true
+      },
+      {
+        "file": "textures/graphite_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0128,
+        "ok": true
+      },
+      {
+        "file": "textures/graphite_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2358,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/graphite_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0313,
+        "ok": true
+      },
+      {
+        "file": "textures/graphite_metalness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0466,
+        "ok": true
+      },
+      {
+        "file": "textures/platinum_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0355,
+        "ok": true
+      },
+      {
+        "file": "textures/platinum_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2358,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/platinum_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0172,
+        "ok": true
+      },
+      {
+        "file": "textures/platinum_metalness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0041,
+        "ok": true
+      },
+      {
+        "file": "textures/iron_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.038,
+        "ok": true
+      },
+      {
+        "file": "textures/iron_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2359,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/iron_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0323,
+        "ok": true
+      },
+      {
+        "file": "textures/iron_metalness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0277,
+        "ok": true
+      },
+      {
+        "file": "textures/lead_plate_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0387,
+        "ok": true
+      },
+      {
+        "file": "textures/lead_plate_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.236,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          0.999
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/lead_plate_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0331,
+        "ok": true
+      },
+      {
+        "file": "textures/lead_plate_metalness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0312,
+        "ok": true
+      },
+      {
+        "file": "textures/agar_gel_albedo.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.0749,
+        "ok": true
+      },
+      {
+        "file": "textures/agar_gel_normal.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "RGB",
+        "std": 0.2358,
+        "ok": true,
+        "mean_rgb": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "blue_mean_ok": true
+      },
+      {
+        "file": "textures/agar_gel_roughness.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "mode": "L",
+        "std": 0.0182,
         "ok": true
       }
     ],
-    "texture_maps_checked": 40,
+    "texture_maps_checked": 62,
     "all_textures_ok": true,
-    "environment_seam_mean_abs_diff": 0.0,
-    "models_checked": 20,
+    "environment_seam_mean_abs_diff": 0.00088,
+    "models_checked": 25,
     "all_models_parse_ok": true,
     "materials_used_by_models": [
+      "agar_gel",
       "amber_glass",
       "bench",
       "brushed_steel",
@@ -2273,6 +3142,11 @@
       "dark_marking",
       "frosted_glass",
       "glass",
+      "graphite",
+      "iron",
+      "lead_dioxide",
+      "lead_plate",
+      "liquid",
       "liquid_amber",
       "liquid_blue",
       "mercury_red",
@@ -2283,6 +3157,7 @@
       "zinc"
     ],
     "texture_sets_referenced_by_models": [
+      "agar_gel",
       "bench",
       "brushed_steel",
       "cast_iron",
@@ -2290,352 +3165,493 @@
       "copper",
       "cork",
       "glass",
+      "graphite",
+      "iron",
+      "lead_plate",
+      "liquid",
       "paper_label",
       "rubber",
       "teal_plastic",
       "wood",
       "zinc"
     ],
-    "texture_sets_unreferenced": []
+    "texture_sets_unreferenced": [
+      "platinum"
+    ]
   },
   "totals": {
-    "materials": 12,
-    "texture_maps": 40,
-    "texture_bytes": 95989868,
-    "models": 20,
-    "model_vertices": 245737,
-    "model_faces": 441720,
-    "model_bytes": 40632601,
-    "environment_bytes": 2163849,
-    "preview_bytes": 1707178,
-    "total_bytes_all_files": 140668441,
-    "file_count_excluding_manifest": 65
+    "materials": 18,
+    "texture_maps": 62,
+    "texture_bytes": 138464693,
+    "models": 25,
+    "model_vertices": 534089,
+    "model_faces": 983556,
+    "model_bytes": 92201667,
+    "environment_bytes": 1530963,
+    "preview_bytes": 1043528,
+    "total_bytes_all_files": 233462216,
+    "file_count_excluding_manifest": 92
   },
   "files": [
     {
       "file": "README.md",
-      "bytes": 7570,
-      "sha256": "f85160fcf7c4638bdc1992ac94001d19c76359866f4e83c1e70092a811b59cdb"
+      "bytes": 9234,
+      "sha256": "06081f6b8dc2f13635a88905ba8eb373cdb5e8cb3a14972d4428a66b84c2db03"
     },
     {
       "file": "contact-sheet.png",
-      "bytes": 1707178,
-      "sha256": "42846317c5f34a89833af38025ca014a067c19a81c5f5e9c93f61cbf6bb72691"
+      "bytes": 1043528,
+      "sha256": "9ff92e28aaafaf86639604cb7a862c8c0105664d4b7e492b7264dc5c7f628a02"
     },
     {
       "file": "environment_lab.png",
-      "bytes": 2163849,
-      "sha256": "dd4bed3466095c866be6fd47e076536e3d4e578ec971a8542736bdb504d866c3"
+      "bytes": 1530963,
+      "sha256": "5efd690b8a4f2fe678ecf7890cb70f15ae5e9e76845ab8087b18a57c08fb9d37"
     },
     {
       "file": "generate_assets.py",
-      "bytes": 99046,
-      "sha256": "bcf3e441ce653cef25b64c9f4660c05b6a412798c03e4712ebb8b17e6697261e"
+      "bytes": 117379,
+      "sha256": "0895e1e50d9210970473d068bb3629bda3f298d29c6022656bf3af81318127b0"
     },
     {
       "file": "models/alcohol_lamp.obj",
-      "bytes": 2261848,
-      "sha256": "efc4a53956a1129008a0814d72ff68009cf366ac680b4a658ea8247e295b15fe"
+      "bytes": 4990637,
+      "sha256": "827c1e492341cb1b53460344ace1159cafd1dfa60855826966dc0ce35cd04d0e"
     },
     {
       "file": "models/balance.obj",
-      "bytes": 5554008,
-      "sha256": "d6b3e4151226026ba17a917845e76c50213f4c92f69817841c03205577845f25"
+      "bytes": 11817545,
+      "sha256": "dc38bd90f252002dddfdd6baf81556c77031c730aa902a9cde6f5e72ffca346b"
     },
     {
       "file": "models/beaker.obj",
-      "bytes": 460282,
-      "sha256": "61f7ed7ac5d7e10effe46d3a50685099553c3d687888ee23cbf56039e0a8bfe9"
+      "bytes": 962648,
+      "sha256": "7c99be665d8aa0565516225f836c8b84dc6d30a4bd0459a1ae709c2230ad9b74"
     },
     {
       "file": "models/burette.obj",
-      "bytes": 7471178,
-      "sha256": "988bbc2e87cb232a85948aaaa5c16ac0eabbbcd866dc3a8b1699cbef50f2f231"
+      "bytes": 16414292,
+      "sha256": "6cd37f3a92411f64ee3758223560ee1cb39fc697ad379c2ef7b2b62e7b1471bc"
     },
     {
       "file": "models/cell.obj",
-      "bytes": 1437180,
-      "sha256": "bf0544b9865cfcc942aeaebf1f805b3932c5ca85a4bbc6702537338f0432e77f"
+      "bytes": 2457257,
+      "sha256": "d600bee048a167a4792aee2f90c0d1a7585beb8f0fcd3c7422deadd072474326"
     },
     {
       "file": "models/condenser.obj",
-      "bytes": 1159401,
-      "sha256": "cbb68140b6aadc231649a5c09a06985230fd4a6d7fd13ff71be8282f123a598c"
+      "bytes": 1866086,
+      "sha256": "8b4ec54245b63f5efaaad35c5e136d6567b74a4de2dedd4d1c57e6cd7820a0ae"
     },
     {
       "file": "models/conical_flask.obj",
-      "bytes": 1420759,
-      "sha256": "532c09d516db8334fd9a6eccae3b33a77767631cb6b793697fb46d0e206db9d2"
+      "bytes": 3272185,
+      "sha256": "faa0d21efc8cde01d60568ee7ea4b3a3994a0b4374ae276a4d21b33163df3e87"
     },
     {
       "file": "models/crucible.obj",
-      "bytes": 1311264,
-      "sha256": "4dc2bce024be3476c27fba014da5089998c7b7a64fadd4d3b8b0ce0dcad8b0e7"
+      "bytes": 3059694,
+      "sha256": "68e91be2a72f2e8f6d2e7975630100cc302640237e074cd02a362c84a55dd868"
+    },
+    {
+      "file": "models/dc_power_supply.obj",
+      "bytes": 939373,
+      "sha256": "1a303a06737f068e188d50d0963c0d19fd97a2cdff2f564f3dd7dece0eaba45b"
     },
     {
       "file": "models/dropper.obj",
-      "bytes": 2037866,
-      "sha256": "ec4bd68fc07c9105b28b52887df0596036ac690417fa87c1d93784d688f0acd3"
+      "bytes": 4564407,
+      "sha256": "cb9ce8c10ba985b7b016165b500c4fec879f28eff5940497efcb9b492bf19f38"
     },
     {
       "file": "models/evaporating_dish.obj",
-      "bytes": 1213705,
-      "sha256": "bcb674f34e8f0e3f0757f7f7c29cc2aa24b950995e8d99c496fe032da8315799"
+      "bytes": 2826709,
+      "sha256": "7b919e8a21caf440953364247b7b26a9d4333ce78298b24e0b2db353f2da6b88"
     },
     {
       "file": "models/funnel.obj",
-      "bytes": 1204154,
-      "sha256": "d52fa0e8a32e379198d02121cf58d2f53a9e371451cc03c854125740cba6c7b9"
+      "bytes": 2803113,
+      "sha256": "9deea5e57f98c9b497465b0be6aee01bc32dfad5dae4cf8b8a2cf859980df70f"
     },
     {
       "file": "models/gas_jar.obj",
-      "bytes": 903152,
-      "sha256": "f05beb0df47a25c3294f5ab8501a98c0c2194b6eafd17cd08abf927fce49b8a8"
+      "bytes": 1877703,
+      "sha256": "2e77dc41d319861140ed84619feec1ccbf40381d7643b42bd170ef9e2449a6fe"
+    },
+    {
+      "file": "models/graphite_electrode.obj",
+      "bytes": 857804,
+      "sha256": "fbbb1d70121ee91d0caa5b9430a9bd7d0b334603da431f2dee70970c7ab6fad3"
+    },
+    {
+      "file": "models/iron_nail.obj",
+      "bytes": 793116,
+      "sha256": "9089458251195c3dae44384bfc4996b8461dd3622f33b0e32305bf71ee3f39ec"
+    },
+    {
+      "file": "models/lead_acid_cell.obj",
+      "bytes": 356803,
+      "sha256": "3d4910b3957c49785a8a62ff8a469fdb0fb1302e4043f832e888ce175041965b"
     },
     {
       "file": "models/materials.mtl",
-      "bytes": 4188,
-      "sha256": "198c163898664c7bbc74845c2ff513fc297d7defcdef5e8487bca7d593264f81"
+      "bytes": 5928,
+      "sha256": "90a19e1905c24b73e4197170bd1bd56b5b1d59b9f08225dca697ac5d691d35eb"
     },
     {
       "file": "models/mortar.obj",
-      "bytes": 2193697,
-      "sha256": "cb0d2557a358a0fa2fe6dfe5e42dd044b8b932cba18a002f06a6f8c094104b3e"
+      "bytes": 5236299,
+      "sha256": "7976e39cc8189446bf15d9d10bae2a093d5e89357d059200397514850d65eda9"
     },
     {
       "file": "models/reagent_bottle.obj",
-      "bytes": 1202699,
-      "sha256": "efc5739ec4ce8eec53c460a6fb74f3c462f613fa09a1451b75ffd150a83ec254"
+      "bytes": 2733725,
+      "sha256": "0b4a5e863bf8e1a5142a0c8ca12d4b5fba39cfb567ae829b88c7b80f75a72bda"
     },
     {
       "file": "models/round_flask.obj",
-      "bytes": 2004207,
-      "sha256": "b5d68ddcdc2433f27efec5aabe7037015091e874b77481b2bf80440274fcd07c"
+      "bytes": 3645834,
+      "sha256": "6ca2cdd59fcdfe59a7d6d5c82b0d25bf3322ec8189e7940985a71d9b2503b2c4"
+    },
+    {
+      "file": "models/salt_bridge.obj",
+      "bytes": 1777233,
+      "sha256": "8b5dd28d6d5d88340629ff2bf5e8a58b72e7b8f7df23a15fb86023801f18c5dd"
     },
     {
       "file": "models/sep_funnel.obj",
-      "bytes": 2763565,
-      "sha256": "1e9007ea1cf0b0f3e652a450be16b004965419c34fbb2bcfe16ac58bfd0fa595"
+      "bytes": 6093508,
+      "sha256": "d776688efbd082f08f541d6129cc711c553f9cac6d431fd4a0dd937a612cec73"
     },
     {
       "file": "models/stand.obj",
-      "bytes": 1990126,
-      "sha256": "202823651f505500c118b8639ed753ceedd685054f0e1f3ef517717bd26bf46f"
+      "bytes": 3719111,
+      "sha256": "f035ae7b69cecd2784959241ed9474f17185033300fb3d97bcce11d356816c2e"
     },
     {
       "file": "models/test_tube.obj",
-      "bytes": 640931,
-      "sha256": "f4f1fb3ce7420f27683398d441285c3e33f665b9db02c7023431cb00567b826e"
+      "bytes": 1431783,
+      "sha256": "d6111bf75f79e14eaa25a507ba616881a918d9f5d6dd968a2b1fab406fa9c9bc"
     },
     {
       "file": "models/thermometer.obj",
-      "bytes": 1765204,
-      "sha256": "b7546c2dac1d903ee2af758aae151c7f0b5f18509641d8b29718c2b0478bfe15"
+      "bytes": 3959947,
+      "sha256": "1ae7585c45739ae5f04a098c6a5efaff712e8510855dfa6c412854c110d7896d"
     },
     {
       "file": "models/volumetric_flask.obj",
-      "bytes": 1637375,
-      "sha256": "998f533f6b3c25d6e9a318b2c257734bc2ab999b16b9740cb6614da412935fa5"
+      "bytes": 3744855,
+      "sha256": "b61369b6d878952900e893ca925d22f450d9284cb11db17c2c8d13ce528e7798"
+    },
+    {
+      "file": "textures/agar_gel_albedo.png",
+      "bytes": 3706332,
+      "sha256": "bc4e273d605a6feac6d25c88642a5c7e6e3490a0ec1d9ed40179d0425b95466d"
+    },
+    {
+      "file": "textures/agar_gel_normal.png",
+      "bytes": 5517819,
+      "sha256": "6bff415272a6fcf51f98a958b14df2605d569b97dc58fd1560652f5c3ee92515"
+    },
+    {
+      "file": "textures/agar_gel_roughness.png",
+      "bytes": 2240390,
+      "sha256": "fdf10eee96425f1257dec56c34129f7435b5f0c16f5b4c8ea0e5da8da7d6108c"
     },
     {
       "file": "textures/bench_albedo.png",
-      "bytes": 3038879,
-      "sha256": "a62d19f5b12bd0d7ae53c2ae1929c84c5dc3c268a06c2a62d5088da78c9a9e18"
+      "bytes": 1041604,
+      "sha256": "053192d827011ebd66a14eccec4e12f99b7c6cc02d5ea3f9d2c09cd1811a0ac4"
     },
     {
       "file": "textures/bench_normal.png",
-      "bytes": 5019020,
-      "sha256": "4e43cd7669920a9a22f36ef357cc51e886f7a85881b35d84df3feedd70d08447"
+      "bytes": 1242437,
+      "sha256": "f33436b919c0038292dc33b2edef797cad1cae7b79ace5a66e2bed8b33243859"
     },
     {
       "file": "textures/bench_roughness.png",
-      "bytes": 555602,
-      "sha256": "eb696143127ff7b1aef7f06f648c611ec41803c4da5e94d6e520786189799f58"
+      "bytes": 1194335,
+      "sha256": "6f544544746a7d3546f46b097a15b33f906aeee2e1669bb2081fc27d382004c2"
     },
     {
       "file": "textures/brushed_steel_albedo.png",
-      "bytes": 2528116,
-      "sha256": "7508acd512f8fd2ed10a6df3a55f3c44d652a1fad3cb75770bb5f8a8dcc572b3"
+      "bytes": 725475,
+      "sha256": "51ff21e2b0979281d303e9df86532a210fe7b4c44781ca4412494ee14cda04a3"
     },
     {
       "file": "textures/brushed_steel_metalness.png",
-      "bytes": 71578,
-      "sha256": "86cc686ba86a9396eb0afb58383a58d8bd24abcdd1e7f7ef0a84b2a700997402"
+      "bytes": 22894,
+      "sha256": "ae0772b6eee4d9ec77ee7b76589d52f31299d85e03c63859b3e315410d0c4867"
     },
     {
       "file": "textures/brushed_steel_normal.png",
-      "bytes": 1144163,
-      "sha256": "8300e015b06cfcc0da121197e0997d6e3a9df894cfda0375af40c15010238e5a"
+      "bytes": 1116450,
+      "sha256": "27c9c620521c41cb604c5015c7125f4430f8826fb0a5c303d6f1a3d70fb9fa77"
     },
     {
       "file": "textures/brushed_steel_roughness.png",
-      "bytes": 303004,
-      "sha256": "c5b6c951c7f8c1dd1465915d6e873901a0b6b07dfa226c6d306e8a4ebfcd5d3d"
+      "bytes": 402605,
+      "sha256": "6e9d3fcc242db6fdb1965a235defec62cd6b7a199c4b8cc5f57a86a12c29e5b0"
     },
     {
       "file": "textures/cast_iron_albedo.png",
-      "bytes": 2859470,
-      "sha256": "39f8a1b2f30c04c89ed2830d37ab69dc70107fcef3e4d08a149db2d73c341e4c"
+      "bytes": 3308664,
+      "sha256": "45ec1c00be29eda4f7fd0dbd942c21f9e43d3e8438b05d974cfd7c764797321a"
     },
     {
       "file": "textures/cast_iron_metalness.png",
-      "bytes": 823816,
-      "sha256": "fdd71ad7cebcbb86816d77a446645a650bdca9b8d3698bb95206a676d51ffc22"
+      "bytes": 1420297,
+      "sha256": "e9d4c9a6d2caa7c529665e814c3649adee2602ab5af39b6cfb6b7d5765b2d7ac"
     },
     {
       "file": "textures/cast_iron_normal.png",
-      "bytes": 6044291,
-      "sha256": "fd12b0c20721fd74dc71d86468fa3388ad63655e7be492490dde0507d7105762"
+      "bytes": 6744476,
+      "sha256": "04b55e09e9f77117a424194caaf9fded7b89f30902a613b5119fa5049af1f5a8"
     },
     {
       "file": "textures/cast_iron_roughness.png",
-      "bytes": 1348610,
-      "sha256": "8ccd154abff5f3f6beaed6015ceeaf44e4c6e225b907b06a59aef9c8614bd9ff"
+      "bytes": 2568793,
+      "sha256": "e8a83f6c23c7e9073aee011e684d224218647f16282a0d5c813324c8e3b3caa6"
     },
     {
       "file": "textures/ceramic_albedo.png",
-      "bytes": 2741888,
-      "sha256": "65c65c22e8330159df1aa6e8dc50d2bcdf0e54d8c79e8165e0ff803c96975a57"
+      "bytes": 1152148,
+      "sha256": "658107eb8f116e779c5aa3601034ff150ad36a07716bdfdbc15b4a8668d96f46"
     },
     {
       "file": "textures/ceramic_normal.png",
-      "bytes": 3543309,
-      "sha256": "136ed20d0eb244ecd710d7b4052ba62fdf0c60eba1345cb3aa48f0cecd6a6cf3"
+      "bytes": 1565537,
+      "sha256": "6da77576c0bab5a32a7390cc88d5e2b0cef3d27318e4917d83a6679907e4da8b"
     },
     {
       "file": "textures/ceramic_roughness.png",
-      "bytes": 878946,
-      "sha256": "2c23ce0cb24897a58fec98270a48e1f9d06dc6d476e5c01c7e32081f4d1da7f2"
+      "bytes": 1250998,
+      "sha256": "6e3a41f79240e2f1628cb8b457c7398d4d616f14d69a9e92f54f10af6b3af606"
     },
     {
       "file": "textures/copper_albedo.png",
-      "bytes": 2653100,
-      "sha256": "9d521c33d1769e60b4d081e4c7e8a95bb86e5613a414472c24b06212b1c5006e"
+      "bytes": 1217981,
+      "sha256": "c3c2af71a799700adbe91c2c42a3a57535827800f2a917a08a9392fd04eb9bfb"
     },
     {
       "file": "textures/copper_metalness.png",
-      "bytes": 266511,
-      "sha256": "80010480fb0aad3de1775db5ceed5352a59cf80c1577e4e0ed4ecab675f43e88"
+      "bytes": 591532,
+      "sha256": "75e1331f0615f69c0c8149ef9bcb4fb6175c98a276758cccd0f4925627aa8a4b"
     },
     {
       "file": "textures/copper_normal.png",
-      "bytes": 1441123,
-      "sha256": "1e759fbec90061312d22dce8d9a19df100b05d251c7b1d7d4789f6f0a3e2c21d"
+      "bytes": 1133603,
+      "sha256": "d7a9428a24c6a90022d9624429ed51d1bc22118457cdec81914ebfd5f2275d90"
     },
     {
       "file": "textures/copper_roughness.png",
-      "bytes": 377521,
-      "sha256": "2582ad55464ba8a5004644ad8e26f94e99fac181a6b71a2288c5715e6903c1e6"
+      "bytes": 770292,
+      "sha256": "8a216fc1f241f2a42348a6ad8d8ba0c767621803892f83daef84b0c2b491060c"
     },
     {
       "file": "textures/cork_albedo.png",
-      "bytes": 4488907,
-      "sha256": "def2a9d52f6e901d809c10879a2e678f3547b6d3352a88c9dc9f966a64dfa482"
+      "bytes": 8939735,
+      "sha256": "a5b13890641e25895c1806ffdb49827222ab079a8eb9a6113ecccb1ee84a0a7c"
     },
     {
       "file": "textures/cork_normal.png",
-      "bytes": 5869352,
-      "sha256": "fb2e67e87613b1b257c608e5ff8f2597a33a01cc0848b489052d51585d7221cf"
+      "bytes": 12652613,
+      "sha256": "49d9b6cb4d6069fa5d94225e9ce8b518091fb8926b267fb3b5bcd3ac70e89ba0"
     },
     {
       "file": "textures/cork_roughness.png",
-      "bytes": 990476,
-      "sha256": "077e1988f4a7aaecbc14fa829f14b1c752f51ec92849800e482697a8e727818d"
+      "bytes": 1944333,
+      "sha256": "990e803c573b2355ee16072e915f4f48aed87119ca704ed184a191d6b9e1d939"
     },
     {
       "file": "textures/glass_albedo.png",
-      "bytes": 2426491,
-      "sha256": "fb3b462cddf595c77599f2e088f08d04559382db3073cb72f560db4dfde7c4cd"
+      "bytes": 266513,
+      "sha256": "a178be525e1cf47d2834239d023c021463c31dc8a93ceb05088935b1eebb779e"
     },
     {
       "file": "textures/glass_normal.png",
-      "bytes": 1173091,
-      "sha256": "37bfc963ac55f95778552c67e3e2eae4b761e95df8b84f63fc032a52a8ce3fe8"
+      "bytes": 769291,
+      "sha256": "4c08462b1b99b52ad12c391ebfc735b054d8cb5feb3effa600d767e15fa4cb44"
     },
     {
       "file": "textures/glass_roughness.png",
-      "bytes": 365834,
-      "sha256": "fd1315e96f7f0e27b13515fd46ab64f6b2a7c23abef4dd48023b5d7deffbec4d"
+      "bytes": 228277,
+      "sha256": "b163cbd35322f4b26685a874691be51418eec5a7661712e35ef5e26c9837af3c"
+    },
+    {
+      "file": "textures/graphite_albedo.png",
+      "bytes": 652686,
+      "sha256": "94b96173b534ba7da6eafb6432ae58cd9c98da63282b37566109f059563dd22e"
+    },
+    {
+      "file": "textures/graphite_metalness.png",
+      "bytes": 525721,
+      "sha256": "8f69fb9f00cd81caf7efb485e26edfca26edd1259285eb2538e684aac419f3d5"
+    },
+    {
+      "file": "textures/graphite_normal.png",
+      "bytes": 679333,
+      "sha256": "72299d92aa91a03d3669acd935b3e9deef417ce068d8306c8e711b51bdb9fa9e"
+    },
+    {
+      "file": "textures/graphite_roughness.png",
+      "bytes": 357423,
+      "sha256": "3a8b81267c3de0d859dd00408ff770d0e66290814181509deaf3cbbaece8f8f8"
+    },
+    {
+      "file": "textures/iron_albedo.png",
+      "bytes": 4290028,
+      "sha256": "ae98a334d2f5219504ec8d3e1e713277cf06eb239d8cdab9a5c3c4a7eef3f8d6"
+    },
+    {
+      "file": "textures/iron_metalness.png",
+      "bytes": 189891,
+      "sha256": "a40f615ea66f9131ed73f59d7c33e3e61005093688d5d998efcc0a9e668eac2e"
+    },
+    {
+      "file": "textures/iron_normal.png",
+      "bytes": 5037416,
+      "sha256": "8f031b307a50b910543ebec78e5316d6a4fa05ca842647aa5b87963941cc12e9"
+    },
+    {
+      "file": "textures/iron_roughness.png",
+      "bytes": 1686955,
+      "sha256": "413e1af17914738165a68f642242265d6844504179d801237384ee3e36c98337"
+    },
+    {
+      "file": "textures/lead_plate_albedo.png",
+      "bytes": 4642743,
+      "sha256": "a8452b5ad63eabfbcb9d16adfcd69f18383dea81a5a7eeb2d75d1b5006a5669b"
+    },
+    {
+      "file": "textures/lead_plate_metalness.png",
+      "bytes": 2052242,
+      "sha256": "aa8ca987267f650914d27d927c68aca5d5f3cb2b960143b14a932beb0e4d458f"
+    },
+    {
+      "file": "textures/lead_plate_normal.png",
+      "bytes": 6721312,
+      "sha256": "bf0c9b8963e63ce0b3853daf1c5e85343a6164ea6e7160ce074803d4d7493655"
+    },
+    {
+      "file": "textures/lead_plate_roughness.png",
+      "bytes": 2702869,
+      "sha256": "919c8fd14954a50792461a329b40db55cf87217b94d91cbb4ec2ea0b2328fc83"
+    },
+    {
+      "file": "textures/liquid_albedo.png",
+      "bytes": 821928,
+      "sha256": "9e3d5dd2f724ca9f3c46a5c4d911afec93b2089e1eb0d90786058c0acab85689"
+    },
+    {
+      "file": "textures/liquid_normal.png",
+      "bytes": 1645731,
+      "sha256": "714fbd13da1fec0eb7abec91e86a2da553dc1c27dca24db4fd678b2176b81716"
+    },
+    {
+      "file": "textures/liquid_roughness.png",
+      "bytes": 569683,
+      "sha256": "22948bb20278d543012ec3f7cfb4c02a6899ec4695f5c3bea4646bf278c57695"
     },
     {
       "file": "textures/paper_label_albedo.png",
-      "bytes": 3154520,
-      "sha256": "e65efb4433fc043dc8455c3890131c580f1ee76e64de41cbaa99fbdfb48e6bc3"
+      "bytes": 2583413,
+      "sha256": "08c6336911c0d0712b03e91548b1290ea961e710a733028eeeed707679e03585"
     },
     {
       "file": "textures/paper_label_normal.png",
-      "bytes": 3785547,
-      "sha256": "8116efe9887b86edb447233b9ca07bb1ed72302d759d468151948d88f2124d5d"
+      "bytes": 1898163,
+      "sha256": "53073fb5c600ad9297638f603bf275db41e36cbc1fdc5ff4ffa52969abb733ac"
     },
     {
       "file": "textures/paper_label_roughness.png",
-      "bytes": 868876,
-      "sha256": "d623165de96f1fe88df33cdd324a151453b3f35b33e9adef57372b6cbc37a7ae"
+      "bytes": 1636533,
+      "sha256": "c088aa20aeb9bff17652da736b6932033956752662c6e6449fe193e7b7146753"
+    },
+    {
+      "file": "textures/platinum_albedo.png",
+      "bytes": 665103,
+      "sha256": "8c556b82f8efef7263db181ec26e3706ec599383260af307d2870833423d4a63"
+    },
+    {
+      "file": "textures/platinum_metalness.png",
+      "bytes": 85962,
+      "sha256": "81aef36ed16360a7f40c35e65f7ca700039f63e2f2486af51a49a17ccd541675"
+    },
+    {
+      "file": "textures/platinum_normal.png",
+      "bytes": 686182,
+      "sha256": "fb562d65486593884be3996dfbb7140368d4ac8632ff6ba7a4e52be7dd513dea"
+    },
+    {
+      "file": "textures/platinum_roughness.png",
+      "bytes": 281238,
+      "sha256": "480beca2bc69cc67a63b425cd1912b625e35e5e7d2a887c18a778525b19cc118"
     },
     {
       "file": "textures/rubber_albedo.png",
-      "bytes": 3113523,
-      "sha256": "53a0890f14e35539dc16be765c40ec2c4e0014ff0895913dc80ef96e6e639258"
+      "bytes": 2011914,
+      "sha256": "2a5edd2e957ed560a528345e9ee033e7fdb891d9cccfdc27be92ccf9bc7fdeba"
     },
     {
       "file": "textures/rubber_normal.png",
-      "bytes": 8472614,
-      "sha256": "b715f0a5716ad8bc9bf19701d87137930c258768935505994f1e54aa661d5096"
+      "bytes": 1391413,
+      "sha256": "e071ca3cd92dc353853c41103709fae0527c4aa83b18f4c75a4302d9aa3bacfb"
     },
     {
       "file": "textures/rubber_roughness.png",
-      "bytes": 1099287,
-      "sha256": "b31e909d20a5e679db1d40f8405b0e5a5c1a3bd175984bbcf19893ce6cff047f"
+      "bytes": 1892216,
+      "sha256": "1d5b51d2509e2ab35faeaf4cbbe54882e2a6f6758bba94622616ee0c12f01722"
     },
     {
       "file": "textures/teal_plastic_albedo.png",
-      "bytes": 2868642,
-      "sha256": "7857282bd9edcbc8583d56c28254377d3010d68ac8f9de605a04a650b307f32d"
+      "bytes": 2914936,
+      "sha256": "3e6e70ec7d5978eab4e3a585f25acf06b3cfb52c69f6b88c62f78298648f03f6"
     },
     {
       "file": "textures/teal_plastic_normal.png",
-      "bytes": 5772784,
-      "sha256": "723ee94d857c8516f236af6b74179ab0ee03307ecbc961b68bf2384a8cf948d4"
+      "bytes": 6257111,
+      "sha256": "d0a81e4cd7a01342fd3a8066aa1fb1ad4d88349ec6fe10aecdf40912c6a65a22"
     },
     {
       "file": "textures/teal_plastic_roughness.png",
-      "bytes": 1319005,
-      "sha256": "37442afee4e157378f14111cc81b663e605716e3e71cd576c39d97a751b89711"
+      "bytes": 2767783,
+      "sha256": "14e5a9769157dd455115dd61b4a26f2ccc5aa940d0b2155f3985dd46045d293d"
     },
     {
       "file": "textures/wood_albedo.png",
-      "bytes": 3252086,
-      "sha256": "11ee269fa00b8fa6098b0425142588047b3ab0477aef0d9ffcf3770560ecd82a"
+      "bytes": 3245428,
+      "sha256": "e89dba6ec851644e64a7cbac1c90419a3af9a352c015ecacf3edcc446fda97fb"
     },
     {
       "file": "textures/wood_normal.png",
-      "bytes": 2736814,
-      "sha256": "cb4fe9419dbb24629214f517f82297b23a4e2aadd9f018816d5f81075f907493"
+      "bytes": 1928937,
+      "sha256": "dfd8457b83e4576f781a85306c9e394b3c72642b925a996b5f63e3996c5c3557"
     },
     {
       "file": "textures/wood_roughness.png",
-      "bytes": 690864,
-      "sha256": "1812cd1840d4eb9bfe0e9e66c0e052b4c920c210a6f30303cc11b2397e759258"
+      "bytes": 1407377,
+      "sha256": "f71163e02f1fbedb8c8ac0ff4b057cb9051b596508b03b405bf7d3be90df03f2"
     },
     {
       "file": "textures/zinc_albedo.png",
-      "bytes": 3824581,
-      "sha256": "ae10b016e729fab420da50149a0f816b1980c04734b3a7c9ff7e81730541cc4b"
+      "bytes": 4850505,
+      "sha256": "dd844e0c149e670c62bdad0d1b6e2353f9f31cf38e1bb1dafdefde135657dd2e"
     },
     {
       "file": "textures/zinc_metalness.png",
-      "bytes": 289249,
-      "sha256": "96b224ed908a94e3b911d8e5d1a8fda1263f811d16994f74c1c171a210a63f8b"
+      "bytes": 166507,
+      "sha256": "840ab173fe77009dc5f5be33134dcb3baf05ee7b827034aa68ec4fca5bcbefd8"
     },
     {
       "file": "textures/zinc_normal.png",
-      "bytes": 3378385,
-      "sha256": "0fcc914fd6a00978c9df3726ef63e90f1f847edb7ca2682664aa9ffb94424601"
+      "bytes": 4847443,
+      "sha256": "85366032f27be9c88f8d9fb07fa50042a4c404cce17774a4b558dca42e643997"
     },
     {
       "file": "textures/zinc_roughness.png",
-      "bytes": 409993,
-      "sha256": "241d4f8e4638a17313dcee3b9105665bd4130b7ba9661ff1023662358d89bce9"
+      "bytes": 635144,
+      "sha256": "aedd96cf5eb7ca7dddc3d46e82877307904eb735445294350ef4588e0b5e7f47"
     }
   ]
 }
