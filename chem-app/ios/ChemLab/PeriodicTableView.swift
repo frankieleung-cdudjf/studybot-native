@@ -154,6 +154,12 @@ struct PeriodicTableView: View {
 
     private let spacing: CGFloat = 3
 
+    #if targetEnvironment(macCatalyst)
+    private static let tableHint = "宽窗适宽全表"
+    #else
+    private static let tableHint = "点「横屏」看全表"
+    #endif
+
     // MARK: 课本坐标（族列 1…18，镧锕系下方两行）
 
     private func position(of e: ElementItem) -> (row: Int, col: Int) {
@@ -219,6 +225,7 @@ struct PeriodicTableView: View {
                             .frame(minHeight: 44)
                     }
                     .accessibilityLabel(panelExpanded ? "收起功能按钮" : "展开功能按钮")
+#if !targetEnvironment(macCatalyst)
                     Button { toggleLandscape() } label: {
                         Label(isLandscape ? "竖屏" : "横屏",
                               systemImage: isLandscape
@@ -228,6 +235,7 @@ struct PeriodicTableView: View {
                             .frame(minHeight: 44)
                     }
                     .accessibilityLabel(isLandscape ? "切回竖屏" : "横屏观看周期表")
+                    #endif
                 }
             }
         }
@@ -296,7 +304,7 @@ struct PeriodicTableView: View {
                 .font(.subheadline.weight(.bold)).foregroundStyle(Theme.teal)
                 .frame(minWidth: 52, minHeight: 44)
                 Text(query.isEmpty && legendFilter == nil
-                     ? "\(store.elements.count) 种元素 · 点「横屏」看全表，点元素看详情"
+                     ? "\(store.elements.count) 种元素 · \(Self.tableHint)，点元素看详情"
                      : "高亮 \(matchCount) 种元素")
                     .font(.footnote).foregroundStyle(.secondary)
                     .lineLimit(1)
@@ -356,6 +364,7 @@ struct PeriodicTableView: View {
 
     private var floatingButtons: some View {
         HStack(spacing: 10) {
+            #if !targetEnvironment(macCatalyst)
             Button { toggleLandscape() } label: {
                 Label(isLandscape ? "竖屏" : "横屏",
                       systemImage: isLandscape
@@ -369,6 +378,7 @@ struct PeriodicTableView: View {
             }
             .buttonStyle(PressableStyle(scale: 0.94))
             .accessibilityLabel(isLandscape ? "切回竖屏" : "横屏观看周期表")
+            #endif
         Button {
             withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
                 panelExpanded.toggle()
@@ -438,8 +448,13 @@ struct PeriodicTableView: View {
         let fitByWidth = (width - 36 - headerW - spacing * 18) / 18
         let isWide = width > height
         let fitByHeight = (height - 150) / (10 * 1.18 + 2)
-        let fitCell = isWide ? min(fitByWidth, max(fitByHeight, 24))
+        var fitCell = isWide ? min(fitByWidth, max(fitByHeight, 24))
                              : max(fitByWidth, 34)
+        #if targetEnvironment(macCatalyst)
+        // Mac 宽窗：格宽封顶 76，超宽屏不把元素格拉成巨块，
+        // 整表居左适宽、余下留白；窄窗仍可横滑（保底 34 不变）。
+        fitCell = min(fitCell, 76)
+        #endif
         let cellW = fitCell * zoom
         let cellH = cellW * 1.18
         let map = byPosition
