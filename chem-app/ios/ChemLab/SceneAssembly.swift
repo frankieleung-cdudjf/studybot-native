@@ -20,6 +20,7 @@ struct AssemblyPlacement {
     var hidden: Bool = false           // 导线/导管本体由真连接线代替时隐藏
     var labelHidden: Bool = false
     var labelSide: Double = 0          // -1 左 / +1 右 / 0 自动（按 x 符号）
+    var labelText: String? = nil       // 标签改名（如洗气瓶→除杂瓶（饱和食盐水））
     var resolvedScaleXYZ: Vec3 { scaleXYZ ?? Vec3(x: scale, y: scale, z: scale) }
 }
 
@@ -74,6 +75,170 @@ struct SceneAssemblyPlan {
     var cameraAzimuth: Double = 0.36
     var cameraElevation: Double = 0.30
     var cameraDistance: Double = 10.2
+    // 慢工线 C 精修：FOV/焦点/内容包围盒（宽高比自适应补偿，iOS 竖屏与
+    // macOS Catalyst 宽窗口共用同一构图，装置占比不随窗口拉伸漂移）
+    var cameraFOV: Double = 40
+    var cameraFocus = Vec3(x: 0, y: 0, z: 0)
+    var contentHalfWidth: Double = 3.1   // 内容横向半宽（标签牌外缘）
+    var contentHalfHeight: Double = 1.85 // 内容纵向半高（台面→最高仪器/标签）
+    var archetypeKey: String = "principle"
+    var benchmarkKey: String? = nil      // "galvanicZnCu" / "chlorineChain"
+    var anim = SceneAnimParams()
+    var bubbleZones: [AssemblyBubbleZone] = []
+    var callouts: [AssemblyCallout] = [] // 考点标注牌（长进短出/正负极等）
+}
+
+/// 动画参数（组装计划驱动，渲染在 SceneControllers3D.tick/apply）
+struct SceneAnimParams {
+    var electronSpeed: Double = 0.30     // 电子沿导线圈数/秒（×进度系数）
+    var electronCount: Int = 10
+    var gasSpeed: Double = 0.30          // 气体分子沿导管圈数/秒
+    var gasCount: Int = 9
+    var ionSpeed: Double = 0.26
+    var labelStagger: Double = 0.40      // 同侧标签牌最小纵向间距（防重叠）
+    var customPhenomenon: Bool = false   // true 时抑制通用现象粒子（标杆自带）
+    var anodeThinningId: Int? = nil      // 随进度变薄的电极 compId（锌片溶解）
+    var anodeThinAmount: Double = 0.30   // 满进度厚度缩减比例
+    var cathodeBubbles: AssemblyBubbleZone? = nil // 正极表面附着气泡生长区
+    var fillOverrides: [Int: (from: Double, to: Double)] = [:] // 液面随进度
+    var needleMeterId: Int? = nil        // 指针表 compId（弹簧过冲回摆）
+}
+
+/// 气泡区：发生器/洗气瓶/尾气瓶内气泡生成→上升→液面破裂
+struct AssemblyBubbleZone {
+    var center: Vec3        // 气泡出生中心（长管出口/电极表面下部）
+    var radius: Double = 0.22
+    var riseHeight: Double = 0.75  // 出生点到液面距离（决定粒子寿命）
+    var rate: Double = 46          // 出生率/秒（×进度系数）
+    var size: Double = 0.075
+}
+
+/// 考点标注：小牌 + 引线指向关键部位（与仪器标签同显隐开关）
+struct AssemblyCallout {
+    var text: String
+    var anchor: Vec3
+    var plate: Vec3
+}
+
+
+// MARK: - 场景原型参数表（慢工线 C：标杆精修沉淀，8 类可推广预设）
+//
+// 由原电池锌铜单杯（exp-0027）与制氯气全链（exp-0006）两标杆的构图/
+// 相机/标签/动画参数归纳：每类给出初始方位角/俯角/距离/FOV/焦点、
+// 内容包围盒（宽高比自适应：竖屏手机与 macOS 宽窗口占比恒定）、
+// 标签错高、电子/气体/离子速度与构图要点。模板计划只管仪器真连接，
+// 相机与动画参数统一从本表取，逐场景特殊值在标杆计划里覆盖。
+
+struct ScenePreset {
+    var key: String
+    var title: String
+    var azimuth: Double
+    var elevation: Double
+    var distance: Double
+    var fov: Double
+    var focus: Vec3
+    var halfWidth: Double
+    var halfHeight: Double
+    var labelStagger: Double
+    var electronSpeed: Double
+    var gasSpeed: Double
+    var ionSpeed: Double
+    var composition: String   // 构图要点（推广到同类场景的准绳）
+}
+
+enum ScenePresets {
+    static let table: [ScenePreset] = [
+        ScenePreset(key: "electro", title: "电化学",
+                    azimuth: 0.30, elevation: 0.27, distance: 8.8, fov: 38,
+                    focus: Vec3(x: 0, y: -0.02, z: 0),
+                    halfWidth: 3.0, halfHeight: 1.95, labelStagger: 0.42,
+                    electronSpeed: 0.22, gasSpeed: 0.26, ionSpeed: 0.20,
+                    composition: "容器居中放大占画面高约55%；两电极左右分立插入液面下过半、接线端露出液面；仪表后上方支架、表盘高过容器口沿；导线红黑分明上拱不穿容器；标签左右分列错高，试剂退侧后"),
+        ScenePreset(key: "gas", title: "气体",
+                    azimuth: 0.22, elevation: 0.24, distance: 11.2, fov: 40,
+                    focus: Vec3(x: 0, y: 0.02, z: 0),
+                    halfWidth: 4.05, halfHeight: 1.95, labelStagger: 0.40,
+                    electronSpeed: 0.26, gasSpeed: 0.20, ionSpeed: 0.22,
+                    composition: "全链左→右一条线：发生→除杂→干燥→收集→尾气，站距均匀、导管同高微拱；洗气瓶长进短出且长管伸入液面下；收集导管按密度伸近瓶底/瓶口；标签交替上下错高不压导管"),
+        ScenePreset(key: "heating", title: "加热",
+                    azimuth: 0.34, elevation: 0.26, distance: 9.4, fov: 39,
+                    focus: Vec3(x: -0.15, y: 0.05, z: 0),
+                    halfWidth: 3.1, halfHeight: 2.0, labelStagger: 0.40,
+                    electronSpeed: 0.26, gasSpeed: 0.26, ionSpeed: 0.22,
+                    composition: "酒精灯正下方、容器抬高外焰加热处居画面中心偏左；火焰不被标签遮挡；试管斜置口朝外上方；试剂右侧后排"),
+        ScenePreset(key: "titration", title: "滴定",
+                    azimuth: 0.28, elevation: 0.25, distance: 9.6, fov: 39,
+                    focus: Vec3(x: 0, y: 0.18, z: 0),
+                    halfWidth: 3.2, halfHeight: 2.25, labelStagger: 0.44,
+                    electronSpeed: 0.26, gasSpeed: 0.26, ionSpeed: 0.22,
+                    composition: "滴定管竖直居中、尖嘴对锥形瓶口中心，纵向占画面高约70%；第二支滴定管/移液管侧后；pH计后右探头入液；标签沿管身两侧错高"),
+        ScenePreset(key: "separation", title: "分离",
+                    azimuth: 0.32, elevation: 0.28, distance: 10.0, fov: 40,
+                    focus: Vec3(x: 0, y: 0.05, z: 0),
+                    halfWidth: 3.5, halfHeight: 2.05, labelStagger: 0.40,
+                    electronSpeed: 0.26, gasSpeed: 0.26, ionSpeed: 0.22,
+                    composition: "漏斗茎尖入接收烧杯口、蒸发皿酒精灯正上方，两组左右呼应；容量瓶居中滴管悬口；铁架台后夹持不抢主体"),
+        ScenePreset(key: "organic", title: "有机",
+                    azimuth: 0.30, elevation: 0.26, distance: 10.2, fov: 40,
+                    focus: Vec3(x: 0, y: 0.05, z: 0),
+                    halfWidth: 3.6, halfHeight: 2.1, labelStagger: 0.40,
+                    electronSpeed: 0.26, gasSpeed: 0.24, ionSpeed: 0.22,
+                    composition: "反应烧瓶/试管居中偏左加热，水浴托容器；导管引向接收/检验液右侧；温度计斜插液面下球部不触壁；有机试剂瓶侧后成排"),
+        ScenePreset(key: "principle", title: "原理",
+                    azimuth: 0.34, elevation: 0.29, distance: 9.8, fov: 40,
+                    focus: Vec3(x: -0.1, y: 0.05, z: 0),
+                    halfWidth: 3.3, halfHeight: 2.0, labelStagger: 0.40,
+                    electronSpeed: 0.26, gasSpeed: 0.26, ionSpeed: 0.20,
+                    composition: "主反应器居中放大，平衡/速率现象在液内可读；对照组左右对称同高；仪表后上方；标签不压液面"),
+        ScenePreset(key: "test", title: "检验",
+                    azimuth: 0.30, elevation: 0.27, distance: 9.2, fov: 39,
+                    focus: Vec3(x: -0.1, y: 0.05, z: 0),
+                    halfWidth: 3.2, halfHeight: 2.0, labelStagger: 0.42,
+                    electronSpeed: 0.26, gasSpeed: 0.26, ionSpeed: 0.22,
+                    composition: "待测液试管居中放大，检测试剂两侧后排按加入顺序；现象（沉淀/变色/气体）在管内居中；试纸/比色卡前侧平放不遮管"),
+    ]
+    static func preset(_ key: String) -> ScenePreset {
+        table.first(where: { $0.key == key }) ?? table[6]
+    }
+    /// 实验→原型：类别优先（有机/检验/原理），其次模板（电化学/气体/
+    /// 滴定/分离/加热），兜底原理类。
+    static func archetype(item: Experiment,
+                          config: ExperimentSceneConfig) -> ScenePreset {
+        if SceneAssembly.electroSpecs[item.id] != nil
+            || config.template == "galvanic"
+            || config.template == "electrolysis" { return preset("electro") }
+        switch item.category {
+        case "有机实验": return preset("organic")
+        case "检验鉴别": return preset("test")
+        case "反应原理": return preset("principle")
+        default: break
+        }
+        switch config.template {
+        case "gasPrep": return preset("gas")
+        case "titration": return preset("titration")
+        case "distillation", "separation", "extraction":
+            return preset("separation")
+        case "heating", "flame": return preset("heating")
+        default: return preset("principle")
+        }
+    }
+    /// 把预设相机/动画参数写入计划；keepDistance 时保留模板/标杆距离
+    /// （电化学逐条手工距离、气体全链宽幅距离不被预设覆盖）。
+    static func apply(_ preset: ScenePreset, to plan: inout SceneAssemblyPlan,
+                      keepDistance: Bool) {
+        plan.archetypeKey = preset.key
+        plan.cameraAzimuth = preset.azimuth
+        plan.cameraElevation = preset.elevation
+        if !keepDistance { plan.cameraDistance = preset.distance }
+        plan.cameraFOV = preset.fov
+        plan.cameraFocus = preset.focus
+        plan.contentHalfWidth = preset.halfWidth
+        plan.contentHalfHeight = preset.halfHeight
+        plan.anim.labelStagger = preset.labelStagger
+        plan.anim.electronSpeed = preset.electronSpeed
+        plan.anim.gasSpeed = preset.gasSpeed
+        plan.anim.ionSpeed = preset.ionSpeed
+    }
 }
 
 // MARK: - 部件锚点（局部坐标，源自 Apparatus3D 建模尺寸，乘放置缩放）
@@ -245,21 +410,34 @@ final class AssemblyBuilder {
         if plan.gasPath.isEmpty { plan.gasPath = points }
     }
 
-    /// 全部放置完成后生成标签引线：牌在部件外侧上方，引线指向部件锚点，
-    /// 同侧标签按高度错开，不堆在模型上。
+    /// 全部放置完成后生成标签引线：牌在部件外侧上方，引线指向部件锚点。
+    /// 慢工线 C 错高规则：同侧按锚点高度自上而下排布，相邻牌纵向间距
+    /// ≥ anim.labelStagger（原型参数），横向交替外推一档，引线不交叉
+    /// 堆叠；牌面统一前移 z+0.35 不被玻璃/导管压住。
     func finishLabels() {
-        var sideCount: [Int: Int] = [:]
+        struct Pending { var id: Int; var anchor: Vec3; var side: Double }
+        var pending: [Pending] = []
         for c in comps {
             guard let p = plan.placements[c.id], !p.hidden, !p.labelHidden else { continue }
             let anchor = labelAnchor(c, p)
             let side = p.labelSide != 0 ? p.labelSide : (anchor.x >= 0 ? 1.0 : -1.0)
-            let key = side > 0 ? 1 : -1
-            let rank = sideCount[key, default: 0]
-            sideCount[key] = rank + 1
-            let plate = Vec3(x: anchor.x + side * (0.85 + Double(rank % 2) * 0.35),
-                             y: anchor.y + 0.42 + Double(rank) * 0.34,
-                             z: anchor.z + 0.25)
-            plan.labels.append(AssemblyLabel(compId: c.id, anchor: anchor, plate: plate))
+            pending.append(Pending(id: c.id, anchor: anchor, side: side))
+        }
+        for side in [-1.0, 1.0] {
+            let group = pending.filter { $0.side == side }
+                .sorted { $0.anchor.y > $1.anchor.y }
+            var ceiling = Double.greatestFiniteMagnitude
+            for (rank, item) in group.enumerated() {
+                let desired = item.anchor.y + 0.46
+                let y = min(desired, ceiling)
+                ceiling = y - plan.anim.labelStagger
+                let plate = Vec3(
+                    x: item.anchor.x + side * (0.92 + Double(rank % 2) * 0.38),
+                    y: y, z: item.anchor.z + 0.35)
+                plan.labels.append(AssemblyLabel(compId: item.id,
+                                                 anchor: item.anchor,
+                                                 plate: plate))
+            }
         }
     }
 
@@ -345,7 +523,13 @@ enum SceneAssembly {
     static func plan(item: Experiment, config: ExperimentSceneConfig,
                      comps: [SceneComponent]) -> SceneAssemblyPlan {
         let b = AssemblyBuilder(item: item, config: config, comps: comps)
-        if let spec = electroSpecs[item.id] {
+        // 原型预设先行（相机/动画参数），模板/标杆计划在其上覆盖特殊值
+        let preset = ScenePresets.archetype(item: item, config: config)
+        ScenePresets.apply(preset, to: &b.plan,
+                           keepDistance: electroSpecs[item.id] != nil)
+        if item.id == "exp-0006" {
+            chlorineChainPlan(b)   // 气体标杆：制氯气全链逐站手工组装
+        } else if let spec = electroSpecs[item.id] {
             electroPlan(b, spec: spec)
         } else {
             switch config.template {
@@ -372,9 +556,9 @@ enum SceneAssembly {
         b.plan.cationLabel = spec.cation
         b.plan.anionLabel = spec.anion
         b.plan.cameraDistance = spec.cameraDistance
-        b.plan.cameraAzimuth = 0.34
-        b.plan.cameraElevation = 0.30
+        // 方位/俯角/FOV/焦点取电化学原型预设（plan() 已写入），此处不覆盖
         switch b.item.id {
+        case "exp-0027": galvanicBenchmarkPlan(b, spec: spec)
         case "exp-0028": saltBridgePlan(b, spec: spec)
         case "exp-0033": corrosionPlan(b, spec: spec)
         case "exp-0034": singleVesselElectro(b, spec: spec, directWire: true)
@@ -438,6 +622,7 @@ enum SceneAssembly {
                    fromName: "\(meter.name)红端子", toName: "\(rightName)顶（正极）")
             b.plan.electronPath = [leftTop, AssemblyAnchor.meterBlack(mp),
                                    AssemblyAnchor.meterRed(mp), rightTop]
+            b.plan.anim.needleMeterId = meter.id
         } else if let power = b.comp(.power) {
             let pp = b.place(power, AssemblyPlacement(
                 pos: Vec3(x: 0, y: bench + 0.98, z: -1.82), scale: 1.12))
@@ -451,12 +636,225 @@ enum SceneAssembly {
             b.plan.electronPath = [leftTop, AssemblyAnchor.powerRed(pp),
                                    AssemblyAnchor.powerBlack(pp), rightTop]
         }
+        // 右电极（正极/阴极）表面气泡附着生长区（标杆推广；仅析气
+        // 现象场景，电镀/精炼析出金属不冒泡）
+        if b.config.phenomenon == "bubbles" {
+            b.plan.anim.cathodeBubbles = AssemblyBubbleZone(
+                center: Vec3(x: spec.electrodeX, y: bench + 0.42, z: 0.37),
+                radius: 0.18, riseHeight: 0.72, rate: 26, size: 0.060)
+        }
         // 离子区：容器液面下、两电极之间
         let mouth = AssemblyAnchor.mouth(vessel.kind, vp)
         b.plan.ionZones = [AssemblyIonZone(
             centerX: 0, halfSpan: spec.electrodeX - 0.08, z: 0.48,
             baseY: bench + 0.28, topY: mouth.y - 0.38)]
         b.placeReagents(scale: 0.68, spread: 2.45)
+    }
+
+    /// 标杆一：原电池锌铜单杯逐参数精修（exp-0027，推广准绳见电化学预设）。
+    /// 构图：烧杯 scale 1.62 居中（半径 1.04/口沿高 0.66），占画面高约
+    /// 55%；电极 scale 0.98、x=±0.56，板底 -1.26/板顶 0.56/接线球 0.79，
+    /// 液面 -0.27（fill 0.64→0.60），电极浸入约 54%、接线端露出液面
+    /// 1.06；电流表后上方 z=-1.95、表盘中心 y=0.75 高过口沿，支架落地；
+    /// 稀硫酸瓶左后退位。相机 az 0.30/el 0.27/dist 8.4/FOV 38/焦点
+    /// (0,-0.02,0)，宽高比补偿见控制器（竖屏与 macOS 宽窗占比恒定）。
+    private static func galvanicBenchmarkPlan(_ b: AssemblyBuilder,
+                                              spec: ElectroSpec) {
+        let bench = AssemblyAnchor.benchY
+        b.plan.benchmarkKey = "galvanicZnCu"
+        b.plan.cameraDistance = 8.4
+        b.plan.contentHalfWidth = 2.50  // 主体半宽（标签牌竖屏可微裁）
+        b.plan.contentHalfHeight = 1.85
+        let vessel = b.main
+        b.place(vessel, AssemblyPlacement(
+            pos: Vec3(x: 0, y: bench, z: 0.32), scale: 1.62))
+        guard let zn = b.named("锌片"), let cu = b.named("铜片") else { return }
+        let zp = b.place(zn, AssemblyPlacement(
+            pos: Vec3(x: -0.56, y: bench + 0.10, z: 0.32), scale: 0.98,
+            yaw: 0.14, labelSide: -1))
+        let cp = b.place(cu, AssemblyPlacement(
+            pos: Vec3(x: 0.56, y: bench + 0.10, z: 0.32), scale: 0.98,
+            yaw: -0.14, labelSide: 1))
+        let znTop = AssemblyAnchor.electrodeTop(zp)
+        let cuTop = AssemblyAnchor.electrodeTop(cp)
+        if let meter = b.comp(.meter) {
+            let mp = b.place(meter, AssemblyPlacement(
+                pos: Vec3(x: 0, y: bench + 1.18, z: -1.95), scale: 1.18))
+            b.addMeterStand(mp, name: meter.name)
+            b.wire(from: znTop, to: AssemblyAnchor.meterBlack(mp), red: false,
+                   fromName: "锌片顶（负极）", toName: "\(meter.name)黑端子")
+            b.wire(from: AssemblyAnchor.meterRed(mp), to: cuTop, red: true,
+                   fromName: "\(meter.name)红端子", toName: "铜片顶（正极）")
+            b.plan.electronPath = [znTop, AssemblyAnchor.meterBlack(mp),
+                                   AssemblyAnchor.meterRed(mp), cuTop]
+            b.plan.anim.needleMeterId = meter.id
+        }
+        if let acid = b.named("稀硫酸") {
+            b.place(acid, AssemblyPlacement(
+                pos: Vec3(x: -2.15, y: bench, z: -0.95), scale: 0.78,
+                yaw: 0.35, labelSide: -1))
+        }
+        b.plan.ionZones = [AssemblyIonZone(
+            centerX: 0, halfSpan: 0.44, z: 0.58,
+            baseY: bench + 0.30, topY: bench + 1.03)]
+        // 动画精修：电子慢速可读+发光、锌片溶解变薄、铜片表面气泡
+        // 附着生长→脱离上升、液面微降、指针弹簧过冲回摆（控制器实现）
+        b.plan.anim.customPhenomenon = true
+        b.plan.anim.electronSpeed = 0.20
+        b.plan.anim.electronCount = 12
+        b.plan.anim.ionSpeed = 0.18
+        b.plan.anim.anodeThinningId = zn.id
+        b.plan.anim.anodeThinAmount = 0.32
+        b.plan.anim.cathodeBubbles = AssemblyBubbleZone(
+            center: Vec3(x: 0.56, y: bench + 0.42, z: 0.44),
+            radius: 0.20, riseHeight: 0.76, rate: 30, size: 0.062)
+        b.plan.anim.fillOverrides[vessel.id] = (from: 0.64, to: 0.60)
+        b.plan.callouts = [
+            AssemblyCallout(text: "负极 Zn→Zn²⁺+2e⁻",
+                            anchor: Vec3(x: -0.56, y: bench + 0.72, z: 0.44),
+                            plate: Vec3(x: -1.72, y: bench + 0.30, z: 1.05)),
+            AssemblyCallout(text: "正极 2H⁺+2e⁻→H₂↑",
+                            anchor: Vec3(x: 0.56, y: bench + 0.72, z: 0.44),
+                            plate: Vec3(x: 1.72, y: bench + 0.30, z: 1.05)),
+            AssemblyCallout(text: "e⁻ 经导线 Zn→Cu",
+                            anchor: Vec3(x: -0.30, y: bench + 2.42, z: -0.85),
+                            plate: Vec3(x: -1.95, y: bench + 3.05, z: -0.35)),
+        ]
+        b.placeReagents(scale: 0.66, spread: 2.6)
+    }
+
+    /// 标杆二：制氯气全链逐站手工组装（exp-0006，气体预设准绳）。
+    /// 五站左→右：发生（圆底烧瓶+分液漏斗+酒精灯）→除杂（饱和食盐水
+    /// 洗气瓶）→干燥（浓硫酸洗气瓶，克隆第二瓶）→收集（集气瓶，导管
+    /// 近瓶底向上排空气）→尾气（NaOH 烧杯，导管伸入液面下吸收）。
+    /// 洗气瓶长进短出：长管底低于液面约 0.45、短管口在液面上方；
+    /// 站距 1.45–1.50、导管同高微拱，标签/标注上下错高不压导管。
+    /// 相机 az 0.20/el 0.23/dist 11.6/FOV 40，宽幅内容半宽 4.15，
+    /// macOS 宽窗口正好容纳全链，竖屏由宽高比补偿拉远不裁尾气站。
+    private static func chlorineChainPlan(_ b: AssemblyBuilder) {
+        let bench = AssemblyAnchor.benchY
+        b.plan.handcrafted = true
+        b.plan.templateKey = "benchmark:exp-0006"
+        b.plan.benchmarkKey = "chlorineChain"
+        b.plan.cameraAzimuth = 0.20
+        b.plan.cameraElevation = 0.23
+        b.plan.cameraDistance = 11.6
+        b.plan.contentHalfWidth = 3.95  // 五站主体半宽（标注牌竖屏可微裁）
+        b.plan.contentHalfHeight = 2.20
+        // ① 发生站
+        let generator = b.main
+        let gp = b.place(generator, AssemblyPlacement(
+            pos: Vec3(x: -3.0, y: bench + 0.82, z: 0.10), scale: 1.02,
+            labelSide: -1))
+        if let lamp = b.comp(.lamp) {
+            b.place(lamp, AssemblyPlacement(
+                pos: Vec3(x: -3.0, y: bench, z: 0.10), scale: 0.90,
+                labelSide: -1))
+        }
+        let genMouth = AssemblyAnchor.mouth(generator.kind, gp)
+        if let funnel = b.comp(.sepFunnel) ?? b.comp(.funnel) {
+            let fs = 0.92
+            b.place(funnel, AssemblyPlacement(
+                pos: Vec3(x: genMouth.x - 0.05 * fs,
+                          y: genMouth.y - 0.80 * fs + 0.16, z: genMouth.z),
+                scale: fs, labelSide: -1))
+        }
+        let genOutlet = Vec3(x: genMouth.x + 0.32, y: genMouth.y - 0.14,
+                             z: genMouth.z)
+        // ② 除杂站（原洗气瓶改名）③ 干燥站（克隆第二瓶）
+        guard let wash = b.compsOf(.bottle)
+            .first(where: { $0.name.contains("洗气瓶") }) else { return }
+        let wp = b.place(wash, AssemblyPlacement(
+            pos: Vec3(x: -1.5, y: bench, z: -0.05), scale: 1.12,
+            labelSide: -1, labelText: "除杂瓶（饱和食盐水）"))
+        let dryP = AssemblyPlacement(pos: Vec3(x: 0, y: bench, z: 0.08),
+                                     scale: 1.12, labelSide: 1)
+        b.plan.clones.append(AssemblyClone(
+            sourceId: wash.id, placement: dryP,
+            labelText: "干燥瓶（浓硫酸）",
+            labelAnchor: Vec3(x: 0, y: bench + 1.30, z: 0.48),
+            labelPlate: Vec3(x: 0.12, y: bench + 2.52, z: 0.62)))
+        // ④ 收集站 ⑤ 尾气站（原烧杯改名 NaOH 吸收）
+        var jarMouth = Vec3(x: 1.5, y: bench + 1.40, z: 0.22)
+        if let jar = b.comp(.gasJar) {
+            let jp = b.place(jar, AssemblyPlacement(
+                pos: Vec3(x: 1.5, y: bench, z: 0.22), scale: 1.08,
+                labelSide: 1))
+            jarMouth = Vec3(x: jp.pos.x, y: bench + 1.30 * jp.scale,
+                            z: jp.pos.z)
+        }
+        var tailId: Int? = nil
+        if let tail = b.comp(.beaker) {
+            tailId = tail.id
+            b.place(tail, AssemblyPlacement(
+                pos: Vec3(x: 2.95, y: bench, z: 0.02), scale: 0.94,
+                labelSide: 1, labelText: "尾气吸收（NaOH溶液）"))
+        }
+        // 导管真连接：发生→除杂长管→除杂短管→干燥长管→干燥短管→
+        // 集气瓶近瓶底；集气瓶口→尾气液面下
+        let washIn = AssemblyAnchor.washInlet(wp)
+        let washOut = AssemblyAnchor.washOutlet(wp)
+        let dryIn = AssemblyAnchor.washInlet(dryP)
+        let dryOut = AssemblyAnchor.washOutlet(dryP)
+        let jarBottom = Vec3(x: jarMouth.x, y: bench + 0.47, z: jarMouth.z)
+        let tailDip = Vec3(x: 2.95, y: bench + 0.47, z: 0.02)
+        b.glassTube(from: genOutlet, to: washIn,
+                    fromName: "圆底烧瓶口", toName: "除杂瓶长管进口（伸入液面下）")
+        b.glassTube(from: washOut, to: dryIn,
+                    fromName: "除杂瓶短管出口", toName: "干燥瓶长管进口（伸入液面下）")
+        b.glassTube(from: dryOut, to: jarBottom,
+                    fromName: "干燥瓶短管出口", toName: "集气瓶近瓶底（向上排空气）",
+                    lift: 0.30)
+        b.glassTube(from: Vec3(x: jarMouth.x + 0.24, y: jarMouth.y + 0.06,
+                               z: jarMouth.z),
+                    to: tailDip, fromName: "集气瓶口（余气）",
+                    toName: "尾气吸收液面下", lift: 0.34)
+        // 气体分子全链路径（穿过两洗气瓶液下、集气瓶、尾气吸收）
+        b.plan.gasPath = [
+            Vec3(x: -3.0, y: bench + 1.85, z: 0.10), genOutlet, washIn,
+            Vec3(x: washIn.x, y: bench + 0.55, z: wp.pos.z),
+            Vec3(x: wp.pos.x + 0.18, y: bench + 1.05, z: wp.pos.z), washOut,
+            dryIn, Vec3(x: dryIn.x, y: bench + 0.55, z: dryP.pos.z),
+            Vec3(x: dryP.pos.x + 0.18, y: bench + 1.05, z: dryP.pos.z),
+            dryOut, jarBottom,
+            Vec3(x: jarMouth.x, y: jarMouth.y - 0.25, z: jarMouth.z),
+            Vec3(x: jarMouth.x + 0.24, y: jarMouth.y + 0.06, z: jarMouth.z),
+            tailDip,
+        ]
+        // 气泡区：发生器沸腾、除杂瓶长管口冒泡上升破裂、尾气吸收冒泡
+        b.plan.bubbleZones = [
+            AssemblyBubbleZone(center: Vec3(x: -3.0, y: bench + 1.02, z: 0.24),
+                               radius: 0.34, riseHeight: 0.55, rate: 55,
+                               size: 0.072),
+            AssemblyBubbleZone(center: Vec3(x: washIn.x, y: bench + 0.42,
+                                            z: wp.pos.z),
+                               radius: 0.15, riseHeight: 0.42, rate: 48,
+                               size: 0.066),
+            AssemblyBubbleZone(center: Vec3(x: 2.95, y: bench + 0.42, z: 0.02),
+                               radius: 0.17, riseHeight: 0.24, rate: 26,
+                               size: 0.062),
+        ]
+        b.plan.anim.customPhenomenon = true
+        b.plan.anim.gasSpeed = 0.16
+        b.plan.anim.gasCount = 16
+        b.plan.anim.fillOverrides[generator.id] = (from: 0.58, to: 0.50)
+        b.plan.anim.fillOverrides[wash.id] = (from: 0.74, to: 0.72)
+        if let tailId { b.plan.anim.fillOverrides[tailId] = (from: 0.52, to: 0.60) }
+        b.plan.callouts = [
+            AssemblyCallout(text: "长管进·伸入液面下",
+                            anchor: Vec3(x: washIn.x, y: bench + 0.48, z: 0.12),
+                            plate: Vec3(x: -2.42, y: bench + 2.02, z: 0.78)),
+            AssemblyCallout(text: "短管出",
+                            anchor: washOut,
+                            plate: Vec3(x: -0.92, y: bench + 2.72, z: 0.62)),
+            AssemblyCallout(text: "导管近瓶底·向上排空气",
+                            anchor: Vec3(x: jarMouth.x, y: bench + 0.55, z: 0.42),
+                            plate: Vec3(x: 1.38, y: bench + 2.42, z: 0.82)),
+            AssemblyCallout(text: "余气→NaOH吸收",
+                            anchor: Vec3(x: 2.95, y: bench + 0.55, z: 0.18),
+                            plate: Vec3(x: 3.62, y: bench + 1.82, z: 0.72)),
+        ]
+        b.placeReagents(scale: 0.66, spread: 3.4)
     }
 
     /// 盐桥原电池：双烧杯（克隆第二杯）+ 盐桥横跨两杯液面 + 电流表后上方
@@ -500,6 +898,7 @@ enum SceneAssembly {
                                    AssemblyAnchor.meterBlack(mp),
                                    AssemblyAnchor.meterRed(mp),
                                    AssemblyAnchor.electrodeTop(cp)]
+            b.plan.anim.needleMeterId = meter.id
         }
         // 离子分别在两杯内迁移（不穿空气）
         b.plan.ionZones = [
@@ -623,6 +1022,7 @@ enum SceneAssembly {
                    fromName: "电压表红端子", toName: "演示器正极端子")
             b.plan.electronPath = [leftTerm, AssemblyAnchor.meterBlack(mp),
                                    AssemblyAnchor.meterRed(mp), rightTerm]
+            b.plan.anim.needleMeterId = meter.id
         }
         if let fan = b.named("风扇") {
             let fp = b.place(fan, AssemblyPlacement(
@@ -660,6 +1060,7 @@ enum SceneAssembly {
                    fromName: "电压表红端子", toName: "蓄电池正极柱")
             b.plan.electronPath = [negTerm, AssemblyAnchor.meterBlack(mp),
                                    AssemblyAnchor.meterRed(mp), posTerm]
+            b.plan.anim.needleMeterId = meter.id
         }
         if let charger = b.comp(.power) {
             let pp = b.place(charger, AssemblyPlacement(
@@ -705,7 +1106,6 @@ extension SceneAssembly {
     /// 冷凝管下口悬于接收锥形瓶口上方；铁架台在烧瓶后夹持瓶颈。
     private static func distillationPlan(_ b: AssemblyBuilder) {
         b.plan.templateKey = "distillation"
-        b.plan.cameraDistance = 10.6
         let bench = AssemblyAnchor.benchY
         let flask = b.main
         let hasLamp = b.comp(.lamp) != nil
@@ -761,7 +1161,6 @@ extension SceneAssembly {
     /// 第二支滴定管/移液管侧后，pH 计探头入液（导线连主机）。
     private static func titrationPlan(_ b: AssemblyBuilder) {
         b.plan.templateKey = "titration"
-        b.plan.cameraDistance = 10.0
         let bench = AssemblyAnchor.benchY
         // 接收容器：锥形瓶优先，其次烧杯（main 可能就是滴定管）
         let receiver = b.comp(.conical) ?? b.comp(.beaker) ?? b.main
@@ -807,7 +1206,6 @@ extension SceneAssembly {
     /// 长进短出 → 导管伸入集气瓶口内；无洗气瓶时发生器直连收集瓶。
     private static func gasPrepPlan(_ b: AssemblyBuilder) {
         b.plan.templateKey = "gasPrep"
-        b.plan.cameraDistance = 10.8
         let bench = AssemblyAnchor.benchY
         let generator = b.main
         let hasLamp = b.comp(.lamp) != nil
@@ -849,6 +1247,15 @@ extension SceneAssembly {
                         fromName: lastName, toName: "洗气瓶长管进口（伸入液面下）")
             lastOutlet = AssemblyAnchor.washOutlet(wp)
             lastName = "洗气瓶短管出口"
+            // 长进短出视觉强调（标杆推广）：长管口冒泡区 + 标注牌
+            let inlet = AssemblyAnchor.washInlet(wp)
+            b.plan.bubbleZones.append(AssemblyBubbleZone(
+                center: Vec3(x: inlet.x, y: bench + 0.42, z: wp.pos.z),
+                radius: 0.15, riseHeight: 0.40, rate: 44, size: 0.066))
+            b.plan.callouts.append(AssemblyCallout(
+                text: "长管进·短管出",
+                anchor: Vec3(x: inlet.x, y: bench + 0.50, z: wp.pos.z + 0.15),
+                plate: Vec3(x: wp.pos.x - 0.85, y: bench + 2.35, z: 0.75)))
         }
         if let jar {
             let jp = b.place(jar, AssemblyPlacement(
@@ -878,7 +1285,6 @@ extension SceneAssembly {
     /// 铂丝/铜丝斜伸入火焰，坩埚在泥三角上。
     private static func heatingPlan(_ b: AssemblyBuilder) {
         b.plan.templateKey = "heating"
-        b.plan.cameraDistance = 9.8
         let bench = AssemblyAnchor.benchY
         let vessel = b.main
         let hasLamp = b.comp(.lamp) != nil
@@ -909,7 +1315,6 @@ extension SceneAssembly {
     /// 蒸发皿在酒精灯正上方、容量瓶居中滴管悬口、铁架台后夹持。
     private static func separationPlan(_ b: AssemblyBuilder) {
         b.plan.templateKey = "separation"
-        b.plan.cameraDistance = 10.2
         let bench = AssemblyAnchor.benchY
         let funnel = b.comp(.sepFunnel) ?? b.comp(.funnel)
         let beaker = b.comp(.beaker)
@@ -967,7 +1372,6 @@ extension SceneAssembly {
     /// 酒精灯在正下方、水浴托容器、仪表后上方、试剂两侧后排紧凑。
     private static func genericPlan(_ b: AssemblyBuilder) {
         b.plan.templateKey = "generic"
-        b.plan.cameraDistance = 10.0
         let bench = AssemblyAnchor.benchY
         let vessel = b.main
         let lamp = b.comp(.lamp)
