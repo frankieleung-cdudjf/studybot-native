@@ -588,7 +588,11 @@ enum LabViewMode: String, CaseIterable {
 
 /// 3D 舞台卡：分段开关一键切换宏观装置 ↔ 微观晶格/离子世界，
 /// 切换带推近缩放 + 淡入（微观相机另有 dolly 推近动画），不是硬切。
-/// 舞台恒为深色 CG 场景，页面 chrome 随外观。
+/// 钻进视角（慢工线 B）：左侧「钻进锌片/钻进铜片」按钮与电极标签芯片
+/// 「锌片 钻进去›」可点（微观 3D 电极标签牌本身也可点），相机推近穿过
+/// 玻璃落到电极表面；「返回宏观」反向拉回。与分段开关、全屏、快进/
+/// 换一杯/重新开始（resetToken）互不冲突：过渡中禁用分段与按钮，
+/// reset 取消钻进回全景。舞台恒为深色 CG 场景，页面 chrome 随外观。
 struct DiyStageCard: View {
     var item: Experiment
     var config: ExperimentSceneConfig
@@ -609,13 +613,71 @@ struct DiyStageCard: View {
     /// 宏观模式底部右侧附加信息（如步骤指示）
     var stepText: String? = nil
 
+    // 钻进状态（本卡持有，微观控制器执行相机路径并回报考阶段）
+    @State private var diveTarget: DiveTarget? = nil
+    @State private var divePhase: DivePhase = .idle
+    @State private var pendingReturnToMacro = false
+
+    private var divePlan: DivePlan {
+        DiveResolver.plan(item: item, config: config, micro: micro)
+    }
+    private var isDiveTransitioning: Bool {
+        divePhase == .divingIn || divePhase == .divingOut
+    }
+    private var divedInfo: DiveTargetInfo? {
+        diveTarget.flatMap { divePlan.info(for: $0) }
+    }
+
     private var modeBinding: Binding<LabViewMode> {
         Binding(get: { mode },
                 set: { newValue in
+                    // 已钻进时点「宏观装置」= 返回宏观（先拉回再切回，
+                    // 不硬切）；过渡中分段禁用，不会走到这里
+                    if newValue == .macro, divePhase == .dived {
+                        returnToMacro()
+                        return
+                    }
                     withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
                         mode = newValue
                     }
                 })
+    }
+
+    /// 钻进某目标：宏观下点击自动切微观并推近穿玻璃；已钻进一极时
+    /// 点击另一极横移钻进（相机抬高拉回再推入另一表面）
+    private func dive(to target: DiveTarget) {
+        guard !isDiveTransitioning, diveTarget != target else { return }
+        pendingReturnToMacro = false
+        divePhase = .divingIn
+        diveTarget = target
+        if mode == .macro {
+            withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
+                mode = .micro
+            }
+        }
+    }
+
+    /// 返回宏观：相机反向拉回全景后切回宏观装置（阶段回调里完成切换）
+    private func returnToMacro() {
+        guard divePhase == .dived else { return }
+        pendingReturnToMacro = true
+        divePhase = .divingOut
+        diveTarget = nil
+    }
+
+    /// 微观控制器阶段回调（主线程）：同步按钮/分段状态
+    private func handleDivePhase(_ phase: DivePhase) {
+        divePhase = phase
+        if phase == .idle {
+            diveTarget = nil
+            if pendingReturnToMacro {
+                pendingReturnToMacro = false
+                withAnimation(.spring(response: 0.55,
+                                      dampingFraction: 0.82)) {
+                    mode = .macro
+                }
+            }
+        }
     }
 
     var body: some View {
@@ -626,6 +688,7 @@ struct DiyStageCard: View {
                 }
             }
             .pickerStyle(.segmented)
+            .disabled(isDiveTransitioning)
             .accessibilityLabel("宏观装置与微观世界切换")
 
             ZStack(alignment: .topLeading) {
@@ -646,7 +709,11 @@ struct DiyStageCard: View {
                             electroReversed: electroReversed,
                             wireConnected: wireConnected,
                             speed: microSpeed, resetToken: resetToken,
-                            isActive: isActive)
+                            isActive: isActive,
+                            diveTarget: diveTarget,
+                            divePlan: divePlan,
+                            onDivePhaseChange: handleDivePhase,
+                            onDiveLabelTap: { dive(to: $0) })
                     }
                 }
                 .frame(height: height)
@@ -656,7 +723,7 @@ struct DiyStageCard: View {
 
                 // 顶部横幅：宏观是实验名，微观是标题 + 方程式（条件置于等号上方由数据保证）
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(mode == .macro ? item.name : micro.title)
+                    Text(bannerTitle)
                         .font(.headline).foregroundStyle(.white)
                         .fixedSize(horizontal: false, vertical: true)
                     if mode == .micro, !micro.equation.isEmpty {
@@ -675,6 +742,15 @@ struct DiyStageCard: View {
                                                  style: .continuous))
                 .padding(10)
                 .allowsHitTesting(false)
+
+                // 左侧钻进按钮列（参考视频布局）：电极标签芯片可点，
+                // 已钻进时给出另一极 + 返回宏观；过渡中禁用防乱序
+                VStack {
+                    Spacer()
+                    diveButtons
+                    Spacer()
+                }
+                .padding(.leading, 10)
 
                 // 底部一句话：宏观粒子说明 / 微观晶格与粒子解说
                 VStack {
@@ -715,7 +791,89 @@ struct DiyStageCard: View {
         }
     }
 
+    private var bannerTitle: String {
+        if let info = divedInfo, divePhase == .dived || divePhase == .divingIn {
+            return info.target == .reactor
+                ? "\(info.name)内部 · 纳米视角"
+                : "\(info.name)表面 · 纳米视角"
+        }
+        return mode == .macro ? item.name : micro.title
+    }
+
+    /// 左侧钻进按钮列：未钻进显示全部目标（钻进锌片/钻进铜片或
+    /// 钻进主反应器）；已钻进显示另一极 + 返回宏观
+    private var diveButtons: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ForEach(divePlan.infos.filter { $0.target != diveTarget },
+                    id: \.target) { info in
+                Button { dive(to: info.target) } label: {
+                    HStack(spacing: 5) {
+                        Image(systemName: "scope")
+                            .font(.caption.weight(.bold))
+                        Text(info.chipTitle)
+                            .font(.caption.weight(.bold))
+                            .lineLimit(1)
+                        Image(systemName: "chevron.right")
+                            .font(.caption2.weight(.bold))
+                    }
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 11)
+                    .frame(minHeight: 44)
+                    .background(.black.opacity(0.48), in: Capsule())
+                    .overlay(Capsule().stroke(Theme.mint.opacity(0.55),
+                                              lineWidth: 1))
+                    .contentShape(Capsule())
+                }
+                .buttonStyle(PressableStyle(scale: 0.94))
+                .disabled(isDiveTransitioning)
+                .opacity(isDiveTransitioning ? 0.45 : 1)
+                .accessibilityLabel(info.buttonTitle)
+                .accessibilityHint("相机推近穿过玻璃，进入\(info.name)表面微观世界")
+            }
+            if divePhase == .dived {
+                Button { returnToMacro() } label: {
+                    HStack(spacing: 5) {
+                        Image(systemName: "arrow.up.left.and.arrow.down.right")
+                            .font(.caption.weight(.bold))
+                        Text("返回宏观")
+                            .font(.caption.weight(.bold))
+                            .lineLimit(1)
+                    }
+                    .foregroundStyle(.black.opacity(0.85))
+                    .padding(.horizontal, 11)
+                    .frame(minHeight: 44)
+                    .background(Theme.mint, in: Capsule())
+                    .contentShape(Capsule())
+                }
+                .buttonStyle(PressableStyle(scale: 0.94))
+                .accessibilityLabel("返回宏观装置")
+                .accessibilityHint("相机拉回，回到宏观装置全景")
+            }
+            if isDiveTransitioning {
+                Text(divePhase == .divingIn ? "钻进中…" : "返回中…")
+                    .font(.caption2.weight(.bold))
+                    .foregroundStyle(Theme.mint)
+                    .padding(.horizontal, 10).padding(.vertical, 5)
+                    .background(.black.opacity(0.48), in: Capsule())
+                    .accessibilityLabel(divePhase == .divingIn
+                                        ? "正在钻进微观世界" : "正在返回宏观")
+            }
+        }
+    }
+
     private var bottomNote: String {
+        if let info = divedInfo, divePhase == .dived {
+            // 钻进解说与电路状态同步：反接角色互换、断线粒子冻结
+            var note = info.caption
+            if divePlan.isElectroDive {
+                if !wireConnected {
+                    note += " · 导线已断开，粒子冻结"
+                } else if electroReversed {
+                    note += " · 已反接/充电，流向反转"
+                }
+            }
+            return note + " · 拖动环绕表面"
+        }
         if mode == .macro { return config.particleLabel }
         let notes = micro.particles.map(\.note).filter { !$0.isEmpty }
         if let first = notes.first {
@@ -1374,6 +1532,8 @@ struct DiyBuildView: View {
 final class MicroSceneController: ChemSceneController {
     private let micro: DiyMicro
     private let isElectro: Bool
+    /// 钻进方案（具体电极名/角色/锂电池隔膜）；全屏等入口为通用方案
+    private let divePlan: DivePlan
     private let content = SCNNode()
     private var wireMaterial: SCNMaterial?
     private var phase = 0.0
@@ -1382,6 +1542,24 @@ final class MicroSceneController: ChemSceneController {
     private var speed = 1.0
     private var appliedResetToken: Int?
     private var didDolly = false
+    // 钻进：玻璃/溶液节点（穿壁淡出）、已应用目标、表面解说牌
+    private var glassNode: SCNNode?
+    private var liquidNode: SCNNode?
+    private var appliedDiveTarget: DiveTarget?
+    private var captionNode: SCNNode?
+    private var captionText = ""
+
+    /// 钻进强调粒子：电极表面气泡/沉积/电子离开（全景隐藏，
+    /// 钻进时随 visibility 淡入；侧别随反接翻转、断线随相位冻结）
+    private enum AccentKind { case bubble, deposit, electron }
+    private struct Accent {
+        var kind: AccentKind
+        var node: SCNNode
+        var side: Double        // +1 右极 / -1 左极 / 0 反应器中央
+        var seed: Double
+        var offset: Double
+    }
+    private var accents: [Accent] = []
 
     private struct ParticleNode {
         var spec: DiyParticle
@@ -1392,9 +1570,11 @@ final class MicroSceneController: ChemSceneController {
     }
     private var particles: [ParticleNode] = []
 
-    init(micro: DiyMicro, isElectro: Bool) {
+    init(micro: DiyMicro, isElectro: Bool, divePlan: DivePlan? = nil) {
         self.micro = micro
         self.isElectro = isElectro
+        self.divePlan = divePlan
+            ?? DiveResolver.genericPlan(isElectro: isElectro, micro: micro)
         super.init(worldOffsetY: 0)
         defaultAzimuth = 0.20
         defaultElevation = 0.24
@@ -1406,24 +1586,87 @@ final class MicroSceneController: ChemSceneController {
     }
 
     func apply(reversed: Bool, wireConnected: Bool, speed: Double,
-               resetToken: Int) {
+               resetToken: Int, diveTarget: DiveTarget? = nil) {
+        let circuitChanged = self.reversed != reversed
+            || self.wireConnected != wireConnected
         self.reversed = reversed
         self.wireConnected = wireConnected
         self.speed = speed
         wireMaterial?.emission.intensity = wireConnected ? 0.45 : 0
+        if circuitChanged { refreshCaption() }
         if !didDolly {
             didDolly = true
-            Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
-                               elevation: defaultElevation,
-                               distance: defaultDistance, animated: true)
+            // 宏观直接点钻进：不做全景 dolly，相机从远处一路推到表面
+            if diveTarget == nil {
+                Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
+                                   elevation: defaultElevation,
+                                   distance: defaultDistance, animated: true)
+            }
         }
         if let applied = appliedResetToken, applied != resetToken {
+            // 换一杯/重新开始/复位视角：取消钻进回全景，不留半截状态
             phase = 0
-            Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
-                               elevation: defaultElevation,
-                               distance: defaultDistance, animated: true)
+            if diveRig.phase != .idle {
+                diveRig.cancel()
+                appliedDiveTarget = nil
+                restoreOverviewCamera(animated: true)
+                notifyDivePhase()
+            } else {
+                Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
+                                   elevation: defaultElevation,
+                                   distance: defaultDistance, animated: true)
+            }
         }
         appliedResetToken = resetToken
+        applyDiveTarget(diveTarget)
+    }
+
+    /// 钻进目标变化 → 启动推近/横移/返回路径（过渡中重复调用无副作用）
+    private func applyDiveTarget(_ target: DiveTarget?) {
+        guard target != appliedDiveTarget else { return }
+        appliedDiveTarget = target
+        if let target {
+            let crossSide = diveRig.phase == .dived
+            diveRig.start(to: target, from: currentDivePose(),
+                          duration: crossSide ? 1.6 : 1.9)
+            refreshCaption()
+        } else if diveRig.phase == .dived || diveRig.phase == .divingIn {
+            diveRig.startReturn(from: currentDivePose(),
+                                to: overviewDivePose(), duration: 1.7)
+        }
+        notifyDivePhase()
+    }
+
+    private func restoreOverviewCamera(animated: Bool) {
+        glassNode?.opacity = 1
+        liquidNode?.opacity = 1
+        captionNode?.opacity = 0
+        cameraNode.camera?.zNear = 0.1
+        cameraNode.camera?.fieldOfView = 40
+        Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
+                           elevation: defaultElevation,
+                           distance: defaultDistance, animated: animated)
+    }
+
+    /// 表面解说牌：目标/反接/断线变化时重建文案（与按钮同源身份）
+    private func refreshCaption() {
+        guard let target = appliedDiveTarget ?? diveRig.target,
+              let info = divePlan.info(for: target) else { return }
+        var text = info.caption
+        if divePlan.isElectroDive {
+            if !wireConnected { text += " · 导线断开" }
+            else if reversed { text += " · 反接/充电中" }
+        }
+        guard text != captionText else { return }
+        captionText = text
+        captionNode?.removeFromParentNode()
+        let plate = LabelKit.plateNode(text, active: true, height: 0.30)
+        plate.position = v3(target == .leftElectrode ? -1.30
+                            : target == .rightElectrode ? 1.30 : 0,
+                            1.66, 0.85)
+        plate.opacity = 0
+        content.addChildNode(plate)
+        captionNode = plate
     }
 
     // MARK: 布景
@@ -1501,6 +1744,7 @@ final class MicroSceneController: ChemSceneController {
             at: Vec3(x: 0, y: -0.18, z: 0), castShadow: false)
         liquid.renderingOrder = 4
         content.addChildNode(liquid)
+        liquidNode = liquid
         let glass = NodeKit.node(
             GeoCache.lathe(profile: [(0.001, -1.58), (2.48, -1.58), (2.62, -1.42),
                                      (2.62, 1.52), (2.74, 1.66), (2.46, 1.66),
@@ -1509,10 +1753,13 @@ final class MicroSceneController: ChemSceneController {
             at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
         glass.renderingOrder = 12
         content.addChildNode(glass)
+        glassNode = glass
 
         buildPlates()
         if isElectro { buildWire() }
+        if divePlan.isLithium { buildSeparator() }
         buildParticles()
+        buildAccents()
     }
 
     /// 两侧金属/固体极板 + 表面晶格球阵（共享几何/材质，防卡顿）
@@ -1567,6 +1814,8 @@ final class MicroSceneController: ChemSceneController {
         where !text.isEmpty {
             let plate = LabelKit.plateNode(text, active: false, height: 0.34)
             plate.position = v3(x, 1.92, 0)
+            // 钻进可点标签标识（SwiftUI 层投影判定点按区域）
+            plate.name = x < 0 ? "dive-leftElectrode" : "dive-rightElectrode"
             content.addChildNode(plate)
         }
         if !micro.latticeLabel.isEmpty {
@@ -1595,6 +1844,133 @@ final class MicroSceneController: ChemSceneController {
                 Chem3D.clone(Chem3D.material("brushed_steel")),
                 at: Vec3(x: x, y: 1.62, z: 0), castShadow: false)
             content.addChildNode(post)
+        }
+    }
+
+    /// 锂电池隔膜：两极之间半透膜，Li⁺ 穿膜来回（充放电反向由
+    /// toCathode 粒子相位反转实现），电子只能走外电路
+    private func buildSeparator() {
+        let mat = SCNMaterial()
+        mat.lightingModel = .physicallyBased
+        mat.diffuse.contents = uiColor(0xE2E8F0, alpha: 0.35)
+        mat.roughness.contents = 0.6
+        mat.blendMode = .alpha
+        mat.writesToDepthBuffer = false
+        mat.isDoubleSided = true
+        let membrane = NodeKit.node(GeoCache.plane(3.1, 2.9), mat,
+                                    at: Vec3(x: 0, y: -0.1, z: 0),
+                                    castShadow: false)
+        membrane.eulerAngles = v3(0, .pi / 2, 0)
+        membrane.renderingOrder = 6
+        content.addChildNode(membrane)
+        let tag = LabelKit.plateNode("隔膜 · Li⁺ 穿过", active: true,
+                                     height: 0.26)
+        tag.position = v3(0, 1.72, 0)
+        content.addChildNode(tag)
+    }
+
+    /// 钻进强调粒子布景：身份取自微观粒子规格——
+    /// gasUp 规格 → 其生成侧表面气泡（如铜片表面 H₂↑、阳极 Cl₂↑）；
+    /// precipitate 规格 → 其沉积侧表面长大原子层（如阴极 Cu 沉积）；
+    /// 电化学另加氧化极表面电子沿极板上行至接线柱（接导线方向）。
+    /// 全部共享几何/材质、总数 ≤ 40，全景 opacity=0 不占画面。
+    private func buildAccents() {
+        func side(of text: String) -> Double {
+            if text.contains("阴极") || text.contains("正极")
+                || text.contains("铜") || text.contains("铁片") { return 1 }
+            if text.contains("阳极") || text.contains("负极")
+                || text.contains("锌") { return -1 }
+            return divePlan.isElectroDive ? 1 : 0
+        }
+        let bubbleGeo = GeoCache.sphere(radius: 0.085, segments: 18)
+        let bubbleMat = SCNMaterial()
+        bubbleMat.lightingModel = .physicallyBased
+        bubbleMat.diffuse.contents = uiColor(0xBAE6FD, alpha: 0.45)
+        bubbleMat.roughness.contents = 0.1
+        bubbleMat.blendMode = .alpha
+        bubbleMat.writesToDepthBuffer = false
+        for spec in micro.particles where spec.trajectory == "gasUp" {
+            let specSide = side(of: spec.fromLabel + spec.toLabel)
+            for copy in 0..<9 {
+                let node = NodeKit.node(bubbleGeo, bubbleMat,
+                                        at: Vec3(x: 0, y: 0, z: 0),
+                                        castShadow: false)
+                node.opacity = 0
+                node.renderingOrder = 21
+                if copy == 0, !spec.label.isEmpty {
+                    let tag = LabelKit.plateNode("\(spec.label)↑",
+                                                 active: true, height: 0.19)
+                    tag.position = v3(0, 0.24, 0)
+                    node.addChildNode(tag)
+                }
+                content.addChildNode(node)
+                accents.append(Accent(kind: .bubble, node: node,
+                                      side: specSide,
+                                      seed: Double(copy * 7 + 3) * 0.618,
+                                      offset: Double(copy) / 9))
+            }
+        }
+        let depositGeo = GeoCache.sphere(radius: 0.13, segments: 20)
+        for spec in micro.particles where spec.trajectory == "precipitate" {
+            let both = spec.fromLabel.contains("两极")
+                || spec.toLabel.contains("两极")
+            let sides: [Double] = both ? [-1, 1]
+                : [side(of: spec.fromLabel + spec.toLabel)]
+            let mat = SCNMaterial()
+            mat.lightingModel = .physicallyBased
+            mat.diffuse.contents = spec.uiColorValue
+            mat.roughness.contents = 0.3
+            mat.metalness.contents = 0.7
+            mat.emission.contents = spec.uiColorValue
+            mat.emission.intensity = 0.35
+            for specSide in sides {
+                for copy in 0..<10 {
+                    let node = NodeKit.node(depositGeo, mat,
+                                            at: Vec3(x: 0, y: 0, z: 0),
+                                            castShadow: false)
+                    node.opacity = 0
+                    node.renderingOrder = 21
+                    if copy == 0, !spec.label.isEmpty {
+                        let tag = LabelKit.plateNode(spec.label,
+                                                     active: false,
+                                                     height: 0.19)
+                        tag.position = v3(0, 0.26, 0)
+                        node.addChildNode(tag)
+                    }
+                    content.addChildNode(node)
+                    accents.append(Accent(kind: .deposit, node: node,
+                                          side: specSide,
+                                          seed: Double(copy * 11 + 5) * 0.618,
+                                          offset: Double(copy) / 10))
+                }
+            }
+        }
+        if divePlan.isElectroDive {
+            let electronGeo = GeoCache.sphere(radius: 0.09, segments: 18)
+            let mat = SCNMaterial()
+            mat.lightingModel = .physicallyBased
+            mat.diffuse.contents = uiColor(Chem3D.amberHex)
+            mat.emission.contents = uiColor(Chem3D.amberHex)
+            mat.emission.intensity = 1.2
+            mat.roughness.contents = 0.25
+            for copy in 0..<6 {
+                let node = NodeKit.node(electronGeo, mat,
+                                        at: Vec3(x: 0, y: 0, z: 0),
+                                        castShadow: false)
+                node.opacity = 0
+                node.renderingOrder = 21
+                if copy == 0 {
+                    let tag = LabelKit.plateNode("e⁻", active: true,
+                                                 height: 0.19)
+                    tag.position = v3(0, 0.24, 0)
+                    node.addChildNode(tag)
+                }
+                content.addChildNode(node)
+                // side=-1 表示正常时氧化极（左）；反接时 tick 翻到右极
+                accents.append(Accent(kind: .electron, node: node, side: -1,
+                                      seed: Double(copy * 13 + 1) * 0.618,
+                                      offset: Double(copy) / 6))
+            }
         }
     }
 
@@ -1741,10 +2117,78 @@ final class MicroSceneController: ChemSceneController {
                                         * (running ? 1 : 0.35))
             }
         }
+        tickDiveAccents(running: running)
+    }
+
+    /// 钻进每帧：玻璃/溶液按相机半径淡出（穿壁不切面）、解说牌与
+    /// 强调粒子随 visibility 淡入。强调粒子与主粒子共用 phase：
+    /// 反接相位反向 + 侧别翻转（气泡/沉积/电子换到另一极表面），
+    /// 断开导线 phase 冻结（粒子停在表面，不假装继续反应）。
+    private func tickDiveAccents(running: Bool) {
+        let cam = cameraNode.position
+        let radius = sqrt(Double(cam.x * cam.x + cam.z * cam.z))
+        if diveRig.phase != .idle {
+            glassNode?.opacity = CGFloat(
+                DiveCameraRig.glassFade(horizontalRadius: radius))
+            liquidNode?.opacity = CGFloat(
+                DiveCameraRig.liquidFade(horizontalRadius: radius))
+            // 已钻进自由 orbit 时近裁面随距离动态调整，贴近晶格不切
+            if diveRig.phase == .dived, let camera = cameraNode.camera {
+                let dist = (Vec3(cam) - diveFocus).length
+                camera.zNear = DiveCameraRig.zNear(distance: dist)
+            }
+        }
+        let vis = diveRig.visibility
+        captionNode?.opacity = CGFloat(vis)
+        guard vis > 0.01 || !accents.isEmpty else { return }
+        let flip = (isElectro && reversed) ? -1.0 : 1.0
+        for accent in accents {
+            let side = accent.side * flip
+            let laneY = lane(accent.seed, 7.13)
+            let laneZ = lane(accent.seed, 3.71)
+            switch accent.kind {
+            case .bubble:
+                // 表面成泡 → 长大 → 沿极板上升逸出
+                let t = fract(phase * 0.14 + accent.offset)
+                let x = side == 0 ? lane(accent.seed, 5.37) * 1.1
+                    : side * 1.56
+                accent.node.position = v3(
+                    x + 0.07 * sin(t * 16 + accent.seed * 9),
+                    -1.28 + 2.62 * t, laneZ * 0.62)
+                let s = 0.5 + 0.95 * t
+                accent.node.scale = v3(s, s, s)
+                accent.node.opacity = CGFloat(
+                    vis * min(max(sin(.pi * min(max(t, 0.02), 0.98)), 0.12), 1)
+                        * (running ? 1 : 0.4))
+            case .deposit:
+                // 离子到达表面 → 原子层长大 → 周期溶解重演
+                let t = fract(phase * 0.07 + accent.offset)
+                let grow = t * t * (3 - 2 * t)
+                let x = side == 0 ? lane(accent.seed, 5.37) * 1.2
+                    : side * 1.68
+                accent.node.position = v3(x, laneY * 1.05, laneZ * 0.58)
+                let s = 0.25 + 1.0 * grow
+                accent.node.scale = v3(s, s, s)
+                accent.node.opacity = CGFloat(
+                    vis * (t > 0.92 ? (1 - t) / 0.08 : 1)
+                        * (running ? 1 : 0.55))
+            case .electron:
+                // 电子自氧化极表面沿极板上行至接线柱（导线方向离开）
+                let t = fract(phase * 0.20 + accent.offset)
+                accent.node.position = v3(side * 1.96,
+                                          -1.30 + 2.88 * t, 0.60)
+                accent.node.opacity = CGFloat(
+                    vis * min(max(sin(.pi * min(max(t, 0.02), 0.98)), 0.15), 1)
+                        * (running ? 1 : 0.25))
+            }
+        }
     }
 }
 
 /// 微观世界 SwiftUI 封装（离屏暂停、60 帧封顶由 Chem3D.configure 保证）
+/// 钻进：过渡中接管手势（allowsCameraControl=false），结束后恢复自由
+/// 视角且 orbit 中心切到电极表面焦点；3D 电极标签牌可点钻进。
+/// dive 参数全有默认值，全屏等旧入口签名不变、行为不变。
 struct MicroScene3DView: UIViewRepresentable {
     var micro: DiyMicro
     var isElectro: Bool
@@ -1753,10 +2197,37 @@ struct MicroScene3DView: UIViewRepresentable {
     var speed: Double = 1
     var resetToken: Int = 0
     var isActive: Bool = true
+    var diveTarget: DiveTarget? = nil
+    var divePlan: DivePlan? = nil
+    var onDivePhaseChange: ((DivePhase) -> Void)? = nil
+    var onDiveLabelTap: ((DiveTarget) -> Void)? = nil
 
-    final class Coordinator {
+    final class Coordinator: NSObject {
         var controller: MicroSceneController?
         var microKey: String?
+        weak var sceneView: SCNView?
+        var appliedPhase: DivePhase?
+        var onDiveLabelTap: ((DiveTarget) -> Void)?
+        var diveTargets: [DiveTarget] = []
+
+        /// 点按 3D 电极标签牌钻进：投影标签世界坐标到屏幕，
+        /// 落在 76pt 内即命中（拖动 orbit 不触发 tap，不打架）
+        @objc func handleTap(_ gesture: UITapGestureRecognizer) {
+            guard let view = sceneView,
+                  controller?.diveRig.isTransitioning != true else { return }
+            let point = gesture.location(in: view)
+            for target in diveTargets {
+                guard let label = target.labelPosition else { continue }
+                let projected = view.projectPoint(v3(label))
+                guard projected.z > 0, projected.z < 1 else { continue }
+                let dx = Double(projected.x) - Double(point.x)
+                let dy = Double(projected.y) - Double(point.y)
+                if dx * dx + dy * dy < 76 * 76 {
+                    onDiveLabelTap?(target)
+                    return
+                }
+            }
+        }
     }
     func makeCoordinator() -> Coordinator { Coordinator() }
 
@@ -1765,38 +2236,98 @@ struct MicroScene3DView: UIViewRepresentable {
     }
 
     func makeUIView(context: Context) -> SCNView {
-        let controller = MicroSceneController(micro: micro, isElectro: isElectro)
+        let controller = MicroSceneController(micro: micro,
+                                              isElectro: isElectro,
+                                              divePlan: divePlan)
         context.coordinator.controller = controller
         context.coordinator.microKey = microKey
         let view = SCNView()
         Chem3D.configure(view, stage: controller.stage, interactive: true,
                          antialiasing: .multisampling2X)
         view.delegate = controller
+        context.coordinator.sceneView = view
+        let tap = UITapGestureRecognizer(
+            target: context.coordinator,
+            action: #selector(Coordinator.handleTap(_:)))
+        view.addGestureRecognizer(tap)
+        wireDiveCallback(controller: controller, view: view,
+                         coordinator: context.coordinator)
         return view
     }
     func updateUIView(_ view: SCNView, context: Context) {
         var controller = context.coordinator.controller
         if controller == nil || context.coordinator.microKey != microKey {
-            controller = MicroSceneController(micro: micro, isElectro: isElectro)
+            controller = MicroSceneController(micro: micro,
+                                              isElectro: isElectro,
+                                              divePlan: divePlan)
             context.coordinator.controller = controller
             context.coordinator.microKey = microKey
+            context.coordinator.appliedPhase = nil
             Chem3D.configure(view, stage: controller!.stage, interactive: true,
                              antialiasing: .multisampling2X)
             view.delegate = controller
+            wireDiveCallback(controller: controller!, view: view,
+                             coordinator: context.coordinator)
         }
         guard let controller else { return }
+        context.coordinator.onDiveLabelTap = onDiveLabelTap
+        context.coordinator.diveTargets = (divePlan?.infos ?? [])
+            .map(\.target)
         controller.apply(reversed: electroReversed,
                          wireConnected: wireConnected, speed: speed,
-                         resetToken: resetToken)
+                         resetToken: resetToken, diveTarget: diveTarget)
+        Self.applyDiveCameraControl(view: view, controller: controller,
+                                    coordinator: context.coordinator)
         view.isPlaying = isActive
         view.rendersContinuously = isActive
     }
+
+    /// 阶段变化（过渡结束在 renderer 线程触发）→ 主线程恢复/禁用手势
+    /// 并回调 SwiftUI 同步按钮状态；弱引用避免控制器↔协调器循环
+    private func wireDiveCallback(controller: MicroSceneController,
+                                  view: SCNView,
+                                  coordinator: Coordinator) {
+        let phaseCallback = onDivePhaseChange
+        controller.onDivePhaseChanged = { [weak coordinator, weak view] phase in
+            if let view, let controller = coordinator?.controller {
+                MicroScene3DView.applyDiveCameraControl(
+                    view: view, controller: controller,
+                    coordinator: coordinator)
+            }
+            phaseCallback?(phase)
+        }
+    }
+
+    /// 手势接管与 orbit 中心：过渡中禁用相机控制；已钻进 orbit 绕
+    /// 表面焦点（距离 1.2...8 防穿板/丢失）；全景恢复原点与宽距离
+    private static func applyDiveCameraControl(view: SCNView,
+                                        controller: MicroSceneController,
+                                        coordinator: Coordinator?) {
+        let phase = controller.diveRig.phase
+        view.allowsCameraControl = !controller.diveRig.isTransitioning
+        guard coordinator?.appliedPhase != phase else { return }
+        coordinator?.appliedPhase = phase
+        let focus = phase == .dived
+            ? (controller.diveRig.target?.focus ?? Vec3(x: 0, y: 0, z: 0))
+            : Vec3(x: 0, y: 0, z: 0)
+        view.defaultCameraController.target = v3(focus)
+        view.defaultCameraController.minimumDistance =
+            phase == .dived ? 1.2 : 2.5
+        view.defaultCameraController.maximumDistance =
+            phase == .dived ? 8 : 20
+    }
+
     static func dismantleUIView(_ view: SCNView, coordinator: Coordinator) {
+        // 离开页面释放场景：取消钻进过渡、断回调、停渲染
+        coordinator.controller?.diveRig.cancel()
+        coordinator.controller?.onDivePhaseChanged = nil
         view.isPlaying = false
         view.rendersContinuously = false
         view.delegate = nil
         view.scene = nil
         view.pointOfView = nil
         coordinator.controller = nil
+        coordinator.sceneView = nil
+        coordinator.onDiveLabelTap = nil
     }
 }
