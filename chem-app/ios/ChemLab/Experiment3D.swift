@@ -64,24 +64,53 @@ func buildSceneComponents(_ item: Experiment) -> [SceneComponent] {
     let kinds = names.map(apparatusKind)
     let vesselKinds: [ApparatusKind] = [.beaker, .conical, .roundFlask, .distillFlask, .cell, .testTube, .gasJar, .volumetric]
     let mainIdx = kinds.firstIndex(where: { vesselKinds.contains($0) }) ?? 0
+    // 电化学组装式布局（对标参考：装置居中、电极插进溶液、仪表在后上方、导线相连，
+    // 其余试剂退到侧后方，不再沿台面散布）
+    let isElectro = kinds.contains(.electrode)
+        && (kinds.contains(.meter) || kinds.contains(.power) || kinds.contains(.cell))
     var comps: [SceneComponent] = []
+    if isElectro {
+        var electrodeSlot = 0, sideSlot = 0
+        for (i, name) in names.enumerated() {
+            switch kinds[i] {
+            case _ where i == mainIdx:
+                comps.append(.init(id: i, name: name, kind: kinds[i],
+                                   pos: Vec3(x: 0, y: -1.45, z: 0.25), scale: 1.55, isMain: true))
+            case .electrode:
+                let x = electrodeSlot == 0 ? -0.58 : 0.58
+                comps.append(.init(id: i, name: name, kind: kinds[i],
+                                   pos: Vec3(x: x, y: -1.30, z: 0.25), scale: 1.02, isMain: false))
+                electrodeSlot += 1
+            case .meter, .power:
+                comps.append(.init(id: i, name: name, kind: kinds[i],
+                                   pos: Vec3(x: 0, y: -0.15, z: -1.55), scale: 1.05, isMain: false))
+            case .tube, .wire:
+                comps.append(.init(id: i, name: name, kind: kinds[i],
+                                   pos: Vec3(x: 0, y: -1.45, z: -2.2), scale: 0.01, isMain: false))
+            default:
+                let x = sideSlot % 2 == 0 ? -2.55 : 2.55
+                comps.append(.init(id: i, name: name, kind: kinds[i],
+                                   pos: Vec3(x: x, y: -1.45, z: -0.75 - Double(sideSlot / 2) * 0.7),
+                                   scale: 0.78, isMain: false))
+                sideSlot += 1
+            }
+        }
+        return comps
+    }
     var slot = 0
     let others = max(names.count - 1, 1)
     for (i, name) in names.enumerated() {
         if i == mainIdx {
             comps.append(SceneComponent(id: i, name: name, kind: kinds[i],
-                                        pos: Vec3(x: -0.55, y: -1.45, z: 0.15), scale: 1.25, isMain: true))
+                                        pos: Vec3(x: -0.35, y: -1.45, z: 0.2), scale: 1.42, isMain: true))
         } else {
-            // 其余仪器沿实验台弧线排布（后排略高、错开深度，避免遮挡主反应器）
             let t = others <= 1 ? 0.5 : Double(slot) / Double(others - 1)
-            let x = -3.1 + t * 6.4
+            let x = -2.7 + t * 5.6
             let back = slot % 2 == 0
-            let z = back ? -1.15 : 0.95
-            let y = -1.45 + (back ? 0.12 : 0)
-            // 主反应器附近留空
-            let adjX = abs(x + 0.55) < 1.15 ? x + (x < -0.55 ? -1.15 : 1.15) : x
+            let adjX = abs(x + 0.35) < 1.25 ? x + (x < -0.35 ? -1.25 : 1.25) : x
             comps.append(SceneComponent(id: i, name: name, kind: kinds[i],
-                                        pos: Vec3(x: adjX, y: y, z: z), scale: 0.82, isMain: false))
+                                        pos: Vec3(x: adjX, y: -1.45, z: back ? -1.05 : 0.85),
+                                        scale: 0.76, isMain: false))
             slot += 1
         }
     }

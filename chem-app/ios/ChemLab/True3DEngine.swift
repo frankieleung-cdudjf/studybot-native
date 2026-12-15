@@ -175,14 +175,15 @@ enum Chem3D {
         }
         if name == "glass" {
             // 双壁玻璃：低粗糙 PBR + 透明度 + 环境反射近似折射/菲涅尔
-            m.transparency = 0.13
+            m.transparency = 0.16
+            m.multiply.contents = uiColor(0xA8C4CE)
             m.blendMode = .alpha
             m.isDoubleSided = true
             m.writesToDepthBuffer = false
             m.fresnelExponent = 1.6
             if let env = environmentImage {
                 m.reflective.contents = env
-                m.reflective.intensity = 0.9
+                m.reflective.intensity = 0.55
             }
             m.clearCoat.contents = 1.0
             m.clearCoatRoughness.contents = 0.06
@@ -244,7 +245,7 @@ enum Chem3D {
     }
 
     /// 液体材质（每件仪器独立实例：颜色/液面随进度动画）
-    static func liquidMaterial(_ hex: UInt32, alpha: CGFloat = 0.86) -> SCNMaterial {
+    static func liquidMaterial(_ hex: UInt32, alpha: CGFloat = 0.46) -> SCNMaterial {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
         m.diffuse.contents = uiColor(hex, alpha: alpha)
@@ -253,7 +254,7 @@ enum Chem3D {
         m.transparency = alpha
         m.blendMode = .alpha
         m.emission.contents = uiColor(hex)
-        m.emission.intensity = 0.12
+        m.emission.intensity = 0.04
         // 液体体积感：清漆液面高光 + 环境反射，半透明里仍有厚度
         m.clearCoat.contents = 1.0
         m.clearCoatRoughness.contents = 0.05
@@ -307,7 +308,7 @@ enum Chem3D {
         let scene = SCNScene()
         if let env = environmentImage {
             scene.lightingEnvironment.contents = env
-            scene.lightingEnvironment.intensity = 0.95
+            scene.lightingEnvironment.intensity = 0.78
         }
         // CG 舞台背景：深海渐变 + 中央辉光（景深感），IBL 只负责照明反射
         scene.background.contents = stageBackgroundTexture(hex: backgroundHex)
@@ -325,10 +326,10 @@ enum Chem3D {
         camera.zNear = 0.1
         camera.zFar = 80
         camera.wantsHDR = RenderSettings.shared.hdrEnabled
-        camera.exposureOffset = 0.05
+        camera.exposureOffset = -0.08
         camera.minimumExposure = -0.6
         camera.maximumExposure = 1.4
-        camera.bloomIntensity = RenderSettings.shared.hdrEnabled ? 0.42 : 0
+        camera.bloomIntensity = RenderSettings.shared.hdrEnabled ? 0.26 : 0
         camera.bloomThreshold = 0.75
         camera.bloomBlurRadius = 7
         camera.vignettingIntensity = 0.34
@@ -342,7 +343,7 @@ enum Chem3D {
         // 主光：方向光 + shadow map
         let key = SCNLight()
         key.type = .directional
-        key.intensity = 1420
+        key.intensity = 1120
         key.color = uiColor(0xFFF2E0)
         key.castsShadow = RenderSettings.shared.effectiveShadows
         key.shadowMode = .deferred
@@ -364,7 +365,7 @@ enum Chem3D {
         // 补光（冷色，无阴影）+ 轮廓光
         let fill = SCNLight()
         fill.type = .directional
-        fill.intensity = 430
+        fill.intensity = 290
         fill.color = uiColor(0xBFE8FF)
         let fillNode = SCNNode()
         fillNode.light = fill
@@ -374,7 +375,7 @@ enum Chem3D {
 
         let rim = SCNLight()
         rim.type = .directional
-        rim.intensity = 690
+        rim.intensity = 520
         rim.color = uiColor(0x9FF5E2)
         let rimNode = SCNNode()
         rimNode.light = rim

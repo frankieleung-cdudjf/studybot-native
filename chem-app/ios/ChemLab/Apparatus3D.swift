@@ -18,7 +18,7 @@ final class LiquidHandle {
     private var lastFillQ = -1
     private(set) var fill: Double = 0.55
 
-    init(hex: UInt32, alpha: CGFloat = 0.86) {
+    init(hex: UInt32, alpha: CGFloat = 0.48) {
         material = Chem3D.liquidMaterial(hex, alpha: alpha)
         node.castsShadow = false
         node.renderingOrder = 6
@@ -312,7 +312,7 @@ final class ApparatusBuilder {
     }
     @discardableResult
     func liquid(interior: [(Double, Double)], maxLevel: Double, hex: UInt32,
-                alpha: CGFloat = 0.86, parent: SCNNode? = nil,
+                alpha: CGFloat = 0.48, parent: SCNNode? = nil,
                 fill: Double = 0.55) -> LiquidHandle {
         let handle = LiquidHandle(hex: hex, alpha: alpha)
         handle.configureLathe(interior: interior, maxLevel: maxLevel)
@@ -498,7 +498,7 @@ extension ApparatusBuilder {
         build.height = spec.labelHeight
 
         let (mainHex, mainAlpha) = comp.isMain
-            ? (liquidHex, CGFloat(0.86))
+            ? (liquidHex, CGFloat(0.48))
             : reagentColor(name, fallback: liquidHex)
         switch comp.kind {
         case .beaker:
@@ -712,7 +712,7 @@ extension ApparatusBuilder {
             lathe([(0.36, 0.30), (0.24, 0.42), (0.001, 0.48)],
                   color(liquidHex, roughness: 0.95), parent: g)
         case .cell:
-            let liquidHandle = LiquidHandle(hex: liquidHex, alpha: 0.78)
+            let liquidHandle = LiquidHandle(hex: liquidHex, alpha: 0.48)
             liquidHandle.configureBox(baseY: 0.06, width: 0.94, depth: 0.94,
                                       maxHeight: 0.84)
             liquidHandle.setFill(0.72, force: true)
@@ -738,7 +738,7 @@ extension ApparatusBuilder {
         lathe([(0.001, 0), (r - 0.08, 0), (r - 0.02, 0.05), (r, 0.14), (r, h - 0.06),
                (r + 0.045, h), (r - 0.055, h), (r - 0.06, h - 0.10), (r - 0.06, 0.12),
                (r - 0.12, 0.075), (0.001, 0.075)], glass, parent: g, shadow: false)
-        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.86))
+        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.48))
                                        : reagentColor(name, fallback: liquidHex)
         liquid(interior: [(r - 0.085, 0.085), (r - 0.085, h - 0.12)],
                maxLevel: h - 0.18, hex: hex, alpha: alpha, parent: g)
@@ -765,7 +765,7 @@ extension ApparatusBuilder {
         build.height = h + 0.15
     }
 
-    func testTubeGroup(liquidHex hex: UInt32, alpha: CGFloat = 0.86) -> SCNNode {
+    func testTubeGroup(liquidHex hex: UInt32, alpha: CGFloat = 0.48) -> SCNNode {
         let g = SCNNode()
         var profile: [(Double, Double)] = []
         for i in 0...8 {  // 外壁圆底
@@ -803,7 +803,7 @@ extension ApparatusBuilder {
                                     color(0x6B4A2B, roughness: 0.85),
                                     at: Vec3(x: 0, y: 0.665, z: 0)))
         hole.eulerAngles = v3(.pi / 2, 0, 0)
-        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.86))
+        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.48))
                                        : reagentColor(name, fallback: liquidHex)
         let tube = testTubeGroup(liquidHex: hex, alpha: alpha)
         tube.position = v3(0, 0.14, 0)
@@ -820,7 +820,7 @@ extension ApparatusBuilder {
         lathe([(0.001, 0), (0.60, 0), (0.68, 0.06), (0.68, 0.14), (0.30, 1.08),
                (0.30, 1.46), (0.345, 1.54), (0.25, 1.54), (0.25, 1.10),
                (0.60, 0.16), (0.52, 0.08), (0.001, 0.08)], glass, parent: g, shadow: false)
-        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.86))
+        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.48))
                                        : reagentColor(name, fallback: liquidHex)
         liquid(interior: [(0.56, 0.09), (0.58, 0.18), (0.40, 0.78), (0.26, 1.06)],
                maxLevel: 0.92, hex: hex, alpha: alpha, parent: g)
@@ -846,7 +846,7 @@ extension ApparatusBuilder {
             profile.append((max(rIn * sin(t), 0.001), cy - rIn * cos(t) + 0.10))
         }
         lathe(profile, glass, parent: g, shadow: false)
-        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.86))
+        let (hex, alpha) = comp.isMain ? (liquidHex, CGFloat(0.48))
                                        : reagentColor(name, fallback: liquidHex)
         liquid(interior: [(0.28, 0.18), (0.52, 0.38), (0.58, 0.66), (0.48, 0.98)],
                maxLevel: 0.95, hex: hex, alpha: alpha, parent: g)
@@ -1545,7 +1545,7 @@ extension ApparatusBuilder {
                         parent: g, chamfer: 0.03)
         shell.castsShadow = false
         shell.renderingOrder = 10
-        let liquidHandle = LiquidHandle(hex: liquidHex, alpha: 0.78)
+        let liquidHandle = LiquidHandle(hex: liquidHex, alpha: 0.48)
         liquidHandle.configureBox(baseY: 0.07, width: 1.40, depth: 0.86, maxHeight: 1.05)
         liquidHandle.setFill(0.72, force: true)
         add(liquidHandle.node, to: g)
@@ -1601,21 +1601,16 @@ extension ApparatusBuilder {
             build.height = 1.0
             return
         }
-        // 电极板插入小烧杯
-        lathe([(0.001, 0), (0.42, 0), (0.47, 0.05), (0.47, 0.85), (0.50, 0.91),
-               (0.41, 0.91), (0.41, 0.12), (0.001, 0.07)], glass, shadow: false)
-        let (hex, alpha) = reagentColor(name, fallback: liquidHex)
-        liquid(interior: [(0.39, 0.08), (0.39, 0.82)], maxLevel: 0.78,
-               hex: hex, alpha: alpha)
+        // 电极板本体（插入主反应器溶液，不再自带小烧杯造成套娃）
         let plateMat: SCNMaterial = name.contains("铜") ? copper
             : name.contains("锌") ? zinc
             : name.contains("石墨") ? color(0x27272A, roughness: 0.55, metalness: 0.3)
             : name.contains("镁") ? color(0xD6DEE6, roughness: 0.35, metalness: 0.9)
             : iron
-        let plate = box(Vec3(x: 0.42, y: 1.45, z: 0.09), plateMat, at: Vec3(x: 0, y: 0.95, z: 0))
-        plate.eulerAngles = v3(0, 0.35, 0.05)
-        box(Vec3(x: 0.20, y: 0.14, z: 0.20), iron, at: Vec3(x: 0, y: 1.72, z: 0))
-        sphere(0.075, color(0xDC2626, roughness: 0.4), at: Vec3(x: 0, y: 1.86, z: 0))
+        let plate = box(Vec3(x: 0.46, y: 1.85, z: 0.08), plateMat, at: Vec3(x: 0, y: 1.02, z: 0), chamfer: 0.015)
+        plate.eulerAngles = v3(0, 0.18, 0)
+        box(Vec3(x: 0.16, y: 0.22, z: 0.16), iron, at: Vec3(x: 0, y: 2.02, z: 0))
+        sphere(0.065, color(0xDC2626, roughness: 0.4), at: Vec3(x: 0, y: 2.18, z: 0))
         build.height = 2.1
     }
 
