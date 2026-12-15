@@ -319,7 +319,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             }
                             if (file != null) {
                                 Button(
-                                    onClick = { onNavigate("pdf?path=${Uri.encode(file.absolutePath)}") },
+                                    onClick = { file?.let { onNavigate("pdf?path=${Uri.encode(it.absolutePath)}") } },
                                     modifier = Modifier.height(44.dp).padding(end = 6.dp)
                                 ) { Text("预览") }
                                 TextButton(
