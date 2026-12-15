@@ -13,6 +13,14 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
     var defaultAzimuth = 0.42
     var defaultElevation = 0.34
     var defaultDistance = 11.5
+    // 慢工线 C：原型预设 FOV/焦点/内容包围盒。宽高比自适应只调 FOV
+    // 不抢相机位置：macOS 宽窗口收窄 FOV 保装置占比、竖屏手机放宽
+    // FOV 防横向裁切，鼠标/触摸 orbit 位置不受窗口缩放打扰。
+    var defaultFOV = 40.0
+    var defaultFocus = Vec3(x: 0, y: 0, z: 0)
+    var contentHalfWidth = 3.1
+    var contentHalfHeight = 1.85
+    private var lastAspect = 0.0
     var autoRotate = false
     var rotateNode: SCNNode?
     private var lastTime: Double = 0
@@ -32,8 +40,58 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
         rotateNode = stage.world
     }
     func placeDefaultCamera() {
-        Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
-                           elevation: defaultElevation, distance: defaultDistance)
+        placeCamera(azimuth: defaultAzimuth, elevation: defaultElevation,
+                    distance: defaultDistance)
+        cameraNode.camera?.fieldOfView = CGFloat(defaultFOV)
+    }
+    /// 球面放置 + 朝向预设焦点（装置重心不在原点时构图不偏）
+    func placeCamera(azimuth: Double, elevation: Double, distance: Double,
+                     animated: Bool = false) {
+        let offset = Vec3(
+            x: distance * cos(elevation) * sin(azimuth),
+            y: distance * sin(elevation),
+            z: distance * cos(elevation) * cos(azimuth))
+        let apply = { [self] in
+            cameraNode.position = v3(defaultFocus + offset)
+            cameraNode.look(at: v3(defaultFocus))
+        }
+        if animated {
+            SCNTransaction.begin()
+            SCNTransaction.animationDuration = 0.55
+            SCNTransaction.animationTimingFunction =
+                CAMediaTimingFunction(name: .easeInEaseOut)
+            apply()
+            SCNTransaction.commit()
+        } else { apply() }
+    }
+    /// 宽高比自适应 FOV：以 aspect 1.15 为构图基准，FOV 随宽高比
+    /// 反向补偿并夹在 [30, 48]；同时按内容包围盒校验横向是否裁切，
+    /// 裁切风险时再放宽。钻进过渡中不干预（FOV 呼吸归钻进状态机）。
+    func adaptFOV(aspect: Double) {
+        guard aspect > 0.2, abs(aspect - lastAspect) > 0.02,
+              diveRig.phase == .idle else { return }
+        lastAspect = aspect
+        let base = tan(defaultFOV * .pi / 360)
+        var fov = 2 * atan(base * sqrt(1.15 / aspect)) * 180 / .pi
+        // 横向半视宽须容纳内容半宽（留 6% 边距）
+        let needTan = contentHalfWidth * 1.06
+            / max(defaultDistance * aspect, 0.1)
+        let needFOV = 2 * atan(needTan) * 180 / .pi
+        fov = min(max(max(fov, needFOV), 30), 48)
+        cameraNode.camera?.fieldOfView = CGFloat(fov)
+        // 窄窗口（竖屏手机）FOV 夹到上限仍裁横向时，只拉远不推近：
+        // 保留当前 orbit 方位/俯角把全链/全装置收进画面；宽窗口
+        // required 更小则不动相机，macOS 鼠标缩放不被抢。
+        let required = contentHalfWidth * 1.06
+            / max(tan(fov * .pi / 360) * aspect, 0.1)
+        let rel = Vec3(cameraNode.position) - defaultFocus
+        let current = max(rel.length, 0.001)
+        if required > current * 1.03 {
+            let azimuth = atan2(rel.x, rel.z)
+            let elevation = asin(min(max(rel.y / current, -1), 1))
+            placeCamera(azimuth: azimuth, elevation: elevation,
+                        distance: min(required, defaultDistance * 1.6))
+        }
     }
     // MARK: 钻进相机（推近穿玻璃 → 表面 orbit → 返回宏观）
 
@@ -45,10 +103,11 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
     func overviewDivePose() -> DivePose {
         let d = defaultDistance
         return DivePose(
-            position: Vec3(x: d * cos(defaultElevation) * sin(defaultAzimuth),
-                           y: d * sin(defaultElevation),
-                           z: d * cos(defaultElevation) * cos(defaultAzimuth)),
-            focus: Vec3(x: 0, y: 0, z: 0))
+            position: defaultFocus + Vec3(
+                x: d * cos(defaultElevation) * sin(defaultAzimuth),
+                y: d * sin(defaultElevation),
+                z: d * cos(defaultElevation) * cos(defaultAzimuth)),
+            focus: defaultFocus)
     }
     /// 应用钻进位姿：位置 + 朝向焦点 + 近裁面动态调整 + FOV 呼吸
     /// （过渡中段略放大营造推近速度感，落点恢复 40° 不晕）
@@ -80,21 +139,21 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
             appliedResetToken = resetToken
             appliedZoom = zoom
             if !first {
-                Chem3D.placeCamera(cameraNode, azimuth: defaultAzimuth,
-                                   elevation: defaultElevation,
-                                   distance: defaultDistance / max(zoom, 0.2),
-                                   animated: true)
+                placeCamera(azimuth: defaultAzimuth,
+                            elevation: defaultElevation,
+                            distance: defaultDistance / max(zoom, 0.2),
+                            animated: true)
                 return
             }
         }
         if appliedZoom != zoom {
             appliedZoom = zoom
-            let p = cameraNode.position
-            let dist = sqrt(Double(p.x * p.x + p.y * p.y + p.z * p.z))
-            let azimuth = atan2(Double(p.x), Double(p.z))
-            let elevation = asin(min(max(Double(p.y) / max(dist, 0.001), -1), 1))
-            Chem3D.placeCamera(cameraNode, azimuth: azimuth, elevation: elevation,
-                               distance: defaultDistance / max(zoom, 0.2))
+            let rel = Vec3(cameraNode.position) - defaultFocus
+            let dist = max(rel.length, 0.001)
+            let azimuth = atan2(rel.x, rel.z)
+            let elevation = asin(min(max(rel.y / dist, -1), 1))
+            placeCamera(azimuth: azimuth, elevation: elevation,
+                        distance: defaultDistance / max(zoom, 0.2))
         }
     }
     func renderer(_ renderer: SCNSceneRenderer, updateAtTime time: TimeInterval) {
@@ -107,7 +166,13 @@ class ChemSceneController: NSObject, SCNSceneRendererDelegate {
         // 结束瞬间通知 SwiftUI 恢复手势并把 orbit 中心切到表面
         if diveRig.isTransitioning, let pose = diveRig.update(dt: dt) {
             applyDivePose(pose)
-            if !diveRig.isTransitioning { notifyDivePhase() }
+            if !diveRig.isTransitioning {
+                notifyDivePhase()
+                // 钻进 FOV 呼吸结束，恢复宽高比自适应 FOV
+                let aspect = lastAspect
+                lastAspect = 0
+                adaptFOV(aspect: aspect)
+            }
         }
         tick(time: time, dt: dt)
     }
@@ -235,6 +300,16 @@ final class ExperimentSceneController: ChemSceneController {
     private var wireConnected = true
     private var gasMolecules: [SCNNode] = []
     private var gasPath: [Vec3] = []
+    // 慢工线 C 动画状态：指针弹簧 / 阴极附着气泡 / 气泡区 / 基准缩放
+    private var needlePivot: SCNNode?
+    private var needleAngle = Double.pi / 2   // 零位（指向左）
+    private var needleVelocity = 0.0
+    private var needleTarget = Double.pi / 2
+    private var cathodeBubbles: [(node: SCNNode, seed: Double,
+                                   home: Vec3)] = []
+    private var bubbleZoneSystems: [(SCNParticleSystem, CGFloat)] = []
+    private var baseScales: [Int: Vec3] = [:]
+    private var electronHalos: [SCNNode] = []
     private var beamNode: SCNNode?
     private var sparkLight: SCNNode?
     private var progress = 0.15
@@ -279,6 +354,10 @@ final class ExperimentSceneController: ChemSceneController {
         defaultAzimuth = assembly.cameraAzimuth
         defaultElevation = assembly.cameraElevation
         defaultDistance = assembly.cameraDistance
+        defaultFOV = assembly.cameraFOV
+        defaultFocus = assembly.cameraFocus
+        contentHalfWidth = assembly.contentHalfWidth
+        contentHalfHeight = assembly.contentHalfHeight
         for i in comps.indices {
             if let p = assembly.placements[comps[i].id] {
                 comps[i].pos = p.pos
@@ -293,6 +372,7 @@ final class ExperimentSceneController: ChemSceneController {
             if let p = assembly.placements[comp.id] {
                 let xyz = p.resolvedScaleXYZ
                 b.root.scale = v3(xyz.x, xyz.y, xyz.z)
+                baseScales[comp.id] = xyz
                 b.root.eulerAngles = v3(p.pitch, p.yaw, p.roll)
                 b.root.isHidden = p.hidden
             }
@@ -321,8 +401,14 @@ final class ExperimentSceneController: ChemSceneController {
         for label in assembly.labels {
             guard let comp = comps.first(where: { $0.id == label.compId })
             else { continue }
-            addLabelPlate(text: comp.name, compId: comp.id,
+            let text = assembly.placements[comp.id]?.labelText ?? comp.name
+            addLabelPlate(text: text, compId: comp.id,
                           anchor: label.anchor, plate: label.plate)
+        }
+        // 考点标注牌（长进短出/正负极/尾气吸收，与标签同显隐）
+        for callout in assembly.callouts {
+            addLabelPlate(text: callout.text, compId: -1,
+                          anchor: callout.anchor, plate: callout.plate)
         }
         // 无高亮圆环/圆弧：当前仪器只靠材质辉光平滑淡入淡出指示
         highlightWeights = Array(repeating: 0, count: builds.count)
@@ -343,7 +429,10 @@ final class ExperimentSceneController: ChemSceneController {
             flowParticles.append(s)
         }
         buildConnections(comps: comps)
-        buildPhenomenon()
+        if !assembly.anim.customPhenomenon { buildPhenomenon() }
+        buildBubbleZones()
+        buildNeedle()
+        buildCathodeBubbles()
         buildElectroFlow()
     }
 
@@ -419,7 +508,7 @@ final class ExperimentSceneController: ChemSceneController {
         // 气体分子沿导管真路径流动
         if assembly.gasPath.count > 2 {
             gasPath = GeoCache.catmullRom(assembly.gasPath, perSegment: 16)
-            for _ in 0..<9 {
+            for _ in 0..<assembly.anim.gasCount {
                 let s = NodeKit.node(GeoCache.sphere(radius: 0.075, segments: 24),
                                      Chem3D.clone(Chem3D.colorMaterial(
                                         config.colorEnd, roughness: 0.3, emissive: 0.7)),
@@ -551,19 +640,141 @@ final class ExperimentSceneController: ChemSceneController {
     }
     private var liquidHexNow: UInt32 { lerpHex(config.colorStart, config.colorEnd, progress) }
 
+    /// 气泡区粒子：长管口/发生器/尾气瓶内生成→加速上升→液面破裂
+    /// （寿命=上升高/平均速度，粒子恰在液面消失，不穿出液面）
+    private func buildBubbleZones() {
+        for zone in assembly.bubbleZones {
+            var spec = ParticleKit.Spec()
+            spec.birthRate = CGFloat(zone.rate)
+            spec.velocity = 0.55
+            spec.velocityVariation = 0.22
+            spec.acceleration = SCNVector3(0, 0.85, 0)
+            // 匀加速上升距离 riseHeight 的时间解（v0=0.55, a=0.85）
+            let v0 = 0.55, a = 0.85
+            spec.lifeSpan = CGFloat((sqrt(v0 * v0 + 2 * a * zone.riseHeight)
+                                     - v0) / a)
+            spec.spreading = 16
+            spec.size = CGFloat(zone.size)
+            spec.sizeVariation = CGFloat(zone.size * 0.55)
+            spec.color = UIColor.white.withAlphaComponent(0.92)
+            spec.image = ParticleKit.bubble()
+            spec.emitterRadius = zone.radius
+            let system = ParticleKit.system(spec)
+            let node = SCNNode()
+            node.position = v3(zone.center)
+            node.addParticleSystem(system)
+            content.addChildNode(node)
+            bubbleZoneSystems.append((system, CGFloat(zone.rate)))
+        }
+    }
+
+    /// 指针表真指针：表盘贴图烘焙指针由重绘表盘面覆盖（同刻度无指针，
+    /// 动画层叠加不动模型资产），指针节点绕表盘中心弹簧偏转。
+    /// 表盘面局部坐标源自 Apparatus3D.buildMeter：面心 (0,0.86,0.34)
+    /// 尺寸 0.78×0.50，贴图中心 (170,180.4)/340×220 → 枢轴 (0,0.70)。
+    private func buildNeedle() {
+        guard let meterId = assembly.anim.needleMeterId,
+              let meter = builds.first(where: { $0.comp.id == meterId }),
+              !meter.comp.name.contains("pH") else { return }
+        let tex = LabelKit.texture("meter-dial-clean", size: CGSize(width: 340, height: 220)) { _, size in
+            uiColor(0xE0F7FA).setFill()
+            UIBezierPath(roundedRect: CGRect(origin: .zero, size: size),
+                         cornerRadius: 18).fill()
+            let center = CGPoint(x: size.width / 2, y: size.height * 0.82)
+            for i in 0...10 {
+                let a = Double.pi * (1 - Double(i) / 10)
+                let r1: CGFloat = 118, r2: CGFloat = i % 5 == 0 ? 92 : 104
+                let path = UIBezierPath()
+                path.move(to: CGPoint(x: center.x + CGFloat(cos(a)) * r1,
+                                      y: center.y - CGFloat(sin(a)) * r1))
+                path.addLine(to: CGPoint(x: center.x + CGFloat(cos(a)) * r2,
+                                         y: center.y - CGFloat(sin(a)) * r2))
+                uiColor(0x334155).setStroke()
+                path.lineWidth = i % 5 == 0 ? 5 : 3
+                path.stroke()
+            }
+        }
+        let faceMat = SCNMaterial()
+        faceMat.lightingModel = .physicallyBased
+        faceMat.diffuse.contents = tex
+        faceMat.roughness.contents = 0.22
+        faceMat.emission.contents = tex
+        faceMat.emission.intensity = 0.45
+        let face = NodeKit.node(GeoCache.plane(0.78, 0.50), faceMat,
+                                at: Vec3(x: 0, y: 0.86, z: 0.346),
+                                castShadow: false)
+        meter.root.addChildNode(face)
+        // 指针：枢轴节点 + 针体（指向 +Y，rotation.z=π/2 为零位左偏）
+        let pivot = SCNNode()
+        pivot.position = v3(0, 0.70, 0.362)
+        pivot.eulerAngles = v3(0, 0, needleAngle)
+        let needleMat = Chem3D.clone(Chem3D.colorMaterial(
+            0xDC2626, roughness: 0.4, emissive: 0.35))
+        let needle = NodeKit.node(
+            GeoCache.box(0.022, 0.30, 0.012, chamfer: 0.004), needleMat,
+            at: Vec3(x: 0, y: 0.115, z: 0), castShadow: false)
+        pivot.addChildNode(needle)
+        let tail = NodeKit.node(
+            GeoCache.box(0.030, 0.075, 0.012, chamfer: 0.004), needleMat,
+            at: Vec3(x: 0, y: -0.038, z: 0), castShadow: false)
+        pivot.addChildNode(tail)
+        let hub = NodeKit.node(
+            GeoCache.cylinder(radius: 0.035, height: 0.025, radial: 28),
+            Chem3D.clone(Chem3D.colorMaterial(0x083344, roughness: 0.4)),
+            at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+        hub.eulerAngles = v3(.pi / 2, 0, 0)
+        pivot.addChildNode(hub)
+        meter.root.addChildNode(pivot)
+        needlePivot = pivot
+    }
+
+    /// 正极/阴极表面附着气泡：贴板面出生→附着长大（微颤）→脱离
+    /// 上升至液面破裂消失，周期错相（种子确定性分布，不随机跳变）
+    private func buildCathodeBubbles() {
+        guard let zone = assembly.anim.cathodeBubbles else { return }
+        let mat = Chem3D.clone(Chem3D.colorMaterial(
+            0xF8FAFC, roughness: 0.08, alpha: 0.55, emissive: 0.25))
+        mat.blendMode = .alpha
+        mat.writesToDepthBuffer = false
+        for i in 0..<26 {
+            let fx = Double((i * 37) % 17) / 16 - 0.5
+            let fy = Double((i * 53) % 19) / 18
+            let home = Vec3(x: zone.center.x + fx * zone.radius * 1.5,
+                            y: zone.center.y + fy * zone.riseHeight * 0.55,
+                            z: zone.center.z + 0.035)
+            let node = NodeKit.node(
+                GeoCache.sphere(radius: zone.size, segments: 20), mat,
+                at: home, castShadow: false)
+            node.renderingOrder = 8
+            content.addChildNode(node)
+            cathodeBubbles.append((node, Double(i) / 26, home))
+        }
+    }
+
     /// 电子沿真导线路径、离子在溶液区内带身份标签迁移（组装计划驱动；
     /// 无外电路的场景如金属腐蚀不画电子流）
     private func buildElectroFlow() {
         if assembly.electronPath.count > 1 {
             electronPathPoints = GeoCache.catmullRom(assembly.electronPath,
                                                      perSegment: 20)
-            for _ in 0..<10 {
+            for _ in 0..<assembly.anim.electronCount {
                 let group = SCNNode()
                 let ball = NodeKit.node(GeoCache.sphere(radius: 0.085, segments: 28),
                                         Chem3D.clone(Chem3D.colorMaterial(
                                             Chem3D.amberHex, roughness: 0.3, emissive: 1.5)),
                                         at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
                 group.addChildNode(ball)
+                // 发光晕：加色透明球随脉冲呼吸，电子在导线上可读不刺眼
+                let haloMat = Chem3D.clone(Chem3D.colorMaterial(
+                    Chem3D.amberHex, roughness: 1, alpha: 0.20, emissive: 1.3))
+                haloMat.blendMode = .add
+                haloMat.writesToDepthBuffer = false
+                let halo = NodeKit.node(GeoCache.sphere(radius: 0.17, segments: 20),
+                                        haloMat, at: Vec3(x: 0, y: 0, z: 0),
+                                        castShadow: false)
+                halo.renderingOrder = 14
+                group.addChildNode(halo)
+                electronHalos.append(halo)
                 let tag = LabelKit.plateNode("e⁻", active: true, height: 0.16)
                 tag.position = v3(0, 0.17, 0)
                 group.addChildNode(tag)
@@ -607,11 +818,28 @@ final class ExperimentSceneController: ChemSceneController {
             // 断开即熄（与电子粒子冻结/反向同一状态机）
             mat.emission.intensity = wireConnected ? 0.62 : 0.0
         }
+        // 指针目标：接通按进度偏转、断开回零、反接反偏（弹簧在 tick
+        // 积分出过冲回摆）；气泡区出生率随进度/接通状态
+        if needlePivot != nil {
+            let deflection = wireConnected
+                ? (0.18 + 0.62 * progress) * (electroReversed ? -0.55 : 1)
+                : 0
+            needleTarget = Double.pi / 2 - deflection * Double.pi * 0.92
+        }
+        for (system, base) in bubbleZoneSystems {
+            system.birthRate = base * CGFloat(
+                progress < 0.03 ? 0 : 0.35 + 0.85 * progress)
+        }
         let liquidHex = liquidHexNow
         for b in builds {
             let isMain = b.comp.isMain
             if let liquid = b.liquids.first {
-                if isMain {
+                if let range = assembly.anim.fillOverrides[b.comp.id] {
+                    // 标杆液面：发生器下降/除杂恒定/尾气上升/原电池微降
+                    liquid.setFill(range.from
+                                   + (range.to - range.from) * progress)
+                    if isMain { liquid.setColor(liquidHex) }
+                } else if isMain {
                     liquid.setColor(liquidHex)
                     if b.comp.kind == .burette {
                         liquid.setFill(0.88 - 0.58 * progress)
@@ -636,6 +864,13 @@ final class ExperimentSceneController: ChemSceneController {
             }
             if let deposit = b.deposit {
                 deposit.scale = v3(1, 0.15 + 0.85 * progress, 1)
+            }
+            if b.comp.id == assembly.anim.anodeThinningId,
+               let base = baseScales[b.comp.id] {
+                // 锌片溶解变薄：厚度方向随进度缩减（板面不变，浸入段
+                // 视觉上被啃薄），断开导线后停在当前厚度
+                let thin = 1 - assembly.anim.anodeThinAmount * progress
+                b.root.scale = v3(base.x, base.y, base.z * thin)
             }
             if let column = b.column {
                 let top = 0.55 + 1.25 * progress
@@ -741,23 +976,74 @@ final class ExperimentSceneController: ChemSceneController {
             electroPhase += dt * (electroReversed ? -1 : 1)
         }
         if electronPathPoints.count > 1 {
+            // 电子速度取原型/标杆参数，随进度加快（电流感），断开冻结
+            let speed = assembly.anim.electronSpeed * (0.65 + 0.7 * progress)
             for (i, e) in electrons.enumerated() {
                 e.isHidden = !wireConnected
-                var t = (electroPhase * 0.30 + Double(i) / Double(electrons.count))
+                var t = (electroPhase * speed + Double(i) / Double(electrons.count))
                     .truncatingRemainder(dividingBy: 1)
                 if t < 0 { t += 1 }
                 let idx = min(Int(t * Double(electronPathPoints.count - 1)),
                               electronPathPoints.count - 1)
                 e.position = v3(electronPathPoints[idx])
-                let pulse = wireConnected ? 1.0 + 0.18 * sin(time * 6 + Double(i)) : 1.0
+                let pulse = wireConnected ? 1.0 + 0.14 * sin(time * 6 + Double(i)) : 1.0
                 e.scale = v3(pulse, pulse, pulse)
+                if electronHalos.indices.contains(i) {
+                    let halo = 0.85 + 0.35 * sin(time * 4.2 + Double(i) * 1.3)
+                    electronHalos[i].scale = v3(halo, halo, halo)
+                    electronHalos[i].opacity = wireConnected ? 0.85 : 0
+                }
+            }
+        }
+        // 指针弹簧物理：欠阻尼二阶系统（k=42, c=7.4, ζ≈0.57），
+        // 接通/断开/反接时过冲约一成后回摆停稳，另加微小电流颤动
+        if let pivot = needlePivot, dt > 0 {
+            let steps = 3
+            let h = dt / Double(steps)
+            for _ in 0..<steps {
+                let accel = 42 * (needleTarget - needleAngle)
+                    - 7.4 * needleVelocity
+                needleVelocity += accel * h
+                needleAngle += needleVelocity * h
+            }
+            let tremor = wireConnected ? 0.004 * sin(time * 23) : 0
+            pivot.eulerAngles = v3(0, 0, needleAngle + tremor)
+        }
+        // 阴极附着气泡周期：0–0.62 附着长大微颤，0.62–1 脱离加速
+        // 上升到液面并缩小破裂；断开/未开始时静止贴附不生长
+        if let zone = assembly.anim.cathodeBubbles {
+            let surfaceY = zone.center.y + zone.riseHeight
+            for bubble in cathodeBubbles {
+                let cycle = wireConnected && progress > 0.03
+                    ? (time * (0.16 + 0.20 * progress) + bubble.seed)
+                        .truncatingRemainder(dividingBy: 1)
+                    : bubble.seed * 0.5
+                if cycle < 0.62 {
+                    let grow = 0.30 + 0.85 * (cycle / 0.62)
+                    bubble.node.position = v3(
+                        bubble.home.x + 0.006 * sin(time * 9 + bubble.seed * 40),
+                        bubble.home.y, bubble.home.z)
+                    bubble.node.scale = v3(grow, grow * 0.92, grow)
+                    bubble.node.opacity = 0.95
+                } else {
+                    let rise = (cycle - 0.62) / 0.38
+                    let y = bubble.home.y
+                        + (surfaceY - bubble.home.y) * rise * rise
+                    let shrink = 1.15 * (1 - 0.75 * max(rise - 0.8, 0) / 0.2)
+                    bubble.node.position = v3(
+                        bubble.home.x + 0.03 * sin(rise * 9 + bubble.seed * 30),
+                        y, bubble.home.z + 0.02 * rise)
+                    bubble.node.scale = v3(shrink, shrink, shrink)
+                    bubble.node.opacity = CGFloat(0.95 * (1 - rise * 0.55))
+                }
+                bubble.node.isHidden = progress < 0.02
             }
         }
         if !assembly.ionZones.isEmpty {
             for (i, ion) in ions.enumerated() {
                 let (node, cation, offset, level) = ion
                 let zone = assembly.ionZones[i % assembly.ionZones.count]
-                var t = (electroPhase * 0.26 + offset)
+                var t = (electroPhase * assembly.anim.ionSpeed + offset)
                     .truncatingRemainder(dividingBy: 1)
                 if t < 0 { t += 1 }
                 // 阳离子向右极（阴极/正极）、阴离子向左极迁移
@@ -771,11 +1057,14 @@ final class ExperimentSceneController: ChemSceneController {
         }
         // 气体分子沿导管
         if gasPath.count > 2 {
+            let speed = assembly.anim.gasSpeed * (0.6 + 0.8 * progress)
             for (i, molecule) in gasMolecules.enumerated() {
-                let t = (time * 0.30 + Double(i) / Double(gasMolecules.count))
+                let t = (time * speed + Double(i) / Double(gasMolecules.count))
                     .truncatingRemainder(dividingBy: 1)
                 let idx = min(Int(t * Double(gasPath.count - 1)), gasPath.count - 1)
                 molecule.position = v3(gasPath[idx])
+                let pulse = 0.85 + 0.30 * sin(time * 5 + Double(i) * 1.7)
+                molecule.scale = v3(pulse, pulse, pulse)
                 molecule.isHidden = progress < 0.03
             }
         }
@@ -1448,6 +1737,12 @@ struct ExperimentScene3DView: UIViewRepresentable {
                          electroReversed: electroReversed,
                          wireConnected: wireConnected)
         controller.applyCamera(zoom: 1, resetToken: resetToken)
+        // 窗口宽高比自适应（iPhone 竖屏 / iPad / macOS 宽窗口同构图；
+        // 鼠标拖动 orbit 由 allowsCameraControl orbitTurntable 提供）
+        if view.bounds.height > 1 {
+            controller.adaptFOV(aspect: Double(view.bounds.width
+                                               / view.bounds.height))
+        }
         setPlaying(view, active: isActive)
     }
     static func dismantleUIView(_ view: SCNView, coordinator: ChemViewCoordinator) {
