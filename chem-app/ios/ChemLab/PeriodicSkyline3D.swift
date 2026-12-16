@@ -399,8 +399,10 @@ enum SkylineGeometry {
                     uvs.append(CGPoint(x: CGFloat(i) / CGFloat(pts.count),
                                        y: CGFloat(ring.y)))
                 case .top:
+                    // u 取负：实测顶面贴图左右镜像（Cl 读作 lC），
+                    // 翻 u 后符号正读；图集序数改绘右上，翻后落左上
                     uvs.append(CGPoint(
-                        x: CGFloat(0.5 + p.x / (2 * topHalf)),
+                        x: CGFloat(0.5 - p.x / (2 * topHalf)),
                         y: CGFloat(0.5 - p.z / (2 * topHalf))))
                 }
             }
@@ -566,9 +568,9 @@ enum SkylineTextures {
         drawText("\(e.z)",
                  font: .systemFont(ofSize: 19, weight: .semibold),
                  color: glow.withAlphaComponent(0.95),
-                 in: CGRect(x: cell.minX + 10, y: cell.minY + 7,
+                 in: CGRect(x: cell.maxX - 54, y: cell.minY + 7,
                             width: 44, height: 24),
-                 alignment: .left)
+                 alignment: .right)
         let symbolFontSize: CGFloat = e.symbol.count > 1 ? 52 : 60
         drawText(e.symbol,
                  font: .systemFont(ofSize: symbolFontSize, weight: .bold),

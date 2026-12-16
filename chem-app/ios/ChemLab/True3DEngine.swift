@@ -245,16 +245,24 @@ enum Chem3D {
         } else {
             m.diffuse.contents = uiColor(spec.hex, alpha: spec.alpha)
         }
-        if let normal = textureImage("\(texName)_normal.png") {
+        // 金属类材质品红修复（2026-12-16 截图闸门实测：拉丝钢/
+        // 铸铁/锌/铜整面品红，含架体/槽位盘/电极）：金属通道贴图
+        // （灰度 metalness/roughness/normal 图）+ 拉丝着色器组合
+        // 在 SceneKit 渲染为品红。金属改标量 PBR（spec 粗糙度/
+        // 金属度）+ albedo 贴图保身份，停用拉丝着色器（见下）。
+        let metalTex = ["brushed_steel", "cast_iron", "copper", "zinc",
+                        "platinum", "iron", "lead_plate", "graphite"]
+            .contains(texName)
+        if !metalTex, let normal = textureImage("\(texName)_normal.png") {
             m.normal.contents = normal
             m.normal.intensity = 1.0
         }
-        if let rough = textureImage("\(texName)_roughness.png") {
+        if !metalTex, let rough = textureImage("\(texName)_roughness.png") {
             m.roughness.contents = rough
         } else {
             m.roughness.contents = spec.roughness
         }
-        if let metal = textureImage("\(texName)_metalness.png") {
+        if !metalTex, let metal = textureImage("\(texName)_metalness.png") {
             m.metalness.contents = metal
         } else {
             m.metalness.contents = spec.metalness
@@ -883,7 +891,9 @@ enum ChemShaderKit {
     /// 原生 anisotropy 通道）；边缘 Fresnel 用本体色回亮，
     /// 铜/锌/钢在暗场里靠高光形状而非仅靠颜色区分。
     static func applyBrushedMetal(_ m: SCNMaterial, strength: Double) {
-        guard enabled else { return }
+        // 停用：与金属通道贴图组合渲染品红（见 material() 注），
+        // 金属质感改由标量 PBR + 环境反射承担，不再挂着色器
+        return
         let geometry = """
         #pragma declaration
         varying vec3 chemLocalPos;

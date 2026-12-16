@@ -58,7 +58,7 @@ struct StructureBond: Decodable {
 
 struct StructureIon: Decodable {
     var label: String
-    var charge: Int
+    var charge: Int?   // 混合价（如 Fe₃O₄ 的 Fe²⁺/³⁺）为 null
     var count: Int
 }
 
