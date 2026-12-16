@@ -203,10 +203,13 @@ private fun trendValue(trend: PeriodicTrend, e: ChemElement): Double? = when (tr
         else ((e.period - 1) / 6.0 * 0.55 + (18 - e.group) / 17.0 * 0.45)
             .coerceIn(0.0, 1.0)
     }
-    PeriodicTrend.RADIUS -> ATOMIC_RADIUS[e.symbol]
+    // 优先 chem-data.json 全量数值（线D），内置精选表仅作缺失兜底
+    PeriodicTrend.RADIUS ->
+        e.atomicRadiusPm.takeIf { it > 0 } ?: ATOMIC_RADIUS[e.symbol]
     PeriodicTrend.ELECTRONEGATIVITY ->
         e.electronegativity.takeIf { it > 0 } ?: ELECTRONEGATIVITY[e.symbol]
-    PeriodicTrend.IONIZATION -> FIRST_IONIZATION[e.symbol]
+    PeriodicTrend.IONIZATION ->
+        e.firstIonizationKJ.takeIf { it > 0 } ?: FIRST_IONIZATION[e.symbol]
 }
 
 private fun trendRange(trend: PeriodicTrend): ClosedFloatingPointRange<Double> = when (trend) {
@@ -565,9 +568,23 @@ private fun ElementCell(
         onScale -> Color.White.copy(alpha = 0.92f)
         else -> Palette.TextMain
     }
-    val showMass = cell >= 46.dp && e.mass > 0
-    val showValue = onScale && cell >= 46.dp &&
+    // 格内数值（线D）：相对原子质量任何格宽都显示（massText 原样，含 [98]
+    // 方括号与课本尾零）；旧逻辑 cell>=46dp 才显示，手机横/竖屏永不触发。
+    // 竖屏 18 族完整时格约 19–21dp：小格省中文名（详情/搜索仍有），
+    // 保原子序数+符号+相对原子质量三行小字不裁切；格变大自动恢复中文名。
+    val massLabel = e.massText.ifBlank { if (e.mass > 0) trimNum(e.mass) else "" }
+    val showValue = onScale && cell >= 34.dp &&
         trend !in listOf(PeriodicTrend.METALLIC, PeriodicTrend.REDOX)
+    val bottomLabel = if (showValue && value != null) trimNum(value) else massLabel
+    val showName = cell >= 38.dp
+    val zSize = when { cell >= 46.dp -> 8.5.sp; cell >= 30.dp -> 7.sp; else -> 5.sp }
+    val symbolSize = when {
+        cell >= 46.dp -> 16.sp; cell >= 38.dp -> 14.sp
+        cell >= 30.dp -> 14.sp; cell >= 24.dp -> 11.sp; else -> 9.5.sp
+    }
+    val bottomSize = when {
+        cell >= 46.dp -> 8.5.sp; cell >= 30.dp -> 7.sp; else -> 5.sp
+    }
     Box(
         modifier = Modifier.fillMaxSize()
             .pressScale(interaction)
@@ -579,37 +596,37 @@ private fun ElementCell(
                 else Modifier
             )
             .clickable(interactionSource = interaction, indication = null) { onTap(e.z) }
-            .padding(horizontal = 2.dp, vertical = 1.dp)
+            .padding(horizontal = if (cell < 30.dp) 1.dp else 2.dp, vertical = 0.dp)
     ) {
-        Column(Modifier.fillMaxSize()) {
+        Column(
+            Modifier.fillMaxSize(),
+            verticalArrangement = Arrangement.Center
+        ) {
             Text(
                 e.z.toString(), color = if (dimmed) Palette.Faint else subColor.copy(alpha = 0.85f),
-                fontSize = if (cell >= 46.dp) 9.sp else 7.sp, lineHeight = 10.sp, maxLines = 1
+                fontSize = zSize, lineHeight = zSize * 1.1f, maxLines = 1, softWrap = false
             )
             Text(
                 e.symbol, color = symbolColor,
-                fontSize = if (cell >= 46.dp) 17.sp else 12.sp,
-                lineHeight = if (cell >= 46.dp) 19.sp else 14.sp,
+                fontSize = symbolSize, lineHeight = symbolSize * 1.08f,
                 fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center,
                 maxLines = 1, softWrap = false,
                 modifier = Modifier.fillMaxWidth()
             )
-            Text(
-                e.name, color = subColor,
-                fontSize = if (cell >= 46.dp) 11.sp else 8.sp, lineHeight = 12.sp,
-                textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
-                modifier = Modifier.fillMaxWidth()
-            )
-            if (showValue && value != null) {
+            if (showName) {
                 Text(
-                    trimNum(value), color = subColor, fontSize = 9.sp, lineHeight = 10.sp,
+                    e.name, color = subColor,
+                    fontSize = if (cell >= 46.dp) 10.sp else 8.5.sp,
+                    lineHeight = if (cell >= 46.dp) 11.sp else 9.5.sp,
                     textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
                     modifier = Modifier.fillMaxWidth()
                 )
-            } else if (showMass) {
+            }
+            if (bottomLabel.isNotBlank()) {
                 Text(
-                    trimNum(e.mass), color = subColor.copy(alpha = 0.8f),
-                    fontSize = 9.sp, lineHeight = 10.sp,
+                    bottomLabel,
+                    color = if (showValue) subColor else subColor.copy(alpha = 0.85f),
+                    fontSize = bottomSize, lineHeight = bottomSize * 1.1f,
                     textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
                     modifier = Modifier.fillMaxWidth()
                 )
@@ -668,7 +685,10 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                             Text(e.z.toString(), color = Palette.Muted, fontSize = 13.sp)
                             Text(e.symbol, color = color, fontSize = 36.sp,
                                 fontWeight = FontWeight.ExtraBold, lineHeight = 40.sp)
-                            Text(trimNum(e.mass), color = Palette.Muted, fontSize = 12.sp)
+                            Text(
+                                e.massText.ifBlank { trimNum(e.mass) },
+                                color = Palette.Muted, fontSize = 12.sp, maxLines = 1
+                            )
                         }
                     }
                     Spacer(Modifier.size(18.dp))
@@ -685,6 +705,7 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                             verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             if (e.category.isNotBlank()) TagChip(e.category, color)
                             TagChip(elementZone(e), Palette.Mint)
+                            if (e.block.isNotBlank()) TagChip(e.block, Palette.Teal)
                             if (groupLabel.isNotBlank()) TagChip("$groupLabel 族", Palette.Amber)
                         }
                     }
@@ -694,23 +715,56 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
         item {
             PressableCard(onClick = {}, corner = 22, contentPadding = PaddingValues(18.dp)) {
                 Column {
+                    // 课本数值全量（线D）：无可靠值显示「—」并注明，不填假数；
+                    // 颜色走 Palette，深/浅/跟随系统三档均可读。
                     InfoBlock("原子序数", e.z.toString())
-                    InfoBlock("相对原子质量", if (e.mass > 0) trimNum(e.mass) else "")
+                    InfoBlock("相对原子质量", buildString {
+                        append(e.massText.ifBlank {
+                            if (e.mass > 0) trimNum(e.mass) else "—"
+                        })
+                        if (e.massText.startsWith("[")) {
+                            append("（方括号内为无稳定同位素元素最长寿命同位素的质量数，非标准相对原子质量）")
+                        }
+                    })
                     InfoBlock("周期 / 族 / 分区", buildString {
                         if (e.period > 0) append("第 ${e.period} 周期")
                         if (groupLabel.isNotBlank()) append(" · $groupLabel 族")
                         append(" · ${elementZone(e)}")
+                        if (e.block.isNotBlank()) append(" · ${e.block}")
                     })
-                    InfoBlock("电子排布", e.electronConfig)
-                    if (e.valenceElectrons > 0) InfoBlock("价电子数", e.valenceElectrons.toString())
-                    if (e.oxidationStates.isNotBlank()) InfoBlock("常见化合价", e.oxidationStates)
+                    InfoBlock("分类", listOf(e.category, e.metallicity)
+                        .filter { it.isNotBlank() }.distinct().joinToString(" · "))
+                    InfoBlock("价电子排布", e.valenceConfig.ifBlank { "—" })
+                    if (e.valenceElectrons > 0) {
+                        InfoBlock("价电子数", e.valenceElectrons.toString())
+                    }
+                    InfoBlock("电子层排布", e.shellConfig.ifBlank { "—" })
+                    InfoBlock("基态电子排布", e.electronConfig)
+                    InfoBlock("常见化合价 / 氧化态",
+                        e.oxidationStates.ifBlank { "—" })
                     val en = e.electronegativity.takeIf { it > 0 } ?: ELECTRONEGATIVITY[e.symbol]
-                    if (en != null) InfoBlock("电负性", trimNum(en))
-                    ATOMIC_RADIUS[e.symbol]?.let { InfoBlock("原子半径", "${trimNum(it)} pm（近似）") }
-                    FIRST_IONIZATION[e.symbol]?.let {
-                        InfoBlock("第一电离能", "${trimNum(it)} kJ/mol")
+                    InfoBlock("电负性（Pauling）",
+                        en?.let { trimNum(it) } ?: "—（无可靠 Pauling 值）")
+                    val radius = e.atomicRadiusPm.takeIf { it > 0 }
+                        ?: ATOMIC_RADIUS[e.symbol]
+                    InfoBlock("原子半径",
+                        radius?.let { "${trimNum(it)} pm（经验/共价近似，不同定义数值不同）" }
+                            ?: "—（无可靠数据）")
+                    val ionization = e.firstIonizationKJ.takeIf { it > 0 }
+                        ?: FIRST_IONIZATION[e.symbol]
+                    InfoBlock("第一电离能",
+                        ionization?.let { "${trimNum(it)} kJ/mol" }
+                            ?: "—（无可靠数据）")
+                    if (e.redoxTrend.isNotBlank()) {
+                        InfoBlock("递变规律", e.redoxTrend)
                     }
                     InfoBlock("性质", e.properties)
+                    InfoBlock(
+                        "数据口径",
+                        "相对原子质量按人教版附录元素周期表（与 IUPAC 简化标准原子量一致）；" +
+                            "价电子/电子层排布由基态电子排布导出；电负性为 Pauling 值，" +
+                            "原子半径为近似值、第一电离能取整。超重元素化合价为预测值。"
+                    )
                 }
             }
         }

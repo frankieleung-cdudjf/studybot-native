@@ -73,7 +73,18 @@ data class ChemElement(
     // 可选扩展：价电子数 / 常见化合价 / 电负性（缺失时专题页用内置表兜底）
     val valenceElectrons: Int = -1,
     val oxidationStates: String = "",
-    val electronegativity: Double = -1.0
+    val electronegativity: Double = -1.0,
+    // 周期表课本数值（线D 2026-12-16，口径见 chem-app/tools/periodic_data.py）：
+    // massText 保留课本尾零与方括号质量数（如 [98]）；无可靠值字段为 -1/空，
+    // 界面显示「—」，不填假数。
+    val massText: String = "",
+    val valenceConfig: String = "",
+    val shellConfig: String = "",
+    val block: String = "",
+    val metallicity: String = "",
+    val atomicRadiusPm: Double = -1.0,
+    val firstIonizationKJ: Double = -1.0,
+    val redoxTrend: String = ""
 )
 
 data class KnowledgePoint(val name: String, val summary: String, val keyPoints: List<String>)
@@ -184,7 +195,15 @@ object ChemData {
                     o.s("category"), o.s("electronConfig"), o.s("properties"),
                     valenceElectrons = o.optIntAny(-1, "valenceElectrons", "valence", "outerElectrons"),
                     oxidationStates = o.optText("oxidationStates", "oxidationState", "valenceStates"),
-                    electronegativity = o.optDoubleAny(-1.0, "electronegativity", "en")
+                    electronegativity = o.optDoubleAny(-1.0, "electronegativity", "en"),
+                    massText = o.s("massText"),
+                    valenceConfig = o.s("valenceConfig"),
+                    shellConfig = o.s("shellConfig"),
+                    block = o.s("block"),
+                    metallicity = o.s("metallicity"),
+                    atomicRadiusPm = o.optDoubleAny(-1.0, "atomicRadiusPm"),
+                    firstIonizationKJ = o.optDoubleAny(-1.0, "firstIonizationEnergyKJ"),
+                    redoxTrend = o.s("redoxTrend")
                 )
             }.sortedBy { it.z }
             knowledge = root.optJSONArray("knowledge").mapObjects { o ->
