@@ -1071,7 +1071,7 @@ final class StepAnimationChoreographer {
            [.pourTube, .beaker].contains(kind) {
             liq.eulerAngles = v3(0, 0, -act.tilt * 0.55)
             liq.position = v3(sin(act.tilt) * 0.07,
-                              liq.position.y, 0)
+                              Double(liq.position.y), 0)
         }
         // 落点接触阴影: 贴台面, 高度越高越淡越大
         if let shadow = contactShadow {

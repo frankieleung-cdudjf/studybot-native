@@ -585,7 +585,7 @@ final class SubstanceStructureSceneController: ChemSceneController {
         }
         for bond in sortedBonds {
             let a = structure.atoms[bond.a], b = structure.atoms[bond.b]
-            let pa, pb = a.pos, b.pos
+            let pa = a.pos, pb = b.pos
             switch bond.kind {
             case "ionic", "metallic", "hydrogen":
                 guard contactCount < 72 else { continue }
@@ -694,7 +694,7 @@ final class SubstanceStructureSceneController: ChemSceneController {
         let dotsPerPair = pairCount * 2 + structure.lonePairs * 2 > 260 ? 1 : 2
         for bond in structure.covalentBonds {
             let a = structure.atoms[bond.a], b = structure.atoms[bond.b]
-            let pa, pb = a.pos, b.pos
+            let pa = a.pos, pb = b.pos
             let axis = (pb - pa).normalized
             let perp = perpendicular(pa, pb)
             let perp2 = axis.cross(perp).normalized
