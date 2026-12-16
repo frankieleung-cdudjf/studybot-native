@@ -160,7 +160,11 @@ struct PhysFormulaText: View {
                 depth = 0
                 while right < chars.count {
                     let c = chars[right]
-                    if c == "（" || c == "(" { depth += 1 }
+                    if c == "（" || c == "(" {
+                        // 分母后跟注释括号（如 Δt（Δt→0））不并入分母
+                        if depth == 0 && right > i + 1 { break }
+                        depth += 1
+                    }
                     else if c == "）" || c == ")" {
                         if depth == 0 { break }
                         depth -= 1

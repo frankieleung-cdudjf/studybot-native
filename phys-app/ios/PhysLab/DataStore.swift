@@ -130,9 +130,9 @@ final class DataStore: ObservableObject {
     // MARK: 全局搜索（实验 / 模型 / 考点 / 公式 / 常数）
 
     struct SearchResults {
-        var experiments: [Experiment] = []
+        var experiments: [RawExperiment] = []
         var models: [PhysModel] = []
-        var checkpoints: [Checkpoint] = []
+        var checkpoints: [RawCheckpoint] = []
         var formulas: [FormulaItem] = []
         var constants: [ConstantItem] = []
         var isEmpty: Bool {
@@ -182,14 +182,14 @@ final class DataStore: ObservableObject {
 // - 考点 formulaIds 解析为公式表达式，gaokao 作考法说明。
 
 private struct RawPhysData: Decodable {
-    struct Chapter: Decodable {
+    struct RawChapter: Decodable {
         var id: String
         var book: String
         var title: String
         var order: Int?
         var focusArea: String?
     }
-    struct Checkpoint: Decodable {
+    struct RawCheckpoint: Decodable {
         var id: String
         var chapterId: String
         var title: String
@@ -200,7 +200,7 @@ private struct RawPhysData: Decodable {
         var gaokao: String
         var focusArea: String?
     }
-    struct Experiment: Decodable {
+    struct RawExperiment: Decodable {
         var id: String
         var title: String
         var chapterId: String
@@ -216,7 +216,7 @@ private struct RawPhysData: Decodable {
         var examPoints: [String]
         var focusArea: String?
     }
-    struct Model: Decodable {
+    struct RawModel: Decodable {
         var id: String
         var title: String
         var category: String
@@ -227,7 +227,7 @@ private struct RawPhysData: Decodable {
         var traps: String
         var focusArea: String?
     }
-    struct Formula: Decodable {
+    struct RawFormula: Decodable {
         var id: String
         var name: String
         var expression: String
@@ -235,7 +235,7 @@ private struct RawPhysData: Decodable {
         var variables: String
         var chapterId: String
     }
-    struct Constant: Decodable {
+    struct RawConstant: Decodable {
         var name: String
         var symbol: String
         var value: String
@@ -243,12 +243,12 @@ private struct RawPhysData: Decodable {
         var note: String
     }
 
-    var chapters: [Chapter]
+    var chapters: [RawChapter]
     var checkpoints: [Checkpoint]
     var experiments: [Experiment]
-    var models: [Model]
-    var formulas: [Formula]
-    var constants: [Constant]
+    var models: [RawModel]
+    var formulas: [RawFormula]
+    var constants: [RawConstant]
 
     private func focusTag(_ focusArea: String?) -> [String] {
         switch focusArea {
@@ -295,7 +295,7 @@ private struct RawPhysData: Decodable {
 
         // 册 → 章 → 考点（按章节出现顺序分组）
         var bookOrder: [String] = []
-        var chaptersByBook: [String: [Chapter]] = [:]
+        var chaptersByBook: [String: [RawChapter]] = [:]
         for chapter in chapters {
             if chaptersByBook[chapter.book] == nil {
                 bookOrder.append(chapter.book)

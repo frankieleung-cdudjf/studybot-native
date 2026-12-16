@@ -735,7 +735,7 @@ struct PhysDiyBenchView: View {
                 Spacer()
                 Text("\(cond.readout.label) \(format(readout)) \(cond.readout.unit)")
                     .font(.headline.monospacedDigit())
-                    .foregroundStyle(.accentColor)
+                    .foregroundStyle(Color.accentColor)
                     .contentTransition(.numericText())
             }
             Text(cond.readout.note)

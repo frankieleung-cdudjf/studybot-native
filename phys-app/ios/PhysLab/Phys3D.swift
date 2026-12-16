@@ -2612,11 +2612,11 @@ enum PhysScenes {
             arrowF.position = pos
             physOrientY(arrowF, inward)
             // 标签在世界坐标近似跟随（轨道倾角小，足够贴合）
-            labV.position = pv(Double(pos.x) + tangent.x * 1.5,
+            labV.position = pv(Double(pos.x) + Double(tangent.x) * 1.5,
                                0.15 + Double(pos.z) * -0.36 + 0.4,
-                               Double(pos.z) + tangent.z * 1.5)
-            labF.position = pv(Double(pos.x) + inward.x * 1.6,
-                               0.55, Double(pos.z) + inward.z * 1.6)
+                               Double(pos.z) + Double(tangent.z) * 1.5)
+            labF.position = pv(Double(pos.x) + Double(inward.x) * 1.6,
+                               0.55, Double(pos.z) + Double(inward.z) * 1.6)
         }
         if b.micro {
             // 引力场视角：径向场箭头 + 等势面球壳
@@ -3180,12 +3180,15 @@ extension PhysScenes {
         }
         let arrowHi = b.makeArrow(length: 0.8, hex: 0xFF6B6B, r: 0.04)
         b.vectors.addChildNode(arrowHi)
-        b.tick { t, _ in
-            let phase = kWave * 0 - omega * t * 0.75
+        let omegaTick: Double = omega
+        let kWaveTick: Double = kWave
+        b.tick { (t: Double, _: Double) in
+            let phase: Double = -omegaTick * t * 0.75
+            _ = kWaveTick
             var positions: [SCNVector3] = []
             for i in 0..<n {
-                let x = xStart + Double(i) * dx
-                let yWave = ampV * sin(kWave * (x - xStart) / 1.55 + phase)
+                let x: Double = xStart + Double(i) * dx
+                let yWave: Double = ampV * sin(kWave * (x - xStart) / 1.55 + phase)
                 let pos: SCNVector3
                 if b.micro {
                     // 纵波：x 方向位移，疏部/密部自然形成
@@ -3202,30 +3205,31 @@ extension PhysScenes {
                 b.setRod(links[i], from: positions[i],
                          to: positions[i + 1], r: 0.028)
             }
-            driver.position.y = Float(baseY + (b.micro ? 0
-                : ampV * sin(phase)))
+            let driverY: Double = b.micro ? baseY : baseY + ampV * sin(phase)
+            driver.position.y = Float(driverY)
             // 波峰位置（括号跟随）：sin=1 处
-            let crestPhase = (Double.pi / 2 - phase)
+            let crestPhase: Double = (Double.pi / 2 - phase)
                 .truncatingRemainder(dividingBy: 2 * Double.pi)
-            let crestX = xStart + crestPhase / kWave * 1.55
-            let bracketX = crestX > 1.2 ? crestX - lambdaV : crestX
-            bracket.position.x = Float(physClamp(bracketX, -4.3, 4.3 - lambdaV))
+            let crestX: Double = xStart + crestPhase / kWave * 1.55
+            let bracketX: Double = crestX > 1.2 ? crestX - lambdaV : crestX
+            bracket.position.x = Float(physClamp<Double>(bracketX, -4.3, 4.3 - lambdaV))
             labLambda.position = pv(Double(bracket.position.x) + lambdaV / 2,
                                     baseY + ampV + 0.95, 0)
             // 高亮质点振动方向
             let hiPos = positions[highlight]
-            let vel = cos(kWave * (hiX - xStart) / 1.55 + phase)
+            let vel: Double = cos(kWave * (hiX - xStart) / 1.55 + phase)
             arrowHi.position = pvAdd(hiPos, pv(0.35, 0, 0.3))
-            physOrientY(arrowHi, b.micro
-                        ? pv(vel >= 0 ? 1 : -1, 0, 0)
-                        : pv(0, vel >= 0 ? 1 : -1, 0))
+            let arrowDir: SCNVector3 = b.micro
+                ? pv(vel >= 0 ? 1.0 : -1.0, 0, 0)
+                : pv(0, vel >= 0 ? 1.0 : -1.0, 0)
+            physOrientY(arrowHi, arrowDir)
             arrowHi.scale = SCNVector3(
-                1, Float(physClamp(abs(vel), 0.15, 1)), 1)
+                1, Float(physClamp<Double>(abs(vel), 0.15, 1.0)), 1)
             if let dot = graphDot, let map = graphMap {
-                let tPer = 1 / f
-                let tt = (t * 0.75).truncatingRemainder(
+                let tPer: Double = 1 / f
+                let tt: Double = (t * 0.75).truncatingRemainder(
                     dividingBy: tPer * 2)
-                let yHi = sin(kWave * (hiX - xStart) / 1.55
+                let yHi: Double = sin(kWave * (hiX - xStart) / 1.55
                               - omega * t * 0.75)
                 dot.position = map(tt, yHi)
             }
@@ -4609,10 +4613,10 @@ extension PhysScenes {
             b.flow(path: [pv(-3.7, -0.15, 0.95), pv(-2.3, 0.9, 0.95)],
                    count: 8, speed: 0.9, hex: 0x4DABF7, r: 0.055)
         }
-        b.tick { t, _ in
-            filament.emission.intensity = CGFloat(
-                0.35 + 0.75 * abs(sin(t * 6.3))
-                * physClamp(u2 / 220, 0.15, 1.4))
+        let glowScale: Double = physClamp(u2 / 220.0, 0.15, 1.4)
+        b.tick { (t: Double, _: Double) in
+            let flicker: Double = abs(sin(t * 6.3))
+            filament.emission.intensity = CGFloat(0.35 + 0.75 * flicker * glowScale)
         }
     }
 }
