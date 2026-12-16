@@ -1,3 +1,5 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
 import android.Manifest
@@ -27,6 +29,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -39,6 +42,7 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.pager.HorizontalPager
@@ -278,7 +282,7 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                     }
                     Spacer(Modifier.width(12.dp))
                     Column(Modifier.weight(1f)) {
-                        Text("StudyBot", style = MaterialTheme.typography.titleMedium)
+                        Text("StudyBot", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
                         Text(
                             "新高考 · 五科复习",
                             style = MaterialTheme.typography.bodySmall,
@@ -306,6 +310,7 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                             is HomeLevel.Detail -> detailModule?.let { "考点 ${it.id}·${it.name}" } ?: "考点详情"
                         },
                         style = MaterialTheme.typography.headlineSmall,
+                        color = MaterialTheme.colorScheme.onBackground,
                         modifier = Modifier.weight(1f)
                     )
                 }
@@ -349,7 +354,9 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
             ) { current ->
                 LazyColumn(
                     state = listStates.getOrPut(current.stateKey()) { LazyListState() },
-                    modifier = Modifier.fillMaxSize()
+                    modifier = Modifier.fillMaxSize(),
+                    // 底部净空避开悬浮胶囊 Tab（详情层 Tab 隐藏时只是末尾留白）
+                    contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)
                 ) {
                     when (val l = current) {
                         HomeLevel.Subjects -> {
@@ -489,9 +496,9 @@ private fun GlassCapsuleButton(
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Icon(icon, contentDescription = null, modifier = Modifier.size(20.dp))
+        Icon(icon, contentDescription = null, tint = MaterialTheme.colorScheme.onSurface, modifier = Modifier.size(20.dp))
         Spacer(Modifier.width(8.dp))
-        Text(label, style = MaterialTheme.typography.labelLarge)
+        Text(label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurface, maxLines = 1)
     }
 }
 
@@ -507,7 +514,7 @@ private fun StatCapsule(text: String, dotColor: Color) {
     ) {
         Box(Modifier.size(7.dp).clip(CircleShape).background(dotColor))
         Spacer(Modifier.width(7.dp))
-        Text(text, style = MaterialTheme.typography.labelMedium)
+        Text(text, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurface)
     }
 }
 
@@ -522,7 +529,9 @@ private fun BigNumber(value: Int, label: String, modifier: Modifier = Modifier) 
     Column(modifier) {
         Text(
             if (value > 0) "%,d".format(animated) else "—",
-            style = MaterialTheme.typography.displayMedium
+            style = MaterialTheme.typography.displayMedium,
+            color = MaterialTheme.colorScheme.onBackground,
+            maxLines = 1
         )
         Text(
             label,
@@ -575,10 +584,11 @@ private fun HomeHero(onSubject: (String) -> Unit) {
             Text(
                 "$greeting，今天攻克哪一科？",
                 style = MaterialTheme.typography.displaySmall,
+                color = MaterialTheme.colorScheme.onBackground,
                 modifier = Modifier.padding(top = 4.dp)
             )
             Spacer(Modifier.height(14.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 StatCapsule("$totalPoints 考点 · 五科", MaterialTheme.colorScheme.primary)
                 if (paperCount > 0) {
                     StatCapsule("$paperCount 套试卷", MaterialTheme.colorScheme.tertiary)
@@ -644,7 +654,7 @@ private fun SubjectCarousel(onSubject: (String) -> Unit) {
             val offset = pagerState.getOffsetDistanceInPages(page).absoluteValue
             Box(
                 Modifier.fillMaxWidth()
-                    .height(196.dp)
+                    .heightIn(min = 196.dp)
                     .graphicsLayer {
                         val scale = 1f - offset.coerceIn(0f, 1f) * 0.07f
                         scaleX = scale
@@ -796,7 +806,7 @@ private fun SubjectDistribution() {
                         Text(
                             subjectName(style.code),
                             style = MaterialTheme.typography.labelLarge,
-                            modifier = Modifier.width(40.dp)
+                            modifier = Modifier.widthIn(min = 40.dp)
                         )
                         Box(
                             Modifier.weight(1f).height(10.dp)
@@ -814,7 +824,7 @@ private fun SubjectDistribution() {
                             "$count",
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.width(44.dp).padding(start = 8.dp)
+                            modifier = Modifier.widthIn(min = 44.dp).padding(start = 8.dp)
                         )
                     }
                 }
@@ -972,7 +982,7 @@ private fun ToolsSection(
                 }
             }
             if (formulaVisible < hits.size) {
-                TextButton(onClick = { formulaVisible += 30 }, modifier = Modifier.fillMaxWidth().height(48.dp)) {
+                TextButton(onClick = { formulaVisible += 30 }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
                     Text("加载更多公式（还剩 ${hits.size - formulaVisible} 条）")
                 }
             }
@@ -1051,7 +1061,7 @@ private fun ModuleDetailContent(m: CatalogModule) {
     }
 
     Column(Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 8.dp)) {
-        Text(m.name, style = MaterialTheme.typography.headlineMedium)
+        Text(m.name, style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onBackground)
         Spacer(Modifier.height(8.dp))
         Text("考点（${m.points.size}）", style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.height(8.dp))
@@ -1164,7 +1174,9 @@ private fun LessonFivePart(lesson: ReviewLesson) {
         }
         LessonSection("形象图示") {
             Card(
-                colors = CardDefaults.cardColors(containerColor = Color.White),
+                // 图卡恒白底（SVG 黑线需白底，深浅色一致）；内容色必须与之配对，
+                // 否则深色下图注为浅灰字压白底不可读。
+                colors = CardDefaults.cardColors(containerColor = Color.White, contentColor = Color(0xFF1A2333)),
                 border = glassCardBorder(),
                 shape = RoundedCornerShape(16.dp)
             ) {
@@ -1174,7 +1186,7 @@ private fun LessonFivePart(lesson: ReviewLesson) {
                     Text(
                         lesson.figureCaption,
                         style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        color = Color(0xFF5A6474),
                         modifier = Modifier.padding(8.dp)
                     )
                 }
@@ -1185,7 +1197,7 @@ private fun LessonFivePart(lesson: ReviewLesson) {
                 LatexText(lesson.example.q)
                 TextButton(
                     onClick = { showSolution = !showSolution },
-                    modifier = Modifier.height(40.dp)
+                    modifier = Modifier.heightIn(min = 40.dp)
                 ) {
                     Text(
                         if (showSolution) "收起解答 ⌃" else "查看解答 ⌄",

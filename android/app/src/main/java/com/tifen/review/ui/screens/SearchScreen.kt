@@ -1,25 +1,34 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
 import android.net.Uri
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.Checkbox
 import androidx.compose.material3.FilterChip
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items as lazyItems
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -33,6 +42,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DoableQuestion
@@ -210,7 +221,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             Button(
                 onClick = { generateLocalPdf(entry, structured, mode, label) },
                 enabled = dlState[entry.id]?.startsWith("正在生成") != true,
-                modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
             ) { Text("下载$label") }
         }
 
@@ -218,7 +229,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
         generatedPdf[entry.id]?.takeIf { it.exists() }?.let { pdf ->
             TextButton(
                 onClick = { shareGeneratedPdf(entry, pdf) },
-                modifier = Modifier.height(44.dp)
+                modifier = Modifier.heightIn(min = 44.dp)
             ) { Text("分享PDF") }
         }
     }
@@ -242,7 +253,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
-        LazyColumn(Modifier.weight(1f)) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
             if (results.isEmpty()) item { EmptyHint("没有匹配的试卷，换个关键词试试。") }
             items(results, key = { it.id }) { paper ->
                 val state0 = dlState[paper.id]
@@ -264,7 +275,8 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                         Text("${paper.year}年 ${paper.province} ${paper.subject}试卷", style = MaterialTheme.typography.titleMedium)
                         Text(
                             "${paper.filename} · ${(paper.size / 1024)} KB · 考试时长 ${paper.duration} 分钟",
-                            style = MaterialTheme.typography.bodySmall
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         if (paper.url.isBlank() && structuredPaper == null && paper.source.isNotBlank()) {
                             Text(
@@ -283,10 +295,10 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             },
                             style = MaterialTheme.typography.bodySmall
                         )
-                        Row(verticalAlignment = Alignment.CenterVertically) {
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                             Button(
                                 onClick = { previewEntry = paper },
-                                modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
                             ) {
                                 Text(
                                     when {
@@ -309,34 +321,34 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                                         }
                                     },
                                     enabled = file == null,
-                                    modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
                                 ) { Text(if (file != null) "已下载" else "下载") }
                             } else if (structuredPaper == null) {
                                 Button(
                                     onClick = { openSourcePage(paper) },
-                                    modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
                                 ) { Text("打开来源页") }
                             }
                             if (file != null) {
                                 Button(
                                     onClick = { file?.let { onNavigate("pdf?path=${Uri.encode(it.absolutePath)}") } },
-                                    modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
                                 ) { Text("预览") }
                                 TextButton(
                                     onClick = {
                                         val f = File(DownloadDirs.papersDir(context), paper.filename)
                                         if (f.delete()) dlState = dlState + (paper.id to "已删除")
                                     },
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("删除") }
                             }
                             TextButton(
                                 onClick = { scope.launch { Store.toggleFavPaper(context, paper.id) } },
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text(if (favPapers.contains(paper.id)) "已收藏试卷 ★" else "收藏试卷") }
                         }
                         if (structuredPaper != null) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 localPdfButton(
                                     paper, structuredPaper,
                                     PdfExport.Mode.QUESTIONS_ONLY, "题目卷"
@@ -354,11 +366,12 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                         if (answer != null) {
                             val ansFile = DownloadDirs.downloadedPaper(context, answer)
                             val ansState = dlState[answer.id]
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text("答案：${answer.filename}", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
+                            Column {
+                                Text("答案：${answer.filename}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 TextButton(
                                     onClick = { previewEntry = answer },
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) {
                                     Text(
                                         when {
@@ -379,17 +392,18 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                                             }
                                         },
                                         enabled = ansFile == null,
-                                        modifier = Modifier.height(44.dp)
+                                        modifier = Modifier.heightIn(min = 44.dp)
                                     ) { Text(if (ansFile != null) "答案已下载" else "下载答案") }
                                 } else if (structuredAnswer == null) {
                                     Button(
                                         onClick = { openSourcePage(answer) },
-                                        modifier = Modifier.height(44.dp)
+                                        modifier = Modifier.heightIn(min = 44.dp)
                                     ) { Text("打开来源页") }
+                                }
                                 }
                             }
                             if (structuredAnswer != null) {
-                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                     // 试卷条目无结构化映射时，题目卷也在答案行本地生成。
                                     if (structuredPaper == null) {
                                         localPdfButton(
@@ -411,7 +425,6 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                     }
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
         }
     }
 }
@@ -438,15 +451,18 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
     }
 
     Column(Modifier.fillMaxSize()) {
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            TextButton(onClick = onBack, modifier = Modifier.height(44.dp)) { Text("← 返回列表") }
+        // 返回与长标题分行：此前同行挤压，长标题被压成窄列错位（真机截图）。
+        Column(Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 6.dp)) {
+            TextButton(
+                onClick = onBack,
+                modifier = Modifier.heightIn(min = 44.dp),
+                contentPadding = PaddingValues(horizontal = 4.dp, vertical = 8.dp)
+            ) { Text("← 返回列表") }
             Text(
                 entry.filename,
-                style = MaterialTheme.typography.titleMedium,
-                modifier = Modifier.weight(1f)
+                style = MaterialTheme.typography.titleLarge,
+                color = MaterialTheme.colorScheme.onBackground,
+                modifier = Modifier.fillMaxWidth().padding(top = 2.dp)
             )
         }
         if (structured != null) {
@@ -465,17 +481,17 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
                 )
             }
-            Row(Modifier.padding(horizontal = 20.dp, vertical = 6.dp)) {
+            FlowRow(Modifier.padding(horizontal = 20.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf("题目", "答案解析").forEachIndexed { i, label ->
                     Button(
                         onClick = { mode = i },
-                        modifier = Modifier.padding(end = 6.dp).height(44.dp)
+                        modifier = Modifier.padding(end = 6.dp).heightIn(min = 44.dp)
                     ) { Text(if (mode == i) "● $label" else label) }
                 }
                 if (entry.url.isNotBlank()) {
                     TextButton(
                         onClick = { openOnline(entry.url) },
-                        modifier = Modifier.height(44.dp)
+                        modifier = Modifier.heightIn(min = 44.dp)
                     ) { Text("在线打开原卷") }
                 }
             }
@@ -483,7 +499,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                 Text(openMsg ?: "", style = MaterialTheme.typography.bodySmall,
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp))
             }
-            LazyColumn(Modifier.weight(1f)) {
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
                 items(structured.questions, key = { it.id }) { q ->
                     Card(
                         Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
@@ -527,7 +543,6 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                         }
                     }
                 }
-                item { Spacer(Modifier.height(24.dp)) }
             }
         } else if (entry.url.isNotBlank()) {
             Column(Modifier.padding(16.dp)) {
@@ -536,7 +551,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                 Spacer(Modifier.height(10.dp))
                 Button(
                     onClick = { openOnline(entry.url) },
-                    modifier = Modifier.height(48.dp)
+                    modifier = Modifier.heightIn(min = 48.dp)
                 ) { Text("在线预览原卷") }
                 Text("将在浏览器或 PDF 应用中打开；也可以返回列表点「下载」存到本地后预览。",
                     style = MaterialTheme.typography.bodySmall,
@@ -568,7 +583,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                     Spacer(Modifier.height(10.dp))
                     Button(
                         onClick = { openOnline(entry.sourceUrl) },
-                        modifier = Modifier.height(48.dp)
+                        modifier = Modifier.heightIn(min = 48.dp)
                     ) { Text("打开来源页（免费下载原卷）") }
                     Text("来源页在浏览器打开；下载到的文件可在系统文件管理中查看。",
                         style = MaterialTheme.typography.bodySmall,
@@ -600,7 +615,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
     // papers-index 非模拟卷试卷条目比目标多 1 套（2024 浙江 1 月化学，目标内计 6 月卷），
     // 故未结构化数按目标口径动态计算，不直接用索引条目数相减。
     val unstructuredCount = (211 - papers.size).coerceAtLeast(0)
-    LazyColumn(Modifier.fillMaxSize()) {
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
         item {
             SectionTitle("已结构化真题（${Repo.structuredIndex.totalQuestions} 题 / ${papers.size} 套，可演练）")
             Text(
@@ -621,11 +636,10 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
                     Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${"%g".format(p.totalScore)} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
                     if (p.answerNote.isNotBlank()) LatexText(p.answerNote, style = MaterialTheme.typography.bodySmall)
                     Spacer(Modifier.height(6.dp))
-                    Button(onClick = { onNavigate("exam/${p.id}") }, modifier = Modifier.height(44.dp)) { Text("开始演练") }
+                    Button(onClick = { onNavigate("exam/${p.id}") }, modifier = Modifier.heightIn(min = 44.dp)) { Text("开始演练") }
                 }
             }
         }
-        item { Spacer(Modifier.height(24.dp)) }
     }
 }
 
@@ -678,39 +692,65 @@ fun ExamScreen(paperId: String) {
     }
 
     Column(Modifier.fillMaxSize()) {
-        Text(
-            "${paper.paper.year}年 ${paper.paper.province} ${paper.paper.subject} · 演练",
-            style = MaterialTheme.typography.titleLarge,
-            modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp)
-        )
+        // 演练顶栏（真机修复）：标题/剩余时间与交卷按钮同行排布，按钮为
+        // 正常胶囊尺寸（heightIn 而非固定高，大字体下随内容长高并把下方
+        // 题目列表整体下推，永不悬浮遮挡题卡首行）。此前固定 48dp 高 +
+        // 大字体使按钮绘制溢出布局槽，压住第一张题卡。
         val mm = remaining / 60
         val ss = remaining % 60
-        Text(
-            if (!started) "考试时长 ${paper.paper.duration} 分钟，点开始后倒计时"
-            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确，客观得分 ${"%g".format(objectiveScore)} / ${"%g".format(paper.paper.totalScore)} 分（主观题请对照答案自评）"
-            else "剩余时间 %02d:%02d".format(mm, ss),
-            style = MaterialTheme.typography.bodyMedium,
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
-        )
+        Row(
+            Modifier.fillMaxWidth()
+                .padding(start = UiTokens.screenPadding, end = UiTokens.screenPadding, top = 14.dp, bottom = 4.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(Modifier.weight(1f).padding(end = 12.dp)) {
+                Text(
+                    "${paper.paper.year}年 ${paper.paper.province} ${paper.paper.subject} · 演练",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = MaterialTheme.colorScheme.onBackground
+                )
+                Text(
+                    if (!started) "考试时长 ${paper.paper.duration} 分钟，点开始后倒计时"
+                    else if (submitted) "已交卷"
+                    else "剩余时间 %02d:%02d".format(mm, ss),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = if (started && !submitted) MaterialTheme.colorScheme.primary
+                    else MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(top = 2.dp)
+                )
+            }
+            if (!started) {
+                Button(
+                    onClick = { started = true },
+                    modifier = Modifier.heightIn(min = 48.dp),
+                    contentPadding = PaddingValues(horizontal = 18.dp, vertical = 10.dp)
+                ) { Text("开始计时演练", maxLines = 1) }
+            } else if (!submitted) {
+                Button(
+                    onClick = { submitExam() },
+                    modifier = Modifier.heightIn(min = 48.dp),
+                    contentPadding = PaddingValues(horizontal = 22.dp, vertical = 10.dp)
+                ) { Text("交卷", maxLines = 1) }
+            }
+        }
+        if (submitted) {
+            Text(
+                "客观题 $correctCount / ${objective.size} 正确，客观得分 ${"%g".format(objectiveScore)} / ${"%g".format(paper.paper.totalScore)} 分（主观题请对照答案自评）",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onBackground,
+                modifier = Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 4.dp)
+            )
+        }
         if (hasElective) {
             Text(
                 "选考题（二选一）：只计其中一道（取较高分），满分按 ${"%g".format(paper.paper.totalScore)} 分计。",
                 style = MaterialTheme.typography.bodySmall,
-                modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 2.dp)
             )
         }
-        if (!started) {
-            Button(
-                onClick = { started = true },
-                modifier = Modifier.padding(horizontal = 16.dp).height(48.dp)
-            ) { Text("开始计时演练") }
-        } else if (!submitted) {
-            Button(
-                onClick = { submitExam() },
-                modifier = Modifier.padding(horizontal = 16.dp).height(48.dp)
-            ) { Text("交卷") }
-        }
-        LazyColumn(Modifier.weight(1f)) {
+        Spacer(Modifier.height(6.dp))
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.detailBottomPadding)) {
             if (!started) {
                 item { EmptyHint("点“开始计时演练”后按当年官方考试时长倒计时，粉笔式作答：选择题点选，填空/大题键入。") }
             } else {
@@ -733,15 +773,29 @@ fun ExamScreen(paperId: String) {
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->
                                     val letter = opt.trim().firstOrNull()?.toString() ?: ""
+                                    // 单选语义用小圆钮（此前大方框勾选），整行可点，
+                                    // 选中行胶囊底色，行距/内边距统一苹果风。
                                     Row(
-                                        Modifier.fillMaxWidth().height(44.dp),
+                                        Modifier.fillMaxWidth()
+                                            .heightIn(min = 48.dp)
+                                            .clip(RoundedCornerShape(14.dp))
+                                            .background(
+                                                if (answers[q.id] == letter)
+                                                    MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.65f)
+                                                else androidx.compose.ui.graphics.Color.Transparent
+                                            )
+                                            .selectable(
+                                                selected = answers[q.id] == letter,
+                                                enabled = !submitted,
+                                                onClick = { answers[q.id] = letter },
+                                                role = Role.RadioButton
+                                            )
+                                            .padding(horizontal = 6.dp, vertical = 6.dp),
                                         verticalAlignment = Alignment.CenterVertically
                                     ) {
-                                        Checkbox(
-                                            checked = answers[q.id] == letter,
-                                            onCheckedChange = { if (!submitted) answers[q.id] = letter }
-                                        )
-                                        LatexText(opt, style = MaterialTheme.typography.bodyMedium)
+                                        RadioButton(selected = answers[q.id] == letter, onClick = null)
+                                        Spacer(Modifier.width(6.dp))
+                                        LatexText(opt, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
                                     }
                                 }
                             } else {
@@ -759,7 +813,7 @@ fun ExamScreen(paperId: String) {
                             }
                             if (submitted) TextButton(
                                 onClick = { showAnswer[q.id] = !(showAnswer[q.id] ?: false) },
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text(if (showAnswer[q.id] == true) "收起答案" else "查看答案") }
                             if (submitted && showAnswer[q.id] == true) {
                                 LatexText("答案：${q.answer}\n${q.analysis}", style = MaterialTheme.typography.bodyMedium)
@@ -768,8 +822,7 @@ fun ExamScreen(paperId: String) {
                     }
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
-        }
+            }
     }
 }
 
@@ -842,30 +895,48 @@ private fun MatchingTab() {
             placeholder = "考点关键词，如 异面直线夹角 / 椭圆动点 / 弦长",
             modifier = Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 8.dp)
         )
-        LazyRow(Modifier.padding(horizontal = 16.dp)) {
-            lazyItems(listOf("全部", "数学", "英语", "物理", "化学", "生物")) { subj ->
-                FilterChip(selected = subjectFilter == subj, onClick = { subjectFilter = subj; if (searched) runSearch() }, label = { Text(subj) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+        // 筛选 chip 全部换行排布（FlowRow）：此前 LazyRow 右侧 chip 被
+        // 视口裁成一半（化学/解答），大字体下更严重；换行后全部完整可见。
+        FlowRow(
+            Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 3.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            listOf("全部", "数学", "英语", "物理", "化学", "生物").forEach { subj ->
+                FilterChip(selected = subjectFilter == subj, onClick = { subjectFilter = subj; if (searched) runSearch() }, label = { Text(subj, maxLines = 1) }, modifier = Modifier.heightIn(min = 40.dp))
             }
         }
-        LazyRow(Modifier.padding(horizontal = 16.dp)) {
-            lazyItems(listOf("全部题型", "单选", "多选", "填空", "解答")) { t ->
-                FilterChip(selected = typeFilter == t, onClick = { typeFilter = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+        FlowRow(
+            Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 3.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            listOf("全部题型", "单选", "多选", "填空", "解答").forEach { t ->
+                FilterChip(selected = typeFilter == t, onClick = { typeFilter = t }, label = { Text(t, maxLines = 1) }, modifier = Modifier.heightIn(min = 40.dp))
             }
-            lazyItems(listOf("全部来源", "真题", "模拟", "题库", "本机入库")) { t ->
-                FilterChip(selected = sourceFilter == t, onClick = { sourceFilter = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            listOf("全部来源", "真题", "模拟", "题库", "本机入库").forEach { t ->
+                FilterChip(selected = sourceFilter == t, onClick = { sourceFilter = t }, label = { Text(t, maxLines = 1) }, modifier = Modifier.heightIn(min = 40.dp))
             }
-            lazyItems(listOf("相关度", "年份新→旧", "分值高→低")) { t ->
-                FilterChip(selected = sortMode == t, onClick = { sortMode = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            listOf("相关度", "年份新→旧", "分值高→低").forEach { t ->
+                FilterChip(selected = sortMode == t, onClick = { sortMode = t }, label = { Text(t, maxLines = 1) }, modifier = Modifier.heightIn(min = 40.dp))
             }
         }
-        LazyRow(Modifier.padding(horizontal = 16.dp)) {
-            lazyItems(listOf("外接球", "导数", "数列", "电磁感应", "原电池", "遗传") + history) { hot ->
-                FilterChip(selected = false, onClick = { query = hot; runSearch() }, label = { Text(hot) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+        FlowRow(
+            Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 3.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            (listOf("外接球", "导数", "数列", "电磁感应", "原电池", "遗传") + history).forEach { hot ->
+                FilterChip(selected = false, onClick = { query = hot; runSearch() }, label = { Text(hot, maxLines = 1) }, modifier = Modifier.heightIn(min = 40.dp))
             }
         }
-        Row(Modifier.padding(horizontal = 16.dp)) {
-            Button(onClick = { runSearch() }, modifier = Modifier.height(48.dp).padding(end = 8.dp)) { Text("匹配出题") }
-            TextButton(onClick = { val pool = displayResults.shuffled(); selected.clear(); pool.take(10).forEach { selected[it.id] = true } }, modifier = Modifier.height(48.dp)) { Text("随机抽10题") }
+        FlowRow(
+            Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 6.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            Button(onClick = { runSearch() }, modifier = Modifier.heightIn(min = 48.dp), contentPadding = PaddingValues(horizontal = 22.dp, vertical = 10.dp)) { Text("匹配出题", maxLines = 1) }
+            TextButton(onClick = { val pool = displayResults.shuffled(); selected.clear(); pool.take(10).forEach { selected[it.id] = true } }, modifier = Modifier.heightIn(min = 48.dp)) { Text("随机抽10题") }
         }
         if (searched && results.isNotEmpty()) {
             Row(
@@ -886,21 +957,20 @@ private fun MatchingTab() {
                             displayResults.forEach { selected[it.id] = true }
                         }
                     },
-                    modifier = Modifier.height(44.dp)
+                    modifier = Modifier.heightIn(min = 44.dp)
                 ) { Text(if (displayResults.isNotEmpty() && displayResults.all { selected[it.id] == true }) "取消全选" else "全选") }
             }
             if (selectedCount > 0) {
                 // 批量选择后才出现重命名 + 「生成套卷」按钮（规格 13:55）。
-                Row(
-                    Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
-                    verticalAlignment = Alignment.CenterVertically
+                Column(
+                    Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 4.dp)
                 ) {
                     OutlinedTextField(
                         value = setName,
                         onValueChange = { setName = it },
                         label = { Text("套卷名称（可重命名）") },
                         singleLine = true,
-                        modifier = Modifier.weight(1f)
+                        modifier = Modifier.fillMaxWidth()
                     )
                     Button(
                         onClick = {
@@ -911,8 +981,8 @@ private fun MatchingTab() {
                             }
                             registerPdf(setName.ifBlank { "考点匹配套题" }, chosen, single = false)
                         },
-                        modifier = Modifier.height(48.dp).padding(start = 8.dp)
-                    ) { Text("生成套卷（$selectedCount 题）") }
+                        modifier = Modifier.heightIn(min = 48.dp).padding(top = 8.dp)
+                    ) { Text("生成套卷（$selectedCount 题）", maxLines = 1) }
                 }
             } else {
                 Text(
@@ -930,9 +1000,10 @@ private fun MatchingTab() {
             }
             val pdf = lastPdf
             if (pdf != null && pdf.exists()) {
-                Row(
-                    Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
-                    verticalAlignment = Alignment.CenterVertically
+                FlowRow(
+                    Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding, vertical = 4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     Button(
                         onClick = {
@@ -944,7 +1015,7 @@ private fun MatchingTab() {
                                 }
                             }
                         },
-                        modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                        modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
                     ) { Text("打开 PDF") }
                     Button(
                         onClick = {
@@ -958,44 +1029,41 @@ private fun MatchingTab() {
                                 }
                             }
                         },
-                        modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                        modifier = Modifier.heightIn(min = 44.dp).padding(end = 6.dp)
                     ) { Text("分享/其他应用") }
                     TextButton(
                         onClick = {
                             exportMsg = PdfExport.saveToDownloads(context, pdf)
                                 ?: "保存到下载目录失败，可用「分享/其他应用」另存。"
                         },
-                        modifier = Modifier.height(44.dp)
+                        modifier = Modifier.heightIn(min = 44.dp)
                     ) { Text("保存到下载") }
                 }
             }
         }
-        LazyColumn(Modifier.weight(1f)) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
             if (searched && results.isEmpty()) item { EmptyHint("没有强相关题，已尝试同义词与兜底推荐仍无命中，换个关键词试试。") }
             if (searched) item { SectionTitle("匹配结果（共 ${displayResults.size} 题，已显示 ${minOf(visibleCount, displayResults.size)} 题）") }
             items(displayResults.take(visibleCount), key = { it.id }) { q ->
-                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
-                    Checkbox(
-                        checked = selected[q.id] == true,
-                        onCheckedChange = { selected[q.id] = it },
-                        modifier = Modifier.padding(top = 10.dp)
-                    )
-                    Column(Modifier.weight(1f)) {
-                        QuestionCard(
-                            q = q,
-                            isFav = favs.contains(q.id),
-                            onToggleFav = { scope.launch { Store.toggleFav(context, q.id) } },
-                            onWrong = { wrong -> scope.launch { Store.addWrong(context, wrong.id) } }
-                        )
-                        // 单题 PDF 按钮 + 右侧引用次数小字（v9.52）：生成成功 +1，预览不计。
+                // 勾选框进卡头、单题 PDF 行进卡尾（此前勾选框在卡外、PDF 行
+                // 与卡分离漂浮、卡顶文字被切，见真机截图）。
+                QuestionCard(
+                    q = q,
+                    isFav = favs.contains(q.id),
+                    onToggleFav = { scope.launch { Store.toggleFav(context, q.id) } },
+                    onWrong = { wrong -> scope.launch { Store.addWrong(context, wrong.id) } },
+                    selectionChecked = selected[q.id] == true,
+                    onSelectionChange = { selected[q.id] = it },
+                    footer = {
                         Row(
-                            Modifier.fillMaxWidth().padding(end = 16.dp),
+                            Modifier.fillMaxWidth(),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             TextButton(
                                 onClick = { registerPdf("单题-${q.type}-${q.id}", listOf(q), single = true) },
-                                modifier = Modifier.height(44.dp).padding(start = 12.dp)
-                            ) { Text("单题 PDF 下载") }
+                                modifier = Modifier.heightIn(min = 44.dp),
+                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp)
+                            ) { Text("单题 PDF 下载", maxLines = 1) }
                             Spacer(Modifier.weight(1f))
                             val refN = refCounts[q.id] ?: 0
                             Text(
@@ -1006,14 +1074,13 @@ private fun MatchingTab() {
                             )
                         }
                     }
-                }
+                )
             }
             if (visibleCount < displayResults.size) item {
-                TextButton(onClick = { visibleCount += 100 }, modifier = Modifier.fillMaxWidth().height(48.dp)) {
+                TextButton(onClick = { visibleCount += 100 }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
                     Text("加载更多（还剩 ${displayResults.size - visibleCount} 题）")
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
-        }
+            }
     }
 }

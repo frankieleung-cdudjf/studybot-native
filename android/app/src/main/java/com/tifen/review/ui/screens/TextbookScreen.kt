@@ -1,3 +1,5 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
 import android.content.Context
@@ -8,12 +10,16 @@ import android.os.ParcelFileDescriptor
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -33,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
+import com.tifen.review.ui.UiTokens
 import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -63,24 +70,24 @@ fun TextbookScreen(onNavigate: (String) -> Unit) {
         Row(Modifier.padding(horizontal = 16.dp)) {
             Button(
                 onClick = { importLauncher.launch(arrayOf("application/pdf", "application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document")) },
-                modifier = Modifier.height(48.dp)
+                modifier = Modifier.heightIn(min = 48.dp)
             ) { Text("导入 PDF / Word") }
         }
         if (notice != null) {
             Text(notice ?: "", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(16.dp, 8.dp, 16.dp, 0.dp))
         }
-        LazyColumn(Modifier.weight(1f)) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
             item { SectionTitle("已导入（${books.size} 本，存在应用私有目录）") }
             if (books.isEmpty()) item { EmptyHint("书架还是空的，点上方“导入 PDF / Word”从文件里选一本。") }
             items(books, key = { it.absolutePath }) { file ->
                 Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)) {
                     Text(file.name, style = MaterialTheme.typography.titleSmall)
-                    Text("${file.length() / 1024} KB", style = MaterialTheme.typography.bodySmall)
-                    Row {
+                    Text("${file.length() / 1024} KB", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         if (file.name.endsWith(".pdf", ignoreCase = true)) {
                             Button(
                                 onClick = { onNavigate("pdf?path=${Uri.encode(file.absolutePath)}") },
-                                modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                                modifier = Modifier.heightIn(min = 44.dp).padding(end = 8.dp)
                             ) { Text("阅读") }
                         } else {
                             Button(
@@ -98,17 +105,16 @@ fun TextbookScreen(onNavigate: (String) -> Unit) {
                                         notice = "没有能打开 Word 的应用，请先安装 WPS 或 Office。"
                                     }
                                 },
-                                modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                                modifier = Modifier.heightIn(min = 44.dp).padding(end = 8.dp)
                             ) { Text("用系统应用打开") }
                         }
                         Button(
                             onClick = { if (file.delete()) books = listBooks(context) },
-                            modifier = Modifier.height(44.dp)
+                            modifier = Modifier.heightIn(min = 44.dp)
                         ) { Text("删除") }
                     }
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
         }
     }
 }
@@ -205,21 +211,21 @@ fun PdfViewerScreen(path: String) {
     androidx.compose.runtime.LaunchedEffect(file) { renderPage(0) }
 
     Column(Modifier.fillMaxSize()) {
-        Text(file.name, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
+        Text(file.name, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground, modifier = Modifier.fillMaxWidth().padding(16.dp, 12.dp, 16.dp, 4.dp))
         if (error != null) {
             EmptyHint(error ?: "")
         } else {
-            Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+            FlowRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Button(
                 onClick = { if (pageIndex > 0) { pageIndex -= 1; scope.launch { renderPage(pageIndex) } } },
                 enabled = pageIndex > 0,
-                modifier = Modifier.height(44.dp)
+                modifier = Modifier.heightIn(min = 44.dp)
             ) { Text("上一页") }
             Text("第 ${pageIndex + 1} / $pageCount 页", modifier = Modifier.padding(horizontal = 12.dp))
             Button(
                 onClick = { if (pageIndex < pageCount - 1) { pageIndex += 1; scope.launch { renderPage(pageIndex) } } },
                 enabled = pageIndex < pageCount - 1,
-                modifier = Modifier.height(44.dp)
+                modifier = Modifier.heightIn(min = 44.dp)
             ) { Text("下一页") }
         }
         Text("阅读器内可双指缩放查看（系统图片缩放）；退出阅读器后恢复默认（全局禁缩放）。", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp))

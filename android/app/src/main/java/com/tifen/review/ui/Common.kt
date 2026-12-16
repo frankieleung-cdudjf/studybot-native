@@ -2,6 +2,8 @@ package com.tifen.review.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -28,6 +30,7 @@ import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -59,7 +62,7 @@ fun LoadingView(text: String = "加载中…") {
     ) {
         CircularProgressIndicator()
         Spacer(Modifier.height(12.dp))
-        Text(text, style = MaterialTheme.typography.bodyMedium)
+        Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onBackground)
     }
 }
 
@@ -81,7 +84,8 @@ fun SectionTitle(text: String) {
             start = UiTokens.screenPadding, end = UiTokens.screenPadding,
             top = UiTokens.sectionGap, bottom = 10.dp
         ),
-        style = MaterialTheme.typography.titleLarge
+        style = MaterialTheme.typography.titleLarge,
+        color = MaterialTheme.colorScheme.onBackground
     )
 }
 
@@ -94,7 +98,7 @@ fun ScreenTitle(text: String, subtitle: String? = null) {
             top = 18.dp, bottom = 6.dp
         )
     ) {
-        Text(text, style = MaterialTheme.typography.headlineLarge)
+        Text(text, style = MaterialTheme.typography.headlineLarge, color = MaterialTheme.colorScheme.onBackground)
         if (!subtitle.isNullOrBlank()) {
             Text(
                 subtitle,
@@ -111,13 +115,19 @@ fun ScreenTitle(text: String, subtitle: String? = null) {
  * [onWrong] 在判错时回调（写入错题集）；[isFav]/[onToggleFav] 由调用方接 DataStore。
  * 主观题（无选项）不自动判分：显示答案核对，答完可自评对错。
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun QuestionCard(
     q: DoableQuestion,
     isFav: Boolean,
     onToggleFav: () -> Unit,
     onWrong: (DoableQuestion) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    // 考点匹配多选：勾选框进卡片头行（此前在卡外漂浮、与卡错位）；
+    // footer（单题 PDF 行等）进卡片底部，不再与卡片分离漂浮。
+    selectionChecked: Boolean? = null,
+    onSelectionChange: ((Boolean) -> Unit)? = null,
+    footer: (@Composable () -> Unit)? = null
 ) {
     var selected by remember(q.id) { mutableStateOf<String?>(null) }
     var fillText by remember(q.id) { mutableStateOf("") }
@@ -141,6 +151,13 @@ fun QuestionCard(
     ) {
         Column(Modifier.padding(UiTokens.cardPadding)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
+                if (selectionChecked != null && onSelectionChange != null) {
+                    Checkbox(
+                        checked = selectionChecked,
+                        onCheckedChange = onSelectionChange,
+                        modifier = Modifier.size(44.dp)
+                    )
+                }
                 Text(
                     "${q.no}. （${q.type}）",
                     style = MaterialTheme.typography.labelLarge,
@@ -150,7 +167,9 @@ fun QuestionCard(
                 IconButton(onClick = onToggleFav, modifier = Modifier.size(44.dp)) {
                     Icon(
                         if (isFav) Icons.Filled.Bookmark else Icons.Filled.BookmarkBorder,
-                        contentDescription = if (isFav) "取消收藏" else "收藏"
+                        contentDescription = if (isFav) "取消收藏" else "收藏",
+                        tint = if (isFav) MaterialTheme.colorScheme.primary
+                        else MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
             }
@@ -186,11 +205,14 @@ fun QuestionCard(
                                 onClick = { if (!submitted) selected = letter },
                                 role = Role.RadioButton
                             )
-                            .padding(vertical = 2.dp),
+                            .padding(horizontal = 6.dp, vertical = 6.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        RadioButton(selected = selected == letter, onClick = { if (!submitted) selected = letter })
-                        LatexText(opt, style = MaterialTheme.typography.bodyMedium)
+                        // 整行可点（selectable），圆钮只作指示不单独占 48dp 热区，
+                        // 视觉尺寸回归苹果风小圆钮；选项文案 weight 换行不溢出。
+                        RadioButton(selected = selected == letter, onClick = null)
+                        Spacer(Modifier.size(6.dp))
+                        LatexText(opt, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
                     }
                 }
             } else {
@@ -205,7 +227,7 @@ fun QuestionCard(
             }
 
             Spacer(Modifier.height(8.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Button(
                     onClick = {
                         if (q.isChoice && selected == null) return@Button
@@ -215,11 +237,11 @@ fun QuestionCard(
                         }
                     },
                     enabled = !submitted && (q.isChoice && selected != null || !q.isChoice),
-                    modifier = Modifier.height(44.dp)
+                    modifier = Modifier.heightIn(min = 44.dp)
                 ) { Text(if (submitted) "已提交" else "提交判分") }
                 if (submitted && !q.isChoice) {
-                    TextButton(onClick = { selfCorrect = true }, modifier = Modifier.height(44.dp)) { Text("我做对了") }
-                    TextButton(onClick = { selfCorrect = false; onWrong(q) }, modifier = Modifier.height(44.dp)) { Text("我做错了") }
+                    TextButton(onClick = { selfCorrect = true }, modifier = Modifier.heightIn(min = 44.dp)) { Text("我做对了") }
+                    TextButton(onClick = { selfCorrect = false; onWrong(q) }, modifier = Modifier.heightIn(min = 44.dp)) { Text("我做错了") }
                 }
                 if (submitted) {
                     val icon = if (correct == true) Icons.Filled.CheckCircle else Icons.Filled.ErrorOutline
@@ -235,7 +257,7 @@ fun QuestionCard(
 
             TextButton(
                 onClick = { showAnalysis = !showAnalysis },
-                modifier = Modifier.height(44.dp)
+                modifier = Modifier.heightIn(min = 44.dp)
             ) {
                 Text(if (showAnalysis) "收起解析" else "查看解析")
                 Icon(if (showAnalysis) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore, contentDescription = null)
@@ -249,6 +271,10 @@ fun QuestionCard(
                     q.analysis.ifBlank { "暂无解析，参考答案：${q.answer}" },
                     style = MaterialTheme.typography.bodyMedium
                 )
+            }
+            if (footer != null) {
+                Spacer(Modifier.height(4.dp))
+                footer()
             }
         }
     }

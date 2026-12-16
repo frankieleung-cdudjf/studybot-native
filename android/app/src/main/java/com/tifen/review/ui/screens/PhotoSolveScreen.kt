@@ -191,10 +191,10 @@ fun PhotoSolveScreen(
             Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            IconButton(onClick = onClose, modifier = Modifier.height(44.dp)) {
-                Icon(Icons.Filled.ArrowBack, contentDescription = "返回")
+            IconButton(onClick = onClose, modifier = Modifier.size(48.dp)) {
+                Icon(Icons.Filled.ArrowBack, contentDescription = "返回", tint = MaterialTheme.colorScheme.onBackground)
             }
-            Text("拍照解题", style = MaterialTheme.typography.headlineMedium)
+            Text("拍照解题", style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onBackground)
             if (stage == Stage.Crop) {
                 Spacer(Modifier.width(10.dp))
                 Text(
@@ -258,12 +258,12 @@ fun PhotoSolveScreen(
                             cropped = null
                             stage = Stage.Main
                         },
-                        modifier = Modifier.fillMaxWidth().height(48.dp)
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
                     ) { Text("整图开始") }
                     Spacer(Modifier.height(10.dp))
                     OutlinedButton(
                         onClick = onClose,
-                        modifier = Modifier.fillMaxWidth().height(48.dp)
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
                     ) { Text("取消") }
                 }
             }
@@ -312,7 +312,7 @@ fun PhotoSolveScreen(
                             Spacer(Modifier.height(10.dp))
                             OutlinedButton(
                                 onClick = { stage = Stage.Crop },
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text("重新框选") }
                         }
                     }
@@ -352,11 +352,11 @@ fun PhotoSolveScreen(
                             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                                 Button(
                                     onClick = { startSolve() },
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("重试") }
                                 OutlinedButton(
                                     onClick = { stage = Stage.Crop },
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("重新框选") }
                             }
                         }
@@ -373,7 +373,7 @@ fun PhotoSolveScreen(
                             Spacer(Modifier.height(10.dp))
                             OutlinedButton(
                                 onClick = { stage = Stage.Crop },
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text("重新框选") }
                         }
                     }
@@ -389,14 +389,14 @@ fun PhotoSolveScreen(
                 ) {
                     OutlinedButton(
                         onClick = onRetakePhoto,
-                        modifier = Modifier.weight(1f).height(48.dp)
+                        modifier = Modifier.weight(1f).heightIn(min = 48.dp)
                     ) { Text("再拍一页") }
                     Button(
                         onClick = {
                             askError = null
                             showAsk = true
                         },
-                        modifier = Modifier.weight(1f).height(48.dp)
+                        modifier = Modifier.weight(1f).heightIn(min = 48.dp)
                     ) { Text("问问题") }
                 }
             } else {
@@ -405,14 +405,14 @@ fun PhotoSolveScreen(
                         Button(
                             onClick = { startSolve() },
                             enabled = !isSolving,
-                            modifier = Modifier.fillMaxWidth().height(48.dp)
+                            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
                         ) { Text(if (isSolving) "解题中…" else "开始解题") }
                         Spacer(Modifier.height(10.dp))
                     }
                     // 「完成」解题中也可用（与系统返回手势一致，退出即取消解题）
                     OutlinedButton(
                         onClick = onClose,
-                        modifier = Modifier.fillMaxWidth().height(48.dp)
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
                     ) { Text("完成") }
                 }
             }
@@ -532,15 +532,15 @@ private fun CropContent(
         ) {
             OutlinedButton(
                 onClick = onCancel,
-                modifier = Modifier.height(48.dp)
+                modifier = Modifier.heightIn(min = 48.dp)
             ) { Text("取消") }
             OutlinedButton(
                 onClick = onFullImage,
-                modifier = Modifier.height(48.dp)
+                modifier = Modifier.heightIn(min = 48.dp)
             ) { Text("整图") }
             Button(
                 onClick = onConfirm,
-                modifier = Modifier.weight(1f).height(48.dp)
+                modifier = Modifier.weight(1f).heightIn(min = 48.dp)
             ) { Text("确认框选") }
         }
     }
@@ -724,7 +724,7 @@ private fun PhotoSolveResultContent(
                         "缺失：${result.missingSegments().joinToString("、")}。可重新解题，或换一张更清晰的照片。",
                         style = MaterialTheme.typography.bodyMedium)
                     Spacer(Modifier.height(10.dp))
-                    Button(onClick = onRetry, modifier = Modifier.height(44.dp)) {
+                    Button(onClick = onRetry, modifier = Modifier.heightIn(min = 44.dp)) {
                         Text("重新解题")
                     }
                 }

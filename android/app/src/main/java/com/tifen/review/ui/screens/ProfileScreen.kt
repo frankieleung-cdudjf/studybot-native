@@ -1,11 +1,17 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -90,10 +96,10 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
         )
         Button(
             onClick = { onNavigate("settings") },
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).height(48.dp)
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).heightIn(min = 48.dp)
         ) { Text("设置（独立页）") }
 
-        LazyColumn(Modifier.weight(1f)) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
             when (section) {
                 "收藏" -> {
                     item { SectionTitle("收藏集（${favQuestions.size} 题）") }
@@ -128,10 +134,10 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                         ) {
                             Column(Modifier.padding(12.dp)) {
                                 Text("${p.year}年 ${p.province} ${p.subject}试卷", style = MaterialTheme.typography.titleMedium)
-                                Text(p.filename, style = MaterialTheme.typography.bodySmall)
+                                Text(p.filename, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 TextButton(
                                     onClick = { scope.launch { Store.toggleFavPaper(context, p.id) } },
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("取消收藏") }
                             }
                         }
@@ -151,12 +157,12 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                         val f = File(s.file)
                         Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)) {
                             Text(s.name, style = MaterialTheme.typography.titleSmall)
-                            Text("${s.count} 题 · ${if (f.exists()) "${f.length() / 1024} KB" else "文件已删除"}", style = MaterialTheme.typography.bodySmall)
-                            Row {
+                            Text("${s.count} 题 · ${if (f.exists()) "${f.length() / 1024} KB" else "文件已删除"}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 Button(
                                     onClick = { if (f.exists()) onNavigate("pdf?path=${android.net.Uri.encode(f.absolutePath)}") },
                                     enabled = f.exists(),
-                                    modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp).padding(end = 8.dp)
                                 ) { Text("打开 PDF") }
                                 TextButton(
                                     onClick = {
@@ -175,7 +181,7 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                                         }
                                     },
                                     enabled = f.exists(),
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("分享/其他应用") }
                                 TextButton(
                                     onClick = {
@@ -185,7 +191,7 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                                         }
                                     },
                                     enabled = f.exists(),
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("保存到下载") }
                                 TextButton(
                                     onClick = {
@@ -203,7 +209,7 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                                             }
                                         }
                                     },
-                                    modifier = Modifier.height(44.dp)
+                                    modifier = Modifier.heightIn(min = 44.dp)
                                 ) { Text("删除") }
                             }
                         }
@@ -218,7 +224,6 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                     }
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
         }
     }
 }
@@ -236,7 +241,7 @@ private fun DownloadGroup(context: android.content.Context, title: String, dir: 
                 Text("${f.name} · ${f.length() / 1024} KB", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
                 TextButton(
                     onClick = { if (f.delete()) files = dir.listFiles()?.sortedByDescending { it.lastModified() } ?: emptyList() },
-                    modifier = Modifier.height(40.dp)
+                    modifier = Modifier.heightIn(min = 40.dp)
                 ) { Text("删除") }
             }
         }
@@ -350,10 +355,10 @@ fun SettingsScreen() {
         }
     }
 
-    LazyColumn(Modifier.fillMaxSize()) {
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = UiTokens.detailBottomPadding)) {
         item {
             Column(Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 16.dp)) {
-                Text("设置", style = MaterialTheme.typography.headlineLarge)
+                Text("设置", style = MaterialTheme.typography.headlineLarge, color = MaterialTheme.colorScheme.onBackground)
                 Spacer(Modifier.height(16.dp))
                 // 外观三档：跟随系统（默认）/ 浅色 / 深色，全页即时跟随并持久化
                 Text("外观", style = MaterialTheme.typography.titleMedium)
@@ -391,7 +396,7 @@ fun SettingsScreen() {
                 )
                 Spacer(Modifier.height(16.dp))
                 Text("拍照解题 API Key（可选，存在本机，不上传）", style = MaterialTheme.typography.titleMedium)
-                Text("填入自己的 DeepSeek / 豆包 API Key 后，拍照/相册解题会真正调用在线接口，按高考答题卡标准给出完整解析；不填则解题页会明确提示来这里填写。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图。", style = MaterialTheme.typography.bodySmall)
+                Text("填入自己的 DeepSeek / 豆包 API Key 后，拍照/相册解题会真正调用在线接口，按高考答题卡标准给出完整解析；不填则解题页会明确提示来这里填写。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图。", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(8.dp))
                 Text("服务商", style = MaterialTheme.typography.titleSmall)
                 SegmentedControl(
@@ -421,7 +426,7 @@ fun SettingsScreen() {
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp)
                 )
-                Text("豆包若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面；留空则用默认视觉模型名。", style = MaterialTheme.typography.bodySmall)
+                Text("豆包若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面；留空则用默认视觉模型名。", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Button(
                     onClick = {
                         scope.launch {
@@ -430,14 +435,14 @@ fun SettingsScreen() {
                             saved = true
                         }
                     },
-                    modifier = Modifier.height(48.dp)
+                    modifier = Modifier.heightIn(min = 48.dp)
                 ) { Text("保存") }
                 if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用已接通（v9.6）。", style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(16.dp))
                 Text("备份与恢复", style = MaterialTheme.typography.titleMedium)
-                Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史、本机搜集入库题与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。", style = MaterialTheme.typography.bodySmall)
+                Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史、本机搜集入库题与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(8.dp))
-                Row {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Button(
                         onClick = {
                             val stamp = java.text.SimpleDateFormat(
@@ -445,7 +450,7 @@ fun SettingsScreen() {
                             ).format(java.util.Date())
                             exportLauncher.launch("StudyBot备份-$stamp.json")
                         },
-                        modifier = Modifier.height(48.dp).padding(end = 8.dp)
+                        modifier = Modifier.heightIn(min = 48.dp).padding(end = 8.dp)
                     ) { Text("导出备份") }
                     Button(
                         onClick = {
@@ -463,17 +468,17 @@ fun SettingsScreen() {
                                 }
                             }
                         },
-                        modifier = Modifier.height(48.dp)
+                        modifier = Modifier.heightIn(min = 48.dp)
                     ) { Text("分享备份") }
                 }
                 Button(
                     onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) },
-                    modifier = Modifier.height(48.dp).padding(top = 8.dp)
+                    modifier = Modifier.heightIn(min = 48.dp).padding(top = 8.dp)
                 ) { Text("导入备份（JSON）") }
                 if (lastBackupFile != null) {
                     Text("最近备份文件：${lastBackupFile?.name}", style = MaterialTheme.typography.bodySmall)
                 }
-                Text("导入先校验格式、版本与 checksum 并展示摘要，确认后才恢复。默认合并：集合并集去重、数值取最大值（如引用次数）、时间取较新；覆盖为备选，覆盖前会自动备份当前数据。导入不会改动本机 API Key。", style = MaterialTheme.typography.bodySmall)
+                Text("导入先校验格式、版本与 checksum 并展示摘要，确认后才恢复。默认合并：集合并集去重、数值取最大值（如引用次数）、时间取较新；覆盖为备选，覆盖前会自动备份当前数据。导入不会改动本机 API Key。", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (backupMsg != null) {
                     Spacer(Modifier.height(8.dp))
                     Text(backupMsg ?: "", style = MaterialTheme.typography.bodyMedium)
