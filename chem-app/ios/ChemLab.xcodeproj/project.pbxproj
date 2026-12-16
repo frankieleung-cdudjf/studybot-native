@@ -46,6 +46,7 @@
 		4AA46C05E6392E6640A97BD4 = {isa = PBXBuildFile; fileRef = 024A68CE90531BFAC8573783; };
 		E7A11A1512150001AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512150001AB010001; };
 		C46F22A696F5DE0B893412A9 = {isa = PBXBuildFile; fileRef = 317D27AF811E4A76AD92DF9D; };
+		E7A11A1512160002AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160002AB010001; };
 		2F5D15B8B914D2EFF3EA6F4B = {isa = PBXBuildFile; fileRef = 64333655B9EAB0ED2789679B; };
 		E7A11A1512150001AB010004 = {isa = PBXBuildFile; fileRef = E7A11A1512150001AB010003; };
 		F1F2DE812BC8C7441F1948A3 = {isa = PBXBuildFile; fileRef = 2EE9278DC28926A8A6C8B178; };
@@ -96,6 +97,7 @@
 		024A68CE90531BFAC8573783 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyLab.swift; path = DiyLab.swift; sourceTree = "<group>"; };
 		E7A11A1512150001AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExamAnalysis.swift; path = ExamAnalysis.swift; sourceTree = "<group>"; };
 		317D27AF811E4A76AD92DF9D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiveCamera.swift; path = DiveCamera.swift; sourceTree = "<group>"; };
+		E7A11A1512160002AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyBench3D.swift; path = DiyBench3D.swift; sourceTree = "<group>"; };
 		2EE9278DC28926A8A6C8B178 = {isa = PBXFileReference; lastKnownFileType = text.json; name = chem-data.json; path = chem-data.json; sourceTree = "<group>"; };
 		A059BE8A5C36168A4E1C4E95 = {isa = PBXFileReference; lastKnownFileType = text.json; name = calc-topics.json; path = calc-topics.json; sourceTree = "<group>"; };
 		C1D401A57BE0DF37B4FD7969 = {isa = PBXFileReference; lastKnownFileType = text.json; name = industrial.json; path = industrial.json; sourceTree = "<group>"; };
@@ -174,6 +176,7 @@
 				024A68CE90531BFAC8573783,
 				E7A11A1512150001AB010001,
 				317D27AF811E4A76AD92DF9D,
+				E7A11A1512160002AB010001,
 				7E47CCBB5EC10BDDB8E1A368,
 				36E97B29421E4BC828A2B044,
 				4289C7042C9411EB5EBF9D36,
@@ -303,7 +306,8 @@
 				4AA46C05E6392E6640A97BD4,
 				E7A11A1512150001AB010002,
 				C46F22A696F5DE0B893412A9,
-			);
+							E7A11A1512160002AB010002,
+);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		8BE1E518E4EA1E54B10C22D8 = {

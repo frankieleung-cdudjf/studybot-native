@@ -1166,6 +1166,8 @@ struct DiyBuildView: View {
     @State private var wireConnected = true
     @State private var notice: String? = nil
     @State private var isActive = false
+    /// DIY 实验台聚焦槽位（托盘/光圈/幽灵轮廓同源，任务 H）
+    @State private var focusedSlotId: String? = nil
 
     private var config: ExperimentSceneConfig {
         Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
@@ -1212,12 +1214,69 @@ struct DiyBuildView: View {
     private var paramValue: Double {
         conditionValues.values.first ?? config.paramDefault
     }
+    /// 实验台输入：放置状态 + 条件归一化联动（温度火焰/浓度液色/
+    /// 电压表针/pH 色相/用量液面/间距电极开合）+ 失败后果演出。
+    /// 后果只在判定失败后传入，搭建中不泄露对错。
+    private var benchInput: DiyBenchInput {
+        var value = DiyBenchInput()
+        value.placed = selections
+        value.focusedSlotId = focusedSlotId
+        for condition in build.conditions {
+            let raw = conditionValues[condition.id] ?? condition.defaultValue
+            let norm = min(max((raw - condition.min)
+                               / max(condition.max - condition.min, 1e-9), 0), 1)
+            switch DiyBenchClassifier.conditionKind(condition) {
+            case .temperature: value.temperature = norm
+            case .concentration: value.concentration = norm
+            case .voltage: value.voltage = norm
+            case .ph: value.ph = norm
+            case .volume: value.volume = norm
+            case .time: value.time = norm
+            case .spacing: value.spacing = norm
+            case .generic: break
+            }
+        }
+        if phase == .failed, let slot = wrongSlots.first,
+           let picked = selections[slot.id],
+           let option = slot.options.first(where: { $0.id == picked }) {
+            value.consequence = DiyBenchClassifier.consequence(
+                option: option, config: config)
+        }
+        return value
+    }
+    /// 统一放置入口：托盘拖放/轻点与下方选项区同源——写选择、触觉、
+    /// 失败态改选回搭建、自动推进到下一个未填槽位
+    private func selectOption(slot: DiySlot, option: DiyOption) {
+        withAnimation(.spring(response: 0.38, dampingFraction: 0.72)) {
+            selections[slot.id] = option.id
+            notice = nil
+            if phase == .failed { phase = .building }
+            if let next = build.slots.first(where: {
+                selections[$0.id] == nil
+            }) {
+                focusedSlotId = next.id
+            } else {
+                focusedSlotId = slot.id
+            }
+        }
+        DiyHaptics.place()
+    }
 
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 14) {
                 headerCard
-                if phase != .building {
+                if phase != .running {
+                    // 搭建/失败：实验台常驻（拖放搭建 + 条件联动 +
+                    // 失败后果演出）；成功运行切既有宏观/微观舞台
+                    DiyBenchCard(item: item, config: config,
+                                 slots: build.slots,
+                                 focusedSlotId: $focusedSlotId,
+                                 placed: selections, input: benchInput,
+                                 isActive: isActive && scenePhase == .active,
+                                 onPlace: selectOption)
+                }
+                if phase == .running {
                     DiyStageCard(item: item, config: stageConfig, micro: micro,
                                  mode: $mode, progress: progress,
                                  amount: 15, paramValue: paramValue,
@@ -1225,8 +1284,10 @@ struct DiyBuildView: View {
                                  electroReversed: electroReversed,
                                  wireConnected: wireConnected,
                                  microSpeed: fastForward ? 3.2 : 1)
-                    verdictCard
                     stageControls
+                }
+                if phase != .building {
+                    verdictCard
                 }
                 if isElectro {
                     ElectroControlsView(item: item, config: config,
@@ -1307,6 +1368,7 @@ struct DiyBuildView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     HStack(spacing: 8) {
                         Text(slot.label).font(.subheadline.weight(.bold))
+                            .onTapGesture { focusedSlotId = slot.id }
                         if selections[slot.id] != nil {
                             Image(systemName: "checkmark.circle.fill")
                                 .foregroundStyle(Theme.teal)
@@ -1318,12 +1380,7 @@ struct DiyBuildView: View {
                         ForEach(slot.options) { option in
                             let selected = selections[slot.id] == option.id
                             Button {
-                                withAnimation(.spring(response: 0.38,
-                                                      dampingFraction: 0.72)) {
-                                    selections[slot.id] = option.id
-                                    notice = nil
-                                    if phase == .failed { phase = .building }
-                                }
+                                selectOption(slot: slot, option: option)
                             } label: {
                                 Text(option.label)
                                     .font(.subheadline.weight(
@@ -1435,6 +1492,8 @@ struct DiyBuildView: View {
             phase = wrongSlots.isEmpty ? .running : .failed
         }
         playing = phase == .running
+        if phase == .running { DiyHaptics.success() }
+        else { DiyHaptics.warning() }
     }
 
     // MARK: 判定与舞台控制
@@ -1514,6 +1573,7 @@ struct DiyBuildView: View {
                 }
                 ControlChip(title: "重新开始", icon: "trash.slash.fill") {
                     selections = [:]
+                    focusedSlotId = build.slots.first?.id
                     phase = .building
                     progress = 0.04
                     playing = false
@@ -1569,6 +1629,8 @@ final class MicroSceneController: ChemSceneController {
         var offset: Double
     }
     private var particles: [ParticleNode] = []
+    /// 溶剂分子背景层（任务 H：微观舞台纵深，共享几何/材质，tick 漂移）
+    private var solventNodes: [(node: SCNNode, seed: Double, base: Vec3)] = []
 
     init(micro: DiyMicro, isElectro: Bool, divePlan: DivePlan? = nil) {
         self.micro = micro
@@ -1747,15 +1809,26 @@ final class MicroSceneController: ChemSceneController {
         liquid.renderingOrder = 4
         content.addChildNode(liquid)
         liquidNode = liquid
-        let glass = NodeKit.node(
-            GeoCache.lathe(profile: [(0.001, -1.58), (2.48, -1.58), (2.62, -1.42),
-                                     (2.62, 1.52), (2.74, 1.66), (2.46, 1.66),
-                                     (2.46, -1.36), (0.001, -1.48)], segments: 64),
-            Chem3D.clone(Chem3D.material("glass")),
-            at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
-        glass.renderingOrder = 12
+        // 液面弯月面高光环 + 表面盘（与宏观液体同标准，钻进时随溶液淡出）
+        let meniscus = NodeKit.node(
+            GeoCache.torus(ring: 2.38, pipe: 0.035, ringSeg: 64, pipeSeg: 10),
+            Chem3D.clone(Chem3D.colorMaterial(0xA5F3FC, roughness: 0.15,
+                                              alpha: 0.55, emissive: 0.5)),
+            at: Vec3(x: 0, y: 1.20, z: 0), castShadow: false)
+        meniscus.eulerAngles = v3(.pi / 2, 0, 0)
+        meniscus.renderingOrder = ChemRenderLayer.liquidSurface.rawValue
+        content.addChildNode(meniscus)
+        // 玻璃双壁两层近似（后壁排粒子前/前壁排液体后，真透视叠加；
+        // 钻进穿壁淡出作用于父节点 opacity，子层同步）
+        let glass = Chem3D.glassNode(
+            geometry: GeoCache.lathe(
+                profile: [(0.001, -1.58), (2.48, -1.58), (2.62, -1.42),
+                          (2.62, 1.52), (2.74, 1.66), (2.46, 1.66),
+                          (2.46, -1.36), (0.001, -1.48)], segments: 64),
+            at: Vec3(x: 0, y: 0, z: 0), name: "micro-glass")
         content.addChildNode(glass)
         glassNode = glass
+        buildSolventAndGuides()
 
         buildPlates()
         if isElectro { buildWire() }
@@ -1801,6 +1874,33 @@ final class MicroSceneController: ChemSceneController {
                             atomGeo, side < 0 ? leftAtomMat : rightAtomMat,
                             at: Vec3(x: x, y: y, z: z), castShadow: false)
                         content.addChildNode(atom)
+                    }
+                }
+            }
+        }
+        // 晶格键（任务 H）：前层原子间细杆连接，金属晶格结构可读；
+        // LOD0 不建（省绘制），共享圆柱几何 + 同材质
+        if RenderSettings.shared.effectiveLOD >= 1 {
+            let bondMat = Chem3D.clone(Chem3D.colorMaterial(
+                0x94A3B8, roughness: 0.35, metalness: 0.85, alpha: 0.75))
+            for side in [-1.0, 1.0] {
+                let x = side * 1.80
+                for row in 0..<8 {
+                    for col in 0..<4 {
+                        let y = -1.26 + Double(row) * 0.36
+                        let z = -0.54 + Double(col) * 0.36
+                        if row < 7 {
+                            content.addChildNode(NodeKit.cylinderBetween(
+                                Vec3(x: x, y: y, z: z),
+                                Vec3(x: x, y: y + 0.36, z: z),
+                                radius: 0.032, mat: bondMat, radial: 10))
+                        }
+                        if col < 3 {
+                            content.addChildNode(NodeKit.cylinderBetween(
+                                Vec3(x: x, y: y, z: z),
+                                Vec3(x: x, y: y, z: z + 0.36),
+                                radius: 0.032, mat: bondMat, radial: 10))
+                        }
                     }
                 }
             }
@@ -1976,6 +2076,66 @@ final class MicroSceneController: ChemSceneController {
         }
     }
 
+    /// 溶剂分子背景 + 轨迹引导线（任务 H 微观质感同步）：
+    /// 溶剂小球半透明漂移填充溶液体积感（数量随粒子档），
+    /// 向阴极/阳极/导线轨迹给 faint 引导管，流向一眼可读。
+    private func buildSolventAndGuides() {
+        let count = max(10, Int(36 * RenderSettings.shared.particleScale))
+        let geo = GeoCache.sphere(radius: 0.085, segments: 14)
+        let mat = SCNMaterial()
+        mat.lightingModel = .physicallyBased
+        mat.diffuse.contents = uiColor(0x7DD3FC, alpha: 0.38)
+        mat.roughness.contents = 0.15
+        mat.blendMode = .alpha
+        mat.writesToDepthBuffer = false
+        mat.emission.contents = uiColor(0x38BDF8)
+        mat.emission.intensity = 0.22
+        for i in 0..<count {
+            let seed = Double(i * 13 + 7) * 0.618
+            let base = Vec3(x: lane(seed, 5.37) * 1.85,
+                            y: lane(seed, 7.13) * 1.25,
+                            z: lane(seed, 3.71) * 1.55)
+            let node = NodeKit.node(geo, mat, at: base, castShadow: false)
+            node.renderingOrder = ChemRenderLayer.ionTrail.rawValue
+            content.addChildNode(node)
+            solventNodes.append((node: node, seed: seed, base: base))
+        }
+        // 轨迹引导线（仅定向轨迹，静态 faint 管不逐帧更新）
+        let guideMat = SCNMaterial()
+        guideMat.lightingModel = .constant
+        guideMat.diffuse.contents = uiColor(Chem3D.mintHex, alpha: 0.16)
+        guideMat.blendMode = .add
+        guideMat.writesToDepthBuffer = false
+        let trajectories = Set(micro.particles.map(\.trajectory))
+        if trajectories.contains("toCathode")
+            || trajectories.contains("toAnode") {
+            for y in [-0.72, 0.0, 0.72] {
+                let guide = NodeKit.node(
+                    GeoCache.tube(points: [Vec3(x: -1.55, y: y, z: 0),
+                                           Vec3(x: 0, y: y + 0.12, z: 0),
+                                           Vec3(x: 1.55, y: y, z: 0)],
+                                  radius: 0.014, radial: 8),
+                    guideMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+                guide.renderingOrder = ChemRenderLayer.ionTrail.rawValue
+                content.addChildNode(guide)
+            }
+        }
+        if trajectories.contains("electronWire") {
+            var arc: [Vec3] = []
+            for i in 0...16 {
+                let t = Double(i) / 16
+                arc.append(Vec3(x: -2.05 + 4.10 * t,
+                                y: 1.56 + 1.22 * sin(.pi * t), z: 0))
+            }
+            let guide = NodeKit.node(
+                GeoCache.tube(points: arc, radius: 0.02, radial: 8,
+                              smooth: false),
+                guideMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+            guide.renderingOrder = ChemRenderLayer.ionTrail.rawValue
+            content.addChildNode(guide)
+        }
+    }
+
     private func buildParticles() {
         let specs = Array(micro.particles.prefix(6))
         for (specIndex, spec) in specs.enumerated() {
@@ -1995,6 +2155,21 @@ final class MicroSceneController: ChemSceneController {
                 let node = NodeKit.node(geo, mat, at: Vec3(x: 0, y: 0, z: 0),
                                         castShadow: false)
                 node.renderingOrder = 20
+                // 粒子光晕（加色 billboard 软点，身份色辉光不糊本体）
+                let haloMat = SCNMaterial()
+                haloMat.lightingModel = .constant
+                haloMat.diffuse.contents = ParticleKit.softDot()
+                haloMat.multiply.contents = baseColor
+                haloMat.blendMode = .add
+                haloMat.writesToDepthBuffer = false
+                haloMat.isDoubleSided = true
+                let halo = NodeKit.node(
+                    GeoCache.plane(radius * 4.6, radius * 4.6), haloMat,
+                    at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
+                halo.constraints = [SCNBillboardConstraint()]
+                halo.renderingOrder = ChemRenderLayer.phenomenon.rawValue
+                halo.opacity = isElectron ? 0.55 : 0.34
+                node.addChildNode(halo)
                 // 身份标签：每种粒子前 3 个带标签牌，身份一目了然不糊成一片
                 if copy < 3, !spec.label.isEmpty {
                     let tag = LabelKit.plateNode(spec.label, active: isElectron,
@@ -2092,6 +2267,14 @@ final class MicroSceneController: ChemSceneController {
         let running = !isElectro || wireConnected
         if running {
             phase += dt * speed * (isElectro && reversed ? -1 : 1)
+        }
+        // 溶剂分子布朗漂移（与主粒子同 phase，断线冻结/反接不影响热运动幅度）
+        for solvent in solventNodes {
+            let t = phase * 0.35 + solvent.seed * 6.28
+            solvent.node.position = v3(
+                solvent.base.x + 0.09 * sin(t * 1.7),
+                solvent.base.y + 0.07 * sin(t * 2.3 + 1.3),
+                solvent.base.z + 0.09 * cos(t * 1.9))
         }
         for particle in particles {
             let rate = speedFactor(particle.spec.trajectory)
