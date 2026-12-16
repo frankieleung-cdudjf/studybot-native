@@ -33,7 +33,7 @@ SWIFT_FILES = [
     "Apparatus3D.swift", "ObjModels3D.swift", "SceneControllers3D.swift", "SceneAssembly.swift",
     "DiveCamera.swift", "DiyLab.swift", "DiyBench3D.swift", "ExamAnalysis.swift", "ChemCalculators.swift",
     "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift", "ChemEquations.swift", "TopicsView.swift",
-    "SubstanceCenter.swift", "Questions.swift", "IonicEquations.swift", "SettingsProgress.swift",
+    "SubstanceCenter.swift", "SubstanceStructure3D.swift", "Questions.swift", "IonicEquations.swift", "SettingsProgress.swift",
     "ProcessAnalysis.swift", "Industrial.swift", "Industrial3D.swift",
     "StepAnimationEngine.swift", "StepAnimationAutomation.swift",
     "StepAnimationActions.swift", "StepAnimationPlayer.swift",
@@ -44,7 +44,8 @@ RESOURCE_FILES = ["chem-data.json", "calc-topics.json"]  # 位于 ChemLab/Resour
 OPTIONAL_RESOURCE_FILES = ["chem-questions.json", "industrial.json",
                            "diy-lab.json", "exam-analysis.json",
                            "substance-examples.json",
-                           "step-choreography.json"]
+                           "step-choreography.json",
+                           "substance-structures.json"]
 RESOURCE_FILES = RESOURCE_FILES + [
     f for f in OPTIONAL_RESOURCE_FILES
     if os.path.exists(os.path.join(RES, f))
@@ -309,12 +310,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "4",
+    "CURRENT_PROJECT_VERSION": "5",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "1.4.0",
+    "MARKETING_VERSION": "1.5.0",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.chem",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
@@ -336,8 +337,8 @@ tgt_common = {
     "INFOPLIST_FILE": "ChemLab/Info.plist",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
-    "MARKETING_VERSION": "1.4.0",
-    "CURRENT_PROJECT_VERSION": "4",
+    "MARKETING_VERSION": "1.5.0",
+    "CURRENT_PROJECT_VERSION": "5",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.chem",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",

@@ -751,7 +751,7 @@ final class StepAnimationChoreographer {
             let p = pose(pos, euler: Vec3(x: 0.5, y: 0, z: 0.85))
             let readout: String?
             if action == .igniteLamp {
-                readout = t < 0.30 ? "查灯芯 · 酒精量 1/4～2/3"
+                readout = t < 0.30 ? "查灯芯 · 酒精量 ¼～⅔"
                     : (t < 0.55 ? "悬浮火柴划燃" : "凑近灯芯点燃")
             } else {
                 readout = nil

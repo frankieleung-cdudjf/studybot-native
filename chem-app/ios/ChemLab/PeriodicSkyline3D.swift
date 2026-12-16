@@ -145,7 +145,9 @@ struct PeriodicSkylineStage: View {
     let onOpenAtom: () -> Void
 
     @State private var metric: SkylineMetric3D = .outermost
-    @State private var autoRotate = true
+    // 默认不自转：键帽字母在默认视角正向可读（2026-12-16 真机
+    // 反馈字母倒置错乱，自转半圈字母必然倒置）；点「自动旋转」才转。
+    @State private var autoRotate = false
     @State private var showArcs = true
     @State private var resetToken = 0
 

@@ -19,12 +19,12 @@
 		BB54F62665FF5EDC2C323636 = {isa = PBXBuildFile; fileRef = 214C083933A8F18A42DEB285; };
 		629E943729FB63E703D8F3AB = {isa = PBXBuildFile; fileRef = B6BBFCC1CFCD00A6815D32AB; };
 		21814CD4B1FED7F19EFF697B = {isa = PBXBuildFile; fileRef = E99C9BFB3D13DB183B27056A; };
-		E7A11A1512160001AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160001AB010001; };
+		BA2B6DEE81D38C0AB9CF9FA0 = {isa = PBXBuildFile; fileRef = C24CB9FC7A9BF9938323D314; };
 		357F32F8AC0E5D9AEDDB4F58 = {isa = PBXBuildFile; fileRef = 1B6BFDB1A663D200145404C8; };
-		8E5C84B84A1B51C1A00383DA = {isa = PBXBuildFile; fileRef = 650F2EE6626CD5D763099597; };
 		76898759E1B1B125566BD9DE = {isa = PBXBuildFile; fileRef = 2CC4A0FE37731FFA55E85794; };
 		76CE17C40D12125EB561E02B = {isa = PBXBuildFile; fileRef = 1E327938389A9670921ABA95; };
 		F018A947732A57F22D438779 = {isa = PBXBuildFile; fileRef = E57A2BC6D765CCD9AA0049E4; };
+		8E5C84B84A1B51C1A00383DA = {isa = PBXBuildFile; fileRef = 650F2EE6626CD5D763099597; };
 		D17A21FFED500AF9D9A1707B = {isa = PBXBuildFile; fileRef = CB0479D839903F0E691C163F; };
 		03FDE7192BA52D43122D74AB = {isa = PBXBuildFile; fileRef = F28F1FC3F172D9F5D692F669; };
 		F0A19194DEA2F909E0AE7D05 = {isa = PBXBuildFile; fileRef = EC38027B1E8052C0F2139379; };
@@ -32,40 +32,40 @@
 		8FDDCC51601E0BDB33EF1F9F = {isa = PBXBuildFile; fileRef = 43713E73022292F7D272CFA8; };
 		01FB98FDC048000989A9E9A4 = {isa = PBXBuildFile; fileRef = 70D6DAD9252D6596423A7B60; };
 		045B0FB710DCC4D4C21AFC7B = {isa = PBXBuildFile; fileRef = E1DAF03B7EC88B1BEC61BA9A; };
-		56DC38E22AE27BED0DED03C0 = {isa = PBXBuildFile; fileRef = DCAC3AB8415B7FDB13ABEA38; };
+		E03BE1E88683FB0072B1C397 = {isa = PBXBuildFile; fileRef = D23DF8428E13504AC886EE1D; };
+		EC77310AA37043CC7BA2B60C = {isa = PBXBuildFile; fileRef = 4AF0578F623D6D31167D05A3; };
+		504BB6D9A3D5909D4869BBDB = {isa = PBXBuildFile; fileRef = BA4769BD09BD6A676A645F5D; };
+		438B991336DCD6E1BB82E53A = {isa = PBXBuildFile; fileRef = 70379B3F10754FB0EA35C625; };
+		247A94AAF4EF2F52DAFA45DE = {isa = PBXBuildFile; fileRef = BA57B2BEBB9C1B322504400B; };
 		6B820E8B1282F14F96AE9DB8 = {isa = PBXBuildFile; fileRef = C1424A3A404F20C1549251E7; };
 		223F5065CCF460B34E87A5F1 = {isa = PBXBuildFile; fileRef = 2AE22AF369082F6B20B93C4F; };
 		AB67E16D5D298DCA2B663A4A = {isa = PBXBuildFile; fileRef = EF5DCC5443B80982EE3B9F44; };
 		14F1A073E3AB9FED71F18C3C = {isa = PBXBuildFile; fileRef = E5952C5E64123017B93C8986; };
 		A230222E34AA48491827F239 = {isa = PBXBuildFile; fileRef = 1EAE1C77BF1D8D5843CE90A3; };
 		A3655FFA25A865780C3F55D2 = {isa = PBXBuildFile; fileRef = 3E09A27D769420F96DAF4AC9; };
+		87D0DBF1E2363E2D2068A251 = {isa = PBXBuildFile; fileRef = B3A2BB6FCF5CAD77903115A5; };
 		E9E776FB8589D110476B3F74 = {isa = PBXBuildFile; fileRef = 4CAD2E38220037F5303C249E; };
 		92AD69A22148C2783F589629 = {isa = PBXBuildFile; fileRef = 7A8500F11398B20DBC849FD8; };
 		0EAD6824ADCC804314076120 = {isa = PBXBuildFile; fileRef = DC702DA1494423F65B98B26E; };
 		33BB85E5E3DAFB5FBE86C657 = {isa = PBXBuildFile; fileRef = 6617720FC8C7F48C6FC7410D; };
 		091E2BD10954DB008142214E = {isa = PBXBuildFile; fileRef = FD8F6F2767BBD81FAE229DED; };
 		C99F87395644C51D9E602EB9 = {isa = PBXBuildFile; fileRef = 86DB50119C66874D2E17C366; };
-		4AA46C05E6392E6640A97BD4 = {isa = PBXBuildFile; fileRef = 024A68CE90531BFAC8573783; };
-		E7A11A1512150001AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512150001AB010001; };
-		C46F22A696F5DE0B893412A9 = {isa = PBXBuildFile; fileRef = 317D27AF811E4A76AD92DF9D; };
-		E7A11A1512160002AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160002AB010001; };
-		E7A11A1512160003AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160003AB010001; };
-		E7A11A1512160004AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160004AB010001; };
-		2F5D15B8B914D2EFF3EA6F4B = {isa = PBXBuildFile; fileRef = 64333655B9EAB0ED2789679B; };
-		E7A11A1512150001AB010004 = {isa = PBXBuildFile; fileRef = E7A11A1512150001AB010003; };
+		C188FF937E9F6D8E76EAC760 = {isa = PBXBuildFile; fileRef = 5F64B60B87DC0543C8588444; };
+		9176080DABC40A6C9C7D0043 = {isa = PBXBuildFile; fileRef = B32CC4E9A49AEFC96EC3DD28; };
+		37E27F1077BB3ECB99D359F3 = {isa = PBXBuildFile; fileRef = 6A67A1A02D09645D177FF09D; };
+		CEF62FD111FD72EAFC012928 = {isa = PBXBuildFile; fileRef = 17FEA060EA580C72BF808D17; };
 		F1F2DE812BC8C7441F1948A3 = {isa = PBXBuildFile; fileRef = 2EE9278DC28926A8A6C8B178; };
 		711FE4CE244449A61D4AE884 = {isa = PBXBuildFile; fileRef = A059BE8A5C36168A4E1C4E95; };
 		54F5C6E5A671617F3DA64E4E = {isa = PBXBuildFile; fileRef = C1D401A57BE0DF37B4FD7969; };
+		9F5CAEB45DDD9A8F843DEA8F = {isa = PBXBuildFile; fileRef = FD4FDFFC3D89B63FDB8CE033; };
+		80C1C07016E3BF8C5AD1B001 = {isa = PBXBuildFile; fileRef = F87D145AAF37DD16D9EABE2A; };
 		68FB068BD92AADE02DFC7CD4 = {isa = PBXBuildFile; fileRef = 1CCBE31A40F99918765F8A33; };
+		3083CC95F79B5E067561DD42 = {isa = PBXBuildFile; fileRef = 41C6FEE77BC9F75FA80F47BE; };
+		B33C99ADC369D278DC77CBB8 = {isa = PBXBuildFile; fileRef = 08E3E3F9645EA22E36B27830; };
 		1E502299B44BE687F2251315 = {isa = PBXBuildFile; fileRef = 4289C7042C9411EB5EBF9D36; };
 		EB9E9BB3106B695D304E0574 = {isa = PBXBuildFile; fileRef = B7CD292714E1017D18291C67; };
 		06567540934332F51AE1FD2B = {isa = PBXBuildFile; fileRef = 3F2493873506A602F3821D05; };
 		1392F8B50170CF5955EC3F36 = {isa = PBXBuildFile; fileRef = 36E97B29421E4BC828A2B044; };
-		FA7C8424A413E2C538139C48 = {isa = PBXBuildFile; fileRef = 3E37CB5085FC8E690AC056CF; };
-		10AEFF42C8F456C724EC013A = {isa = PBXBuildFile; fileRef = D388378B118E79B29B45891D; };
-		2ACC80853A061F2086BFA12B = {isa = PBXBuildFile; fileRef = E4DD9F8652D8BE6D4AF7F0B4; };
-		6C4152920F326B8CD4176C95 = {isa = PBXBuildFile; fileRef = 576AC961984D634ABBE42159; };
-		C0658370BB378A8F42C4DFE5 = {isa = PBXBuildFile; fileRef = AFCEB8C1E27083B13348239A; };
 		E335E807D4BB2E3AD3B46BC5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemLabApp.swift; path = ChemLabApp.swift; sourceTree = "<group>"; };
 		271D488E539145E847626A93 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = RootView.swift; sourceTree = "<group>"; };
 		C980316CC48652811F4CBA6B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
@@ -80,12 +80,12 @@
 		214C083933A8F18A42DEB285 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FormulasView.swift; path = FormulasView.swift; sourceTree = "<group>"; };
 		B6BBFCC1CFCD00A6815D32AB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorView.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
 		E99C9BFB3D13DB183B27056A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicTableView.swift; path = PeriodicTableView.swift; sourceTree = "<group>"; };
-		E7A11A1512160001AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AtomHallView.swift; path = AtomHallView.swift; sourceTree = "<group>"; };
+		C24CB9FC7A9BF9938323D314 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AtomHallView.swift; path = AtomHallView.swift; sourceTree = "<group>"; };
 		1B6BFDB1A663D200145404C8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AtomStage3D.swift; path = AtomStage3D.swift; sourceTree = "<group>"; };
-		650F2EE6626CD5D763099597 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicSkyline3D.swift; path = PeriodicSkyline3D.swift; sourceTree = "<group>"; };
 		2CC4A0FE37731FFA55E85794 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = KnowledgeView.swift; path = KnowledgeView.swift; sourceTree = "<group>"; };
 		1E327938389A9670921ABA95 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FavoritesView.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 		E57A2BC6D765CCD9AA0049E4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AboutView.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		650F2EE6626CD5D763099597 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicSkyline3D.swift; path = PeriodicSkyline3D.swift; sourceTree = "<group>"; };
 		CB0479D839903F0E691C163F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Molecule3D.swift; path = Molecule3D.swift; sourceTree = "<group>"; };
 		F28F1FC3F172D9F5D692F669 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Experiment3D.swift; path = Experiment3D.swift; sourceTree = "<group>"; };
 		EC38027B1E8052C0F2139379 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VirtualLab.swift; path = VirtualLab.swift; sourceTree = "<group>"; };
@@ -93,36 +93,36 @@
 		43713E73022292F7D272CFA8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Apparatus3D.swift; path = Apparatus3D.swift; sourceTree = "<group>"; };
 		70D6DAD9252D6596423A7B60 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ObjModels3D.swift; path = ObjModels3D.swift; sourceTree = "<group>"; };
 		E1DAF03B7EC88B1BEC61BA9A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneControllers3D.swift; path = SceneControllers3D.swift; sourceTree = "<group>"; };
-		DCAC3AB8415B7FDB13ABEA38 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneAssembly.swift; path = SceneAssembly.swift; sourceTree = "<group>"; };
+		D23DF8428E13504AC886EE1D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneAssembly.swift; path = SceneAssembly.swift; sourceTree = "<group>"; };
+		4AF0578F623D6D31167D05A3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiveCamera.swift; path = DiveCamera.swift; sourceTree = "<group>"; };
+		BA4769BD09BD6A676A645F5D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyLab.swift; path = DiyLab.swift; sourceTree = "<group>"; };
+		70379B3F10754FB0EA35C625 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyBench3D.swift; path = DiyBench3D.swift; sourceTree = "<group>"; };
+		BA57B2BEBB9C1B322504400B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExamAnalysis.swift; path = ExamAnalysis.swift; sourceTree = "<group>"; };
 		C1424A3A404F20C1549251E7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemCalculators.swift; path = ChemCalculators.swift; sourceTree = "<group>"; };
 		2AE22AF369082F6B20B93C4F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemCalculatorsExtra.swift; path = ChemCalculatorsExtra.swift; sourceTree = "<group>"; };
 		EF5DCC5443B80982EE3B9F44 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorToolsView.swift; path = CalculatorToolsView.swift; sourceTree = "<group>"; };
 		E5952C5E64123017B93C8986 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChemEquations.swift; path = ChemEquations.swift; sourceTree = "<group>"; };
 		1EAE1C77BF1D8D5843CE90A3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TopicsView.swift; path = TopicsView.swift; sourceTree = "<group>"; };
 		3E09A27D769420F96DAF4AC9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubstanceCenter.swift; path = SubstanceCenter.swift; sourceTree = "<group>"; };
+		B3A2BB6FCF5CAD77903115A5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubstanceStructure3D.swift; path = SubstanceStructure3D.swift; sourceTree = "<group>"; };
 		4CAD2E38220037F5303C249E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Questions.swift; path = Questions.swift; sourceTree = "<group>"; };
 		7A8500F11398B20DBC849FD8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = IonicEquations.swift; path = IonicEquations.swift; sourceTree = "<group>"; };
 		DC702DA1494423F65B98B26E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsProgress.swift; path = SettingsProgress.swift; sourceTree = "<group>"; };
 		6617720FC8C7F48C6FC7410D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProcessAnalysis.swift; path = ProcessAnalysis.swift; sourceTree = "<group>"; };
 		FD8F6F2767BBD81FAE229DED = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Industrial.swift; path = Industrial.swift; sourceTree = "<group>"; };
 		86DB50119C66874D2E17C366 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Industrial3D.swift; path = Industrial3D.swift; sourceTree = "<group>"; };
-		024A68CE90531BFAC8573783 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyLab.swift; path = DiyLab.swift; sourceTree = "<group>"; };
-		E7A11A1512150001AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExamAnalysis.swift; path = ExamAnalysis.swift; sourceTree = "<group>"; };
-		317D27AF811E4A76AD92DF9D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiveCamera.swift; path = DiveCamera.swift; sourceTree = "<group>"; };
-		E7A11A1512160002AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyBench3D.swift; path = DiyBench3D.swift; sourceTree = "<group>"; };
-		E7A11A1512160003AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubstanceStructure3D.swift; path = SubstanceStructure3D.swift; sourceTree = "<group>"; };
+		5F64B60B87DC0543C8588444 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationEngine.swift; path = StepAnimationEngine.swift; sourceTree = "<group>"; };
+		B32CC4E9A49AEFC96EC3DD28 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationAutomation.swift; path = StepAnimationAutomation.swift; sourceTree = "<group>"; };
+		6A67A1A02D09645D177FF09D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationActions.swift; path = StepAnimationActions.swift; sourceTree = "<group>"; };
+		17FEA060EA580C72BF808D17 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationPlayer.swift; path = StepAnimationPlayer.swift; sourceTree = "<group>"; };
 		2EE9278DC28926A8A6C8B178 = {isa = PBXFileReference; lastKnownFileType = text.json; name = chem-data.json; path = chem-data.json; sourceTree = "<group>"; };
 		A059BE8A5C36168A4E1C4E95 = {isa = PBXFileReference; lastKnownFileType = text.json; name = calc-topics.json; path = calc-topics.json; sourceTree = "<group>"; };
 		C1D401A57BE0DF37B4FD7969 = {isa = PBXFileReference; lastKnownFileType = text.json; name = industrial.json; path = industrial.json; sourceTree = "<group>"; };
-		64333655B9EAB0ED2789679B = {isa = PBXFileReference; lastKnownFileType = text.json; name = diy-lab.json; path = diy-lab.json; sourceTree = "<group>"; };
-		E7A11A1512150001AB010003 = {isa = PBXFileReference; lastKnownFileType = text.json; name = exam-analysis.json; path = exam-analysis.json; sourceTree = "<group>"; };
+		FD4FDFFC3D89B63FDB8CE033 = {isa = PBXFileReference; lastKnownFileType = text.json; name = diy-lab.json; path = diy-lab.json; sourceTree = "<group>"; };
+		F87D145AAF37DD16D9EABE2A = {isa = PBXFileReference; lastKnownFileType = text.json; name = exam-analysis.json; path = exam-analysis.json; sourceTree = "<group>"; };
 		1CCBE31A40F99918765F8A33 = {isa = PBXFileReference; lastKnownFileType = text.json; name = substance-examples.json; path = substance-examples.json; sourceTree = "<group>"; };
-		E7A11A1512160004AB010001 = {isa = PBXFileReference; lastKnownFileType = text.json; name = substance-structures.json; path = substance-structures.json; sourceTree = "<group>"; };
-		3E37CB5085FC8E690AC056CF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationEngine.swift; path = StepAnimationEngine.swift; sourceTree = "<group>"; };
-		D388378B118E79B29B45891D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationAutomation.swift; path = StepAnimationAutomation.swift; sourceTree = "<group>"; };
-		E4DD9F8652D8BE6D4AF7F0B4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationActions.swift; path = StepAnimationActions.swift; sourceTree = "<group>"; };
-		576AC961984D634ABBE42159 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationPlayer.swift; path = StepAnimationPlayer.swift; sourceTree = "<group>"; };
-		AFCEB8C1E27083B13348239A = {isa = PBXFileReference; lastKnownFileType = text.json; name = step-choreography.json; path = step-choreography.json; sourceTree = "<group>"; };
+		41C6FEE77BC9F75FA80F47BE = {isa = PBXFileReference; lastKnownFileType = text.json; name = step-choreography.json; path = step-choreography.json; sourceTree = "<group>"; };
+		08E3E3F9645EA22E36B27830 = {isa = PBXFileReference; lastKnownFileType = text.json; name = substance-structures.json; path = substance-structures.json; sourceTree = "<group>"; };
 		7E47CCBB5EC10BDDB8E1A368 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
 		36E97B29421E4BC828A2B044 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		4289C7042C9411EB5EBF9D36 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -169,12 +169,12 @@
 				214C083933A8F18A42DEB285,
 				B6BBFCC1CFCD00A6815D32AB,
 				E99C9BFB3D13DB183B27056A,
-				E7A11A1512160001AB010001,
+				C24CB9FC7A9BF9938323D314,
 				1B6BFDB1A663D200145404C8,
-				650F2EE6626CD5D763099597,
 				2CC4A0FE37731FFA55E85794,
 				1E327938389A9670921ABA95,
 				E57A2BC6D765CCD9AA0049E4,
+				650F2EE6626CD5D763099597,
 				CB0479D839903F0E691C163F,
 				F28F1FC3F172D9F5D692F669,
 				EC38027B1E8052C0F2139379,
@@ -182,28 +182,28 @@
 				43713E73022292F7D272CFA8,
 				70D6DAD9252D6596423A7B60,
 				E1DAF03B7EC88B1BEC61BA9A,
-				DCAC3AB8415B7FDB13ABEA38,
+				D23DF8428E13504AC886EE1D,
+				4AF0578F623D6D31167D05A3,
+				BA4769BD09BD6A676A645F5D,
+				70379B3F10754FB0EA35C625,
+				BA57B2BEBB9C1B322504400B,
 				C1424A3A404F20C1549251E7,
 				2AE22AF369082F6B20B93C4F,
 				EF5DCC5443B80982EE3B9F44,
 				E5952C5E64123017B93C8986,
 				1EAE1C77BF1D8D5843CE90A3,
 				3E09A27D769420F96DAF4AC9,
+				B3A2BB6FCF5CAD77903115A5,
 				4CAD2E38220037F5303C249E,
 				7A8500F11398B20DBC849FD8,
 				DC702DA1494423F65B98B26E,
 				6617720FC8C7F48C6FC7410D,
 				FD8F6F2767BBD81FAE229DED,
 				86DB50119C66874D2E17C366,
-				024A68CE90531BFAC8573783,
-				E7A11A1512150001AB010001,
-				317D27AF811E4A76AD92DF9D,
-				E7A11A1512160002AB010001,
-				E7A11A1512160003AB010001,
-				3E37CB5085FC8E690AC056CF,
-				D388378B118E79B29B45891D,
-				E4DD9F8652D8BE6D4AF7F0B4,
-				576AC961984D634ABBE42159,
+				5F64B60B87DC0543C8588444,
+				B32CC4E9A49AEFC96EC3DD28,
+				6A67A1A02D09645D177FF09D,
+				17FEA060EA580C72BF808D17,
 				7E47CCBB5EC10BDDB8E1A368,
 				36E97B29421E4BC828A2B044,
 				4289C7042C9411EB5EBF9D36,
@@ -219,11 +219,11 @@
 				2EE9278DC28926A8A6C8B178,
 				A059BE8A5C36168A4E1C4E95,
 				C1D401A57BE0DF37B4FD7969,
-				64333655B9EAB0ED2789679B,
-				E7A11A1512150001AB010003,
+				FD4FDFFC3D89B63FDB8CE033,
+				F87D145AAF37DD16D9EABE2A,
 				1CCBE31A40F99918765F8A33,
-				E7A11A1512160004AB010001,
-				AFCEB8C1E27083B13348239A,
+				41C6FEE77BC9F75FA80F47BE,
+				08E3E3F9645EA22E36B27830,
 				B7CD292714E1017D18291C67,
 				3F2493873506A602F3821D05,
 			);
@@ -282,15 +282,15 @@
 				F1F2DE812BC8C7441F1948A3,
 				711FE4CE244449A61D4AE884,
 				54F5C6E5A671617F3DA64E4E,
-				2F5D15B8B914D2EFF3EA6F4B,
-				E7A11A1512150001AB010004,
+				9F5CAEB45DDD9A8F843DEA8F,
+				80C1C07016E3BF8C5AD1B001,
 				68FB068BD92AADE02DFC7CD4,
-				E7A11A1512160004AB010002,
+				3083CC95F79B5E067561DD42,
+				B33C99ADC369D278DC77CBB8,
 				EB9E9BB3106B695D304E0574,
 				06567540934332F51AE1FD2B,
 				1E502299B44BE687F2251315,
 				1392F8B50170CF5955EC3F36,
-				C0658370BB378A8F42C4DFE5,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -312,12 +312,12 @@
 				BB54F62665FF5EDC2C323636,
 				629E943729FB63E703D8F3AB,
 				21814CD4B1FED7F19EFF697B,
-				E7A11A1512160001AB010002,
+				BA2B6DEE81D38C0AB9CF9FA0,
 				357F32F8AC0E5D9AEDDB4F58,
-				8E5C84B84A1B51C1A00383DA,
 				76898759E1B1B125566BD9DE,
 				76CE17C40D12125EB561E02B,
 				F018A947732A57F22D438779,
+				8E5C84B84A1B51C1A00383DA,
 				D17A21FFED500AF9D9A1707B,
 				03FDE7192BA52D43122D74AB,
 				F0A19194DEA2F909E0AE7D05,
@@ -325,28 +325,28 @@
 				8FDDCC51601E0BDB33EF1F9F,
 				01FB98FDC048000989A9E9A4,
 				045B0FB710DCC4D4C21AFC7B,
-				56DC38E22AE27BED0DED03C0,
+				E03BE1E88683FB0072B1C397,
+				EC77310AA37043CC7BA2B60C,
+				504BB6D9A3D5909D4869BBDB,
+				438B991336DCD6E1BB82E53A,
+				247A94AAF4EF2F52DAFA45DE,
 				6B820E8B1282F14F96AE9DB8,
 				223F5065CCF460B34E87A5F1,
 				AB67E16D5D298DCA2B663A4A,
 				14F1A073E3AB9FED71F18C3C,
 				A230222E34AA48491827F239,
 				A3655FFA25A865780C3F55D2,
+				87D0DBF1E2363E2D2068A251,
 				E9E776FB8589D110476B3F74,
 				92AD69A22148C2783F589629,
 				0EAD6824ADCC804314076120,
 				33BB85E5E3DAFB5FBE86C657,
 				091E2BD10954DB008142214E,
 				C99F87395644C51D9E602EB9,
-				4AA46C05E6392E6640A97BD4,
-				E7A11A1512150001AB010002,
-				C46F22A696F5DE0B893412A9,
-				E7A11A1512160003AB010002,
-				E7A11A1512160002AB010002,
-				FA7C8424A413E2C538139C48,
-				10AEFF42C8F456C724EC013A,
-				2ACC80853A061F2086BFA12B,
-				6C4152920F326B8CD4176C95,
+				C188FF937E9F6D8E76EAC760,
+				9176080DABC40A6C9C7D0043,
+				37E27F1077BB3ECB99D359F3,
+				CEF62FD111FD72EAFC012928,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -360,12 +360,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 1.4.0;
+				MARKETING_VERSION = 1.5.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -388,12 +388,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 1.4.0;
+				MARKETING_VERSION = 1.5.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -412,8 +412,8 @@
 				INFOPLIST_FILE = ChemLab/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.4.0;
-				CURRENT_PROJECT_VERSION = 4;
+				MARKETING_VERSION = 1.5.0;
+				CURRENT_PROJECT_VERSION = 5;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -437,8 +437,8 @@
 				INFOPLIST_FILE = ChemLab/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.4.0;
-				CURRENT_PROJECT_VERSION = 4;
+				MARKETING_VERSION = 1.5.0;
+				CURRENT_PROJECT_VERSION = 5;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;

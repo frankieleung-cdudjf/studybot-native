@@ -9,7 +9,7 @@
    "name": "组装装置·查气密性",
    "duration": 4.2,
    "automation": "roboticArm",
-   "caption": "小型机械臂压紧导管/塞子接口，导管口入水微热看气泡",
+   "caption": "小型机械臂压紧导管/塞子接口， 导管口入水微热看气泡",
    "usedSteps": 3
   },
   {
@@ -17,7 +17,7 @@
    "name": "天平称量",
    "duration": 4.0,
    "automation": "hoverTool",
-   "caption": "悬浮药匙取样入称量纸，天平读数自动趋稳",
+   "caption": "悬浮药匙取样入称量纸， 天平读数自动趋稳",
    "usedSteps": 2
   },
   {
@@ -25,7 +25,7 @@
    "name": "量筒量取·读数",
    "duration": 3.6,
    "automation": "selfActing",
-   "caption": "容器自起倾倒至近刻度，凹液面最低点自动读数",
+   "caption": "容器自起倾倒至近刻度， 凹液面最低点自动读数",
    "usedSteps": 5
   },
   {
@@ -41,7 +41,7 @@
    "name": "烧杯倾倒·玻璃棒引流",
    "duration": 4.4,
    "automation": "selfActing",
-   "caption": "烧杯嘴贴玻璃棒，液体沿棒流入接收器",
+   "caption": "烧杯嘴贴玻璃棒， 液体沿棒流入接收器",
    "usedSteps": 2
   },
   {
@@ -57,7 +57,7 @@
    "name": "滴定管滴定·半滴",
    "duration": 5.0,
    "automation": "hoverTool",
-   "caption": "滴定管悬浮定位，活塞自旋微开液滴成串转半滴，锥形瓶自摇",
+   "caption": "滴定管悬浮定位， 活塞自旋微开液滴成串转半滴， 锥形瓶自摇",
    "usedSteps": 5
   },
   {
@@ -65,7 +65,7 @@
    "name": "移液管移取",
    "duration": 4.0,
    "automation": "hoverTool",
-   "caption": "移液管悬浮吸液至刻度，放液入锥形瓶尖嘴靠壁",
+   "caption": "移液管悬浮吸液至刻度， 放液入锥形瓶尖嘴靠壁",
    "usedSteps": 1
   },
   {
@@ -73,7 +73,7 @@
    "name": "药匙加固体",
    "duration": 3.6,
    "automation": "hoverTool",
-   "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+   "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
    "usedSteps": 12
   },
   {
@@ -81,7 +81,7 @@
    "name": "镊子取金属·小刀切取",
    "duration": 4.0,
    "automation": "roboticArm",
-   "caption": "机械臂镊子夹取切块，滤纸吸干表面煤油",
+   "caption": "机械臂镊子夹取切块， 滤纸吸干表面煤油",
    "usedSteps": 3
   },
   {
@@ -89,7 +89,7 @@
    "name": "玻璃棒搅拌",
    "duration": 3.8,
    "automation": "selfActing",
-   "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+   "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
    "usedSteps": 7
   },
   {
@@ -97,7 +97,7 @@
    "name": "振荡摇匀",
    "duration": 3.6,
    "automation": "selfActing",
-   "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+   "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
    "usedSteps": 6
   },
   {
@@ -113,7 +113,7 @@
    "name": "酒精灯规范点燃·悬浮点火",
    "duration": 4.2,
    "automation": "hoverIgniter",
-   "caption": "先查灯芯与酒精量(1/4~2/3)，悬浮火柴划燃凑近灯芯点燃，灯帽盖灭不用嘴吹",
+   "caption": "先查灯芯与酒精量（¼～⅔），悬浮火柴划燃凑近灯芯点燃， 灯帽盖灭不用嘴吹",
    "usedSteps": 1
   },
   {
@@ -121,7 +121,7 @@
    "name": "酒精灯加热",
    "duration": 4.6,
    "automation": "selfActing",
-   "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+   "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
    "usedSteps": 16
   },
   {
@@ -129,7 +129,7 @@
    "name": "水浴加热",
    "duration": 4.4,
    "automation": "selfActing",
-   "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+   "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
    "usedSteps": 8
   },
   {
@@ -137,7 +137,7 @@
    "name": "蒸发浓缩·结晶",
    "duration": 4.8,
    "automation": "selfActing",
-   "caption": "蒸发皿自热，玻璃棒自转搅拌，液面降晶体析出，余热烘干",
+   "caption": "蒸发皿自热， 玻璃棒自转搅拌， 液面降晶体析出， 余热烘干",
    "usedSteps": 4
   },
   {
@@ -145,7 +145,7 @@
    "name": "过滤",
    "duration": 4.8,
    "automation": "hoverTool",
-   "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+   "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
    "usedSteps": 13
   },
   {
@@ -153,7 +153,7 @@
    "name": "蒸馏·冷凝收集",
    "duration": 5.2,
    "automation": "selfFlow",
-   "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+   "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
    "usedSteps": 8
   },
   {
@@ -161,7 +161,7 @@
    "name": "萃取振荡·放气",
    "duration": 4.4,
    "automation": "hoverTool",
-   "caption": "分液漏斗自起倒转振荡，活塞自旋放气，两相翻滚",
+   "caption": "分液漏斗自起倒转振荡， 活塞自旋放气， 两相翻滚",
    "usedSteps": 1
   },
   {
@@ -169,7 +169,7 @@
    "name": "分液·静置分层",
    "duration": 4.4,
    "automation": "hoverTool",
-   "caption": "静置界面清晰，活塞自旋开启下层放出，上层上口自倒",
+   "caption": "静置界面清晰， 活塞自旋开启下层放出， 上层上口自倒",
    "usedSteps": 3
   },
   {
@@ -177,7 +177,7 @@
    "name": "气体发生",
    "duration": 4.6,
    "automation": "selfFlow",
-   "caption": "装置自流转产气，气泡速率随参数，导管气流",
+   "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
    "usedSteps": 22
   },
   {
@@ -185,7 +185,7 @@
    "name": "洗气·干燥",
    "duration": 4.6,
    "automation": "selfFlow",
-   "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+   "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
    "usedSteps": 10
   },
   {
@@ -193,7 +193,7 @@
    "name": "气体收集",
    "duration": 4.6,
    "automation": "selfFlow",
-   "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+   "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
    "usedSteps": 13
   },
   {
@@ -201,7 +201,7 @@
    "name": "尾气吸收",
    "duration": 4.2,
    "automation": "selfFlow",
-   "caption": "尾气通入吸收液冒泡被吸收，防倒吸",
+   "caption": "尾气通入吸收液冒泡被吸收， 防倒吸",
    "usedSteps": 4
   },
   {
@@ -209,7 +209,7 @@
    "name": "点燃检验·验满验纯",
    "duration": 4.0,
    "automation": "hoverIgniter",
-   "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+   "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
    "usedSteps": 9
   },
   {
@@ -217,7 +217,7 @@
    "name": "焰色试验",
    "duration": 4.4,
    "automation": "hoverTool",
-   "caption": "悬浮铂丝蘸液入外焰，火焰染特征色，钴玻璃滤光",
+   "caption": "悬浮铂丝蘸液入外焰， 火焰染特征色， 钴玻璃滤光",
    "usedSteps": 4
   },
   {
@@ -225,7 +225,7 @@
    "name": "通电电解",
    "duration": 5.0,
    "automation": "roboticArm",
-   "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+   "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
    "usedSteps": 13
   },
   {
@@ -233,7 +233,7 @@
    "name": "原电池接通",
    "duration": 4.6,
    "automation": "roboticArm",
-   "caption": "机械臂接通导线，电流表偏转，电极溶解/析出/气泡",
+   "caption": "机械臂接通导线， 电流表偏转， 电极溶解/析出/气泡",
    "usedSteps": 3
   },
   {
@@ -241,7 +241,7 @@
    "name": "连接导线·盐桥",
    "duration": 4.0,
    "automation": "roboticArm",
-   "caption": "机械臂接导线端子/架盐桥，电路闭合",
+   "caption": "机械臂接导线端子/架盐桥， 电路闭合",
    "usedSteps": 2
   },
   {
@@ -257,7 +257,7 @@
    "name": "沉淀生成",
    "duration": 4.4,
    "automation": "selfActing",
-   "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+   "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
    "usedSteps": 10
   },
   {
@@ -265,7 +265,7 @@
    "name": "沉淀溶解",
    "duration": 4.4,
    "automation": "selfActing",
-   "caption": "加试剂后容器自振荡，沉淀层变薄至消失液变澄清",
+   "caption": "加试剂后容器自振荡， 沉淀层变薄至消失液变澄清",
    "usedSteps": 1
   },
   {
@@ -273,7 +273,7 @@
    "name": "变色观察·对比",
    "duration": 3.8,
    "automation": "selfActing",
-   "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+   "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
    "usedSteps": 6
   },
   {
@@ -281,7 +281,7 @@
    "name": "pH 试纸测定",
    "duration": 4.0,
    "automation": "hoverTool",
-   "caption": "悬浮玻璃棒蘸液点试纸中部，显色与比色卡对照",
+   "caption": "悬浮玻璃棒蘸液点试纸中部， 显色与比色卡对照",
    "usedSteps": 5
   },
   {
@@ -289,7 +289,7 @@
    "name": "pH 计测定",
    "duration": 4.0,
    "automation": "hoverTool",
-   "caption": "悬浮电极浸入溶液，读数自动跳动后趋稳",
+   "caption": "悬浮电极浸入溶液， 读数自动跳动后趋稳",
    "usedSteps": 2
   },
   {
@@ -297,7 +297,7 @@
    "name": "温度计测温",
    "duration": 3.8,
    "automation": "hoverTool",
-   "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+   "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
    "usedSteps": 7
   },
   {
@@ -305,7 +305,7 @@
    "name": "激光丁达尔效应",
    "duration": 4.0,
    "automation": "hoverTool",
-   "caption": "激光笔悬浮横照，胶体中光亮通路显现",
+   "caption": "激光笔悬浮横照， 胶体中光亮通路显现",
    "usedSteps": 3
   },
   {
@@ -313,7 +313,7 @@
    "name": "纸层析展开",
    "duration": 4.8,
    "automation": "selfActing",
-   "caption": "层析缸自演: 点样-入缸-展开剂爬升-色素带分离",
+   "caption": "层析缸自演： 点样-入缸-展开剂爬升-色素带分离",
    "usedSteps": 3
   },
   {
@@ -321,7 +321,7 @@
    "name": "冷却结晶",
    "duration": 4.6,
    "automation": "selfActing",
-   "caption": "热饱和溶液自置静置冷却，晶体在器壁/底部生长",
+   "caption": "热饱和溶液自置静置冷却， 晶体在器壁/底部生长",
    "usedSteps": 2
   },
   {
@@ -329,7 +329,7 @@
    "name": "研钵研磨",
    "duration": 3.8,
    "automation": "hoverTool",
-   "caption": "研杵悬浮圆周研磨，颗粒变细粉",
+   "caption": "研杵悬浮圆周研磨， 颗粒变细粉",
    "usedSteps": 1
   },
   {
@@ -337,7 +337,7 @@
    "name": "洗涤·润洗",
    "duration": 3.8,
    "automation": "selfActing",
-   "caption": "容器自起润洗器壁，洗液并入目标容器",
+   "caption": "容器自起润洗器壁， 洗液并入目标容器",
    "usedSteps": 3
   },
   {
@@ -345,7 +345,7 @@
    "name": "干燥器冷却",
    "duration": 3.8,
    "automation": "hoverTool",
-   "caption": "悬浮坩埚钳夹热坩埚入干燥器，盖盖冷却",
+   "caption": "悬浮坩埚钳夹热坩埚入干燥器， 盖盖冷却",
    "usedSteps": 1
   },
   {
@@ -353,7 +353,7 @@
    "name": "燃烧反应",
    "duration": 4.6,
    "automation": "hoverIgniter",
-   "caption": "悬浮点火器点燃，火焰/火花，燃烧产物生成",
+   "caption": "悬浮点火器点燃， 火焰/火花， 燃烧产物生成",
    "usedSteps": 3
   },
   {
@@ -361,7 +361,7 @@
    "name": "搭建分子/晶胞模型",
    "duration": 4.4,
    "automation": "hoverTool",
-   "caption": "球棍悬浮逐件拼装，模型自转数原子",
+   "caption": "球棍悬浮逐件拼装， 模型自转数原子",
    "usedSteps": 7
   },
   {
@@ -369,7 +369,7 @@
    "name": "谱图识读",
    "duration": 4.2,
    "automation": "hoverTool",
-   "caption": "悬浮指示光点沿谱峰移动，峰位/峰面积高亮读数",
+   "caption": "悬浮指示光点沿谱峰移动， 峰位/峰面积高亮读数",
    "usedSteps": 2
   },
   {
@@ -377,7 +377,7 @@
    "name": "计算·作图分析",
    "duration": 4.2,
    "automation": "hoverTool",
-   "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+   "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
    "usedSteps": 22
   },
   {
@@ -385,7 +385,7 @@
    "name": "观察对比",
    "duration": 3.6,
    "automation": "selfActing",
-   "caption": "容器自移凑近观察位，与对照并排",
+   "caption": "容器自移凑近观察位， 与对照并排",
    "usedSteps": 12
   }
  ],
@@ -418,7 +418,7 @@
      "actor": "天平",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮药匙取样入称量纸，天平读数自动趋稳",
+     "caption": "悬浮药匙取样入称量纸， 天平读数自动趋稳",
      "equationIndex": -1
     },
     {
@@ -432,7 +432,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -446,7 +446,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": 3
     },
     {
@@ -462,7 +462,7 @@
      "actor": "天平",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 4
     },
     {
@@ -479,7 +479,7 @@
      "actor": "蒸发皿",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "蒸发皿自热，玻璃棒自转搅拌，液面降晶体析出，余热烘干",
+     "caption": "蒸发皿自热， 玻璃棒自转搅拌， 液面降晶体析出， 余热烘干",
      "equationIndex": -1
     }
    ]
@@ -510,7 +510,7 @@
      "actor": "天平",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮药匙取样入称量纸，天平读数自动趋稳",
+     "caption": "悬浮药匙取样入称量纸， 天平读数自动趋稳",
      "equationIndex": -1
     },
     {
@@ -524,7 +524,7 @@
      "actor": "烧杯",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     },
     {
@@ -538,7 +538,7 @@
      "actor": "玻璃棒",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "烧杯嘴贴玻璃棒，液体沿棒流入接收器",
+     "caption": "烧杯嘴贴玻璃棒， 液体沿棒流入接收器",
      "equationIndex": -1
     },
     {
@@ -552,7 +552,7 @@
      "actor": "烧杯",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自起润洗器壁，洗液并入目标容器",
+     "caption": "容器自起润洗器壁， 洗液并入目标容器",
      "equationIndex": -1
     },
     {
@@ -568,7 +568,7 @@
      "actor": "量筒",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自起倾倒至近刻度，凹液面最低点自动读数",
+     "caption": "容器自起倾倒至近刻度， 凹液面最低点自动读数",
      "equationIndex": -1
     },
     {
@@ -615,7 +615,7 @@
      "actor": "镊子",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": 0
     },
     {
@@ -629,7 +629,7 @@
      "actor": "镊子",
      "automation": "roboticArm",
      "duration": 4.0,
-     "caption": "机械臂镊子夹取切块，滤纸吸干表面煤油",
+     "caption": "机械臂镊子夹取切块， 滤纸吸干表面煤油",
      "equationIndex": -1
     },
     {
@@ -645,7 +645,7 @@
      "actor": "镊子",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     },
     {
@@ -690,7 +690,7 @@
      "actor": "坩埚",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": 0
     },
     {
@@ -706,7 +706,7 @@
      "actor": "酒精灯",
      "automation": "hoverIgniter",
      "duration": 4.2,
-     "caption": "先查灯芯与酒精量(1/4~2/3)，悬浮火柴划燃凑近灯芯点燃，灯帽盖灭不用嘴吹",
+     "caption": "先查灯芯与酒精量（¼～⅔），悬浮火柴划燃凑近灯芯点燃， 灯帽盖灭不用嘴吹",
      "equationIndex": -1
     },
     {
@@ -722,7 +722,7 @@
      "actor": "坩埚",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": 0
     }
    ]
@@ -755,7 +755,7 @@
      "actor": "铂丝（或铁丝）",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "悬浮铂丝蘸液入外焰，火焰染特征色，钴玻璃滤光",
+     "caption": "悬浮铂丝蘸液入外焰， 火焰染特征色， 钴玻璃滤光",
      "equationIndex": -1
     },
     {
@@ -772,7 +772,7 @@
      "actor": "铂丝（或铁丝）",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "悬浮铂丝蘸液入外焰，火焰染特征色，钴玻璃滤光",
+     "caption": "悬浮铂丝蘸液入外焰， 火焰染特征色， 钴玻璃滤光",
      "equationIndex": -1
     },
     {
@@ -788,7 +788,7 @@
      "actor": "铂丝（或铁丝）",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "悬浮铂丝蘸液入外焰，火焰染特征色，钴玻璃滤光",
+     "caption": "悬浮铂丝蘸液入外焰， 火焰染特征色， 钴玻璃滤光",
      "equationIndex": -1
     },
     {
@@ -805,7 +805,7 @@
      "actor": "铂丝（或铁丝）",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "悬浮铂丝蘸液入外焰，火焰染特征色，钴玻璃滤光",
+     "caption": "悬浮铂丝蘸液入外焰， 火焰染特征色， 钴玻璃滤光",
      "equationIndex": -1
     }
    ]
@@ -836,7 +836,7 @@
      "actor": "圆底烧瓶",
      "automation": "roboticArm",
      "duration": 4.2,
-     "caption": "小型机械臂压紧导管/塞子接口，导管口入水微热看气泡",
+     "caption": "小型机械臂压紧导管/塞子接口， 导管口入水微热看气泡",
      "equationIndex": -1
     },
     {
@@ -852,7 +852,7 @@
      "actor": "分液漏斗",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "静置界面清晰，活塞自旋开启下层放出，上层上口自倒",
+     "caption": "静置界面清晰， 活塞自旋开启下层放出， 上层上口自倒",
      "equationIndex": 0
     },
     {
@@ -869,7 +869,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     },
     {
@@ -883,7 +883,7 @@
      "actor": "圆底烧瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": -1
     },
     {
@@ -897,7 +897,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -911,7 +911,7 @@
      "actor": "圆底烧瓶",
      "automation": "selfFlow",
      "duration": 4.2,
-     "caption": "尾气通入吸收液冒泡被吸收，防倒吸",
+     "caption": "尾气通入吸收液冒泡被吸收， 防倒吸",
      "equationIndex": 1
     },
     {
@@ -925,7 +925,7 @@
      "actor": "圆底烧瓶",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": 2
     }
    ]
@@ -958,7 +958,7 @@
      "actor": "有色布条",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": 0
     },
     {
@@ -1019,7 +1019,7 @@
      "actor": "具支试管",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "激光笔悬浮横照，胶体中光亮通路显现",
+     "caption": "激光笔悬浮横照， 胶体中光亮通路显现",
      "equationIndex": -1
     },
     {
@@ -1033,7 +1033,7 @@
      "actor": "具支试管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -1047,7 +1047,7 @@
      "actor": "pH试纸",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "激光笔悬浮横照，胶体中光亮通路显现",
+     "caption": "激光笔悬浮横照， 胶体中光亮通路显现",
      "equationIndex": -1
     }
    ]
@@ -1078,7 +1078,7 @@
      "actor": "湿棉花",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": 0
     },
     {
@@ -1095,7 +1095,7 @@
      "actor": "酒精喷灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -1109,7 +1109,7 @@
      "actor": "导管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": -1
     },
     {
@@ -1125,7 +1125,7 @@
      "actor": "硬质试管",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     }
    ]
@@ -1159,7 +1159,7 @@
      "actor": "试管",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     },
     {
@@ -1203,7 +1203,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+     "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
      "equationIndex": 0
     }
    ]
@@ -1264,7 +1264,7 @@
      "actor": "氯化铁溶液",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+     "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
      "equationIndex": 1
     }
    ]
@@ -1295,7 +1295,7 @@
      "actor": "铝片",
      "automation": "roboticArm",
      "duration": 4.0,
-     "caption": "机械臂镊子夹取切块，滤纸吸干表面煤油",
+     "caption": "机械臂镊子夹取切块， 滤纸吸干表面煤油",
      "equationIndex": 0
     },
     {
@@ -1325,7 +1325,7 @@
      "actor": "试管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     }
    ]
@@ -1356,7 +1356,7 @@
      "actor": "氢氧化铝沉淀",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     },
     {
@@ -1370,7 +1370,7 @@
      "actor": "氢氧化铝沉淀",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+     "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
      "equationIndex": 1
     }
    ]
@@ -1401,7 +1401,7 @@
      "actor": "纸漏斗",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": 0
     },
     {
@@ -1417,7 +1417,7 @@
      "actor": "镁条",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     },
     {
@@ -1431,7 +1431,7 @@
      "actor": "蒸发皿",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "蒸发皿自热，玻璃棒自转搅拌，液面降晶体析出，余热烘干",
+     "caption": "蒸发皿自热， 玻璃棒自转搅拌， 液面降晶体析出， 余热烘干",
      "equationIndex": -1
     }
    ]
@@ -1464,7 +1464,7 @@
      "actor": "酚酞",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": -1
     },
     {
@@ -1481,7 +1481,7 @@
      "actor": "试管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": -1
     },
     {
@@ -1526,7 +1526,7 @@
      "actor": "分液漏斗",
      "automation": "roboticArm",
      "duration": 4.2,
-     "caption": "小型机械臂压紧导管/塞子接口，导管口入水微热看气泡",
+     "caption": "小型机械臂压紧导管/塞子接口， 导管口入水微热看气泡",
      "equationIndex": -1
     },
     {
@@ -1556,7 +1556,7 @@
      "actor": "分液漏斗",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "静置界面清晰，活塞自旋开启下层放出，上层上口自倒",
+     "caption": "静置界面清晰， 活塞自旋开启下层放出， 上层上口自倒",
      "equationIndex": -1
     },
     {
@@ -1570,7 +1570,7 @@
      "actor": "分液漏斗",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "静置界面清晰，活塞自旋开启下层放出，上层上口自倒",
+     "caption": "静置界面清晰， 活塞自旋开启下层放出， 上层上口自倒",
      "equationIndex": -1
     }
    ]
@@ -1615,7 +1615,7 @@
      "actor": "温度计",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": -1
     },
     {
@@ -1629,7 +1629,7 @@
      "actor": "冷凝管",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     },
     {
@@ -1646,7 +1646,7 @@
      "actor": "冷凝管",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     }
    ]
@@ -1677,7 +1677,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -1691,7 +1691,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -1705,7 +1705,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -1722,7 +1722,7 @@
      "actor": "蒸发皿",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "蒸发皿自热，玻璃棒自转搅拌，液面降晶体析出，余热烘干",
+     "caption": "蒸发皿自热， 玻璃棒自转搅拌， 液面降晶体析出， 余热烘干",
      "equationIndex": -1
     }
    ]
@@ -1753,7 +1753,7 @@
      "actor": "研钵",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "研杵悬浮圆周研磨，颗粒变细粉",
+     "caption": "研杵悬浮圆周研磨， 颗粒变细粉",
      "equationIndex": -1
     },
     {
@@ -1770,7 +1770,7 @@
      "actor": "玻璃棒",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": -1
     },
     {
@@ -1784,7 +1784,7 @@
      "actor": "干燥器",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": -1
     },
     {
@@ -1801,7 +1801,7 @@
      "actor": "研钵",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "悬浮坩埚钳夹热坩埚入干燥器，盖盖冷却",
+     "caption": "悬浮坩埚钳夹热坩埚入干燥器， 盖盖冷却",
      "equationIndex": -1
     },
     {
@@ -1815,7 +1815,7 @@
      "actor": "研钵",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -1846,7 +1846,7 @@
      "actor": "量筒",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自起倾倒至近刻度，凹液面最低点自动读数",
+     "caption": "容器自起倾倒至近刻度， 凹液面最低点自动读数",
      "equationIndex": 0
     },
     {
@@ -1860,7 +1860,7 @@
      "actor": "量筒",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自起倾倒至近刻度，凹液面最低点自动读数",
+     "caption": "容器自起倾倒至近刻度， 凹液面最低点自动读数",
      "equationIndex": 0
     },
     {
@@ -1874,7 +1874,7 @@
      "actor": "温度计",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": -1
     },
     {
@@ -1888,7 +1888,7 @@
      "actor": "量热计（保温杯）",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -1919,7 +1919,7 @@
      "actor": "酸式滴定管",
      "automation": "roboticArm",
      "duration": 4.2,
-     "caption": "小型机械臂压紧导管/塞子接口，导管口入水微热看气泡",
+     "caption": "小型机械臂压紧导管/塞子接口， 导管口入水微热看气泡",
      "equationIndex": -1
     },
     {
@@ -1933,7 +1933,7 @@
      "actor": "锥形瓶",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "移液管悬浮吸液至刻度，放液入锥形瓶尖嘴靠壁",
+     "caption": "移液管悬浮吸液至刻度， 放液入锥形瓶尖嘴靠壁",
      "equationIndex": -1
     },
     {
@@ -1950,7 +1950,7 @@
      "actor": "酸式滴定管",
      "automation": "hoverTool",
      "duration": 5.0,
-     "caption": "滴定管悬浮定位，活塞自旋微开液滴成串转半滴，锥形瓶自摇",
+     "caption": "滴定管悬浮定位， 活塞自旋微开液滴成串转半滴， 锥形瓶自摇",
      "equationIndex": -1
     },
     {
@@ -1964,7 +1964,7 @@
      "actor": "酸式滴定管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自起倾倒至近刻度，凹液面最低点自动读数",
+     "caption": "容器自起倾倒至近刻度， 凹液面最低点自动读数",
      "equationIndex": -1
     },
     {
@@ -1978,7 +1978,7 @@
      "actor": "酸式滴定管",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -2009,7 +2009,7 @@
      "actor": "锥形瓶",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": 0
     },
     {
@@ -2037,7 +2037,7 @@
      "actor": "锥形瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": 0
     },
     {
@@ -2051,7 +2051,7 @@
      "actor": "锥形瓶",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -2096,7 +2096,7 @@
      "actor": "试管",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": -1
     },
     {
@@ -2112,7 +2112,7 @@
      "actor": "催化剂",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": -1
     },
     {
@@ -2126,7 +2126,7 @@
      "actor": "试管",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -2173,7 +2173,7 @@
      "actor": "硫酸",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+     "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
      "equationIndex": -1
     },
     {
@@ -2250,7 +2250,7 @@
      "actor": "平衡球",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+     "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
      "equationIndex": -1
     },
     {
@@ -2264,7 +2264,7 @@
      "actor": "平衡球",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     }
    ]
@@ -2358,7 +2358,7 @@
      "actor": "导线",
      "automation": "roboticArm",
      "duration": 4.0,
-     "caption": "机械臂接导线端子/架盐桥，电路闭合",
+     "caption": "机械臂接导线端子/架盐桥， 电路闭合",
      "equationIndex": -1
     },
     {
@@ -2374,7 +2374,7 @@
      "actor": "电流表",
      "automation": "roboticArm",
      "duration": 4.6,
-     "caption": "机械臂接通导线，电流表偏转，电极溶解/析出/气泡",
+     "caption": "机械臂接通导线， 电流表偏转， 电极溶解/析出/气泡",
      "equationIndex": -1
     },
     {
@@ -2435,7 +2435,7 @@
      "actor": "盐桥（氯化钾琼脂）",
      "automation": "roboticArm",
      "duration": 4.0,
-     "caption": "机械臂接导线端子/架盐桥，电路闭合",
+     "caption": "机械臂接导线端子/架盐桥， 电路闭合",
      "equationIndex": -1
     },
     {
@@ -2451,7 +2451,7 @@
      "actor": "电流表",
      "automation": "roboticArm",
      "duration": 4.6,
-     "caption": "机械臂接通导线，电流表偏转，电极溶解/析出/气泡",
+     "caption": "机械臂接通导线， 电流表偏转， 电极溶解/析出/气泡",
      "equationIndex": -1
     }
    ]
@@ -2485,7 +2485,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": 0
     },
     {
@@ -2501,7 +2501,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     },
     {
@@ -2515,7 +2515,7 @@
      "actor": "淀粉碘化钾试纸",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 1
     }
    ]
@@ -2562,7 +2562,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     },
     {
@@ -2576,7 +2576,7 @@
      "actor": "电解槽",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     }
    ]
@@ -2607,7 +2607,7 @@
      "actor": "铜板",
      "automation": "roboticArm",
      "duration": 4.0,
-     "caption": "机械臂镊子夹取切块，滤纸吸干表面煤油",
+     "caption": "机械臂镊子夹取切块， 滤纸吸干表面煤油",
      "equationIndex": 0
     },
     {
@@ -2621,7 +2621,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": 0
     },
     {
@@ -2635,7 +2635,7 @@
      "actor": "电解槽",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": -1
     }
    ]
@@ -2666,7 +2666,7 @@
      "actor": "电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": 0
     },
     {
@@ -2682,7 +2682,7 @@
      "actor": "电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     }
    ]
@@ -2713,7 +2713,7 @@
      "actor": "铁钉",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": 0
     },
     {
@@ -2727,7 +2727,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     }
    ]
@@ -2774,7 +2774,7 @@
      "actor": "铁片",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 1
     }
    ]
@@ -2805,7 +2805,7 @@
      "actor": "pH计或试纸",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮玻璃棒蘸液点试纸中部，显色与比色卡对照",
+     "caption": "悬浮玻璃棒蘸液点试纸中部， 显色与比色卡对照",
      "equationIndex": -1
     },
     {
@@ -2819,7 +2819,7 @@
      "actor": "pH计或试纸",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": -1
     },
     {
@@ -2833,7 +2833,7 @@
      "actor": "pH计或试纸",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮玻璃棒蘸液点试纸中部，显色与比色卡对照",
+     "caption": "悬浮玻璃棒蘸液点试纸中部， 显色与比色卡对照",
      "equationIndex": -1
     }
    ]
@@ -2866,7 +2866,7 @@
      "actor": "pH试纸",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮玻璃棒蘸液点试纸中部，显色与比色卡对照",
+     "caption": "悬浮玻璃棒蘸液点试纸中部， 显色与比色卡对照",
      "equationIndex": -1
     }
    ]
@@ -2900,7 +2900,7 @@
      "actor": "氯化铁溶液",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -2916,7 +2916,7 @@
      "actor": "稀盐酸",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+     "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
      "equationIndex": 0
     },
     {
@@ -2963,7 +2963,7 @@
      "actor": "硝酸银溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     },
     {
@@ -3022,7 +3022,7 @@
      "actor": "氯化镁溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     },
     {
@@ -3038,7 +3038,7 @@
      "actor": "氯化镁溶液",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+     "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
      "equationIndex": 0
     }
    ]
@@ -3072,7 +3072,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -3086,7 +3086,7 @@
      "actor": "铜丝",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": 0
     }
    ]
@@ -3117,7 +3117,7 @@
      "actor": "试管",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": 0
     },
     {
@@ -3131,7 +3131,7 @@
      "actor": "导管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": -1
     },
     {
@@ -3148,7 +3148,7 @@
      "actor": "试管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -3162,7 +3162,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": 0
     }
    ]
@@ -3207,7 +3207,7 @@
      "actor": "乙醛溶液",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+     "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
      "equationIndex": -1
     },
     {
@@ -3223,7 +3223,7 @@
      "actor": "热水浴",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": -1
     }
    ]
@@ -3270,7 +3270,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     }
    ]
@@ -3303,7 +3303,7 @@
      "actor": "淀粉溶液",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     },
     {
@@ -3333,7 +3333,7 @@
      "actor": "氢氧化钠溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": 0
     }
    ]
@@ -3364,7 +3364,7 @@
      "actor": "饱和硫酸铵溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "加试剂后容器自振荡，沉淀层变薄至消失液变澄清",
+     "caption": "加试剂后容器自振荡， 沉淀层变薄至消失液变澄清",
      "equationIndex": -1
     },
     {
@@ -3380,7 +3380,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     }
    ]
@@ -3413,7 +3413,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     }
    ]
@@ -3447,7 +3447,7 @@
      "actor": "氢氧化钠溶液",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": 0
     },
     {
@@ -3461,7 +3461,7 @@
      "actor": "饱和食盐水",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "烧杯嘴贴玻璃棒，液体沿棒流入接收器",
+     "caption": "烧杯嘴贴玻璃棒， 液体沿棒流入接收器",
      "equationIndex": -1
     },
     {
@@ -3475,7 +3475,7 @@
      "actor": "纱布",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     }
    ]
@@ -3506,7 +3506,7 @@
      "actor": "苯",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": 1
     },
     {
@@ -3522,7 +3522,7 @@
      "actor": "导管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": -1
     },
     {
@@ -3536,7 +3536,7 @@
      "actor": "烧瓶",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自起润洗器壁，洗液并入目标容器",
+     "caption": "容器自起润洗器壁， 洗液并入目标容器",
      "equationIndex": -1
     }
    ]
@@ -3567,7 +3567,7 @@
      "actor": "苯",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+     "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
      "equationIndex": -1
     },
     {
@@ -3584,7 +3584,7 @@
      "actor": "水浴",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": -1
     },
     {
@@ -3598,7 +3598,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自起润洗器壁，洗液并入目标容器",
+     "caption": "容器自起润洗器壁， 洗液并入目标容器",
      "equationIndex": -1
     }
    ]
@@ -3629,7 +3629,7 @@
      "actor": "温度计",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": -1
     },
     {
@@ -3643,7 +3643,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     },
     {
@@ -3657,7 +3657,7 @@
      "actor": "溴水",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 1
     },
     {
@@ -3671,7 +3671,7 @@
      "actor": "圆底烧瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     }
    ]
@@ -3716,7 +3716,7 @@
      "actor": "硫酸铜溶液",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": 2
     },
     {
@@ -3730,7 +3730,7 @@
      "actor": "溴水",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": 1
     },
     {
@@ -3744,7 +3744,7 @@
      "actor": "锥形瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     }
    ]
@@ -3778,7 +3778,7 @@
      "actor": "石油",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": -1
     },
     {
@@ -3792,7 +3792,7 @@
      "actor": "冷凝管",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     },
     {
@@ -3808,7 +3808,7 @@
      "actor": "冷凝管",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     }
    ]
@@ -3841,7 +3841,7 @@
      "actor": "氢氧化钠溶液",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -3858,7 +3858,7 @@
      "actor": "氢氧化钠溶液",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     }
    ]
@@ -3892,7 +3892,7 @@
      "actor": "苯酚晶体",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "试管/漏斗自起往复振荡，液体翻滚混合",
+     "caption": "试管/漏斗自起往复振荡， 液体翻滚混合",
      "equationIndex": -1
     },
     {
@@ -3969,7 +3969,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": 0
     }
    ]
@@ -4018,7 +4018,7 @@
      "actor": "苯酚钠溶液",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     }
    ]
@@ -4049,7 +4049,7 @@
      "actor": "稀硫酸",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": 1
     },
     {
@@ -4063,7 +4063,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     },
     {
@@ -4111,7 +4111,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -4127,7 +4127,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": 1
     },
     {
@@ -4141,7 +4141,7 @@
      "actor": "试管",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     }
    ]
@@ -4172,7 +4172,7 @@
      "actor": "锥形瓶",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": 0
     },
     {
@@ -4186,7 +4186,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -4200,7 +4200,7 @@
      "actor": "锥形瓶",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     },
     {
@@ -4245,7 +4245,7 @@
      "actor": "锌粒",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -4259,7 +4259,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -4273,7 +4273,7 @@
      "actor": "启普发生器或锥形瓶",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     }
    ]
@@ -4306,7 +4306,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -4320,7 +4320,7 @@
      "actor": "碱石灰",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": -1
     },
     {
@@ -4334,7 +4334,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -4348,7 +4348,7 @@
      "actor": "湿润红色石蕊试纸",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     }
    ]
@@ -4379,7 +4379,7 @@
      "actor": "亚硫酸钠",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -4393,7 +4393,7 @@
      "actor": "品红溶液",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 1
     },
     {
@@ -4407,7 +4407,7 @@
      "actor": "氢氧化钠溶液",
      "automation": "selfFlow",
      "duration": 4.2,
-     "caption": "尾气通入吸收液冒泡被吸收，防倒吸",
+     "caption": "尾气通入吸收液冒泡被吸收， 防倒吸",
      "equationIndex": 0
     },
     {
@@ -4424,7 +4424,7 @@
      "actor": "品红溶液",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": -1
     }
    ]
@@ -4455,7 +4455,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": 0
     },
     {
@@ -4469,7 +4469,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": 0
     }
    ]
@@ -4500,7 +4500,7 @@
      "actor": "氯化钠",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -4514,7 +4514,7 @@
      "actor": "浓硫酸",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "气体长进短出穿洗气液冒泡，干燥管脱水",
+     "caption": "气体长进短出穿洗气液冒泡， 干燥管脱水",
      "equationIndex": 0
     },
     {
@@ -4528,7 +4528,7 @@
      "actor": "集气瓶",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "排空气/排水法收集，瓶内气色渐满液面下降",
+     "caption": "排空气/排水法收集， 瓶内气色渐满液面下降",
      "equationIndex": -1
     },
     {
@@ -4542,7 +4542,7 @@
      "actor": "圆底烧瓶",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     }
    ]
@@ -4573,7 +4573,7 @@
      "actor": "硫化亚铁",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -4587,7 +4587,7 @@
      "actor": "溴水",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -4601,7 +4601,7 @@
      "actor": "氢氧化钠溶液",
      "automation": "selfFlow",
      "duration": 4.2,
-     "caption": "尾气通入吸收液冒泡被吸收，防倒吸",
+     "caption": "尾气通入吸收液冒泡被吸收， 防倒吸",
      "equationIndex": 2
     }
    ]
@@ -4635,7 +4635,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -4651,7 +4651,7 @@
      "actor": "激光笔",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "激光笔悬浮横照，胶体中光亮通路显现",
+     "caption": "激光笔悬浮横照， 胶体中光亮通路显现",
      "equationIndex": -1
     }
    ]
@@ -4684,7 +4684,7 @@
      "actor": "硫酸钠溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": -1
     },
     {
@@ -4700,7 +4700,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     }
    ]
@@ -4731,7 +4731,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     },
     {
@@ -4747,7 +4747,7 @@
      "actor": "直流电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     },
     {
@@ -4761,7 +4761,7 @@
      "actor": "水电解器",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     }
    ]
@@ -4794,7 +4794,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+     "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
      "equationIndex": -1
     },
     {
@@ -4911,7 +4911,7 @@
      "actor": "氯化钡溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     }
    ]
@@ -4958,7 +4958,7 @@
      "actor": "硝酸银溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     },
     {
@@ -4972,7 +4972,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     }
    ]
@@ -5005,7 +5005,7 @@
      "actor": "酒精灯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 0
     },
     {
@@ -5019,7 +5019,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     }
    ]
@@ -5101,7 +5101,7 @@
      "actor": "品红溶液",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": -1
     },
     {
@@ -5115,7 +5115,7 @@
      "actor": "试管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -5131,7 +5131,7 @@
      "actor": "试管",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 1
     }
    ]
@@ -5164,7 +5164,7 @@
      "actor": "溴水",
      "automation": "selfFlow",
      "duration": 4.6,
-     "caption": "装置自流转产气，气泡速率随参数，导管气流",
+     "caption": "装置自流转产气， 气泡速率随参数， 导管气流",
      "equationIndex": 0
     },
     {
@@ -5180,7 +5180,7 @@
      "actor": "试管",
      "automation": "hoverIgniter",
      "duration": 4.0,
-     "caption": "悬浮燃着/带火星木条凑近瓶口，火焰/复燃/熄灭",
+     "caption": "悬浮燃着/带火星木条凑近瓶口， 火焰/复燃/熄灭",
      "equationIndex": -1
     }
    ]
@@ -5211,7 +5211,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     },
     {
@@ -5227,7 +5227,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": 0
     },
     {
@@ -5243,7 +5243,7 @@
      "actor": "碳酸钠溶液",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": 0
     }
    ]
@@ -5292,7 +5292,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": 0
     },
     {
@@ -5306,7 +5306,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": 0
     }
    ]
@@ -5339,7 +5339,7 @@
      "actor": "pH缓冲液系列",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "容器自移与对照管并排，液体颜色渐变/褪色对比",
+     "caption": "容器自移与对照管并排， 液体颜色渐变/褪色对比",
      "equationIndex": -1
     }
    ]
@@ -5372,7 +5372,7 @@
      "actor": "pH试纸",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮玻璃棒蘸液点试纸中部，显色与比色卡对照",
+     "caption": "悬浮玻璃棒蘸液点试纸中部， 显色与比色卡对照",
      "equationIndex": -1
     },
     {
@@ -5386,7 +5386,7 @@
      "actor": "pH计",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮电极浸入溶液，读数自动跳动后趋稳",
+     "caption": "悬浮电极浸入溶液， 读数自动跳动后趋稳",
      "equationIndex": -1
     }
    ]
@@ -5419,7 +5419,7 @@
      "actor": "pH计",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮电极浸入溶液，读数自动跳动后趋稳",
+     "caption": "悬浮电极浸入溶液， 读数自动跳动后趋稳",
      "equationIndex": 0
     },
     {
@@ -5433,7 +5433,7 @@
      "actor": "滴定管",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -5467,7 +5467,7 @@
      "actor": "草酸溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "试管自降入热水浴，温度计悬浮读数缓升，现象渐显",
+     "caption": "试管自降入热水浴， 温度计悬浮读数缓升， 现象渐显",
      "equationIndex": 0
     },
     {
@@ -5484,7 +5484,7 @@
      "actor": "酸式滴定管",
      "automation": "hoverTool",
      "duration": 5.0,
-     "caption": "滴定管悬浮定位，活塞自旋微开液滴成串转半滴，锥形瓶自摇",
+     "caption": "滴定管悬浮定位， 活塞自旋微开液滴成串转半滴， 锥形瓶自摇",
      "equationIndex": 0
     },
     {
@@ -5498,7 +5498,7 @@
      "actor": "酸式滴定管",
      "automation": "hoverTool",
      "duration": 5.0,
-     "caption": "滴定管悬浮定位，活塞自旋微开液滴成串转半滴，锥形瓶自摇",
+     "caption": "滴定管悬浮定位， 活塞自旋微开液滴成串转半滴， 锥形瓶自摇",
      "equationIndex": -1
     }
    ]
@@ -5543,7 +5543,7 @@
      "actor": "滴定管",
      "automation": "hoverTool",
      "duration": 5.0,
-     "caption": "滴定管悬浮定位，活塞自旋微开液滴成串转半滴，锥形瓶自摇",
+     "caption": "滴定管悬浮定位， 活塞自旋微开液滴成串转半滴， 锥形瓶自摇",
      "equationIndex": 0
     },
     {
@@ -5557,7 +5557,7 @@
      "actor": "滴定管",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -5604,7 +5604,7 @@
      "actor": "滴定管",
      "automation": "hoverTool",
      "duration": 5.0,
-     "caption": "滴定管悬浮定位，活塞自旋微开液滴成串转半滴，锥形瓶自摇",
+     "caption": "滴定管悬浮定位， 活塞自旋微开液滴成串转半滴， 锥形瓶自摇",
      "equationIndex": 0
     }
    ]
@@ -5637,7 +5637,7 @@
      "actor": "氧弹量热计",
      "automation": "hoverIgniter",
      "duration": 4.6,
-     "caption": "悬浮点火器点燃，火焰/火花，燃烧产物生成",
+     "caption": "悬浮点火器点燃， 火焰/火花， 燃烧产物生成",
      "equationIndex": -1
     },
     {
@@ -5651,7 +5651,7 @@
      "actor": "温度计",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": -1
     },
     {
@@ -5665,7 +5665,7 @@
      "actor": "氧弹量热计",
      "automation": "hoverIgniter",
      "duration": 4.6,
-     "caption": "悬浮点火器点燃，火焰/火花，燃烧产物生成",
+     "caption": "悬浮点火器点燃， 火焰/火花， 燃烧产物生成",
      "equationIndex": -1
     }
    ]
@@ -5696,7 +5696,7 @@
      "actor": "温度计",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": 0
     },
     {
@@ -5710,7 +5710,7 @@
      "actor": "温度计",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": 0
     },
     {
@@ -5724,7 +5724,7 @@
      "actor": "盐酸",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": 0
     }
    ]
@@ -5755,7 +5755,7 @@
      "actor": "能量图像资料",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -5769,7 +5769,7 @@
      "actor": "能量图像资料",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -5800,7 +5800,7 @@
      "actor": "平衡体系装置",
      "automation": "hoverTool",
      "duration": 3.6,
-     "caption": "悬浮药匙舀取固体沿器壁送入，轻抖落料",
+     "caption": "悬浮药匙舀取固体沿器壁送入， 轻抖落料",
      "equationIndex": -1
     },
     {
@@ -5816,7 +5816,7 @@
      "actor": "平衡体系装置",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -5847,7 +5847,7 @@
      "actor": "pH计",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": -1
     },
     {
@@ -5863,7 +5863,7 @@
      "actor": "pH计",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -5908,7 +5908,7 @@
      "actor": "pH计",
      "automation": "hoverTool",
      "duration": 4.0,
-     "caption": "悬浮玻璃棒蘸液点试纸中部，显色与比色卡对照",
+     "caption": "悬浮玻璃棒蘸液点试纸中部， 显色与比色卡对照",
      "equationIndex": -1
     },
     {
@@ -5924,7 +5924,7 @@
      "actor": "蒸馏水对照",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     }
    ]
@@ -5957,7 +5957,7 @@
      "actor": "试管",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     }
    ]
@@ -5991,7 +5991,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": 0
     },
     {
@@ -6005,7 +6005,7 @@
      "actor": "烧杯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "热饱和溶液自置静置冷却，晶体在器壁/底部生长",
+     "caption": "热饱和溶液自置静置冷却， 晶体在器壁/底部生长",
      "equationIndex": 0
     },
     {
@@ -6019,7 +6019,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     }
    ]
@@ -6050,7 +6050,7 @@
      "actor": "混合物",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": -1
     },
     {
@@ -6064,7 +6064,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -6078,7 +6078,7 @@
      "actor": "烧杯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "热饱和溶液自置静置冷却，晶体在器壁/底部生长",
+     "caption": "热饱和溶液自置静置冷却， 晶体在器壁/底部生长",
      "equationIndex": -1
     },
     {
@@ -6123,7 +6123,7 @@
      "actor": "滤纸条",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "层析缸自演: 点样-入缸-展开剂爬升-色素带分离",
+     "caption": "层析缸自演： 点样-入缸-展开剂爬升-色素带分离",
      "equationIndex": -1
     },
     {
@@ -6137,7 +6137,7 @@
      "actor": "展开剂",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "层析缸自演: 点样-入缸-展开剂爬升-色素带分离",
+     "caption": "层析缸自演： 点样-入缸-展开剂爬升-色素带分离",
      "equationIndex": -1
     },
     {
@@ -6151,7 +6151,7 @@
      "actor": "展开剂",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "层析缸自演: 点样-入缸-展开剂爬升-色素带分离",
+     "caption": "层析缸自演： 点样-入缸-展开剂爬升-色素带分离",
      "equationIndex": -1
     }
    ]
@@ -6182,7 +6182,7 @@
      "actor": "蒸馏装置",
      "automation": "selfFlow",
      "duration": 5.2,
-     "caption": "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "caption": "全链自流转： 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
      "equationIndex": -1
     },
     {
@@ -6198,7 +6198,7 @@
      "actor": "硝酸银溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     },
     {
@@ -6212,7 +6212,7 @@
      "actor": "海水或食盐水",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自移凑近观察位，与对照并排",
+     "caption": "容器自移凑近观察位， 与对照并排",
      "equationIndex": -1
     }
    ]
@@ -6243,7 +6243,7 @@
      "actor": "石灰乳",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -6257,7 +6257,7 @@
      "actor": "蒸发皿",
      "automation": "selfActing",
      "duration": 4.8,
-     "caption": "蒸发皿自热，玻璃棒自转搅拌，液面降晶体析出，余热烘干",
+     "caption": "蒸发皿自热， 玻璃棒自转搅拌， 液面降晶体析出， 余热烘干",
      "equationIndex": 1
     },
     {
@@ -6271,7 +6271,7 @@
      "actor": "烧杯",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     }
    ]
@@ -6305,7 +6305,7 @@
      "actor": "分液漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": -1
     },
     {
@@ -6333,7 +6333,7 @@
      "actor": "四氯化碳",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "分液漏斗自起倒转振荡，活塞自旋放气，两相翻滚",
+     "caption": "分液漏斗自起倒转振荡， 活塞自旋放气， 两相翻滚",
      "equationIndex": -1
     },
     {
@@ -6392,7 +6392,7 @@
      "actor": "漏斗",
      "automation": "hoverTool",
      "duration": 4.8,
-     "caption": "漏斗悬浮定位一贴二低三靠，滤液自流沿漏斗茎滴落，滤渣留纸面",
+     "caption": "漏斗悬浮定位一贴二低三靠， 滤液自流沿漏斗茎滴落， 滤渣留纸面",
      "equationIndex": 0
     },
     {
@@ -6408,7 +6408,7 @@
      "actor": "烧杯",
      "automation": "selfActing",
      "duration": 4.6,
-     "caption": "酒精灯自燃外焰加热，气泡由少到多，蒸汽上升；熄灯用灯帽盖灭",
+     "caption": "酒精灯自燃外焰加热， 气泡由少到多， 蒸汽上升； 熄灯用灯帽盖灭",
      "equationIndex": 1
     }
    ]
@@ -6439,7 +6439,7 @@
      "actor": "数据图表",
      "automation": "hoverTool",
      "duration": 3.8,
-     "caption": "温度计悬浮球部浸液不触壁，液柱升降自动读数",
+     "caption": "温度计悬浮球部浸液不触壁， 液柱升降自动读数",
      "equationIndex": -1
     },
     {
@@ -6453,7 +6453,7 @@
      "actor": "数据图表",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -6467,7 +6467,7 @@
      "actor": "数据图表",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -6498,7 +6498,7 @@
      "actor": "流程图",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -6512,7 +6512,7 @@
      "actor": "流程图",
      "automation": "selfFlow",
      "duration": 4.2,
-     "caption": "尾气通入吸收液冒泡被吸收，防倒吸",
+     "caption": "尾气通入吸收液冒泡被吸收， 防倒吸",
      "equationIndex": 0
     }
    ]
@@ -6545,7 +6545,7 @@
      "actor": "电源",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     }
    ]
@@ -6579,7 +6579,7 @@
      "actor": "氢气源",
      "automation": "roboticArm",
      "duration": 4.6,
-     "caption": "机械臂接通导线，电流表偏转，电极溶解/析出/气泡",
+     "caption": "机械臂接通导线， 电流表偏转， 电极溶解/析出/气泡",
      "equationIndex": 0
     },
     {
@@ -6624,7 +6624,7 @@
      "actor": "电压表",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     },
     {
@@ -6640,7 +6640,7 @@
      "actor": "充电器",
      "automation": "roboticArm",
      "duration": 5.0,
-     "caption": "机械臂合闸通电后撤离，两极气泡/析出，液面与气体收集",
+     "caption": "机械臂合闸通电后撤离， 两极气泡/析出， 液面与气体收集",
      "equationIndex": -1
     }
    ]
@@ -6674,7 +6674,7 @@
      "actor": "燃烧管",
      "automation": "hoverIgniter",
      "duration": 4.6,
-     "caption": "悬浮点火器点燃，火焰/火花，燃烧产物生成",
+     "caption": "悬浮点火器点燃， 火焰/火花， 燃烧产物生成",
      "equationIndex": 0
     },
     {
@@ -6688,7 +6688,7 @@
      "actor": "燃烧管",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -6719,7 +6719,7 @@
      "actor": "谱图资料",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "悬浮指示光点沿谱峰移动，峰位/峰面积高亮读数",
+     "caption": "悬浮指示光点沿谱峰移动， 峰位/峰面积高亮读数",
      "equationIndex": -1
     },
     {
@@ -6733,7 +6733,7 @@
      "actor": "谱图资料",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "悬浮指示光点沿谱峰移动，峰位/峰面积高亮读数",
+     "caption": "悬浮指示光点沿谱峰移动， 峰位/峰面积高亮读数",
      "equationIndex": -1
     },
     {
@@ -6747,7 +6747,7 @@
      "actor": "结构候选物",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     }
    ]
@@ -6778,7 +6778,7 @@
      "actor": "质谱图资料",
      "automation": "selfActing",
      "duration": 3.6,
-     "caption": "容器自起倾倒至近刻度，凹液面最低点自动读数",
+     "caption": "容器自起倾倒至近刻度， 凹液面最低点自动读数",
      "equationIndex": -1
     },
     {
@@ -6792,7 +6792,7 @@
      "actor": "质谱图资料",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -6823,7 +6823,7 @@
      "actor": "分子模型球棍",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     },
     {
@@ -6837,7 +6837,7 @@
      "actor": "分子模型球棍",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -6851,7 +6851,7 @@
      "actor": "分子模型球棍",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -6882,7 +6882,7 @@
      "actor": "反应条件卡片",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -6896,7 +6896,7 @@
      "actor": "反应条件卡片",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -6910,7 +6910,7 @@
      "actor": "反应条件卡片",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     }
    ]
@@ -6941,7 +6941,7 @@
      "actor": "晶胞模型",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     },
     {
@@ -6955,7 +6955,7 @@
      "actor": "晶胞模型",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     },
     {
@@ -6971,7 +6971,7 @@
      "actor": "晶胞模型",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     }
    ]
@@ -7002,7 +7002,7 @@
      "actor": "球棍模型",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     },
     {
@@ -7016,7 +7016,7 @@
      "actor": "球棍模型",
      "automation": "hoverTool",
      "duration": 4.4,
-     "caption": "球棍悬浮逐件拼装，模型自转数原子",
+     "caption": "球棍悬浮逐件拼装， 模型自转数原子",
      "equationIndex": -1
     }
    ]
@@ -7047,7 +7047,7 @@
      "actor": "沸点数据表",
      "automation": "hoverTool",
      "duration": 4.2,
-     "caption": "数据点逐个自动落图，曲线拟合，结论标注",
+     "caption": "数据点逐个自动落图， 曲线拟合， 结论标注",
      "equationIndex": -1
     },
     {
@@ -7063,7 +7063,7 @@
      "actor": "乙醇",
      "automation": "selfActing",
      "duration": 3.8,
-     "caption": "玻璃棒自转圆周搅拌不碰壁，液面旋涡",
+     "caption": "玻璃棒自转圆周搅拌不碰壁， 液面旋涡",
      "equationIndex": -1
     }
    ]
@@ -7094,7 +7094,7 @@
      "actor": "硫酸铜溶液",
      "automation": "selfActing",
      "duration": 4.4,
-     "caption": "容器自演: 滴加后浑浊云团扩散，沉淀颗粒沉降堆积",
+     "caption": "容器自演： 滴加后浑浊云团扩散， 沉淀颗粒沉降堆积",
      "equationIndex": 0
     },
     {

@@ -151,7 +151,14 @@ struct SubstanceStructureCard: View {
     var compound: Compound
     var expanded: Bool = false
     @Environment(\.scenePhase) private var scenePhase
-    @State private var perspective: StructurePerspective = .bonds
+    @State private var perspective: StructurePerspective
+
+    init(compound: Compound, expanded: Bool = false,
+         initialPerspective: StructurePerspective = .bonds) {
+        self.compound = compound
+        self.expanded = expanded
+        _perspective = State(initialValue: initialPerspective)
+    }
     @State private var fillMode: StructureFillMode = .ballStick
     @State private var autoRotate = true
     @State private var showLabels = true

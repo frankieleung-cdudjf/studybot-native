@@ -198,6 +198,32 @@ struct ScreenshotRootView: View {
                     Experiment3DView(item: item, screenshotStep: 0)
                 } else { RootView() }
             }
+        case "structure-bond", "structure-electron", "structure-ionic":
+            // 物质结构双视角闸门页：苯（离域键）键/共用电子两视角
+            // + 氯化钠（离子晶体）共用电子视角，结构卡直达不滚动
+            NavigationStack {
+                ScrollView {
+                    if let item = compound(page == "structure-ionic"
+                                           ? "cmp-0102" : "cmp-0170") {
+                        SubstanceStructureCard(
+                            compound: item, expanded: true,
+                            initialPerspective: page == "structure-bond"
+                                ? .bonds : .electrons)
+                        .padding(16)
+                    } else { RootView() }
+                }
+                .pageBackground()
+                .navigationTitle("物质结构")
+                .navigationBarTitleDisplayMode(.inline)
+            }
+        case "gas-o2", "gas-co2":
+            // 气体收集容器曝光闸门页（氧气/二氧化碳实验室制取）
+            NavigationStack {
+                if let item = experiment(page == "gas-o2"
+                                         ? "exp-0058" : "exp-0059") {
+                    Experiment3DView(item: item, screenshotStep: 1)
+                } else { RootView() }
+            }
         case "periodic":
             NavigationStack { PeriodicTableView() }
         case "hall-shell":
