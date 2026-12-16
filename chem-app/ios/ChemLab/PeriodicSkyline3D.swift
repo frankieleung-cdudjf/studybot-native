@@ -964,7 +964,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         let plinth = SCNCylinder(radius: 8.6, height: 0.42)
         plinth.radialSegmentCount = 72
         let plinthNode = SCNNode(geometry: plinth)
-        plinth.geometry?.firstMaterial = plinthMat
+        plinth.firstMaterial = plinthMat
         plinthNode.position = v3(0, -0.41, 0.35)
         plinthNode.scale = v3(1, 1, 0.60)
         plinthNode.castsShadow = false
@@ -1139,9 +1139,10 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
             let cellH = 1.0 / CGFloat(SkylineTextures.atlasRows)
             // 图集行 0 在图顶，纹理 v 原点在图底：v 偏移需翻转
             let transform = SCNMatrix4MakeTranslation(
-                CGFloat(idx % SkylineTextures.atlasCols) * cellW,
-                1 - CGFloat(idx / SkylineTextures.atlasCols + 1) * cellH, 0)
-            let scaled = SCNMatrix4Scale(transform, cellW, cellH, 1)
+                Float(CGFloat(idx % SkylineTextures.atlasCols) * cellW),
+                Float(1 - CGFloat(idx / SkylineTextures.atlasCols + 1) * cellH), 0)
+            let scaled = SCNMatrix4Scale(transform, Float(cellW),
+                                         Float(cellH), 1)
             topMat.diffuse.contentsTransform = scaled
             topMat.emission.contentsTransform = scaled
             for prop in [topMat.diffuse, topMat.emission] {

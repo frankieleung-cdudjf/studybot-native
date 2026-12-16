@@ -215,7 +215,7 @@ enum AtomStageMaterials {
         m.emission.contents = uiColor(hex)
         m.emission.intensity = 0.55
         m.transparency = alpha
-        m.blendMode = .additive
+        m.blendMode = .add
         m.readsFromDepthBuffer = true
         m.writesToDepthBuffer = false
         m.isDoubleSided = doubleSided
@@ -236,7 +236,7 @@ enum AtomStageMaterials {
         m.lightingModel = .constant
         m.diffuse.contents = UIColor.white
         m.transparency = alpha
-        m.blendMode = .additive
+        m.blendMode = .add
         m.readsFromDepthBuffer = true
         m.writesToDepthBuffer = false
         m.isDoubleSided = doubleSided
@@ -310,7 +310,7 @@ enum AtomStageMaterials {
             }
         }
         m.transparency = alpha
-        m.blendMode = .additive
+        m.blendMode = .add
         m.readsFromDepthBuffer = true
         m.writesToDepthBuffer = false
         m.isDoubleSided = true
@@ -321,6 +321,20 @@ enum AtomStageMaterials {
 // MARK: 几何构建（合并粒子 / 拖尾弧管 / 参数化等值面）
 
 enum AtomStageGeometry {
+    /// 顶点色源（SCNGeometrySource 无 colors: 便捷构造，走 data 构造：
+    /// semantic .color，RGBA 四分量 Float）。
+    static func colorSource(_ colors: [SCNVector4]) -> SCNGeometrySource {
+        var floats: [Float] = []
+        floats.reserveCapacity(colors.count * 4)
+        for c in colors { floats.append(contentsOf: [c.x, c.y, c.z, c.w]) }
+        let data = floats.withUnsafeBufferPointer { Data(buffer: $0) }
+        return SCNGeometrySource(
+            data: data, semantic: .color, vectorCount: colors.count,
+            usesFloatComponents: true, componentsPerVector: 4,
+            bytesPerComponent: MemoryLayout<Float>.size,
+            dataOffset: 0, dataStride: MemoryLayout<Float>.size * 4)
+    }
+
     /// 合并八面体微粒：每粒 6 顶点 8 面，单几何单 draw call。
     /// points: (位置, 半径, 颜色 RGBA)。additive 下读作辉光尘点，
     /// 透视自动近大远小，景深层次真实。
@@ -354,7 +368,7 @@ enum AtomStageGeometry {
         return SCNGeometry(
             sources: [SCNGeometrySource(vertices: vertices),
                       SCNGeometrySource(normals: normals),
-                      SCNGeometrySource(colors: colors)],
+                      colorSource(colors)],
             elements: [SCNGeometryElement(indices: indices,
                                           primitiveType: .triangles)])
     }
@@ -399,7 +413,7 @@ enum AtomStageGeometry {
         return SCNGeometry(
             sources: [SCNGeometrySource(vertices: vertices),
                       SCNGeometrySource(normals: normals),
-                      SCNGeometrySource(colors: colors)],
+                      colorSource(colors)],
             elements: [SCNGeometryElement(indices: indices,
                                           primitiveType: .triangles)])
     }
@@ -444,7 +458,7 @@ enum AtomStageGeometry {
         return SCNGeometry(
             sources: [SCNGeometrySource(vertices: vertices),
                       SCNGeometrySource(normals: normals),
-                      SCNGeometrySource(colors: colors)],
+                      colorSource(colors)],
             elements: [SCNGeometryElement(indices: indices,
                                           primitiveType: .triangles)])
     }
