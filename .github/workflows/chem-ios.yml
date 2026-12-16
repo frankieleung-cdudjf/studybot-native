@@ -110,3 +110,85 @@ jobs:
           body: |
             化境ChemX iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
             Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.3.0，最低 iOS 18。
+
+  screenshots:
+    # 闸门截图：仅手动 dispatch 时跑（push main 出包不跑）；
+    # 新 workflow 文件不在默认分支时无法 dispatch，故并入本文件。
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        run: |
+          ls /Applications | grep -i xcode || true
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_$v.app" ]; then
+              sudo xcode-select -s "/Applications/Xcode_$v.app"; break
+            fi
+          done
+          xcodebuild -version
+
+      - name: Sync chem-data.json from shared (if present)
+        run: |
+          if [ -f chem-app/shared/chem-data.json ]; then
+            cp chem-app/shared/chem-data.json chem-app/ios/ChemLab/Resources/chem-data.json
+          fi
+
+      - name: Build Debug for simulator
+        run: |
+          cd chem-app/ios
+          xcodebuild -project ChemLab.xcodeproj \
+            -scheme ChemLab \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build-dd \
+            build
+          APP=$(find build-dd/Build/Products -maxdepth 2 -name 'ChemLab.app' | head -n 1)
+          echo "APP=$APP"
+          echo "APP_PATH=chem-app/ios/$APP" >> "$GITHUB_ENV"
+
+      - name: Boot simulator and screenshot matrix
+        run: |
+          set -e
+          xcrun simctl list devicetypes | grep -i 'iPhone 1[67] Pro Max' || true
+          UDID=$(xcrun simctl list devices available | grep -m1 'iPhone 16 Pro Max' | grep -oE '[0-9A-F-]{36}' || true)
+          if [ -z "$UDID" ]; then
+            UDID=$(xcrun simctl list devices available | grep -m1 'iPhone' | grep -oE '[0-9A-F-]{36}')
+          fi
+          echo "UDID=$UDID"
+          xcrun simctl list devices | grep "$UDID" || true
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP_PATH"
+          mkdir -p screenshots
+          # 页名:序数（序数仅展厅页用）
+          PAGES="periodic:26 hall-shell:26 hall-shell:1 hall-shell:118 hall-cloud:26 hall-orbital-s:26 hall-orbital-p:26 hall-orbital-d:26 hall-trend:26 hall-skyline:26"
+          for appearance in light dark; do
+            xcrun simctl ui "$UDID" appearance "$appearance"
+            for size in large accessibility-extra-extra-extra-large; do
+              if [ "$size" = "large" ]; then tag="Large"; else tag="AX3"; fi
+              xcrun simctl ui "$UDID" content_size "$size"
+              for entry in $PAGES; do
+                page="${entry%%:*}"; z="${entry##*:}"
+                xcrun simctl terminate "$UDID" com.tifen.chem || true
+                xcrun simctl launch "$UDID" com.tifen.chem \
+                  -chemScreenshotPage "$page" -chemScreenshotZ "$z"
+                sleep 7
+                xcrun simctl io "$UDID" screenshot \
+                  "screenshots/${page}-z${z}-${appearance}-${tag}.png"
+                echo "shot ${page} z${z} ${appearance} ${tag}"
+              done
+            done
+          done
+          ls -lh screenshots | head -50
+          ls screenshots | wc -l
+
+      - name: Upload screenshots artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChemLab-screenshots
+          path: screenshots
+          retention-days: 30

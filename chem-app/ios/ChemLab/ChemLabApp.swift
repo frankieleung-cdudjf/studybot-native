@@ -99,7 +99,7 @@ struct ChemLabApp: App {
 
 #if DEBUG
 /// CI 截图根视图（仅 Debug）：按启动参数直达关键页，见
-/// .github/workflows/chem-ios-screenshots.yml。展厅页以独立导航栈呈现
+/// chem-ios.yml 的 screenshots job。展厅页以独立导航栈呈现
 /// （无底部 Tab 栏，与真机从周期表 Tab 推入的差别在闸门报告中明说）。
 struct ScreenshotRootView: View {
     var page: String
