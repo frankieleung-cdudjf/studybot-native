@@ -366,7 +366,7 @@ private fun CalcToolScreen(spec: CalcToolSpec) {
                             }
                         }
                     }
-                    Text("数字可用科学计数，如 1.8e-5 或 1.8×10^-5；留空的项按工具说明处理。",
+                    Text("数字可用科学计数，如 1.8e-5 或 1.8×10⁻⁵；留空的项按工具说明处理。",
                         color = Palette.Faint, fontSize = 12.sp)
                 }
             }
@@ -383,7 +383,7 @@ private fun CalcToolScreen(spec: CalcToolSpec) {
                     .padding(vertical = 16.dp),
                 contentAlignment = Alignment.Center
             ) {
-                Text("＝ 计算", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                Text("= 计算", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold)
             }
         }
         errorMessage?.let { message ->
@@ -402,10 +402,10 @@ private fun CalcToolScreen(spec: CalcToolSpec) {
                     contentPadding = PaddingValues(22.dp)) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.fillMaxWidth()) {
-                        Text(subFormula(result.headline), color = Color.White,
+                        ChemText(result.headline, color = Color.White,
                             fontSize = 24.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 32.sp)
                         Spacer(Modifier.height(6.dp))
-                        Text(subFormula(result.subheadline),
+                        ChemText(result.subheadline,
                             color = Color.White.copy(alpha = 0.88f), fontSize = 14.sp, lineHeight = 20.sp)
                     }
                 }
@@ -426,7 +426,7 @@ private fun CalcToolScreen(spec: CalcToolSpec) {
                                         fontWeight = FontWeight.Bold)
                                 }
                                 Spacer(Modifier.size(10.dp))
-                                Text(subFormula(step), color = Palette.TextMain,
+                                ChemText(step, color = Palette.TextMain,
                                     fontSize = 15.sp, lineHeight = 22.sp)
                             }
                         }
@@ -440,7 +440,7 @@ private fun CalcToolScreen(spec: CalcToolSpec) {
                             Text("💡 易错提醒", color = Palette.Amber, fontSize = 16.sp,
                                 fontWeight = FontWeight.Bold)
                             result.warnings.forEach { warning ->
-                                Text("• ${subFormula(warning)}", color = Palette.TextMain,
+                                ChemText("• $warning", color = Palette.TextMain,
                                     fontSize = 14.sp, lineHeight = 21.sp)
                             }
                         }
@@ -536,7 +536,7 @@ object CalcToolCatalog {
                 icon = "⚖️", group = "方程式与反应",
                 modes = listOf(
                     CalcModeSpec(name = "m ↔ n",
-                                 fields = listOf(f("molar", "摩尔质量 M", "g/mol", "58.5"),
+                                 fields = listOf(f("molar", "摩尔质量 M", "g·mol⁻¹", "58.5"),
                                           f("m", "质量 m", "g", "5.85", optional = true),
                                           f("n", "物质的量 n", "mol", "", optional = true)),
                                  examples = listOf(
@@ -551,11 +551,11 @@ object CalcToolCatalog {
                                     CalcExample(label = "2 mol", values = mapOf("n" to "2")),
                                  )),
                     CalcModeSpec(name = "c·V ↔ n",
-                                 fields = listOf(f("c", "浓度 c", "mol/L", "0.1", optional = true),
+                                 fields = listOf(f("c", "浓度 c", "mol·L⁻¹", "0.1", optional = true),
                                           f("vol", "溶液体积 V", "mL", "250", optional = true),
                                           f("n", "溶质的物质的量 n", "mol", "", optional = true)),
                                  examples = listOf(
-                                    CalcExample(label = "250 mL 0.1 mol/L", values = mapOf("c" to "0.1", "vol" to "250")),
+                                    CalcExample(label = "250 mL 0.1 mol·L⁻¹", values = mapOf("c" to "0.1", "vol" to "250")),
                                  )),
                     CalcModeSpec(name = "微粒个数",
                                  fields = listOf(f("n", "物质的物质的量", "mol", "1"),
@@ -594,8 +594,8 @@ object CalcToolCatalog {
                     CalcModeSpec(name = "由产物求纯度",
                                  fields = listOf(f("sample", "样品质量", "g", "10"),
                                           f("product", "产物质量", "g", "4.48"),
-                                          f("mana", "待测物摩尔质量", "g/mol", "100"),
-                                          f("mprod", "产物摩尔质量", "g/mol", "56"),
+                                          f("mana", "待测物摩尔质量", "g·mol⁻¹", "100"),
+                                          f("mprod", "产物摩尔质量", "g·mol⁻¹", "56"),
                                           f("nuana", "待测物计量数", "", "1"),
                                           f("nuprod", "产物计量数", "", "1")),
                                  examples = listOf(CalcExample(label = "石灰石纯度",
@@ -605,7 +605,7 @@ object CalcToolCatalog {
                                  fields = listOf(f("nreact", "限制反应物的物质的量", "mol", "0.1"),
                                           f("nureact", "反应物计量数", "", "1"),
                                           f("nuprod", "产物计量数", "", "1"),
-                                          f("mprod", "产物摩尔质量", "g/mol", "56")),
+                                          f("mprod", "产物摩尔质量", "g·mol⁻¹", "56")),
                                  examples = listOf(CalcExample(label = "CaCO3 → CaO",
                                                         values = mapOf("nreact" to "0.1", "nureact" to "1",
                                                                  "nuprod" to "1", "mprod" to "56")))),
@@ -617,32 +617,32 @@ object CalcToolCatalog {
                 icon = "💧", group = "溶液与平衡",
                 modes = listOf(
                     CalcModeSpec(name = "强酸",
-                                 fields = listOf(f("c", "酸的浓度", "mol/L", "0.01"),
+                                 fields = listOf(f("c", "酸的浓度", "mol·L⁻¹", "0.01"),
                                           f("n", "每分子电离出的 H+ 个数", "个", "1")),
                                  examples = listOf(
-                                    CalcExample(label = "0.01 mol/L HCl", values = mapOf("c" to "0.01", "n" to "1")),
-                                    CalcExample(label = "0.005 mol/L H2SO4", values = mapOf("c" to "0.005", "n" to "2")),
+                                    CalcExample(label = "0.01 mol·L⁻¹ HCl", values = mapOf("c" to "0.01", "n" to "1")),
+                                    CalcExample(label = "0.005 mol·L⁻¹ H2SO4", values = mapOf("c" to "0.005", "n" to "2")),
                                     CalcExample(label = "极稀盐酸", values = mapOf("c" to "1e-8", "n" to "1")),
                                  )),
                     CalcModeSpec(name = "强碱",
-                                 fields = listOf(f("c", "碱的浓度", "mol/L", "0.01"),
+                                 fields = listOf(f("c", "碱的浓度", "mol·L⁻¹", "0.01"),
                                           f("n", "每分子电离出的 OH- 个数", "个", "1")),
                                  examples = listOf(
-                                    CalcExample(label = "0.01 mol/L NaOH", values = mapOf("c" to "0.01", "n" to "1")),
-                                    CalcExample(label = "0.005 mol/L Ca(OH)2", values = mapOf("c" to "0.005", "n" to "2")),
+                                    CalcExample(label = "0.01 mol·L⁻¹ NaOH", values = mapOf("c" to "0.01", "n" to "1")),
+                                    CalcExample(label = "0.005 mol·L⁻¹ Ca(OH)2", values = mapOf("c" to "0.005", "n" to "2")),
                                  )),
                     CalcModeSpec(name = "弱酸",
-                                 fields = listOf(f("c", "弱酸浓度", "mol/L", "0.1"),
+                                 fields = listOf(f("c", "弱酸浓度", "mol·L⁻¹", "0.1"),
                                           f("k", "电离常数 Ka", "", "1.8e-5")),
                                  examples = listOf(
-                                    CalcExample(label = "0.1 mol/L 醋酸", values = mapOf("c" to "0.1", "k" to "1.8e-5")),
-                                    CalcExample(label = "0.1 mol/L HF", values = mapOf("c" to "0.1", "k" to "6.8e-4")),
+                                    CalcExample(label = "0.1 mol·L⁻¹ 醋酸", values = mapOf("c" to "0.1", "k" to "1.8e-5")),
+                                    CalcExample(label = "0.1 mol·L⁻¹ HF", values = mapOf("c" to "0.1", "k" to "6.8e-4")),
                                  )),
                     CalcModeSpec(name = "弱碱",
-                                 fields = listOf(f("c", "弱碱浓度", "mol/L", "0.1"),
+                                 fields = listOf(f("c", "弱碱浓度", "mol·L⁻¹", "0.1"),
                                           f("k", "电离常数 Kb", "", "1.8e-5")),
                                  examples = listOf(
-                                    CalcExample(label = "0.1 mol/L 氨水", values = mapOf("c" to "0.1", "k" to "1.8e-5")),
+                                    CalcExample(label = "0.1 mol·L⁻¹ 氨水", values = mapOf("c" to "0.1", "k" to "1.8e-5")),
                                  )),
                     CalcModeSpec(name = "已知 pH",
                                  fields = listOf(fs("ph", "pH", "", "3")),
@@ -651,9 +651,9 @@ object CalcToolCatalog {
                                     CalcExample(label = "pH = 11", values = mapOf("ph" to "11")),
                                  )),
                     CalcModeSpec(name = "酸碱混合",
-                                 fields = listOf(f("ca", "强酸浓度", "mol/L", "0.1"),
+                                 fields = listOf(f("ca", "强酸浓度", "mol·L⁻¹", "0.1"),
                                           f("va", "强酸体积", "mL", "20"),
-                                          f("cb", "强碱浓度", "mol/L", "0.1"),
+                                          f("cb", "强碱浓度", "mol·L⁻¹", "0.1"),
                                           f("vb", "强碱体积", "mL", "10")),
                                  examples = listOf(
                                     CalcExample(label = "酸过量", values = mapOf("ca" to "0.1", "va" to "20", "cb" to "0.1", "vb" to "10")),
@@ -672,9 +672,9 @@ object CalcToolCatalog {
                                  examples = listOf(CalcExample(label = "0.5 mol / 0.25 L",
                                                         values = mapOf("n" to "0.5", "vol" to "0.25")))),
                     CalcModeSpec(name = "稀释（留一空）",
-                                 fields = listOf(f("c1", "稀释前浓度 c1", "mol/L", "18.4", optional = true),
+                                 fields = listOf(f("c1", "稀释前浓度 c1", "mol·L⁻¹", "18.4", optional = true),
                                           f("v1", "稀释前体积 V1", "mL", "10", optional = true),
-                                          f("c2", "稀释后浓度 c2", "mol/L", "0.92", optional = true),
+                                          f("c2", "稀释后浓度 c2", "mol·L⁻¹", "0.92", optional = true),
                                           f("v2", "稀释后体积 V2", "mL", "", optional = true)),
                                  examples = listOf(
                                     CalcExample(label = "浓硫酸稀释", values = mapOf("c1" to "18.4", "v1" to "10", "c2" to "0.92")),
@@ -682,14 +682,14 @@ object CalcToolCatalog {
                                  )),
                     CalcModeSpec(name = "质量分数 → c",
                                  fields = listOf(f("w", "溶质质量分数 w", "%", "98"),
-                                          f("rho", "溶液密度 ρ", "g/mL", "1.84"),
-                                          f("m", "溶质摩尔质量 M", "g/mol", "98")),
+                                          f("rho", "溶液密度 ρ", "g·mL⁻¹", "1.84"),
+                                          f("m", "溶质摩尔质量 M", "g·mol⁻¹", "98")),
                                  examples = listOf(CalcExample(label = "98% 浓硫酸",
                                                         values = mapOf("w" to "98", "rho" to "1.84", "m" to "98")))),
                     CalcModeSpec(name = "配制称量",
-                                 fields = listOf(f("c", "目标浓度 c", "mol/L", "0.1"),
+                                 fields = listOf(f("c", "目标浓度 c", "mol·L⁻¹", "0.1"),
                                           f("vol", "溶液体积 V", "mL", "250"),
-                                          f("m", "溶质摩尔质量 M", "g/mol", "58.5")),
+                                          f("m", "溶质摩尔质量 M", "g·mol⁻¹", "58.5")),
                                  examples = listOf(
                                     CalcExample(label = "250 mL NaCl", values = mapOf("c" to "0.1", "vol" to "250", "m" to "58.5")),
                                     CalcExample(label = "胆矾配液", values = mapOf("c" to "0.1", "vol" to "500", "m" to "250")),
@@ -704,10 +704,10 @@ object CalcToolCatalog {
                     CalcModeSpec(name = "算 K",
                                  fields = listOf(f("a", "A 的系数 a", "", "1"), f("b", "B 的系数 b", "", "3"),
                                           f("c", "C 的系数 c", "", "2"), f("d", "D 的系数 d", "", "0"),
-                                          f("ca", "A 平衡浓度", "mol/L", "0.5"),
-                                          f("cb", "B 平衡浓度", "mol/L", "1.5"),
-                                          f("cc", "C 平衡浓度", "mol/L", "1"),
-                                          f("cd", "D 平衡浓度", "mol/L", "", optional = true)),
+                                          f("ca", "A 平衡浓度", "mol·L⁻¹", "0.5"),
+                                          f("cb", "B 平衡浓度", "mol·L⁻¹", "1.5"),
+                                          f("cc", "C 平衡浓度", "mol·L⁻¹", "1"),
+                                          f("cd", "D 平衡浓度", "mol·L⁻¹", "", optional = true)),
                                  examples = listOf(CalcExample(label = "合成氨",
                                                         values = mapOf("a" to "1", "b" to "3", "c" to "2", "d" to "0",
                                                                  "ca" to "0.5", "cb" to "1.5", "cc" to "1")))),
@@ -726,11 +726,11 @@ object CalcToolCatalog {
                     CalcModeSpec(name = "三段式",
                                  fields = listOf(f("a", "A 的系数 a", "", "1"), f("b", "B 的系数 b", "", "3"),
                                           f("c", "C 的系数 c", "", "2"), f("d", "D 的系数 d", "", "0"),
-                                          f("ca0", "A 起始浓度", "mol/L", "1"),
-                                          f("cb0", "B 起始浓度", "mol/L", "3"),
-                                          f("cc0", "C 起始浓度", "mol/L", "0"),
-                                          f("cd0", "D 起始浓度", "mol/L", "0"),
-                                          f("x", "A 消耗的浓度 x", "mol/L", "0.4")),
+                                          f("ca0", "A 起始浓度", "mol·L⁻¹", "1"),
+                                          f("cb0", "B 起始浓度", "mol·L⁻¹", "3"),
+                                          f("cc0", "C 起始浓度", "mol·L⁻¹", "0"),
+                                          f("cd0", "D 起始浓度", "mol·L⁻¹", "0"),
+                                          f("x", "A 消耗的浓度 x", "mol·L⁻¹", "0.4")),
                                  examples = listOf(CalcExample(label = "合成氨三段式",
                                                         values = mapOf("a" to "1", "b" to "3", "c" to "2", "d" to "0",
                                                                  "ca0" to "1", "cb0" to "3", "cc0" to "0",
@@ -746,13 +746,13 @@ object CalcToolCatalog {
                                  fields = listOf(f("ksp", "溶度积 Ksp", "", "1.8e-10"),
                                           f("m", "阳离子个数 m", "个", "1"),
                                           f("n", "阴离子个数 n", "个", "1"),
-                                          f("molar", "摩尔质量 M", "g/mol", "143.5", optional = true)),
+                                          f("molar", "摩尔质量 M", "g·mol⁻¹", "143.5", optional = true)),
                                  examples = listOf(
                                     CalcExample(label = "AgCl", values = mapOf("ksp" to "1.8e-10", "m" to "1", "n" to "1", "molar" to "143.5")),
                                     CalcExample(label = "Mg(OH)2", values = mapOf("ksp" to "5.6e-12", "m" to "1", "n" to "2", "molar" to "58")),
                                  )),
                     CalcModeSpec(name = "s → Ksp",
-                                 fields = listOf(f("s", "溶解度 s", "mol/L", "1.3e-5"),
+                                 fields = listOf(f("s", "溶解度 s", "mol·L⁻¹", "1.3e-5"),
                                           f("m", "阳离子个数 m", "个", "1"),
                                           f("n", "阴离子个数 n", "个", "1")),
                                  examples = listOf(CalcExample(label = "AgCl",
@@ -761,8 +761,8 @@ object CalcToolCatalog {
                                  fields = listOf(f("ksp", "溶度积 Ksp", "", "1.8e-10"),
                                           f("m", "阳离子个数 m", "个", "1"),
                                           f("n", "阴离子个数 n", "个", "1"),
-                                          f("ccat", "阳离子浓度", "mol/L", "0.001"),
-                                          f("can", "阴离子浓度", "mol/L", "0.001")),
+                                          f("ccat", "阳离子浓度", "mol·L⁻¹", "0.001"),
+                                          f("can", "阴离子浓度", "mol·L⁻¹", "0.001")),
                                  examples = listOf(
                                     CalcExample(label = "有沉淀", values = mapOf("ksp" to "1.8e-10", "m" to "1", "n" to "1",
                                                                         "ccat" to "0.001", "can" to "0.001")),
@@ -777,7 +777,7 @@ object CalcToolCatalog {
                 icon = "🧫", group = "溶液与平衡",
                 modes = listOf(
                     CalcModeSpec(name = "求待测浓度",
-                                 fields = listOf(f("cstd", "标准液浓度", "mol/L", "0.1"),
+                                 fields = listOf(f("cstd", "标准液浓度", "mol·L⁻¹", "0.1"),
                                           f("vstd", "标准液体积", "mL", "20"),
                                           f("vana", "待测液体积", "mL", "25"),
                                           f("nustd", "标准液的计量数", "", "1"),
@@ -789,8 +789,8 @@ object CalcToolCatalog {
                                                                                  "vana" to "25", "nustd" to "1", "nuana" to "2")),
                                  )),
                     CalcModeSpec(name = "求标准液体积",
-                                 fields = listOf(f("cstd", "标准液浓度", "mol/L", "0.1"),
-                                          f("cana", "待测液浓度", "mol/L", "0.08"),
+                                 fields = listOf(f("cstd", "标准液浓度", "mol·L⁻¹", "0.1"),
+                                          f("cana", "待测液浓度", "mol·L⁻¹", "0.08"),
                                           f("vana", "待测液体积", "mL", "25"),
                                           f("nustd", "标准液的计量数", "", "1"),
                                           f("nuana", "待测物的计量数", "", "1")),
@@ -798,9 +798,9 @@ object CalcToolCatalog {
                                                         values = mapOf("cstd" to "0.1", "cana" to "0.08", "vana" to "25",
                                                                  "nustd" to "1", "nuana" to "1")))),
                     CalcModeSpec(name = "含量 / 纯度",
-                                 fields = listOf(f("cstd", "标准液浓度", "mol/L", "0.1"),
+                                 fields = listOf(f("cstd", "标准液浓度", "mol·L⁻¹", "0.1"),
                                           f("vstd", "标准液体积", "mL", "20"),
-                                          f("molar", "待测物摩尔质量 M", "g/mol", "106"),
+                                          f("molar", "待测物摩尔质量 M", "g·mol⁻¹", "106"),
                                           f("sample", "样品质量", "g", "0.15"),
                                           f("nustd", "标准液的计量数", "", "2"),
                                           f("nuana", "待测物的计量数", "", "1")),
@@ -816,14 +816,14 @@ object CalcToolCatalog {
                 modes = listOf(
                     CalcModeSpec(name = "已知 pKa",
                                  fields = listOf(f("pka", "pKa", "", "4.76"),
-                                          f("csalt", "共轭碱（盐）浓度", "mol/L", "0.1"),
-                                          f("cacid", "弱酸浓度", "mol/L", "0.1")),
+                                          f("csalt", "共轭碱（盐）浓度", "mol·L⁻¹", "0.1"),
+                                          f("cacid", "弱酸浓度", "mol·L⁻¹", "0.1")),
                                  examples = listOf(CalcExample(label = "醋酸-醋酸钠",
                                                         values = mapOf("pka" to "4.76", "csalt" to "0.1", "cacid" to "0.1")))),
                     CalcModeSpec(name = "已知 Ka",
                                  fields = listOf(f("ka", "电离常数 Ka", "", "1.8e-5"),
-                                          f("csalt", "共轭碱（盐）浓度", "mol/L", "0.2"),
-                                          f("cacid", "弱酸浓度", "mol/L", "0.1")),
+                                          f("csalt", "共轭碱（盐）浓度", "mol·L⁻¹", "0.2"),
+                                          f("cacid", "弱酸浓度", "mol·L⁻¹", "0.1")),
                                  examples = listOf(CalcExample(label = "盐多酸少",
                                                         values = mapOf("ka" to "1.8e-5", "csalt" to "0.2", "cacid" to "0.1")))),
                 ),
@@ -850,8 +850,8 @@ object CalcToolCatalog {
                                     CalcExample(label = "求体积", values = mapOf("p" to "202", "t" to "0", "n" to "1")),
                                  )),
                     CalcModeSpec(name = "密度求 M",
-                                 fields = listOf(f("rho", "气体密度 ρ", "g/L", "1.25"),
-                                          f("vm", "气体摩尔体积 Vm", "L/mol", "22.4", optional = true)),
+                                 fields = listOf(f("rho", "气体密度 ρ", "g·L⁻¹", "1.25"),
+                                          f("vm", "气体摩尔体积 Vm", "L·mol⁻¹", "22.4", optional = true)),
                                  examples = listOf(CalcExample(label = "氮气", values = mapOf("rho" to "1.25", "vm" to "22.4")))),
                 ),
                 compute = { mode, v -> ChemCalc.gas(mode, v) }),
@@ -861,21 +861,21 @@ object CalcToolCatalog {
                 icon = "🥧", group = "气体与能量",
                 modes = listOf(
                     CalcModeSpec(name = "十字交叉",
-                                 fields = listOf(f("mavg", "平均摩尔质量", "g/mol", "20"),
-                                          f("m1", "组分1摩尔质量 M1", "g/mol", "16"),
-                                          f("m2", "组分2摩尔质量 M2", "g/mol", "28")),
+                                 fields = listOf(f("mavg", "平均摩尔质量", "g·mol⁻¹", "20"),
+                                          f("m1", "组分1摩尔质量 M1", "g·mol⁻¹", "16"),
+                                          f("m2", "组分2摩尔质量 M2", "g·mol⁻¹", "28")),
                                  examples = listOf(CalcExample(label = "CH4 与 C2H4",
                                                         values = mapOf("mavg" to "20", "m1" to "16", "m2" to "28")))),
                     CalcModeSpec(name = "平均摩尔质量",
                                  fields = listOf(f("n1", "组分1物质的量", "mol", "1"),
-                                          f("m1", "组分1摩尔质量 M1", "g/mol", "16"),
+                                          f("m1", "组分1摩尔质量 M1", "g·mol⁻¹", "16"),
                                           f("n2", "组分2物质的量", "mol", "1"),
-                                          f("m2", "组分2摩尔质量 M2", "g/mol", "28")),
+                                          f("m2", "组分2摩尔质量 M2", "g·mol⁻¹", "28")),
                                  examples = listOf(CalcExample(label = "等物质的量混合",
                                                         values = mapOf("n1" to "1", "m1" to "16", "n2" to "1", "m2" to "28")))),
                     CalcModeSpec(name = "相对密度求 M",
                                  fields = listOf(f("density", "相对密度 D", "", "14"),
-                                          f("refm", "参照气体摩尔质量", "g/mol", "2")),
+                                          f("refm", "参照气体摩尔质量", "g·mol⁻¹", "2")),
                                  examples = listOf(CalcExample(label = "对氢气 D=14",
                                                         values = mapOf("density" to "14", "refm" to "2")))),
                 ),
@@ -886,7 +886,7 @@ object CalcToolCatalog {
                 icon = "⏱️", group = "气体与能量",
                 modes = listOf(
                     CalcModeSpec(name = "Δc/Δt 与速率比",
-                                 fields = listOf(f("dc", "浓度变化量 Δc", "mol/L", "0.4"),
+                                 fields = listOf(f("dc", "浓度变化量 Δc", "mol·L⁻¹", "0.4"),
                                           f("dt", "时间 Δt", "s", "20"),
                                           f("coefself", "该物质计量数", "", "1"),
                                           f("coefother", "另一物质计量数", "", "2")),
@@ -914,8 +914,8 @@ object CalcToolCatalog {
                                  examples = listOf(CalcExample(label = "中和热测定",
                                                         values = mapOf("mass" to "100", "dt" to "6.8", "n" to "0.05")))),
                     CalcModeSpec(name = "键能估算",
-                                 fields = listOf(f("broken", "断键吸收总能量", "kJ/mol", "679"),
-                                          f("formed", "成键放出总能量", "kJ/mol", "862")),
+                                 fields = listOf(f("broken", "断键吸收总能量", "kJ·mol⁻¹", "679"),
+                                          f("formed", "成键放出总能量", "kJ·mol⁻¹", "862")),
                                  examples = listOf(CalcExample(label = "H2 + Cl2",
                                                         values = mapOf("broken" to "679", "formed" to "862")))),
                 ),
@@ -928,7 +928,7 @@ object CalcToolCatalog {
                     CalcModeSpec(name = "求析出质量",
                                  fields = listOf(f("current", "电流 I", "A", "2"),
                                           f("time", "通电时间 t", "s", "965"),
-                                          f("molar", "析出物摩尔质量 M", "g/mol", "64"),
+                                          f("molar", "析出物摩尔质量 M", "g·mol⁻¹", "64"),
                                           f("z", "每摩尔析出物得电子数 z", "mol", "2")),
                                  examples = listOf(CalcExample(label = "电解硫酸铜析铜",
                                                         values = mapOf("current" to "2", "time" to "965",
@@ -936,7 +936,7 @@ object CalcToolCatalog {
                     CalcModeSpec(name = "求通电时间",
                                  fields = listOf(f("current", "电流 I", "A", "2"),
                                           f("mass", "目标析出质量 m", "g", "0.64"),
-                                          f("molar", "析出物摩尔质量 M", "g/mol", "64"),
+                                          f("molar", "析出物摩尔质量 M", "g·mol⁻¹", "64"),
                                           f("z", "每摩尔析出物得电子数 z", "mol", "2")),
                                  examples = listOf(CalcExample(label = "析铜 0.64 g",
                                                         values = mapOf("current" to "2", "mass" to "0.64",
@@ -955,7 +955,7 @@ object CalcToolCatalog {
                 icon = "🧊", group = "电化学与结构",
                 modes = listOf(
                     CalcModeSpec(name = "求密度",
-                                 fields = listOf(f("molar", "化学式量 M", "g/mol", "58.5"),
+                                 fields = listOf(f("molar", "化学式量 M", "g·mol⁻¹", "58.5"),
                                           f("z", "晶胞中化学式单元数 Z", "个", "4"),
                                           f("a", "晶胞边长 a", "pm", "564")),
                                  examples = listOf(
@@ -963,9 +963,9 @@ object CalcToolCatalog {
                                     CalcExample(label = "CsCl 晶胞", values = mapOf("molar" to "168.5", "z" to "1", "a" to "412")),
                                  )),
                     CalcModeSpec(name = "求边长",
-                                 fields = listOf(f("molar", "化学式量 M", "g/mol", "58.5"),
+                                 fields = listOf(f("molar", "化学式量 M", "g·mol⁻¹", "58.5"),
                                           f("z", "晶胞中化学式单元数 Z", "个", "4"),
-                                          f("rho", "晶体密度 ρ", "g/cm³", "2.16")),
+                                          f("rho", "晶体密度 ρ", "g·cm⁻³", "2.16")),
                                  examples = listOf(CalcExample(label = "NaCl 反求",
                                                         values = mapOf("molar" to "58.5", "z" to "4", "rho" to "2.16")))),
                 ),

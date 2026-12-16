@@ -52,7 +52,7 @@ data class Reaction(
     val id: String, val category: String, val type: String, val equation: String,
     val condition: String, val description: String, val examPoints: List<String>,
     val ionicEquation: String = "",
-    // 可选：焓变 ΔH（kJ/mol，负=放热）与吸热/放热标注、现象（缺失时详情页内置精选/定性兜底）
+    // 可选：焓变 ΔH（kJ·mol⁻¹，负=放热）与吸热/放热标注、现象（缺失时详情页内置精选/定性兜底）
     val deltaH: Double? = null,
     val heatType: String = "",
     val phenomenon: String = "",
@@ -473,7 +473,7 @@ private fun JSONObject.optDoubleOrNull(vararg keys: String): Double? {
         if (has(key) && !isNull(key)) {
             val v = optDouble(key, Double.NaN)
             if (!v.isNaN()) return v
-            val text = s(key).replace("kJ/mol", "").replace("ΔH", "")
+            val text = s(key).replace("kJ·mol⁻¹", "").replace("kJ/mol", "").replace("ΔH", "")
                 .replace("=", "").trim().toDoubleOrNull()
             if (text != null) return text
         }
@@ -599,18 +599,83 @@ object Favorites {
     }
 }
 
-/** 化学式下标排版：字母/右括号后的数字转下标，如 H2O→H₂O、Ca(OH)2→Ca(OH)₂；计量数（空格后）保持原样。 */
-fun subFormula(text: String): String {
-    val subs = "₀₁₂₃₄₅₆₇₈₉"
+private fun subDigits(s: String): String =
+    s.map { if (it.isDigit()) "₀₁₂₃₄₅₆₇₈₉"[it - '0'] else it }.joinToString("")
+
+private fun supDigits(s: String): String = s.map {
+    when {
+        it.isDigit() -> "⁰¹²³⁴⁵⁶⁷⁸⁹"[it - '0']
+        it == '+' -> '⁺'
+        it == '-' -> '⁻'
+        else -> it
+    }
+}.joinToString("")
+
+private fun subFormulaDigits(tok: String): String {
     val sb = StringBuilder()
     var prev: Char? = null
-    for (ch in text) {
-        if (ch.isDigit() && prev != null && (prev.isLetter() || prev == ')' || prev == ']' || prev in subs)) {
-            sb.append(subs[ch - '0'])
+    for (ch in tok) {
+        if (ch.isDigit() && prev != null &&
+            (prev.isLetter() || prev == ')' || prev == ']' || prev in "₀₁₂₃₄₅₆₇₈₉")
+        ) sb.append(subDigits(ch.toString())) else sb.append(ch)
+        prev = sb.last()
+    }
+    return sb.toString()
+}
+
+/**
+ * 化学式上下标排版（渲染规范化，与数据规范化同口径、幂等）：
+ * H2O→H₂O、Ca(OH)2→Ca(OH)₂、Fe3+→Fe³⁺、SO42-→SO₄²⁻、NH4+→NH₄⁺；
+ * 计量数、枚举 (4)4NH₃、萃取剂 P204 等不误下标；$…$/\mathrm{}/_{}/^{}
+ * 等 LaTeX 残留一并清理，\frac 标记保留给 ChemText 渲染横杠分数。
+ */
+fun subFormula(text: String): String {
+    var s = text.replace("$", "")
+    s = Regex("""\\mathrm\{([^{}]*)\}""").replace(s) { it.groupValues[1] }
+    s = s.replace("\\cdot", "·").replace("\\rightarrow", "→")
+    s = Regex("""_\{(\d+)\}""").replace(s) { subDigits(it.groupValues[1]) }
+    s = Regex("""\^\{(\d+[+-]?|[+-])\}""").replace(s) { supDigits(it.groupValues[1]) }
+    s = Regex("""\^(\d+)([+-])""").replace(s) { supDigits(it.groupValues[1] + it.groupValues[2]) }
+    s = Regex("""([A-Za-z0-9)\]])_(\d+)""").replace(s) { it.groupValues[1] + subDigits(it.groupValues[2]) }
+    // 多原子离子：末位数字是电荷数
+    s = Regex("""(?<![A-Za-z])(\d*)(SO4|CO3|PO4|Cr2O7|S2O3|SiO3|C2O4|MnO4|ClO4|ClO3|NO3|HCO3|HSO4)(\d)([+-])(?![A-Za-z0-9=\[])""")
+        .replace(s) {
+            it.groupValues[1] + subFormulaDigits(it.groupValues[2]) +
+                supDigits(it.groupValues[3] + it.groupValues[4])
+        }
+    s = Regex("""(?<![A-Za-z])(\d*)(NH4|OH|HCO3|HSO4|CH3COO|HCOO|ClO|CN|SCN)([+-])(?![A-Za-z0-9=\[])""")
+        .replace(s) {
+            it.groupValues[1] + subFormulaDigits(it.groupValues[2]) + supDigits(it.groupValues[3])
+        }
+    s = Regex("""(?<![A-Za-z])(\d*)H([+-])(?![A-Za-z0-9=\[])""")
+        .replace(s) { it.groupValues[1] + "H" + supDigits(it.groupValues[2]) }
+    // 单元素离子 Fe3+（H2+O2 的分隔 + 后接字母，不误判）
+    s = Regex("""(?<![A-Za-z])(\d*)([A-Z][a-z]?)(\d)([+-])(?![A-Za-z0-9=\[])""")
+        .replace(s) {
+            it.groupValues[1] + it.groupValues[2] +
+                supDigits(it.groupValues[3] + it.groupValues[4])
+        }
+    s = Regex("""(\d)e-(?![\w-])""").replace(s) { it.groupValues[1] + "e⁻" }
+    // 其余字母/右括号后数字转下标；枚举 (4)4 与三位以上数字串（P204）除外
+    val sb = StringBuilder()
+    var i = 0
+    while (i < s.length) {
+        val ch = s[i]
+        if (ch.isDigit()) {
+            var j = i
+            while (j < s.length && s[j].isDigit()) j++
+            val run = s.substring(i, j)
+            val prev = sb.lastOrNull()
+            val prev2 = if (sb.length >= 2) sb[sb.length - 2] else null
+            val enumeration = prev == ')' && prev2?.isDigit() == true
+            val subscript = prev != null && run.length < 3 && !enumeration &&
+                (prev.isLetter() || prev == ')' || prev == ']' || prev in "₀₁₂₃₄₅₆₇₈₉")
+            sb.append(if (subscript) subDigits(run) else run)
+            i = j
         } else {
             sb.append(ch)
+            i++
         }
-        prev = sb.last()
     }
     return sb.toString()
 }

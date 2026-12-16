@@ -58,7 +58,7 @@ fun CompoundRow(c: Compound, onClick: () -> Unit) {
             if (c.molarMass > 0) {
                 Column(horizontalAlignment = Alignment.End) {
                     Text(trimNum(c.molarMass), color = Palette.Teal, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)
-                    Text("g/mol", color = Palette.Faint, fontSize = 11.sp)
+                    Text("g·mol⁻¹", color = Palette.Faint, fontSize = 11.sp)
                 }
             }
             FavStar(c.id in Favorites.compounds, { Favorites.toggleCompound(c.id) })
@@ -205,7 +205,7 @@ private fun ReactionEntry(
         }
         if (showNote && r.note.isNotBlank()) {
             Spacer(Modifier.height(2.dp))
-            Text(subFormula(r.note), color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
+            ChemText(r.note, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
         }
     }
 }
@@ -260,7 +260,7 @@ fun CompoundDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                                 TagChip(c.category, androidx.compose.ui.graphics.Color.White)
                             }
                             if (c.molarMass > 0) {
-                                TagChip("摩尔质量 ${trimNum(c.molarMass)} g/mol",
+                                TagChip("摩尔质量 ${trimNum(c.molarMass)} g·mol⁻¹",
                                     androidx.compose.ui.graphics.Color.White)
                             }
                         }
@@ -278,7 +278,7 @@ fun CompoundDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                     InfoBlock("溶解性与物理特征", subFormula(physical))
                 }
                 if (c.molarMass > 0) {
-                    InfoBlock("摩尔质量", "${trimNum(c.molarMass)} g/mol")
+                    InfoBlock("摩尔质量", "${trimNum(c.molarMass)} g·mol⁻¹")
                 }
                 if (c.appearance.isBlank() && physical.isBlank() && c.molarMass <= 0) {
                     Text("暂无物理性质数据", color = Palette.Muted, fontSize = 14.sp)

@@ -53,7 +53,11 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.style.BaselineShift
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -379,6 +383,7 @@ fun ScreenHeader(title: String, subtitle: String? = null) {
 }
 
 // ---------- 横杠分数文本（解析 \frac{分子}{分母}，手写式上下排版，禁用斜杠） ----------
+// 安卓原生 Compose Text/FlowRow 实现，字号走 sp 随系统字体缩放适配。
 
 sealed interface ChemToken {
     data class Txt(val s: String) : ChemToken
@@ -386,21 +391,49 @@ sealed interface ChemToken {
 }
 
 object ChemTextParser {
+    /**
+     * 渲染规范化（与数据规范化同口径，兜底未规范文本）：斜杠分数→横杠分数标记、
+     * 单位斜杠→负指数、LaTeX/$ 残留清理、全角数学符号→半角、化学式上下标补齐。
+     * _b/_c/K_c/k_正 等 Unicode 无下标字母保留标记，由基线偏移渲染。
+     */
+    fun normalize(raw: String): String {
+        var s = raw
+        s = s.replace("＋", "+").replace("＝", "=").replace("＜", "<")
+            .replace("＞", ">").replace("－", "−").replace("＿", "_")
+            .replace("．", ".")
+        s = Regex("""--([^->]{1,30})-->""").replace(s) { "—" + it.groupValues[1] + "→" }
+        s = s.replace("-->", "→")
+        listOf(
+            "mol/(L·s)" to "mol·L⁻¹·s⁻¹", "kJ/mol" to "kJ·mol⁻¹",
+            "J/mol" to "J·mol⁻¹", "g/mol" to "g·mol⁻¹", "L/mol" to "L·mol⁻¹",
+            "mol/L" to "mol·L⁻¹", "mg/L" to "mg·L⁻¹", "g/L" to "g·L⁻¹",
+            "g/mL" to "g·mL⁻¹", "L/min" to "L·min⁻¹"
+        ).forEach { (a, b) -> s = s.replace(a, b) }
+        s = Regex("""(?<![\w/.])(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)(?![\w/])""")
+            .replace(s) { "\\frac{" + it.groupValues[1] + "}{" + it.groupValues[2] + "}" }
+        return subFormula(s)
+    }
+
     fun parse(s: String): List<ChemToken> {
         var i = 0
         fun parseUntilBrace(): List<ChemToken> {
             val tokens = mutableListOf<ChemToken>()
             val buf = StringBuilder()
+            var depth = 0
             fun flush() { if (buf.isNotEmpty()) { tokens += ChemToken.Txt(buf.toString()); buf.clear() } }
             while (i < s.length) {
                 when {
-                    s[i] == '}' -> { i++; break }
-                    s.startsWith("\\frac{", i) -> {
+                    s.startsWith("\\frac{", i) && depth == 0 -> {
                         flush(); i += 6
                         val num = parseUntilBrace()
                         var den: List<ChemToken> = emptyList()
                         if (i < s.length && s[i] == '{') { i++; den = parseUntilBrace() }
                         tokens += ChemToken.Frac(num, den)
+                    }
+                    s[i] == '{' -> { depth++; buf.append(s[i]); i++ }
+                    s[i] == '}' -> {
+                        if (depth == 0) { i++; flush(); return tokens }
+                        depth--; buf.append(s[i]); i++
                     }
                     else -> { buf.append(s[i]); i++ }
                 }
@@ -411,29 +444,92 @@ object ChemTextParser {
         return parseUntilBrace()
     }
 
-    /** 纯文本切短片段便于流式换行。 */
+    /** 纯文本切短片段便于流式换行；不切断 _x/^{…} 上下标标记。 */
     fun flatten(s: String): List<ChemToken> = parse(s).flatMap { t ->
         if (t is ChemToken.Txt) chunk(t.s).map { ChemToken.Txt(it) } else listOf(t)
     }
 
     private fun chunk(t: String): List<String> {
         val out = mutableListOf<String>(); val cur = StringBuilder()
-        for (ch in t) {
+        for (idx in t.indices) {
+            val ch = t[idx]
             cur.append(ch)
-            if (ch in "，。；：、,. ;:" || cur.length >= 12) { out += cur.toString(); cur.clear() }
+            val next = t.getOrNull(idx + 1)
+            val breakable = next == null || (next != '_' && next != '^' && ch != '_' && ch != '^')
+            if (breakable && (ch in "，。；：、,. ;:" || cur.length >= 12)) {
+                out += cur.toString(); cur.clear()
+            }
         }
         if (cur.isNotEmpty()) out += cur.toString()
         return out
     }
 
-    /** 搜索归一化：剥离分数标记。 */
-    fun stripMarkup(s: String): String =
-        s.replace("\\frac", "").replace("{", "").replace("}", "")
+    /**
+     * 预览/搜索用纯文本：分数转普通分数符或括号式，上下标标记转 Unicode
+     * 或去掉下划线，绝不把 \frac/_b 原样露给用户。
+     */
+    fun stripMarkup(raw: String): String {
+        var s = normalize(raw)
+        val vulgar = mapOf(
+            "1/8" to "⅛", "1/4" to "¼", "1/2" to "½", "3/4" to "¾",
+            "1/3" to "⅓", "2/3" to "⅔", "1/5" to "⅕", "1/6" to "⅙"
+        )
+        s = Regex("""\\frac\{([^{}]*)\}\{([^{}]*)\}""").replace(s) {
+            vulgar[it.groupValues[1] + "/" + it.groupValues[2]]
+                ?: ("（" + it.groupValues[1] + "/" + it.groupValues[2] + "）")
+        }
+        s = Regex("""[_^]\{([^{}]*)\}""").replace(s) { it.groupValues[1] }
+        s = Regex("""_([A-Za-z]{1,2})(?![A-Za-z0-9])""").replace(s) { it.groupValues[1] }
+        s = s.replace("\\frac", "").replace("{", "").replace("}", "")
+        return s
+    }
+}
+
+/** 带基线偏移上下标的文本：_b/_c/K_c/k_正/^{…} 等 Unicode 无对应字符时走此路。 */
+@Composable
+private fun ChemAnnotatedText(
+    text: String, color: Color,
+    fontSize: androidx.compose.ui.unit.TextUnit, fontWeight: FontWeight,
+    lineHeight: androidx.compose.ui.unit.TextUnit = (fontSize.value * 1.45f).sp,
+    modifier: Modifier = Modifier
+) {
+    val annotated = remember(text, fontSize) {
+        buildAnnotatedString {
+            var i = 0
+            while (i < text.length) {
+                val c = text[i]
+                if ((c == '_' || c == '^') && i + 1 < text.length) {
+                    val shift = if (c == '_') BaselineShift.Subscript else BaselineShift.Superscript
+                    val style = SpanStyle(
+                        fontSize = (fontSize.value * 0.72f).sp, baselineShift = shift
+                    )
+                    if (text[i + 1] == '{') {
+                        val end = text.indexOf('}', i + 2)
+                        if (end > i + 1) {
+                            withStyle(style) { append(text.substring(i + 2, end)) }
+                            i = end + 1
+                            continue
+                        }
+                    } else if (text[i + 1].isLetterOrDigit() || text[i + 1] in "一-鿿") {
+                        // _ad 吸附态等双字母下标
+                        val len = if (text.startsWith("ad", i + 1)) 2 else 1
+                        withStyle(style) { append(text.substring(i + 1, i + 1 + len)) }
+                        i += 1 + len
+                        continue
+                    }
+                }
+                append(c)
+                i++
+            }
+        }
+    }
+    Text(annotated, color = color, fontSize = fontSize, fontWeight = fontWeight,
+        lineHeight = lineHeight, modifier = modifier)
 }
 
 /**
  * 横杠分数文本：分子在上、分母在下、横线只覆盖分子分母较宽者。
- * 无分数标记时退化为普通 Text。
+ * 无分数标记时退化为普通 Text（仍走规范化与上下标基线偏移）。
  */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -446,12 +542,12 @@ fun ChemText(
     modifier: Modifier = Modifier,
     centered: Boolean = false
 ) {
-    if (!text.contains("\\frac{")) {
-        Text(text, color = color, fontSize = fontSize, fontWeight = fontWeight,
-            lineHeight = lineHeight, modifier = modifier)
+    val normalized = remember(text) { ChemTextParser.normalize(text) }
+    if (!normalized.contains("\\frac{")) {
+        ChemAnnotatedText(normalized, color, fontSize, fontWeight, lineHeight, modifier)
         return
     }
-    val tokens = remember(text) { ChemTextParser.flatten(text) }
+    val tokens = remember(normalized) { ChemTextParser.flatten(normalized) }
     FlowRow(
         modifier = modifier,
         horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,
@@ -467,7 +563,7 @@ private fun ChemTokenView(
     fontSize: androidx.compose.ui.unit.TextUnit, fontWeight: FontWeight
 ) {
     when (token) {
-        is ChemToken.Txt -> Text(token.s, color = color, fontSize = fontSize, fontWeight = fontWeight)
+        is ChemToken.Txt -> ChemAnnotatedText(token.s, color, fontSize, fontWeight)
         is ChemToken.Frac -> {
             val sub = (fontSize.value * 0.82f).sp
             Column(

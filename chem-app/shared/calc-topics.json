@@ -270,7 +270,7 @@
       "formulas": [
         {
           "name": "晶胞密度",
-          "expression": "ρ = \\frac{Z·M}{N_A·a³}",
+          "expression": "ρ = \\frac{Z·M}{Nₐ·a³}",
           "note": "Z 为每晶胞化学式单元数，M 为摩尔质量，a 为立方晶胞边长；a 用 cm 时 ρ 单位为 g·cm⁻³，1 pm = 10⁻¹⁰ cm"
         },
         {
@@ -280,7 +280,7 @@
         },
         {
           "name": "由密度反求边长",
-          "expression": "a = ³√\\frac{Z·M}{N_A·ρ}",
+          "expression": "a = ³√\\frac{Z·M}{Nₐ·ρ}",
           "note": "开立方前先统一单位，结果常换算为 pm"
         }
       ],
@@ -296,7 +296,7 @@
         "solution": [
           "Cl⁻ 个数 = 8×\\frac{1}{8} + 6×\\frac{1}{2} = 4；Na⁺ 个数 = 12×\\frac{1}{4} + 1 = 4，故 Z = 4",
           "a = 564 pm = 5.64×10⁻⁸ cm，晶胞体积 V = a³ ≈ 1.79×10⁻²² cm³",
-          "ρ = \\frac{Z·M}{N_A·a³} = \\frac{4×58.5}{6.02×10²³×1.79×10⁻²²} ≈ 2.17 g·cm⁻³",
+          "ρ = \\frac{Z·M}{Nₐ·a³} = \\frac{4×58.5}{6.02×10²³×1.79×10⁻²²} ≈ 2.17 g·cm⁻³",
           "以体心 Na⁺ 为中心，最近的 Cl⁻ 在上下、左右、前后共 6 个方向，配位数为 6"
         ],
         "answer": "Na⁺、Cl⁻ 各 4 个；ρ ≈ 2.17 g·cm⁻³；Na⁺ 配位数为 6（Cl⁻ 同样为 6）"
@@ -356,7 +356,7 @@
       "formulas": [
         {
           "name": "平衡常数",
-          "expression": "K = \\frac{c^d(D)·c^e(E)}{c^a(A)·c^b(B)}",
+          "expression": "K = \\frac{cᵈ(D)·cᵉ(E)}{cᵃ(A)·cᵇ(B)}",
           "note": "对 aA + bB ⇌ dD + eE；固体、纯液体不写入，K 只与温度有关"
         },
         {
@@ -432,57 +432,57 @@
     },
     {
       "id": "ksp-precipitation",
-      "title": "Ksp 与沉淀的生成、溶解",
+      "title": "Kₛₚ 与沉淀的生成、溶解",
       "subtitle": "溶解度互算、浓度商判断、同离子效应",
       "group": "溶液与平衡",
       "difficulty": "高考重点",
       "existingToolIds": [
         "solubility"
       ],
-      "principle": "难溶电解质的饱和溶液中离子浓度幂之积为溶度积 Ksp。任意时刻的离子积 Qc 与 Ksp 比较决定沉淀生成或溶解。混合两种溶液时先算混合后（稀释后）的离子浓度再算 Qc，这是最常见的失分点。",
+      "principle": "难溶电解质的饱和溶液中离子浓度幂之积为溶度积 Ksp。任意时刻的离子积 Qc 与 Kₛₚ 比较决定沉淀生成或溶解。混合两种溶液时先算混合后（稀释后）的离子浓度再算 Qc，这是最常见的失分点。",
       "formulas": [
         {
           "name": "溶度积",
-          "expression": "Ksp(A_mB_n) = c^m(Aⁿ⁺)·c^n(Bᵐ⁻)",
+          "expression": "Kₛₚ(AₘBₙ) = cᵐ(Aⁿ⁺)·cⁿ(Bᵐ⁻)",
           "note": "幂次等于化学式中离子个数"
         },
         {
           "name": "沉淀判据",
-          "expression": "Qc > Ksp 生成沉淀；Qc = Ksp 饱和；Qc < Ksp 不生成或沉淀溶解",
+          "expression": "Qc > Kₛₚ 生成沉淀；Qc = Kₛₚ 饱和；Qc < Kₛₚ 不生成或沉淀溶解",
           "note": "Qc 用混合稀释后的实际浓度计算"
         },
         {
           "name": "溶解度与 Ksp（AB 型）",
-          "expression": "s = √Ksp",
-          "note": "A_mB_n 型：Ksp = (m·s)^m·(n·s)^n，解出 s"
+          "expression": "s = √Kₛₚ",
+          "note": "AₘBₙ 型：Kₛₚ = (m·s)^m·(n·s)^n，解出 s"
         }
       ],
       "steps": [
-        "写出难溶电解质的电离方程式与 Ksp 表达式",
+        "写出难溶电解质的电离方程式与 Kₛₚ 表达式",
         "混合问题先按总体积稀释各离子浓度",
-        "计算 Qc 并与 Ksp 比较下结论",
-        "求残余离子浓度时用 Ksp 除以已知离子浓度的幂",
+        "计算 Qc 并与 Kₛₚ 比较下结论",
+        "求残余离子浓度时用 Kₛₚ 除以已知离子浓度的幂",
         "涉及 pH 时先由 pH 求 c(OH⁻) 或 c(H⁺) 再代入"
       ],
       "example": {
-        "question": "25 ℃ 时 Ksp(AgCl) = 1.8×10⁻¹⁰。将等体积的 0.001 mol·L⁻¹ AgNO₃ 溶液与 0.001 mol·L⁻¹ NaCl 溶液混合，判断是否生成沉淀，并估算沉淀后溶液中 c(Ag⁺)。",
+        "question": "25 ℃ 时 Kₛₚ(AgCl) = 1.8×10⁻¹⁰。将等体积的 0.001 mol·L⁻¹ AgNO₃ 溶液与 0.001 mol·L⁻¹ NaCl 溶液混合，判断是否生成沉淀，并估算沉淀后溶液中 c(Ag⁺)。",
         "solution": [
           "等体积混合后 c(Ag⁺) = c(Cl⁻) = 5×10⁻⁴ mol·L⁻¹",
           "Qc = c(Ag⁺)·c(Cl⁻) = (5×10⁻⁴)² = 2.5×10⁻⁷",
-          "Qc = 2.5×10⁻⁷ > Ksp = 1.8×10⁻¹⁰，生成 AgCl 沉淀",
-          "两种离子等量沉淀，平衡时 c(Ag⁺) = c(Cl⁻) = √Ksp = √(1.8×10⁻¹⁰) ≈ 1.34×10⁻⁵ mol·L⁻¹"
+          "Qc = 2.5×10⁻⁷ > Kₛₚ = 1.8×10⁻¹⁰，生成 AgCl 沉淀",
+          "两种离子等量沉淀，平衡时 c(Ag⁺) = c(Cl⁻) = √Kₛₚ = √(1.8×10⁻¹⁰) ≈ 1.34×10⁻⁵ mol·L⁻¹"
         ],
         "answer": "生成沉淀；沉淀平衡后 c(Ag⁺) ≈ 1.34×10⁻⁵ mol·L⁻¹"
       },
       "pitfalls": [
         "混合后忘记稀释，直接用原浓度算 Qc",
-        "Ksp 表达式幂次与离子个数不对应",
-        "用溶解度大小直接比较不同类型难溶物的 Ksp",
+        "Kₛₚ 表达式幂次与离子个数不对应",
+        "用溶解度大小直接比较不同类型难溶物的 Kₛₚ",
         "忽略同离子效应：加入相同离子使溶解度减小"
       ],
       "variants": [
         {
-          "question": "Ksp(Mg(OH)₂) = 5.6×10⁻¹²，溶液 pH = 11 时不生成沉淀的 c(Mg²⁺) 最大为多少？",
+          "question": "Kₛₚ(Mg(OH)₂) = 5.6×10⁻¹²，溶液 pH = 11 时不生成沉淀的 c(Mg²⁺) 最大为多少？",
           "answer": "pH = 11 时 c(OH⁻) = 10⁻³ mol·L⁻¹，c(Mg²⁺) 最大 = \\frac{Ksp}{c²(OH⁻)} = \\frac{5.6×10⁻¹²}{(10⁻³)²} = 5.6×10⁻⁶ mol·L⁻¹",
           "hint": "先由 pH 求 c(OH⁻)，注意平方"
         }
@@ -551,7 +551,7 @@
         },
         {
           "name": "缓冲公式",
-          "expression": "pH = pKa + lg \\frac{c(共轭碱)}{c(弱酸)}",
+          "expression": "pH = pKa + lg \\frac{c（共轭碱）}{c（弱酸）}",
           "note": "盐酸比越大 pH 越高；等浓度时 pH = pKa"
         }
       ],
@@ -703,7 +703,7 @@
       "formulas": [
         {
           "name": "电荷守恒",
-          "expression": "Σ c(阳离子)×电荷数 = Σ c(阴离子)×电荷数",
+          "expression": "Σ c（阳离子）×电荷数 = Σ c（阴离子）×电荷数",
           "note": "电荷数取绝对值，如 Mg²⁺ 乘 2、SO₄²⁻ 乘 2"
         },
         {
@@ -928,31 +928,31 @@
       "formulas": [
         {
           "name": "物质的量与体积",
-          "expression": "n = \\frac{V}{V_m}",
-          "note": "V_m 为气体摩尔体积，标准状况取 22.4 L·mol⁻¹"
+          "expression": "n = \\frac{V}{Vₘ}",
+          "note": "Vₘ 为气体摩尔体积，标准状况取 22.4 L·mol⁻¹"
         },
         {
           "name": "气体密度",
-          "expression": "ρ = \\frac{M}{V_m}",
+          "expression": "ρ = \\frac{M}{Vₘ}",
           "note": "标准状况下 ρ = M 除以 22.4，单位 g·L⁻¹"
         },
         {
           "name": "理想气体方程",
           "expression": "pV = nRT",
-          "note": "非标准状况时用此式或按比例换算 V_m"
+          "note": "非标准状况时用此式或按比例换算 Vₘ"
         }
       ],
       "steps": [
         "先看温度压强：是否标准状况",
         "再看物质状态：该条件下是否为气体（水、SO₃、己烷等易错）",
-        "选对 V_m 数值后用 n = V 除以 V_m 换算",
-        "求密度时用摩尔质量除以 V_m"
+        "选对 Vₘ 数值后用 n = V 除以 Vₘ 换算",
+        "求密度时用摩尔质量除以 Vₘ"
       ],
       "example": {
         "question": "标准状况下 11.2 L CO₂ 的物质的量为多少？其密度约为多少？",
         "solution": [
-          "n = \\frac{V}{V_m} = \\frac{11.2 L}{22.4 L·mol⁻¹} = 0.50 mol",
-          "ρ = \\frac{M}{V_m} = \\frac{44 g·mol⁻¹}{22.4 L·mol⁻¹} ≈ 1.96 g·L⁻¹"
+          "n = \\frac{V}{Vₘ} = \\frac{11.2 L}{22.4 L·mol⁻¹} = 0.50 mol",
+          "ρ = \\frac{M}{Vₘ} = \\frac{44 g·mol⁻¹}{22.4 L·mol⁻¹} ≈ 1.96 g·L⁻¹"
         ],
         "answer": "0.50 mol；密度约 1.96 g·L⁻¹"
       },
@@ -965,7 +965,7 @@
       "variants": [
         {
           "question": "25 ℃、101 kPa 下 4.9 L 某气体的物质的量约为多少？",
-          "answer": "V_m ≈ 24.5 L·mol⁻¹，n = \\frac{4.9}{24.5} = 0.20 mol",
+          "answer": "Vₘ ≈ 24.5 L·mol⁻¹，n = \\frac{4.9}{24.5} = 0.20 mol",
           "hint": "常温常压不用 22.4"
         }
       ],
@@ -1015,7 +1015,7 @@
         },
         {
           "name": "氧的质量",
-          "expression": "m(O) = m(样品) - m(C) - m(H)",
+          "expression": "m(O) = m（样品） - m(C) - m(H)",
           "note": "仅当确认只含碳、氢、氧时可用差减法"
         }
       ],

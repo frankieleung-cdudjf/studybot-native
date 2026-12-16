@@ -245,7 +245,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
                                     Text(c.category, color = Palette.Faint, fontSize = 12.sp, maxLines = 1)
                                     if (c.molarMass > 0) {
                                         Spacer(Modifier.height(8.dp))
-                                        TagChip("M = ${trimNum(c.molarMass)} g/mol")
+                                        TagChip("M = ${trimNum(c.molarMass)} g·mol⁻¹")
                                     }
                                 }
                             }

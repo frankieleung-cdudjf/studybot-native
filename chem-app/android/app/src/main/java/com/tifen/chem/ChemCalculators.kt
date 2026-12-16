@@ -533,11 +533,11 @@ private fun ChemCalc.phOutcome(
     }
     val all = steps + listOf(
         "pH = -lg c(H+) = -lg(${fmt(cH)}) = ${fixed(ph)}",
-        "25℃ 时 Kw = c(H+)·c(OH-) = 1.0×10^-14，故 c(OH-) = ${fmt(cOH)} mol/L，pOH = ${fixed(14 - ph)}。"
+        "25℃ 时 Kw = c(H+)·c(OH-) = 1.0×10^-14，故 c(OH-) = ${fmt(cOH)} mol·L⁻¹，pOH = ${fixed(14 - ph)}。"
     )
     return CalcOutcome(
         headline = "pH = ${fixed(ph)}",
-        subheadline = "$nature · c(H+) = ${fmt(cH)} mol/L · c(OH-) = ${fmt(cOH)} mol/L",
+        subheadline = "$nature · c(H+) = ${fmt(cH)} mol·L⁻¹ · c(OH-) = ${fmt(cOH)} mol·L⁻¹",
         steps = all, warnings = warnings
     )
 }
@@ -554,18 +554,18 @@ fun ChemCalc.ph(mode: Int, v: Map<String, String>): CalcOutcome {
             val ion = c * n
             val x = (ion + sqrt(ion * ion + 4e-14)) / 2
             val steps = mutableListOf(
-                if (mode == 0) "强酸完全电离：c(H+) = ${fmt(n)} × ${fmt(c)} mol/L = ${fmt(ion)} mol/L。"
-                else "强碱完全电离：c(OH-) = ${fmt(n)} × ${fmt(c)} mol/L = ${fmt(ion)} mol/L。"
+                if (mode == 0) "强酸完全电离：c(H+) = ${fmt(n)} × ${fmt(c)} mol·L⁻¹ = ${fmt(ion)} mol·L⁻¹。"
+                else "强碱完全电离：c(OH-) = ${fmt(n)} × ${fmt(c)} mol·L⁻¹ = ${fmt(ion)} mol·L⁻¹。"
             )
             val warnings = mutableListOf<String>()
             if (ion < 1e-6) {
-                steps.add("浓度极稀，不能忽略水的电离：由 c(H+)·c(OH-) = Kw 解得实际离子浓度 ${fmt(x)} mol/L。")
+                steps.add("浓度极稀，不能忽略水的电离：由 c(H+)·c(OH-) = Kw 解得实际离子浓度 ${fmt(x)} mol·L⁻¹。")
                 warnings.add("酸再稀 pH 也不会超过 7（碱再稀不会低于 7），这是高考常设的陷阱。")
             }
             if (mode == 0) {
                 phOutcome(x, steps, warnings)
             } else {
-                steps.add("c(H+) = Kw / c(OH-) = 1.0×10^-14 / ${fmt(x)} = ${fmt(1e-14 / x)} mol/L。")
+                steps.add("c(H+) = Kw / c(OH-) = 1.0×10^-14 / ${fmt(x)} = ${fmt(1e-14 / x)} mol·L⁻¹。")
                 phOutcome(1e-14 / x, steps, warnings)
             }
         }
@@ -579,21 +579,21 @@ fun ChemCalc.ph(mode: Int, v: Map<String, String>): CalcOutcome {
             val approx = sqrt(k * c)
             val alpha = x / c * 100
             val steps = mutableListOf(
-                if (mode == 2) "设电离出的 c(H+) = x mol/L，则 Ka = x²/(c-x)。"
-                else "设电离出的 c(OH-) = x mol/L，则 Kb = x²/(c-x)。",
-                "代入 ${if (mode == 2) "Ka" else "Kb"} = ${fmt(k)}、c = ${fmt(c)} mol/L，解得 x = ${fmt(x)} mol/L。",
+                if (mode == 2) "设电离出的 c(H+) = x mol·L⁻¹，则 Ka = x²/(c-x)。"
+                else "设电离出的 c(OH-) = x mol·L⁻¹，则 Kb = x²/(c-x)。",
+                "代入 ${if (mode == 2) "Ka" else "Kb"} = ${fmt(k)}、c = ${fmt(c)} mol·L⁻¹，解得 x = ${fmt(x)} mol·L⁻¹。",
                 "电离度 α = x/c × 100% = ${fixed(alpha)}%（浓度越稀，电离度越大）。"
             )
             val warnings = mutableListOf<String>()
             if (c / k >= 400) {
-                steps.add("c/K = ${fmt(c / k)} ≥ 400，可用近似式 x ≈ √(K·c) = ${fmt(approx)} mol/L，与精确解一致。")
+                steps.add("c/K = ${fmt(c / k)} ≥ 400，可用近似式 x ≈ √(K·c) = ${fmt(approx)} mol·L⁻¹，与精确解一致。")
             } else {
                 warnings.add("c/K < 400，近似式 √(K·c) 误差偏大，这里用的是精确解，考试注意判断条件。")
             }
             if (mode == 2) {
                 phOutcome(x, steps, warnings)
             } else {
-                steps.add("c(H+) = Kw / c(OH-) = ${fmt(1e-14 / x)} mol/L。")
+                steps.add("c(H+) = Kw / c(OH-) = ${fmt(1e-14 / x)} mol·L⁻¹。")
                 phOutcome(1e-14 / x, steps, warnings)
             }
         }
@@ -604,7 +604,7 @@ fun ChemCalc.ph(mode: Int, v: Map<String, String>): CalcOutcome {
             }
             val cH = 10.0.pow(-ph)
             phOutcome(cH, listOf(
-                "c(H+) = 10^-pH = 10^-${fmt(ph)} = ${fmt(cH)} mol/L。",
+                "c(H+) = 10^-pH = 10^-${fmt(ph)} = ${fmt(cH)} mol·L⁻¹。",
                 "pH 每减小 1，c(H+) 增大到原来的 10 倍；pH 相差 2，就是 100 倍。"
             ))
         }
@@ -617,7 +617,7 @@ fun ChemCalc.ph(mode: Int, v: Map<String, String>): CalcOutcome {
             val nOH = cb * vb / 1000
             val totalV = (va + vb) / 1000
             val steps = mutableListOf(
-                "n(H+) = ${fmt(ca)} mol/L × ${fmt(va)} mL = ${fmt(nH)} mol；n(OH-) = ${fmt(cb)} mol/L × ${fmt(vb)} mL = ${fmt(nOH)} mol。",
+                "n(H+) = ${fmt(ca)} mol·L⁻¹ × ${fmt(va)} mL = ${fmt(nH)} mol；n(OH-) = ${fmt(cb)} mol·L⁻¹ × ${fmt(vb)} mL = ${fmt(nOH)} mol。",
                 "先中和：H+ + OH- = H2O，混合后总体积 ${fmt(va + vb)} mL。"
             )
             val warning = listOf("混合 pH 不能把两个 pH 直接平均，必须先算物质的量、再除以总体积。")
@@ -628,13 +628,13 @@ fun ChemCalc.ph(mode: Int, v: Map<String, String>): CalcOutcome {
                 }
                 nH > nOH -> {
                     val cH = (nH - nOH) / totalV
-                    steps.add("酸过量：剩余 c(H+) = (${fmt(nH)} - ${fmt(nOH)}) mol / ${fmt(totalV)} L = ${fmt(cH)} mol/L。")
+                    steps.add("酸过量：剩余 c(H+) = (${fmt(nH)} - ${fmt(nOH)}) mol / ${fmt(totalV)} L = ${fmt(cH)} mol·L⁻¹。")
                     phOutcome(cH, steps, warning)
                 }
                 else -> {
                     val cOH = (nOH - nH) / totalV
-                    steps.add("碱过量：剩余 c(OH-) = (${fmt(nOH)} - ${fmt(nH)}) mol / ${fmt(totalV)} L = ${fmt(cOH)} mol/L。")
-                    steps.add("c(H+) = Kw / c(OH-) = ${fmt(1e-14 / cOH)} mol/L。")
+                    steps.add("碱过量：剩余 c(OH-) = (${fmt(nOH)} - ${fmt(nH)}) mol / ${fmt(totalV)} L = ${fmt(cOH)} mol·L⁻¹。")
+                    steps.add("c(H+) = Kw / c(OH-) = ${fmt(1e-14 / cOH)} mol·L⁻¹。")
                     phOutcome(1e-14 / cOH, steps, warning)
                 }
             }
@@ -649,8 +649,8 @@ fun ChemCalc.concentration(mode: Int, v: Map<String, String>): CalcOutcome {
             val n = pos(v, "n", "溶质的物质的量 n")
             val vol = pos(v, "vol", "溶液体积 V")
             val c = n / vol
-            CalcOutcome("c = ${fmt(c)} mol/L", "物质的量浓度", listOf(
-                "c = n/V = ${fmt(n)} mol / ${fmt(vol)} L = ${fmt(c)} mol/L。",
+            CalcOutcome("c = ${fmt(c)} mol·L⁻¹", "物质的量浓度", listOf(
+                "c = n/V = ${fmt(n)} mol / ${fmt(vol)} L = ${fmt(c)} mol·L⁻¹。",
                 "注意 V 是溶液体积（不是溶剂体积），单位必须换成 L。"
             ))
         }
@@ -667,7 +667,7 @@ fun ChemCalc.concentration(mode: Int, v: Map<String, String>): CalcOutcome {
                 if (value != null && value <= 0) throw CalcFailure("「$name」必须大于 0。")
             }
             val names = listOf("c1（稀释前浓度）", "V1（稀释前体积）", "c2（稀释后浓度）", "V2（稀释后体积）")
-            val units = listOf("mol/L", "mL", "mol/L", "mL")
+            val units = listOf("mol·L⁻¹", "mL", "mol·L⁻¹", "mL")
             val values = listOf(
                 c1 ?: (c2!! * v2!! / v1!!),
                 v1 ?: (c2!! * v2!! / c1!!),
@@ -697,10 +697,10 @@ fun ChemCalc.concentration(mode: Int, v: Map<String, String>): CalcOutcome {
                 throw CalcFailure("质量分数 w 应填百分数的数值且小于 100，如 98% 浓硫酸填 98。")
             }
             val c = 1000 * rho * (w / 100) / m
-            CalcOutcome("c = ${fmt(c)} mol/L", "由质量分数换算的物质的量浓度", listOf(
-                "取 1 L 溶液：质量 = 1000 mL × ${fmt(rho)} g/mL = ${fmt(1000 * rho)} g。",
-                "溶质质量 = ${fmt(1000 * rho)} g × ${fmt(w)}% = ${fmt(10 * rho * w)} g，n = ${fmt(10 * rho * w)} g / ${fmt(m)} g/mol = ${fmt(c)} mol。",
-                "公式 c = 1000ρw/M（w 用小数）= ${fmt(c)} mol/L。"
+            CalcOutcome("c = ${fmt(c)} mol·L⁻¹", "由质量分数换算的物质的量浓度", listOf(
+                "取 1 L 溶液：质量 = 1000 mL × ${fmt(rho)} g·mL⁻¹ = ${fmt(1000 * rho)} g。",
+                "溶质质量 = ${fmt(1000 * rho)} g × ${fmt(w)}% = ${fmt(10 * rho * w)} g，n = ${fmt(10 * rho * w)} g / ${fmt(m)} g·mol⁻¹ = ${fmt(c)} mol。",
+                "公式 c = 1000ρw/M（w 用小数）= ${fmt(c)} mol·L⁻¹。"
             ))
         }
         else -> {
@@ -710,9 +710,9 @@ fun ChemCalc.concentration(mode: Int, v: Map<String, String>): CalcOutcome {
             val n = c * vol / 1000
             val mass = n * m
             CalcOutcome("需称量溶质 ${fmt(mass)} g",
-                "n = ${fmt(n)} mol · 配 ${fmt(vol)} mL ${fmt(c)} mol/L 溶液", listOf(
-                    "n = cV = ${fmt(c)} mol/L × ${fmt(vol / 1000)} L = ${fmt(n)} mol。",
-                    "m = nM = ${fmt(n)} mol × ${fmt(m)} g/mol = ${fmt(mass)} g。",
+                "n = ${fmt(n)} mol · 配 ${fmt(vol)} mL ${fmt(c)} mol·L⁻¹ 溶液", listOf(
+                    "n = cV = ${fmt(c)} mol·L⁻¹ × ${fmt(vol / 1000)} L = ${fmt(n)} mol。",
+                    "m = nM = ${fmt(n)} mol × ${fmt(m)} g·mol⁻¹ = ${fmt(mass)} g。",
                     "配制步骤：计算 → 称量 → 溶解 → 转移 → 洗涤 → 定容 → 摇匀；容量瓶规格要与体积匹配（如 ${fmt(vol)} mL）。"
                 ), listOf("若溶质是结晶水合物（如 CuSO4·5H2O），M 要用含结晶水的摩尔质量。"))
         }
@@ -813,7 +813,7 @@ fun ChemCalc.equilibrium(mode: Int, v: Map<String, String>): CalcOutcome {
             val k = cc.pow(c) * cd.pow(d) / (ca.pow(a) * if (b > 0) cb.pow(b) else 1.0)
             val alpha = x / ca0 * 100
             val steps = mutableListOf(
-                "三段式（浓度 mol/L）：变化量之比 = 系数之比，A 消耗 ${fmt(x)}，则每份变化 ${fmt(unit)}。",
+                "三段式（浓度 mol·L⁻¹）：变化量之比 = 系数之比，A 消耗 ${fmt(x)}，则每份变化 ${fmt(unit)}。",
                 "A：起始 ${fmt(ca0)} → 变化 -${fmt(x)} → 平衡 ${fmt(ca)}"
             )
             if (b > 0) steps.add("B：起始 ${fmt(cb0)} → 变化 -${fmt(b * unit)} → 平衡 ${fmt(cb)}")
@@ -824,7 +824,7 @@ fun ChemCalc.equilibrium(mode: Int, v: Map<String, String>): CalcOutcome {
             if (b > 0) sub += " · B ${fmt(cb)}"
             if (c > 0) sub += " · C ${fmt(cc)}"
             if (d > 0) sub += " · D ${fmt(cd)}"
-            sub += " mol/L"
+            sub += " mol·L⁻¹"
             CalcOutcome("K = ${fmt(k)}，α(A) = ${fixed(alpha)}%", sub, steps,
                 listOf("三段式关键：变化量之比等于化学计量数之比；起始量、变化量、平衡量单位要统一（都用浓度或都用物质的量）。"))
         }
@@ -844,23 +844,23 @@ fun ChemCalc.solubility(mode: Int, v: Map<String, String>): CalcOutcome {
             val ksp = pos(v, "ksp", "溶度积 Ksp")
             val s = (ksp / (m.pow(m) * n.pow(n))).pow(1.0 / (m + n))
             val steps = mutableListOf(
-                "设溶解度为 s mol/L，则 c(阳离子) = ${mi}s，c(阴离子) = ${ni}s。",
-                "Ksp = (${mi}s)^$mi · (${ni}s)^$ni = ${fmt(ksp)}，解得 s = ${fmt(s)} mol/L。"
+                "设溶解度为 s mol·L⁻¹，则 c(阳离子) = ${mi}s，c(阴离子) = ${ni}s。",
+                "Ksp = (${mi}s)^$mi · (${ni}s)^$ni = ${fmt(ksp)}，解得 s = ${fmt(s)} mol·L⁻¹。"
             )
-            var sub = "饱和溶液中 c(阳离子) = ${fmt(m * s)} mol/L，c(阴离子) = ${fmt(n * s)} mol/L"
+            var sub = "饱和溶液中 c(阳离子) = ${fmt(m * s)} mol·L⁻¹，c(阴离子) = ${fmt(n * s)} mol·L⁻¹"
             val molar = opt(v, "molar", "摩尔质量 M")
             if (molar != null && molar > 0) {
-                steps.add("换算成质量溶解度：${fmt(s)} mol/L × ${fmt(molar)} g/mol = ${fmt(s * molar)} g/L（约 ${fmt(s * molar / 10)} g/100 mL）。")
+                steps.add("换算成质量溶解度：${fmt(s)} mol·L⁻¹ × ${fmt(molar)} g·mol⁻¹ = ${fmt(s * molar)} g·L⁻¹（约 ${fmt(s * molar / 10)} g/100 mL）。")
                 sub += " · 约 ${fmt(s * molar / 10)} g/100 mL"
             }
-            CalcOutcome("溶解度 s = ${fmt(s)} mol/L", sub, steps,
+            CalcOutcome("溶解度 s = ${fmt(s)} mol·L⁻¹", sub, steps,
                 listOf("同类型（m、n 相同）难溶物可直接比 Ksp 大小判溶解度；不同类型必须先算 s 再比。"))
         }
         1 -> {
             val s = pos(v, "s", "溶解度 s")
             val ksp = (m * s).pow(m) * (n * s).pow(n)
-            CalcOutcome("Ksp = ${fmt(ksp)}", "由溶解度 s = ${fmt(s)} mol/L 求得", listOf(
-                "饱和溶液中 c(阳离子) = $mi × ${fmt(s)} = ${fmt(m * s)} mol/L，c(阴离子) = $ni × ${fmt(s)} = ${fmt(n * s)} mol/L。",
+            CalcOutcome("Ksp = ${fmt(ksp)}", "由溶解度 s = ${fmt(s)} mol·L⁻¹ 求得", listOf(
+                "饱和溶液中 c(阳离子) = $mi × ${fmt(s)} = ${fmt(m * s)} mol·L⁻¹，c(阴离子) = $ni × ${fmt(s)} = ${fmt(n * s)} mol·L⁻¹。",
                 "Ksp = c(阳离子)^$mi · c(阴离子)^$ni = ${fmt(ksp)}。",
                 "Ksp 只与温度有关；加同离子会使溶解度减小，但 Ksp 不变。"
             ))
@@ -878,7 +878,7 @@ fun ChemCalc.solubility(mode: Int, v: Map<String, String>): CalcOutcome {
             CalcOutcome(verdict, "Qc = ${fmt(qc)}，Ksp = ${fmt(ksp)}", listOf(
                 "Qc = c(阳离子)^$mi · c(阴离子)^$ni = ${fmt(cCat)}^$mi × ${fmt(cAn)}^$ni = ${fmt(qc)}。",
                 explain,
-                "判断沉淀完全：残留离子浓度 < 1.0×10^-5 mol/L 时可认为沉淀完全。"
+                "判断沉淀完全：残留离子浓度 < 1.0×10^-5 mol·L⁻¹ 时可认为沉淀完全。"
             ), listOf("混合两种溶液时离子浓度要先按体积稀释再算 Qc，这是最常见的丢分点。"))
         }
     }
@@ -897,11 +897,11 @@ fun ChemCalc.titration(mode: Int, v: Map<String, String>): CalcOutcome {
             val nStd = cStd * vStd / 1000
             val nAna = nStd * nuAna / nuStd
             val cAna = nAna / (vAna / 1000)
-            CalcOutcome("待测液浓度 c = ${fmt(cAna)} mol/L", "n(待测) = ${fmt(nAna)} mol", listOf(
-                "n(标准) = ${fmt(cStd)} mol/L × ${fmt(vStd)} mL = ${fmt(nStd)} mol。",
+            CalcOutcome("待测液浓度 c = ${fmt(cAna)} mol·L⁻¹", "n(待测) = ${fmt(nAna)} mol", listOf(
+                "n(标准) = ${fmt(cStd)} mol·L⁻¹ × ${fmt(vStd)} mL = ${fmt(nStd)} mol。",
                 ratioNote,
                 "n(待测) = ${fmt(nStd)} × ${fmt(nuAna)}/${fmt(nuStd)} = ${fmt(nAna)} mol。",
-                "c(待测) = ${fmt(nAna)} mol / ${fmt(vAna / 1000)} L = ${fmt(cAna)} mol/L。"
+                "c(待测) = ${fmt(nAna)} mol / ${fmt(vAna / 1000)} L = ${fmt(cAna)} mol·L⁻¹。"
             ), listOf("滴定管读数估读到 0.01 mL；终点判断：指示剂变色且半分钟内不恢复。"))
         }
         1 -> {
@@ -912,10 +912,10 @@ fun ChemCalc.titration(mode: Int, v: Map<String, String>): CalcOutcome {
             val nStd = nAna * nuStd / nuAna
             val vStd = nStd / cStd * 1000
             CalcOutcome("需标准液 V = ${fmt(vStd)} mL", "理论终点体积", listOf(
-                "n(待测) = ${fmt(cAna)} mol/L × ${fmt(vAna)} mL = ${fmt(nAna)} mol。",
+                "n(待测) = ${fmt(cAna)} mol·L⁻¹ × ${fmt(vAna)} mL = ${fmt(nAna)} mol。",
                 ratioNote,
                 "n(标准) = ${fmt(nAna)} × ${fmt(nuStd)}/${fmt(nuAna)} = ${fmt(nStd)} mol。",
-                "V(标准) = n/c = ${fmt(nStd)} mol / ${fmt(cStd)} mol/L = ${fmt(vStd)} mL。"
+                "V(标准) = n/c = ${fmt(nStd)} mol / ${fmt(cStd)} mol·L⁻¹ = ${fmt(vStd)} mL。"
             ), if (vStd > 50) listOf("算出的体积超过 50 mL（一支滴定管量程），实际操作需中途补液或改用更浓的标准液。") else emptyList())
         }
         else -> {
@@ -932,9 +932,9 @@ fun ChemCalc.titration(mode: Int, v: Map<String, String>): CalcOutcome {
             }
             CalcOutcome("含量（纯度）= ${fixed(purity)}%",
                 "待测物质量 ${fmt(mass)} g / 样品 ${fmt(sample)} g", listOf(
-                    "n(标准) = ${fmt(cStd)} mol/L × ${fmt(vStd)} mL = ${fmt(nStd)} mol。",
+                    "n(标准) = ${fmt(cStd)} mol·L⁻¹ × ${fmt(vStd)} mL = ${fmt(nStd)} mol。",
                     ratioNote,
-                    "n(待测) = ${fmt(nAna)} mol，m(待测) = ${fmt(nAna)} × ${fmt(molar)} g/mol = ${fmt(mass)} g。",
+                    "n(待测) = ${fmt(nAna)} mol，m(待测) = ${fmt(nAna)} × ${fmt(molar)} g·mol⁻¹ = ${fmt(mass)} g。",
                     "含量 = ${fmt(mass)} g / ${fmt(sample)} g × 100% = ${fixed(purity)}%。"
                 ), listOf("若样品先配成溶液再取一部分滴定，记得乘上分取倍数（如 250 mL 中取 25 mL，乘 10）。"))
         }
@@ -953,16 +953,16 @@ fun ChemCalc.gas(mode: Int, v: Map<String, String>): CalcOutcome {
             if (n != null) {
                 if (n <= 0) throw CalcFailure("「物质的量 n」必须大于 0。")
                 CalcOutcome("V = ${fmt(n * 22.4)} L", "标准状况（0℃、101 kPa）", listOf(
-                    "标准状况下气体摩尔体积 Vm = 22.4 L/mol。",
-                    "V = n·Vm = ${fmt(n)} mol × 22.4 L/mol = ${fmt(n * 22.4)} L。"
-                ), listOf("22.4 L/mol 只适用于标准状况下的气体；标况下水、SO3、HF 等不是气体，不能用。"))
+                    "标准状况下气体摩尔体积 Vm = 22.4 L·mol⁻¹。",
+                    "V = n·Vm = ${fmt(n)} mol × 22.4 L·mol⁻¹ = ${fmt(n * 22.4)} L。"
+                ), listOf("22.4 L·mol⁻¹ 只适用于标准状况下的气体；标况下水、SO3、HF 等不是气体，不能用。"))
             } else {
                 val volume = vol!!
                 if (volume <= 0) throw CalcFailure("「气体体积 V」必须大于 0。")
                 CalcOutcome("n = ${fmt(volume / 22.4)} mol", "标准状况（0℃、101 kPa）", listOf(
-                    "n = V/Vm = ${fmt(volume)} L / 22.4 L/mol = ${fmt(volume / 22.4)} mol。",
+                    "n = V/Vm = ${fmt(volume)} L / 22.4 L·mol⁻¹ = ${fmt(volume / 22.4)} mol。",
                     "若还要求质量：m = nM；求分子数：N = n·NA。"
-                ), listOf("22.4 L/mol 只适用于标准状况下的气体；常温常压下 Vm 约为 24.5 L/mol。"))
+                ), listOf("22.4 L·mol⁻¹ 只适用于标准状况下的气体；常温常压下 Vm 约为 24.5 L·mol⁻¹。"))
             }
         }
         1 -> {
@@ -995,7 +995,7 @@ fun ChemCalc.gas(mode: Int, v: Map<String, String>): CalcOutcome {
                     "温度换算：T = t + 273.15 = ${fmt(tVal + 273.15)} K（必须用热力学温度）。",
                     "P = ${fmt(pVal)} kPa，V = ${fmt(vVal)} L，n = ${fmt(nVal)} mol，R = 8.314 kPa·L/(mol·K)。",
                     "验算 PV = ${fmt(pVal * vVal)}，nRT = ${fmt(nVal * r * (tVal + 273.15))}，两边相等 ✓",
-                    "此状态下气体摩尔体积 Vm = V/n = ${fmt(vVal / nVal)} L/mol。"
+                    "此状态下气体摩尔体积 Vm = V/n = ${fmt(vVal / nVal)} L·mol⁻¹。"
                 ), listOf("同温同压下气体体积比 = 物质的量比（阿伏伽德罗定律），很多题不必代 R。"))
         }
         else -> {
@@ -1003,8 +1003,8 @@ fun ChemCalc.gas(mode: Int, v: Map<String, String>): CalcOutcome {
             val vm = opt(v, "vm", "气体摩尔体积 Vm") ?: 22.4
             if (vm <= 0) throw CalcFailure("「气体摩尔体积 Vm」必须大于 0，标况填 22.4。")
             val molar = rho * vm
-            CalcOutcome("M = ${fmt(molar)} g/mol", "由密度求摩尔质量", listOf(
-                "M = ρ·Vm = ${fmt(rho)} g/L × ${fmt(vm)} L/mol = ${fmt(molar)} g/mol。",
+            CalcOutcome("M = ${fmt(molar)} g·mol⁻¹", "由密度求摩尔质量", listOf(
+                "M = ρ·Vm = ${fmt(rho)} g·L⁻¹ × ${fmt(vm)} L·mol⁻¹ = ${fmt(molar)} g·mol⁻¹。",
                 "相对密度法：同温同压下 ρ1/ρ2 = M1/M2，对氢气相对密度 D = M/2 = ${fmt(molar / 2)}，对空气 D = M/29 = ${fmt(molar / 29)}。"
             ))
         }

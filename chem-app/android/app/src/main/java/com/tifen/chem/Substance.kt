@@ -261,7 +261,7 @@ fun SubstanceDetailScreen(key: String, navigate: (Route) -> Unit) {
                         TagChip("作反应物 ${asReactant.size} 条", Color.White)
                         TagChip("作产物 ${asProduct.size} 条", Color.White)
                         if (compound != null && compound.molarMass > 0) {
-                            TagChip("M=${trimNum(compound.molarMass)} g/mol", Color.White)
+                            TagChip("M=${trimNum(compound.molarMass)} g·mol⁻¹", Color.White)
                         }
                     }
                 }
@@ -430,13 +430,13 @@ fun balanceCheck(eq: ParsedEquation): List<Triple<String, Int, Int>>? {
     return elements.map { Triple(it, left[it] ?: 0, right[it] ?: 0) }
 }
 
-/** 内置 ΔH 精选（kJ/mol，按方程式 as written）；键为物种集合特征。 */
+/** 内置 ΔH 精选（kJ·mol⁻¹，按方程式 as written）；键为物种集合特征。 */
 private data class DeltaHInfo(val value: Double?, val label: String, val note: String)
 
 private fun deltaHInfo(eq: ParsedEquation, matched: Reaction?): DeltaHInfo {
     matched?.deltaH?.let {
         return DeltaHInfo(it, if (it < 0) "放热反应" else "吸热反应",
-            "数据标注 ΔH=${trimNum(it)} kJ/mol")
+            "数据标注 ΔH=${trimNum(it)} kJ·mol⁻¹")
     }
     if (!matched?.heatType.isNullOrBlank()) {
         val exothermic = matched!!.heatType.contains("放热")
@@ -466,7 +466,7 @@ private fun deltaHInfo(eq: ParsedEquation, matched: Reaction?): DeltaHInfo {
         if (key.contains(pattern.replace("+", "")) || eq.left.replace(" ", "").contains(pattern)) {
             val v = info.first
             return DeltaHInfo(v, if ((v ?: 0.0) < 0) "放热反应" else "吸热反应",
-                "内置精选：ΔH≈${v?.let { trimNum(it) }} kJ/mol，${info.second}")
+                "内置精选：ΔH≈${v?.let { trimNum(it) }} kJ·mol⁻¹，${info.second}")
         }
     }
     // 定性判断（不臆造数值）
@@ -480,7 +480,7 @@ private fun deltaHInfo(eq: ParsedEquation, matched: Reaction?): DeltaHInfo {
             DeltaHInfo(null, "多为吸热（分解）", "加热分解一般吸热，ΔH>0；具体数值查热化学数据")
         right.contains("H₂O") && (left.contains("HCl") || left.contains("H₂SO₄")) &&
             (left.contains("NaOH") || left.contains("KOH") || left.contains("Ca(OH)₂")) ->
-            DeltaHInfo(-57.3, "放热反应（中和）", "强酸强碱中和 ΔH≈−57.3 kJ/mol（生成 1 mol 水）")
+            DeltaHInfo(-57.3, "放热反应（中和）", "强酸强碱中和 ΔH≈−57.3 kJ·mol⁻¹（生成 1 mol 水）")
         else -> DeltaHInfo(null, "ΔH 未标注", "可用键能估算（ΔH=反应物键能和−生成物键能和）或盖斯定律计算，见计算工具箱")
     }
 }
@@ -617,7 +617,7 @@ fun ReactionDetailScreen(equation: String, condition: String, navigate: (Route) 
                             if (deltaH.label.contains("放热")) Color(0xFFF97316) else Color(0xFF60A5FA))
                         if (deltaH.value != null) {
                             Spacer(Modifier.size(10.dp))
-                            Text("ΔH = ${trimNum(deltaH.value)} kJ/mol", color = Palette.TextMain,
+                            Text("ΔH = ${trimNum(deltaH.value)} kJ·mol⁻¹", color = Palette.TextMain,
                                 fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1,
                                 softWrap = false)
                         }

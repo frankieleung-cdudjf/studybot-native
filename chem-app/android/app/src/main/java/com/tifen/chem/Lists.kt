@@ -58,12 +58,12 @@ fun ReactionCard(r: Reaction, navigate: (Route) -> Unit = {}) {
                 Reaction3DChip(r.equation, r.condition, r.category, r.type, navigate)
                 if (r.description.isNotBlank()) {
                     Spacer(Modifier.height(5.dp))
-                    Text(r.description, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
+                    ChemText(r.description, color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
                 }
                 if (r.examPoints.isNotEmpty()) {
                     Spacer(Modifier.height(6.dp))
                     r.examPoints.forEach {
-                        Text("• ${subFormula(it)}", color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
+                        ChemText("• $it", color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
                     }
                 }
             }

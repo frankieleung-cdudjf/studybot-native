@@ -122,7 +122,7 @@ private val RULES: List<Pair<List<String>, ExperimentEquationInfo>> = listOf(
         "现象对应：蓝色→白色对应失去结晶水；恒重操作保证完全脱水，由失重算结晶水数目。"
     ),
     listOf("中和热") to ExperimentEquationInfo(
-        listOf(eq("HCl+NaOH=NaCl+H₂O", "", "ΔH≈−57.3 kJ/mol（强酸强碱稀溶液）")),
+        listOf(eq("HCl+NaOH=NaCl+H₂O", "", "ΔH≈−57.3 kJ·mol⁻¹（强酸强碱稀溶液）")),
         listOf("H⁺+OH⁻=H₂O"),
         "现象对应：混合后温度升高即中和放热；环形玻璃搅拌棒、保温杯减少热损失。"
     ),
@@ -404,7 +404,7 @@ private val RULES: List<Pair<List<String>, ExperimentEquationInfo>> = listOf(
     ),
     listOf("晶体", "晶胞", "重结晶", "溶解度") to ExperimentEquationInfo(
         emptyList(), emptyList(),
-        "结晶/重结晶是物理过程（溶解度随温度变化）；晶胞计算用均摊法：顶角 1/8、棱 1/4、面心 1/2、体心 1。"
+        "结晶/重结晶是物理过程（溶解度随温度变化）；晶胞计算用均摊法：顶角 \\frac{1}{8}、棱 \\frac{1}{4}、面心 \\frac{1}{2}、体心 1。"
     ),
     listOf("纸层析") to ExperimentEquationInfo(
         emptyList(), emptyList(),

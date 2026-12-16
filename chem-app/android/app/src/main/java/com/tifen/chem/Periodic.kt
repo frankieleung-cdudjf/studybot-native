@@ -152,7 +152,7 @@ private fun trendInfo(trend: PeriodicTrend): TrendInfo = when (trend) {
         "同主族上→下：电负性减小", "电负性小", "电负性大", "")
     PeriodicTrend.IONIZATION -> TrendInfo(
         "同周期左→右：第一电离能总体增大（IIA>IIIA、VA>VIA 反常）",
-        "同主族上→下：第一电离能减小", "电离能小", "电离能大", "kJ/mol")
+        "同主族上→下：第一电离能减小", "电离能小", "电离能大", "kJ·mol⁻¹")
     PeriodicTrend.NONE -> TrendInfo("", "", "", "", "")
 }
 
@@ -181,7 +181,7 @@ private val ATOMIC_RADIUS = mapOf(
     "Hg" to 171.0, "Pb" to 175.0
 )
 
-/** 第一电离能 kJ/mol（精选）。 */
+/** 第一电离能 kJ·mol⁻¹（精选）。 */
 private val FIRST_IONIZATION = mapOf(
     "H" to 1312.0, "He" to 2372.0, "Li" to 520.0, "Be" to 900.0, "B" to 801.0,
     "C" to 1086.0, "N" to 1402.0, "O" to 1314.0, "F" to 1681.0, "Ne" to 2081.0,
@@ -753,7 +753,7 @@ fun ElementDetailScreen(z: Int, navigate: (Route) -> Unit) {
                     val ionization = e.firstIonizationKJ.takeIf { it > 0 }
                         ?: FIRST_IONIZATION[e.symbol]
                     InfoBlock("第一电离能",
-                        ionization?.let { "${trimNum(it)} kJ/mol" }
+                        ionization?.let { "${trimNum(it)} kJ·mol⁻¹" }
                             ?: "—（无可靠数据）")
                     if (e.redoxTrend.isNotBlank()) {
                         InfoBlock("递变规律", e.redoxTrend)
