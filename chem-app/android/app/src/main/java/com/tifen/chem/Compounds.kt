@@ -147,7 +147,8 @@ fun compoundCommonReactions(c: Compound, limit: Int = 8): List<CompoundReaction>
     c.commonReactions.forEach(::add)
     c.relatedReactions.forEach { add(CompoundReaction(it)) }
     matchedReactions(c).forEach { r ->
-        add(CompoundReaction(r.equation, r.condition, r.description, r.ionicEquation))
+        add(CompoundReaction(r.equation, r.condition, r.description, r.ionicEquation,
+                r.ionicApplicable, r.ionicNote))
     }
     return out.values.take(limit)
 }
@@ -163,7 +164,10 @@ private fun preparationReactions(c: Compound): List<CompoundReaction> {
                 .replace(Regex("[↑↓]$"), "")
                 .replace(Regex("\\((浓|稀|aq|s|l|g)\\)$"), "") == formula
         }
-    }.take(4).map { CompoundReaction(it.equation, it.condition, it.description, it.ionicEquation) }
+    }.take(4).map {
+            CompoundReaction(it.equation, it.condition, it.description, it.ionicEquation,
+                it.ionicApplicable, it.ionicNote)
+        }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -193,7 +197,8 @@ private fun ReactionEntry(
     Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
         EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
         Spacer(Modifier.height(3.dp))
-        IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+        IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true,
+            applicable = r.ionicApplicable, note = r.ionicNote)
         if (navigate != null) {
             Spacer(Modifier.height(6.dp))
             Reaction3DChip(r.equation, r.condition, navigate = navigate)

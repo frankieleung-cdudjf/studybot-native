@@ -30,6 +30,8 @@ data class IndustrialStep(
     val inputs: List<String> = emptyList(),
     val outputs: List<String> = emptyList(),
     val phenomenon: String = "",
+    /** 数据 ionicEquation（结构化字段逐项解析，空表示本步不单列离子式） */
+    val ionicEquation: String = "",
     /** 粒子类型：bubbles/sparks/steam/crystals/swirl/gas/precipitate/flame/dust */
     val particle: String = "swirl",
     val colorHex: Int = 0x14B8A6,
@@ -153,8 +155,9 @@ private fun JSONObject.indS(vararg keys: String): String {
             is String -> if (v.isNotBlank()) return v.trim()
             is Number -> return v.toString()
             is JSONArray -> {
+                // 只收字符串元素，对象元素绝不 optString 强转成 JSON 原文外露
                 val parts = (0 until v.length()).mapNotNull {
-                    v.optString(it, "").trim().takeIf { s -> s.isNotEmpty() }
+                    (v.opt(it) as? String)?.trim()?.takeIf { s -> s.isNotEmpty() }
                 }
                 if (parts.isNotEmpty()) return parts.joinToString("；")
             }
@@ -172,7 +175,7 @@ private fun JSONObject.indList(vararg keys: String): List<String> {
             for (i in 0 until arr.length()) {
                 val o = arr.optJSONObject(i)
                 val s = if (o != null) o.indS("name", "title", "text", "formula", "label")
-                else arr.optString(i, "").trim()
+                else (arr.opt(i) as? String)?.trim() ?: ""
                 if (s.isNotEmpty()) out += s
             }
             if (out.isNotEmpty()) return out
@@ -209,7 +212,7 @@ private fun parseExamAngles(o: JSONObject): List<ExamAngle> {
             val a = item.indS("analysis", "answer", "point", "explanation", "解析", "答题角度")
             if (q.isNotBlank() || a.isNotBlank()) out += ExamAngle(q, a)
         } else {
-            val s = arr.optString(i, "").trim()
+            val s = (arr.opt(i) as? String)?.trim() ?: ""
             if (s.isNotEmpty()) out += ExamAngle(s, "")
         }
     }
@@ -219,18 +222,25 @@ private fun parseExamAngles(o: JSONObject): List<ExamAngle> {
 private fun parseStep(o: JSONObject, index: Int, themeColor: Int): IndustrialStep {
     val title = o.indS("title", "name", "step", "node", "heading", "步骤")
         .ifBlank { "步骤 ${index + 1}" }
+    // 数据 apparatus 为对象 {type,label,role}：label 作装置名、role 作装置作用，
+    // 逐字段解析，绝不把对象原文/字段名渲染给用户
+    val apparatusObj = o.optJSONObject("apparatus")
     return IndustrialStep(
         title = title,
-        description = o.indS("description", "detail", "content", "operation", "desc", "说明", "操作"),
+        description = o.indS(
+            "description", "detail", "content", "operation", "desc", "note", "说明", "操作"),
         equation = o.indS("equation", "reaction", "formula", "方程式"),
         condition = o.indS("condition", "conditions", "条件"),
-        apparatus = o.indS("apparatus", "equipment", "device", "instrument", "装置", "仪器")
+        apparatus = o.indS("equipment", "device", "instrument", "装置", "仪器")
+            .ifBlank { apparatusObj?.indS("label", "type", "name") ?: "" }
             .ifBlank { title },
         apparatusFunction = o.indS(
-            "apparatusFunction", "function", "role", "purpose", "装置作用", "仪器作用", "作用"),
+            "apparatusFunction", "function", "purpose", "装置作用", "仪器作用", "作用")
+            .ifBlank { apparatusObj?.indS("role", "function") ?: "" },
         inputs = o.indList("inputs", "input", "feed", "rawMaterials", "进料", "原料"),
         outputs = o.indList("outputs", "output", "products", "product", "产物", "出料"),
         phenomenon = o.indS("phenomenon", "phenomena", "observation", "现象"),
+        ionicEquation = o.indS("ionicEquation", "ionic", "离子方程式"),
         particle = o.indS("particle", "particleKind", "effect").ifBlank { "swirl" },
         colorHex = parseColor(o, themeColor),
         examAngles = parseExamAngles(o)
@@ -248,7 +258,7 @@ private fun parseTheme(o: JSONObject, index: Int): IndustrialTheme? {
             val so = stepsArr.optJSONObject(i)
             if (so != null) steps += parseStep(so, i, color)
             else {
-                val s = stepsArr.optString(i, "").trim()
+                val s = (stepsArr.opt(i) as? String)?.trim() ?: ""
                 if (s.isNotEmpty()) steps += IndustrialStep(title = s, apparatus = s, colorHex = color)
             }
         }
@@ -306,7 +316,7 @@ private fun parseQuestion(o: JSONObject, index: Int): IndustrialQuestion? {
                     )
                 }
             } else {
-                val s = subArr.optString(i, "").trim()
+                val s = (subArr.opt(i) as? String)?.trim() ?: ""
                 if (s.isNotEmpty()) subs += IndustrialSubQuestion(s)
             }
         }

@@ -57,15 +57,15 @@ private val CONDITION_WORDS = listOf(
 /** 剥离尾随汉字注解与标点；保留括号内的 (浓)/(稀) 等。 */
 fun stripTrailingAnnotation(s: String): String {
     var t = s.trim().trimEnd('。', '；', ';', '，', ',', '、')
-    // 末尾括号汉字注解（如 "…+H₂O(肽键形成)"）剥离；(浓)/(稀) 等短状态标注保留
-    val paren = Regex("\\(([^()]{3,})\\)$").find(t)
+    // 末尾括号汉字注解（如 "…+H₂O(肽键形成)"/"…⇌2NH₃（放热）"）剥离；(浓)/(稀) 等短状态标注保留
+    val paren = Regex("[\\(（]([^()（）]{2,})[\\)）]$").find(t)
     if (paren != null && paren.groupValues[1].any { it in '一'..'鿿' }) {
         t = t.substring(0, paren.range.first).trim()
     }
     // 末尾连续汉字且不在括号内 -> 注解，剥掉（如 "…=2H₂O加热" / "…生成水"）
     while (t.isNotEmpty()) {
         val last = t.last()
-        if (last in '一'..'鿿' && !t.endsWith(")")) {
+        if (last in '一'..'鿿' && !t.endsWith(")") && !t.endsWith("）")) {
             // 形如 HCl(浓) 的右括号结尾上面已排除；裸汉字结尾视为注解
             t = t.dropLast(1).trimEnd('。', '；', ';', '，', ',', '、', ' ')
         } else break
@@ -73,40 +73,81 @@ fun stripTrailingAnnotation(s: String): String {
     return t.trim()
 }
 
-/** 把条件词拆成等号上/下两部分（课本写法）。返回 (above, below, reversible)。 */
+/**
+ * 把条件词拆成等号上/下两部分（课本手写规范）。返回 (above, below, reversible)。
+ * 数据 cond 常见写法：△ / 点燃 / 浓H₂SO₄,△ / 催化剂,△ / 高温,高压,Fe /
+ * 熔融,通电 / 正极。规则：△（加热）单独占等号一侧，其余条件占另一侧；
+ * 只有 △ 时写等号上方；逗号统一为顿号，不在方程式后另注汉字。
+ */
 fun splitCondition(condition: String): Triple<String, String, Boolean> {
-    var c = condition.trim().replace(" ", "").replace("，", "、")
+    var c = condition.trim().replace(" ", "")
+        .replace("，", "、").replace(",", "、").replace("/", "、")
+        .trim('、')
     if (c.isEmpty() || c == "常温" || c == "无" || c.endsWith("总反应")) return Triple("", "", false)
     if (c == "微热") return Triple("△", "", false)
     var reversible = false
     if (c.contains("可逆")) {
         reversible = true
-        c = c.replace("可逆", "").trim('、', ',', ' ')
+        c = c.replace("可逆", "").trim('、', ' ')
         if (c.isEmpty()) return Triple("", "", true)
     }
-    // 电极半反应标注不是反应条件，不上等号（由调用方另行说明时保留原文）
-    if (c in listOf("正极还原", "负极氧化", "阳极氧化", "阴极还原")) {
-        return Triple(c, "", false)
-    }
+    if (c == "高温高压催化剂") return Triple("高温、高压", "催化剂", true)
+    // 拆分复合条件：加热/△ 归一为 △，其余为上条件
+    val parts = c.split('、').map { it.trim() }.filter { it.isNotEmpty() }
+        .flatMap { part ->
+            when {
+                part == "加热" || part == "△" -> listOf("△")
+                part.endsWith("加热") && part.length > 2 ->
+                    listOf(part.removeSuffix("加热"), "△")
+                part.startsWith("加热") && part.length > 2 ->
+                    listOf(part.removePrefix("加热"), "△")
+                part.contains("△") && part.length > 1 ->
+                    listOf(part.replace("△", "").trim('、'), "△")
+                        .filter { it.isNotEmpty() }
+                else -> listOf(part)
+            }
+        }
+    val above = parts.filter { it != "△" }.distinct().joinToString("、")
+    val hasDelta = parts.contains("△")
     return when {
-        c == "加热" -> Triple("△", "", reversible)
-        c == "高温高压催化剂" -> Triple("高温、高压", "催化剂", true)
-        c.endsWith("加热") && c.length > 2 ->
-            Triple(c.removeSuffix("加热"), "△", reversible)
-        c.contains("加热") && c.length > 2 ->
-            Triple(c.replace("加热", "、").trim('、'), "△", reversible)
-        c.startsWith("加热") && c.length > 2 ->
-            Triple(c.removePrefix("加热"), "△", reversible)
-        c.contains("△") -> Triple(c.replace("△", "").ifBlank { "△" },
-            if (c.replace("△", "").isBlank()) "" else "△", reversible)
-        else -> Triple(c, "", reversible)
+        above.isEmpty() && hasDelta -> Triple("△", "", reversible)
+        hasDelta -> Triple(above, "△", reversible)
+        else -> Triple(above, "", reversible)
     }
+}
+
+/**
+ * 防御性兜底：若某条路径仍把结构化 JSON 原文喂进来（如 [{"equation":"…",
+ * "cond":"…"}]），只提取 equation/cond 字段值渲染，字段名/引号大括号永不外露。
+ * 正常路径已在 Data.kt 结构化解析，此处仅作最后一道闸。
+ */
+fun extractEquationFromJson(raw: String): Pair<String, String>? {
+    val t = raw.trim()
+    if (!t.startsWith("[") && !t.startsWith("{")) return null
+    if (!t.contains("\"equation\"")) return null
+    fun field(name: String): String =
+        Regex("\"$name\"\\s*:\\s*\"([^\"]*)\"").find(t)?.groupValues?.get(1)?.trim() ?: ""
+    val eq = field("equation")
+    if (eq.isBlank()) return null
+    return eq to field("cond").ifBlank { field("condition") }
 }
 
 /** 解析任意写法方程式；conditionHint 为数据表单独给出的条件（优先）。 */
 fun parseEquation(raw: String, conditionHint: String = ""): ParsedEquation {
     var text = raw.trim()
     var condition = conditionHint.trim()
+    extractEquationFromJson(text)?.let { (eq, cond) ->
+        text = eq
+        if (condition.isBlank()) condition = cond
+    }
+    // 工业数据写法 "CH₄ + H₂O —高温/催化剂→ CO + 3H₂"：箭头内条件提出置于等号上下
+    val arrowCond = Regex("—([^—→]{1,24})→").findAll(text).toList()
+    if (arrowCond.isNotEmpty()) {
+        if (condition.isBlank()) {
+            condition = arrowCond.joinToString("、") { it.groupValues[1].trim() }
+        }
+        text = text.replace(Regex("—[^—→]{1,24}→"), "=")
+    }
     var reversible = text.contains('⇌') || text.contains('⇄') || text.contains("↔")
     text = text.replace('→', '=')
 
@@ -199,7 +240,7 @@ private fun EqualsBlock(eq: ParsedEquation, color: Color, fontSize: Float) {
         Text(
             eq.conditionAbove.ifBlank { " " },
             color = Palette.Mint, fontSize = condSize.sp, fontWeight = FontWeight.Bold,
-            maxLines = 1, textAlign = TextAlign.Center
+            textAlign = TextAlign.Center
         )
         if (eq.reversible) {
             Text(
@@ -218,7 +259,7 @@ private fun EqualsBlock(eq: ParsedEquation, color: Color, fontSize: Float) {
         if (eq.conditionBelow.isNotBlank()) {
             Text(
                 eq.conditionBelow, color = Palette.Mint, fontSize = condSize.sp,
-                fontWeight = FontWeight.Bold, maxLines = 1, textAlign = TextAlign.Center
+                fontWeight = FontWeight.Bold, textAlign = TextAlign.Center
             )
         }
     }
@@ -249,7 +290,7 @@ fun EquationView(
             if (i > 0) Text(" + ", color = color, fontSize = fontSize.sp,
                 fontWeight = FontWeight.SemiBold, maxLines = 1)
             Text(term, color = color, fontSize = fontSize.sp,
-                fontWeight = FontWeight.SemiBold, maxLines = 1)
+                fontWeight = FontWeight.SemiBold, softWrap = true)
         }
         if (eq.right.isNotBlank()) {
             EqualsBlock(eq, color, fontSize)
@@ -257,7 +298,7 @@ fun EquationView(
                 if (i > 0) Text(" + ", color = color, fontSize = fontSize.sp,
                     fontWeight = FontWeight.SemiBold, maxLines = 1)
                 Text(term, color = color, fontSize = fontSize.sp,
-                    fontWeight = FontWeight.SemiBold, maxLines = 1)
+                    fontWeight = FontWeight.SemiBold, softWrap = true)
             }
         }
     }

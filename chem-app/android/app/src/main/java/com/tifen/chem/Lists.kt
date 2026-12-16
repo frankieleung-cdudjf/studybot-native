@@ -52,7 +52,8 @@ fun ReactionCard(r: Reaction, navigate: (Route) -> Unit = {}) {
                 EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 17f)
                 // 离子式全覆盖：适用必有，无离子注明原因
                 Spacer(Modifier.height(4.dp))
-                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true,
+                    applicable = r.ionicApplicable, note = r.ionicNote)
                 Spacer(Modifier.height(8.dp))
                 Reaction3DChip(r.equation, r.condition, r.category, r.type, navigate)
                 if (r.description.isNotBlank()) {

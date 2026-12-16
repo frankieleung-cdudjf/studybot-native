@@ -187,7 +187,8 @@ fun ReactionRow(r: Reaction, navigate: (Route) -> Unit) {
         Column {
             EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 15f)
             Spacer(Modifier.height(3.dp))
-            IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+            IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true,
+                applicable = r.ionicApplicable, note = r.ionicNote)
             Spacer(Modifier.height(6.dp))
             Reaction3DChip(r.equation, r.condition, r.category, r.type, navigate)
             if (r.description.isNotBlank()) {
@@ -219,7 +220,10 @@ fun SubstanceDetailScreen(key: String, navigate: (Route) -> Unit) {
     val preparation = remember(compound?.id, formula) {
         if (compound != null) compoundCommonReactions(compound, 20)
             .filter { r -> formula in equationSpecies("x=" + parseEquation(r.equation, r.condition).right) }
-        else asProduct.take(4).map { CompoundReaction(it.equation, it.condition, it.description) }
+        else asProduct.take(4).map {
+            CompoundReaction(it.equation, it.condition, it.description, it.ionicEquation,
+                it.ionicApplicable, it.ionicNote)
+        }
     }
     val model = MoleculeCatalog.all.firstOrNull {
         normalizeFormula(it.formula) == normalizeFormula(formula)
@@ -299,7 +303,8 @@ fun SubstanceDetailScreen(key: String, navigate: (Route) -> Unit) {
                             Column {
                                 EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 15f)
                                 Spacer(Modifier.height(3.dp))
-                                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true,
+                applicable = r.ionicApplicable, note = r.ionicNote)
                                 Spacer(Modifier.height(6.dp))
                                 Reaction3DChip(r.equation, r.condition, navigate = navigate)
                                 if (r.note.isNotBlank()) {
@@ -535,7 +540,9 @@ fun ReactionDetailScreen(equation: String, condition: String, navigate: (Route) 
                     Text("离子方程式", color = Palette.Mint, fontSize = 16.sp,
                         fontWeight = FontWeight.ExtraBold)
                     IonicEquationBlock(
-                        equation, condition, matched?.ionicEquation ?: "", compact = false
+                        equation, condition, matched?.ionicEquation ?: "", compact = false,
+                        applicable = matched?.ionicApplicable,
+                        note = matched?.ionicNote ?: ""
                     )
                 }
             }

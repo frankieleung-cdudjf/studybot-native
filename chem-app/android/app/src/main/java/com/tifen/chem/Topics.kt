@@ -382,7 +382,8 @@ private fun TopicSectionCard(section: TopicSection, navigate: ((Route) -> Unit)?
                 Spacer(Modifier.height(6.dp))
                 EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
                 Spacer(Modifier.height(3.dp))
-                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true,
+                    applicable = r.ionicApplicable, note = r.ionicNote)
                 if (navigate != null) {
                     Spacer(Modifier.height(6.dp))
                     Reaction3DChip(r.equation, r.condition, navigate = navigate)

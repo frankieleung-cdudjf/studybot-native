@@ -466,7 +466,14 @@ fun experimentEquationInfo(item: Experiment): ExperimentEquationInfo {
         return ExperimentEquationInfo(
             equations = item.equations,
             ionicEquations = item.ionicEquations,
-            phenomenonNote = item.phenomena
+            phenomenonNote = item.equationsNote.ifBlank { item.phenomena }
+        )
+    }
+    // 数据明确标注无方程式（如物理分离/谱图类 equationsNote）时以数据为准，
+    // 不用精选规则硬凑方程式
+    if (item.equationsNote.isNotBlank()) {
+        return ExperimentEquationInfo(
+            emptyList(), emptyList(), phenomenonNote = item.equationsNote
         )
     }
     for ((keywords, info) in RULES) {

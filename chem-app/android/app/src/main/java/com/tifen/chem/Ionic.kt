@@ -246,9 +246,28 @@ private val ionicCache = HashMap<String, IonicInfo>()
 /**
  * 取离子方程式信息：数据自带优先；本身即离子式直接标注；其余按拆分规则推导；
  * 不适用时返回注明原因。结果缓存（列表滚动不重复推导）。
+ * applicable=false（数据 ionicApplicable 明确标注）时绝不推导伪离子式，
+ * 只返回数据 ionicNote 说明；applicable=true 且数据未给离子式时才推导兜底。
  */
-fun ionicInfo(equation: String, condition: String = "", provided: String = ""): IonicInfo {
-    if (provided.isNotBlank()) return IonicInfo(equation = provided.trim())
+fun ionicInfo(
+    equation: String, condition: String = "", provided: String = "",
+    applicable: Boolean? = null, note: String = ""
+): IonicInfo {
+    // 防御：provided 若误入 JSON 原文，只提取 ionic 字段，字段名永不外露
+    val cleanProvided = if (provided.trim().startsWith("[") ||
+        provided.trim().startsWith("{")
+    ) {
+        Regex("\"ionic\"\\s*:\\s*\"([^\"]*)\"").find(provided)?.groupValues?.get(1) ?: ""
+    } else provided
+    if (applicable == false) {
+        return IonicInfo(
+            noneReason = note.trim().ifBlank {
+                deriveIonic(equation, condition).noneReason
+                    .ifBlank { "非水溶液离子反应，不写离子方程式" }
+            }
+        )
+    }
+    if (cleanProvided.isNotBlank()) return IonicInfo(equation = cleanProvided.trim())
     val cacheKey = "$equation|$condition"
     ionicCache[cacheKey]?.let { return it }
     val result = deriveIonic(equation, condition)
@@ -332,9 +351,13 @@ fun IonicEquationBlock(
     condition: String = "",
     provided: String = "",
     compact: Boolean = false,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    applicable: Boolean? = null,
+    note: String = ""
 ) {
-    val info = remember(equation, condition, provided) { ionicInfo(equation, condition, provided) }
+    val info = remember(equation, condition, provided, applicable, note) {
+        ionicInfo(equation, condition, provided, applicable, note)
+    }
     Column(modifier.fillMaxWidth()) {
         if (info.hasIonic) {
             Row(verticalAlignment = Alignment.Top) {

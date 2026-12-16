@@ -50,6 +50,9 @@ data class ProcessStepDetail(
     val condition: String = "",
     val phenomenon: String = "",
     val equation: String = "",
+    /** 方程式条件（渲染时置于等号上下，不在方程式后另注） */
+    val equationCondition: String = "",
+    val ionicEquation: String = "",
     val examAngles: List<ExamAngle> = emptyList()
 )
 
@@ -178,7 +181,32 @@ fun ProcessDetailSection(
                                 DetailRow("现象", step.phenomenon, labelColor, bodyColor)
                             }
                             if (step.equation.isNotBlank()) {
-                                DetailRow("方程式", subFormula(step.equation), labelColor, bodyColor)
+                                // 结构化渲染：多条方程式（；分隔）分行，条件在等号上下，
+                                // 长式适宽换行；离子式单列一行，绝不渲染 JSON/字段名
+                                Spacer(Modifier.height(4.dp))
+                                Text("方程式", color = labelColor, fontSize = 12.sp,
+                                    fontWeight = FontWeight.ExtraBold)
+                                Spacer(Modifier.height(2.dp))
+                                step.equation.split('；', ';')
+                                    .map { it.trim() }.filter { it.isNotEmpty() }
+                                    .forEach { eq ->
+                                        EquationText(eq, step.equationCondition,
+                                            Modifier.fillMaxWidth(), fontSize = 15f,
+                                            color = bodyColor)
+                                    }
+                                if (step.ionicEquation.isNotBlank()) {
+                                    step.ionicEquation.split('；', ';')
+                                        .map { it.trim() }.filter { it.isNotEmpty() }
+                                        .forEach { ion ->
+                                            Row(verticalAlignment = Alignment.Top) {
+                                                Text("离子：", color = labelColor,
+                                                    fontSize = 13.sp, maxLines = 1,
+                                                    softWrap = false)
+                                                IonicEquationText(ion,
+                                                    Modifier.weight(1f), fontSize = 14f)
+                                            }
+                                        }
+                                }
                             }
                             if (step.examAngles.isNotEmpty()) {
                                 Spacer(Modifier.height(8.dp))
@@ -251,6 +279,7 @@ fun industrialProcessSteps(theme: IndustrialTheme): List<ProcessStepDetail> =
             condition = s.condition,
             phenomenon = s.phenomenon,
             equation = s.equation,
+            ionicEquation = s.ionicEquation,
             examAngles = s.examAngles.ifEmpty { autoIndustrialAngles(theme, s, i) }
         )
     }
@@ -269,7 +298,7 @@ private fun autoIndustrialAngles(
         out += ExamAngle(
             "写出本步反应的化学方程式，并指出反应类型/条件。",
             "${subFormula(step.equation)}" +
-                if (step.condition.isNotBlank()) "，条件：${step.condition}。注意配平、气体/沉淀符号与条件标注位置。"
+                if (step.condition.isNotBlank()) "。反应条件「${step.condition}」写在等号上方（加热写 △）；注意配平与气体/沉淀符号。"
                 else "。注意配平与气体/沉淀符号。"
         )
     }
@@ -398,6 +427,8 @@ fun experimentProcessSteps(
             },
             phenomenon = if (isLast || i >= steps.size / 2) item.phenomena else "",
             equation = if (i >= steps.size / 2) (mainEquation?.equation ?: "") else "",
+            equationCondition = if (i >= steps.size / 2) (mainEquation?.condition ?: "") else "",
+            ionicEquation = if (i >= steps.size / 2) (mainEquation?.ionicEquation ?: "") else "",
             examAngles = experimentExamAngles(item, config, i, steps.size, primary, stepText)
         )
     }
@@ -433,7 +464,8 @@ private fun experimentExamAngles(
         out += ExamAngle(
             "写出本实验的主要化学方程式${if (eqInfo.ionicEquations.isNotEmpty()) "及离子方程式" else ""}。",
             subFormula(eq.equation) +
-                (if (eq.condition.isNotBlank()) "（${eq.condition}）" else "") +
+                (if (eq.condition.isNotBlank())
+                    "。反应条件「${eq.condition}」写在等号上方（加热写 △）" else "") +
                 (if (eq.note.isNotBlank()) "。${eq.note}" else "。注意配平与条件标注。") +
                 (eqInfo.ionicEquations.firstOrNull()?.let { " 离子方程式：${subFormula(it)}" } ?: "")
         )

@@ -7,10 +7,19 @@ import androidx.compose.runtime.setValue
 import org.json.JSONArray
 import org.json.JSONObject
 
-/** 化合物常见反应（数据可选字段；缺失时由 relatedReactions + reactions 表匹配兜底）。 */
+/**
+ * 一条结构化方程式（实验 equations / 化合物 reactionDetails / 专题 equations 共用）。
+ * 数据原文形如 {"equation":…,"cond":…,"ionic":…,"ionicApplicable":…,
+ * "ionicNote":…,"phenomenon"/"note":…}，必须逐字段解析后分行渲染，
+ * 绝不把 JSON 原文、字段名、引号大括号暴露给用户（见 reactionList）。
+ * ionicApplicable=null 表示数据未标注（走 Ionic.kt 推导）；false 表示明确
+ * 不写离子方程式，界面只说明原因（ionicNote），不硬凑伪离子式。
+ */
 data class CompoundReaction(
     val equation: String, val condition: String = "",
-    val note: String = "", val ionicEquation: String = ""
+    val note: String = "", val ionicEquation: String = "",
+    val ionicApplicable: Boolean? = null,
+    val ionicNote: String = ""
 )
 
 data class Compound(
@@ -34,7 +43,9 @@ data class Experiment(
     val errors: String, val safety: String, val examPoints: List<String>,
     // 可选：完整方程式 / 离子方程式（缺失时按实验名内置精选兜底，见 ExperimentEquations.kt）
     val equations: List<CompoundReaction> = emptyList(),
-    val ionicEquations: List<String> = emptyList()
+    val ionicEquations: List<String> = emptyList(),
+    /** 数据 equationsNote：无方程式实验的说明（如物理过程），优先于现象兜底展示。 */
+    val equationsNote: String = ""
 )
 
 data class Reaction(
@@ -44,7 +55,10 @@ data class Reaction(
     // 可选：焓变 ΔH（kJ/mol，负=放热）与吸热/放热标注、现象（缺失时详情页内置精选/定性兜底）
     val deltaH: Double? = null,
     val heatType: String = "",
-    val phenomenon: String = ""
+    val phenomenon: String = "",
+    /** 数据 ionicApplicable/ionicNote：false 时只说明不写离子式的原因，不推导伪离子式。 */
+    val ionicApplicable: Boolean? = null,
+    val ionicNote: String = ""
 )
 
 data class ChemFormula(
@@ -115,13 +129,16 @@ object ChemData {
                     physicalProperties = o.optText(
                         "physicalProperties", "physical", "physProperties", "physicalProperty"),
                     chemicalProperties = o.optText(
-                        "chemicalProperties", "chemical", "chemProperties", "chemicalProperty"),
+                        "chemicalProperties", "chemicalPoints", "chemical",
+                        "chemProperties", "chemicalProperty"),
                     preparation = o.optText("preparation", "prep", "synthesis", "prepare"),
                     identification = o.optText(
                         "identification", "test", "testing", "detection", "identify"),
-                    safetyNotes = o.optText("safety", "safetyNotes", "safetyNote"),
+                    safetyNotes = o.optText("safety", "safetyNotes", "safetyNote", "storage"),
+                    // 数据实际字段为 reactionDetails（结构化数组），必须排在别名最前
                     commonReactions = o.reactionList(
-                        "commonReactions", "reactionEquations", "reactionsDetail", "mainReactions")
+                        "reactionDetails", "commonReactions", "reactionEquations",
+                        "reactionsDetail", "mainReactions")
                 )
             }
             experiments = root.optJSONArray("experiments").mapObjects { o ->
@@ -133,17 +150,25 @@ object ChemData {
                     equations = o.reactionList(
                         "equations", "equation", "mainEquation", "principleEquation", "reactions"),
                     ionicEquations = o.strListAny(
-                        "ionicEquations", "ionicEquation", "ionEquations")
+                        "ionicEquations", "ionicEquation", "ionEquations"),
+                    equationsNote = o.optText("equationsNote", "equationNote")
                 )
             }
             reactions = root.optJSONArray("reactions").mapObjects { o ->
+                // 数据实际字段：cond / ionic / ionicApplicable / ionicNote /
+                // enthalpy{type,deltaH,unit,note}，与旧别名 condition/ionicEquation 并存容错
+                val enthalpy = o.optJSONObject("enthalpy")
                 Reaction(
                     o.s("id"), o.s("category"), o.s("type"), o.s("equation"),
-                    o.s("condition"), o.s("description"), o.strList("examPoints"),
-                    ionicEquation = o.optText("ionicEquation", "ionEquation"),
-                    deltaH = o.optDoubleOrNull("deltaH", "enthalpy", "dH", "heat"),
-                    heatType = o.optText("heatType", "thermal", "exothermic"),
-                    phenomenon = o.optText("phenomenon", "phenomena", "observation")
+                    o.optText("condition", "cond"), o.s("description"), o.strList("examPoints"),
+                    ionicEquation = o.optText("ionicEquation", "ionic", "ionEquation"),
+                    deltaH = o.optDoubleOrNull("deltaH", "dH", "heat")
+                        ?: enthalpy?.optDoubleOrNull("deltaH", "value"),
+                    heatType = o.optText("heatType", "thermal", "exothermic")
+                        .ifBlank { enthalpy?.optText("type", "heatType") ?: "" },
+                    phenomenon = o.optText("phenomenon", "phenomena", "observation"),
+                    ionicApplicable = o.optBooleanOrNull("ionicApplicable"),
+                    ionicNote = o.optText("ionicNote")
                 )
             }
             formulas = root.optJSONArray("formulas").mapObjects { o ->
@@ -206,18 +231,40 @@ object ChemData {
         elements.filter { it.symbol.isNotBlank() }.associate { it.symbol to it.name }
 }
 
-private fun JSONObject.s(key: String): String = optString(key, "").trim()
+/**
+ * 只读字符串字段。严禁直接用 optString 读未知类型：org.json 会把 JSONArray/
+ * JSONObject 强转成 JSON 原文（如 [{"equation":…}]），这正是实验详情把方程式
+ * 数组当字符串渲染、JSON 外露的根因。非字符串一律返回空串，走结构化解析。
+ */
+private fun JSONObject.s(key: String): String = when (val v = opt(key)) {
+    is String -> v.trim()
+    is Number -> v.toString()
+    else -> ""
+}
+
+private fun JSONObject.optBooleanOrNull(key: String): Boolean? =
+    if (has(key) && !isNull(key) && opt(key) is Boolean) optBoolean(key) else null
 
 private fun JSONObject.strList(key: String): List<String> {
     val arr = optJSONArray(key) ?: return emptyList()
+    // 只收字符串元素；对象/数组元素跳过，绝不 optString 强转成 JSON 原文
     return (0 until arr.length()).mapNotNull { i ->
-        arr.optString(i, "").trim().takeIf { it.isNotEmpty() }
+        (arr.opt(i) as? String)?.trim()?.takeIf { it.isNotEmpty() }
     }
 }
 
+/** 结构化对象字段的中文标签（物理性质 physical / 焓变 enthalpy 等）；未收录的英文键名不外露。 */
+private val OBJECT_FIELD_LABELS = mapOf(
+    "state" to "状态", "color" to "颜色", "odor" to "气味", "smell" to "气味",
+    "solubility" to "溶解性", "meltingPoint" to "熔点/℃", "boilingPoint" to "沸点/℃",
+    "density" to "密度", "notes" to "备注", "note" to "备注",
+    "type" to "类型", "unit" to "单位"
+)
+
 /**
  * 可选文本字段容错读取：依次试多个键名；值可以是字符串、字符串数组（拼行）、
- * 或对象（k：v 逐行）。都没有返回空串，界面据此走兜底，绝不因新字段缺失崩溃。
+ * 或对象（仅已知字段译成中文标签逐行，未知英文键名跳过，绝不外露字段名/JSON）。
+ * 都没有返回空串，界面据此走兜底，绝不因新字段缺失崩溃。
  */
 private fun JSONObject.optText(vararg keys: String): String {
     for (key in keys) {
@@ -226,14 +273,18 @@ private fun JSONObject.optText(vararg keys: String): String {
             is String -> if (v.isNotBlank()) return v.trim()
             is JSONArray -> {
                 val parts = (0 until v.length()).mapNotNull { i ->
-                    v.optString(i, "").trim().takeIf { it.isNotEmpty() }
+                    (v.opt(i) as? String)?.trim()?.takeIf { it.isNotEmpty() }
                 }
                 if (parts.isNotEmpty()) return parts.joinToString("；")
             }
             is JSONObject -> {
                 val parts = v.keys().asSequence().mapNotNull { k ->
-                    val value = v.optString(k, "").trim()
-                    if (value.isEmpty()) null else "$k：$value"
+                    val label = OBJECT_FIELD_LABELS[k]
+                        ?: k.takeIf { key2 -> key2.any { it in '一'..'鿿' } }
+                        ?: return@mapNotNull null
+                    val value = (v.opt(k) as? String)?.trim()
+                        ?: (v.opt(k) as? Number)?.toString() ?: ""
+                    if (value.isEmpty()) null else "$label：$value"
                 }.toList()
                 if (parts.isNotEmpty()) return parts.joinToString("；")
             }
@@ -264,34 +315,63 @@ private fun JSONObject.optDoubleAny(default: Double, vararg keys: String): Doubl
 }
 
 /**
- * 反应列表容错读取：数组元素可以是字符串（方程式原文），
- * 或对象 {equation, condition, note/description, ionicEquation}；单字符串也接受。
+ * 反应列表结构化读取（与 iOS Models.swift equationItems 同序：先数组、后单字符串）。
+ * 数组元素可以是字符串（方程式原文），或对象
+ * {equation, cond/condition, ionic/ionicEquation, ionicApplicable, ionicNote,
+ *  phenomenon/note/description}，逐字段解析。
+ * 根因修复：旧实现先 s(key) 读字符串，org.json 把数组强转成 JSON 原文后
+ * 非空短路，结构化分支永远走不到，界面直接渲染 [{"equation":…}]。
  */
 private fun JSONObject.reactionList(vararg keys: String): List<CompoundReaction> {
     for (key in keys) {
         if (!has(key) || isNull(key)) continue
+        val arr = optJSONArray(key)
+        if (arr != null) {
+            val out = ArrayList<CompoundReaction>()
+            for (i in 0 until arr.length()) {
+                val obj = arr.optJSONObject(i)
+                if (obj != null) {
+                    val eq = obj.optText("equation", "formula", "text")
+                    if (eq.isNotBlank()) {
+                        // 现象对应：phenomenon（实验）与 note（化合物/专题）合并展示，不丢字段
+                        val phenomenon = obj.optText("phenomenon", "phenomena")
+                        val note = obj.optText("note", "description", "remark")
+                        out += CompoundReaction(
+                            equation = eq,
+                            condition = obj.optText("cond", "condition", "conditions"),
+                            note = listOf(phenomenon, note)
+                                .filter { it.isNotBlank() }.distinct()
+                                .joinToString("；"),
+                            ionicEquation = obj.optText(
+                                "ionic", "ionicEquation", "ionEquation"),
+                            ionicApplicable = obj.optBooleanOrNull("ionicApplicable"),
+                            ionicNote = obj.optText("ionicNote")
+                        )
+                    }
+                } else {
+                    val str = (arr.opt(i) as? String)?.trim() ?: ""
+                    if (str.isNotEmpty()) out += CompoundReaction(str)
+                }
+            }
+            if (out.isNotEmpty()) return out
+            continue
+        }
+        // 非数组时才接受单字符串（s() 已做类型守卫，对象不会被强转成 JSON）
         val single = s(key)
         if (single.isNotBlank()) return listOf(CompoundReaction(single))
-        val arr = optJSONArray(key) ?: continue
-        val out = ArrayList<CompoundReaction>()
-        for (i in 0 until arr.length()) {
-            val obj = arr.optJSONObject(i)
-            if (obj != null) {
-                val eq = obj.optText("equation", "formula", "text")
-                if (eq.isNotBlank()) {
-                    out += CompoundReaction(
-                        equation = eq,
-                        condition = obj.optText("condition", "conditions"),
-                        note = obj.optText("note", "description", "phenomenon", "remark"),
-                        ionicEquation = obj.optText("ionicEquation", "ionEquation")
-                    )
-                }
-            } else {
-                val str = arr.optString(i, "").trim()
-                if (str.isNotEmpty()) out += CompoundReaction(str)
-            }
+        optJSONObject(key)?.let { obj ->
+            val eq = obj.optText("equation", "formula", "text")
+            if (eq.isNotBlank()) return listOf(
+                CompoundReaction(
+                    equation = eq,
+                    condition = obj.optText("cond", "condition", "conditions"),
+                    note = obj.optText("phenomenon", "note", "description"),
+                    ionicEquation = obj.optText("ionic", "ionicEquation", "ionEquation"),
+                    ionicApplicable = obj.optBooleanOrNull("ionicApplicable"),
+                    ionicNote = obj.optText("ionicNote")
+                )
+            )
         }
-        if (out.isNotEmpty()) return out
     }
     return emptyList()
 }
@@ -312,6 +392,31 @@ private fun parseTopics(root: JSONObject): List<ChemTopic> {
         if (secArr != null) {
             for (j in 0 until secArr.length()) {
                 val so = secArr.optJSONObject(j) ?: continue
+                // 数据实际结构 sections[{title,cards[{title,body,bullets,equations,example}]}]：
+                // 每张卡展开为一节，结构化方程式逐字段解析，不丢弃、不外露 JSON
+                val cards = so.optJSONArray("cards")
+                if (cards != null && cards.length() > 0) {
+                    for (k in 0 until cards.length()) {
+                        val card = cards.optJSONObject(k) ?: continue
+                        val bullets = card.strListAny(
+                            "bullets", "points", "keyPoints", "items").toMutableList()
+                        card.optJSONObject("example")?.let { ex ->
+                            val exTitle = ex.optText("title", "question")
+                            if (exTitle.isNotBlank()) bullets += "例题：$exTitle"
+                            bullets += ex.strListAny("steps", "solution")
+                            val ans = ex.optText("answer", "result")
+                            if (ans.isNotBlank()) bullets += "答案：$ans"
+                        }
+                        sections += TopicSection(
+                            heading = card.optText("heading", "title", "name"),
+                            body = card.optText("body", "content", "summary", "text"),
+                            bullets = bullets,
+                            equations = card.reactionList(
+                                "equations", "reactions", "equation")
+                        )
+                    }
+                    continue
+                }
                 sections += TopicSection(
                     heading = so.optText("heading", "title", "name"),
                     body = so.optText("body", "content", "summary", "text"),

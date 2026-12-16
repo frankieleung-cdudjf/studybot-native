@@ -249,7 +249,8 @@ fun ExperimentEquationCard(
                 info.equations.forEachIndexed { i, r ->
                     if (i > 0) Spacer(Modifier.height(4.dp))
                     EquationText(r.equation, r.condition, Modifier.fillMaxWidth(), fontSize = 16f)
-                    IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true)
+                    IonicEquationBlock(r.equation, r.condition, r.ionicEquation, compact = true,
+                        applicable = r.ionicApplicable, note = r.ionicNote)
                     if (navigate != null) {
                         Spacer(Modifier.height(6.dp))
                         Reaction3DChip(r.equation, r.condition, navigate = navigate)
@@ -262,7 +263,8 @@ fun ExperimentEquationCard(
             }
             // 精选离子式中与逐条推导重复的不再重复展示
             val derivedIonics = info.equations.map {
-                ionicInfo(it.equation, it.condition, it.ionicEquation).equation
+                ionicInfo(it.equation, it.condition, it.ionicEquation,
+                    it.ionicApplicable, it.ionicNote).equation
             }.toSet()
             val ionics = info.ionicEquations.filter { ion ->
                 ion !in derivedIonics &&
