@@ -748,6 +748,7 @@ struct DiyStageCard: View {
                             in: RoundedRectangle(cornerRadius: 14,
                                                  style: .continuous))
                 .padding(10)
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
                 .allowsHitTesting(false)
 
                 // 左侧钻进按钮列（参考视频布局）：电极标签芯片可点，
@@ -758,6 +759,7 @@ struct DiyStageCard: View {
                     Spacer()
                 }
                 .padding(.leading, 10)
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
 
                 // 底部一句话：宏观粒子说明 / 微观晶格与粒子解说
                 VStack {
@@ -783,6 +785,7 @@ struct DiyStageCard: View {
                                 in: RoundedRectangle(cornerRadius: 12,
                                                      style: .continuous))
                     .padding(10)
+                    .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
                     .allowsHitTesting(false)
                 }
             }

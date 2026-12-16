@@ -1475,6 +1475,7 @@ struct DiyBenchCard: View {
                         in: RoundedRectangle(cornerRadius: 14,
                                              style: .continuous))
             .padding(10)
+            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
             .allowsHitTesting(false)
             if dragHover {
                 VStack {

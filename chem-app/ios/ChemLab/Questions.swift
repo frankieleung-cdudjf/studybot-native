@@ -695,23 +695,52 @@ struct QuestionCardView: View {
         _revealed = State(initialValue: presetRevealed)
     }
 
+    @ViewBuilder
+    private var questionHeaderRow: some View {
+        TagChip(text: question.kind,
+                tint: question.isChoice ? Theme.teal
+                    : Color(red: 0.55, green: 0.30, blue: 0.95))
+        if question.difficulty > 0 {
+            LevelStars(level: min(max(question.difficulty, 1), 5))
+        }
+        ForEach(Array(question.tags.prefix(2)), id: \.self) { tag in
+            TagChip(text: tag, tint: Color.orange)
+        }
+        Spacer(minLength: 0)
+        if !question.source.isEmpty {
+            Text(question.source).font(.caption2)
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+        }
+    }
+
     private var letters: [String] { ["A", "B", "C", "D", "E", "F", "G", "H"] }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack(spacing: 8) {
-                TagChip(text: question.kind,
-                        tint: question.isChoice ? Theme.teal
-                            : Color(red: 0.55, green: 0.30, blue: 0.95))
-                if question.difficulty > 0 {
-                    LevelStars(level: min(max(question.difficulty, 1), 5))
-                }
-                ForEach(Array(question.tags.prefix(2)), id: \.self) { tag in
-                    TagChip(text: tag, tint: Color.orange)
-                }
-                Spacer(minLength: 0)
-                if !question.source.isEmpty {
-                    Text(question.source).font(.caption2).foregroundStyle(.secondary)
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) { questionHeaderRow }
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack(spacing: 8) {
+                        TagChip(text: question.kind,
+                                tint: question.isChoice ? Theme.teal
+                                    : Color(red: 0.55, green: 0.30,
+                                            blue: 0.95))
+                        if question.difficulty > 0 {
+                            LevelStars(level: min(
+                                max(question.difficulty, 1), 5))
+                        }
+                    }
+                    HStack(spacing: 8) {
+                        ForEach(Array(question.tags.prefix(2)),
+                                id: \.self) { tag in
+                            TagChip(text: tag, tint: Color.orange)
+                        }
+                    }
+                    if !question.source.isEmpty {
+                        Text(question.source).font(.caption2)
+                            .foregroundStyle(.secondary)
+                    }
                 }
             }
             ChemText(text: subscriptedFormula(question.stem), size: 17)
