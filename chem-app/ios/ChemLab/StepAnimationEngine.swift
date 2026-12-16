@@ -3,13 +3,15 @@ import SwiftUI
 
 // MARK: - 实验步骤全可视化动画编排层（任务 I）
 //
-// 否决「圆弧在仪器上闪烁」式假动画: 每一步都由
+// 否决「圆弧在仪器上闪烁」式假动画, 亦不用操作者肢体演出(Victoria
+// 2026-12-16 否决): 每一步都由
 //   动作库(StepActionKind, 48 个可复用动作) + 现象(StepPhenomenonKind)
-//   + 形象手手势(HandGripKind) + 时间轴关键帧/缓动
+//   + 自动化演出(StepAutomationKind: 器材自演/悬浮工具/小型机械臂/
+//     悬浮点火/全链自流转) + 时间轴关键帧/缓动
 // 显式编排, 编排表 Resources/step-choreography.json 逐条覆盖
 // 111 实验 / 327 步(生成器 scripts/gen_step_choreography.py, 可审计重跑)。
 // 本文件是纯编排/时间轴层: 不建节点、不碰渲染; 场景执行在
-// StepAnimationActions.swift(手+道具+现象池), 播放控制 UI 在
+// StepAnimationActions.swift(自动化演出+道具+现象池), 播放控制 UI 在
 // StepAnimationPlayer.swift。DIY(H 线台面)通过 DiyAnimationRequest
 // 接口复用: 搭建正确播全过程, 选错播错误后果(冒烟/无现象/灰液)。
 
@@ -27,8 +29,32 @@ enum StepActionKind: String, CaseIterable, Codable {
     case chromatography, crystallizeCool, grind, washRinse, dryCool
     case burnCombust, buildModel, spectrumRead, calcPlot, observeCompare
 
-    /// 是否需要形象手出场（数据/谱图步也用手指点读, 不出现贴图手）
-    var usesHand: Bool { true }
+    /// 本动作的自动化演出方式(与编排表 automation 字段一一对应,
+    /// audit 四方对账): 选型原则见 StepAutomationKind 注释。
+    var automation: StepAutomationKind {
+        switch self {
+        case .pourTube, .pourBeaker, .measureVolume, .stir, .shake,
+             .capInvertShake, .heatLamp, .waterBath, .evaporate,
+             .precipitateForm, .precipitateDissolve, .colorObserve,
+             .chromatography, .crystallizeCool, .washRinse,
+             .observeCompare:
+            return .selfActing
+        case .weigh, .dropperAdd, .buretteTitrate, .pipetteTransfer,
+             .addSolid, .filter, .extractionShake, .separateLayers,
+             .flameColor, .phPaper, .phMeter, .thermometerRead,
+             .lightBeam, .grind, .dryCool, .buildModel, .spectrumRead,
+             .calcPlot:
+            return .hoverTool
+        case .assembleCheck, .cutMetal, .electrolysis, .galvanicConnect,
+             .connectWire, .insertElectrode:
+            return .roboticArm
+        case .igniteLamp, .igniteTest, .burnCombust:
+            return .hoverIgniter
+        case .distill, .gasGenerate, .gasWashDry, .gasCollect,
+             .tailGasAbsorb:
+            return .selfFlow
+        }
+    }
     /// 是否产生液体转移（液柱/液滴 + 源降目标升）
     var transfersLiquid: Bool {
         [.pourTube, .pourBeaker, .dropperAdd, .buretteTitrate,
@@ -55,31 +81,39 @@ enum StepPhenomenonKind: String, CaseIterable, Codable {
     case modelRotate, flame, sparks, steam, none
 }
 
-enum HandGripKind: String, CaseIterable, Codable {
-    case gripTube      // 四指环抱试管/烧瓶颈, 拇指压侧
-    case gripBeaker    // 掌托烧杯/漏斗, 指尖扣沿
-    case pinchDropper  // 拇食指捏胶头/活塞, 其余指扶管身
-    case gripRod       // 握玻璃棒/温度计/铂丝, 笔式握
-    case spatula       // 捏药匙柄
-    case tweezers      // 捏镊子两臂
-    case matchGrip     // 捏火柴/打火机, 拇指划擦
-    case switchGrip    // 食指拨开关/接端子
-    case openPalm      // 摊掌扇闻/托举观察
+/// 自动化演出方式(替代操作者肢体, Victoria 2026-12-16 指令)。选型按
+/// 动作物理性质取最自然的一种, 逼真优先、不遮容器、不抢戏:
+/// - selfActing 器材自演: 容器/棒/灯自身运动即可讲清(倾倒/振荡/
+///   搅拌/加热/观察), 加任何操作者都多余且遮挡液面现象。
+/// - hoverTool 悬浮工具: 工具本身是主角(滴管/药匙/温度计/铂丝/
+///   漏斗/坩埚钳), 悬浮定位+微型稳定环, 逐滴/读数看得清。
+/// - roboticArm 小型机械臂: 确需「操作者」夹持/压紧/接线/合闸
+///   (接口压紧、镊子夹金属、电极插入、导线端子), 精致小臂自
+///   右后侧伸入, 体积小、动作带加减速与微停顿。
+/// - hoverIgniter 悬浮点火: 悬浮火柴/点火器走规范点燃顺序
+///   (先查灯芯与酒精量再点燃), 火苗在灯芯处生长。
+/// - selfFlow 全链自流转: 气体/蒸馏整链装置自流转, 气流/馏分
+///   沿链呈现, 操作者只会挡住链路。
+/// 明说: 以上均为替代演出, 不冒充真人操作。
+enum StepAutomationKind: String, CaseIterable, Codable {
+    case selfActing    // 器材自演
+    case hoverTool     // 悬浮工具
+    case roboticArm    // 小型机械臂
+    case hoverIgniter  // 悬浮点火
+    case selfFlow      // 全链自流转
 
-    /// 五指弯曲量(拇/食/中/无名/小, 0 伸直 1 全握)——手势姿态表,
-    /// StepAnimationHand 按此插值关节角, 抓握随器材变化不穿模。
-    var fingerCurl: [Double] {
+    var label: String {
         switch self {
-        case .gripTube: return [0.55, 0.82, 0.88, 0.90, 0.92]
-        case .gripBeaker: return [0.42, 0.62, 0.68, 0.72, 0.76]
-        case .pinchDropper: return [0.68, 0.72, 0.38, 0.44, 0.50]
-        case .gripRod: return [0.60, 0.66, 0.58, 0.52, 0.55]
-        case .spatula: return [0.64, 0.70, 0.42, 0.48, 0.54]
-        case .tweezers: return [0.66, 0.74, 0.40, 0.46, 0.52]
-        case .matchGrip: return [0.58, 0.78, 0.84, 0.86, 0.88]
-        case .switchGrip: return [0.35, 0.30, 0.55, 0.62, 0.68]
-        case .openPalm: return [0.12, 0.16, 0.18, 0.20, 0.24]
+        case .selfActing: return "器材自演"
+        case .hoverTool: return "悬浮工具"
+        case .roboticArm: return "小型机械臂"
+        case .hoverIgniter: return "悬浮点火"
+        case .selfFlow: return "全链自流转"
         }
+    }
+    /// 是否需要演出 rig 出场(自演/自流转无操作者, 画面最干净)
+    var showsRig: Bool {
+        self == .hoverTool || self == .roboticArm || self == .hoverIgniter
     }
 }
 
@@ -94,7 +128,7 @@ struct StepChoreographyStep: Codable, Identifiable, Hashable {
     var phenomenon: StepPhenomenonKind
     var phenomenonName: String
     var actor: String
-    var grip: HandGripKind
+    var automation: StepAutomationKind
     var duration: Double
     var caption: String
     var equationIndex: Int
@@ -145,7 +179,7 @@ struct StepActionLibraryEntry: Codable, Hashable {
     var id: String
     var name: String
     var duration: Double
-    var grip: String
+    var automation: String
     var caption: String
     var usedSteps: Int
 }
@@ -197,8 +231,8 @@ enum StepChoreographyStore {
                 actionName: "观察对比", secondary: [],
                 phenomenon: .colorChange, phenomenonName: "溶液变色",
                 actor: item.apparatus.first ?? "主反应器",
-                grip: .gripTube, duration: 4.0,
-                caption: "手持容器凑近观察", equationIndex: -1)
+                automation: .selfActing, duration: 4.0,
+                caption: "容器自移凑近观察位", equationIndex: -1)
         }
         return StepChoreographyExperiment(
             id: item.id, name: item.name, category: item.category,
@@ -226,7 +260,7 @@ enum StepEasing: String, Codable {
         case .easeInOut:
             return t < 0.5 ? 4 * t * t * t : 1 - pow(-2 * t + 2, 3) / 2
         case .spring:
-            // 欠阻尼弹簧解析解(ζ=0.72): 抓取/落位带轻微过冲回稳
+            // 欠阻尼弹簧解析解(ζ=0.72): 落位带轻微过冲回稳(重力感)
             let zeta = 0.72, omega = 9.0
             let wd = omega * sqrt(1 - zeta * zeta)
             let env = exp(-zeta * omega * t)
@@ -257,12 +291,12 @@ struct StepTrack {
     }
 }
 
-/// 位姿关键帧: 位置/欧拉角/缩放/握力/不透明度同轨插值
+/// 位姿关键帧: 位置/欧拉角/缩放/钳口闭合/不透明度同轨插值
 struct StepPose {
     var position: Vec3
     var euler: Vec3 = Vec3(x: 0, y: 0, z: 0)
     var scale: Double = 1
-    var gripCurl: Double = 0.5
+    var clampClose: Double = 0.5  // 机械臂钳口/稳定环闭合量
     var opacity: Double = 1
     static func lerp(_ a: StepPose, _ b: StepPose, _ t: Double) -> StepPose {
         func m(_ x: Double, _ y: Double) -> Double { x + (y - x) * t }
@@ -273,7 +307,7 @@ struct StepPose {
             euler: Vec3(x: m(a.euler.x, b.euler.x),
                         y: m(a.euler.y, b.euler.y),
                         z: m(a.euler.z, b.euler.z)),
-            scale: m(a.scale, b.scale), gripCurl: m(a.gripCurl, b.gripCurl),
+            scale: m(a.scale, b.scale), clampClose: m(a.clampClose, b.clampClose),
             opacity: m(a.opacity, b.opacity))
     }
 }
@@ -425,7 +459,7 @@ enum StepAnimationEngine {
             intensity *= min(parameters.depositFactor, 1.5)
         }
         if wrong { intensity *= 0.06 }
-        // 火焰门: 点燃步内 55% 处火柴凑近灯芯后渐入; 加热类步保持;
+        // 火焰门: 点燃步内 55% 处悬浮火柴凑近灯芯后渐入; 加热类步保持;
         // 其余步若本实验有酒精灯且已过点燃步, 保持小火(由场景层决定显隐)
         var flame = 0.0
         if subAction == .igniteLamp {
@@ -486,7 +520,7 @@ enum StepAnimationEngine {
 struct StepAnimationBudget: Hashable {
     var particlePool: Int      // 现象粒子池(气泡/沉淀/晶体共用上限)
     var dropletPool: Int       // 液滴池
-    var handSegments: Int      // 手部几何段数基准
+    var automationSegments: Int  // 机械臂/稳定环几何段数基准
     var streamSegments: Int    // 液柱管段数
     var fpsCap: Int            // 硬上限 60
     var note: String           // 当前档位说明(播放器明示)
@@ -507,7 +541,7 @@ struct StepAnimationBudget: Hashable {
         return StepAnimationBudget(
             particlePool: max(36, Int(160 * scale)),
             dropletPool: max(10, Int(36 * scale)),
-            handSegments: render.effectiveLOD >= 2 ? 40
+            automationSegments: render.effectiveLOD >= 2 ? 40
                 : (render.effectiveLOD == 1 ? 28 : 18),
             streamSegments: render.effectiveLOD >= 1 ? 20 : 12,
             fpsCap: fps,

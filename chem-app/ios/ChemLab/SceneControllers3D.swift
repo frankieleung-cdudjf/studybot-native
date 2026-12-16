@@ -315,7 +315,7 @@ final class ExperimentSceneController: ChemSceneController {
     private var progress = 0.15
     private var activeIndex = -1
     private var amount = 15.0
-    // 步骤全可视化动画编排(任务 I): 手+道具+现象池执行层与当前帧;
+    // 步骤全可视化动画编排(任务 I): 自动化演出+道具+现象池执行层与当前帧;
     // 帧由进度/参数/DIY 结果纯函数求得, 拖动/暂停/重播严格一致
     private var choreographer: StepAnimationChoreographer?
     private var choreography: StepChoreographyExperiment?
@@ -441,7 +441,7 @@ final class ExperimentSceneController: ChemSceneController {
         buildNeedle()
         buildCathodeBubbles()
         buildElectroFlow()
-        // 步骤动画编排层入场: 形象手持道具逐步演出(共享池/预算分档)
+        // 步骤动画编排层入场: 器材自演/悬浮工具/小型机械臂逐步演出(共享池/预算分档)
         choreography = StepChoreographyStore.choreography(
             for: item, config: config)
         let choreo = StepAnimationChoreographer()
@@ -1116,7 +1116,7 @@ final class ExperimentSceneController: ChemSceneController {
                 node.opacity = wireConnected ? 1 : 0.45
             }
         }
-        // 步骤动画编排帧落地: 手+道具+现象池(相位由进度派生, 暂停冻结)
+        // 步骤动画编排帧落地: 自动化演出+道具+现象池(相位由进度派生, 暂停冻结)
         if let choreographer, let choreography, let frame = choreoFrame,
            choreography.steps.indices.contains(frame.stepIndex) {
             choreographer.apply(

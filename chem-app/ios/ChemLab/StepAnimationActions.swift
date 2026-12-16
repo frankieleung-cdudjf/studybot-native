@@ -1,11 +1,12 @@
 import SceneKit
 import UIKit
 
-// MARK: - 步骤动画执行层（形象手 + 道具库 + 现象池）
+// MARK: - 步骤动画执行层（自动化演出 + 道具库 + 现象池）
 //
 // 引擎(StepAnimationEngine)每帧给出 StepAnimationFrame, 本层把它
-// 落到场景: 手持道具沿关键帧位姿轨道运动(抓取-抬升-倾斜-液柱-
-// 回正/吸液-移液-逐滴/划火柴-点燃/搅拌/振荡…), 现象用共享粒子
+// 落到场景: 器材自演/悬浮工具/小型机械臂/悬浮点火/全链自流转
+// 沿关键帧位姿轨道运动(自起-抬升-倾斜-液柱-回正/悬浮吸液-移液-
+// 逐滴/查灯芯-悬浮点火/自转搅拌/自振荡…), 现象用共享粒子
 // 池在主反应器内生成(气泡上升破裂、沉淀沉降堆积、晶体生长、
 // 变色扩散、分层、银镜、蒸汽、火花、冒烟), 液柱/液滴/读数牌/
 // 标注引线同步。道具与粒子池全场景共享一份, 按画质预算分档;
@@ -33,8 +34,9 @@ private enum StepPropKind: String {
 final class StepAnimationChoreographer {
     let root = SCNNode()
     private let budget: StepAnimationBudget
-    private let hand: StepAnimationHand
-    private let actorGroup = SCNNode()     // 手+道具同组运动
+    private let rig: StepAutomationRig
+    private let actorGroup = SCNNode()     // 自动化 rig+道具同组运动
+    private var contactShadow: SCNNode?    // 落点接触阴影(防悬浮漂移感)
     private var props: [StepPropKind: SCNNode] = [:]
     private var propLiquids: [StepPropKind: SCNNode] = [:]
     private var dropperBulb: SCNNode?
@@ -57,10 +59,11 @@ final class StepAnimationChoreographer {
 
     init(budget: StepAnimationBudget = .current()) {
         self.budget = budget
-        hand = StepAnimationHand(budget: budget)
+        rig = StepAutomationRig(budget: budget)
         root.addChildNode(actorGroup)
-        actorGroup.addChildNode(hand.root)
+        actorGroup.addChildNode(rig.root)
         buildPools()
+        buildContactShadow()
     }
 
     /// 离屏释放: 节点/粒子池/道具全部摘除, 几何材质走全局缓存回收
@@ -69,6 +72,22 @@ final class StepAnimationChoreographer {
         props.removeAll(); propLiquids.removeAll()
         droplets.removeAll(); pool.removeAll()
         streamNode = nil; calloutPlate = nil; readoutPlate = nil
+        contactShadow = nil
+    }
+
+    /// 接触阴影: 柔和暗盘贴台面, 随演员高度缩放/淡出——器材自演
+    /// 与悬浮工具的落点锚, 不用强光不加重曝光。
+    private func buildContactShadow() {
+        let mat = Chem3D.clone(Chem3D.colorMaterial(
+            0x0B1220, roughness: 1, alpha: 0.30))
+        mat.writesToDepthBuffer = false
+        Chem3D.applyTransparentPolicy(mat)
+        let disc = NodeKit.node(
+            GeoCache.cylinder(radius: 0.55, height: 0.012, radial: 36),
+            mat, at: Vec3(x: 0, y: -10, z: 0), castShadow: false)
+        disc.isHidden = true
+        root.addChildNode(disc)
+        contactShadow = disc
     }
 
     // MARK: 共享池（液滴/现象粒子, 预算分档）
@@ -85,7 +104,7 @@ final class StepAnimationChoreographer {
             droplets.append(d)
         }
         let mat = Chem3D.clone(Chem3D.colorMaterial(
-            0xFFFFFF, roughness: 0.25, alpha: 0.85, emissive: 0.35))
+            0xFFFFFF, roughness: 0.25, alpha: 0.75, emissive: 0.16))
         Chem3D.applyTransparentPolicy(mat)
         poolMaterial = mat
         for _ in 0..<budget.particlePool {
@@ -565,7 +584,7 @@ final class StepAnimationChoreographer {
         return g
     }
 
-    // MARK: 动作 -> 道具/手势映射
+    // MARK: 动作 -> 道具映射(自动化方式见 StepActionKind.automation)
 
     private func propKind(for action: StepActionKind) -> StepPropKind {
         switch action {
@@ -596,31 +615,7 @@ final class StepAnimationChoreographer {
         case .lightBeam: return .laserPen
         case .chromatography: return .chromaStrip
         case .measureVolume: return .beaker
-        case .heatLamp: return .match
-        }
-    }
-
-    private func grip(for action: StepActionKind) -> HandGripKind {
-        switch action {
-        case .pourTube, .shake, .observeCompare, .colorObserve,
-             .precipitateForm, .precipitateDissolve, .assembleCheck,
-             .gasGenerate, .gasWashDry, .gasCollect, .tailGasAbsorb,
-             .distill, .lightBeam, .chromatography, .measureVolume:
-            return .gripTube
-        case .pourBeaker, .capInvertShake, .washRinse, .filter,
-             .separateLayers, .extractionShake, .crystallizeCool:
-            return .gripBeaker
-        case .dropperAdd, .buretteTitrate, .pipetteTransfer,
-             .buildModel, .spectrumRead, .calcPlot, .connectWire:
-            return .pinchDropper
-        case .stir, .evaporate, .grind, .thermometerRead, .waterBath,
-             .flameColor, .phPaper, .phMeter:
-            return .gripRod
-        case .weigh, .addSolid: return .spatula
-        case .cutMetal, .insertElectrode, .dryCool: return .tweezers
-        case .igniteLamp, .igniteTest, .burnCombust, .heatLamp:
-            return .matchGrip
-        case .electrolysis, .galvanicConnect: return .switchGrip
+        case .heatLamp: return .none   // 酒精灯自燃加热, 无点火道具
         }
     }
 
@@ -628,8 +623,9 @@ final class StepAnimationChoreographer {
 
     private struct Actuation {
         var groupPose: StepPose
-        var handLocal: Vec3
-        var handEuler: Vec3
+        var rigLocal: Vec3
+        var rigEuler: Vec3
+        var tilt: Double = 0   // 容器倾角(液面反倾用)
         var streamFrom: Vec3?
         var streamTo: Vec3?
         var dripFrom: Vec3?
@@ -642,8 +638,13 @@ final class StepAnimationChoreographer {
                            params: StepAnimationParameters,
                            phase: Double) -> Actuation {
         let mouth = a.mainMouth
-        let front = 0.85   // 手/道具在装置前方通道, 不穿仪器
-        let enter = StepEasing.easeOut.value(min(t / 0.22, 1))
+        let front = 0.85   // 演员器材在装置前方通道, 不穿仪器不遮液面
+        // 入场带微停顿: 快到位(16%)->短暂停稳->落位, 像真实
+        // 自动化设备加减速, 不是匀速滑入更不是瞬移
+        let enter = StepTrack(keys: [
+            (0, 0, .linear), (0.16, 0.93, .easeOut),
+            (0.20, 0.965, .linear), (0.26, 1, .spring),
+            (1, 1, .linear)]).sample(t)
         let exit = StepEasing.easeInOut.value(
             min(max((t - 0.90) / 0.10, 0), 1))
         let lift = sin(min(max(t, 0), 1) * .pi)
@@ -663,7 +664,7 @@ final class StepAnimationChoreographer {
         case .pourTube, .precipitateForm, .precipitateDissolve,
              .colorObserve, .observeCompare, .shake, .pourBeaker,
              .washRinse, .measureVolume, .crystallizeCool:
-            // 试管/烧杯自起: 抓取抬升 -> 口对主器口上方 -> 倾斜成股 -> 回正
+            // 试管/烧杯自起: 抬升 -> 口对主器口上方 -> 倾斜成股 -> 回正
             let isBeaker = [.pourBeaker, .washRinse, .measureVolume,
                             .crystallizeCool].contains(action)
             let observeOnly = action == .observeCompare
@@ -690,8 +691,9 @@ final class StepAnimationChoreographer {
             let pouring = tilt > tiltMax * 0.55 && !observeOnly
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.34, y: 0.28, z: 0.42),
-                handEuler: Vec3(x: 0.25, y: -0.35, z: 0.15),
+                rigLocal: Vec3(x: 0.34, y: 0.28, z: 0.42),
+                rigEuler: Vec3(x: 0.25, y: -0.35, z: 0.15),
+                tilt: tilt,
                 streamFrom: pouring ? lip : nil,
                 streamTo: pouring
                     ? Vec3(x: mouth.x, y: a.mainLiquidY + 0.05, z: mouth.z)
@@ -700,7 +702,7 @@ final class StepAnimationChoreographer {
                 readout: action == .measureVolume
                     ? String(format: "%.1f mL", 18 + 32 * t) : nil)
         case .dropperAdd, .pipetteTransfer, .buretteTitrate:
-            // 滴管: 吸液( bulb 挤压) -> 移至口上方 -> 逐滴下落
+            // 滴管悬浮: 吸液(胶头自挤压) -> 移至口上方 -> 逐滴下落
             let hover = Vec3(x: mouth.x + 0.12, y: mouth.y + 0.55,
                              z: mouth.z + front * 0.35)
             let sway = 0.05 * sin(phase * 2.2)
@@ -710,16 +712,31 @@ final class StepAnimationChoreographer {
                            z: p.position.z)
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.30, y: action == .buretteTitrate ? 0.30 : 0.95,
+                rigLocal: Vec3(x: 0.30, y: action == .buretteTitrate ? 0.30 : 0.95,
                                 z: 0.40),
-                handEuler: Vec3(x: 0.35, y: -0.4, z: 0.1),
+                rigEuler: Vec3(x: 0.35, y: -0.4, z: 0.1),
                 streamFrom: nil, streamTo: nil,
                 dripFrom: tip,
                 dripTo: Vec3(x: mouth.x, y: a.mainLiquidY + 0.04, z: mouth.z),
                 readout: action == .buretteTitrate
                     ? String(format: "滴定 %.1f mL", 4 + 16 * t) : nil)
-        case .igniteLamp, .heatLamp, .igniteTest, .burnCombust:
-            // 划火柴: 侧方划擦 -> 火焰生成 -> 凑近灯芯/瓶口 -> 点燃撤离
+        case .heatLamp:
+            // 酒精灯自燃加热: 无点火道具, 火焰在灯芯处由火焰门
+            // 驱动; 演员组停在灯侧上方供标注锚点, 不遮容器
+            let target = a.lampWick ?? mouth
+            let p = pose(Vec3(x: target.x + 0.55, y: target.y + 0.35,
+                              z: target.z + front * 0.6),
+                         euler: Vec3(x: 0, y: 0, z: 0))
+            return Actuation(
+                groupPose: p,
+                rigLocal: Vec3(x: 0.3, y: 0.2, z: 0.4),
+                rigEuler: Vec3(x: 0.3, y: -0.3, z: 0.1),
+                streamFrom: nil, streamTo: nil, dripFrom: nil,
+                dripTo: nil,
+                readout: "外焰加热 · 熄灯用灯帽盖灭")
+        case .igniteLamp, .igniteTest, .burnCombust:
+            // 悬浮点火规范顺序: 先悬停查灯芯/酒精量 -> 悬浮火柴
+            // 侧方划擦 -> 火焰生成 -> 凑近灯芯/瓶口 -> 点燃撤离
             let target = a.lampWick ?? Vec3(x: mouth.x, y: mouth.y + 0.25,
                                             z: mouth.z)
             let strike = StepTrack(keys: [
@@ -732,12 +749,19 @@ final class StepAnimationChoreographer {
                 y: target.y - 0.55 + approach * 0.30,
                 z: target.z + front * 0.75 - approach * 0.35)
             let p = pose(pos, euler: Vec3(x: 0.5, y: 0, z: 0.85))
+            let readout: String?
+            if action == .igniteLamp {
+                readout = t < 0.30 ? "查灯芯 · 酒精量 1/4～2/3"
+                    : (t < 0.55 ? "悬浮火柴划燃" : "凑近灯芯点燃")
+            } else {
+                readout = nil
+            }
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.26, y: 0.10, z: 0.38),
-                handEuler: Vec3(x: 0.4, y: -0.3, z: 0.2),
+                rigLocal: Vec3(x: 0.26, y: 0.10, z: 0.38),
+                rigEuler: Vec3(x: 0.4, y: -0.3, z: 0.2),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
-                readout: nil)
+                readout: readout)
         case .flameColor:
             // 铂丝蘸液后入外焰: 在灯焰上方小幅画圈, 焰色由场景火焰呈现
             let target = a.lampWick ?? mouth
@@ -748,12 +772,12 @@ final class StepAnimationChoreographer {
             let p = pose(pos, euler: Vec3(x: 0.9, y: 0, z: 0.5))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.30, y: 0.55, z: 0.40),
-                handEuler: Vec3(x: 0.4, y: -0.35, z: 0.1),
+                rigLocal: Vec3(x: 0.30, y: 0.55, z: 0.40),
+                rigEuler: Vec3(x: 0.4, y: -0.35, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         case .stir, .evaporate, .grind:
-            // 玻璃棒入液圆周搅拌不碰壁; 蒸发/研磨同轨幅度不同
+            // 玻璃棒自转入液圆周搅拌不碰壁; 蒸发/研磨同轨幅度不同
             let r = min(a.mainRadius * 0.45, 0.34)
             let ang = phase * (action == .grind ? 5.5 : 3.6)
             let pos = Vec3(x: mouth.x + r * cos(ang),
@@ -763,8 +787,8 @@ final class StepAnimationChoreographer {
                                           z: 0.32 * cos(ang)))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.28, y: 0.95, z: 0.42),
-                handEuler: Vec3(x: 0.45, y: -0.4, z: 0.15),
+                rigLocal: Vec3(x: 0.28, y: 0.95, z: 0.42),
+                rigEuler: Vec3(x: 0.45, y: -0.4, z: 0.15),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         case .capInvertShake:
@@ -778,20 +802,20 @@ final class StepAnimationChoreographer {
                                           z: 0.12 * sin(phase * 10) * lift))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.42, y: 0.75, z: 0.45),
-                handEuler: Vec3(x: 0.3, y: -0.35, z: 0.1),
+                rigLocal: Vec3(x: 0.42, y: 0.75, z: 0.45),
+                rigEuler: Vec3(x: 0.3, y: -0.35, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         case .filter, .separateLayers, .extractionShake:
-            // 漏斗悬于接收器口, 滤液自茎尖逐滴落下; 分液/萃取摇动漏斗
+            // 漏斗悬浮定位于接收器口, 滤液自流逐滴落下; 分液/萃取自摇
             let wiggle = action == .filter ? 0 : 0.22 * sin(phase * 9) * lift
             let pos = Vec3(x: mouth.x, y: mouth.y + 0.30,
                            z: mouth.z + front * 0.30)
             let p = pose(pos, euler: Vec3(x: wiggle, y: 0, z: wiggle * 0.6))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.48, y: 0.72, z: 0.42),
-                handEuler: Vec3(x: 0.3, y: -0.4, z: 0.1),
+                rigLocal: Vec3(x: 0.48, y: 0.72, z: 0.42),
+                rigEuler: Vec3(x: 0.3, y: -0.4, z: 0.1),
                 streamFrom: nil, streamTo: nil,
                 dripFrom: Vec3(x: p.position.x, y: p.position.y - 0.05,
                                z: p.position.z),
@@ -799,7 +823,7 @@ final class StepAnimationChoreographer {
                 readout: nil)
         case .distill, .gasGenerate, .gasWashDry, .gasCollect,
              .tailGasAbsorb, .assembleCheck:
-            // 气体链: 手扶发生器/导管接口压紧查漏, 气流由现象池沿链呈现;
+            // 气体链全链自流转: 气流由现象池沿链呈现, 无操作者遮挡;
             // 蒸馏另在接收端逐滴馏分
             let pos = Vec3(x: a.activeBase.x + 0.55,
                            y: a.activeBase.y + 1.15,
@@ -809,8 +833,8 @@ final class StepAnimationChoreographer {
                          euler: Vec3(x: 0.15, y: -0.2, z: 0.35))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.30, y: 0.45, z: 0.42),
-                handEuler: Vec3(x: 0.35, y: -0.35, z: 0.15),
+                rigLocal: Vec3(x: 0.30, y: 0.45, z: 0.42),
+                rigEuler: Vec3(x: 0.35, y: -0.35, z: 0.15),
                 streamFrom: nil, streamTo: nil,
                 dripFrom: action == .distill
                     ? Vec3(x: mouth.x, y: mouth.y + 0.55, z: mouth.z) : nil,
@@ -821,7 +845,7 @@ final class StepAnimationChoreographer {
                     ? String(format: "馏分 %.0f ℃",
                              78 + 22 * params.concentration) : nil)
         case .electrolysis, .galvanicConnect, .connectWire:
-            // 合闸/接线: 手拨开关后撤离, 两极现象持续
+            // 合闸/接线: 小型机械臂拨开关/接端子后撤离, 两极现象持续
             let pos = Vec3(x: a.activeBase.x + 0.9,
                            y: a.activeBase.y + 1.35,
                            z: a.activeBase.z + front * 0.8)
@@ -832,14 +856,14 @@ final class StepAnimationChoreographer {
                          euler: Vec3(x: 0.2, y: -0.3, z: 0.1))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.34, y: 0.30, z: 0.44),
-                handEuler: Vec3(x: 0.4, y: -0.35, z: 0.1),
+                rigLocal: Vec3(x: 0.34, y: 0.30, z: 0.44),
+                rigEuler: Vec3(x: 0.4, y: -0.35, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: String(format: "%.1f V · %.2f A",
                                 params.voltage,
                                 params.voltage * params.depositFactor * 0.22))
         case .insertElectrode, .cutMetal:
-            // 镊子夹金属片斜插入液面下, 释放后撤离
+            // 机械臂镊子夹金属片斜插入液面下, 释放后撤离
             let pos = Vec3(x: mouth.x + 0.25, y: mouth.y + 0.45 - lift * 0.1,
                            z: mouth.z + front * 0.45)
             let dip = StepTrack(keys: [
@@ -849,12 +873,12 @@ final class StepAnimationChoreographer {
                          euler: Vec3(x: 0.25, y: 0, z: 0.30))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.28, y: 0.72, z: 0.40),
-                handEuler: Vec3(x: 0.4, y: -0.35, z: 0.15),
+                rigLocal: Vec3(x: 0.28, y: 0.72, z: 0.40),
+                rigEuler: Vec3(x: 0.4, y: -0.35, z: 0.15),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         case .weigh, .addSolid:
-            // 药匙取样 -> 移至器口/称量纸 -> 轻抖落料
+            // 悬浮药匙取样 -> 移至器口/称量纸 -> 轻抖落料
             let target = action == .weigh
                 ? Vec3(x: a.activeBase.x, y: a.benchY + 0.85,
                        z: a.activeBase.z + front * 0.5)
@@ -865,8 +889,8 @@ final class StepAnimationChoreographer {
                          euler: Vec3(x: 0.55, y: 0, z: -0.35))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.22, y: 0.18, z: 0.48),
-                handEuler: Vec3(x: 0.5, y: -0.3, z: 0.1),
+                rigLocal: Vec3(x: 0.22, y: 0.18, z: 0.48),
+                rigEuler: Vec3(x: 0.5, y: -0.3, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: action == .weigh
                     ? String(format: "%.2f g",
@@ -890,8 +914,8 @@ final class StepAnimationChoreographer {
             }
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.30, y: 0.85, z: 0.42),
-                handEuler: Vec3(x: 0.42, y: -0.38, z: 0.12),
+                rigLocal: Vec3(x: 0.30, y: 0.85, z: 0.42),
+                rigEuler: Vec3(x: 0.42, y: -0.38, z: 0.12),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: readout)
         case .lightBeam:
@@ -902,8 +926,8 @@ final class StepAnimationChoreographer {
             let p = pose(pos, euler: Vec3(x: 0, y: 0, z: 1.45))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.30, y: 0.42, z: 0.42),
-                handEuler: Vec3(x: 0.35, y: -0.35, z: 0.1),
+                rigLocal: Vec3(x: 0.30, y: 0.42, z: 0.42),
+                rigEuler: Vec3(x: 0.35, y: -0.35, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         case .chromatography:
@@ -912,12 +936,12 @@ final class StepAnimationChoreographer {
             let p = pose(pos, euler: Vec3(x: 0, y: -0.25, z: 0))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.55, y: 0.85, z: 0.45),
-                handEuler: Vec3(x: 0.4, y: -0.35, z: 0.1),
+                rigLocal: Vec3(x: 0.55, y: 0.85, z: 0.45),
+                rigEuler: Vec3(x: 0.4, y: -0.35, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         case .buildModel, .spectrumRead, .calcPlot:
-            // 模型/谱图/图表立于台面, 手指沿峰/曲线点读, 模型缓转
+            // 模型/谱图/图表立于台面自演, 悬浮指示沿峰/曲线点读, 模型缓转
             let pos = Vec3(x: mouth.x + 0.35, y: a.benchY + 0.10,
                            z: mouth.z + front * 0.85)
             let spin = action == .buildModel ? phase * 0.55 : -0.18
@@ -933,8 +957,8 @@ final class StepAnimationChoreographer {
             }
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.75, y: 0.55, z: 0.50),
-                handEuler: Vec3(x: 0.45, y: -0.4, z: 0.1),
+                rigLocal: Vec3(x: 0.75, y: 0.55, z: 0.50),
+                rigEuler: Vec3(x: 0.45, y: -0.4, z: 0.1),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: readout)
         case .dryCool:
@@ -944,8 +968,8 @@ final class StepAnimationChoreographer {
             let p = pose(pos, euler: Vec3(x: 0.15, y: 0, z: 0.2))
             return Actuation(
                 groupPose: p,
-                handLocal: Vec3(x: 0.30, y: 0.95, z: 0.42),
-                handEuler: Vec3(x: 0.4, y: -0.35, z: 0.12),
+                rigLocal: Vec3(x: 0.30, y: 0.95, z: 0.42),
+                rigEuler: Vec3(x: 0.4, y: -0.35, z: 0.12),
                 streamFrom: nil, streamTo: nil, dripFrom: nil, dripTo: nil,
                 readout: nil)
         }
@@ -989,7 +1013,7 @@ final class StepAnimationChoreographer {
         }
         // 火柴火焰: 划擦后(42%)生成摇曳, 点燃目标后渐熄
         if let flame = matchFlame {
-            let on = [.igniteLamp, .igniteTest, .burnCombust, .heatLamp]
+            let on = [.igniteLamp, .igniteTest, .burnCombust]
                 .contains(action) && t > 0.40 && t < 0.96
             flame.isHidden = !on
             if on {
@@ -1025,21 +1049,41 @@ final class StepAnimationChoreographer {
         actorGroup.scale = v3(act.groupPose.scale, act.groupPose.scale,
                               act.groupPose.scale)
         actorGroup.opacity = CGFloat(act.groupPose.opacity)
-        // 手在组内对位道具抓握点; 抓取过程握力渐入, 退场松开
-        hand.root.position = v3(act.handLocal)
-        hand.root.eulerAngles = v3(act.handEuler)
-        let grasp = StepTrack(keys: [
-            (0, 0.35, .linear), (0.22, 1, .easeInOut),
-            (0.88, 1, .linear), (1, 0.45, .easeOut)]).sample(t)
-        let baseGrip = grip(for: action)
-        hand.setCurl(baseGrip.fingerCurl.map { $0 * grasp },
-                     curlScale: kind == .beaker || kind == .funnel
-                         ? 0.78 : 1.0)
-        hand.rememberBasePosition()
-        hand.update(dt: max(dt, 0.001), time: time)
+        // 自动化 rig 对位道具夹持/悬浮中心; 钳口闭合渐入,
+        // 退场张开。自演/自流转 rig 隐藏, 容器现象零遮挡。
+        // rig 整体右后偏移, 体积小不挡主反应器液面。
+        rig.root.position = v3(act.rigLocal.x + 0.18, act.rigLocal.y,
+                               act.rigLocal.z + 0.10)
+        rig.root.eulerAngles = v3(act.rigEuler)
+        let clamp = StepTrack(keys: [
+            (0, 0.25, .linear), (0.22, 1, .easeInOut),
+            (0.88, 1, .linear), (1, 0.35, .easeOut)]).sample(t)
+        rig.setMode(action.automation, clamp: clamp)
+        rig.rememberBasePosition()
+        rig.update(dt: max(dt, 0.001), time: time)
         if lastAction != action {
-            hand.snapToTarget()
+            rig.snapToTarget()
             lastAction = action
+        }
+        // 源液面反倾: 容器倾倒时液面趋水平(重力感), 不是整块
+        // 液体跟着容器刚性翻转
+        if let liq = propLiquids[kind],
+           [.pourTube, .beaker].contains(kind) {
+            liq.eulerAngles = v3(0, 0, -act.tilt * 0.55)
+            liq.position = v3(sin(act.tilt) * 0.07,
+                              liq.position.y, 0)
+        }
+        // 落点接触阴影: 贴台面, 高度越高越淡越大
+        if let shadow = contactShadow {
+            let h = max(act.groupPose.position.y - anchors.benchY, 0.1)
+            let s = min(0.7 + h * 0.22, 1.5)
+            shadow.position = v3(act.groupPose.position.x,
+                                 anchors.benchY + 0.02,
+                                 act.groupPose.position.z)
+            shadow.scale = v3(s, 1, s)
+            shadow.opacity = CGFloat(max(0.55 - h * 0.14, 0.12)
+                                     * act.groupPose.opacity)
+            shadow.isHidden = act.groupPose.opacity < 0.05
         }
 
         updateStream(from: act.streamFrom, to: act.streamTo,
@@ -1138,10 +1182,12 @@ final class StepAnimationChoreographer {
             case .beam: hex = 0xEF4444
             default: hex = colorHex
             }
-            mat.diffuse.contents = uiColor(hex, alpha: 0.85)
+            // 现象自发光压低(配合曝光修复线): 容器内气泡/沉淀/
+            // 变色靠本体色与透光看清, 不靠发光糊成白曝光
+            mat.diffuse.contents = uiColor(hex, alpha: 0.78)
             mat.emission.contents = uiColor(hex)
             mat.emission.intensity = kind == .sparks || kind == .flame
-                ? 1.3 : 0.35
+                ? 0.85 : 0.16
         }
         // 分层/银镜专用壳体(懒建, 与池互斥显隐)
         updateShells(kind: kind, anchors: a, intensity: intensity,
@@ -1372,7 +1418,7 @@ final class StepAnimationChoreographer {
             root.addChildNode(plate)
             calloutPlate = plate
             let leaderMat = Chem3D.clone(Chem3D.colorMaterial(
-                Chem3D.mintHex, roughness: 0.5, alpha: 0.75, emissive: 0.55))
+                Chem3D.mintHex, roughness: 0.5, alpha: 0.75, emissive: 0.30))
             leaderMat.writesToDepthBuffer = false
             let leader = NodeKit.node(
                 GeoCache.cylinder(radius: 1, height: 1, radial: 8),
