@@ -107,7 +107,7 @@ struct PhysSceneView: View {
                     .font(.caption2).foregroundStyle(.cyan.opacity(0.9))
                     .lineLimit(1).minimumScaleFactor(0.8)
             }
-            .frame(width: 118, alignment: .leading)
+            .frame(width: 104, alignment: .leading)
             .padding(.horizontal, 10).padding(.vertical, 6)
             .background(.black.opacity(0.42),
                         in: RoundedRectangle(cornerRadius: 10))
@@ -159,8 +159,10 @@ struct PhysSceneView: View {
         Button(action: action) {
             Label(text, systemImage: icon)
                 .font(.caption.bold())
+                .lineLimit(1)
+                .fixedSize(horizontal: true, vertical: false)
                 .foregroundStyle(active ? .black : .white)
-                .padding(.horizontal, 10).padding(.vertical, 7)
+                .padding(.horizontal, 8).padding(.vertical, 7)
                 .background(active ? Color.cyan
                                    : Color.black.opacity(0.42),
                             in: Capsule())
