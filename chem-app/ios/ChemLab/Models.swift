@@ -98,6 +98,8 @@ struct EquationItem: Identifiable, Hashable, Decodable {
     var condition: String = ""
     var note: String = ""          // 现象 / 说明
     var kind: String = ""          // 化学方程式 / 离子方程式 / 电极反应 …
+    var ionic: String = ""         // 对应离子方程式（适用时）
+    var heat: String = ""          // 放热 / 吸热（数据标注时）
     var id: String { kind + "|" + equation + "|" + condition }
 
     init(equation: String, condition: String = "", note: String = "", kind: String = "") {
@@ -106,7 +108,8 @@ struct EquationItem: Identifiable, Hashable, Decodable {
     }
 
     enum CodingKeys: String, CodingKey {
-        case equation, condition, note, kind, type, description, phenomenon, text, formula
+        case equation, condition, cond, note, kind, type, description, phenomenon, text, formula
+        case ionic, heat
     }
     init(from decoder: Decoder) throws {
         if let single = try? decoder.singleValueContainer(),
@@ -115,9 +118,27 @@ struct EquationItem: Identifiable, Hashable, Decodable {
         }
         let c = try decoder.container(keyedBy: CodingKeys.self)
         equation = c.flexibleText(anyOf: [.equation, .text, .formula])
-        condition = c.flexibleText(.condition)
+        condition = c.flexibleText(anyOf: [.condition, .cond])
         note = c.flexibleText(anyOf: [.note, .description, .phenomenon])
         kind = c.flexibleText(anyOf: [.kind, .type])
+        ionic = c.flexibleText(.ionic)
+        heat = c.flexibleText(.heat)
+    }
+}
+
+/// 结构化物性（chem-data physical 字典：状态/颜色/气味/溶解性/熔沸点/密度）
+struct PhysicalInfo: Hashable, Decodable {
+    var state: String = ""
+    var color: String = ""
+    var odor: String = ""
+    var solubility: String = ""
+    var meltingPoint: String = ""
+    var boilingPoint: String = ""
+    var density: String = ""
+    var notes: String = ""
+    var isEmpty: Bool {
+        [state, color, odor, solubility, meltingPoint, boilingPoint, density]
+            .allSatisfy { $0.isEmpty }
     }
 }
 
@@ -146,6 +167,13 @@ struct Compound: Identifiable, Hashable, Decodable {
     var ionicReactions: [EquationItem] = []
     /// 俗名/别名（数据可选；缺失时用 SubstanceAliases 内置俗名表兜底）
     var aliases: [String] = []
+    // 单质扩充字段（任务E；全部可选，旧数据缺失时为空）
+    var subgroup: String = ""              // 单质分组：碱金属/卤素单质/稀有气体…
+    var allotropeIds: [String] = []        // 同素异形体互链（化合物 id）
+    var storage: String = ""               // 保存方法
+    var searchAliases: [String] = []       // 搜索别名（化学式/中文名/俗名）
+    var reactionDetails: [EquationItem] = []  // 结构化反应圈（条件/离子式/吸放热）
+    var physicalInfo: PhysicalInfo? = nil  // 结构化物性数据
 
     enum CodingKeys: String, CodingKey {
         case id, name, formula, english, category, molarMass
@@ -158,6 +186,7 @@ struct Compound: Identifiable, Hashable, Decodable {
         case commonReactions, reactions, reactionEquations, equations
         case ionicReactions, ionicEquations, ionic
         case aliases, commonNames, nicknames, alias
+        case subgroup, allotropeIds, storage, searchAliases, reactionDetails
     }
 
     init(from decoder: Decoder) throws {
@@ -179,6 +208,13 @@ struct Compound: Identifiable, Hashable, Decodable {
         preparation = c.flexibleText(anyOf: [.preparation, .prepare, .synthesis, .labPreparation])
         testMethod = c.flexibleText(anyOf: [.testMethod, .detection, .identification, .test])
         safety = c.flexibleText(anyOf: [.safety, .safetyNotes])
+        subgroup = c.string(.subgroup)
+        allotropeIds = c.strings(.allotropeIds)
+        storage = c.string(.storage)
+        searchAliases = c.strings(.searchAliases)
+        reactionDetails = (try? c.decodeIfPresent([EquationItem].self,
+                                                  forKey: .reactionDetails)) ?? nil ?? []
+        physicalInfo = (try? c.decodeIfPresent(PhysicalInfo.self, forKey: .physical)) ?? nil
         commonReactions = c.equationItems(anyOf: [.commonReactions, .reactions, .reactionEquations, .equations])
         ionicReactions = c.equationItems(anyOf: [.ionicReactions, .ionicEquations, .ionic])
         aliases = []

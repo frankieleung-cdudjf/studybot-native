@@ -188,6 +188,12 @@ enum SubstanceSearch {
                compound.english.lowercased().contains(q.lowercased()) {
                 consider(55, "英文名")
             }
+            for alias in compound.searchAliases where alias == q {
+                consider(95, "别名")
+            }
+            if !compound.subgroup.isEmpty, compound.subgroup.contains(q) {
+                consider(45, "单质分组")
+            }
             if compound.category.contains(q) { consider(30, "类别") }
             if compound.properties.contains(q) || compound.uses.contains(q)
                 || compound.appearance.contains(q) {
@@ -507,7 +513,17 @@ struct SubstanceCenterView: View {
         PropertySplitter.split(item)
     }
     private var ionic: [EquationItem] {
-        EquationResolver.compoundIonic(item, store: store)
+        var out = EquationResolver.compoundIonic(item, store: store)
+        var seen = Set(out.map { EquationResolver.normalized($0.equation) })
+        for detail in item.reactionDetails where !detail.ionic.isEmpty {
+            let key = EquationResolver.normalized(detail.ionic)
+            if !seen.contains(key) {
+                seen.insert(key)
+                out.append(EquationItem(equation: detail.ionic,
+                                        note: detail.note, kind: "离子方程式"))
+            }
+        }
+        return out
     }
     private var moleculeModel: MoleculeModel? {
         let keys = SubstanceAliases.formulaKeys(for: item)
@@ -598,8 +614,15 @@ struct SubstanceCenterView: View {
 
         for reaction in store.data.reactions { classify(reaction) }
         // 化合物自带的常见/相关方程式补入（不在反应库中的合成 Reaction 行）
-        let extra = item.commonReactions
-            + item.relatedReactions.map { EquationItem(equation: $0) }
+        let detailItems = item.reactionDetails.map { detail in
+            EquationItem(equation: detail.equation, condition: detail.condition,
+                         note: [detail.note, detail.heat].filter { !$0.isEmpty }
+                             .joined(separator: " · "),
+                         kind: "化学方程式")
+        }
+        let extra = item.commonReactions + (detailItems.isEmpty
+            ? item.relatedReactions.map { EquationItem(equation: $0) }
+            : detailItems)
         for (index, eq) in extra.enumerated() {
             classify(Reaction(id: "syn-\(item.id)-\(index)",
                               category: item.category,
@@ -633,15 +656,20 @@ struct SubstanceCenterView: View {
                 DetailSection(title: "安全与防护", icon: "exclamationmark.triangle",
                               text: item.safety.isEmpty ? item.hazards : item.safety)
                     .staggered(10)
+                if !item.storage.isEmpty {
+                    DetailSection(title: "保存方法", icon: "archivebox",
+                                  text: item.storage).staggered(11)
+                }
+                allotropeSection.staggered(12)
                 BulletSection(title: "高考考点", icon: "target",
-                              items: item.examPoints).staggered(11)
-                relatedExperimentsSection.staggered(12)
+                              items: item.examPoints).staggered(13)
+                relatedExperimentsSection.staggered(14)
                 QuestionSectionView(
                     subtitle: "按物质「\(item.name)」\(aliases.first.map { "（\($0)）" } ?? "")匹配 · 选择题点选判对错，解答题分步展开",
                     questions: QuestionStore.shared.forSubstance(item, aliases: aliases),
                     generalFallback: QuestionStore.shared.general())
-                    .staggered(13)
-                sameCategorySection.staggered(14)
+                    .staggered(15)
+                sameCategorySection.staggered(16)
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
@@ -730,6 +758,38 @@ struct SubstanceCenterView: View {
             }
             if !item.english.isEmpty {
                 Divider(); InfoRow(label: "英文名", value: item.english)
+            }
+            if !item.subgroup.isEmpty {
+                Divider(); InfoRow(label: "单质分组", value: item.subgroup)
+            }
+            if let phys = item.physicalInfo, !phys.isEmpty {
+                if !phys.state.isEmpty {
+                    Divider(); InfoRow(label: "状态", value: phys.state)
+                }
+                if !phys.color.isEmpty {
+                    Divider(); InfoRow(label: "颜色", value: phys.color)
+                }
+                if !phys.meltingPoint.isEmpty, phys.meltingPoint != "—" {
+                    Divider()
+                    InfoRow(label: "熔点",
+                            value: phys.meltingPoint.last?.isNumber == true
+                                ? phys.meltingPoint + " ℃" : phys.meltingPoint)
+                }
+                if !phys.boilingPoint.isEmpty, phys.boilingPoint != "—" {
+                    Divider()
+                    InfoRow(label: "沸点",
+                            value: phys.boilingPoint.last?.isNumber == true
+                                ? phys.boilingPoint + " ℃" : phys.boilingPoint)
+                }
+                if !phys.density.isEmpty {
+                    Divider()
+                    InfoRow(label: "密度",
+                            value: phys.density.contains("g")
+                                ? phys.density : phys.density + " g·cm⁻³")
+                }
+                if !phys.solubility.isEmpty {
+                    Divider(); InfoRow(label: "溶解性", value: phys.solubility)
+                }
             }
         }
         .chemCard()
@@ -881,6 +941,41 @@ struct SubstanceCenterView: View {
                         .frame(minHeight: 48)
                         .contentShape(Rectangle())
                     }.buttonStyle(PressableStyle(scale: 0.98))
+                }
+            }
+            .chemCard()
+        }
+    }
+
+    @ViewBuilder
+    private var allotropeSection: some View {
+        let others = item.allotropeIds.compactMap { id in
+            store.data.compounds.first { $0.id == id }
+        }
+        if !others.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                Label("同素异形体", systemImage: "arrow.triangle.2.circlepath")
+                    .font(.headline).foregroundStyle(Theme.teal)
+                Text("同种元素组成、结构与性质不同的单质，点按互看详情与反应圈。")
+                    .font(.footnote).foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 8)],
+                          alignment: .leading, spacing: 8) {
+                    ForEach(others) { other in
+                        NavigationLink(value: other) {
+                            VStack(spacing: 2) {
+                                Text(subscriptedFormula(other.formula))
+                                    .font(.subheadline.weight(.bold))
+                                    .foregroundStyle(Theme.teal).lineLimit(1)
+                                Text(other.name).font(.caption)
+                                    .foregroundStyle(.primary).lineLimit(1)
+                            }
+                            .frame(maxWidth: .infinity, minHeight: 52)
+                            .background(Theme.background.opacity(0.6),
+                                        in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                            .contentShape(Rectangle())
+                        }.buttonStyle(PressableStyle(scale: 0.95))
+                    }
                 }
             }
             .chemCard()
