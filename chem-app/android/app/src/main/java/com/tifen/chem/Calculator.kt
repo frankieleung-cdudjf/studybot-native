@@ -227,7 +227,7 @@ fun MolarCalculatorScreen() {
                         Text("${subFormula(input.trim())} 的摩尔质量",
                             color = Color.White.copy(alpha = 0.9f), fontSize = 14.sp)
                         Spacer(Modifier.height(6.dp))
-                        Text("${trimNum(result.total)} g/mol", color = Color.White,
+                        Text("${trimNum(result.total)} g·mol⁻¹", color = Color.White,
                             fontSize = 36.sp, fontWeight = FontWeight.ExtraBold)
                         Text("相对分子质量 Mr = ${trimNum(result.total)}",
                             color = Color.White.copy(alpha = 0.85f), fontSize = 13.sp)

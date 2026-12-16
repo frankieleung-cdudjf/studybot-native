@@ -255,7 +255,7 @@ fun ExperimentEquationCard(
                         Reaction3DChip(r.equation, r.condition, navigate = navigate)
                     }
                     if (r.note.isNotBlank()) {
-                        Text(subFormula(r.note), color = Palette.Muted, fontSize = 13.sp,
+                        ChemText(r.note, color = Palette.Muted, fontSize = 13.sp,
                             lineHeight = 19.sp)
                     }
                 }
@@ -281,7 +281,7 @@ fun ExperimentEquationCard(
                 Spacer(Modifier.height(8.dp))
                 Text("现象对应", color = Palette.Amber, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(3.dp))
-                Text(subFormula(info.phenomenonNote), color = Palette.TextMain,
+                ChemText(info.phenomenonNote, color = Palette.TextMain,
                     fontSize = 14.sp, lineHeight = 21.sp)
             }
             if (progress != null) {

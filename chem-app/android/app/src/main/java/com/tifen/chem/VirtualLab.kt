@@ -468,8 +468,8 @@ fun TitrationSim() {
         },
         controls = {
             SegmentedRow(listOf("强酸 HCl", "弱酸 CH₃COOH"), if (weak) 1 else 0) { weak = it == 1 }
-            ParamSliderRow("酸浓度", ca, 0.02f..0.50f, String.format("%.2f mol/L", ca)) { ca = it }
-            ParamSliderRow("NaOH 浓度", cb, 0.02f..0.50f, String.format("%.2f mol/L", cb)) { cb = it }
+            ParamSliderRow("酸浓度", ca, 0.02f..0.50f, String.format("%.2f mol·L⁻¹", ca)) { ca = it }
+            ParamSliderRow("NaOH 浓度", cb, 0.02f..0.50f, String.format("%.2f mol·L⁻¹", cb)) { cb = it }
             ParamSliderRow("滴加体积", vb, 0f..50f, String.format("%.1f mL", vb)) { vb = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 ReadoutChip("距等当点", String.format("%+.1f mL", vb - vEq), Modifier.weight(1f))
@@ -584,8 +584,8 @@ fun GalvanicSim() {
             }
         },
         controls = {
-            ParamSliderRow("lg c(Zn²⁺)", logZn, -3f..0f, String.format("%.3f mol/L", 10f.pow(logZn))) { logZn = it }
-            ParamSliderRow("lg c(Cu²⁺)", logCu, -3f..0f, String.format("%.3f mol/L", 10f.pow(logCu))) { logCu = it }
+            ParamSliderRow("lg c(Zn²⁺)", logZn, -3f..0f, String.format("%.3f mol·L⁻¹", 10f.pow(logZn))) { logZn = it }
+            ParamSliderRow("lg c(Cu²⁺)", logCu, -3f..0f, String.format("%.3f mol·L⁻¹", 10f.pow(logCu))) { logCu = it }
             ParamSliderRow("工作时间", minutes, 0f..60f, String.format("%.0f min", minutes)) { minutes = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 ReadoutChip("盐桥 K⁺ 方向", "移向正极区", Modifier.weight(1f))
@@ -711,7 +711,7 @@ fun GasSim() {
         },
         controls = {
             SegmentedRow(gases, gas) { gas = it }
-            ParamSliderRow("产气速率", rate, 2f..80f, String.format("%.0f mmol/min", rate)) { rate = it }
+            ParamSliderRow("产气速率", rate, 2f..80f, String.format("%.0f mmol·min⁻¹", rate)) { rate = it }
             ParamSliderRow("收集时间", seconds, 0f..120f, String.format("%.0f s", seconds)) { seconds = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 ReadoutChip("验满方法", when (gas) { 0 -> "带火星木条"; 1 -> "点燃爆鸣"; 2 -> "燃着木条"; else -> "淀粉KI试纸" }, Modifier.weight(1f))
@@ -841,10 +841,10 @@ fun RateSim() {
         },
         controls = {
             ParamSliderRow("温度", temp, 5f..80f, String.format("%.0f ℃", temp)) { temp = it }
-            ParamSliderRow("硫酸浓度", conc, 0.2f..3f, String.format("%.1f mol/L", conc)) { conc = it }
+            ParamSliderRow("硫酸浓度", conc, 0.2f..3f, String.format("%.1f mol·L⁻¹", conc)) { conc = it }
             SimSwitchRow("加入催化剂（CuSO₄ 溶液）", catalyst) { catalyst = it }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                ReadoutChip("初始速率", String.format("%.1f mL/s", 500f * k), Modifier.weight(1f))
+                ReadoutChip("初始速率", String.format("%.1f mL·s⁻¹", 500f * k), Modifier.weight(1f))
                 ReadoutChip("60 s 产气", "${volume(60f).toInt()} mL", Modifier.weight(1f))
                 ReadoutChip("相对速率", String.format("%.1f×", k / 0.018f), Modifier.weight(1f))
             }

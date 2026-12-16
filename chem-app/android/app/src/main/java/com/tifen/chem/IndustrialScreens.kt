@@ -610,12 +610,12 @@ fun IndustrialHubScreen(navigate: (Route) -> Unit) {
                                 Text("›", color = Palette.Faint, fontSize = 20.sp)
                             }
                             Spacer(Modifier.height(8.dp))
-                            Text(q.title, color = Palette.TextMain, fontSize = 16.sp,
+                            Text(ChemTextParser.stripMarkup(q.title), color = Palette.TextMain, fontSize = 16.sp,
                                 fontWeight = FontWeight.Bold, maxLines = 2,
                                 overflow = TextOverflow.Ellipsis)
                             if (q.stem.isNotBlank()) {
                                 Spacer(Modifier.height(4.dp))
-                                Text(q.stem, color = Palette.Muted, fontSize = 13.sp,
+                                Text(ChemTextParser.stripMarkup(q.stem), color = Palette.Muted, fontSize = 13.sp,
                                     lineHeight = 19.sp, maxLines = 2,
                                     overflow = TextOverflow.Ellipsis)
                             }

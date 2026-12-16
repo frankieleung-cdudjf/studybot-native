@@ -25,16 +25,16 @@ fun ChemCalc.amount(mode: Int, v: Map<String, String>): CalcOutcome {
             if (m != null) {
                 if (m <= 0) throw CalcFailure("「质量 m」必须大于 0。")
                 CalcOutcome("n = ${fmt(m / molar)} mol",
-                    "m = ${fmt(m)} g，M = ${fmt(molar)} g/mol", listOf(
-                        "n = m/M = ${fmt(m)} g / ${fmt(molar)} g/mol = ${fmt(m / molar)} mol。",
+                    "m = ${fmt(m)} g，M = ${fmt(molar)} g·mol⁻¹", listOf(
+                        "n = m/M = ${fmt(m)} g / ${fmt(molar)} g·mol⁻¹ = ${fmt(m / molar)} mol。",
                         "物质的量是连接微观粒子与宏观质量的桥梁：m、V(气体)、c、N 都先换算成 n 再互算。"
                     ))
             } else {
                 val amount = n!!
                 if (amount <= 0) throw CalcFailure("「物质的量 n」必须大于 0。")
                 CalcOutcome("m = ${fmt(amount * molar)} g",
-                    "n = ${fmt(amount)} mol，M = ${fmt(molar)} g/mol",
-                    listOf("m = nM = ${fmt(amount)} mol × ${fmt(molar)} g/mol = ${fmt(amount * molar)} g。"))
+                    "n = ${fmt(amount)} mol，M = ${fmt(molar)} g·mol⁻¹",
+                    listOf("m = nM = ${fmt(amount)} mol × ${fmt(molar)} g·mol⁻¹ = ${fmt(amount * molar)} g。"))
             }
         }
         1 -> {
@@ -72,11 +72,11 @@ fun ChemCalc.amount(mode: Int, v: Map<String, String>): CalcOutcome {
             val nVal = n ?: (c!! * vol!! / 1000)
             val missing = listOf(c, vol, n).indexOfFirst { it == null }
             val names = listOf("浓度 c", "溶液体积 V", "溶质的物质的量 n")
-            val units = listOf("mol/L", "mL", "mol")
+            val units = listOf("mol·L⁻¹", "mL", "mol")
             val values = listOf(cVal, vVal, nVal)
             CalcOutcome("${names[missing]} = ${fmt(values[missing])} ${units[missing]}",
                 "由 n = cV 求得", listOf(
-                    "n = cV：c = ${fmt(cVal)} mol/L，V = ${fmt(vVal)} mL = ${fmt(vVal / 1000)} L，n = ${fmt(nVal)} mol。",
+                    "n = cV：c = ${fmt(cVal)} mol·L⁻¹，V = ${fmt(vVal)} mL = ${fmt(vVal / 1000)} L，n = ${fmt(nVal)} mol。",
                     "体积单位先换成 L 再代入，是这类题最常见的失分点。"
                 ))
         }
@@ -154,15 +154,15 @@ fun ChemCalc.empirical(
     val empiricalMass = counts.sumOf { (symbol, count) -> masses.getValue(symbol) * count }
     val steps = mutableListOf("取 100 g 样品，各元素物质的量 n = 质量/摩尔质量：")
     for ((entry, mole) in entries.zip(moles)) {
-        steps.add("${entry.first}：${fmt(entry.second)} g / ${fmt(masses.getValue(entry.first))} g/mol = ${fmt(mole.second)} mol")
+        steps.add("${entry.first}：${fmt(entry.second)} g / ${fmt(masses.getValue(entry.first))} g·mol⁻¹ = ${fmt(mole.second)} mol")
     }
     steps.add(
         "除以最小值化为最简比：" + ratios.joinToString(" : ") { "${it.first} ${fmt(it.second)}" } +
             if (bestMultiplier > 1) "，再同乘 $bestMultiplier 化整。" else "。"
     )
-    steps.add("最简式（实验式）$empiricalFormula，最简式量 = ${fmt(empiricalMass)} g/mol。")
+    steps.add("最简式（实验式）$empiricalFormula，最简式量 = ${fmt(empiricalMass)} g·mol⁻¹。")
     var headline = "最简式 $empiricalFormula"
-    var sub = "最简式量 ${fmt(empiricalMass)} g/mol"
+    var sub = "最简式量 ${fmt(empiricalMass)} g·mol⁻¹"
     val molarRaw = molarText.trim()
     if (molarRaw.isNotEmpty()) {
         val molar = parseNum(molarRaw, "相对分子质量")
@@ -214,7 +214,7 @@ fun ChemCalc.yieldCalc(mode: Int, v: Map<String, String>): CalcOutcome {
             }
             CalcOutcome("纯度 = ${fixed(purity)}%",
                 "样品中待测物 ${fmt(massAna)} g / 样品 ${fmt(sample)} g", listOf(
-                    "n(产物) = ${fmt(product)} g / ${fmt(mProd)} g/mol = ${fmt(nProd)} mol。",
+                    "n(产物) = ${fmt(product)} g / ${fmt(mProd)} g·mol⁻¹ = ${fmt(nProd)} mol。",
                     "由计量关系 n(待测) = n(产物) × ${fmt(nuAna)}/${fmt(nuProd)} = ${fmt(nAna)} mol。",
                     "m(待测) = ${fmt(nAna)} × ${fmt(mAna)} = ${fmt(massAna)} g，纯度 = ${fmt(massAna)}/${fmt(sample)} × 100% = ${fixed(purity)}%。"
                 ), listOf("沉淀法测纯度要确认沉淀完全、洗涤干净、烘干到恒重，否则结果偏高或偏低。"))
@@ -229,7 +229,7 @@ fun ChemCalc.yieldCalc(mode: Int, v: Map<String, String>): CalcOutcome {
             CalcOutcome("理论产量 = ${fmt(mass)} g", "n(产物) = ${fmt(nProd)} mol", listOf(
                 "先判断哪种反应物过量，以不足的（限制反应物）为准计算。",
                 "n(产物) = ${fmt(nReact)} × ${fmt(nuProd)}/${fmt(nuReact)} = ${fmt(nProd)} mol。",
-                "m(产物) = ${fmt(nProd)} × ${fmt(mProd)} g/mol = ${fmt(mass)} g。"
+                "m(产物) = ${fmt(nProd)} × ${fmt(mProd)} g·mol⁻¹ = ${fmt(mass)} g。"
             ))
         }
     }
@@ -244,10 +244,10 @@ fun ChemCalc.rate(mode: Int, v: Map<String, String>): CalcOutcome {
         val coefOther = pos(v, "coefother", "另一物质计量数")
         val speed = dc / dt
         val other = speed * coefOther / coefSelf
-        return CalcOutcome("v = ${fmt(speed)} mol/(L·s)",
-            "另一物质的速率 = ${fmt(other)} mol/(L·s)", listOf(
-                "平均速率 v = Δc/Δt = ${fmt(dc)} mol/L / ${fmt(dt)} s = ${fmt(speed)} mol/(L·s)。",
-                "速率之比 = 计量数之比：v(另一)/v(该) = ${fmt(coefOther)}/${fmt(coefSelf)}，故 v(另一) = ${fmt(other)} mol/(L·s)。",
+        return CalcOutcome("v = ${fmt(speed)} mol·L⁻¹·s⁻¹",
+            "另一物质的速率 = ${fmt(other)} mol·L⁻¹·s⁻¹", listOf(
+                "平均速率 v = Δc/Δt = ${fmt(dc)} mol·L⁻¹ / ${fmt(dt)} s = ${fmt(speed)} mol·L⁻¹·s⁻¹。",
+                "速率之比 = 计量数之比：v(另一)/v(该) = ${fmt(coefOther)}/${fmt(coefSelf)}，故 v(另一) = ${fmt(other)} mol·L⁻¹·s⁻¹。",
                 "比较速率快慢要先换算成同一物质、同一单位再比。"
             ), listOf("固体和纯液体的浓度视为常数，一般不用它们表示反应速率。"))
     }
@@ -256,9 +256,9 @@ fun ChemCalc.rate(mode: Int, v: Map<String, String>): CalcOutcome {
     val dt = pos(v, "dt", "时间 Δt")
     val dc = dn / vol
     val speed = dc / dt
-    return CalcOutcome("v = ${fmt(speed)} mol/(L·s)", "Δc = ${fmt(dc)} mol/L", listOf(
-        "Δc = Δn/V = ${fmt(dn)} mol / ${fmt(vol)} L = ${fmt(dc)} mol/L。",
-        "v = Δc/Δt = ${fmt(dc)} / ${fmt(dt)} = ${fmt(speed)} mol/(L·s)。",
+    return CalcOutcome("v = ${fmt(speed)} mol·L⁻¹·s⁻¹", "Δc = ${fmt(dc)} mol·L⁻¹", listOf(
+        "Δc = Δn/V = ${fmt(dn)} mol / ${fmt(vol)} L = ${fmt(dc)} mol·L⁻¹。",
+        "v = Δc/Δt = ${fmt(dc)} / ${fmt(dt)} = ${fmt(speed)} mol·L⁻¹·s⁻¹。",
         "恒容容器中也可用压强变化表示速率：Δp 与 Δn 成正比。"
     ))
 }
@@ -292,7 +292,7 @@ fun ChemCalc.electrochem(mode: Int, v: Map<String, String>): CalcOutcome {
             val time = q / current
             CalcOutcome("需通电 t = ${fmt(time)} s（约 ${fmt(time / 60)} min）",
                 "需转移电子 ${fmt(ne)} mol，电量 ${fmt(q)} C", listOf(
-                    "n(析出物) = ${fmt(mass)} g / ${fmt(molar)} g/mol = ${fmt(mass / molar)} mol。",
+                    "n(析出物) = ${fmt(mass)} g / ${fmt(molar)} g·mol⁻¹ = ${fmt(mass / molar)} mol。",
                     "n(e-) = ${fmt(mass / molar)} × ${fmt(z)} = ${fmt(ne)} mol，Q = n(e-)·F = ${fmt(q)} C。",
                     "t = Q/I = ${fmt(q)} C / ${fmt(current)} A = ${fmt(time)} s。"
                 ))
@@ -371,19 +371,19 @@ fun ChemCalc.mixture(mode: Int, v: Map<String, String>): CalcOutcome {
             val m2 = pos(v, "m2", "组分2摩尔质量 M2")
             val totalMass = n1 * m1 + n2 * m2
             val mAvg = totalMass / (n1 + n2)
-            CalcOutcome("平均摩尔质量 M = ${fmt(mAvg)} g/mol",
+            CalcOutcome("平均摩尔质量 M = ${fmt(mAvg)} g·mol⁻¹",
                 "总质量 ${fmt(totalMass)} g，总物质的量 ${fmt(n1 + n2)} mol", listOf(
-                    "M平均 = m总/n总 = (${fmt(n1)}×${fmt(m1)} + ${fmt(n2)}×${fmt(m2)}) / (${fmt(n1)} + ${fmt(n2)}) = ${fmt(mAvg)} g/mol。",
-                    "标况下混合气体密度 ρ = M/22.4 = ${fmt(mAvg / 22.4)} g/L。"
+                    "M平均 = m总/n总 = (${fmt(n1)}×${fmt(m1)} + ${fmt(n2)}×${fmt(m2)}) / (${fmt(n1)} + ${fmt(n2)}) = ${fmt(mAvg)} g·mol⁻¹。",
+                    "标况下混合气体密度 ρ = M/22.4 = ${fmt(mAvg / 22.4)} g·L⁻¹。"
                 ))
         }
         else -> {
             val density = pos(v, "density", "相对密度 D")
             val refM = pos(v, "refm", "参照气体摩尔质量")
             val molar = density * refM
-            CalcOutcome("M = ${fmt(molar)} g/mol",
+            CalcOutcome("M = ${fmt(molar)} g·mol⁻¹",
                 "对参照气体的相对密度 D = ${fmt(density)}", listOf(
-                    "同温同压下 ρ1/ρ2 = M1/M2，故 M = D × M(参照) = ${fmt(density)} × ${fmt(refM)} = ${fmt(molar)} g/mol。",
+                    "同温同压下 ρ1/ρ2 = M1/M2，故 M = D × M(参照) = ${fmt(density)} × ${fmt(refM)} = ${fmt(molar)} g·mol⁻¹。",
                     "常用参照：对 H2 的 D = M/2，对空气的 D = M/29。"
                 ))
         }
@@ -403,11 +403,11 @@ fun ChemCalc.crystal(mode: Int, v: Map<String, String>): CalcOutcome {
         val mass = z * molar / 6.02e23
         val volume = aCm.pow(3)
         val rho = mass / volume
-        CalcOutcome("密度 ρ = ${fmt(rho)} g/cm³",
+        CalcOutcome("密度 ρ = ${fmt(rho)} g·cm⁻³",
             "一个晶胞质量 ${fmt(mass)} g，体积 ${fmt(volume)} cm³", listOf(
                 "晶胞质量 m = Z·M/NA = ${fmt(z)} × ${fmt(molar)} / 6.02×10^23 = ${fmt(mass)} g。",
                 "边长 a = ${fmt(aPm)} pm = ${fmt(aCm)} cm，体积 V = a³ = ${fmt(volume)} cm³。",
-                "ρ = m/V = ${fmt(rho)} g/cm³。单位换算 1 pm = 10^-10 cm 是本题最容易错的一步。"
+                "ρ = m/V = ${fmt(rho)} g·cm⁻³。单位换算 1 pm = 10^-10 cm 是本题最容易错的一步。"
             ))
     } else {
         val rho = pos(v, "rho", "晶体密度 ρ")
@@ -434,24 +434,24 @@ fun ChemCalc.thermochem(mode: Int, v: Map<String, String>): CalcOutcome {
         if (cHeat <= 0) throw CalcFailure("「比热容 c」必须大于 0，稀溶液近似取 4.18 J/(g·℃)。")
         val qJ = cHeat * mass * dt
         val deltaH = -qJ / 1000 / n
-        return CalcOutcome("ΔH = ${fixed(deltaH, 1)} kJ/mol",
+        return CalcOutcome("ΔH = ${fixed(deltaH, 1)} kJ·mol⁻¹",
             if (deltaH < 0) "放热反应" else "吸热反应", listOf(
                 "溶液吸收的热量 Q = c·m·Δt = ${fmt(cHeat)} × ${fmt(mass)} g × ${fmt(dt)}℃ = ${fmt(qJ)} J = ${fmt(qJ / 1000)} kJ。",
                 "反应放出的热 = 溶液吸收的热（近似忽略量热计吸热与散热）。",
-                "ΔH = -Q/n = -${fmt(qJ / 1000)} kJ / ${fmt(n)} mol = ${fixed(deltaH, 1)} kJ/mol。符号：放热为负、吸热为正。",
+                "ΔH = -Q/n = -${fmt(qJ / 1000)} kJ / ${fmt(n)} mol = ${fixed(deltaH, 1)} kJ·mol⁻¹。符号：放热为负、吸热为正。",
                 "中和热测定中，强酸强碱稀溶液生成 1 mol 水放热约 57.3 kJ。"
             ))
     }
     val broken = pos(v, "broken", "断键吸收总能量")
     val formed = pos(v, "formed", "成键放出总能量")
     val deltaH = broken - formed
-    return CalcOutcome("ΔH = ${fixed(deltaH, 1)} kJ/mol",
+    return CalcOutcome("ΔH = ${fixed(deltaH, 1)} kJ·mol⁻¹",
         when {
             deltaH < 0 -> "放热反应"
             deltaH > 0 -> "吸热反应"
             else -> "热效应为零"
         }, listOf(
-            "ΔH = 断键吸收的能量 - 成键放出的能量 = ${fmt(broken)} - ${fmt(formed)} = ${fixed(deltaH, 1)} kJ/mol。",
+            "ΔH = 断键吸收的能量 - 成键放出的能量 = ${fmt(broken)} - ${fmt(formed)} = ${fixed(deltaH, 1)} kJ·mol⁻¹。",
             "断键吸热、成键放热；哪边大决定吸放热。键能是平均值，估算结果与实测 ΔH 有偏差。",
             "盖斯定律：ΔH 只与始态、终态有关，可把目标方程式拆成已知方程式加减求得。"
         ))

@@ -109,9 +109,9 @@ object BuiltinTopics {
                 ),
                 TopicSection(
                     "晶胞均摊法",
-                    "顶角原子被 8 个晶胞共用计 1/8，棱上计 1/4，面心计 1/2，体心计 1。NaCl 晶胞 Na⁺、Cl⁻ 各 4 个；CsCl 晶胞各 1 个；CaF₂ 晶胞 Ca²⁺ 4 个、F⁻ 8 个；金属面心立方（Cu）4 个、体心立方（Fe）2 个。",
+                    "顶角原子被 8 个晶胞共用计 \\frac{1}{8}，棱上计 \\frac{1}{4}，面心计 \\frac{1}{2}，体心计 1。NaCl 晶胞 Na⁺、Cl⁻ 各 4 个；CsCl 晶胞各 1 个；CaF₂ 晶胞 Ca²⁺ 4 个、F⁻ 8 个；金属面心立方（Cu）4 个、体心立方（Fe）2 个。",
                     listOf(
-                        "密度计算：ρ = (晶胞内粒子总质量)/(晶胞体积)，注意单位换算 1 pm=10⁻¹⁰ cm",
+                        "密度计算：ρ = \\frac{晶胞内粒子总质量}{晶胞体积}，注意单位换算 1 pm=10⁻¹⁰ cm",
                         "配位数：NaCl 6:6、CsCl 8:8、CaF₂ 中 Ca²⁺ 配位 8、F⁻ 配位 4、ZnS 4:4",
                         "空隙填充：ZnS 中 Zn²⁺ 填一半四面体空隙，CaF₂ 中 F⁻ 填全部四面体空隙"
                     )
@@ -140,7 +140,7 @@ object BuiltinTopics {
                     listOf(
                         "K>10⁵ 认为反应基本完全；K 越大正向进行程度越大",
                         "转化率 α=已转化的量/起始量；增大一种反应物浓度，另一种反应物转化率提高、自身转化率降低",
-                        "三段式列量时注意单位统一（mol 或 mol/L），恒容时可用物质的量代替浓度算 K"
+                        "三段式列量时注意单位统一（mol 或 mol·L⁻¹），恒容时可用物质的量代替浓度算 K"
                     )
                 ),
                 TopicSection(
@@ -540,8 +540,8 @@ private fun ValenceTool(navigate: (Route) -> Unit) {
 
 @Composable
 private fun CrystalTool(navigate: (Route) -> Unit) {
-    val positions = listOf("顶角 (1/8)" to 0.125f, "棱上 (1/4)" to 0.25f,
-        "面心 (1/2)" to 0.5f, "体心 (1)" to 1f)
+    val positions = listOf("顶角 (⅛)" to 0.125f, "棱上 (¼)" to 0.25f,
+        "面心 (½)" to 0.5f, "体心 (1)" to 1f)
     var posIndex by remember { mutableIntStateOf(0) }
     var count by remember { mutableFloatStateOf(8f) }
     val atoms = positions[posIndex].second * count
@@ -552,7 +552,7 @@ private fun CrystalTool(navigate: (Route) -> Unit) {
             ReadoutChip("均摊贡献", positions[posIndex].first.substringAfter(" "), Modifier.weight(1f))
             ReadoutChip("晶胞内原子数", trimNum(atoms.toDouble()), Modifier.weight(1f))
         }
-        Text("例：NaCl 晶胞 Cl⁻ 在顶角 8 个+面心 6 个 → 8×1/8+6×1/2=4；Na⁺ 在棱上 12 个+体心 1 个 → 12×1/4+1=4。",
+        ChemText("例：NaCl 晶胞 Cl⁻ 在顶角 8 个+面心 6 个 → 8×\\frac{1}{8}+6×\\frac{1}{2}=4；Na⁺ 在棱上 12 个+体心 1 个 → 12×\\frac{1}{4}+1=4。",
             color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
         LinkChips(listOf(
             "金刚石 3D" to Route.MoleculeDetail("diamond"),
@@ -581,10 +581,10 @@ private fun EquilibriumTool(navigate: (Route) -> Unit) {
         else -> "逆向移动"
     }
     ToolCard("互动：浓度商 Q 与平衡常数 K（A+B⇌C+D）") {
-        ParamSliderRow("c(A)", ca, 0.01f..2f, String.format("%.2f mol/L", ca)) { ca = it }
-        ParamSliderRow("c(B)", cb, 0.01f..2f, String.format("%.2f mol/L", cb)) { cb = it }
-        ParamSliderRow("c(C)", cc, 0.01f..2f, String.format("%.2f mol/L", cc)) { cc = it }
-        ParamSliderRow("c(D)", cd, 0.01f..2f, String.format("%.2f mol/L", cd)) { cd = it }
+        ParamSliderRow("c(A)", ca, 0.01f..2f, String.format("%.2f mol·L⁻¹", ca)) { ca = it }
+        ParamSliderRow("c(B)", cb, 0.01f..2f, String.format("%.2f mol·L⁻¹", cb)) { cb = it }
+        ParamSliderRow("c(C)", cc, 0.01f..2f, String.format("%.2f mol·L⁻¹", cc)) { cc = it }
+        ParamSliderRow("c(D)", cd, 0.01f..2f, String.format("%.2f mol·L⁻¹", cd)) { cd = it }
         ParamSliderRow("lg K（温度决定）", logK, -3f..3f, "K=${String.format("%.3g", k)}") { logK = it }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             ReadoutChip("浓度商 Q", String.format("%.3g", q), Modifier.weight(1f))
@@ -671,7 +671,7 @@ private fun CalculationTool(navigate: (Route) -> Unit) {
     var acidVol by remember { mutableFloatStateOf(20f) }
     var baseConc by remember { mutableFloatStateOf(0.10f) }
     var baseVol by remember { mutableFloatStateOf(10f) }
-    val excessH = (acidConc * acidVol - baseConc * baseVol) / (acidVol + baseVol) // mol/L 量级
+    val excessH = (acidConc * acidVol - baseConc * baseVol) / (acidVol + baseVol) // mol·L⁻¹ 量级
     val ph = when {
         abs(excessH) < 1e-7f -> 7f
         excessH > 0 -> -log10(excessH)
@@ -691,9 +691,9 @@ private fun CalculationTool(navigate: (Route) -> Unit) {
         Spacer(Modifier.height(4.dp))
         Text("强酸 + 强碱混合后 pH（先算过量）", color = Palette.TextMain,
             fontSize = 14.sp, fontWeight = FontWeight.Bold)
-        ParamSliderRow("盐酸浓度", acidConc, 0.01f..1f, String.format("%.2f mol/L", acidConc)) { acidConc = it }
+        ParamSliderRow("盐酸浓度", acidConc, 0.01f..1f, String.format("%.2f mol·L⁻¹", acidConc)) { acidConc = it }
         ParamSliderRow("盐酸体积", acidVol, 1f..50f, String.format("%.0f mL", acidVol)) { acidVol = it }
-        ParamSliderRow("NaOH 浓度", baseConc, 0.01f..1f, String.format("%.2f mol/L", baseConc)) { baseConc = it }
+        ParamSliderRow("NaOH 浓度", baseConc, 0.01f..1f, String.format("%.2f mol·L⁻¹", baseConc)) { baseConc = it }
         ParamSliderRow("NaOH 体积", baseVol, 1f..50f, String.format("%.0f mL", baseVol)) { baseVol = it }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             ReadoutChip("混合后 pH", String.format("%.2f", ph.coerceIn(0f, 14f)), Modifier.weight(1f))

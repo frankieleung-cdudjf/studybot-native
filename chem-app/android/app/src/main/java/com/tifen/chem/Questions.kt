@@ -49,7 +49,7 @@ object BuiltinQuestions {
         ChemQuestion("bq-cl2-1", true,
             "实验室制取氯气的反应 MnO₂+4HCl(浓) 加热 MnCl₂+Cl₂↑+2H₂O 中，氧化剂与还原剂的物质的量之比为（　）",
             listOf("1:1", "1:2", "1:4", "2:1"), 1, "B",
-            "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂:还原剂=1:2。",
+            "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂：还原剂=1:2。",
             tags = listOf("Cl₂", "氯气", "HCl", "MnO₂")),
         ChemQuestion("bq-fe-1", true,
             "检验溶液中是否含 Fe²⁺，下列操作正确的是（　）",
@@ -120,14 +120,14 @@ object BuiltinQuestions {
             tags = listOf("SO₂", "二氧化硫")),
         // ---- 解答题 ----
         ChemQuestion("bq-calc-1", false,
-            "将 5.6 g 铁粉加入 100 mL 1.0 mol/L CuSO₄ 溶液中充分反应，求析出铜的质量与反应后溶液中 Fe²⁺ 的物质的量浓度（体积不变）。",
-            answer = "析出 Cu 6.4 g；c(Fe²⁺)=1.0 mol/L",
+            "将 5.6 g 铁粉加入 100 mL 1.0 mol·L⁻¹ CuSO₄ 溶液中充分反应，求析出铜的质量与反应后溶液中 Fe²⁺ 的物质的量浓度（体积不变）。",
+            answer = "析出 Cu 6.4 g；c(Fe²⁺)=1.0 mol·L⁻¹",
             explanation = "Fe 与 CuSO₄ 1:1 反应，先判过量。",
             steps = listOf(
-                "n(Fe)=5.6 g÷56 g/mol=0.10 mol；n(CuSO₄)=0.100 L×1.0 mol/L=0.10 mol",
+                "n(Fe)=5.6 g÷56 g·mol⁻¹=0.10 mol；n(CuSO₄)=0.100 L×1.0 mol·L⁻¹=0.10 mol",
                 "Fe+CuSO₄=FeSO₄+Cu，两者恰好完全反应",
-                "n(Cu)=0.10 mol，m(Cu)=0.10 mol×64 g/mol=6.4 g",
-                "n(Fe²⁺)=0.10 mol，c(Fe²⁺)=0.10 mol÷0.100 L=1.0 mol/L"
+                "n(Cu)=0.10 mol，m(Cu)=0.10 mol×64 g·mol⁻¹=6.4 g",
+                "n(Fe²⁺)=0.10 mol，c(Fe²⁺)=0.10 mol÷0.100 L=1.0 mol·L⁻¹"
             ),
             tags = listOf("Fe", "铁", "CuSO₄", "Cu", "计算")),
         ChemQuestion("bq-calc-2", false,
@@ -135,7 +135,7 @@ object BuiltinQuestions {
             answer = "pH=7",
             explanation = "先算过量 H⁺/OH⁻，等体积等浓度恰好中和。",
             steps = listOf(
-                "pH=2 盐酸 c(H⁺)=0.01 mol/L；pH=12 NaOH c(OH⁻)=0.01 mol/L",
+                "pH=2 盐酸 c(H⁺)=0.01 mol·L⁻¹；pH=12 NaOH c(OH⁻)=0.01 mol·L⁻¹",
                 "等体积混合 n(H⁺)=n(OH⁻)，恰好中和",
                 "混合后溶液呈中性，pH=7"
             ),
@@ -156,7 +156,7 @@ object BuiltinQuestions {
             answer = "0.2 mol",
             explanation = "4 mol HCl 中只有 2 mol 被氧化，电子守恒或方程式比例均可。",
             steps = listOf(
-                "n(Cl₂)=2.24 L÷22.4 L/mol=0.1 mol",
+                "n(Cl₂)=2.24 L÷22.4 L·mol⁻¹=0.1 mol",
                 "MnO₂+4HCl(浓) 加热 MnCl₂+Cl₂↑+2H₂O",
                 "每生成 1 mol Cl₂，被氧化的 HCl 为 2 mol",
                 "被氧化 n(HCl)=0.1×2=0.2 mol"
@@ -300,11 +300,11 @@ fun QuestionCard(question: ChemQuestion, index: Int) {
                     }
                 }
                 if (question.answer.isNotBlank() && !question.isChoice) {
-                    Text("答案：${subFormula(question.answer)}", color = Palette.Teal,
+                    ChemText("答案：${question.answer}", color = Palette.Teal,
                         fontSize = 14.sp, fontWeight = FontWeight.Bold, lineHeight = 21.sp)
                 }
                 if (question.explanation.isNotBlank()) {
-                    Text("解析：${subFormula(question.explanation)}", color = Palette.Muted,
+                    ChemText("解析：${question.explanation}", color = Palette.Muted,
                         fontSize = 13.sp, lineHeight = 20.sp)
                 }
             }
