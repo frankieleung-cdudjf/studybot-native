@@ -751,12 +751,14 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
                         Modifier.fillMaxSize()
                             .background(MaterialTheme.colorScheme.background)
                     ) {
-                        if (maxWidth > maxHeight) {
+                        val fsMaxWidth = maxWidth
+                        val fsMaxHeight = maxHeight
+                        if (fsMaxWidth > fsMaxHeight) {
                             Row(Modifier.fillMaxSize()) {
                                 FullscreenViewport(
                                     Modifier.weight(1f).fillMaxHeight())
                                 if (fullscreenMenuVisible) {
-                                    val menuWidth = minOf(320.dp, maxWidth * 0.42f)
+                                    val menuWidth = minOf(320.dp, fsMaxWidth * 0.42f)
                                     FullscreenMenu(
                                         Modifier.width(menuWidth).fillMaxHeight())
                                 }
@@ -768,7 +770,7 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
                                 if (fullscreenMenuVisible) {
                                     FullscreenMenu(
                                         Modifier.fillMaxWidth()
-                                            .height(maxHeight * 0.45f))
+                                            .height(fsMaxHeight * 0.45f))
                                 }
                             }
                         }
