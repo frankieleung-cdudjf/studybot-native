@@ -9,6 +9,8 @@ import android.view.MotionEvent
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -6239,7 +6241,7 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
             // readoutFormulas 实时求值 + phenomena 现象清单；标注/粒子身份进图例
             val bench = model.data.bench
             if (bench == null) {
-                listOf("bench 定义缺失")
+                listOf("暂无读数")
             } else {
                 val stepCount = max(model.data.steps.size, 1)
                 val cur = min((progress * stepCount).toInt(), stepCount - 1)
@@ -6287,6 +6289,7 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
 
 // v9.4 Lane D 显示控制条（演示空间 displaybar 的 App 对应物）：坐标系默认关、
 // 点位字母与数值各自独立开关、纯模型一键全关、重置视角恢复默认斜视角。
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun True3DDisplayBar(
     flags: True3DDisplayFlags,
@@ -6294,12 +6297,11 @@ fun True3DDisplayBar(
     onResetCamera: () -> Unit
 ) {
     Column {
-        Text("显示控制（全模型通用）", style = MaterialTheme.typography.titleSmall)
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        Text("显示控制", style = MaterialTheme.typography.titleSmall)
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             @Composable
             fun ToggleButton(title: String, on: Boolean, onClick: () -> Unit) {
@@ -6332,11 +6334,7 @@ fun True3DDisplayBar(
             ) { Text("重置视角", style = MaterialTheme.typography.bodySmall) }
         }
         Text(
-            "坐标系默认关——需要时再开，避免和虚实线、电场线、磁感线混在一起；开着时可在下方输入坐标换一种情况。字母与数值可各自关闭；「纯模型」把坐标、字母、数值、轨迹与箭头一起关掉，只剩模型本身。",
-            style = MaterialTheme.typography.bodySmall
-        )
-        Text(
-            "视角：默认 3D 斜视角（带透视纵深），单指旋转、双指缩放、双指拖动平移，可 360° 自由看全过程——不是固定俯视。",
+            "单指旋转、双指缩放/平移、双击复位；「纯模型」只保留模型本身。",
             style = MaterialTheme.typography.bodySmall
         )
     }
@@ -6570,13 +6568,13 @@ fun True3DView(
     )
     if (!showChrome) return
     Text(
-        "真 3D（OpenGL ES PBR 自绘）· 单指拖动旋转，双指缩放/平移，双击复位",
+        "单指拖动旋转，双指缩放/平移，双击复位",
         style = MaterialTheme.typography.bodySmall
     )
     if (showReadout) True3DReadout(model = model, params = params.toMap(), progress = progress, flags = flags)
     // 复合场数值输入只在坐标系打开时出现（演示空间口径：开着坐标系才输坐标换情况）
     if (model.data.scene == "field3d" && flags.coords) {
-        Text("数值输入（与上方滑杆同步）", style = MaterialTheme.typography.titleSmall)
+        Text("数值输入", style = MaterialTheme.typography.titleSmall)
         val keys = listOf(
             "x0" to "入射点 x₀", "y0" to "入射点 y₀", "theta" to "方向角 θ°",
             "v" to "速率 v（×10⁵ m/s）", "B" to "磁感应强度 B（T）", "E" to "电场 E（V/m）"
@@ -6606,7 +6604,7 @@ fun True3DView(
     }
     if (model.data.scene == "sphere3d" && flags.letters) {
         Text(
-            "顶点字母与球心读数见下方实时读数（Android GL 层无 3D 钉住文字，见报告两端差异）。",
+            "顶点字母与球心读数见下方实时读数。",
             style = MaterialTheme.typography.bodySmall
         )
     }
