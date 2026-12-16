@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""任务 I 覆盖审计: 编排表 ↔ chem-data ↔ Swift 枚举 ↔ 工程注册 四方对账。"""
+"""覆盖审计(自动化演出线): 编排表 ↔ chem-data ↔ Swift 枚举 ↔ 工程注册 四方对账。"""
 import json
 import re
 import sys
@@ -63,14 +63,14 @@ def enum_cases(name):
 
 for name, key in [("StepActionKind", "action"),
                   ("StepPhenomenonKind", "phenomenon"),
-                  ("HandGripKind", "grip")]:
+                  ("StepAutomationKind", "automation")]:
     cases = enum_cases(name)
     used = {st[key] for e in exps for st in e["steps"]}
     if used - cases:
         errors.append(f"{name} 缺枚举: {sorted(used - cases)}")
     print(f"{name}: 枚举 {len(cases)} / 编排表使用 {len(used)}")
 
-for f in ["StepAnimationEngine.swift", "StepAnimationHand.swift",
+for f in ["StepAnimationEngine.swift", "StepAnimationAutomation.swift",
           "StepAnimationActions.swift", "StepAnimationPlayer.swift",
           "step-choreography.json"]:
     if pbx.count(f) < 1:
@@ -81,6 +81,26 @@ for f in ["StepAnimationEngine.swift", "StepAnimationHand.swift",
 print(f"实验 {len(exps)}/111 · 步骤 {total} · 已编排 {total} · "
       f"方程式对应 {mapped_eq} · 观察步 {observe} · 无现象步 {phen_none}")
 print("分类:", dict(cat))
+
+# 大手清零: 步骤动画代码/编排表/生成器禁残留手部演出词(用户拖拽手势不在此列)
+forbidden = ["StepAnimationHand", "HandGripKind", "handSegments", "gripTube",
+             "gripBeaker", "pinchDropper", "gripRod", "matchGrip",
+             "switchGrip", "手套", "形象手", "手持", "手扶", "一手", "手指",
+             "五指", "fingerCurl"]
+scan = {f: (CHEM / f).read_text(encoding="utf-8") for f in
+        ["StepAnimationEngine.swift", "StepAnimationAutomation.swift",
+         "StepAnimationActions.swift", "StepAnimationPlayer.swift"]}
+scan["step-choreography.json"] = (CHEM / "Resources/step-choreography.json") \
+    .read_text(encoding="utf-8")
+scan["gen_step_choreography.py"] = (ROOT / "scripts/gen_step_choreography.py") \
+    .read_text(encoding="utf-8")
+for f, text in scan.items():
+    for w in forbidden:
+        if w in text:
+            errors.append(f"大手残留 {f}: {w}")
+print("自动化分布:", dict(Counter(
+    st["automation"] for e in exps for st in e["steps"])))
+print("次动作总数:", sum(len(st["secondary"]) for e in exps for st in e["steps"]))
 print("动作使用:", dict(Counter(
     st["action"] for e in exps for st in e["steps"]).most_common()))
 if errors:

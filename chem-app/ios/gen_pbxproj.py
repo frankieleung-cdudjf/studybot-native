@@ -35,7 +35,7 @@ SWIFT_FILES = [
     "ChemCalculatorsExtra.swift", "CalculatorToolsView.swift", "ChemEquations.swift", "TopicsView.swift",
     "SubstanceCenter.swift", "Questions.swift", "IonicEquations.swift", "SettingsProgress.swift",
     "ProcessAnalysis.swift", "Industrial.swift", "Industrial3D.swift",
-    "StepAnimationEngine.swift", "StepAnimationHand.swift",
+    "StepAnimationEngine.swift", "StepAnimationAutomation.swift",
     "StepAnimationActions.swift", "StepAnimationPlayer.swift",
 ]
 RESOURCE_FILES = ["chem-data.json", "calc-topics.json"]  # 位于 ChemLab/Resources/

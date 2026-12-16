@@ -28,56 +28,56 @@ CHEM = ROOT / "chem-app/ios/ChemLab"
 DATA = CHEM / "Resources/chem-data.json"
 OUT = CHEM / "Resources/step-choreography.json"
 
-# 动作库: id -> (中文名, 默认时长s, 手势, 说明)
+# 动作库: id -> (中文名, 默认时长s, 自动化演出方式, 说明)
 ACTIONS = {
-    "assembleCheck": ("组装装置·查气密性", 4.2, "gripTube", "手扶导管/塞子压紧, 导管口入水微热看气泡"),
-    "weigh": ("天平称量", 4.0, "spatula", "药匙取样入称量纸, 天平读数趋稳"),
-    "measureVolume": ("量筒量取·读数", 3.6, "gripTube", "倾倒至近刻度, 视线与凹液面最低点相切读数"),
-    "pourTube": ("试管自起倾倒", 4.4, "gripTube", "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升"),
-    "pourBeaker": ("烧杯倾倒·玻璃棒引流", 4.4, "gripBeaker", "烧杯嘴贴玻璃棒, 液体沿棒流入接收器"),
-    "dropperAdd": ("胶头滴管滴加", 4.2, "pinchDropper", "吸液-移液-逐滴下落-入液扩散变色"),
-    "buretteTitrate": ("滴定管滴定·半滴", 5.0, "pinchDropper", "活塞微开液滴成串转半滴, 锥形瓶同步摇动"),
-    "pipetteTransfer": ("移液管移取", 4.0, "pinchDropper", "吸耳球吸液至刻度, 放液入锥形瓶尖嘴靠壁"),
-    "addSolid": ("药匙加固体", 3.6, "spatula", "药匙舀取固体沿器壁送入, 轻抖落料"),
-    "cutMetal": ("镊子取金属·小刀切取", 4.0, "tweezers", "镊子夹取, 小刀切块, 滤纸吸干表面煤油"),
-    "stir": ("玻璃棒搅拌", 3.8, "gripRod", "玻璃棒圆周搅拌不碰壁, 液面旋涡"),
-    "shake": ("振荡摇匀", 3.6, "gripTube", "手持试管/漏斗往复振荡, 液体翻滚混合"),
-    "capInvertShake": ("盖塞倒转摇匀", 4.0, "gripBeaker", "一手压塞一手托底倒转摇匀, 液面翻转"),
-    "igniteLamp": ("形象手点燃酒精灯", 4.2, "matchGrip", "划火柴/打火机凑近灯芯, 火焰生成摇曳后手撤离"),
-    "heatLamp": ("酒精灯加热", 4.6, "gripTube", "外焰加热, 气泡由少到多, 蒸汽上升"),
-    "waterBath": ("水浴加热", 4.4, "gripTube", "试管入热水浴, 温度计读数缓升, 现象渐显"),
-    "evaporate": ("蒸发浓缩·结晶", 4.8, "gripRod", "蒸发皿加热搅拌, 液面降晶体析出, 余热烘干"),
-    "filter": ("过滤", 4.8, "gripBeaker", "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面"),
-    "distill": ("蒸馏·冷凝收集", 5.2, "gripTube", "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集"),
-    "extractionShake": ("萃取振荡·放气", 4.4, "gripBeaker", "分液漏斗倒转振荡, 活塞放气, 两相翻滚"),
-    "separateLayers": ("分液·静置分层", 4.4, "gripBeaker", "静置界面清晰, 开活塞下层放出上层上口倒出"),
-    "gasGenerate": ("气体发生", 4.6, "gripTube", "固液/加热产气, 气泡速率随参数, 导管气流"),
-    "gasWashDry": ("洗气·干燥", 4.6, "gripTube", "气体长进短出穿洗气液冒泡, 干燥管脱水"),
-    "gasCollect": ("气体收集", 4.6, "gripTube", "排空气/排水法收集, 瓶内气色渐满液面下降"),
-    "tailGasAbsorb": ("尾气吸收", 4.2, "gripTube", "尾气通入吸收液冒泡被吸收, 防倒吸"),
-    "igniteTest": ("点燃检验·验满验纯", 4.0, "matchGrip", "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭"),
-    "flameColor": ("焰色试验", 4.4, "gripRod", "铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光"),
-    "electrolysis": ("通电电解", 5.0, "switchGrip", "合闸通电, 两极气泡/析出, 液面与气体收集"),
-    "galvanicConnect": ("原电池接通", 4.6, "switchGrip", "导线接通电流表偏转, 电极溶解/析出/气泡"),
-    "connectWire": ("连接导线·盐桥", 4.0, "pinchDropper", "手接导线端子/架盐桥, 电路闭合"),
-    "insertElectrode": ("插入电极·金属片", 3.8, "tweezers", "电极/金属片斜插入液面下不接触"),
-    "precipitateForm": ("沉淀生成", 4.4, "pinchDropper", "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积"),
-    "precipitateDissolve": ("沉淀溶解", 4.4, "gripTube", "加试剂振荡, 沉淀层变薄至消失液变澄清"),
-    "colorObserve": ("变色观察·对比", 3.8, "gripTube", "液体颜色渐变/褪色, 与对照管并排对比"),
-    "phPaper": ("pH 试纸测定", 4.0, "gripRod", "玻璃棒蘸液点试纸中部, 显色与比色卡对照"),
-    "phMeter": ("pH 计测定", 4.0, "gripRod", "电极浸入溶液, 读数跳动后趋稳"),
-    "thermometerRead": ("温度计测温", 3.8, "gripRod", "温度计球部浸液不触壁, 液柱升降读数"),
-    "lightBeam": ("激光丁达尔效应", 4.0, "gripTube", "激光笔横照, 胶体中光亮通路显现"),
-    "chromatography": ("纸层析展开", 4.8, "pinchDropper", "点样-入缸-展开剂爬升-色素带分离"),
-    "crystallizeCool": ("冷却结晶", 4.6, "gripBeaker", "热饱和溶液静置冷却, 晶体在器壁/底部生长"),
-    "grind": ("研钵研磨", 3.8, "gripRod", "研杵圆周研磨, 颗粒变细粉"),
-    "washRinse": ("洗涤·润洗", 3.8, "gripBeaker", "少量水润洗器壁, 洗液并入目标容器"),
-    "dryCool": ("干燥器冷却", 3.8, "tweezers", "坩埚钳夹热坩埚入干燥器, 盖盖冷却"),
-    "burnCombust": ("燃烧反应", 4.6, "matchGrip", "点燃后火焰/火花, 燃烧产物生成"),
-    "buildModel": ("搭建分子/晶胞模型", 4.4, "pinchDropper", "手持球棍逐件拼装, 模型旋转数原子"),
-    "spectrumRead": ("谱图识读", 4.2, "pinchDropper", "手指沿谱峰移动, 峰位/峰面积高亮读数"),
-    "calcPlot": ("计算·作图分析", 4.2, "pinchDropper", "数据点逐个落图, 曲线拟合, 结论标注"),
-    "observeCompare": ("观察对比", 3.6, "gripTube", "手持容器凑近观察, 与对照并排"),
+    "assembleCheck": ("组装装置·查气密性", 4.2, "roboticArm", "小型机械臂压紧导管/塞子接口, 导管口入水微热看气泡"),
+    "weigh": ("天平称量", 4.0, "hoverTool", "悬浮药匙取样入称量纸, 天平读数自动趋稳"),
+    "measureVolume": ("量筒量取·读数", 3.6, "selfActing", "容器自起倾倒至近刻度, 凹液面最低点自动读数"),
+    "pourTube": ("试管自起倾倒", 4.4, "selfActing", "试管自起-抬升-倾斜-液柱成股-回正(液面反倾保持水平感), 源液面降目标液面升"),
+    "pourBeaker": ("烧杯倾倒·玻璃棒引流", 4.4, "selfActing", "烧杯嘴贴玻璃棒, 液体沿棒流入接收器"),
+    "dropperAdd": ("胶头滴管滴加", 4.2, "hoverTool", "滴管悬浮吸液-移液-逐滴下落-入液扩散变色"),
+    "buretteTitrate": ("滴定管滴定·半滴", 5.0, "hoverTool", "滴定管悬浮定位, 活塞自旋微开液滴成串转半滴, 锥形瓶自摇"),
+    "pipetteTransfer": ("移液管移取", 4.0, "hoverTool", "移液管悬浮吸液至刻度, 放液入锥形瓶尖嘴靠壁"),
+    "addSolid": ("药匙加固体", 3.6, "hoverTool", "悬浮药匙舀取固体沿器壁送入, 轻抖落料"),
+    "cutMetal": ("镊子取金属·小刀切取", 4.0, "roboticArm", "机械臂镊子夹取切块, 滤纸吸干表面煤油"),
+    "stir": ("玻璃棒搅拌", 3.8, "selfActing", "玻璃棒自转圆周搅拌不碰壁, 液面旋涡"),
+    "shake": ("振荡摇匀", 3.6, "selfActing", "试管/漏斗自起往复振荡, 液体翻滚混合"),
+    "capInvertShake": ("盖塞倒转摇匀", 4.0, "selfActing", "容器自起倒转摇匀(塞子自锁), 液面翻转"),
+    "igniteLamp": ("酒精灯规范点燃·悬浮点火", 4.2, "hoverIgniter", "先查灯芯与酒精量(1/4~2/3), 悬浮火柴划燃凑近灯芯点燃, 灯帽盖灭不用嘴吹"),
+    "heatLamp": ("酒精灯加热", 4.6, "selfActing", "酒精灯自燃外焰加热, 气泡由少到多, 蒸汽上升; 熄灯用灯帽盖灭"),
+    "waterBath": ("水浴加热", 4.4, "selfActing", "试管自降入热水浴, 温度计悬浮读数缓升, 现象渐显"),
+    "evaporate": ("蒸发浓缩·结晶", 4.8, "selfActing", "蒸发皿自热, 玻璃棒自转搅拌, 液面降晶体析出, 余热烘干"),
+    "filter": ("过滤", 4.8, "hoverTool", "漏斗悬浮定位一贴二低三靠, 滤液自流沿漏斗茎滴落, 滤渣留纸面"),
+    "distill": ("蒸馏·冷凝收集", 5.2, "selfFlow", "全链自流转: 沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集"),
+    "extractionShake": ("萃取振荡·放气", 4.4, "hoverTool", "分液漏斗自起倒转振荡, 活塞自旋放气, 两相翻滚"),
+    "separateLayers": ("分液·静置分层", 4.4, "hoverTool", "静置界面清晰, 活塞自旋开启下层放出, 上层上口自倒"),
+    "gasGenerate": ("气体发生", 4.6, "selfFlow", "装置自流转产气, 气泡速率随参数, 导管气流"),
+    "gasWashDry": ("洗气·干燥", 4.6, "selfFlow", "气体长进短出穿洗气液冒泡, 干燥管脱水"),
+    "gasCollect": ("气体收集", 4.6, "selfFlow", "排空气/排水法收集, 瓶内气色渐满液面下降"),
+    "tailGasAbsorb": ("尾气吸收", 4.2, "selfFlow", "尾气通入吸收液冒泡被吸收, 防倒吸"),
+    "igniteTest": ("点燃检验·验满验纯", 4.0, "hoverIgniter", "悬浮燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭"),
+    "flameColor": ("焰色试验", 4.4, "hoverTool", "悬浮铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光"),
+    "electrolysis": ("通电电解", 5.0, "roboticArm", "机械臂合闸通电后撤离, 两极气泡/析出, 液面与气体收集"),
+    "galvanicConnect": ("原电池接通", 4.6, "roboticArm", "机械臂接通导线, 电流表偏转, 电极溶解/析出/气泡"),
+    "connectWire": ("连接导线·盐桥", 4.0, "roboticArm", "机械臂接导线端子/架盐桥, 电路闭合"),
+    "insertElectrode": ("插入电极·金属片", 3.8, "roboticArm", "机械臂夹持电极/金属片斜插入液面下不接触"),
+    "precipitateForm": ("沉淀生成", 4.4, "selfActing", "容器自演: 滴加后浑浊云团扩散, 沉淀颗粒沉降堆积"),
+    "precipitateDissolve": ("沉淀溶解", 4.4, "selfActing", "加试剂后容器自振荡, 沉淀层变薄至消失液变澄清"),
+    "colorObserve": ("变色观察·对比", 3.8, "selfActing", "容器自移与对照管并排, 液体颜色渐变/褪色对比"),
+    "phPaper": ("pH 试纸测定", 4.0, "hoverTool", "悬浮玻璃棒蘸液点试纸中部, 显色与比色卡对照"),
+    "phMeter": ("pH 计测定", 4.0, "hoverTool", "悬浮电极浸入溶液, 读数自动跳动后趋稳"),
+    "thermometerRead": ("温度计测温", 3.8, "hoverTool", "温度计悬浮球部浸液不触壁, 液柱升降自动读数"),
+    "lightBeam": ("激光丁达尔效应", 4.0, "hoverTool", "激光笔悬浮横照, 胶体中光亮通路显现"),
+    "chromatography": ("纸层析展开", 4.8, "selfActing", "层析缸自演: 点样-入缸-展开剂爬升-色素带分离"),
+    "crystallizeCool": ("冷却结晶", 4.6, "selfActing", "热饱和溶液自置静置冷却, 晶体在器壁/底部生长"),
+    "grind": ("研钵研磨", 3.8, "hoverTool", "研杵悬浮圆周研磨, 颗粒变细粉"),
+    "washRinse": ("洗涤·润洗", 3.8, "selfActing", "容器自起润洗器壁, 洗液并入目标容器"),
+    "dryCool": ("干燥器冷却", 3.8, "hoverTool", "悬浮坩埚钳夹热坩埚入干燥器, 盖盖冷却"),
+    "burnCombust": ("燃烧反应", 4.6, "hoverIgniter", "悬浮点火器点燃, 火焰/火花, 燃烧产物生成"),
+    "buildModel": ("搭建分子/晶胞模型", 4.4, "hoverTool", "球棍悬浮逐件拼装, 模型自转数原子"),
+    "spectrumRead": ("谱图识读", 4.2, "hoverTool", "悬浮指示光点沿谱峰移动, 峰位/峰面积高亮读数"),
+    "calcPlot": ("计算·作图分析", 4.2, "hoverTool", "数据点逐个自动落图, 曲线拟合, 结论标注"),
+    "observeCompare": ("观察对比", 3.6, "selfActing", "容器自移凑近观察位, 与对照并排"),
 }
 
 PHENOMENA = {
@@ -334,7 +334,7 @@ def main():
         steps = []
         for i, text in enumerate(exp["steps"]):
             action, phen, sec = classify(exp, i, text)
-            name, dur, grip, desc = ACTIONS[action]
+            name, dur, automation, desc = ACTIONS[action]
             eq_idx = equation_index(exp, text)
             if eq_idx >= 0:
                 eq_mapped += 1
@@ -347,7 +347,7 @@ def main():
                 "actionName": name, "secondary": sec,
                 "phenomenon": phen, "phenomenonName": zh_punct(PHENOMENA[phen]),
                 "actor": zh_punct(actor_for(exp, action, text)),
-                "grip": grip, "duration": dur, "caption": zh_punct(desc),
+                "automation": automation, "duration": dur, "caption": zh_punct(desc),
                 "equationIndex": eq_idx,
             })
             total_steps += 1
@@ -363,11 +363,11 @@ def main():
         })
 
     doc = {
-        "version": 1,
+        "version": 2,
         "generatedBy": "scripts/gen_step_choreography.py",
         "experimentCount": len(out_exps), "stepCount": total_steps,
         "actionLibrary": [
-            {"id": k, "name": v[0], "duration": v[1], "grip": v[2],
+            {"id": k, "name": v[0], "duration": v[1], "automation": v[2],
              "caption": zh_punct(v[3]), "usedSteps": action_use.get(k, 0)}
             for k, v in ACTIONS.items()],
         "experiments": out_exps,

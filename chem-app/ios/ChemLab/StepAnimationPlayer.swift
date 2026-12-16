@@ -129,6 +129,10 @@ struct StepAnimationPlayerView: View {
                         tint: Theme.amber)
                 TagChip(text: "器材 · \(current.actor)", tint: Color.blue)
             }
+            // 自动化替代演出明示(器材自演/悬浮工具/小型机械臂/
+            // 悬浮点火/全链自流转), 不冒充真人操作
+            TagChip(text: "演出 · \(frame.subAction.automation.label)",
+                    tint: Theme.teal)
             if current.equationIndex >= 0,
                equations.indices.contains(current.equationIndex) {
                 let eq = equations[current.equationIndex]
