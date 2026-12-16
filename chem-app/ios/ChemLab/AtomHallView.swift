@@ -3,13 +3,14 @@ import SwiftUI
 // MARK: - 原子结构展厅（周期表扩充功能，原创实现）
 //
 // 入口：周期表页「原子结构展厅」按钮 / 元素详情「在展厅中打开」。
-// 渲染选型：SwiftUI Canvas 自绘（点云/轨道环/等距柱体），不复用 SceneKit
-// 真 3D 引擎——展厅是概率点云与示意轨道，Canvas 帧成本可控、封顶明确，
-// 且不与实验装置的 PBR 场景抢资源。深蓝舞台是展厅卡片，浅色模式下也只是
+// 渲染选型（2026-12-16 重做）：电子层/电子云/轨道形状为 SceneKit 真 3D
+// 光泽舞台（AtomStage3D.swift：PBR 清漆核球 + 内发光、管状发光轨道环 +
+// 电子拖尾、概率粒子体积 + 菲涅尔壳层、参数化等值面轨道、反射地面
+// 蓝色科技展厅），弃上一版 Canvas 小球堆；立体周期表仍 Canvas 等距柱体
+// （A 线另行重做，本线不碰）。深蓝舞台是展厅卡片，浅色模式下也只是
 // 一张深色卡，不全局锁暗；外观三档（跟随系统/浅色/深色）不受影响。
-// 性能封顶（降档明说）：电子层动画 60fps 封顶，电子云/轨道形状 30fps 封顶；
-// 点云 ≤1600 点、原子核球簇 ≤90 球（按质子/中子比例抽样）；可暂停，
-// 离屏（切走页面/进后台）自动停表，避免发热。
+// 性能封顶（降档明说）：60fps 硬封顶，粒子/核球抽样/反射/阴影/HDR 按
+// 画质档与发热自动降档并在舞台下方明说；可暂停，离屏停渲染防发热。
 
 // MARK: 电子排布引擎（构造原理 Madelung + 已知例外）
 
@@ -230,23 +231,14 @@ enum AtomHallMode: String, CaseIterable {
         }
     }
 
-    /// 动画帧率封顶（降档明说）：电子层 60fps，点云类 30fps 防发热。
-    var frameInterval: Double {
-        switch self {
-        case .shell: return 1.0 / 60.0
-        case .cloud, .orbital: return 1.0 / 30.0
-        case .trend, .skyline: return 1.0 / 30.0
-        }
-    }
-
     var note: String {
         switch self {
         case .shell:
-            return "电子层模型（玻尔式示意）：电子在分层轨道上绕核运动，便于数清每层电子数；真实电子没有固定轨道，见「电子云」。拖动旋转，捏合缩放。"
+            return "电子层模型（玻尔式示意）：电子在分层发光轨道环上绕核运动（带拖尾，内层快、外层慢），便于数清每层电子数；真实电子没有固定轨道，见「电子云」。原子核红球为质子、蓝球为中子（中子数按相对原子质量估算，标「约」）。拖动旋转（带惯性），捏合缩放。"
         case .cloud:
-            return "电子云：小点疏密表示电子在核外空间出现的概率大小，点越密概率越大。它与电子层模型的区别是——电子没有确定轨道，只有概率分布；本图按各层电子数分配点数（封顶 1500 点，30fps 封顶）。"
+            return "电子云：粒子疏密表示电子在核外空间出现的概率大小，点越密概率越大，半透明壳层是各层概率分布的体积轮廓。它与电子层模型的区别是——电子没有确定轨道、不会沿环绕行，只有概率分布；粒子按各层电子数分配，点数与降档见舞台下方明说行。"
         case .orbital:
-            return "轨道形状是电子云的概率轮廓（约 90% 概率界面示意）：s 球形、p 哑铃形、d 四叶草形。两种颜色表示波函数相位正负，不是电荷正负。点云封顶 1600 点，30fps 封顶。"
+            return "轨道形状是电子云的概率轮廓（约 90% 概率界面示意）：s 球形、p 哑铃形、d 四叶草形，半透明光泽体积内粒子流光的疏密即概率大小。两种颜色表示波函数相位正负，不是电荷正负；节面处概率为零。中心原子核为示意缩小。"
         case .trend:
             return "周期律专题：同周期、同主族的递变规律与当前元素在周期表中的位置对照。点条形可切换元素。"
         case .skyline:
@@ -271,6 +263,7 @@ enum AtomSkylineMetric: String, CaseIterable {
 struct AtomHallView: View {
     @EnvironmentObject private var store: DataStore
     @Environment(\.scenePhase) private var scenePhase
+    @ObservedObject private var renderSettings = RenderSettings.shared
 
     @State private var selectedZ: Int
     @State private var mode: AtomHallMode = .shell
@@ -288,8 +281,7 @@ struct AtomHallView: View {
     @State private var showLabels = true
     @State private var paused = false
     @State private var isVisible = false
-    @State private var timeOffset: Double = 0      // 暂停/续播的时间偏移
-    @State private var frozenTime: Double?         // 暂停时冻结的动画时刻
+    @State private var atomResetToken = 0   // 真 3D 舞台复位视角信号
 
     init(initialZ: Int = 26) {
         _selectedZ = State(initialValue: min(max(initialZ, 1), 118))
@@ -300,9 +292,10 @@ struct AtomHallView: View {
             ?? BuiltinElements.all[selectedZ - 1]
     }
 
-    private var animating: Bool {
-        isVisible && !paused && scenePhase == .active
-            && mode != .trend && mode != .skyline
+    /// 真 3D 舞台是否渲染（离屏/进后台停渲染防发热；暂停单独传参，
+    /// 暂停时动画冻结但仍可拖动旋转查看）
+    private var atomStageActive: Bool {
+        isVisible && scenePhase == .active
     }
 
     var body: some View {
@@ -440,8 +433,12 @@ struct AtomHallView: View {
             }
             .accessibilityLabel(paused ? "继续动画" : "暂停动画")
             Button {
-                withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) {
-                    yaw = 0.6; pitch = 0.42; zoom = 1
+                if mode == .skyline {
+                    withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) {
+                        yaw = 0.6; pitch = 0.42; zoom = 1
+                    }
+                } else {
+                    atomResetToken += 1   // SceneKit 相机动画复位
                 }
             } label: {
                 Label("复位视角", systemImage: "arrow.counterclockwise")
@@ -461,21 +458,7 @@ struct AtomHallView: View {
     }
 
     private func togglePause() {
-        let now = Date().timeIntervalSinceReferenceDate
-        if paused {
-            // 续播：把偏移补回，动画时刻不跳变
-            timeOffset = now - (frozenTime ?? 0)
-            frozenTime = nil
-            paused = false
-        } else {
-            frozenTime = now - timeOffset
-            paused = true
-        }
-    }
-
-    private func animationTime(_ date: Date) -> Double {
-        if let frozen = frozenTime { return frozen }
-        return date.timeIntervalSinceReferenceDate - timeOffset
+        paused.toggle()   // 真 3D 舞台冻结动画时刻，续播不跳变
     }
 
     // MARK: 拖动旋转 + 捏合缩放（原生手势）
@@ -507,25 +490,20 @@ struct AtomHallView: View {
             .onEnded { _ in pinchStartZoom = nil }
     }
 
-    // MARK: 原子舞台（电子层 / 电子云 / 轨道形状共用深蓝展厅卡）
+    // MARK: 原子舞台（SceneKit 真 3D 蓝色科技展厅，见 AtomStage3D.swift）
 
     private var atomStage: some View {
         VStack(spacing: 10) {
             ZStack(alignment: .topLeading) {
-                TimelineView(.animation(minimumInterval: mode.frameInterval,
-                                        paused: !animating)) { timeline in
-                    Canvas { context, size in
-                        drawStage(context: &context, size: size,
-                                  time: animationTime(timeline.date))
-                    }
-                }
+                AtomStage3DView(z: selectedZ, mass: element.mass,
+                                mode: mode, shape: orbitalShape,
+                                showLabels: showLabels, paused: paused,
+                                isActive: atomStageActive,
+                                resetToken: atomResetToken)
                 .frame(height: 380)
-                .background(stageBackground)
                 .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                 .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
                     .stroke(Color.white.opacity(0.14), lineWidth: 1))
-                .gesture(rotateGesture)
-                .simultaneousGesture(pinchGesture)
                 .accessibilityLabel(stageAccessibilityLabel)
 
                 stageTitleBadge
@@ -539,9 +517,17 @@ struct AtomHallView: View {
                 }
                 .pickerStyle(.segmented)
             }
-            HStack {
-                stageControls
-                Spacer(minLength: 0)
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    stageControls
+                    Spacer(minLength: 0)
+                }
+                // 画质档位与降档明说（粒子数/核球抽样/反射/发热削减）
+                Text(AtomStageQuality.summary(mode: mode, z: selectedZ,
+                                              mass: element.mass))
+                    .font(.caption)
+                    .foregroundStyle(Color.white.opacity(0.72))
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .padding(10)
             .background(Color(red: 0.03, green: 0.07, blue: 0.16),
@@ -582,35 +568,6 @@ struct AtomHallView: View {
         return "\(element.name)原子\(mode.rawValue)示意，电子层电子数依次为 \(shells)，可拖动旋转、捏合缩放"
     }
 
-    private static let shellColors: [Color] = [
-        Color(red: 0.45, green: 0.85, blue: 1.00),
-        Color(red: 0.40, green: 0.95, blue: 0.75),
-        Color(red: 0.65, green: 0.90, blue: 0.40),
-        Color(red: 1.00, green: 0.85, blue: 0.35),
-        Color(red: 1.00, green: 0.65, blue: 0.35),
-        Color(red: 1.00, green: 0.50, blue: 0.60),
-        Color(red: 0.85, green: 0.60, blue: 1.00),
-    ]
-
-    private func drawStage(context: inout GraphicsContext, size: CGSize, time: Double) {
-        let center = CGPoint(x: size.width / 2, y: size.height / 2 - 6)
-        let baseScale = Double(min(size.width, size.height)) * 0.40 * zoom
-        drawBackdrop(context: &context, size: size, center: center)
-        switch mode {
-        case .shell:
-            drawShellModel(context: &context, center: center,
-                           scale: baseScale, time: time)
-        case .cloud:
-            drawElectronCloud(context: &context, center: center,
-                              scale: baseScale, time: time)
-        case .orbital:
-            drawOrbitalCloud(context: &context, center: center,
-                             scale: baseScale, time: time)
-        case .trend, .skyline:
-            break
-        }
-    }
-
     /// 展厅底：星点 + 圆形展台光圈
     private func drawBackdrop(context: inout GraphicsContext, size: CGSize, center: CGPoint) {
         var rng = AtomRNG(seed: 20261216)
@@ -643,303 +600,6 @@ struct AtomHallView: View {
                 Gradient(colors: [Color(red: 0.25, green: 0.55, blue: 1.0).opacity(0.20),
                                   Color.clear]),
                 center: center, startRadius: 0, endRadius: glowR))
-    }
-
-    /// 原子核球簇：质子红 / 中子蓝，按比例抽样封顶 90 球（明说示意）。
-    private func drawNucleus(context: inout GraphicsContext, center: CGPoint,
-                             scale: Double, radius: Double, time: Double) {
-        let protons = selectedZ
-        let neutrons = max(0, Int(element.mass.rounded()) - selectedZ)
-        let total = max(protons + neutrons, 1)
-        let drawn = min(total, 90)
-        let drawnProtons = max(1, Int((Double(drawn) * Double(protons)
-                                       / Double(total)).rounded()))
-        var rng = AtomRNG(seed: UInt64(selectedZ) &* 7919 &+ 13)
-        var balls: [(point: CGPoint, depth: Double, isProton: Bool, r: Double)] = []
-        let clusterR = radius * (0.55 + 0.45 * pow(Double(drawn) / 90.0, 1.0 / 3.0))
-        for i in 0..<drawn {
-            // 斐波那契球面 + 半径抖动，球簇不重叠成一团
-            let t = (Double(i) + 0.5) / Double(drawn)
-            let phi = acos(1 - 2 * t)
-            let theta = Double(i) * 2.399963 + time * 0.05
-            let rr = clusterR * (0.35 + 0.65 * pow(rng.next(), 1.0 / 3.0))
-            let p = AtomVec3(x: rr * sin(phi) * cos(theta),
-                             y: rr * cos(phi),
-                             z: rr * sin(phi) * sin(theta))
-            let projected = AtomProjection.project(
-                p, yaw: yaw, pitch: pitch, scale: scale, center: center)
-            let ballR = max(2.2, scale * 0.028) * (1 + projected.depth * 0.10)
-            balls.append((projected.point, projected.depth, i < drawnProtons, ballR))
-        }
-        for ball in balls.sorted(by: { $0.depth < $1.depth }) {
-            let base = ball.isProton
-                ? Color(red: 0.92, green: 0.30, blue: 0.32)
-                : Color(red: 0.30, green: 0.52, blue: 0.95)
-            let rect = CGRect(x: ball.point.x - ball.r, y: ball.point.y - ball.r,
-                              width: ball.r * 2, height: ball.r * 2)
-            context.fill(Path(ellipseIn: rect), with: .color(base))
-            let hi = ball.r * 0.38
-            context.fill(
-                Path(ellipseIn: CGRect(x: ball.point.x - ball.r * 0.45,
-                                       y: ball.point.y - ball.r * 0.55,
-                                       width: hi * 2, height: hi * 2)),
-                with: .color(Color.white.opacity(0.55)))
-        }
-        if showLabels {
-            let labelPoint = CGPoint(x: center.x + CGFloat(scale * clusterR) + 26,
-                                     y: center.y - CGFloat(scale * clusterR) - 14)
-            drawLeaderLabel(context: &context,
-                            anchor: CGPoint(x: center.x + CGFloat(scale * clusterR * 0.6),
-                                            y: center.y - CGFloat(scale * clusterR * 0.6)),
-                            labelPoint: labelPoint,
-                            text: "原子核 质子\(protons)·中子约\(neutrons)",
-                            color: .white)
-        }
-    }
-
-    private func drawLeaderLabel(context: inout GraphicsContext, anchor: CGPoint,
-                                 labelPoint: CGPoint, text: String, color: Color) {
-        var line = Path()
-        line.move(to: anchor)
-        line.addLine(to: CGPoint(x: labelPoint.x - 4, y: labelPoint.y))
-        context.stroke(line, with: .color(color.opacity(0.55)), lineWidth: 1)
-        context.fill(Path(ellipseIn: CGRect(x: anchor.x - 2, y: anchor.y - 2,
-                                            width: 4, height: 4)),
-                     with: .color(color.opacity(0.9)))
-        context.draw(
-            Text(text).font(.system(size: 11, weight: .semibold))
-                .foregroundStyle(color),
-            at: labelPoint, anchor: .leading)
-    }
-
-    /// 电子层模型：分层发光轨道环 + 电子绕行（内层快、外层慢）。
-    private func drawShellModel(context: inout GraphicsContext, center: CGPoint,
-                                scale: Double, time: Double) {
-        let shells = AtomConfig.shells(z: selectedZ)
-        let layerCount = max(shells.count, 1)
-        // 轨道半径：内层不贴核、外层不超舞台
-        func ringRadius(_ layer: Int) -> Double {
-            0.22 + 0.78 * Double(layer + 1) / Double(layerCount + 1)
-        }
-        // 先画全部轨道环
-        for (layer, _) in shells.enumerated() {
-            let r = ringRadius(layer)
-            let tilt = Double(layer) * 0.35       // 各层环面略错开，有立体感
-            var path = Path()
-            for step in 0...72 {
-                let a = Double(step) / 72 * 2 * Double.pi
-                let p = AtomVec3(x: r * cos(a),
-                                 y: r * sin(a) * sin(tilt) * 0.55,
-                                 z: r * sin(a) * cos(tilt))
-                let projected = AtomProjection.project(
-                    p, yaw: yaw, pitch: pitch, scale: scale, center: center)
-                if step == 0 { path.move(to: projected.point) }
-                else { path.addLine(to: projected.point) }
-            }
-            let color = Self.shellColors[min(layer, 6)]
-            context.stroke(path, with: .color(color.opacity(0.22)), lineWidth: 4)
-            context.stroke(path, with: .color(color.opacity(0.85)), lineWidth: 1.4)
-        }
-        drawNucleus(context: &context, center: center, scale: scale,
-                    radius: 0.16, time: time)
-        // 电子：按深度排序绘制，靠前更大更亮
-        var electrons: [(point: CGPoint, depth: Double, color: Color)] = []
-        for (layer, count) in shells.enumerated() {
-            let r = ringRadius(layer)
-            let tilt = Double(layer) * 0.35
-            let speed = 1.6 / Double(layer + 1)   // 内层绕行更快
-            for i in 0..<count {
-                let a = time * speed + Double(i) / Double(max(count, 1)) * 2 * Double.pi
-                let p = AtomVec3(x: r * cos(a),
-                                 y: r * sin(a) * sin(tilt) * 0.55,
-                                 z: r * sin(a) * cos(tilt))
-                let projected = AtomProjection.project(
-                    p, yaw: yaw, pitch: pitch, scale: scale, center: center)
-                electrons.append((projected.point, projected.depth,
-                                  Self.shellColors[min(layer, 6)]))
-            }
-        }
-        for electron in electrons.sorted(by: { $0.depth < $1.depth }) {
-            let r = 4.2 + electron.depth * 1.6
-            context.fill(
-                Path(ellipseIn: CGRect(x: electron.point.x - r * 2.1,
-                                       y: electron.point.y - r * 2.1,
-                                       width: r * 4.2, height: r * 4.2)),
-                with: .color(electron.color.opacity(0.28)))
-            context.fill(
-                Path(ellipseIn: CGRect(x: electron.point.x - r,
-                                       y: electron.point.y - r,
-                                       width: r * 2, height: r * 2)),
-                with: .color(electron.color))
-            context.fill(
-                Path(ellipseIn: CGRect(x: electron.point.x - r * 0.4,
-                                       y: electron.point.y - r * 0.4,
-                                       width: r * 0.8, height: r * 0.8)),
-                with: .color(.white))
-        }
-        if showLabels {
-            for (layer, count) in shells.enumerated() {
-                let r = ringRadius(layer)
-                let anchor = AtomProjection.project(
-                    AtomVec3(x: r, y: 0, z: 0), yaw: yaw, pitch: pitch,
-                    scale: scale, center: center).point
-                let name = AtomConfig.shellNames[min(layer, 6)]
-                drawLeaderLabel(
-                    context: &context, anchor: anchor,
-                    labelPoint: CGPoint(x: anchor.x + 14,
-                                        y: anchor.y - CGFloat(layer) * 2),
-                    text: "\(name)层 \(count)e⁻",
-                    color: Self.shellColors[min(layer, 6)])
-            }
-        }
-    }
-
-    /// 电子云：按层分配概率点，点密处概率大（封顶 1500 点）。
-    private func drawElectronCloud(context: inout GraphicsContext, center: CGPoint,
-                                   scale: Double, time: Double) {
-        let shells = AtomConfig.shells(z: selectedZ)
-        let totalElectrons = max(shells.reduce(0, +), 1)
-        let budget = 1500
-        var rng = AtomRNG(seed: UInt64(selectedZ) &* 104729 &+ 7)
-        var points: [(point: CGPoint, depth: Double, color: Color, alpha: Double)] = []
-        for (layer, count) in shells.enumerated() {
-            let share = max(30, budget * count / totalElectrons)
-            let layerR = 0.20 + 0.80 * Double(layer + 1) / Double(shells.count + 1)
-            for _ in 0..<share {
-                // 径向：向该层特征半径集中（概率峰），非均匀撒球
-                let u = rng.next()
-                let r = layerR * (0.45 + 0.55 * pow(u, 0.65))
-                let cosTheta = rng.next() * 2 - 1
-                let sinTheta = sqrt(max(0, 1 - cosTheta * cosTheta))
-                let phi = rng.next() * 2 * Double.pi
-                let p = AtomVec3(x: r * sinTheta * cos(phi),
-                                 y: r * cosTheta,
-                                 z: r * sinTheta * sin(phi))
-                let projected = AtomProjection.project(
-                    p, yaw: yaw + time * 0.06, pitch: pitch,
-                    scale: scale, center: center)
-                points.append((projected.point, projected.depth,
-                               Self.shellColors[min(layer, 6)],
-                               0.25 + 0.55 * rng.next()))
-            }
-        }
-        for item in points.sorted(by: { $0.depth < $1.depth }) {
-            let r = 1.1 + max(item.depth, -1) * 0.5
-            context.fill(
-                Path(ellipseIn: CGRect(x: item.point.x - r, y: item.point.y - r,
-                                       width: r * 2, height: r * 2)),
-                with: .color(item.color.opacity(item.alpha)))
-        }
-        drawNucleus(context: &context, center: center, scale: scale,
-                    radius: 0.13, time: time)
-        if showLabels {
-            drawLeaderLabel(
-                context: &context,
-                anchor: CGPoint(x: center.x + CGFloat(scale * 0.55),
-                                y: center.y - CGFloat(scale * 0.45)),
-                labelPoint: CGPoint(x: center.x + CGFloat(scale * 0.62),
-                                    y: center.y - CGFloat(scale * 0.58)),
-                text: "点密 = 出现概率大",
-                color: Color(red: 0.65, green: 0.90, blue: 1.0))
-        }
-    }
-
-    /// 轨道形状点云：s 球 / p 哑铃（沿 z 轴）/ d 四叶草（dxy，xy 平面四瓣）。
-    /// 双色 = 波函数相位正负。封顶 1600 点，拒绝采样按 |ψ|² 密度。
-    private func drawOrbitalCloud(context: inout GraphicsContext, center: CGPoint,
-                                  scale: Double, time: Double) {
-        var rng = AtomRNG(seed: UInt64(orbitalShape.rawValue.count) &* 31
-                          &+ UInt64(selectedZ))
-        var points: [(point: CGPoint, depth: Double, positive: Bool, alpha: Double)] = []
-        let target = 1600
-        var attempts = 0
-        while points.count < target && attempts < target * 14 {
-            attempts += 1
-            // 随机方向 + 径向分布（峰值在特征半径附近）
-            let cosTheta = rng.next() * 2 - 1
-            let sinTheta = sqrt(max(0, 1 - cosTheta * cosTheta))
-            let phi = rng.next() * 2 * Double.pi
-            let dir = AtomVec3(x: sinTheta * cos(phi), y: cosTheta,
-                               z: sinTheta * sin(phi))
-            let density: Double
-            let positive: Bool
-            switch orbitalShape {
-            case .s:
-                density = 1
-                positive = true
-            case .p:
-                density = cosTheta * cosTheta          // 沿轴最密，节面为零
-                positive = cosTheta >= 0
-            case .d:
-                let sin2phi = sin(2 * phi)
-                let s2 = sinTheta * sinTheta
-                density = s2 * s2 * sin2phi * sin2phi  // 四瓣，轴与对角节面为零
-                positive = (dir.x * dir.z) >= 0        // dxy 相位按象限交替
-            }
-            if rng.next() > density { continue }
-            let u = rng.next()
-            let r = 0.85 * pow(u, 0.55) * (0.55 + 0.45 * density)
-            let p = AtomVec3(x: dir.x * r, y: dir.y * r, z: dir.z * r)
-            let projected = AtomProjection.project(
-                p, yaw: yaw + time * 0.08, pitch: pitch,
-                scale: scale, center: center)
-            points.append((projected.point, projected.depth, positive,
-                           0.30 + 0.60 * density * rng.next()))
-        }
-        // 坐标轴
-        if showLabels {
-            let axes: [(AtomVec3, String)] = [
-                (AtomVec3(x: 1.05, y: 0, z: 0), "x"),
-                (AtomVec3(x: 0, y: 1.05, z: 0), "y"),
-                (AtomVec3(x: 0, y: 0, z: 1.05), "z"),
-            ]
-            for (end, name) in axes {
-                let a = AtomProjection.project(
-                    AtomVec3(x: -end.x, y: -end.y, z: -end.z),
-                    yaw: yaw + time * 0.08, pitch: pitch,
-                    scale: scale, center: center).point
-                let b = AtomProjection.project(
-                    end, yaw: yaw + time * 0.08, pitch: pitch,
-                    scale: scale, center: center).point
-                var line = Path()
-                line.move(to: a)
-                line.addLine(to: b)
-                context.stroke(line, with: .color(Color.white.opacity(0.30)),
-                               lineWidth: 1)
-                context.draw(
-                    Text(name).font(.system(size: 12, weight: .bold))
-                        .foregroundStyle(Color.white.opacity(0.8)),
-                    at: b, anchor: .center)
-            }
-        }
-        for item in points.sorted(by: { $0.depth < $1.depth }) {
-            let color = item.positive
-                ? Color(red: 0.35, green: 0.80, blue: 1.0)
-                : Color(red: 1.0, green: 0.55, blue: 0.45)
-            let r = 1.2 + max(item.depth, -1) * 0.6
-            context.fill(
-                Path(ellipseIn: CGRect(x: item.point.x - r, y: item.point.y - r,
-                                       width: r * 2, height: r * 2)),
-                with: .color(color.opacity(item.alpha)))
-        }
-        // 核位置小亮点
-        context.fill(
-            Path(ellipseIn: CGRect(x: center.x - 4, y: center.y - 4,
-                                   width: 8, height: 8)),
-            with: .color(.white))
-        if showLabels {
-            let caption: String
-            switch orbitalShape {
-            case .s: caption = "s 轨道：球形对称，无方向性"
-            case .p: caption = "p 轨道：哑铃形，节面过核"
-            case .d: caption = "d 轨道：四叶草形，相邻瓣相位相反"
-            }
-            context.draw(
-                Text(caption).font(.system(size: 12, weight: .semibold))
-                    .foregroundStyle(Color.white.opacity(0.9)),
-                at: CGPoint(x: center.x, y: center.y + CGFloat(scale) + 22),
-                anchor: .center)
-        }
     }
 
     // MARK: 立体周期表（Canvas 等距投影 118 柱）
