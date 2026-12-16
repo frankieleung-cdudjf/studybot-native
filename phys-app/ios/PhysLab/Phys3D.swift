@@ -102,9 +102,12 @@ struct PhysSceneView: View {
             VStack(alignment: .leading, spacing: 1) {
                 Text(title)
                     .font(.headline).foregroundStyle(.white)
+                    .lineLimit(1).minimumScaleFactor(0.65)
                 Text(micro ? microName : "宏观装置视角")
                     .font(.caption2).foregroundStyle(.cyan.opacity(0.9))
+                    .lineLimit(1).minimumScaleFactor(0.8)
             }
+            .frame(width: 118, alignment: .leading)
             .padding(.horizontal, 10).padding(.vertical, 6)
             .background(.black.opacity(0.42),
                         in: RoundedRectangle(cornerRadius: 10))

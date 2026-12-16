@@ -129,7 +129,7 @@ struct HomeView: View {
                         .font(.subheadline)
                     Spacer()
                 }
-                .foregroundStyle(Color.primary.opacity(0.65))
+                .foregroundStyle(Color.black.opacity(0.65))
                 .padding(.horizontal, 14).padding(.vertical, 11)
                 .background(Color.white.opacity(0.92), in: Capsule())
             }
@@ -158,7 +158,9 @@ struct HomeView: View {
     private func stat(_ value: String, _ label: String) -> some View {
         VStack(spacing: 1) {
             Text(value).font(.headline.monospacedDigit())
+                .lineLimit(1).minimumScaleFactor(0.6)
             Text(label).font(.caption2).opacity(0.85)
+                .lineLimit(1).minimumScaleFactor(0.6)
         }
     }
 

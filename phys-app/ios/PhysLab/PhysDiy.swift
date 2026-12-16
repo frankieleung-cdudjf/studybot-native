@@ -364,6 +364,7 @@ struct PhysDiyView: View {
                             .background(Color(.secondarySystemGroupedBackground),
                                         in: RoundedRectangle(cornerRadius: 14))
                         }
+                        .buttonStyle(.plain)
                     }
                 }
             }
