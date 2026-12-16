@@ -40,7 +40,8 @@ RESOURCE_FILES = ["chem-data.json", "calc-topics.json"]  # 位于 ChemLab/Resour
 # 题库/工业数据文件由并行 lane 产出（industrial.json 为工业专区主题+流程题库）：合并带入 Resources 后重跑本脚本即自动注册打包；
 # 文件缺失时不注册（App 内置精选例题兜底），不阻断工程生成。
 OPTIONAL_RESOURCE_FILES = ["chem-questions.json", "industrial.json",
-                           "diy-lab.json", "exam-analysis.json"]
+                           "diy-lab.json", "exam-analysis.json",
+                           "substance-examples.json"]
 RESOURCE_FILES = RESOURCE_FILES + [
     f for f in OPTIONAL_RESOURCE_FILES
     if os.path.exists(os.path.join(RES, f))

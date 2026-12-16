@@ -53,6 +53,7 @@
 		F1F2DE812BC8C7441F1948A3 = {isa = PBXBuildFile; fileRef = 2EE9278DC28926A8A6C8B178; };
 		711FE4CE244449A61D4AE884 = {isa = PBXBuildFile; fileRef = A059BE8A5C36168A4E1C4E95; };
 		54F5C6E5A671617F3DA64E4E = {isa = PBXBuildFile; fileRef = C1D401A57BE0DF37B4FD7969; };
+		68FB068BD92AADE02DFC7CD4 = {isa = PBXBuildFile; fileRef = 1CCBE31A40F99918765F8A33; };
 		1E502299B44BE687F2251315 = {isa = PBXBuildFile; fileRef = 4289C7042C9411EB5EBF9D36; };
 		EB9E9BB3106B695D304E0574 = {isa = PBXBuildFile; fileRef = B7CD292714E1017D18291C67; };
 		06567540934332F51AE1FD2B = {isa = PBXBuildFile; fileRef = 3F2493873506A602F3821D05; };
@@ -105,6 +106,7 @@
 		C1D401A57BE0DF37B4FD7969 = {isa = PBXFileReference; lastKnownFileType = text.json; name = industrial.json; path = industrial.json; sourceTree = "<group>"; };
 		64333655B9EAB0ED2789679B = {isa = PBXFileReference; lastKnownFileType = text.json; name = diy-lab.json; path = diy-lab.json; sourceTree = "<group>"; };
 		E7A11A1512150001AB010003 = {isa = PBXFileReference; lastKnownFileType = text.json; name = exam-analysis.json; path = exam-analysis.json; sourceTree = "<group>"; };
+		1CCBE31A40F99918765F8A33 = {isa = PBXFileReference; lastKnownFileType = text.json; name = substance-examples.json; path = substance-examples.json; sourceTree = "<group>"; };
 		7E47CCBB5EC10BDDB8E1A368 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
 		36E97B29421E4BC828A2B044 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		4289C7042C9411EB5EBF9D36 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -197,6 +199,7 @@
 				C1D401A57BE0DF37B4FD7969,
 				64333655B9EAB0ED2789679B,
 				E7A11A1512150001AB010003,
+				1CCBE31A40F99918765F8A33,
 				B7CD292714E1017D18291C67,
 				3F2493873506A602F3821D05,
 			);
@@ -257,6 +260,7 @@
 				54F5C6E5A671617F3DA64E4E,
 				2F5D15B8B914D2EFF3EA6F4B,
 				E7A11A1512150001AB010004,
+				68FB068BD92AADE02DFC7CD4,
 				EB9E9BB3106B695D304E0574,
 				06567540934332F51AE1FD2B,
 				1E502299B44BE687F2251315,

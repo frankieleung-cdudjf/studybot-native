@@ -1,16 +1,12 @@
 import SwiftUI
+import WebKit
 
-// MARK: - 例题系统（题库文件 chem-questions.json + 内置精选兜底）
+// MARK: - 例题系统（物质真相关例题 substance-examples.json + 内置精选兜底）
 //
-// 数据文件由并行 lane 产出、合并时带入 Resources 并由 gen_pbxproj.py 注册。
-// 本文件对文件缺失 / 字段可选 / 多种外层结构全部容错：
-//   外层可为 [题] 数组，或 {questions|items|data|chemQuestions: [题]}；
-//   每题字段多别名（stem/question/title、options/choices、answer/correctAnswer、
-//   analysis/explanation、steps/solution、substances/compounds、reactions/equations、
-//   checkpoints/knowledgePoints/points、tags/keywords）；
-//   options 可为 [String]、{A:…,B:…} 字典或 [{label,text}]；
-//   answer 可为 "B"、"B. …"、下标整数或完整文本；
-//   列表字段可为数组或以 、，,；; 分隔的字符串。
+// 物质详情页例题只按 substanceIds 精确指派（真相关：题干核心考查该物质），
+// 不再用类别标签/通用精选冒充定向题。每题带来源标记：题库题带题号
+// （sourceRef），原创题 source 标注“原创题”；题图题带 figureSVG 图随题走。
+// 数据由 chem-app/tools/build_substance_examples.py 生成；
 // 文件缺失或解出 0 题时，使用下方内置精选例题兜底，界面如实标注来源。
 
 struct ChemQuestion: Identifiable, Hashable {
@@ -28,6 +24,12 @@ struct ChemQuestion: Identifiable, Hashable {
     var tags: [String] = []
     var difficulty: Int = 0          // 1…5，0 为未标注
     var source: String = ""
+    var substanceId: String = ""     // 主指派物质 id（真相关）
+    var substanceIds: [String] = []  // 全部真相关物质 id
+    var sourceType: String = ""      // 题库 / 原创
+    var sourceRef: String = ""       // 题库题号（原创为空）
+    var pitfalls: String = ""        // 易错点（提交后揭晓）
+    var figureSVG: String = ""       // 题图 SVG（图随题走，无图为空）
 
     var isChoice: Bool { !options.isEmpty }
 
@@ -43,6 +45,9 @@ struct ChemQuestion: Identifiable, Hashable {
         self.checkpoints = checkpoints; self.tags = tags
         self.difficulty = difficulty; self.source = source
     }
+
+    /// 题图是否随题入包（无图不伪造，缺图题在生成阶段已跳过）
+    var hasFigure: Bool { figureSVG.contains("<svg") }
 }
 
 private extension KeyedDecodingContainer {
@@ -120,6 +125,7 @@ extension ChemQuestion: Decodable {
         case reactions, equations, relatedReactions, reaction
         case checkpoints, knowledgePoints, points, checkpoint
         case tags, keywords, difficulty, level, source, origin
+        case substanceId, substanceIds, sourceType, sourceRef, pitfalls, figureSVG
     }
 
     init(from decoder: Decoder) throws {
@@ -158,6 +164,13 @@ extension ChemQuestion: Decodable {
         tags = c.qList(anyOf: [.tags, .keywords])
         difficulty = min(max(c.qInt(anyOf: [.difficulty, .level]), 0), 5)
         source = c.qText(anyOf: [.source, .origin])
+        substanceId = c.qText(.substanceId)
+        substanceIds = c.qList(.substanceIds)
+        if substanceIds.isEmpty, !substanceId.isEmpty { substanceIds = [substanceId] }
+        sourceType = c.qText(.sourceType)
+        sourceRef = c.qText(.sourceRef)
+        pitfalls = c.qText(.pitfalls)
+        figureSVG = c.qText(.figureSVG)
 
         let rawKind = c.qText(anyOf: [.kind, .type, .questionType])
         if !options.isEmpty || rawKind.contains("选择") {
@@ -231,10 +244,21 @@ final class QuestionStore {
     private var checkpointCountCache: [String: Int] = [:]
 
     private init() {
-        // 例题区保留内置精选（原创、逐题核验）；不接外部题库搜题入口。
-        // ChemQuestion 容错解码保留，日后如需合并题库文件可在此恢复加载。
-        questions = BuiltinQuestions.all
-        isBuiltin = true
+        // 物质真相关例题（题库精选 + 原创题）；文件缺失/解码失败才用内置精选兜底。
+        var loaded: [ChemQuestion] = []
+        if let url = Bundle.main.url(forResource: "substance-examples",
+                                     withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let file = try? JSONDecoder().decode(ChemQuestionsFile.self, from: data) {
+            loaded = file.questions.filter { !$0.stem.isEmpty }
+        }
+        if loaded.isEmpty {
+            questions = BuiltinQuestions.all
+            isBuiltin = true
+        } else {
+            questions = loaded
+            isBuiltin = false
+        }
         var blobList: [String] = []
         blobList.reserveCapacity(questions.count)
         for q in questions {
@@ -245,6 +269,7 @@ final class QuestionStore {
             fields.append(contentsOf: q.reactions)
             fields.append(contentsOf: q.checkpoints)
             fields.append(contentsOf: q.tags)
+            fields.append(contentsOf: [q.source, q.sourceType, q.pitfalls])
             blobList.append(fields.joined(separator: " ").lowercased())
         }
         blobs = blobList
@@ -253,8 +278,14 @@ final class QuestionStore {
     var choiceCount: Int { questions.filter { $0.kind == "选择题" }.count }
     var solutionCount: Int { questions.filter { $0.kind == "解答题" }.count }
 
+    var bankCount: Int { questions.filter { $0.sourceType == "题库" }.count }
+    var originalCount: Int { questions.filter { $0.sourceType == "原创" }.count }
+
     var sourceNote: String {
-        "内置精选例题 \(questions.count) 道（选择 \(choiceCount) · 解答 \(solutionCount)）"
+        if isBuiltin {
+            return "内置精选例题 \(questions.count) 道（选择 \(choiceCount) · 解答 \(solutionCount)）"
+        }
+        return "物质真相关例题 \(questions.count) 道（题库精选 \(bankCount) · 原创题 \(originalCount)）"
     }
 
     private func ranked(_ score: (ChemQuestion, String) -> Int,
@@ -272,24 +303,12 @@ final class QuestionStore {
         return Array(scored.prefix(limit).map(\.2))
     }
 
-    /// 按物质匹配：关联物质字段 > 题干出现中文名/化学式/俗名 > 类别标签
-    func forSubstance(_ compound: Compound, aliases: [String],
+    /// 按物质匹配（真相关硬规则）：只返回 substanceIds 精确指派给该物质的题，
+    /// 不用类别标签、题干提及或通用精选冒充。aliases 参数保留兼容旧调用。
+    func forSubstance(_ compound: Compound, aliases: [String] = [],
                       limit: Int = 6) -> [ChemQuestion] {
-        let name = compound.name.lowercased()
-        let formula = EquationResolver.normalized(compound.formula)
-        let aliasList = aliases.map { $0.lowercased() }.filter { $0.count >= 2 }
-        return ranked({ q, blob in
-            var s = 0
-            let subs = q.substances.map { $0.lowercased() }
-            if subs.contains(name) || subs.contains(formula) { s += 100 }
-            if aliasList.contains(where: { subs.contains($0) }) { s += 80 }
-            if name.count >= 2, blob.contains(name) { s += 40 }
-            if formula.count >= 2, blob.contains(formula) { s += 40 }
-            if aliasList.contains(where: { blob.contains($0) }) { s += 30 }
-            if !compound.category.isEmpty,
-               q.tags.contains(where: { $0.contains(compound.category) }) { s += 5 }
-            return s
-        }, limit: limit)
+        Array(questions.filter { $0.substanceIds.contains(compound.id) }
+            .prefix(limit))
     }
 
     /// 按反应匹配：关联反应字段 > 方程式物种 > 反应类型/类别标签
@@ -662,7 +681,7 @@ enum BuiltinQuestions {
     ]
 }
 
-// MARK: - 例题卡片（选择题点选判对错 / 解答题展开分步解答）
+// MARK: - 例题卡片（选择题点选后提交判分 / 解答题展开分步解答）
 
 struct QuestionCardView: View {
     var question: ChemQuestion
@@ -689,6 +708,13 @@ struct QuestionCardView: View {
                 }
             }
             ChemText(text: subscriptedFormula(question.stem), size: 17)
+            if question.hasFigure {
+                QuestionFigureView(svg: question.figureSVG)
+                    .frame(height: 230)
+                    .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .stroke(Theme.cardStroke, lineWidth: 1))
+            }
 
             if question.isChoice {
                 choiceOptions
@@ -707,13 +733,7 @@ struct QuestionCardView: View {
     private var choiceOptions: some View {
         ForEach(Array(question.options.enumerated()), id: \.offset) { index, option in
             Button {
-                let firstPick = selected == nil
-                selected = index
-                revealed = true
-                if firstPick, let correct = question.answerIndex {
-                    ProgressStore.shared.recordAnswer(
-                        questionID: question.id, correct: index == correct)
-                }
+                if !revealed { selected = index }
             } label: {
                 HStack(alignment: .top, spacing: 10) {
                     Text(letters[min(index, letters.count - 1)])
@@ -748,26 +768,47 @@ struct QuestionCardView: View {
         if revealed {
             verdictAndAnalysis
         } else {
-            Text("点选一个选项，立即判对错并展开解析。")
+            Button {
+                revealed = true
+                if let picked = selected, let correct = question.answerIndex {
+                    ProgressStore.shared.recordAnswer(
+                        questionID: question.id, correct: picked == correct)
+                }
+            } label: {
+                Label(selected == nil ? "先点选一个选项" : "提交答案",
+                      systemImage: "paperplane.fill")
+                    .font(.subheadline.weight(.bold)).foregroundStyle(.white)
+                    .frame(maxWidth: .infinity, minHeight: 48)
+                    .background(selected == nil
+                                    ? AnyShapeStyle(Color.secondary)
+                                    : AnyShapeStyle(Theme.heroGradient),
+                                in: Capsule())
+            }
+            .buttonStyle(PressableStyle(scale: 0.97))
+            .disabled(selected == nil)
+            Text("点选选项后点「提交答案」，提交后才判分并揭晓解析、考点与易错点。")
                 .font(.footnote).foregroundStyle(.secondary)
         }
     }
 
     private func optionBadgeBackground(_ index: Int) -> Color {
         guard revealed, let correct = question.answerIndex else {
-            return Theme.teal.opacity(0.14)
+            return index == selected ? Theme.teal : Theme.teal.opacity(0.14)
         }
         if index == correct { return Color.green }
         if index == selected { return Color.red }
         return Theme.teal.opacity(0.14)
     }
     private func optionBadgeForeground(_ index: Int) -> Color {
-        guard revealed, let correct = question.answerIndex else { return Theme.teal }
+        guard revealed, let correct = question.answerIndex else {
+            return index == selected ? .white : Theme.teal
+        }
         return (index == correct || index == selected) ? .white : Theme.teal
     }
     private func optionBackground(_ index: Int) -> Color {
         guard revealed, let correct = question.answerIndex else {
-            return Theme.background.opacity(0.55)
+            return index == selected ? Theme.teal.opacity(0.14)
+                : Theme.background.opacity(0.55)
         }
         if index == correct { return Color.green.opacity(0.13) }
         if index == selected { return Color.red.opacity(0.13) }
@@ -775,7 +816,7 @@ struct QuestionCardView: View {
     }
     private func optionStroke(_ index: Int) -> Color {
         guard revealed, let correct = question.answerIndex else {
-            return Theme.cardStroke
+            return index == selected ? Theme.teal : Theme.cardStroke
         }
         if index == correct { return Color.green.opacity(0.55) }
         if index == selected { return Color.red.opacity(0.55) }
@@ -801,6 +842,7 @@ struct QuestionCardView: View {
                 Text("解析").font(.subheadline.weight(.bold)).foregroundStyle(Theme.teal)
                 ChemText(text: subscriptedFormula(question.analysis), size: 16)
             }
+            checkpointsAndPitfalls
             Button("重新作答") {
                 selected = nil
                 revealed = false
@@ -871,6 +913,7 @@ struct QuestionCardView: View {
                             .background(Color.red.opacity(0.10), in: Capsule())
                     }.buttonStyle(PressableStyle(scale: 0.97))
                 }
+                checkpointsAndPitfalls
                 if !question.answer.isEmpty {
                     Divider()
                     Label("答案：\(question.answer)", systemImage: "checkmark.seal.fill")
@@ -884,6 +927,48 @@ struct QuestionCardView: View {
                         in: RoundedRectangle(cornerRadius: 14, style: .continuous))
             .transition(.opacity.combined(with: .move(edge: .top)))
         }
+    }
+
+    @ViewBuilder
+    private var checkpointsAndPitfalls: some View {
+        if !question.checkpoints.isEmpty {
+            VStack(alignment: .leading, spacing: 6) {
+                Text("考点").font(.subheadline.weight(.bold)).foregroundStyle(Theme.teal)
+                ForEach(question.checkpoints, id: \.self) { point in
+                    Label(point, systemImage: "target")
+                        .font(.footnote).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+        if !question.pitfalls.isEmpty {
+            VStack(alignment: .leading, spacing: 6) {
+                Text("易错点").font(.subheadline.weight(.bold))
+                    .foregroundStyle(Color.orange)
+                ChemText(text: subscriptedFormula(question.pitfalls), size: 15)
+            }
+        }
+    }
+}
+
+/// 题图渲染：SVG 图随题入包，WebView 只读呈现（禁用滚动与交互）。
+struct QuestionFigureView: UIViewRepresentable {
+    var svg: String
+
+    func makeUIView(context: Context) -> WKWebView {
+        let web = WKWebView()
+        web.scrollView.isScrollEnabled = false
+        web.isUserInteractionEnabled = false
+        web.backgroundColor = .white
+        web.isOpaque = true
+        return web
+    }
+
+    func updateUIView(_ web: WKWebView, context: Context) {
+        let html = "<html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
+            + "<style>body{margin:0;background:#fff}svg{width:100%;height:auto;display:block}</style></head><body>"
+            + svg + "</body></html>"
+        web.loadHTMLString(html, baseURL: nil)
     }
 }
 
@@ -934,16 +1019,15 @@ struct QuestionsHubView: View {
     @EnvironmentObject private var store: DataStore
     @ObservedObject private var progress = ProgressStore.shared
     @State private var kind = "全部"
+    @State private var query = ""
     @State private var showCount = 30
 
     private var checkpointTotal: Int {
         store.data.knowledge.reduce(0) { $0 + $1.points.count }
     }
-    /// 内置精选按题型浏览（不做搜题入口；物质/反应/考点页自动匹配例题）
+    /// 按物质/化学式/考点关键词搜索 + 题型筛选（与物质详情页同一例题源）
     private var filtered: [ChemQuestion] {
-        QuestionStore.shared.questions.filter {
-            kind == "全部" || $0.kind == kind
-        }
+        QuestionStore.shared.search(query, kind: kind)
     }
 
     var body: some View {
@@ -951,7 +1035,7 @@ struct QuestionsHubView: View {
             LazyVStack(spacing: 14) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("题库例题").font(.title3.bold()).foregroundStyle(.white)
-                    Text("选择题点选判对错、解答题分步展开 · \(QuestionStore.shared.sourceNote)")
+                    Text("选择题点选后提交判分、解答题分步展开 · \(QuestionStore.shared.sourceNote)")
                         .font(.footnote).foregroundStyle(.white.opacity(0.9))
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -982,6 +1066,8 @@ struct QuestionsHubView: View {
                            icon: "exclamationmark.book.closed.fill", index: 3)
                 }.buttonStyle(PressableStyle(scale: 0.98))
 
+                CapsuleSearchField(placeholder: "搜物质 / 化学式 / 考点，如 二氧化硫、SO2、漂白",
+                                   text: $query)
                 ChipRow(options: ["全部", "选择题", "解答题"], selection: $kind)
                 Text("共 \(filtered.count) 道\(kind == "全部" ? "" : kind)")
                     .font(.footnote).foregroundStyle(.secondary)
@@ -1013,6 +1099,7 @@ struct QuestionsHubView: View {
         .navigationTitle("题库例题")
         .navigationBarTitleDisplayMode(.inline)
         .onChange(of: kind) { _, _ in showCount = 30 }
+        .onChange(of: query) { _, _ in showCount = 30 }
     }
 
     private func hubRow(title: String, subtitle: String, icon: String,
