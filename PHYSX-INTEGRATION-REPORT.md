@@ -46,7 +46,35 @@ phys-steps.json（69 实验 367 步，0910e4bc）。只出 IPA，不合 main。
 
 ## CI / IPA / 闸门
 
-（CI 跑完回填）
+- 终跑 run 49923606458（attempt 2，commit 7660a875）双 job 全绿：
+  https://github.com/frankieleung-cdudjf/studybot-native/actions/runs/49923606458
+  （首跑两红：嵌套类型遮蔽/Float 转 Double/accentColor/表达式
+  类型检查超时，已修；中途 mac runner 排队取消两次，rerun 后绿。）
+- IPA artifact PhysLab-ipa（id 17056794378，3,300,614 字节，
+  2027-01-15 到期）：PhysX-v1.0.0-7660a875.ipa 3,302,082 字节，
+  sha256 872c79fd4dec3de208835f544fe874b3ca93aaedb08cd7bd1f7cb8f4bd279b0f，
+  Bundle com.tifen.phys / 物境PhysX / 1.0.0 (2) / 最低 iOS 18，
+  未签名 SideStore 包。包体 3.3MB 为程序化 3D 无外部资产 + 五份
+  JSON 约 2.1MB 所致，非缩水（骨架包 2.54MB）。
+- 包内 JSON 计数核验：phys-data（章节 27/考点 372/实验 91/模型
+  84/公式 158/常数 24/sceneKind 51）、phys-examples（50 主题/
+  296 题）、phys-exam-analysis（50 主题/300 条）、phys-diy
+  （8 大类/69 实验）、phys-steps（69 实验）全部入包。
+- 截图 artifact PhysLab-screenshots（id 17059741764，42 张 =
+  19 关键页 × 深/浅 Large + 首页/实验详情 AX3 × 深/浅）。
+  抽看：首页深/浅（计数 91/84/372/158、四大专区、DIY 入口）、
+  电学双层专区（电场线 3D+双视角+滑杆读数）、单摆/电动势实验
+  详情（3D+参数面板）、公式库（横线分数真渲染）、例题页深/浅
+  （题图 SVG 出图、选项可点）、DIY 深色（69/290/1160 计数、
+  重点横滑）、考点详情深色、首页/实验详情 AX3。
+  闸门中发现并已修：深色首页搜索白字白底、3D 标题/按钮竖排、
+  DIY 重点卡蓝字压深底、大字体计数换行、AX3 实验详情横向溢出
+  （3D 面板字号封顶 large，正文不受限）。
+- 四道闸门标注：①截图关过（42 张抽看关键页深浅+AX3，模拟器图，
+  详情页为独立导航栈无底部 Tab）；②文字关过（硬指标 0，见上）；
+  ③题图关部分过（例题页 SVG 抽看出图，未逐 187 图核对图题对应）；
+  ④计数关过（包内 JSON 逐项计数与五线报告一致）。
+  真机点验未做，不得称已验收。
 
 ## 缺什么（如实）
 
