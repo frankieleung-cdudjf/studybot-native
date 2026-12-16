@@ -399,11 +399,15 @@ enum SkylineGeometry {
                     uvs.append(CGPoint(x: CGFloat(i) / CGFloat(pts.count),
                                        y: CGFloat(ring.y)))
                 case .top:
-                    // u 取负：实测顶面贴图左右镜像（Cl 读作 lC），
-                    // 翻 u 后符号正读；图集序数改绘右上，翻后落左上
+                    // SceneKit 的 UIImage 纹理 v 原点在图顶（v=0 为
+                    // 图顶行），默认相机在 +z 向 -z 看：纹理左缘须落
+                    // x=-topHalf（u 随 x 增）、纹理顶缘须落远侧
+                    // z=-topHalf（v 随 z 增），符号才正读。旧版
+                    // u/v 双取负 = 旋转 180° 倒置（2026-12-17 真机
+                    // 截图字母全倒）；更早 u 正 v 负 = 左右镜像。
                     uvs.append(CGPoint(
-                        x: CGFloat(0.5 - p.x / (2 * topHalf)),
-                        y: CGFloat(0.5 - p.z / (2 * topHalf))))
+                        x: CGFloat(0.5 + p.x / (2 * topHalf)),
+                        y: CGFloat(0.5 + p.z / (2 * topHalf))))
                 }
             }
         }
@@ -568,9 +572,9 @@ enum SkylineTextures {
         drawText("\(e.z)",
                  font: .systemFont(ofSize: 19, weight: .semibold),
                  color: glow.withAlphaComponent(0.95),
-                 in: CGRect(x: cell.maxX - 54, y: cell.minY + 7,
+                 in: CGRect(x: cell.minX + 10, y: cell.minY + 7,
                             width: 44, height: 24),
-                 alignment: .right)
+                 alignment: .left)
         let symbolFontSize: CGFloat = e.symbol.count > 1 ? 52 : 60
         drawText(e.symbol,
                  font: .systemFont(ofSize: symbolFontSize, weight: .bold),
@@ -1157,10 +1161,14 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
             let idx = e.z - 1
             let cellW = 1.0 / CGFloat(SkylineTextures.atlasCols)
             let cellH = 1.0 / CGFloat(SkylineTextures.atlasRows)
-            // 图集行 0 在图顶，纹理 v 原点在图底：v 偏移需翻转
+            // 图集行 0 在图顶，且 SceneKit UIImage 纹理 v 原点
+            // 同在图顶：v 偏移 = 行号 * cellH，不翻转。旧版按
+            // v 原点在图底翻转，实际采样行 = 7-行（Fe 位贴 Sg、
+            // Ac 位贴 Nb，镜像到图集空格的键帽全黑），即真机
+            // 「字母与位置毫不相关」的根因（2026-12-17）。
             let transform = SCNMatrix4MakeTranslation(
                 Float(CGFloat(idx % SkylineTextures.atlasCols) * cellW),
-                Float(1 - CGFloat(idx / SkylineTextures.atlasCols + 1) * cellH), 0)
+                Float(CGFloat(idx / SkylineTextures.atlasCols) * cellH), 0)
             let scaled = SCNMatrix4Scale(transform, Float(cellW),
                                          Float(cellH), 1)
             topMat.diffuse.contentsTransform = scaled

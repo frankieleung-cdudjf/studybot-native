@@ -7,8 +7,13 @@
 2. Elements.swift BuiltinElements symbols/names 与规范表逐个一致；
 3. 图集映射模拟 PeriodicSkyline3D：idx=z-1，makeAtlas 落格
    (col=idx%16,row=idx/16)，contentsTransform 偏移
-   (col/16, 1-(row+1)/8) + 缩放 (1/16,1/8)，采样中心反解回
-   同一格同一 z；
+   (col/16, row/8) + 缩放 (1/16,1/8)。SceneKit UIImage 纹理
+   v 原点在图顶（2026-12-17 真机实测：旧版按图底翻转，
+   采样行=7-行，Fe 位贴 Sg、Ac 位贴 Nb、空格键帽全黑），
+   采样中心反解回同一格同一 z；
+5. 顶面 UV 朝向：u 随 x 增、v 随 z 增（纹理左缘落 -x、
+   顶缘落远侧 -z），默认相机 +z 看符号正读；序数绘左上。
+   直接断言 Swift 源码公式，防再翻错轴。
 4. 网格定位模拟 gridPosition：118 个 (x,z) 互不重叠，主表
    group/period 与规范表一致，镧/锕系落 9/10 行顺序递增。
 """
@@ -129,13 +134,13 @@ COLS, ROWS = 16, 8
 for z in range(1, 119):
     idx = z - 1
     col, row = idx % COLS, idx // COLS          # makeAtlas 落格
-    off_u, off_v = col / COLS, 1 - (row + 1) / ROWS
+    off_u, off_v = col / COLS, row / ROWS
     # 顶面 UV 中心 (0.5,0.5) 经 transform 采样点
     u = off_u + 0.5 / COLS
     v = off_v + 0.5 / ROWS
-    # 反解：纹理 v 原点在图底，图行 = ROWS-1-floor(v*ROWS)
+    # 反解：SceneKit UIImage 纹理 v 原点在图顶，图行 = floor(v*ROWS)
     scol = int(u * COLS)
-    srow = ROWS - 1 - int(v * ROWS)
+    srow = int(v * ROWS)
     sz = srow * COLS + scol + 1
     if sz != z:
         errors.append(f"atlas z={z} samples cell of z={sz}")
@@ -155,6 +160,28 @@ for z in range(1, 119):
     if key in positions:
         errors.append(f"grid overlap z={z} with z={positions[key]} at {key}")
     positions[key] = z
+
+# 5. Swift 源码公式断言（UV 朝向 + 图集偏移 + 序数位置）
+swift = open(os.path.join(
+    ROOT, "chem-app/ios/ChemLab/PeriodicSkyline3D.swift")).read()
+for needle, label in [
+    ("x: CGFloat(0.5 + p.x / (2 * topHalf))", "top UV u must grow with x"),
+    ("y: CGFloat(0.5 + p.z / (2 * topHalf))", "top UV v must grow with z"),
+    ("Float(CGFloat(idx / SkylineTextures.atlasCols) * cellH)",
+     "atlas v offset must be row*cellH (v origin at image top)"),
+    ("CGRect(x: cell.minX + 10, y: cell.minY + 7",
+     "ordinal must draw at cell top-left"),
+]:
+    if needle not in swift:
+        errors.append(f"swift source: {label} (missing {needle!r})")
+for banned, label in [
+    ("0.5 - p.x", "top UV u sign flipped (mirror/180)"),
+    ("0.5 - p.z", "top UV v sign flipped (mirror/180)"),
+    ("1 - CGFloat(idx / SkylineTextures.atlasCols + 1)",
+     "atlas v offset flipped (samples row 7-row)"),
+]:
+    if banned in swift:
+        errors.append(f"swift source: {label} (found {banned!r})")
 
 print(f"keycap audit: 118 elements, errors={len(errors)}, "
       f"name-variant notes={len(notes)}")
