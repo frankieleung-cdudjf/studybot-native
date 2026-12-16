@@ -136,7 +136,7 @@ object AppSettings {
 
     fun updatePreset(value: QualityPreset) { preset = value; persist() }
     fun updateAppearance(value: AppearanceMode) { appearance = value; persist() }
-    fun setDynamicColor(value: Boolean) { dynamicColor = value; persist() }
+    fun updateDynamicColor(value: Boolean) { dynamicColor = value; persist() }
     fun setFpsCap(value: Int) { fpsCapOverride = value; persist() }
     fun setLowPower(value: Boolean) { lowPowerMode = value; persist() }
     fun updateThermalAutoDegrade(value: Boolean) { thermalAutoDegrade = value; persist() }
@@ -266,7 +266,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                         "主色跟随系统壁纸（安卓动态取色），关闭用化境青绿"
                     else "需要 Android 12 或更高版本",
                     AppSettings.dynamicColor
-                ) { if (Build.VERSION.SDK_INT >= 31) AppSettings.setDynamicColor(it) }
+                ) { if (Build.VERSION.SDK_INT >= 31) AppSettings.updateDynamicColor(it) }
             }
         }
         if (message.isNotBlank()) {
