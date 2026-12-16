@@ -42,7 +42,7 @@
                             <constraint firstItem="app-name" firstAttribute="top" secondItem="logo-box" secondAttribute="bottom" constant="22" id="k3"/>
                             <constraint firstItem="app-name" firstAttribute="leading" secondItem="safe-area" secondAttribute="leading" id="k4"/>
                             <constraint firstItem="app-name" firstAttribute="trailing" secondItem="safe-area" secondAttribute="trailing" id="k5"/>
-                            <constraint firstItem="app-sub" firstAttribute="top" secondItem="app-name" firstAttribute="bottom" constant="8" id="k6"/>
+                            <constraint firstItem="app-sub" firstAttribute="top" secondItem="app-name" secondAttribute="bottom" constant="8" id="k6"/>
                             <constraint firstItem="app-sub" firstAttribute="leading" secondItem="safe-area" secondAttribute="leading" id="k7"/>
                             <constraint firstItem="app-sub" firstAttribute="trailing" secondItem="safe-area" secondAttribute="trailing" id="k8"/>
                         </constraints>
