@@ -244,7 +244,7 @@ fun QuestionCard(question: ChemQuestion, index: Int) {
             Modifier.padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            FlowRow(verticalAlignment = Alignment.CenterVertically, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Surface(
                     color = (if (question.isChoice) Palette.Teal else Palette.Amber)
                         .copy(alpha = 0.16f),

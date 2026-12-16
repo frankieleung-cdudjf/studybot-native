@@ -1,5 +1,6 @@
 package com.tifen.chem
 
+import androidx.compose.material3.ripple
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -155,7 +156,7 @@ fun PressableCard(
             .pressScale(interaction)
             .clip(RoundedCornerShape(corner.dp))
             .background(brush)
-            .clickable(interactionSource = interaction) { onClick() }
+            .clickable(interactionSource = interaction, indication = ripple()) { onClick() }
             .padding(contentPadding)
     ) { content() }
 }
@@ -246,7 +247,7 @@ fun CategoryCapsules(
                         else Brush.linearGradient(listOf(Palette.Surface2, Palette.Surface2))
                     )
                     .heightIn(min = 40.dp)
-                    .clickable(interactionSource = interaction) { onSelect(cat) }
+                    .clickable(interactionSource = interaction, indication = ripple()) { onSelect(cat) }
                     .padding(horizontal = 16.dp, vertical = 9.dp)
             ) {
                 Text(

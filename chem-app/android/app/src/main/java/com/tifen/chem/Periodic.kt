@@ -1,5 +1,6 @@
 package com.tifen.chem
 
+import androidx.compose.material3.ripple
 import android.app.Activity
 import android.content.pm.ActivityInfo
 import androidx.compose.foundation.background
@@ -601,7 +602,7 @@ private fun ElementCell(
                     Modifier.border(1.6.dp, Color(0xFF14B8A6), RoundedCornerShape(5.dp))
                 else Modifier
             )
-            .clickable(interactionSource = interaction) { onTap(e.z) }
+            .clickable(interactionSource = interaction, indication = ripple()) { onTap(e.z) }
             .padding(horizontal = if (cell < 30.dp) 1.dp else 2.dp, vertical = 0.dp)
     ) {
         Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center) {
