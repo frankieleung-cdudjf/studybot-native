@@ -1,0 +1,7117 @@
+{
+ "version": 1,
+ "generatedBy": "scripts/gen_step_choreography.py",
+ "experimentCount": 111,
+ "stepCount": 327,
+ "actionLibrary": [
+  {
+   "id": "assembleCheck",
+   "name": "组装装置·查气密性",
+   "duration": 4.2,
+   "grip": "gripTube",
+   "caption": "手扶导管/塞子压紧, 导管口入水微热看气泡",
+   "usedSteps": 3
+  },
+  {
+   "id": "weigh",
+   "name": "天平称量",
+   "duration": 4.0,
+   "grip": "spatula",
+   "caption": "药匙取样入称量纸, 天平读数趋稳",
+   "usedSteps": 2
+  },
+  {
+   "id": "measureVolume",
+   "name": "量筒量取·读数",
+   "duration": 3.6,
+   "grip": "gripTube",
+   "caption": "倾倒至近刻度, 视线与凹液面最低点相切读数",
+   "usedSteps": 5
+  },
+  {
+   "id": "pourTube",
+   "name": "试管自起倾倒",
+   "duration": 4.4,
+   "grip": "gripTube",
+   "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+   "usedSteps": 38
+  },
+  {
+   "id": "pourBeaker",
+   "name": "烧杯倾倒·玻璃棒引流",
+   "duration": 4.4,
+   "grip": "gripBeaker",
+   "caption": "烧杯嘴贴玻璃棒, 液体沿棒流入接收器",
+   "usedSteps": 2
+  },
+  {
+   "id": "dropperAdd",
+   "name": "胶头滴管滴加",
+   "duration": 4.2,
+   "grip": "pinchDropper",
+   "caption": "吸液-移液-逐滴下落-入液扩散变色",
+   "usedSteps": 8
+  },
+  {
+   "id": "buretteTitrate",
+   "name": "滴定管滴定·半滴",
+   "duration": 5.0,
+   "grip": "pinchDropper",
+   "caption": "活塞微开液滴成串转半滴, 锥形瓶同步摇动",
+   "usedSteps": 5
+  },
+  {
+   "id": "pipetteTransfer",
+   "name": "移液管移取",
+   "duration": 4.0,
+   "grip": "pinchDropper",
+   "caption": "吸耳球吸液至刻度, 放液入锥形瓶尖嘴靠壁",
+   "usedSteps": 1
+  },
+  {
+   "id": "addSolid",
+   "name": "药匙加固体",
+   "duration": 3.6,
+   "grip": "spatula",
+   "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+   "usedSteps": 12
+  },
+  {
+   "id": "cutMetal",
+   "name": "镊子取金属·小刀切取",
+   "duration": 4.0,
+   "grip": "tweezers",
+   "caption": "镊子夹取, 小刀切块, 滤纸吸干表面煤油",
+   "usedSteps": 3
+  },
+  {
+   "id": "stir",
+   "name": "玻璃棒搅拌",
+   "duration": 3.8,
+   "grip": "gripRod",
+   "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+   "usedSteps": 7
+  },
+  {
+   "id": "shake",
+   "name": "振荡摇匀",
+   "duration": 3.6,
+   "grip": "gripTube",
+   "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+   "usedSteps": 6
+  },
+  {
+   "id": "capInvertShake",
+   "name": "盖塞倒转摇匀",
+   "duration": 4.0,
+   "grip": "gripBeaker",
+   "caption": "一手压塞一手托底倒转摇匀, 液面翻转",
+   "usedSteps": 2
+  },
+  {
+   "id": "igniteLamp",
+   "name": "形象手点燃酒精灯",
+   "duration": 4.2,
+   "grip": "matchGrip",
+   "caption": "划火柴/打火机凑近灯芯, 火焰生成摇曳后手撤离",
+   "usedSteps": 1
+  },
+  {
+   "id": "heatLamp",
+   "name": "酒精灯加热",
+   "duration": 4.6,
+   "grip": "gripTube",
+   "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+   "usedSteps": 16
+  },
+  {
+   "id": "waterBath",
+   "name": "水浴加热",
+   "duration": 4.4,
+   "grip": "gripTube",
+   "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+   "usedSteps": 8
+  },
+  {
+   "id": "evaporate",
+   "name": "蒸发浓缩·结晶",
+   "duration": 4.8,
+   "grip": "gripRod",
+   "caption": "蒸发皿加热搅拌, 液面降晶体析出, 余热烘干",
+   "usedSteps": 4
+  },
+  {
+   "id": "filter",
+   "name": "过滤",
+   "duration": 4.8,
+   "grip": "gripBeaker",
+   "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+   "usedSteps": 13
+  },
+  {
+   "id": "distill",
+   "name": "蒸馏·冷凝收集",
+   "duration": 5.2,
+   "grip": "gripTube",
+   "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+   "usedSteps": 8
+  },
+  {
+   "id": "extractionShake",
+   "name": "萃取振荡·放气",
+   "duration": 4.4,
+   "grip": "gripBeaker",
+   "caption": "分液漏斗倒转振荡, 活塞放气, 两相翻滚",
+   "usedSteps": 1
+  },
+  {
+   "id": "separateLayers",
+   "name": "分液·静置分层",
+   "duration": 4.4,
+   "grip": "gripBeaker",
+   "caption": "静置界面清晰, 开活塞下层放出上层上口倒出",
+   "usedSteps": 3
+  },
+  {
+   "id": "gasGenerate",
+   "name": "气体发生",
+   "duration": 4.6,
+   "grip": "gripTube",
+   "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+   "usedSteps": 22
+  },
+  {
+   "id": "gasWashDry",
+   "name": "洗气·干燥",
+   "duration": 4.6,
+   "grip": "gripTube",
+   "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+   "usedSteps": 10
+  },
+  {
+   "id": "gasCollect",
+   "name": "气体收集",
+   "duration": 4.6,
+   "grip": "gripTube",
+   "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+   "usedSteps": 13
+  },
+  {
+   "id": "tailGasAbsorb",
+   "name": "尾气吸收",
+   "duration": 4.2,
+   "grip": "gripTube",
+   "caption": "尾气通入吸收液冒泡被吸收, 防倒吸",
+   "usedSteps": 4
+  },
+  {
+   "id": "igniteTest",
+   "name": "点燃检验·验满验纯",
+   "duration": 4.0,
+   "grip": "matchGrip",
+   "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+   "usedSteps": 9
+  },
+  {
+   "id": "flameColor",
+   "name": "焰色试验",
+   "duration": 4.4,
+   "grip": "gripRod",
+   "caption": "铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光",
+   "usedSteps": 4
+  },
+  {
+   "id": "electrolysis",
+   "name": "通电电解",
+   "duration": 5.0,
+   "grip": "switchGrip",
+   "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+   "usedSteps": 13
+  },
+  {
+   "id": "galvanicConnect",
+   "name": "原电池接通",
+   "duration": 4.6,
+   "grip": "switchGrip",
+   "caption": "导线接通电流表偏转, 电极溶解/析出/气泡",
+   "usedSteps": 3
+  },
+  {
+   "id": "connectWire",
+   "name": "连接导线·盐桥",
+   "duration": 4.0,
+   "grip": "pinchDropper",
+   "caption": "手接导线端子/架盐桥, 电路闭合",
+   "usedSteps": 2
+  },
+  {
+   "id": "insertElectrode",
+   "name": "插入电极·金属片",
+   "duration": 3.8,
+   "grip": "tweezers",
+   "caption": "电极/金属片斜插入液面下不接触",
+   "usedSteps": 9
+  },
+  {
+   "id": "precipitateForm",
+   "name": "沉淀生成",
+   "duration": 4.4,
+   "grip": "pinchDropper",
+   "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+   "usedSteps": 10
+  },
+  {
+   "id": "precipitateDissolve",
+   "name": "沉淀溶解",
+   "duration": 4.4,
+   "grip": "gripTube",
+   "caption": "加试剂振荡, 沉淀层变薄至消失液变澄清",
+   "usedSteps": 1
+  },
+  {
+   "id": "colorObserve",
+   "name": "变色观察·对比",
+   "duration": 3.8,
+   "grip": "gripTube",
+   "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+   "usedSteps": 6
+  },
+  {
+   "id": "phPaper",
+   "name": "pH 试纸测定",
+   "duration": 4.0,
+   "grip": "gripRod",
+   "caption": "玻璃棒蘸液点试纸中部, 显色与比色卡对照",
+   "usedSteps": 5
+  },
+  {
+   "id": "phMeter",
+   "name": "pH 计测定",
+   "duration": 4.0,
+   "grip": "gripRod",
+   "caption": "电极浸入溶液, 读数跳动后趋稳",
+   "usedSteps": 2
+  },
+  {
+   "id": "thermometerRead",
+   "name": "温度计测温",
+   "duration": 3.8,
+   "grip": "gripRod",
+   "caption": "温度计球部浸液不触壁, 液柱升降读数",
+   "usedSteps": 7
+  },
+  {
+   "id": "lightBeam",
+   "name": "激光丁达尔效应",
+   "duration": 4.0,
+   "grip": "gripTube",
+   "caption": "激光笔横照, 胶体中光亮通路显现",
+   "usedSteps": 3
+  },
+  {
+   "id": "chromatography",
+   "name": "纸层析展开",
+   "duration": 4.8,
+   "grip": "pinchDropper",
+   "caption": "点样-入缸-展开剂爬升-色素带分离",
+   "usedSteps": 3
+  },
+  {
+   "id": "crystallizeCool",
+   "name": "冷却结晶",
+   "duration": 4.6,
+   "grip": "gripBeaker",
+   "caption": "热饱和溶液静置冷却, 晶体在器壁/底部生长",
+   "usedSteps": 2
+  },
+  {
+   "id": "grind",
+   "name": "研钵研磨",
+   "duration": 3.8,
+   "grip": "gripRod",
+   "caption": "研杵圆周研磨, 颗粒变细粉",
+   "usedSteps": 1
+  },
+  {
+   "id": "washRinse",
+   "name": "洗涤·润洗",
+   "duration": 3.8,
+   "grip": "gripBeaker",
+   "caption": "少量水润洗器壁, 洗液并入目标容器",
+   "usedSteps": 3
+  },
+  {
+   "id": "dryCool",
+   "name": "干燥器冷却",
+   "duration": 3.8,
+   "grip": "tweezers",
+   "caption": "坩埚钳夹热坩埚入干燥器, 盖盖冷却",
+   "usedSteps": 1
+  },
+  {
+   "id": "burnCombust",
+   "name": "燃烧反应",
+   "duration": 4.6,
+   "grip": "matchGrip",
+   "caption": "点燃后火焰/火花, 燃烧产物生成",
+   "usedSteps": 3
+  },
+  {
+   "id": "buildModel",
+   "name": "搭建分子/晶胞模型",
+   "duration": 4.4,
+   "grip": "pinchDropper",
+   "caption": "手持球棍逐件拼装, 模型旋转数原子",
+   "usedSteps": 7
+  },
+  {
+   "id": "spectrumRead",
+   "name": "谱图识读",
+   "duration": 4.2,
+   "grip": "pinchDropper",
+   "caption": "手指沿谱峰移动, 峰位/峰面积高亮读数",
+   "usedSteps": 2
+  },
+  {
+   "id": "calcPlot",
+   "name": "计算·作图分析",
+   "duration": 4.2,
+   "grip": "pinchDropper",
+   "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+   "usedSteps": 22
+  },
+  {
+   "id": "observeCompare",
+   "name": "观察对比",
+   "duration": 3.6,
+   "grip": "gripTube",
+   "caption": "手持容器凑近观察, 与对照并排",
+   "usedSteps": 12
+  }
+ ],
+ "experiments": [
+  {
+   "id": "exp-0001",
+   "name": "粗盐提纯",
+   "category": "物质制备与提纯",
+   "template": "separation",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 23.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "称取粗盐加水溶解并搅拌",
+     "action": "weigh",
+     "actionName": "天平称量",
+     "secondary": [
+      "stir"
+     ],
+     "phenomenon": "massRead",
+     "phenomenonName": "质量读数趋稳",
+     "actor": "天平",
+     "grip": "spatula",
+     "duration": 4.0,
+     "caption": "药匙取样入称量纸, 天平读数趋稳",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "过滤除泥沙",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "滤液依次加过量氯化钡、氢氧化钠、碳酸钠溶液并过滤",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": 3
+    },
+    {
+     "index": 3,
+     "text": "滤液滴加稀盐酸至不再冒气泡",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "dropperAdd"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "天平",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 4
+    },
+    {
+     "index": 4,
+     "text": "蒸发皿加热蒸发并搅拌，出现较多固体时停止加热利用余热烘干",
+     "action": "evaporate",
+     "actionName": "蒸发浓缩·结晶",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "crystals",
+     "phenomenonName": "晶体析出生长",
+     "actor": "蒸发皿",
+     "grip": "gripRod",
+     "duration": 4.8,
+     "caption": "蒸发皿加热搅拌, 液面降晶体析出, 余热烘干",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0002",
+   "name": "配制一定物质的量浓度溶液",
+   "category": "定量测定",
+   "template": "separation",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 25.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "计算需氯化钠5.85g并称量",
+     "action": "weigh",
+     "actionName": "天平称量",
+     "secondary": [],
+     "phenomenon": "massRead",
+     "phenomenonName": "质量读数趋稳",
+     "actor": "天平",
+     "grip": "spatula",
+     "duration": 4.0,
+     "caption": "药匙取样入称量纸, 天平读数趋稳",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "烧杯中加适量蒸馏水溶解",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "烧杯",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "冷却后沿玻璃棒转移至容量瓶",
+     "action": "pourBeaker",
+     "actionName": "烧杯倾倒·玻璃棒引流",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "玻璃棒",
+     "grip": "gripBeaker",
+     "duration": 4.4,
+     "caption": "烧杯嘴贴玻璃棒, 液体沿棒流入接收器",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "洗涤烧杯玻璃棒2~3次洗液并入容量瓶",
+     "action": "washRinse",
+     "actionName": "洗涤·润洗",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "烧杯",
+     "grip": "gripBeaker",
+     "duration": 3.8,
+     "caption": "少量水润洗器壁, 洗液并入目标容器",
+     "equationIndex": -1
+    },
+    {
+     "index": 4,
+     "text": "加水至距刻度线1~2cm改用胶头滴管滴加至凹液面最低点与刻度相切",
+     "action": "measureVolume",
+     "actionName": "量筒量取·读数",
+     "secondary": [
+      "dropperAdd"
+     ],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "量筒",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "倾倒至近刻度, 视线与凹液面最低点相切读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 5,
+     "text": "盖塞倒转摇匀",
+     "action": "capInvertShake",
+     "actionName": "盖塞倒转摇匀",
+     "secondary": [
+      "shake"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "天平",
+     "grip": "gripBeaker",
+     "duration": 4.0,
+     "caption": "一手压塞一手托底倒转摇匀, 液面翻转",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0003",
+   "name": "钠与水的反应",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 14427686,
+   "colorEnd": 16096779,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 16.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "用镊子取绿豆大小钠块，滤纸吸干煤油",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "镊子",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "小刀切取一小块投入盛水烧杯",
+     "action": "cutMetal",
+     "actionName": "镊子取金属·小刀切取",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "镊子",
+     "grip": "tweezers",
+     "duration": 4.0,
+     "caption": "镊子夹取, 小刀切块, 滤纸吸干表面煤油",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "观察现象",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [
+      "stir"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "镊子",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "反应后滴加酚酞",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酚酞溶液",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0004",
+   "name": "钠在空气中加热",
+   "category": "性质探究",
+   "template": "heating",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 15381256,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 12.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "切取钠块吸干煤油放入干燥坩埚",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "坩埚",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "酒精灯加热",
+     "action": "igniteLamp",
+     "actionName": "形象手点燃酒精灯",
+     "secondary": [
+      "heatLamp"
+     ],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "酒精灯",
+     "grip": "matchGrip",
+     "duration": 4.2,
+     "caption": "划火柴/打火机凑近灯芯, 火焰生成摇曳后手撤离",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "观察钠熔化燃烧火焰与产物颜色",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [
+      "heatLamp"
+     ],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "坩埚",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0005",
+   "name": "焰色试验",
+   "category": "检验鉴别",
+   "template": "flame",
+   "scenePhenomenon": "flameColor",
+   "colorStart": 2450411,
+   "colorEnd": 9647082,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 17.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "铂丝蘸稀盐酸在火焰上灼烧至无色",
+     "action": "flameColor",
+     "actionName": "焰色试验",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "flameColor",
+     "phenomenonName": "焰色显现",
+     "actor": "铂丝（或铁丝）",
+     "grip": "gripRod",
+     "duration": 4.4,
+     "caption": "铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "蘸取待测液在外焰灼烧观察颜色",
+     "action": "flameColor",
+     "actionName": "焰色试验",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "flameColor",
+     "phenomenonName": "焰色显现",
+     "actor": "铂丝（或铁丝）",
+     "grip": "gripRod",
+     "duration": 4.4,
+     "caption": "铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "钾元素透过蓝色钴玻璃观察",
+     "action": "flameColor",
+     "actionName": "焰色试验",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "flameColor",
+     "phenomenonName": "焰色显现",
+     "actor": "铂丝（或铁丝）",
+     "grip": "gripRod",
+     "duration": 4.4,
+     "caption": "铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "每次实验后用稀盐酸洗净铂丝重复灼烧",
+     "action": "flameColor",
+     "actionName": "焰色试验",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "flameColor",
+     "phenomenonName": "焰色显现",
+     "actor": "铂丝（或铁丝）",
+     "grip": "gripRod",
+     "duration": 4.4,
+     "caption": "铂丝蘸液入外焰, 火焰染特征色, 钴玻璃滤光",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0006",
+   "name": "氯气的实验室制取与性质",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 8702998,
+   "colorEnd": 8702998,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 30.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "组装装置检查气密性",
+     "action": "assembleCheck",
+     "actionName": "组装装置·查气密性",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "圆底烧瓶",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "手扶导管/塞子压紧, 导管口入水微热看气泡",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "烧瓶加二氧化锰，分液漏斗滴加浓盐酸",
+     "action": "separateLayers",
+     "actionName": "分液·静置分层",
+     "secondary": [
+      "dropperAdd"
+     ],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "分液漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.4,
+     "caption": "静置界面清晰, 开活塞下层放出上层上口倒出",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "加热产生黄绿色气体",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "gasGenerate"
+     ],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "依次通过饱和食盐水与浓硫酸",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "圆底烧瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": -1
+    },
+    {
+     "index": 4,
+     "text": "向上排空气法收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 5,
+     "text": "尾气通入氢氧化钠溶液",
+     "action": "tailGasAbsorb",
+     "actionName": "尾气吸收",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "圆底烧瓶",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "尾气通入吸收液冒泡被吸收, 防倒吸",
+     "equationIndex": 1
+    },
+    {
+     "index": 6,
+     "text": "用湿润淀粉碘化钾试纸验满",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "圆底烧瓶",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": 2
+    }
+   ]
+  },
+  {
+   "id": "exp-0007",
+   "name": "氯水的漂白性探究",
+   "category": "性质探究",
+   "template": "gasPrep",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 8702998,
+   "colorEnd": 16096779,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 12.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "干燥氯气中放入干燥与湿润有色布条对比",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "有色布条",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "氯水中放入有色布条",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "有色布条",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "稀盐酸中放入有色布条对比",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "有色布条",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0008",
+   "name": "次氯酸光照分解",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 8702998,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "新制氯水装入具支试管光照",
+     "action": "lightBeam",
+     "actionName": "激光丁达尔效应",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "具支试管",
+     "grip": "gripTube",
+     "duration": 4.0,
+     "caption": "激光笔横照, 胶体中光亮通路显现",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "收集气体用带火星木条检验",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "具支试管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "测光照前后pH与漂白能力",
+     "action": "lightBeam",
+     "actionName": "激光丁达尔效应",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "pH试纸",
+     "grip": "gripTube",
+     "duration": 4.0,
+     "caption": "激光笔横照, 胶体中光亮通路显现",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0009",
+   "name": "铁与水蒸气的反应",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 3359061,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 16.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "试管底部放湿棉花，中部放铁粉",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "湿棉花",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "加热铁粉处并使水蒸发",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "gasGenerate"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精喷灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "导管通入肥皂液吹泡",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "导管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "点燃气泡听爆鸣声",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [
+      "gasCollect"
+     ],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "硬质试管",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0010",
+   "name": "氢氧化亚铁的制备",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1483594,
+   "colorEnd": 1483594,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 17.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "煮沸蒸馏水配制溶液除溶解氧",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "硫酸亚铁溶液表面滴加植物油隔绝空气",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "长滴管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "长滴管伸入液面下滴加氢氧化钠溶液",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "长滴管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": 0
+    },
+    {
+     "index": 3,
+     "text": "观察沉淀颜色变化",
+     "action": "colorObserve",
+     "actionName": "变色观察·对比",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.8,
+     "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0011",
+   "name": "三价铁离子与亚铁离子的检验与转化",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 8702998,
+   "colorEnd": 16096779,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "两溶液各加硫氰化钾观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "硫氰化钾溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "氯化亚铁溶液加氯水后再加硫氰化钾",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化铁溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 1
+    },
+    {
+     "index": 2,
+     "text": "氯化铁溶液加铁粉振荡后加硫氰化钾",
+     "action": "shake",
+     "actionName": "振荡摇匀",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化铁溶液",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0012",
+   "name": "铝与氢氧化钠溶液反应",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 13.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "砂纸打磨铝片除氧化膜",
+     "action": "cutMetal",
+     "actionName": "镊子取金属·小刀切取",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "铝片",
+     "grip": "tweezers",
+     "duration": 4.0,
+     "caption": "镊子夹取, 小刀切块, 滤纸吸干表面煤油",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "分别投入稀盐酸与氢氧化钠溶液",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "观察气泡并检验气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0013",
+   "name": "氧化铝与氢氧化铝的两性",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "制取氢氧化铝沉淀分三份",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "氢氧化铝沉淀",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "分别加稀盐酸、氢氧化钠溶液、氨水振荡",
+     "action": "shake",
+     "actionName": "振荡摇匀",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氢氧化铝沉淀",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0014",
+   "name": "铝热反应",
+   "category": "性质探究",
+   "template": "heating",
+   "scenePhenomenon": "sparks",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 12.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "纸漏斗内装铝粉与氧化铁混合物，上加氯酸钾",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "纸漏斗",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "插入镁条点燃",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [
+      "burnCombust"
+     ],
+     "phenomenon": "sparks",
+     "phenomenonName": "火花四溅",
+     "actor": "镁条",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "下方蒸发皿盛细沙承接熔融物",
+     "action": "evaporate",
+     "actionName": "蒸发浓缩·结晶",
+     "secondary": [],
+     "phenomenon": "crystals",
+     "phenomenonName": "晶体析出生长",
+     "actor": "蒸发皿",
+     "grip": "gripRod",
+     "duration": 4.8,
+     "caption": "蒸发皿加热搅拌, 液面降晶体析出, 余热烘干",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0015",
+   "name": "碳酸钠与碳酸氢钠的性质比较",
+   "category": "性质探究",
+   "template": "heating",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 14427686,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 12.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "等量固体各加等量水观察溶解与温度，滴酚酞比较颜色",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酚酞",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "分别加热固体气体通入石灰水",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "分别加等浓度盐酸比较气泡速率",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 2
+    }
+   ]
+  },
+  {
+   "id": "exp-0016",
+   "name": "萃取与分液",
+   "category": "物质制备与提纯",
+   "template": "extraction",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9584654,
+   "colorEnd": 9647082,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 17.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "分液漏斗检漏后加入碘水与四氯化碳",
+     "action": "assembleCheck",
+     "actionName": "组装装置·查气密性",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "分液漏斗",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "手扶导管/塞子压紧, 导管口入水微热看气泡",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "盖塞振荡并放气",
+     "action": "capInvertShake",
+     "actionName": "盖塞倒转摇匀",
+     "secondary": [
+      "shake"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "分液漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.0,
+     "caption": "一手压塞一手托底倒转摇匀, 液面翻转",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "静置分层",
+     "action": "separateLayers",
+     "actionName": "分液·静置分层",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "分液漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.4,
+     "caption": "静置界面清晰, 开活塞下层放出上层上口倒出",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "打开活塞下层液体从下口放出，上层从上口倒出",
+     "action": "separateLayers",
+     "actionName": "分液·静置分层",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "分液漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.4,
+     "caption": "静置界面清晰, 开活塞下层放出上层上口倒出",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0017",
+   "name": "蒸馏",
+   "category": "物质制备与提纯",
+   "template": "distillation",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 18.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "烧瓶加液体与沸石",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "沸石",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "温度计水银球位于支管口处",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "温度计",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "冷凝管下口进水上口出水",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "冷凝管",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "加热收集馏分",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "冷凝管",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0018",
+   "name": "过滤与蒸发",
+   "category": "物质制备与提纯",
+   "template": "separation",
+   "scenePhenomenon": "crystals",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 19.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "滤纸折叠润湿紧贴漏斗",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "玻璃棒引流液体沿棒流入",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "滤液液面低于滤纸边缘",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "蒸发皿加热搅拌至较多固体停火余热烘干",
+     "action": "evaporate",
+     "actionName": "蒸发浓缩·结晶",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "crystals",
+     "phenomenonName": "晶体析出生长",
+     "actor": "蒸发皿",
+     "grip": "gripRod",
+     "duration": 4.8,
+     "caption": "蒸发皿加热搅拌, 液面降晶体析出, 余热烘干",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0019",
+   "name": "结晶水含量的测定",
+   "category": "定量测定",
+   "template": "separation",
+   "scenePhenomenon": "crystals",
+   "colorStart": 1357990,
+   "colorEnd": 2450411,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 20.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "研碎胆矾称量",
+     "action": "grind",
+     "actionName": "研钵研磨",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "研钵",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "研杵圆周研磨, 颗粒变细粉",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "坩埚加热搅拌至白色",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "玻璃棒",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "干燥器冷却称量",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "干燥器",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "重复加热冷却称量至恒重",
+     "action": "dryCool",
+     "actionName": "干燥器冷却",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "massRead",
+     "phenomenonName": "质量读数趋稳",
+     "actor": "研钵",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "坩埚钳夹热坩埚入干燥器, 盖盖冷却",
+     "equationIndex": -1
+    },
+    {
+     "index": 4,
+     "text": "计算结晶水数",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "研钵",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0020",
+   "name": "中和热的测定",
+   "category": "定量测定",
+   "template": "calorimetry",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 15.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "量取50mL盐酸测初温",
+     "action": "measureVolume",
+     "actionName": "量筒量取·读数",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "量筒",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "倾倒至近刻度, 视线与凹液面最低点相切读数",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "量取50mL氢氧化钠溶液测初温取平均",
+     "action": "measureVolume",
+     "actionName": "量筒量取·读数",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "量筒",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "倾倒至近刻度, 视线与凹液面最低点相切读数",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "迅速混合搅拌记录最高温度",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "温度计",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "重复实验取平均计算",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "量热计（保温杯）",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0021",
+   "name": "酸碱中和滴定",
+   "category": "定量测定",
+   "template": "titration",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 14427686,
+   "colorEnd": 959977,
+   "paramName": "滴加体积",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 40.0,
+   "paramDefault": 20.0,
+   "totalDuration": 21.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "滴定管检漏洗涤润洗装液排气泡调液面记初读数",
+     "action": "assembleCheck",
+     "actionName": "组装装置·查气密性",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "酸式滴定管",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "手扶导管/塞子压紧, 导管口入水微热看气泡",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "移液管移取待测液入锥形瓶加酚酞",
+     "action": "pipetteTransfer",
+     "actionName": "移液管移取",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "锥形瓶",
+     "grip": "pinchDropper",
+     "duration": 4.0,
+     "caption": "吸耳球吸液至刻度, 放液入锥形瓶尖嘴靠壁",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "滴加标准酸边滴边摇，接近终点半滴操作",
+     "action": "buretteTitrate",
+     "actionName": "滴定管滴定·半滴",
+     "secondary": [
+      "shake",
+      "dropperAdd"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酸式滴定管",
+     "grip": "pinchDropper",
+     "duration": 5.0,
+     "caption": "活塞微开液滴成串转半滴, 锥形瓶同步摇动",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "溶液由红变无色且半分钟不恢复记末读数",
+     "action": "measureVolume",
+     "actionName": "量筒量取·读数",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "酸式滴定管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "倾倒至近刻度, 视线与凹液面最低点相切读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 4,
+     "text": "重复2~3次取平均计算",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "酸式滴定管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0022",
+   "name": "化学反应速率的测定（锌与硫酸）",
+   "category": "反应原理",
+   "template": "rate",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 16.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "等量锌粒加入锥形瓶",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "锥形瓶",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "加入等体积不同浓度硫酸",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "不同浓度硫酸",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "记录相同时间氢气体积或收集等体积氢气时间",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "锥形瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": 0
+    },
+    {
+     "index": 3,
+     "text": "作图比较",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "锥形瓶",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0023",
+   "name": "影响反应速率因素探究",
+   "category": "反应原理",
+   "template": "rate",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 16.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "等体积不同浓度溶液混合计时浑浊",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "相同浓度不同温度计时",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "试管",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "加催化剂对比",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "催化剂",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "控制其他变量一致",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "试管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0024",
+   "name": "化学平衡移动（重铬酸钾溶液）",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 16347926,
+   "colorEnd": 16096779,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 16.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "重铬酸钾溶液分两份",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "重铬酸钾溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "一份加硫酸观察颜色",
+     "action": "colorObserve",
+     "actionName": "变色观察·对比",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "硫酸",
+     "grip": "gripTube",
+     "duration": 3.8,
+     "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "另一份加氢氧化钠观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "再反向滴加验证可逆",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "试管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0025",
+   "name": "二氧化氮平衡球温度影响",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9584654,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 11.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "平衡球分别浸入热水与冰水",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "平衡球",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "对比颜色深浅",
+     "action": "colorObserve",
+     "actionName": "变色观察·对比",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "平衡球",
+     "grip": "gripTube",
+     "duration": 3.8,
+     "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "取出恢复室温观察",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "平衡球",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0026",
+   "name": "氯化铁与硫氰化钾平衡",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 14427686,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 8.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "混合得血红色溶液分三份",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "一份加氯化铁，一份加硫氰化钾，一份加氢氧化钠或氯化钾固体",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化铁溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0027",
+   "name": "原电池原理（锌铜稀硫酸）",
+   "category": "电化学",
+   "template": "galvanic",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 16.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "锌铜片插入稀硫酸不接触",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [
+      "connectWire"
+     ],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "铜片",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": 2
+    },
+    {
+     "index": 1,
+     "text": "导线连接电流表",
+     "action": "connectWire",
+     "actionName": "连接导线·盐桥",
+     "secondary": [
+      "galvanicConnect"
+     ],
+     "phenomenon": "deposit",
+     "phenomenonName": "电极析出镀层",
+     "actor": "导线",
+     "grip": "pinchDropper",
+     "duration": 4.0,
+     "caption": "手接导线端子/架盐桥, 电路闭合",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "观察电极现象与电流表偏转",
+     "action": "galvanicConnect",
+     "actionName": "原电池接通",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "deposit",
+     "phenomenonName": "电极析出镀层",
+     "actor": "电流表",
+     "grip": "switchGrip",
+     "duration": 4.6,
+     "caption": "导线接通电流表偏转, 电极溶解/析出/气泡",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "交换电极验证方向",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "烧杯",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0028",
+   "name": "盐桥原电池",
+   "category": "电化学",
+   "template": "galvanic",
+   "scenePhenomenon": "crystals",
+   "colorStart": 2450411,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 12.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "锌片入硫酸锌、铜片入硫酸铜",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "锌片",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": 2
+    },
+    {
+     "index": 1,
+     "text": "盐桥连接两溶液",
+     "action": "connectWire",
+     "actionName": "连接导线·盐桥",
+     "secondary": [
+      "galvanicConnect"
+     ],
+     "phenomenon": "deposit",
+     "phenomenonName": "电极析出镀层",
+     "actor": "盐桥（氯化钾琼脂）",
+     "grip": "pinchDropper",
+     "duration": 4.0,
+     "caption": "手接导线端子/架盐桥, 电路闭合",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "导线连接电流表观察",
+     "action": "galvanicConnect",
+     "actionName": "原电池接通",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "deposit",
+     "phenomenonName": "电极析出镀层",
+     "actor": "电流表",
+     "grip": "switchGrip",
+     "duration": 4.6,
+     "caption": "导线接通电流表偏转, 电极溶解/析出/气泡",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0029",
+   "name": "电解氯化铜溶液",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 9584654,
+   "colorEnd": 8702998,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 14.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "石墨电极插入氯化铜溶液接通电源",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "insertElectrode",
+      "connectWire"
+     ],
+     "phenomenon": "deposit",
+     "phenomenonName": "电极析出镀层",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "观察阴极阳极现象",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "湿润淀粉碘化钾试纸检验阳极气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "淀粉碘化钾试纸",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0030",
+   "name": "电解饱和食盐水",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 14427686,
+   "colorEnd": 8702998,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 13.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "石墨阳极铁阴极插入饱和食盐水加酚酞",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "石墨电极",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "接通电源观察两极气泡与溶液颜色",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "gasCollect"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "检验气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "电解槽",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0031",
+   "name": "电镀铜",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 2450411,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 13.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "铁片打磨除油作阴极，铜板作阳极",
+     "action": "cutMetal",
+     "actionName": "镊子取金属·小刀切取",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "铜板",
+     "grip": "tweezers",
+     "duration": 4.0,
+     "caption": "镊子夹取, 小刀切块, 滤纸吸干表面煤油",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "浸入硫酸铜溶液通电",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "控制电流时间取出洗净干燥",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "电解槽",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0032",
+   "name": "粗铜精炼",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "crystals",
+   "colorStart": 2450411,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 10.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "粗铜接阳极纯铜接阴极浸入电解液通电",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "观察两极变化与槽底沉积",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0033",
+   "name": "金属腐蚀条件探究",
+   "category": "电化学",
+   "template": "galvanic",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 8.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "铁钉分别置于干燥空气、水中半浸、盐水中半浸、油封水下",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "铁钉",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "数日观察生锈程度",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0034",
+   "name": "牺牲阳极保护法",
+   "category": "电化学",
+   "template": "galvanic",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 2450411,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 8.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "铁锌连接浸入食盐水加指示剂",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "食盐水",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "与单独铁片对比观察蓝色沉淀生成",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "铁片",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0035",
+   "name": "弱电解质电离平衡（醋酸）",
+   "category": "反应原理",
+   "template": "electrolysis",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 11.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "测醋酸溶液pH",
+     "action": "phPaper",
+     "actionName": "pH 试纸测定",
+     "secondary": [],
+     "phenomenon": "phShift",
+     "phenomenonName": "pH 读数变化",
+     "actor": "pH计或试纸",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "玻璃棒蘸液点试纸中部, 显色与比色卡对照",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加醋酸钠固体溶解再测pH",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "pH计或试纸",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "稀释十倍测pH变化",
+     "action": "phPaper",
+     "actionName": "pH 试纸测定",
+     "secondary": [],
+     "phenomenon": "phShift",
+     "phenomenonName": "pH 读数变化",
+     "actor": "pH计或试纸",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "玻璃棒蘸液点试纸中部, 显色与比色卡对照",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0036",
+   "name": "盐类水解酸碱性测定",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 4.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "玻璃棒蘸取各溶液点在pH试纸与标准比色卡对比记录",
+     "action": "phPaper",
+     "actionName": "pH 试纸测定",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "pH试纸",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "玻璃棒蘸液点试纸中部, 显色与比色卡对照",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0037",
+   "name": "影响盐类水解因素",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 14427686,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 12.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "氯化铁溶液加热观察颜色",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "observeCompare"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "氯化铁溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "加稀盐酸观察颜色变浅",
+     "action": "colorObserve",
+     "actionName": "变色观察·对比",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "稀盐酸",
+     "grip": "gripTube",
+     "duration": 3.8,
+     "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "稀释观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "phShift",
+     "phenomenonName": "pH 读数变化",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0038",
+   "name": "沉淀溶解平衡与转化",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 9584654,
+   "colorEnd": 15381256,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 13.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "硝酸银加氯化钠得白色沉淀",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "硝酸银溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "加碘化钾变黄色",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "碘化钾溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "再加硫化钠变黑色",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "硫化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0039",
+   "name": "氢氧化镁沉淀转化",
+   "category": "反应原理",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 14427686,
+   "colorEnd": 14427686,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "氯化镁加氢氧化钠得白色沉淀",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "氯化镁溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "滴加氯化铁溶液振荡",
+     "action": "shake",
+     "actionName": "振荡摇匀",
+     "secondary": [
+      "dropperAdd"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化镁溶液",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0040",
+   "name": "乙醇催化氧化",
+   "category": "有机实验",
+   "template": "heating",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 8.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "铜丝灼烧变黑立即插入乙醇中",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "insertElectrode"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "反复几次观察铜丝颜色与闻气味",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "铜丝",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0041",
+   "name": "乙酸乙酯的制备",
+   "category": "有机实验",
+   "template": "gasPrep",
+   "scenePhenomenon": "layers",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 16.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "试管加乙醇乙酸浓硫酸与碎瓷片",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "试管",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "导管通入饱和碳酸钠溶液液面上方",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "导管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "小火加热收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "观察分层闻香味",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0042",
+   "name": "银镜反应",
+   "category": "有机实验",
+   "template": "gasPrep",
+   "scenePhenomenon": "mirror",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 12.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "硝酸银溶液滴加稀氨水至沉淀恰好溶解配银氨溶液",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "硝酸银溶液",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": 1
+    },
+    {
+     "index": 1,
+     "text": "加乙醛振荡",
+     "action": "shake",
+     "actionName": "振荡摇匀",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "乙醛溶液",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "热水浴温热静置观察",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "tempRise",
+     "phenomenonName": "温度升高读数",
+     "actor": "热水浴",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0043",
+   "name": "葡萄糖与新制氢氧化铜反应",
+   "category": "有机实验",
+   "template": "heating",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 2450411,
+   "colorEnd": 2450411,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 9.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "氢氧化钠溶液加少量硫酸铜制新制氢氧化铜",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "硫酸铜溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "加葡萄糖溶液加热至沸腾",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0044",
+   "name": "淀粉水解与检验",
+   "category": "有机实验",
+   "template": "equilibrium",
+   "scenePhenomenon": "mirror",
+   "colorStart": 9584654,
+   "colorEnd": 9584654,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 13.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "淀粉加稀硫酸加热水解",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "淀粉溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "取液加碘水观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "碘水",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "另取液加氢氧化钠中和至碱性再银镜反应",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [],
+     "phenomenon": "mirror",
+     "phenomenonName": "银镜形成",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0045",
+   "name": "蛋白质盐析与变性",
+   "category": "有机实验",
+   "template": "heating",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 2450411,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 9.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "蛋清溶液加饱和硫酸铵析出沉淀加水溶解",
+     "action": "precipitateDissolve",
+     "actionName": "沉淀溶解",
+     "secondary": [],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "饱和硫酸铵溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "加试剂振荡, 沉淀层变薄至消失液变澄清",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "另取加硫酸铜或酒精或加热沉淀加水不溶解",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0046",
+   "name": "蛋白质颜色反应",
+   "category": "有机实验",
+   "template": "heating",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 15381256,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 4.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "蛋清溶液加浓硝酸微热观察颜色",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0047",
+   "name": "油脂皂化反应",
+   "category": "有机实验",
+   "template": "heating",
+   "scenePhenomenon": "crystals",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "油脂加氢氧化钠溶液与乙醇加热搅拌至粘稠",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "倒入饱和食盐水盐析",
+     "action": "pourBeaker",
+     "actionName": "烧杯倾倒·玻璃棒引流",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "饱和食盐水",
+     "grip": "gripBeaker",
+     "duration": 4.4,
+     "caption": "烧杯嘴贴玻璃棒, 液体沿棒流入接收器",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "纱布过滤得肥皂",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "纱布",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0048",
+   "name": "苯的溴代反应",
+   "category": "有机实验",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9584654,
+   "colorEnd": 16096779,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "苯与液溴铁粉混合反应",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "苯",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": 1
+    },
+    {
+     "index": 1,
+     "text": "导管通入水面观察白雾",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "smoke",
+     "phenomenonName": "白雾/烟生成",
+     "actor": "导管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "产物碱洗水洗分离",
+     "action": "washRinse",
+     "actionName": "洗涤·润洗",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "烧瓶",
+     "grip": "gripBeaker",
+     "duration": 3.8,
+     "caption": "少量水润洗器壁, 洗液并入目标容器",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0049",
+   "name": "苯的硝化反应",
+   "category": "有机实验",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 15381256,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 11.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "配混合酸冷却后加苯振荡",
+     "action": "shake",
+     "actionName": "振荡摇匀",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "苯",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "50~60℃水浴加热",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "tempRise",
+     "phenomenonName": "温度升高读数",
+     "actor": "水浴",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "倒入水中分离油层碱洗",
+     "action": "washRinse",
+     "actionName": "洗涤·润洗",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "试管",
+     "grip": "gripBeaker",
+     "duration": 3.8,
+     "caption": "少量水润洗器壁, 洗液并入目标容器",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0050",
+   "name": "乙烯的实验室制取与性质",
+   "category": "有机实验",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 9647082,
+   "colorEnd": 9647082,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 17.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "烧瓶加乙醇浓硫酸碎瓷片温度计插入液面下",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "温度计",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "迅速升温至170℃",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "气体通入溴水与高锰酸钾",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "溴水",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 1
+    },
+    {
+     "index": 3,
+     "text": "排水法收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "圆底烧瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0051",
+   "name": "乙炔的实验室制取与性质",
+   "category": "有机实验",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 9647082,
+   "colorEnd": 9647082,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 18.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "电石放锥形瓶滴加饱和食盐水",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "锥形瓶",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "气体先通硫酸铜溶液除杂",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "硫酸铜溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": 2
+    },
+    {
+     "index": 2,
+     "text": "再通溴水高锰酸钾",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "溴水",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": 1
+    },
+    {
+     "index": 3,
+     "text": "排水法收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "锥形瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0052",
+   "name": "石油分馏",
+   "category": "有机实验",
+   "template": "distillation",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 14.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "石油加沸石加热",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "石油",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "温度计测馏分温度分段收集",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "冷凝管",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "观察各馏分颜色燃烧情况",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "冷凝管",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0053",
+   "name": "溴乙烷水解与消去对比",
+   "category": "有机实验",
+   "template": "equilibrium",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 9647082,
+   "colorEnd": 9647082,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 9.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "一份加氢氧化钠水溶液加热，冷却加稀硝酸酸化再加硝酸银",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "另一份加氢氧化钠乙醇溶液加热气体通入高锰酸钾",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0054",
+   "name": "苯酚的酸性与溴代",
+   "category": "有机实验",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 14427686,
+   "colorEnd": 9647082,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 16.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "苯酚加水振荡得浊液加热变澄清",
+     "action": "shake",
+     "actionName": "振荡摇匀",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "苯酚晶体",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持试管/漏斗往复振荡, 液体翻滚混合",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加氢氧化钠变澄清通二氧化碳复浑浊",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 1
+    },
+    {
+     "index": 2,
+     "text": "苯酚溶液加溴水",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "苯酚晶体",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 2
+    },
+    {
+     "index": 3,
+     "text": "加氯化铁观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化铁溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0055",
+   "name": "醛基检验综合",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 3359061,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 4.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "各样品分别银镜反应与斐林反应对比记录",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "mirror",
+     "phenomenonName": "银镜形成",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0056",
+   "name": "羧酸酸性比较",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "乙酸滴入碳酸钠溶液观察气泡",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "乙酸",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "二氧化碳通入苯酚钠溶液观察浑浊",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "苯酚钠溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0057",
+   "name": "酯的水解对比",
+   "category": "有机实验",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 14427686,
+   "colorEnd": 16096779,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 12.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "等量酯分别加稀硫酸与氢氧化钠溶液热水浴",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [],
+     "phenomenon": "tempRise",
+     "phenomenonName": "温度升高读数",
+     "actor": "稀硫酸",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": 1
+    },
+    {
+     "index": 1,
+     "text": "观察酯层消失快慢",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "碱液加酚酞褪色",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "酚酞",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0058",
+   "name": "氧气的实验室制取",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "高锰酸钾法试管口放棉花加热排水法收集",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "gasCollect"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "双氧水法锥形瓶加二氧化锰滴加双氧水收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [
+      "dropperAdd"
+     ],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": 1
+    },
+    {
+     "index": 2,
+     "text": "带火星木条验满",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "试管",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0059",
+   "name": "二氧化碳的实验室制取",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 16.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "锥形瓶加大理石，长颈漏斗加稀盐酸液封",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "锥形瓶",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "导管通入集气瓶底部",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "燃着木条放瓶口验满",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "锥形瓶",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "石灰水检验",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "锥形瓶",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0060",
+   "name": "氢气的实验室制取",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 2450411,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "锌粒加稀硫酸产生气泡",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "锌粒",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "排水法收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "点燃前验纯听声音",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "启普发生器或锥形瓶",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0061",
+   "name": "氨气的实验室制取",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 17.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "氯化铵与氢氧化钙混合加热试管口略向下倾斜",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "气体经碱石灰干燥",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "碱石灰",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "向下排空气收集棉花堵瓶口",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "湿润红色石蕊试纸验满变蓝",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "湿润红色石蕊试纸",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0062",
+   "name": "二氧化硫的实验室制取与性质",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9584654,
+   "colorEnd": 9647082,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 18.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "亚硫酸钠加浓硫酸产生气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "亚硫酸钠",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "依次通入品红、溴水、酸性高锰酸钾",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "品红溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 1
+    },
+    {
+     "index": 2,
+     "text": "尾气氢氧化钠吸收",
+     "action": "tailGasAbsorb",
+     "actionName": "尾气吸收",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "尾气通入吸收液冒泡被吸收, 防倒吸",
+     "equationIndex": 0
+    },
+    {
+     "index": 3,
+     "text": "品红加热观察复原",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "observeCompare"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "品红溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0063",
+   "name": "一氧化氮与二氧化氮的制取",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 9584654,
+   "colorEnd": 14427686,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 9.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "铜片加稀硝酸排水法收集无色气体开盖变红棕",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "铜片加浓硝酸收集红棕色气体",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0064",
+   "name": "氯化氢的实验室制取",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 14427686,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 17.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "氯化钠加浓硫酸微热产生气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "氯化钠",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "浓硫酸干燥",
+     "action": "gasWashDry",
+     "actionName": "洗气·干燥",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "浓硫酸",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "气体长进短出穿洗气液冒泡, 干燥管脱水",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "向上排空气收集",
+     "action": "gasCollect",
+     "actionName": "气体收集",
+     "secondary": [],
+     "phenomenon": "gasColor",
+     "phenomenonName": "有色气体充满",
+     "actor": "集气瓶",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "排空气/排水法收集, 瓶内气色渐满液面下降",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "湿润蓝色石蕊试纸验满变红",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "圆底烧瓶",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0065",
+   "name": "硫化氢的制取与性质",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 2450411,
+   "colorEnd": 2450411,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "硫化亚铁加稀硫酸产生气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "硫化亚铁",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "通入溴水与硫酸铜溶液",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "溴水",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "尾气氢氧化钠吸收",
+     "action": "tailGasAbsorb",
+     "actionName": "尾气吸收",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "氢氧化钠溶液",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "尾气通入吸收液冒泡被吸收, 防倒吸",
+     "equationIndex": 2
+    }
+   ]
+  },
+  {
+   "id": "exp-0066",
+   "name": "胶体的制备与丁达尔效应",
+   "category": "性质探究",
+   "template": "colloid",
+   "scenePhenomenon": "beam",
+   "colorStart": 2450411,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "蒸馏水煮沸滴加饱和氯化铁溶液继续煮沸至红褐色停止加热",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp",
+      "dropperAdd"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "激光笔照射胶体、溶液、浊液对比",
+     "action": "lightBeam",
+     "actionName": "激光丁达尔效应",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "beam",
+     "phenomenonName": "丁达尔光路",
+     "actor": "激光笔",
+     "grip": "gripTube",
+     "duration": 4.0,
+     "caption": "激光笔横照, 胶体中光亮通路显现",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0067",
+   "name": "胶体的聚沉与电泳",
+   "category": "性质探究",
+   "template": "electrolysis",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 9.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "胶体加硫酸钠溶液观察沉淀",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "硫酸钠溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "U形管装胶体通直流电观察阴极附近颜色加深",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0068",
+   "name": "电解水实验",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 14.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "电解器加稀氢氧化钠溶液通电",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "观察两极气泡与体积",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "直流电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "检验两极气体",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "水电解器",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0069",
+   "name": "离子共存与检验综合",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 14427686,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 25.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "先观察颜色",
+     "action": "colorObserve",
+     "actionName": "变色观察·对比",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.8,
+     "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加盐酸检验碳酸根",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "加氯化钡检验硫酸根",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化钡溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "加硝酸银检验氯离子",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "硝酸银溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 4,
+     "text": "加碱检验铵根金属离子",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 5,
+     "text": "硫氰化钾检验铁离子",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "硫氰化钾",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0070",
+   "name": "硫酸根离子的检验",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "待测液加稀盐酸无气泡或气泡逸尽",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "待测液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加氯化钡溶液观察白色沉淀",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "氯化钡溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0071",
+   "name": "氯离子的检验",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "待测液加稀硝酸酸化",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "待测液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加硝酸银溶液观察沉淀颜色",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "硝酸银溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "与溴碘离子对比",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0072",
+   "name": "铵根离子的检验",
+   "category": "检验鉴别",
+   "template": "heating",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 8.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "待测液加氢氧化钠溶液加热",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "酒精灯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "试管口放湿润红色石蕊试纸观察",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0073",
+   "name": "碳酸根与碳酸氢根鉴别",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "两溶液各加氯化钙观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化钙溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "另取逐滴加稀盐酸观察气泡时机",
+     "action": "dropperAdd",
+     "actionName": "胶头滴管滴加",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "稀盐酸",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "吸液-移液-逐滴下落-入液扩散变色",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0074",
+   "name": "二氧化碳与二氧化硫鉴别",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 9647082,
+   "colorEnd": 15485081,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 13.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "气体通入品红观察",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "品红溶液",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "通入高锰酸钾除二氧化硫至不褪色",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [],
+     "phenomenon": "colorFade",
+     "phenomenonName": "颜色褪去",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "再通入石灰水观察浑浊",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0075",
+   "name": "甲烷与乙烯鉴别",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9647082,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "两气体分别通入溴水与高锰酸钾观察",
+     "action": "gasGenerate",
+     "actionName": "气体发生",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "溴水",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "固液/加热产气, 气泡速率随参数, 导管气流",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "点燃观察火焰",
+     "action": "igniteTest",
+     "actionName": "点燃检验·验满验纯",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "试管",
+     "grip": "matchGrip",
+     "duration": 4.0,
+     "caption": "燃着/带火星木条凑近瓶口, 火焰/复燃/熄灭",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0076",
+   "name": "乙醇乙酸乙酸乙酯鉴别",
+   "category": "检验鉴别",
+   "template": "gasPrep",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 9647082,
+   "colorEnd": 14427686,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 11.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "闻气味初步判断",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加水观察互溶分层",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "试管",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "加碳酸钠观察气泡分层溶解",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "碳酸钠溶液",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0077",
+   "name": "葡萄糖蔗糖淀粉鉴别",
+   "category": "检验鉴别",
+   "template": "testTube",
+   "scenePhenomenon": "mirror",
+   "colorStart": 9584654,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 13.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "各加碘水观察",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "碘水",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "银镜反应观察",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "mirror",
+     "phenomenonName": "银镜形成",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "蔗糖酸水解中和后银镜",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [],
+     "phenomenon": "mirror",
+     "phenomenonName": "银镜形成",
+     "actor": "试管",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0078",
+   "name": "酸碱指示剂变色范围探究",
+   "category": "反应原理",
+   "template": "ph",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 16347926,
+   "colorEnd": 16096779,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 3.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "不同pH溶液各加指示剂观察颜色记录变色区间",
+     "action": "colorObserve",
+     "actionName": "变色观察·对比",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "pH缓冲液系列",
+     "grip": "gripTube",
+     "duration": 3.8,
+     "caption": "液体颜色渐变/褪色, 与对照管并排对比",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0079",
+   "name": "pH的测定与溶液酸碱性",
+   "category": "定量测定",
+   "template": "ph",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 8.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "玻璃棒蘸液点试纸中部与比色卡对比",
+     "action": "phPaper",
+     "actionName": "pH 试纸测定",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "pH试纸",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "玻璃棒蘸液点试纸中部, 显色与比色卡对照",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": " pH计校准后浸入读数",
+     "action": "phMeter",
+     "actionName": "pH 计测定",
+     "secondary": [],
+     "phenomenon": "phShift",
+     "phenomenonName": "pH 读数变化",
+     "actor": "pH计",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "电极浸入溶液, 读数跳动后趋稳",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0080",
+   "name": "滴定曲线绘制",
+   "category": "定量测定",
+   "template": "titration",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "滴加体积",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 40.0,
+   "paramDefault": 20.0,
+   "totalDuration": 8.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "氢氧化钠溶液插pH计逐滴加盐酸记录体积pH",
+     "action": "phMeter",
+     "actionName": "pH 计测定",
+     "secondary": [
+      "dropperAdd"
+     ],
+     "phenomenon": "phShift",
+     "phenomenonName": "pH 读数变化",
+     "actor": "pH计",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "电极浸入溶液, 读数跳动后趋稳",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "作图找突跃与计量点",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "滴定管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0081",
+   "name": "氧化还原滴定（高锰酸钾滴定草酸）",
+   "category": "定量测定",
+   "template": "titration",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9647082,
+   "colorEnd": 16096779,
+   "paramName": "滴加体积",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 40.0,
+   "paramDefault": 20.0,
+   "totalDuration": 14.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "草酸加稀硫酸水浴加热至75~85℃",
+     "action": "waterBath",
+     "actionName": "水浴加热",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "tempRise",
+     "phenomenonName": "温度升高读数",
+     "actor": "草酸溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "试管入热水浴, 温度计读数缓升, 现象渐显",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "趁热滴加高锰酸钾边滴边摇",
+     "action": "buretteTitrate",
+     "actionName": "滴定管滴定·半滴",
+     "secondary": [
+      "shake",
+      "dropperAdd"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酸式滴定管",
+     "grip": "pinchDropper",
+     "duration": 5.0,
+     "caption": "活塞微开液滴成串转半滴, 锥形瓶同步摇动",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "溶液微红半分钟不褪为终点",
+     "action": "buretteTitrate",
+     "actionName": "滴定管滴定·半滴",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "酸式滴定管",
+     "grip": "pinchDropper",
+     "duration": 5.0,
+     "caption": "活塞微开液滴成串转半滴, 锥形瓶同步摇动",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0082",
+   "name": "碘量法滴定维生素C",
+   "category": "定量测定",
+   "template": "titration",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9584654,
+   "colorEnd": 2450411,
+   "paramName": "滴加体积",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 40.0,
+   "paramDefault": 20.0,
+   "totalDuration": 13.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "维生素C溶液加淀粉指示剂",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "维生素C溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "碘液滴定至溶液变蓝半分钟不褪",
+     "action": "buretteTitrate",
+     "actionName": "滴定管滴定·半滴",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "滴定管",
+     "grip": "pinchDropper",
+     "duration": 5.0,
+     "caption": "活塞微开液滴成串转半滴, 锥形瓶同步摇动",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "计算含量",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "滴定管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0083",
+   "name": "沉淀滴定（莫尔法测氯离子）",
+   "category": "定量测定",
+   "template": "titration",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "滴加体积",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 40.0,
+   "paramDefault": 20.0,
+   "totalDuration": 9.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "样品加铬酸钾指示剂",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "铬酸钾指示剂",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "硝酸银滴定振荡至砖红色沉淀出现不消失",
+     "action": "buretteTitrate",
+     "actionName": "滴定管滴定·半滴",
+     "secondary": [
+      "shake"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "滴定管",
+     "grip": "pinchDropper",
+     "duration": 5.0,
+     "caption": "活塞微开液滴成串转半滴, 锥形瓶同步摇动",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0084",
+   "name": "燃烧热测定",
+   "category": "定量测定",
+   "template": "calorimetry",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "样品装入氧弹充氧点火",
+     "action": "burnCombust",
+     "actionName": "燃烧反应",
+     "secondary": [
+      "electrolysis"
+     ],
+     "phenomenon": "tempRise",
+     "phenomenonName": "温度升高读数",
+     "actor": "氧弹量热计",
+     "grip": "matchGrip",
+     "duration": 4.6,
+     "caption": "点燃后火焰/火花, 燃烧产物生成",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "记录水温变化",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "温度计",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "校正计算燃烧热",
+     "action": "burnCombust",
+     "actionName": "燃烧反应",
+     "secondary": [],
+     "phenomenon": "flame",
+     "phenomenonName": "火焰燃烧",
+     "actor": "氧弹量热计",
+     "grip": "matchGrip",
+     "duration": 4.6,
+     "caption": "点燃后火焰/火花, 燃烧产物生成",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0085",
+   "name": "盖斯定律验证",
+   "category": "反应原理",
+   "template": "calorimetry",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 11.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "测氢氧化钠溶于水温度变化",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "温度计",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "测氢氧化钠溶液与盐酸中和温度变化",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "温度计",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "测固体直接与盐酸反应对比总和",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "盐酸",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0086",
+   "name": "反应焓变与键能估算实验",
+   "category": "反应原理",
+   "template": "calorimetry",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 8.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "查键能计算断键吸收与成键释放能量",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "能量图像资料",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "绘制能量反应过程图判断放热",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "tempRise",
+     "phenomenonName": "温度升高读数",
+     "actor": "能量图像资料",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0087",
+   "name": "催化剂对平衡影响探究",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 7.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "两组相同平衡体系一组加催化剂",
+     "action": "addSolid",
+     "actionName": "药匙加固体",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "平衡体系装置",
+     "grip": "spatula",
+     "duration": 3.6,
+     "caption": "药匙舀取固体沿器壁送入, 轻抖落料",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "监测浓度随时间变化至平衡对比终值",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "平衡体系装置",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0088",
+   "name": "温度对电离平衡影响",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 8.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "不同温度测醋酸溶液pH与纯水pH",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "pH计",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "换算电离度与Kw对比",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "pH计",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0089",
+   "name": "同离子效应与缓冲溶液",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 13.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "配制缓冲溶液测pH",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "pH计",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加少量盐酸氢氧化钠测pH变化",
+     "action": "phPaper",
+     "actionName": "pH 试纸测定",
+     "secondary": [],
+     "phenomenon": "phShift",
+     "phenomenonName": "pH 读数变化",
+     "actor": "pH计",
+     "grip": "gripRod",
+     "duration": 4.0,
+     "caption": "玻璃棒蘸液点试纸中部, 显色与比色卡对照",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "与蒸馏水对比",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "蒸馏水对照",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0090",
+   "name": "溶度积与沉淀生成条件",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 4.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "计算临界浓度配制系列溶液混合观察沉淀生成与否与计算对比",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "试管",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0091",
+   "name": "晶体的制备（硫酸铜晶体）",
+   "category": "物质制备与提纯",
+   "template": "model",
+   "scenePhenomenon": "crystals",
+   "colorStart": 2450411,
+   "colorEnd": 2450411,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 14.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "加热溶解硫酸铜制热饱和溶液过滤",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "静置冷却析出晶体",
+     "action": "crystallizeCool",
+     "actionName": "冷却结晶",
+     "secondary": [],
+     "phenomenon": "crystals",
+     "phenomenonName": "晶体析出生长",
+     "actor": "烧杯",
+     "grip": "gripBeaker",
+     "duration": 4.6,
+     "caption": "热饱和溶液静置冷却, 晶体在器壁/底部生长",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "过滤洗涤干燥称量",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0092",
+   "name": "硝酸钾溶解度与重结晶提纯",
+   "category": "物质制备与提纯",
+   "template": "separation",
+   "scenePhenomenon": "crystals",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 17.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "混合物加少量热水溶解",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "混合物",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "冷却析出硝酸钾过滤",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "重复重结晶提高纯度",
+     "action": "crystallizeCool",
+     "actionName": "冷却结晶",
+     "secondary": [],
+     "phenomenon": "crystals",
+     "phenomenonName": "晶体析出生长",
+     "actor": "烧杯",
+     "grip": "gripBeaker",
+     "duration": 4.6,
+     "caption": "热饱和溶液静置冷却, 晶体在器壁/底部生长",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "检验氯离子",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "烧杯",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0093",
+   "name": "纸层析分离色素",
+   "category": "物质制备与提纯",
+   "template": "chromatography",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 16347926,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 14.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "滤纸画基线点样干燥重复",
+     "action": "chromatography",
+     "actionName": "纸层析展开",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "滤纸条",
+     "grip": "pinchDropper",
+     "duration": 4.8,
+     "caption": "点样-入缸-展开剂爬升-色素带分离",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "放入展开剂液面低于基线",
+     "action": "chromatography",
+     "actionName": "纸层析展开",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "展开剂",
+     "grip": "pinchDropper",
+     "duration": 4.8,
+     "caption": "点样-入缸-展开剂爬升-色素带分离",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "密封展开后标记色素带",
+     "action": "chromatography",
+     "actionName": "纸层析展开",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "展开剂",
+     "grip": "pinchDropper",
+     "duration": 4.8,
+     "caption": "点样-入缸-展开剂爬升-色素带分离",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0094",
+   "name": "蒸馏法海水淡化",
+   "category": "物质制备与提纯",
+   "template": "distillation",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "蒸馏收集馏出水",
+     "action": "distill",
+     "actionName": "蒸馏·冷凝收集",
+     "secondary": [],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "蒸馏装置",
+     "grip": "gripTube",
+     "duration": 5.2,
+     "caption": "沸腾-蒸气上升-冷凝管凝结-馏分逐滴收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加硝酸酸化硝酸银观察无沉淀",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "硝酸银溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "与原海水对比",
+     "action": "observeCompare",
+     "actionName": "观察对比",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "海水或食盐水",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "手持容器凑近观察, 与对照并排",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0095",
+   "name": "海水提镁流程模拟",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "precipitate",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 14.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "海水加石灰乳过滤氢氧化镁",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "石灰乳",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "加盐酸溶解蒸发结晶氯化镁晶体",
+     "action": "evaporate",
+     "actionName": "蒸发浓缩·结晶",
+     "secondary": [],
+     "phenomenon": "crystals",
+     "phenomenonName": "晶体析出生长",
+     "actor": "蒸发皿",
+     "grip": "gripRod",
+     "duration": 4.8,
+     "caption": "蒸发皿加热搅拌, 液面降晶体析出, 余热烘干",
+     "equationIndex": 1
+    },
+    {
+     "index": 2,
+     "text": "讨论电解熔融条件",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "烧杯",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0096",
+   "name": "海带提碘",
+   "category": "物质制备与提纯",
+   "template": "extraction",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 9584654,
+   "colorEnd": 9647082,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 18.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "海带灼烧成灰加水浸泡过滤",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [
+      "igniteLamp",
+      "heatLamp"
+     ],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "分液漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "滤液加稀硫酸双氧水氧化",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "稀硫酸",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 1
+    },
+    {
+     "index": 2,
+     "text": "加四氯化碳萃取分液",
+     "action": "extractionShake",
+     "actionName": "萃取振荡·放气",
+     "secondary": [],
+     "phenomenon": "layers",
+     "phenomenonName": "液体分层界面",
+     "actor": "四氯化碳",
+     "grip": "gripBeaker",
+     "duration": 4.4,
+     "caption": "分液漏斗倒转振荡, 活塞放气, 两相翻滚",
+     "equationIndex": -1
+    },
+    {
+     "index": 3,
+     "text": "淀粉检验",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "坩埚",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0097",
+   "name": "侯氏制碱法模拟",
+   "category": "物质制备与提纯",
+   "template": "gasPrep",
+   "scenePhenomenon": "crystals",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 20.0,
+   "paramMax": 120.0,
+   "paramDefault": 60.0,
+   "totalDuration": 13.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "饱和食盐水加氨水通二氧化碳至饱和",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "饱和食盐水",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "冷却过滤碳酸氢钠晶体",
+     "action": "filter",
+     "actionName": "过滤",
+     "secondary": [],
+     "phenomenon": "turbidity",
+     "phenomenonName": "溶液变浑浊",
+     "actor": "漏斗",
+     "grip": "gripBeaker",
+     "duration": 4.8,
+     "caption": "一贴二低三靠, 滤液沿漏斗茎滴落, 滤渣留纸面",
+     "equationIndex": 0
+    },
+    {
+     "index": 2,
+     "text": "加热分解得碳酸钠",
+     "action": "heatLamp",
+     "actionName": "酒精灯加热",
+     "secondary": [
+      "igniteLamp"
+     ],
+     "phenomenon": "steam",
+     "phenomenonName": "蒸汽上升冷凝",
+     "actor": "烧杯",
+     "grip": "gripTube",
+     "duration": 4.6,
+     "caption": "外焰加热, 气泡由少到多, 蒸汽上升",
+     "equationIndex": 1
+    }
+   ]
+  },
+  {
+   "id": "exp-0098",
+   "name": "工业合成氨条件探究",
+   "category": "反应原理",
+   "template": "equilibrium",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "温度",
+   "paramUnit": "℃",
+   "paramMin": 0.0,
+   "paramMax": 100.0,
+   "paramDefault": 25.0,
+   "totalDuration": 12.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "分析温度压强对转化率与速率数据",
+     "action": "thermometerRead",
+     "actionName": "温度计测温",
+     "secondary": [],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "数据图表",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "温度计球部浸液不触壁, 液柱升降读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "讨论催化剂与循环未反应气",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "数据图表",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "得出工业条件",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "数据图表",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0099",
+   "name": "硫酸工业接触法流程分析",
+   "category": "反应原理",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "分析沸腾炉接触室吸收塔反应条件",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "流程图",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "讨论尾气二氧化硫回收与废热利用",
+     "action": "tailGasAbsorb",
+     "actionName": "尾气吸收",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "流程图",
+     "grip": "gripTube",
+     "duration": 4.2,
+     "caption": "尾气通入吸收液冒泡被吸收, 防倒吸",
+     "equationIndex": 0
+    }
+   ]
+  },
+  {
+   "id": "exp-0100",
+   "name": "电解精炼与电镀对比实验",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 2450411,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 5.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "分别组装精炼与电镀装置通电观察电极质量颜色变化",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "电源",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0101",
+   "name": "燃料电池原理演示",
+   "category": "电化学",
+   "template": "galvanic",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 8.4,
+   "steps": [
+    {
+     "index": 0,
+     "text": "通入氢气氧气连接负载观察风扇转动测电压",
+     "action": "galvanicConnect",
+     "actionName": "原电池接通",
+     "secondary": [
+      "gasGenerate",
+      "connectWire"
+     ],
+     "phenomenon": "tempRead",
+     "phenomenonName": "温度读数",
+     "actor": "氢气源",
+     "grip": "switchGrip",
+     "duration": 4.6,
+     "caption": "导线接通电流表偏转, 电极溶解/析出/气泡",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "改变介质讨论电极反应",
+     "action": "insertElectrode",
+     "actionName": "插入电极·金属片",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "燃料电池演示器",
+     "grip": "tweezers",
+     "duration": 3.8,
+     "caption": "电极/金属片斜插入液面下不接触",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0102",
+   "name": "铅酸蓄电池充放电",
+   "category": "电化学",
+   "template": "electrolysis",
+   "scenePhenomenon": "bubbles",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "电压 / 电极电势",
+   "paramUnit": "V",
+   "paramMin": 0.2,
+   "paramMax": 3.0,
+   "paramDefault": 1.5,
+   "totalDuration": 10.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "测放电电压与电解液密度变化",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "电压表",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "充电观察气泡与密度恢复",
+     "action": "electrolysis",
+     "actionName": "通电电解",
+     "secondary": [
+      "phMeter"
+     ],
+     "phenomenon": "bubbles",
+     "phenomenonName": "气泡生成上升",
+     "actor": "充电器",
+     "grip": "switchGrip",
+     "duration": 5.0,
+     "caption": "合闸通电, 两极气泡/析出, 液面与气体收集",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0103",
+   "name": "有机物燃烧法确定分子式",
+   "category": "定量测定",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 3359061,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "样品燃烧气体依次通过吸水与吸收二氧化碳装置称增重",
+     "action": "burnCombust",
+     "actionName": "燃烧反应",
+     "secondary": [
+      "gasWashDry",
+      "weigh"
+     ],
+     "phenomenon": "massRead",
+     "phenomenonName": "质量读数趋稳",
+     "actor": "燃烧管",
+     "grip": "matchGrip",
+     "duration": 4.6,
+     "caption": "点燃后火焰/火花, 燃烧产物生成",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "计算碳氢含量结合相对分子质量定分子式",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "燃烧管",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0104",
+   "name": "核磁共振氢谱与红外光谱识图",
+   "category": "检验鉴别",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "分析红外特征峰判断羟基羰基",
+     "action": "spectrumRead",
+     "actionName": "谱图识读",
+     "secondary": [],
+     "phenomenon": "spectrum",
+     "phenomenonName": "谱峰高亮",
+     "actor": "谱图资料",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "手指沿谱峰移动, 峰位/峰面积高亮读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "数核磁峰组数面积比",
+     "action": "spectrumRead",
+     "actionName": "谱图识读",
+     "secondary": [],
+     "phenomenon": "spectrum",
+     "phenomenonName": "谱峰高亮",
+     "actor": "谱图资料",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "手指沿谱峰移动, 峰位/峰面积高亮读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "结合分子式推结构",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "结构候选物",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0105",
+   "name": "质谱法测相对分子质量",
+   "category": "定量测定",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 7.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "识别质谱图最右端分子离子峰读数",
+     "action": "measureVolume",
+     "actionName": "量筒量取·读数",
+     "secondary": [],
+     "phenomenon": "volumeRead",
+     "phenomenonName": "体积/液面读数",
+     "actor": "质谱图资料",
+     "grip": "gripTube",
+     "duration": 3.6,
+     "caption": "倾倒至近刻度, 视线与凹液面最低点相切读数",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "结合元素分析定分子式",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "质谱图资料",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0106",
+   "name": "同分异构体书写与数目判断",
+   "category": "有机实验",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "搭建戊烷三种碳骨架模型",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "分子模型球棍",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "数等效氢写一氯代物",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "分子模型球棍",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "讨论芳香族限定条件异构体",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "分子模型球棍",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0107",
+   "name": "官能团转化合成路线设计",
+   "category": "有机实验",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 12.6,
+   "steps": [
+    {
+     "index": 0,
+     "text": "正向逆向分析目标分子断键",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "反应条件卡片",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "选择试剂条件写方程式",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "反应条件卡片",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "评价步骤产率绿色",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "反应条件卡片",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0108",
+   "name": "晶体结构模型搭建与晶胞计算",
+   "category": "反应原理",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 13.2,
+   "steps": [
+    {
+     "index": 0,
+     "text": "搭建氯化钠晶胞数钠氯离子个数",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "晶胞模型",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "计算晶胞密度与边长关系",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "晶胞模型",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    },
+    {
+     "index": 2,
+     "text": "对比金刚石碳原子数",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "晶胞模型",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0109",
+   "name": "分子空间结构与杂化模型",
+   "category": "反应原理",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "搭建甲烷氨水分子模型数价层电子对",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "球棍模型",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "比较键角109.5 107.3 104.5解释孤对排斥",
+     "action": "buildModel",
+     "actionName": "搭建分子/晶胞模型",
+     "secondary": [],
+     "phenomenon": "modelRotate",
+     "phenomenonName": "模型旋转计数",
+     "actor": "球棍模型",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "手持球棍逐件拼装, 模型旋转数原子",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0110",
+   "name": "氢键与沸点溶解性探究",
+   "category": "性质探究",
+   "template": "model",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 1357990,
+   "colorEnd": 959977,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.0,
+   "steps": [
+    {
+     "index": 0,
+     "text": "查同族氢化物沸点作图找反常",
+     "action": "calcPlot",
+     "actionName": "计算·作图分析",
+     "secondary": [],
+     "phenomenon": "none",
+     "phenomenonName": "无明显现象(对照)",
+     "actor": "沸点数据表",
+     "grip": "pinchDropper",
+     "duration": 4.2,
+     "caption": "数据点逐个落图, 曲线拟合, 结论标注",
+     "equationIndex": -1
+    },
+    {
+     "index": 1,
+     "text": "乙醇丙三醇与水煤油互溶实验对比",
+     "action": "stir",
+     "actionName": "玻璃棒搅拌",
+     "secondary": [
+      "observeCompare"
+     ],
+     "phenomenon": "dissolve",
+     "phenomenonName": "固体/沉淀溶解",
+     "actor": "乙醇",
+     "grip": "gripRod",
+     "duration": 3.8,
+     "caption": "玻璃棒圆周搅拌不碰壁, 液面旋涡",
+     "equationIndex": -1
+    }
+   ]
+  },
+  {
+   "id": "exp-0111",
+   "name": "配合物颜色变化实验",
+   "category": "性质探究",
+   "template": "testTube",
+   "scenePhenomenon": "colorChange",
+   "colorStart": 2450411,
+   "colorEnd": 16096779,
+   "paramName": "试剂用量",
+   "paramUnit": "mL",
+   "paramMin": 0.0,
+   "paramMax": 30.0,
+   "paramDefault": 12.0,
+   "totalDuration": 8.8,
+   "steps": [
+    {
+     "index": 0,
+     "text": "硫酸铜加氨水先沉淀后溶解深蓝色",
+     "action": "precipitateForm",
+     "actionName": "沉淀生成",
+     "secondary": [],
+     "phenomenon": "precipitate",
+     "phenomenonName": "沉淀生成沉降",
+     "actor": "硫酸铜溶液",
+     "grip": "pinchDropper",
+     "duration": 4.4,
+     "caption": "滴加后浑浊云团扩散, 沉淀颗粒沉降堆积",
+     "equationIndex": 0
+    },
+    {
+     "index": 1,
+     "text": "氯化铁加硫氰化钾血红色加氟化钠褪色",
+     "action": "pourTube",
+     "actionName": "试管自起倾倒",
+     "secondary": [],
+     "phenomenon": "colorChange",
+     "phenomenonName": "溶液变色",
+     "actor": "氯化铁溶液",
+     "grip": "gripTube",
+     "duration": 4.4,
+     "caption": "抓取-抬升-倾斜-液柱成股-回正, 源液面降目标液面升",
+     "equationIndex": 1
+    }
+   ]
+  }
+ ]
+}

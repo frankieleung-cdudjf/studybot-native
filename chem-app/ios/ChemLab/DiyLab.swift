@@ -701,7 +701,14 @@ struct DiyStageCard: View {
                             paramValue: paramValue, resetToken: resetToken,
                             isActive: isActive,
                             electroReversed: electroReversed,
-                            wireConnected: wireConnected)
+                            wireConnected: wireConnected,
+                            // DIY 选错(stageConfig 冒烟灰液)时步骤动画
+                            // 呈现错误后果; 搭对播全过程(任务 I 接口)
+                            animationOutcome:
+                                config.phenomenon == "smoke"
+                                && config.particleLabel.contains("装置异常")
+                                ? .wrong(reason: "器材/试剂搭配错误")
+                                : .correct)
                     } else {
                         MicroScene3DView(
                             micro: micro,

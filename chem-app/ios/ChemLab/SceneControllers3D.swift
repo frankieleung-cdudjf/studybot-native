@@ -315,6 +315,13 @@ final class ExperimentSceneController: ChemSceneController {
     private var progress = 0.15
     private var activeIndex = -1
     private var amount = 15.0
+    // 步骤全可视化动画编排(任务 I): 手+道具+现象池执行层与当前帧;
+    // 帧由进度/参数/DIY 结果纯函数求得, 拖动/暂停/重播严格一致
+    private var choreographer: StepAnimationChoreographer?
+    private var choreography: StepChoreographyExperiment?
+    private var choreoFrame: StepAnimationFrame?
+    private var choreoParams = StepAnimationParameters()
+    private var showLabelsState = true
     private var heating: Bool {
         config.template == "heating" || config.template == "distillation"
             || config.template == "flame"
@@ -434,6 +441,12 @@ final class ExperimentSceneController: ChemSceneController {
         buildNeedle()
         buildCathodeBubbles()
         buildElectroFlow()
+        // 步骤动画编排层入场: 形象手持道具逐步演出(共享池/预算分档)
+        choreography = StepChoreographyStore.choreography(
+            for: item, config: config)
+        let choreo = StepAnimationChoreographer()
+        content.addChildNode(choreo.root)
+        choreographer = choreo
     }
 
     /// 标签牌 + 引线（细线 + 锚点小球），显隐随 showLabels
@@ -808,9 +821,18 @@ final class ExperimentSceneController: ChemSceneController {
     // MARK: 状态应用（SwiftUI updateUIView， 主线程）
     func apply(progress: Double, activeIndex: Int, showLabels: Bool,
                amount: Double, paramValue: Double,
-               electroReversed: Bool = false, wireConnected: Bool = true) {
+               electroReversed: Bool = false, wireConnected: Bool = true,
+               animationOutcome: StepAnimationOutcome = .correct) {
         self.progress = progress
         self.amount = amount
+        self.showLabelsState = showLabels
+        choreoParams = StepAnimationParameters.make(
+            config: config, paramValue: paramValue, amount: amount)
+        if let choreography {
+            choreoFrame = StepAnimationEngine.frame(
+                choreography: choreography, progress: progress,
+                parameters: choreoParams, outcome: animationOutcome)
+        }
         self.electroReversed = electroReversed
         self.wireConnected = wireConnected
         for mat in wireMaterials {
@@ -830,7 +852,9 @@ final class ExperimentSceneController: ChemSceneController {
             system.birthRate = base * CGFloat(
                 progress < 0.03 ? 0 : 0.35 + 0.85 * progress)
         }
-        let liquidHex = liquidHexNow
+        let liquidHex = choreoFrame.map {
+            lerpHex(config.colorStart, config.colorEnd, $0.colorT)
+        } ?? liquidHexNow
         for b in builds {
             let isMain = b.comp.isMain
             if let liquid = b.liquids.first {
@@ -846,7 +870,9 @@ final class ExperimentSceneController: ChemSceneController {
                     } else if config.template == "titration" {
                         liquid.setFill(0.42 + 0.38 * progress)
                     } else {
-                        liquid.setFill(0.35 + 0.50 * progress)
+                        liquid.setFill(0.35 + 0.50 * progress
+                                       + (choreoFrame?.liquidTransfer ?? 0)
+                                       * 0.06)
                     }
                 }
             }
@@ -879,7 +905,9 @@ final class ExperimentSceneController: ChemSceneController {
             }
             if let flame = b.flame {
                 let on = heating && progress > 0.04
-                flame.setIntensity(on ? 0.55 + 0.65 * progress : 0)
+                let gate = choreoFrame?.flameGate ?? 1
+                flame.setIntensity(on
+                    ? (0.55 + 0.65 * progress) * max(gate, 0.001) : 0)
                 flame.setTint(config.phenomenon == "flameColor" ? config.colorEnd : nil)
             }
             for (system, base, tag) in b.particles {
@@ -891,6 +919,7 @@ final class ExperimentSceneController: ChemSceneController {
             }
         }
         let intensity = (0.25 + 0.75 * progress) * (0.6 + amount / 30)
+            * (choreoFrame.map { 0.25 + 0.75 * $0.phenomenonIntensity } ?? 1)
         for (system, base) in phenomenonSystems {
             system.birthRate = base * CGFloat(min(max(intensity, 0.05), 1.8))
         }
@@ -913,6 +942,38 @@ final class ExperimentSceneController: ChemSceneController {
                 }
             }
         }
+    }
+
+    /// 编排锚点: 主器口/液面/酒精灯芯/当前器材, 由组装后 builds 派生
+    private func stepAnchors() -> StepAnimationAnchors {
+        let main = mainBuild
+        let mainPos = main?.comp.pos ?? Vec3(x: 0, y: -1.45, z: 0.2)
+        let mainScale = main?.comp.scale ?? 1.4
+        // height 为标签高(本体高约 height-0.32), 器口据此估算
+        let mainHeight = max((main?.height ?? 1.6) - 0.32, 0.6) * mainScale
+        let lamp = builds.first(where: { $0.comp.kind == .lamp })
+        let active = builds.indices.contains(activeIndex)
+            ? builds[activeIndex] : main
+        return StepAnimationAnchors(
+            mainBase: mainPos,
+            mainMouth: Vec3(x: mainPos.x, y: mainPos.y + mainHeight,
+                            z: mainPos.z),
+            mainLiquidY: mainPos.y + mainHeight * 0.55,
+            mainRadius: 0.55 * mainScale,
+            lampBase: lamp?.comp.pos,
+            lampWick: lamp.map {
+                Vec3(x: $0.comp.pos.x,
+                     y: $0.comp.pos.y + 1.05 * $0.comp.scale,
+                     z: $0.comp.pos.z)
+            },
+            activeBase: active?.comp.pos ?? mainPos,
+            benchY: -1.45)
+    }
+    /// 离屏释放编排层节点与粒子池(dismantle 调用)
+    func releaseChoreographer() {
+        choreographer?.release()
+        choreographer = nil
+        choreoFrame = nil
     }
 
     override func tick(time: Double, dt: Double) {
@@ -1054,6 +1115,16 @@ final class ExperimentSceneController: ChemSceneController {
                 node.position = v3(x, y, zone.z)
                 node.opacity = wireConnected ? 1 : 0.45
             }
+        }
+        // 步骤动画编排帧落地: 手+道具+现象池(相位由进度派生, 暂停冻结)
+        if let choreographer, let choreography, let frame = choreoFrame,
+           choreography.steps.indices.contains(frame.stepIndex) {
+            choreographer.apply(
+                frame: frame, step: choreography.steps[frame.stepIndex],
+                anchors: stepAnchors(), params: choreoParams,
+                colorStart: config.colorStart, colorEnd: config.colorEnd,
+                phase: progress * choreography.totalDuration,
+                time: time, dt: dt, showLabels: showLabelsState)
         }
         // 气体分子沿导管
         if gasPath.count > 2 {
@@ -1713,6 +1784,8 @@ struct ExperimentScene3DView: UIViewRepresentable {
     /// 电化学：充/放电（反接）与导线通断，默认放电/正接 + 接通
     var electroReversed: Bool = false
     var wireConnected: Bool = true
+    /// DIY 搭建结果: 选错时步骤动画呈现错误后果(冒烟/无预期现象)
+    var animationOutcome: StepAnimationOutcome = .correct
 
     func makeCoordinator() -> ChemViewCoordinator { ChemViewCoordinator() }
 
@@ -1735,7 +1808,8 @@ struct ExperimentScene3DView: UIViewRepresentable {
         controller.apply(progress: progress, activeIndex: activeIndex,
                          showLabels: showLabels, amount: amount, paramValue: paramValue,
                          electroReversed: electroReversed,
-                         wireConnected: wireConnected)
+                         wireConnected: wireConnected,
+                         animationOutcome: animationOutcome)
         controller.applyCamera(zoom: 1, resetToken: resetToken)
         // 窗口宽高比自适应（iPhone 竖屏 / iPad / macOS 宽窗口同构图；
         // 鼠标拖动 orbit 由 allowsCameraControl orbitTurntable 提供）
@@ -1751,6 +1825,7 @@ struct ExperimentScene3DView: UIViewRepresentable {
         view.delegate = nil
         view.scene = nil
         view.pointOfView = nil
+        coordinator.experiment?.releaseChoreographer()
         coordinator.experiment = nil
         coordinator.sceneView = nil
     }
