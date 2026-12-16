@@ -242,8 +242,8 @@ struct AtomHallView: View {
     @State private var mode: AtomHallMode = .shell
     @State private var orbitalShape: AtomOrbitalShape = .p
     @State private var query = ""
-
- = true
+    // 舞台交互状态
+    @State private var showLabels = true
     @State private var paused = false
     @State private var isVisible = false
     @State private var atomResetToken = 0   // 真 3D 舞台复位视角信号
