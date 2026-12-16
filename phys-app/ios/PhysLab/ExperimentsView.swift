@@ -165,6 +165,7 @@ struct ExperimentDetailView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 8) {
+            ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
                 TagPill(text: experiment.category,
                         color: Theme.categoryColor(experiment.category))
@@ -178,6 +179,7 @@ struct ExperimentDetailView: View {
                 ForEach(experiment.tags.prefix(3), id: \.self) { tag in
                     TagPill(text: tag, color: Theme.accent)
                 }
+            }
             }
             Text(experiment.title).font(.title2.weight(.bold))
             if !experiment.summary.isEmpty {
