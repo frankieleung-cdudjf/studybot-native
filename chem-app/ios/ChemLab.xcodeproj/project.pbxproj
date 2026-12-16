@@ -20,6 +20,7 @@
 		629E943729FB63E703D8F3AB = {isa = PBXBuildFile; fileRef = B6BBFCC1CFCD00A6815D32AB; };
 		21814CD4B1FED7F19EFF697B = {isa = PBXBuildFile; fileRef = E99C9BFB3D13DB183B27056A; };
 		E7A11A1512160001AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160001AB010001; };
+		8E5C84B84A1B51C1A00383DA = {isa = PBXBuildFile; fileRef = 650F2EE6626CD5D763099597; };
 		76898759E1B1B125566BD9DE = {isa = PBXBuildFile; fileRef = 2CC4A0FE37731FFA55E85794; };
 		76CE17C40D12125EB561E02B = {isa = PBXBuildFile; fileRef = 1E327938389A9670921ABA95; };
 		F018A947732A57F22D438779 = {isa = PBXBuildFile; fileRef = E57A2BC6D765CCD9AA0049E4; };
@@ -70,6 +71,7 @@
 		B6BBFCC1CFCD00A6815D32AB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CalculatorView.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
 		E99C9BFB3D13DB183B27056A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicTableView.swift; path = PeriodicTableView.swift; sourceTree = "<group>"; };
 		E7A11A1512160001AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AtomHallView.swift; path = AtomHallView.swift; sourceTree = "<group>"; };
+		650F2EE6626CD5D763099597 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicSkyline3D.swift; path = PeriodicSkyline3D.swift; sourceTree = "<group>"; };
 		2CC4A0FE37731FFA55E85794 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = KnowledgeView.swift; path = KnowledgeView.swift; sourceTree = "<group>"; };
 		1E327938389A9670921ABA95 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FavoritesView.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 		E57A2BC6D765CCD9AA0049E4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AboutView.swift; path = AboutView.swift; sourceTree = "<group>"; };
@@ -148,6 +150,7 @@
 				B6BBFCC1CFCD00A6815D32AB,
 				E99C9BFB3D13DB183B27056A,
 				E7A11A1512160001AB010001,
+				650F2EE6626CD5D763099597,
 				2CC4A0FE37731FFA55E85794,
 				1E327938389A9670921ABA95,
 				E57A2BC6D765CCD9AA0049E4,
@@ -277,6 +280,7 @@
 				629E943729FB63E703D8F3AB,
 				21814CD4B1FED7F19EFF697B,
 				E7A11A1512160001AB010002,
+				8E5C84B84A1B51C1A00383DA,
 				76898759E1B1B125566BD9DE,
 				76CE17C40D12125EB561E02B,
 				F018A947732A57F22D438779,

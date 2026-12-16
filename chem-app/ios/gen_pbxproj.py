@@ -28,7 +28,7 @@ SWIFT_FILES = [
     "Elements.swift", "FormulaParser.swift", "Theme.swift",
     "HomeView.swift", "CompoundsView.swift", "ExperimentsView.swift",
     "ReactionsView.swift", "FormulasView.swift", "CalculatorView.swift",
-    "PeriodicTableView.swift", "AtomHallView.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
+    "PeriodicTableView.swift", "AtomHallView.swift", "PeriodicSkyline3D.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
     "Molecule3D.swift", "Experiment3D.swift", "VirtualLab.swift",
     "True3DEngine.swift", "Apparatus3D.swift", "ObjModels3D.swift",
     "SceneControllers3D.swift",
@@ -36,12 +36,14 @@ SWIFT_FILES = [
     "ChemEquations.swift", "TopicsView.swift",
     "SubstanceCenter.swift", "Questions.swift",
     "IonicEquations.swift", "SettingsProgress.swift",
-    "ProcessAnalysis.swift", "Industrial.swift", "Industrial3D.swift",
+    "ProcessAnalysis.swift", "Industrial.swift", "Industrial3D.swift", "DiyLab.swift", "ExamAnalysis.swift",
+    "DiveCamera.swift", "SceneAssembly.swift",
 ]
 RESOURCE_FILES = ["chem-data.json", "calc-topics.json"]  # 位于 ChemLab/Resources/
 # 题库/工业数据文件由并行 lane 产出（industrial.json 为工业专区主题+流程题库）：合并带入 Resources 后重跑本脚本即自动注册打包；
 # 文件缺失时不注册（App 内置精选例题兜底），不阻断工程生成。
-OPTIONAL_RESOURCE_FILES = ["chem-questions.json", "industrial.json"]
+OPTIONAL_RESOURCE_FILES = ["chem-questions.json", "industrial.json",
+                           "diy-lab.json", "exam-analysis.json"]
 RESOURCE_FILES = RESOURCE_FILES + [
     f for f in OPTIONAL_RESOURCE_FILES
     if os.path.exists(os.path.join(RES, f))

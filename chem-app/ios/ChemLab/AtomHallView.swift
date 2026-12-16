@@ -3,7 +3,8 @@ import SwiftUI
 // MARK: - 原子结构展厅（周期表扩充功能，原创实现）
 //
 // 入口：周期表页「原子结构展厅」按钮 / 元素详情「在展厅中打开」。
-// 渲染选型：SwiftUI Canvas 自绘（点云/轨道环/等距柱体），不复用 SceneKit
+// 渲染选型：原子舞台 SwiftUI Canvas 自绘（点云/轨道环）；立体表为
+// SceneKit 真 3D（PeriodicSkyline3D.swift，机械键盘键帽柱）。Canvas 部分不复用 SceneKit
 // 真 3D 引擎——展厅是概率点云与示意轨道，Canvas 帧成本可控、封顶明确，
 // 且不与实验装置的 PBR 场景抢资源。深蓝舞台是展厅卡片，浅色模式下也只是
 // 一张深色卡，不全局锁暗；外观三档（跟随系统/浅色/深色）不受影响。
@@ -250,7 +251,7 @@ enum AtomHallMode: String, CaseIterable {
         case .trend:
             return "周期律专题：同周期、同主族的递变规律与当前元素在周期表中的位置对照。点条形可切换元素。"
         case .skyline:
-            return "立体周期表：118 根柱按周期/族排布，柱高可切换。拖动旋转、捏合缩放，点击柱子选中元素并回到电子层舞台。"
+            return "立体周期表（真 3D 机械键盘展厅）：118 个倒角键帽柱按周期/族排布，柱高五指标可切换；点键帽选中升起，双击回电子层舞台。"
         }
     }
 }
@@ -259,11 +260,6 @@ enum AtomOrbitalShape: String, CaseIterable {
     case s = "s 球形"
     case p = "p 哑铃形"
     case d = "d 四叶草形"
-}
-
-enum AtomSkylineMetric: String, CaseIterable {
-    case outermost = "最外层电子数"
-    case mass = "相对原子质量"
 }
 
 // MARK: - 展厅主视图
@@ -275,7 +271,6 @@ struct AtomHallView: View {
     @State private var selectedZ: Int
     @State private var mode: AtomHallMode = .shell
     @State private var orbitalShape: AtomOrbitalShape = .p
-    @State private var skylineMetric: AtomSkylineMetric = .outermost
     @State private var query = ""
 
     // 舞台交互状态
@@ -942,168 +937,13 @@ struct AtomHallView: View {
         }
     }
 
-    // MARK: 立体周期表（Canvas 等距投影 118 柱）
-
-    /// 元素在立体表中的网格坐标：x = 族列，z = 周期行（镧锕系单独两行）。
-    private func skylineGrid(_ e: ElementItem) -> (col: Double, row: Double) {
-        if (57...71).contains(e.z) { return (Double(e.z - 54), 9) }
-        if (89...103).contains(e.z) { return (Double(e.z - 86), 10) }
-        let group = e.group >= 1 && e.group <= 18
-            ? e.group : BuiltinElements.group(forZ: e.z)
-        let period = e.period >= 1 && e.period <= 7
-            ? e.period : BuiltinElements.period(forZ: e.z)
-        return (Double(group), Double(period))
-    }
-
-    private func skylineHeight(_ e: ElementItem) -> Double {
-        switch skylineMetric {
-        case .outermost:
-            return 0.35 + Double(AtomConfig.outermostCount(z: e.z)) * 0.42
-        case .mass:
-            // 相对原子质量跨度大，用对数压缩（图注已明说）
-            return 0.35 + log10(max(e.mass, 1)) * 1.55
-        }
-    }
-
-    private func skylineColor(_ e: ElementItem) -> Color {
-        if e.z == selectedZ { return Color(red: 1.0, green: 0.80, blue: 0.25) }
-        if (57...71).contains(e.z) { return Color(red: 0.85, green: 0.55, blue: 0.90) }
-        if (89...103).contains(e.z) { return Color(red: 0.75, green: 0.45, blue: 0.85) }
-        let group = e.group >= 1 && e.group <= 18
-            ? e.group : BuiltinElements.group(forZ: e.z)
-        switch group {
-        case 1, 2: return Color(red: 0.95, green: 0.55, blue: 0.50)
-        case 3...10: return Color(red: 0.40, green: 0.62, blue: 0.95)
-        case 11, 12: return Color(red: 0.35, green: 0.78, blue: 0.82)
-        case 18: return Color(red: 0.70, green: 0.62, blue: 0.98)
-        default: return Color(red: 0.98, green: 0.78, blue: 0.35)
-        }
-    }
+    // MARK: 立体周期表（SceneKit 真 3D 机械键盘展厅，见 PeriodicSkyline3D.swift）
 
     private var skylineStage: some View {
-        VStack(spacing: 10) {
-            Picker("柱高指标", selection: $skylineMetric) {
-                ForEach(AtomSkylineMetric.allCases, id: \.self) { metric in
-                    Text(metric.rawValue).tag(metric)
-                }
-            }
-            .pickerStyle(.segmented)
-            GeometryReader { geo in
-                let tops = skylineTops(size: geo.size)
-                Canvas { context, size in
-                    drawSkyline(context: &context, size: size)
-                }
-                .background(stageBackground)
-                .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
-                    .stroke(Color.white.opacity(0.14), lineWidth: 1))
-                .gesture(rotateGesture)
-                .simultaneousGesture(pinchGesture)
-                .onTapGesture { location in
-                    // 点击最近柱顶选中元素，回到电子层舞台
-                    let nearest = tops.min {
-                        hypot($0.point.x - location.x, $0.point.y - location.y)
-                            < hypot($1.point.x - location.x, $1.point.y - location.y)
-                    }
-                    if let hit = nearest,
-                       hypot(hit.point.x - location.x,
-                             hit.point.y - location.y) < 30 {
-                        withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-                            selectedZ = hit.z
-                            mode = .shell
-                        }
-                    }
-                }
-                .accessibilityLabel("立体周期表，118 根柱，柱高为\(skylineMetric.rawValue)，点击柱子选中元素")
-            }
-            .frame(height: 380)
-            HStack {
-                stageControls
-                Spacer(minLength: 0)
-            }
-            .padding(10)
-            .background(Color(red: 0.03, green: 0.07, blue: 0.16),
-                        in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-            Text(skylineMetric == .mass
-                 ? "柱高按相对原子质量的对数压缩显示（避免重元素柱过高）；黄色柱为当前元素 \(element.symbol)。"
-                 : "柱高为最外层电子数（主族等于族序数，稀有气体为 8，He 为 2）；黄色柱为当前元素 \(element.symbol)。")
-                .font(.footnote).foregroundStyle(.secondary)
-                .frame(maxWidth: .infinity, alignment: .leading)
-        }
-    }
-
-    /// 柱顶投影点（点击命中与绘制共用同一套投影参数）。
-    private func skylineTops(size: CGSize) -> [(z: Int, point: CGPoint)] {
-        let scale = Double(size.width) / 30.0 * zoom
-        let center = CGPoint(x: size.width / 2, y: size.height * 0.62)
-        return store.elements.map { e in
-            let grid = skylineGrid(e)
-            let p = AtomVec3(x: grid.col - 9.5,
-                             y: skylineHeight(e),
-                             z: grid.row - 5.5)
-            let projected = AtomProjection.project(
-                p, yaw: yaw, pitch: pitch, scale: scale, center: center)
-            return (z: e.z, point: projected.point)
-        }
-    }
-
-    private func drawSkyline(context: inout GraphicsContext, size: CGSize) {
-        drawBackdrop(context: &context, size: size,
-                     center: CGPoint(x: size.width / 2, y: size.height / 2))
-        let scale = Double(size.width) / 30.0 * zoom
-        let center = CGPoint(x: size.width / 2, y: size.height * 0.62)
-        let half = 0.36   // 柱半宽（网格单位）
-        struct Column {
-            var element: ElementItem
-            var depth: Double
-            var corners: [CGPoint]   // 底面 4 角 + 顶面 4 角（投影后）
-        }
-        var columns: [Column] = []
-        for e in store.elements {
-            let grid = skylineGrid(e)
-            let cx = grid.col - 9.5
-            let cz = grid.row - 5.5
-            let h = skylineHeight(e)
-            let offsets: [(Double, Double)] = [(-half, -half), (half, -half),
-                                               (half, half), (-half, half)]
-            var corners: [CGPoint] = []
-            var depthSum = 0.0
-            for y in [0.0, h] {
-                for (dx, dz) in offsets {
-                    let projected = AtomProjection.project(
-                        AtomVec3(x: cx + dx, y: y, z: cz + dz),
-                        yaw: yaw, pitch: pitch, scale: scale, center: center)
-                    corners.append(projected.point)
-                    depthSum += projected.depth
-                }
-            }
-            columns.append(Column(element: e, depth: depthSum / 8, corners: corners))
-        }
-        // 画家算法：远的先画
-        for column in columns.sorted(by: { $0.depth < $1.depth }) {
-            let c = column.corners
-            let base = skylineColor(column.element)
-            func face(_ ctx: inout GraphicsContext, _ indices: [Int], _ color: Color) {
-                var path = Path()
-                path.move(to: c[indices[0]])
-                for i in indices.dropFirst() { path.addLine(to: c[i]) }
-                path.closeSubpath()
-                ctx.fill(path, with: .color(color))
-                ctx.stroke(path, with: .color(Color.black.opacity(0.25)),
-                               lineWidth: 0.6)
-            }
-            face(&context, [0, 1, 5, 4], base.opacity(0.55))   // 前侧面（暗）
-            face(&context, [1, 2, 6, 5], base.opacity(0.75))   // 右侧面（中）
-            face(&context, [4, 5, 6, 7], base)                 // 顶面（亮）
-            if column.element.z == selectedZ {
-                let topCenter = CGPoint(
-                    x: (c[4].x + c[6].x) / 2, y: (c[4].y + c[6].y) / 2)
-                context.draw(
-                    Text("\(column.element.symbol) \(column.element.name)")
-                        .font(.system(size: 13, weight: .bold))
-                        .foregroundStyle(.white),
-                    at: CGPoint(x: topCenter.x, y: topCenter.y - 16),
-                    anchor: .center)
+        PeriodicSkylineStage(elements: store.elements,
+                             selectedZ: $selectedZ) {
+            withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) {
+                mode = .shell
             }
         }
     }
