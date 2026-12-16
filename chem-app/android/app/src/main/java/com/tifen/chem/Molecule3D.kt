@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
@@ -268,7 +269,7 @@ fun MoleculeLabScreen(navigate: (Route) -> Unit) {
                 Column {
                     Text("分子 / 晶体 3D 模型库", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.height(4.dp))
-                    Text("${MoleculeCatalog.all.size} 个高中重要模型 · 真 3D PBR 渲染 · 拖动旋转 · 双指缩放平移 · 球棍/空间填充切换 · 点选原子看电负性",
+                    Text("${MoleculeCatalog.all.size} 个高中重要模型 · 拖动旋转 · 双指缩放平移 · 球棍/空间填充切换 · 点选原子看电负性",
                         color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
                 }
             }
@@ -283,7 +284,7 @@ fun MoleculeLabScreen(navigate: (Route) -> Unit) {
                             modifier = Modifier.fillMaxWidth(), corner = 20,
                             contentPadding = PaddingValues(12.dp)) {
                             Column {
-                                Box(Modifier.fillMaxWidth().height(118.dp)
+                                Box(Modifier.fillMaxWidth().heightIn(min = 110.dp, max = 150.dp)
                                     .clip(RoundedCornerShape(16.dp)).background(Palette.Bg)) {
                                     MoleculeThumbnail(m, Modifier.fillMaxSize())
                                 }
@@ -291,7 +292,8 @@ fun MoleculeLabScreen(navigate: (Route) -> Unit) {
                                 Text(m.formula, color = Palette.Teal, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
                                 Text(m.name, color = Palette.TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold, maxLines = 1)
                                 Spacer(Modifier.height(5.dp))
-                                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                WrapRow(horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                    verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                     TagChip(m.category); TagChip(m.geometry, Color(0xFF60A5FA))
                                 }
                             }
@@ -331,7 +333,7 @@ fun MoleculeDetailScreen(id: String) {
     ) {
         item {
             Box(
-                Modifier.fillMaxWidth().height(360.dp).clip(RoundedCornerShape(26.dp))
+                Modifier.fillMaxWidth().heightIn(min = 340.dp, max = 440.dp).clip(RoundedCornerShape(26.dp))
                     .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
                     .onSizeChanged { viewSize = it }
             ) {
@@ -482,7 +484,7 @@ fun MoleculeDetailScreen(id: String) {
                     ReadoutRow("杂化方式", model.hybrid)
                     ReadoutRow("模型类别", model.category + if (model.isCrystal) " · 显示晶胞棱边" else "")
                     Text(model.note, color = Palette.TextMain, fontSize = 15.sp, lineHeight = 22.sp)
-                    Text("图例：真 3D PBR 渲染（环境反射+阴影）；双键/三键以平行双柱/三柱表示；空间填充按范德华半径示意原子真实占位。",
+                    Text("图例：双键/三键以平行双柱/三柱表示；空间填充按范德华半径示意原子占位大小。",
                         color = Palette.Faint, fontSize = 13.sp, lineHeight = 19.sp)
                 }
             }
@@ -544,12 +546,14 @@ fun ToggleChip(title: String, on: Boolean, onClick: () -> Unit) {
     Box(
         Modifier.clip(CircleShape)
             .background(if (on) Palette.Teal else Palette.Surface2)
+            .heightIn(min = 48.dp)
             .clickable { onClick() }
             .padding(horizontal = 14.dp, vertical = 12.dp),
         contentAlignment = Alignment.Center
     ) {
         Text(title, color = if (on) Color(0xFF04211D) else Palette.TextMain,
-            fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
+            fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 2,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center)
     }
 }
 

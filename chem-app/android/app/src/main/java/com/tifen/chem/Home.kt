@@ -69,7 +69,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
             listOf(Color(0xFF7C3AED), Color(0xFFC084FC)), Route.Reactions),
         GridEntry("实验 3D", "${ChemData.experiments.size} 实验装置 · 虚拟模拟", Icons.Outlined.Biotech,
             listOf(Color(0xFF2563EB), Color(0xFF38BDF8)), Route.Experiment3DHub),
-        GridEntry("工业反应", "${IndustrialData.themes.size} 主题 · 流程题/3D全过程", Icons.Filled.Factory,
+        GridEntry("工业反应", "${IndustrialData.themes.size} 主题 · 流程题 · 3D 全过程", Icons.Filled.Factory,
             listOf(Color(0xFFEA580C), Color(0xFFF59E0B)), Route.IndustrialHub),
         GridEntry("专题精讲", "价电子·晶体·平衡·有机·计算", Icons.AutoMirrored.Filled.MenuBook,
             listOf(Color(0xFFB45309), Color(0xFFF59E0B)), Route.TopicHub),
@@ -79,7 +79,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
             listOf(Color(0xFF0F766E), Color(0xFF5EEAD4)), Route.QuestionBank),
         GridEntry("元素周期表", "${ChemData.elements.size} 种元素", Icons.Filled.GridView,
             listOf(Color(0xFFDB2777), Color(0xFFF472B6)), Route.Periodic),
-        GridEntry("考点全覆盖", "${ChemData.knowledge.sumOf { it.points.size }} 考点 · 按册章梳理",
+        GridEntry("考点梳理", "${ChemData.knowledge.sumOf { it.points.size }} 考点 · 按册章梳理",
             Icons.AutoMirrored.Filled.MenuBook,
             listOf(Color(0xFF1E3A5F), Color(0xFF38BDF8)), Route.Knowledge)
     )

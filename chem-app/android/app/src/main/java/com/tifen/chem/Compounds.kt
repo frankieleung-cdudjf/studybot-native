@@ -91,7 +91,7 @@ fun CompoundsScreen(navigate: (Route) -> Unit) {
         CategoryCapsules(categories, category, { category = it })
         Spacer(Modifier.height(12.dp))
         if (filtered.isEmpty()) {
-            EmptyState(if (ChemData.compounds.isEmpty()) "化合物数据加载中或暂无数据" else "没有符合条件的化合物")
+            EmptyState(if (ChemData.compounds.isEmpty()) "化合物加载中…" else "没有符合条件的化合物")
         } else {
             LazyColumn(
                 contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),

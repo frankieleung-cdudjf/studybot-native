@@ -64,15 +64,15 @@ enum class QualityPreset(
     // 避免旧版缓存 6 套 < 场景 8~12 套时每帧删/重解码贴图的抖动与 OOM。
     POWER_SAVER(
         "省电", 512, 0, 0.65f, 512, 4, 1200, 0.45f, 2f, 4, 30,
-        "纹理 512 · 无 MSAA · 渲染 65% · 阴影 512 隔帧 · 粒子 1200 · 30fps，最凉快省电"
+        "画面更简洁、更凉快省电，适合长时间看 3D"
     ),
     BALANCED(
         "均衡", 1024, 0, 0.80f, 512, 2, 2500, 0.7f, 4f, 8, 60,
-        "纹理 1024（粗糙/金属 512）· 无 MSAA · 渲染 80% · 阴影 512 · 粒子 2500 · 60fps，推荐日常使用"
+        "清晰与省电兼顾，推荐日常使用"
     ),
     FINE(
         "精细", 2048, 2, 0.92f, 1024, 1, 5000, 1.0f, 8f, 8, 60,
-        "纹理 2048（粗糙/金属 1024）· 2×MSAA · 渲染 92% · 阴影 1024 · 粒子 5000 · 60fps，更耗电"
+        "画面最细腻，更耗电、更容易发热"
     )
 }
 
@@ -85,6 +85,9 @@ object AppSettings {
     private const val PREFS = "chem_settings"
 
     var appearance by mutableStateOf(AppearanceMode.SYSTEM)
+        private set
+    /** 动态取色（Android 12+ 可选，默认关）：主色跟随系统壁纸。 */
+    var dynamicColor by mutableStateOf(false)
         private set
     /**
      * 本次运行安全模式：GL 初始化/绘制抛错后置位，effectivePreset 强制省电档，
@@ -115,6 +118,7 @@ object AppSettings {
         appearance = AppearanceMode.entries.firstOrNull {
             it.name == prefs.getString("appearance", null)
         } ?: AppearanceMode.SYSTEM
+        dynamicColor = prefs.getBoolean("dynamicColor", false)
         // 旧版存的 90/120fps 覆盖一律钳到 60（帧率封顶，防发烫与驱动过载）
         if (fpsCapOverride > 60) fpsCapOverride = 60
     }
@@ -126,11 +130,13 @@ object AppSettings {
             ?.putBoolean("lowPower", lowPowerMode)
             ?.putBoolean("thermalDegrade", thermalAutoDegrade)
             ?.putString("appearance", appearance.name)
+            ?.putBoolean("dynamicColor", dynamicColor)
             ?.apply()
     }
 
     fun updatePreset(value: QualityPreset) { preset = value; persist() }
     fun updateAppearance(value: AppearanceMode) { appearance = value; persist() }
+    fun setDynamicColor(value: Boolean) { dynamicColor = value; persist() }
     fun setFpsCap(value: Int) { fpsCapOverride = value; persist() }
     fun setLowPower(value: Boolean) { lowPowerMode = value; persist() }
     fun updateThermalAutoDegrade(value: Boolean) { thermalAutoDegrade = value; persist() }
@@ -171,6 +177,7 @@ object AppSettings {
         .put("lowPower", lowPowerMode)
         .put("thermalDegrade", thermalAutoDegrade)
         .put("appearance", appearance.name)
+        .put("dynamicColor", dynamicColor)
 
     fun importJson(obj: JSONObject): Boolean {
         val p = QualityPreset.entries.firstOrNull { it.name == obj.optString("preset") }
@@ -182,6 +189,7 @@ object AppSettings {
         appearance = AppearanceMode.entries.firstOrNull {
             it.name == obj.optString("appearance")
         } ?: AppearanceMode.SYSTEM
+        dynamicColor = obj.optBoolean("dynamicColor", false)
         lowPowerMode = obj.optBoolean("lowPower", false)
         thermalAutoDegrade = obj.optBoolean("thermalDegrade", true)
         persist()
@@ -235,7 +243,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
         contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        item { ScreenHeader("设置", "外观 · 3D 画质与防发烫 · 进度备份 · 收藏与数据") }
+        item { ScreenHeader("设置", "外观 · 3D 画质 · 进度备份 · 收藏与数据") }
         item {
             SettingsCard("外观") {
                 Text(
@@ -251,6 +259,14 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                         }
                     }
                 }
+                Spacer(Modifier.height(12.dp))
+                SettingSwitchRow(
+                    "动态取色",
+                    if (Build.VERSION.SDK_INT >= 31)
+                        "主色跟随系统壁纸（安卓动态取色），关闭用化境青绿"
+                    else "需要 Android 12 或更高版本",
+                    AppSettings.dynamicColor
+                ) { if (Build.VERSION.SDK_INT >= 31) AppSettings.setDynamicColor(it) }
             }
         }
         if (message.isNotBlank()) {
@@ -262,10 +278,10 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
             }
         }
         item {
-            SettingsCard("3D 画质（防发烫 / 防闪退）") {
+            SettingsCard("3D 画质与发热控制") {
                 Text(
-                    "纹理按需加载并降采样、网格 LOD、阴影隔帧、粒子预算与渲染缩放随档位调整；" +
-                        "切换后新打开的 3D 场景生效。",
+                    "画质越高画面越细腻，也更耗电、更容易发热；" +
+                        "切换后新打开的 3D 装置生效。",
                     color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp
                 )
                 Spacer(Modifier.height(10.dp))
@@ -279,7 +295,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                 Text(AppSettings.preset.description, color = Palette.Faint,
                     fontSize = 12.sp, lineHeight = 17.sp)
                 Spacer(Modifier.height(14.dp))
-                Text("帧率上限", color = Palette.TextMain, fontSize = 14.sp,
+                Text("流畅度上限", color = Palette.TextMain, fontSize = 14.sp,
                     fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(8.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -288,7 +304,7 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                         AppSettings.setFpsCap(0)
                     }
                     listOf(30, 60).forEach { fps ->
-                        ToggleChip("${fps}fps", AppSettings.fpsCapOverride == fps) {
+                        ToggleChip("${fps} 帧/秒", AppSettings.fpsCapOverride == fps) {
                             AppSettings.setFpsCap(fps)
                         }
                     }
@@ -296,42 +312,42 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
                 Spacer(Modifier.height(14.dp))
                 SettingSwitchRow(
                     "低功耗模式",
-                    "强制省电画质 + 30fps，长时间看 3D 更凉快",
+                    "强制省电画质，长时间看 3D 更凉快",
                     AppSettings.lowPowerMode
                 ) { AppSettings.setLowPower(it) }
                 SettingSwitchRow(
                     "过热自动降帧",
-                    "系统检测到发热时自动把帧率降到 30/20fps，避免烫手与闪退",
+                    "手机发热时自动降低流畅度，避免烫手与闪退",
                     AppSettings.thermalAutoDegrade
                 ) { AppSettings.updateThermalAutoDegrade(it) }
                 Spacer(Modifier.height(6.dp))
                 Text(
                     "当前生效：${AppSettings.effectivePreset().label}画质 · " +
-                        "${AppSettings.effectiveFpsCap()}fps 上限" +
+                        "流畅度上限 ${AppSettings.effectiveFpsCap()} 帧/秒" +
                         if (AppSettings.lowPowerMode) "（低功耗）" else "",
                     color = Palette.Teal, fontSize = 13.sp, fontWeight = FontWeight.Bold
                 )
             }
         }
         item {
-            SettingsCard("进度与收藏 · JSON 备份") {
+            SettingsCard("进度与收藏 · 备份") {
                 Text(
                     "收藏（实验 ${Favorites.experiments.size} · 方程式 ${Favorites.reactions.size} · " +
                         "化合物 ${Favorites.compounds.size} · 专题 ${Favorites.topics.size} · " +
                         "公式 ${Favorites.formulas.size}）与例题进度（已答 ${ProgressStore.attemptedCount} 题 · " +
                         "答对 ${ProgressStore.correctCount} 题 · 查看解答 ${ProgressStore.viewedCount} 题）" +
-                        "可导出为 JSON 文件，换机/重装后导入合并恢复（并集去重、计数取大，不覆盖现有数据）。",
+                        "可导出为备份文件，换机/重装后导入合并恢复（不覆盖现有数据）。",
                     color = Palette.Muted, fontSize = 13.sp, lineHeight = 20.sp
                 )
                 Spacer(Modifier.height(12.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    ToggleChip("导出 JSON 备份", true) {
+                    ToggleChip("导出备份", true) {
                         val name = "chemx-backup-" +
                             SimpleDateFormat("yyyyMMdd-HHmm", Locale.CHINA).format(Date()) + ".json"
                         exportLauncher.launch(name)
                     }
-                    ToggleChip("导入 JSON 并合并", false) {
+                    ToggleChip("导入备份并合并", false) {
                         importLauncher.launch(arrayOf("application/json", "text/plain", "*/*"))
                     }
                     ToggleChip("我的收藏", false) { navigate(Route.Favorites) }
@@ -339,26 +355,26 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
             }
         }
         item {
-            SettingsCard("模型缓存与内存") {
+            SettingsCard("存储与缓存") {
                 Text(
-                    "OBJ 仪器模型解析结果与分子缩略图会缓存复用（有上限、自动淘汰）；" +
-                        "离开 3D 页即释放 GPU 网格与标签纹理。内存紧张或模型异常时可手动清理，下次打开自动重新解析。",
+                    "3D 模型与分子图片会缓存，下次打开更快；" +
+                        "存储紧张或模型显示异常时可手动清理，下次打开会自动重新加载。",
                     color = Palette.Muted, fontSize = 13.sp, lineHeight = 20.sp
                 )
                 Spacer(Modifier.height(12.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    ToggleChip("清理模型缓存", false) {
+                    ToggleChip("清理缓存", false) {
                         ObjModelCache.clear()
                         MoleculeThumbnails.clear()
-                        message = "模型缓存已清理，下次打开 3D 时重新解析加载"
+                        message = "缓存已清理，下次打开 3D 时重新加载"
                     }
                 }
             }
         }
         item {
             SettingsCard("数据管理") {
-                Text("清空操作不可恢复，建议先导出 JSON 备份。点一次进入确认，再点一次执行。",
+                Text("清空操作不可恢复，建议先导出备份。点一次进入确认，再点一次执行。",
                     color = Palette.Muted, fontSize = 13.sp, lineHeight = 19.sp)
                 Spacer(Modifier.height(12.dp))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -387,9 +403,9 @@ fun SettingsScreen(navigate: (Route) -> Unit) {
         item {
             SettingsCard("关于化境ChemX") {
                 Text(
-                    "高中化学全覆盖：${ChemData.compounds.size} 种化合物 · ${ChemData.experiments.size} 个实验 · " +
-                        "${ChemData.reactions.size} 条方程式（离子方程式全覆盖展示）· " +
-                        "${ChemData.knowledge.sumOf { it.points.size }} 个考点。例题为内置精选，离线可用。",
+                    "高中化学：${ChemData.compounds.size} 种化合物 · ${ChemData.experiments.size} 个实验 · " +
+                        "${ChemData.reactions.size} 条方程式（含离子方程式）· " +
+                        "${ChemData.knowledge.sumOf { it.points.size }} 个考点。例题离线可用。",
                     color = Palette.Muted, fontSize = 13.sp, lineHeight = 20.sp
                 )
             }

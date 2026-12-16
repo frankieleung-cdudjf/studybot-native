@@ -209,7 +209,7 @@ private fun computeTarget(
     return if (ChemData.experiments.any { it.id == fallbackId }) {
         expTarget(fallbackId, "同类反应的 3D 实验装置")
     } else {
-        Reaction3DTarget(Route.Experiment3DHub, "3D · 实验装置全量", "进入全部实验 3D")
+        Reaction3DTarget(Route.Experiment3DHub, "3D · 实验装置", "查看全部实验 3D")
     }
 }
 
@@ -285,7 +285,7 @@ fun Reaction3DEntryCard(
     Spacer(Modifier.size(2.dp))
     Box(Modifier.fillMaxWidth()) {
         Text(
-            "课本方程式与高考偏门反应均已落实 3D 入口；3D 下方有仪器作用/步骤/产物/考场问题全过程详情解析，画质/帧率可调节防发烫。",
+            "课本与高考常见反应都可打开 3D 装置；下方有仪器作用、步骤、产物与考场问题解析，画质可在设置里调节。",
             color = Palette.Faint, fontSize = 12.sp, lineHeight = 17.sp
         )
     }

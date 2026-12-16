@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -291,7 +292,7 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
 
     Box(Modifier.fillMaxSize().background(Palette.Bg)) {
         if (elements.isEmpty()) {
-            EmptyState("元素数据加载中或暂无数据")
+            EmptyState("元素加载中…")
         } else {
             // 表格主体占满全屏，工具栏悬浮其上（收起不遮表）
             BoxWithConstraints(Modifier.fillMaxSize().padding(horizontal = 6.dp, vertical = 4.dp)) {
@@ -306,14 +307,15 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
                         }
                     }
                 } else {
-                    // 竖屏默认：格宽保底可读（约屏宽 1/12），双向滚动看全表，
-                    // 不把 19 列硬挤进竖屏导致字被裁；点「横屏」一屏看全。
-                    val cell = maxWidth / 12f
+                    // 竖屏默认（安卓习惯）：18 族 + 周期标列共 19 列等比缩放一屏看全，
+                    // 不横向裁切；格内小字自适应（序数/符号/相对原子质量），
+                    // 中文名在小格省略、点元素进详情看；点「横屏」放大看。
+                    // 仅纵向滚动（镧系/锕系在主表下方完整 15 个）。
+                    val cell = maxWidth / 19f
                     Box(
                         Modifier.fillMaxSize()
-                            .horizontalScroll(rememberScrollState())
                             .verticalScroll(rememberScrollState())
-                            .padding(top = 56.dp)
+                            .padding(top = 56.dp, bottom = 16.dp)
                     ) {
                         PeriodicGrid(elements, matched, trend, showScale, showArrows, cell) { z ->
                             navigate(Route.ElementDetail(z))
@@ -344,10 +346,7 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
                     ToggleChip("收起工具栏 ▴", false) { toolbarExpanded = false }
                 }
                 CapsuleSearch(query, { query = it }, "搜元素：符号 / 名称 / 原子序数")
-                Row(
-                    Modifier.horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
+                WrapRow {
                     PeriodicTrend.entries.forEach { t ->
                         ToggleChip(t.label, trend == t) { trend = t }
                     }
@@ -408,6 +407,7 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
                     Modifier.clip(CircleShape)
                         .background(Palette.BgDeep.copy(alpha = 0.88f))
                         .border(1.dp, Palette.Stroke, CircleShape)
+                        .heightIn(min = 48.dp)
                         .clickable { landscape = !landscape }
                         .padding(horizontal = 16.dp, vertical = 11.dp)
                 ) {
@@ -419,6 +419,7 @@ fun PeriodicScreen(navigate: (Route) -> Unit) {
                 Modifier.clip(CircleShape)
                     .background(Palette.BgDeep.copy(alpha = 0.88f))
                     .border(1.dp, Palette.Stroke, CircleShape)
+                    .heightIn(min = 48.dp)
                     .clickable { toolbarExpanded = true }
                     .padding(horizontal = 16.dp, vertical = 11.dp)
             ) {
@@ -466,12 +467,15 @@ private fun PeriodicGrid(
         // 族标头行
         Row {
             Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
-                Text("周期\\族", color = Palette.Faint, fontSize = 9.sp,
-                    fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
+                Text("周期/族", color = Palette.Faint,
+                    fontSize = if (cell >= 30.dp) 9.sp else 6.sp,
+                    fontWeight = FontWeight.Bold, textAlign = TextAlign.Center,
+                    maxLines = 1, softWrap = false)
             }
             GROUP_LABELS.forEach { label ->
                 Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
-                    Text(label, color = Palette.Mint, fontSize = 11.sp,
+                    Text(label, color = readableOnSurface(Palette.Mint),
+                        fontSize = if (cell >= 38.dp) 11.sp else if (cell >= 26.dp) 8.5.sp else 7.sp,
                         fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center,
                         maxLines = 1, softWrap = false)
                 }
@@ -482,7 +486,8 @@ private fun PeriodicGrid(
             Row {
                 Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(PERIOD_LABELS[period - 1], color = Palette.Mint, fontSize = 13.sp,
+                        Text(PERIOD_LABELS[period - 1], color = readableOnSurface(Palette.Mint),
+                            fontSize = if (cell >= 30.dp) 13.sp else 9.sp,
                             fontWeight = FontWeight.ExtraBold, maxLines = 1)
                         if (showArrows && trend != PeriodicTrend.NONE && period == 4) {
                             Text("↓", color = Palette.Amber, fontSize = 12.sp,
@@ -512,7 +517,8 @@ private fun PeriodicGrid(
                 if (rowElements.isNotEmpty()) {
                     Row {
                         Box(Modifier.size(cell), contentAlignment = Alignment.Center) {
-                            Text(label, color = Palette.Mint, fontSize = 11.sp,
+                            Text(label, color = readableOnSurface(Palette.Mint),
+                                fontSize = if (cell >= 30.dp) 11.sp else 8.sp,
                                 fontWeight = FontWeight.ExtraBold, maxLines = 1, softWrap = false)
                         }
                         Spacer(Modifier.size(cell * 2f))
@@ -565,9 +571,20 @@ private fun ElementCell(
         onScale -> Color.White.copy(alpha = 0.92f)
         else -> Palette.TextMain
     }
-    val showMass = cell >= 46.dp && e.mass > 0
-    val showValue = onScale && cell >= 46.dp &&
+    // 格内数值：相对原子质量任何格宽都显示（竖屏 18 族完整时格约 19dp，
+    // 小格省中文名保序数+符号+相对原子质量不裁切；与周期表数值线兼容，
+    // 集成时以数值线的 massText 原样显示为准）。
+    val showValue = onScale && cell >= 34.dp &&
         trend !in listOf(PeriodicTrend.METALLIC, PeriodicTrend.REDOX)
+    val bottomLabel = if (showValue && value != null) trimNum(value)
+        else if (e.mass > 0) trimNum(e.mass) else ""
+    val showName = cell >= 38.dp
+    val zSize = when { cell >= 46.dp -> 8.5.sp; cell >= 30.dp -> 7.sp; else -> 5.sp }
+    val symbolSize = when {
+        cell >= 46.dp -> 16.sp; cell >= 30.dp -> 14.sp
+        cell >= 24.dp -> 11.sp; else -> 9.5.sp
+    }
+    val bottomSize = when { cell >= 46.dp -> 8.5.sp; cell >= 30.dp -> 7.sp; else -> 5.sp }
     Box(
         modifier = Modifier.fillMaxSize()
             .pressScale(interaction)
@@ -578,38 +595,34 @@ private fun ElementCell(
                     Modifier.border(1.6.dp, Color(0xFF14B8A6), RoundedCornerShape(5.dp))
                 else Modifier
             )
-            .clickable(interactionSource = interaction, indication = null) { onTap(e.z) }
-            .padding(horizontal = 2.dp, vertical = 1.dp)
+            .clickable(interactionSource = interaction) { onTap(e.z) }
+            .padding(horizontal = if (cell < 30.dp) 1.dp else 2.dp, vertical = 0.dp)
     ) {
-        Column(Modifier.fillMaxSize()) {
+        Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center) {
             Text(
                 e.z.toString(), color = if (dimmed) Palette.Faint else subColor.copy(alpha = 0.85f),
-                fontSize = if (cell >= 46.dp) 9.sp else 7.sp, lineHeight = 10.sp, maxLines = 1
+                fontSize = zSize, lineHeight = zSize * 1.1f, maxLines = 1, softWrap = false
             )
             Text(
-                e.symbol, color = symbolColor,
-                fontSize = if (cell >= 46.dp) 17.sp else 12.sp,
-                lineHeight = if (cell >= 46.dp) 19.sp else 14.sp,
+                e.symbol, color = if (onScale || dimmed) symbolColor else readableOnSurface(symbolColor),
+                fontSize = symbolSize, lineHeight = symbolSize * 1.08f,
                 fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center,
                 maxLines = 1, softWrap = false,
                 modifier = Modifier.fillMaxWidth()
             )
-            Text(
-                e.name, color = subColor,
-                fontSize = if (cell >= 46.dp) 11.sp else 8.sp, lineHeight = 12.sp,
-                textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
-                modifier = Modifier.fillMaxWidth()
-            )
-            if (showValue && value != null) {
+            if (showName) {
                 Text(
-                    trimNum(value), color = subColor, fontSize = 9.sp, lineHeight = 10.sp,
+                    e.name, color = subColor,
+                    fontSize = if (cell >= 46.dp) 10.sp else 8.5.sp,
+                    lineHeight = if (cell >= 46.dp) 11.sp else 9.5.sp,
                     textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
                     modifier = Modifier.fillMaxWidth()
                 )
-            } else if (showMass) {
+            }
+            if (bottomLabel.isNotBlank()) {
                 Text(
-                    trimNum(e.mass), color = subColor.copy(alpha = 0.8f),
-                    fontSize = 9.sp, lineHeight = 10.sp,
+                    bottomLabel, color = subColor.copy(alpha = 0.9f),
+                    fontSize = bottomSize, lineHeight = bottomSize * 1.1f,
                     textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
                     modifier = Modifier.fillMaxWidth()
                 )

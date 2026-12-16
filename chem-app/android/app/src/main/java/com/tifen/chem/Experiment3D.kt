@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
@@ -269,9 +270,9 @@ fun Experiment3DHubScreen(navigate: (Route) -> Unit) {
             Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp))
                 .background(Palette.HeroGradient).padding(18.dp)) {
                 Column {
-                    Text("课本实验全量 3D 装置", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
+                    Text("课本实验 3D 装置", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.height(4.dp))
-                    Text("已覆盖 ${Experiment3DCatalog.coveredCount} / ${ChemData.experiments.size} 条实验 · 真 3D PBR 渲染 · 每条按仪器清单逐件建模，自由视角 + 步骤动画 + 现象粒子 + 参数可调",
+                    Text("共 ${ChemData.experiments.size} 个实验 · 拖动旋转、双指缩放 · 分步动画 · 现象演示 · 参数可调",
                         color = Color.White.copy(alpha = 0.92f), fontSize = 13.sp, lineHeight = 19.sp)
                 }
             }
@@ -292,7 +293,7 @@ fun Experiment3DHubScreen(navigate: (Route) -> Unit) {
                         Column(Modifier.weight(1f)) {
                             Text(e.name, color = Palette.TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                             Spacer(Modifier.height(5.dp))
-                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            WrapRow {
                                 TagChip(e.category)
                                 TagChip("${e.apparatus.size} 件仪器", Color(0xFF60A5FA))
                                 TagChip("${e.steps.size} 步动画", Color(0xFFF59E0B))
@@ -372,7 +373,7 @@ fun Experiment3DScreen(id: String) {
     ) {
         item {
             Box(
-                Modifier.fillMaxWidth().height(400.dp).clip(RoundedCornerShape(26.dp))
+                Modifier.fillMaxWidth().heightIn(min = 360.dp, max = 460.dp).clip(RoundedCornerShape(26.dp))
                     .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
             ) {
                 // 全屏时卸载内嵌 GL 表面：旧版双 GLSurfaceView/双引擎并存，
@@ -398,7 +399,7 @@ fun Experiment3DScreen(id: String) {
                 ) {
                     Text(item.name, color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold,
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    Text("${item.category} · 真 3D 装置（${item.apparatus.size} 件仪器逐件建模）",
+                    Text("${item.category} · 3D 装置（${item.apparatus.size} 件仪器）· 拖动旋转",
                         color = Palette.Mint, fontSize = 12.sp, fontWeight = FontWeight.Bold,
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }

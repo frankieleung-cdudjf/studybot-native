@@ -308,12 +308,11 @@ fun GlSceneView(
                 Modifier.padding(24.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Text("3D 渲染暂时不可用", color = Color.White, fontSize = 17.sp,
+                Text("3D 暂时打不开", color = Color.White, fontSize = 17.sp,
                     fontWeight = FontWeight.ExtraBold)
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "已自动切换到省电画质（纹理 512 · 30fps）。点重试以最低负荷重新加载，" +
-                        "下方步骤与解析不受影响。",
+                    "已自动切换到省电画质。点重试重新加载，下方步骤与解析可正常阅读。",
                     color = Color(0xFFB9D6DE), fontSize = 13.sp, lineHeight = 19.sp
                 )
                 Spacer(Modifier.height(16.dp))

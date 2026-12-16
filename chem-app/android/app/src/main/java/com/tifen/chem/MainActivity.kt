@@ -2,7 +2,8 @@ package com.tifen.chem
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.BackHandler
+import androidx.activity.compose.PredictiveBackHandler
+import kotlinx.coroutines.CancellationException
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.AnimatedContent
@@ -12,19 +13,15 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Favorite
@@ -35,6 +32,12 @@ import androidx.compose.material.icons.outlined.Biotech
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import android.os.Build
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -47,10 +50,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -116,13 +120,18 @@ class MainActivity : ComponentActivity() {
                 AppearanceMode.DARK -> true
             }
             Palette.isDark = dark
+            // 动态取色（可选，Android 12+）：跟随系统壁纸主色；关闭用化境青绿。
+            val dynamicScheme = if (AppSettings.dynamicColor && Build.VERSION.SDK_INT >= 31) {
+                if (dark) dynamicDarkColorScheme(this) else dynamicLightColorScheme(this)
+            } else null
+            Palette.accentOverride = dynamicScheme?.primary
             SideEffect {
                 val controller = androidx.core.view.WindowCompat
                     .getInsetsController(window, window.decorView)
                 controller.isAppearanceLightStatusBars = !dark
                 controller.isAppearanceLightNavigationBars = !dark
             }
-            MaterialTheme(colorScheme = chemColorScheme(dark)) {
+            MaterialTheme(colorScheme = dynamicScheme ?: chemColorScheme(dark)) {
                 Surface(Modifier.fillMaxSize(), color = Palette.Bg) {
                     ChemApp()
                 }
@@ -154,7 +163,21 @@ fun ChemApp() {
     val back: () -> Unit = {
         if (stack.size > 1) stack.removeAt(stack.lastIndex)
     }
-    BackHandler(enabled = stack.size > 1) { back() }
+    // 安卓预测性返回：侧滑返回时页面随手势进度缩放/平移，松手取消自动复位。
+    var backProgress by remember { mutableStateOf(0f) }
+    var backFromLeft by remember { mutableStateOf(true) }
+    PredictiveBackHandler(enabled = stack.size > 1) { progress ->
+        try {
+            progress.collect { event ->
+                backProgress = event.progress
+                backFromLeft = event.swipeEdge == androidx.activity.BackEventCompat.EDGE_LEFT
+            }
+            backProgress = 0f
+            back()
+        } catch (e: CancellationException) {
+            backProgress = 0f
+        }
+    }
 
     val isTabRoot = TABS.any { it.route == current }
     val activeTab = when (current) {
@@ -182,7 +205,7 @@ fun ChemApp() {
                 Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                IconButton(onClick = back, modifier = Modifier.size(44.dp)) {
+                IconButton(onClick = back, modifier = Modifier.size(48.dp)) {
                     Icon(
                         Icons.AutoMirrored.Filled.ArrowBack,
                         contentDescription = "返回",
@@ -197,12 +220,21 @@ fun ChemApp() {
                 )
             }
         }
-        Box(Modifier.weight(1f)) {
+        val density = LocalDensity.current
+        Box(
+            Modifier.weight(1f).graphicsLayer {
+                val p = backProgress.coerceIn(0f, 1f)
+                scaleX = 1f - 0.06f * p
+                scaleY = 1f - 0.06f * p
+                translationX = with(density) { (if (backFromLeft) 40.dp else -40.dp).toPx() } * p
+                alpha = 1f - 0.25f * p
+            }
+        ) {
             AnimatedContent(
                 targetState = current,
                 transitionSpec = {
                     // 短淡入、无滑动缩放叠加：切页不再两页重影
-                    fadeIn(tween(160)).togetherWith(fadeOut(tween(90)))
+                    fadeIn(tween(180)).togetherWith(fadeOut(tween(90)))
                 },
                 label = "pageTransition"
             ) { route ->
@@ -249,7 +281,7 @@ private fun routeTitle(route: Route): String = when (route) {
     Route.Knowledge -> "知识点"
     Route.MoleculeLab -> "分子晶体 3D"
     Route.VirtualLab -> "虚拟实验"
-    Route.Experiment3DHub -> "实验 3D 全量"
+    Route.Experiment3DHub -> "实验 3D 装置"
     Route.TopicHub -> "专题精讲"
     Route.SubstanceHub -> "物质中心"
     is Route.SubstanceDetail -> "物质中心"
@@ -269,47 +301,38 @@ private fun routeTitle(route: Route): String = when (route) {
     else -> "化境ChemX"
 }
 
+/**
+ * 底部导航：安卓 Material3 NavigationBar 原生控件（涟漪、选中指示器、
+ * 系统手势导航栏 insets、大字体标签自适应），不硬套 iOS 式 Tab。
+ */
 @Composable
 private fun BottomBar(activeTab: Route, onSelect: (Route) -> Unit) {
-    Column(
-        Modifier.fillMaxWidth()
-            .background(Palette.BgDeep.copy(alpha = 0.98f))
-            .navigationBarsPadding()
+    NavigationBar(
+        containerColor = Palette.BgDeep.copy(alpha = 0.98f),
+        contentColor = Palette.TextMain,
+        tonalElevation = 0.dp
     ) {
-        Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.Stroke))
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
-        ) {
-            TABS.forEach { tab ->
-                val selected = tab.route == activeTab
-                val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
-                Column(
-                    modifier = Modifier.weight(1f)
-                        .pressScale(interaction)
-                        .clip(RoundedCornerShape(16.dp))
-                        .background(
-                            if (selected) Palette.Teal.copy(alpha = 0.16f) else Color.Transparent
-                        )
-                        .clickable(interactionSource = interaction, indication = null) { onSelect(tab.route) }
-                        .padding(vertical = 7.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
-                    Icon(
-                        tab.icon,
-                        contentDescription = tab.label,
-                        tint = if (selected) Palette.Teal else Palette.Faint,
-                        modifier = Modifier.size(24.dp)
-                    )
-                    Spacer(Modifier.height(2.dp))
+        TABS.forEach { tab ->
+            val selected = tab.route == activeTab
+            NavigationBarItem(
+                selected = selected,
+                onClick = { onSelect(tab.route) },
+                icon = { Icon(tab.icon, contentDescription = tab.label) },
+                label = {
                     Text(
-                        tab.label,
-                        color = if (selected) Palette.Teal else Palette.Faint,
-                        fontSize = 11.sp, maxLines = 1, softWrap = false,
+                        tab.label, fontSize = 12.sp, maxLines = 1,
                         fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
                     )
-                }
-            }
+                },
+                alwaysShowLabel = true,
+                colors = NavigationBarItemDefaults.colors(
+                    selectedIconColor = Palette.Teal,
+                    selectedTextColor = Palette.Teal,
+                    indicatorColor = Palette.Teal.copy(alpha = 0.18f),
+                    unselectedIconColor = Palette.Faint,
+                    unselectedTextColor = Palette.Faint
+                )
+            )
         }
     }
 }
-

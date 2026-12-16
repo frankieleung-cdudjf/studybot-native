@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
@@ -91,7 +92,7 @@ fun VirtualLabScreen(navigate: (Route) -> Unit) {
                 Column {
                     Text("虚拟实验模拟", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.height(4.dp))
-                    Text("${VirtualLabCatalog.all.size} 个可交互模拟 · 拖滑杆改参数，曲线/粒子/读数实时变化 · 每个模拟可切换真 3D 装置",
+                    Text("${VirtualLabCatalog.all.size} 个可交互模拟 · 拖滑杆改参数，曲线与读数实时变化 · 可切换 3D 装置",
                         color = Color.White.copy(alpha = 0.92f), fontSize = 13.sp)
                 }
             }
@@ -131,8 +132,8 @@ fun VirtualLabScreen(navigate: (Route) -> Unit) {
                     }
                     Spacer(Modifier.size(14.dp))
                     Column(Modifier.weight(1f)) {
-                        Text("课本实验全量 3D 装置", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
-                        Text("111 条实验逐条建模：自由视角、步骤动画、现象粒子",
+                        Text("课本实验 3D 装置", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
+                        Text("全部实验都有 3D 装置：拖动旋转、分步动画、现象演示",
                             color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
                     }
                     Text("›", color = Color.White, fontSize = 24.sp)
@@ -199,13 +200,13 @@ fun SimScaffold(
         }
         if (experiment != null && config != null) {
             item {
-                SegmentedRow(listOf("模拟图示（曲线/粒子）", "真 3D 装置"), if (show3D) 1 else 0) {
+                SegmentedRow(listOf("模拟图示（曲线与读数）", "3D 装置"), if (show3D) 1 else 0) {
                     show3D = it == 1
                 }
             }
         }
         item {
-            Box(Modifier.fillMaxWidth().height(if (show3D) 380.dp else 320.dp)
+            Box(Modifier.fillMaxWidth().heightIn(min = if (show3D) 360.dp else 320.dp, max = 460.dp)
                 .clip(RoundedCornerShape(26.dp))
                 .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))) {
                 if (show3D && experiment != null && config != null) {
@@ -231,7 +232,7 @@ fun SimScaffold(
                         Text(experiment.name, color = Color.White, fontSize = 15.sp,
                             fontWeight = FontWeight.ExtraBold, maxLines = 1,
                             overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
-                        Text("真 3D 装置 · 拖动旋转 · 双指缩放 · 与下方参数/步骤同步",
+                        Text("3D 装置 · 拖动旋转 · 双指缩放",
                             color = Palette.Mint, fontSize = 11.sp, fontWeight = FontWeight.Bold,
                             maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                     }
@@ -290,7 +291,7 @@ fun SimScaffold(
                         }
                     }
                     if (experiment != null) {
-                        Text("真 3D 为课本实验「${experiment.name}」的装置场景；曲线与读数由上方参数实时计算，3D 进度与步骤高亮随之同步。",
+                        Text("上方是课本实验「${experiment.name}」的装置；改参数时曲线、读数与步骤会一起更新。",
                             color = Palette.Faint, fontSize = 12.sp, lineHeight = 17.sp)
                     }
                 }
@@ -319,11 +320,12 @@ fun SegmentedRow(options: List<String>, selected: Int, onSelect: (Int) -> Unit) 
             val sel = i == selected
             Box(Modifier.weight(1f).clip(CircleShape)
                 .background(if (sel) Palette.Teal else Palette.Surface2)
+                .heightIn(min = 48.dp)
                 .clickable { onSelect(i) }.padding(vertical = 12.dp),
                 contentAlignment = Alignment.Center) {
                 Text(opt, color = if (sel) Color(0xFF04211D) else Palette.TextMain,
-                    fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1,
-                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                    fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 2,
+                    textAlign = androidx.compose.ui.text.style.TextAlign.Center,
                     modifier = Modifier.padding(horizontal = 6.dp))
             }
         }

@@ -204,7 +204,7 @@ fun QuestionCard(question: ChemQuestion, index: Int) {
     var expanded by remember(question.id) { mutableStateOf(false) }
     PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 TagChip(if (question.isChoice) "选择题" else "解答题",
                     if (question.isChoice) Palette.Teal else Palette.Amber)
                 Spacer(Modifier.size(8.dp))
@@ -258,7 +258,7 @@ fun QuestionCard(question: ChemQuestion, index: Int) {
                         ChemText(subFormula(option), color = Palette.TextMain, fontSize = 14.sp,
                             lineHeight = 20.sp, modifier = Modifier.weight(1f))
                         if (selected >= 0 && isCorrect) {
-                            Text("✓ 正确", color = Color(0xFF4ADE80), fontSize = 13.sp,
+                            Text("✓ 正确", color = readableOnSurface(Color(0xFF22C55E)), fontSize = 13.sp,
                                 fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
                         } else if (isSelected && selected >= 0) {
                             Text("✕ 错误", color = Palette.Red, fontSize = 13.sp,
@@ -321,7 +321,7 @@ fun QuestionSection(keywords: List<String>, title: String = "例题精练") {
             Text(title, color = Palette.TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold,
                 maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
             Text(
-                if (ChemData.questions.isNotEmpty()) "题库 ${ChemData.questions.size} 题" else "内置精选",
+                if (ChemData.questions.isNotEmpty()) "题库 ${ChemData.questions.size} 题" else "精选例题",
                 color = Palette.Faint, fontSize = 12.sp, maxLines = 1, softWrap = false
             )
         }
@@ -346,7 +346,7 @@ fun QuestionBankScreen() {
         ScreenHeader("题库 · 例题精练",
             "共 ${all.size} 题（选择 ${all.count { it.isChoice }} · 解答 ${all.count { !it.isChoice }}）" +
                 " · 已答 ${ProgressStore.attemptedCount} 题 · 答对 ${ProgressStore.correctCount} 题" +
-                if (ChemData.questions.isEmpty()) " · 内置精选" else "")
+                if (ChemData.questions.isEmpty()) " · 精选例题" else "")
         Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜题干 / 物质 / 考点，如 氯气 / 平衡")
         }
