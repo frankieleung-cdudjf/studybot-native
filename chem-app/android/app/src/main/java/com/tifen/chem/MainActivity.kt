@@ -2,7 +2,7 @@ package com.tifen.chem
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.BackHandler
+import androidx.activity.compose.PredictiveBackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.AnimatedContent
@@ -35,6 +35,9 @@ import androidx.compose.material.icons.outlined.Biotech
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -50,11 +53,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlin.coroutines.cancellation.CancellationException
 
 sealed interface Route {
     data object Home : Route
@@ -85,6 +90,9 @@ sealed interface Route {
     data class CompoundDetail(val id: String) : Route
     data class ExperimentDetail(val id: String) : Route
     data class ElementDetail(val z: Int) : Route
+    data object DiyHub : Route
+    data class DiyCategory(val id: String) : Route
+    data class DiyBuild(val experimentId: String) : Route
 }
 
 private data class Tab(val route: Route, val label: String, val icon: ImageVector)
@@ -102,6 +110,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         ChemData.load(this)
+        ParityData.load(this)
         IndustrialData.load(this)
         Favorites.init(this)
         ProgressStore.init(this)
@@ -136,6 +145,7 @@ fun ChemApp() {
     val context = LocalContext.current
     LaunchedEffect(Unit) {
         ChemData.load(context)
+        ParityData.load(context)
         IndustrialData.load(context)
         Favorites.init(context)
         ProgressStore.init(context)
@@ -154,7 +164,17 @@ fun ChemApp() {
     val back: () -> Unit = {
         if (stack.size > 1) stack.removeAt(stack.lastIndex)
     }
-    BackHandler(enabled = stack.size > 1) { back() }
+    var backProgress by remember { mutableStateOf(0f) }
+    PredictiveBackHandler(enabled = stack.size > 1) { progress ->
+        try {
+            progress.collect { event -> backProgress = event.progress }
+            back()
+        } catch (e: CancellationException) {
+            // 手势取消：留在当前页，进度回弹
+        } finally {
+            backProgress = 0f
+        }
+    }
 
     val isTabRoot = TABS.any { it.route == current }
     val activeTab = when (current) {
@@ -162,6 +182,7 @@ fun ChemApp() {
         is Route.ExperimentDetail -> Route.Experiments
         is Route.ElementDetail -> Route.Periodic
         Route.MoleculeLab, Route.VirtualLab, Route.Experiment3DHub,
+        Route.DiyHub, is Route.DiyCategory, is Route.DiyBuild,
         is Route.MoleculeDetail, is Route.VirtualSim, is Route.Experiment3D -> Route.Experiments
         Route.TopicHub, is Route.TopicDetail, Route.Reactions, is Route.ReactionDetail,
         Route.QuestionBank, Route.Calculator, Route.Formulas, Route.Knowledge,
@@ -197,7 +218,16 @@ fun ChemApp() {
                 )
             }
         }
-        Box(Modifier.weight(1f)) {
+        Box(
+            Modifier.weight(1f).graphicsLayer {
+                // 预测性返回手势进度：页面轻微缩小右移，松手取消自动回弹
+                val p = backProgress
+                scaleX = 1f - 0.06f * p
+                scaleY = 1f - 0.06f * p
+                translationX = size.width * 0.08f * p
+                alpha = 1f - 0.25f * p
+            }
+        ) {
             AnimatedContent(
                 targetState = current,
                 transitionSpec = {
@@ -235,6 +265,9 @@ fun ChemApp() {
                     is Route.CompoundDetail -> CompoundDetailScreen(route.id, navigate)
                     is Route.ExperimentDetail -> ExperimentDetailScreen(route.id, navigate)
                     is Route.ElementDetail -> ElementDetailScreen(route.z, navigate)
+                    Route.DiyHub -> DiyHubScreen(navigate)
+                    is Route.DiyCategory -> DiyCategoryScreen(route.id, navigate)
+                    is Route.DiyBuild -> DiyBuildScreen(route.experimentId, navigate)
                 }
             }
         }
@@ -266,50 +299,32 @@ private fun routeTitle(route: Route): String = when (route) {
     is Route.CompoundDetail -> "化合物详情"
     is Route.ExperimentDetail -> "实验详情"
     is Route.ElementDetail -> "元素详情"
+    Route.DiyHub -> "DIY 实验台"
+    is Route.DiyCategory -> "DIY 实验台"
+    is Route.DiyBuild -> "DIY 搭建"
     else -> "化境ChemX"
 }
 
 @Composable
 private fun BottomBar(activeTab: Route, onSelect: (Route) -> Unit) {
-    Column(
-        Modifier.fillMaxWidth()
-            .background(Palette.BgDeep.copy(alpha = 0.98f))
-            .navigationBarsPadding()
-    ) {
-        Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.Stroke))
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
-        ) {
-            TABS.forEach { tab ->
-                val selected = tab.route == activeTab
-                val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
-                Column(
-                    modifier = Modifier.weight(1f)
-                        .pressScale(interaction)
-                        .clip(RoundedCornerShape(16.dp))
-                        .background(
-                            if (selected) Palette.Teal.copy(alpha = 0.16f) else Color.Transparent
-                        )
-                        .clickable(interactionSource = interaction, indication = null) { onSelect(tab.route) }
-                        .padding(vertical = 7.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
-                    Icon(
-                        tab.icon,
-                        contentDescription = tab.label,
-                        tint = if (selected) Palette.Teal else Palette.Faint,
-                        modifier = Modifier.size(24.dp)
-                    )
-                    Spacer(Modifier.height(2.dp))
-                    Text(
-                        tab.label,
-                        color = if (selected) Palette.Teal else Palette.Faint,
-                        fontSize = 11.sp, maxLines = 1, softWrap = false,
-                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
-                    )
-                }
-            }
+    NavigationBar(containerColor = Palette.BgDeep) {
+        TABS.forEach { tab ->
+            val selected = tab.route == activeTab
+            NavigationBarItem(
+                selected = selected,
+                onClick = { onSelect(tab.route) },
+                icon = {
+                    Icon(tab.icon, contentDescription = tab.label)
+                },
+                label = { Text(tab.label, maxLines = 1) },
+                colors = NavigationBarItemDefaults.colors(
+                    selectedIconColor = Palette.Teal,
+                    selectedTextColor = Palette.Teal,
+                    indicatorColor = Palette.Teal.copy(alpha = 0.16f),
+                    unselectedIconColor = Palette.Faint,
+                    unselectedTextColor = Palette.Faint
+                )
+            )
         }
     }
 }
-

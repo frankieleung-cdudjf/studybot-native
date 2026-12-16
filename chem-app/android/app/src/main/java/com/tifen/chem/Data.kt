@@ -77,7 +77,7 @@ data class ChemTopic(
     val sections: List<TopicSection> = emptyList()
 )
 
-/** 例题（lane6 chem-questions.json 可选带入；缺失时用内置精选兜底，见 Questions.kt）。 */
+/** 例题（assets/chem-questions.json 全量带入；文件损坏时用内置精选兜底，见 Questions.kt）。 */
 data class ChemQuestion(
     val id: String,
     val isChoice: Boolean,
@@ -88,7 +88,10 @@ data class ChemQuestion(
     val explanation: String = "",
     val steps: List<String> = emptyList(),
     val tags: List<String> = emptyList(),
-    val difficulty: Int = 0
+    val difficulty: Int = 0,
+    // 关联物质（中文名/化学式/俗名）与考点名，与 iOS ChemQuestion 同口径
+    val substances: List<String> = emptyList(),
+    val checkpoints: List<String> = emptyList()
 )
 
 object ChemData {
@@ -173,7 +176,7 @@ object ChemData {
             // 专题可选顶层字段：topics / specialTopics / 专题，结构容错见 parseTopics
             topics = parseTopics(root)
             questions = parseQuestions(root.optJSONArray("questions"))
-            // lane6 题库文件合并带入后自动生效；文件不存在时保持空表走内置兜底
+            // 题库文件全量带入；文件不存在/损坏时保持空表走内置兜底
             try {
                 val qText = context.assets.open("chem-questions.json")
                     .bufferedReader().use { it.readText() }
@@ -391,8 +394,10 @@ private fun parseQuestions(arr: JSONArray?): List<ChemQuestion> {
             answer = answer,
             explanation = o.optText("explanation", "analysis", "解析", "explain"),
             steps = o.strListAny("steps", "solutionSteps", "solution", "解答步骤"),
-            tags = o.strListAny("tags", "keywords", "topics", "substances", "formulas", "考点"),
-            difficulty = o.optIntAny(0, "difficulty", "level")
+            tags = o.strListAny("tags", "keywords", "topics"),
+            difficulty = o.optIntAny(0, "difficulty", "level"),
+            substances = o.strListAny("substances", "compounds", "relatedSubstances"),
+            checkpoints = o.strListAny("checkpoints", "knowledgePoints", "考点")
         )
     }
     return out
