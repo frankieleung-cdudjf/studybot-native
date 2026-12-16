@@ -109,7 +109,7 @@ jobs:
           artifacts: chem-app/ios/ChemLab.ipa
           body: |
             化境ChemX iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.3.0，最低 iOS 18。
+            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.4.0，最低 iOS 18。
 
   screenshots:
     # 闸门截图：仅手动 dispatch 时跑（push main 出包不跑）；
@@ -165,7 +165,7 @@ jobs:
           xcrun simctl install "$UDID" "$APP_PATH"
           mkdir -p screenshots
           # 页名:序数（序数仅展厅页用）
-          PAGES="periodic:26 hall-shell:26 hall-shell:1 hall-shell:118 hall-cloud:26 hall-orbital-s:26 hall-orbital-p:26 hall-orbital-d:26 hall-trend:26 hall-skyline:26"
+          PAGES="periodic:26 hall-shell:26 hall-shell:1 hall-shell:118 hall-cloud:26 hall-orbital-s:26 hall-orbital-p:26 hall-orbital-d:26 hall-trend:26 hall-skyline:26 singles:26 singles-transition:26 single-li:26 single-se:26 example-judged:26 diy-build:26 diy-fail:26 diy-success:26 step-pour:26 step-ignite:26 step-drop:26 step-filter:26"
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance "$appearance"
             # 外观切换后先空启动一次再截图，否则首张仍是旧外观（实测）

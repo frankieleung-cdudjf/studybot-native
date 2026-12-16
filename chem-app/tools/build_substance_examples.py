@@ -2,7 +2,7 @@
 """化境 ChemX 物质例题“真相关”重构（任务F，只出 IPA 方向）。
 
 输入：
-  - chem-app/ios/ChemLab/Resources/chem-data.json（342 物质，含单质 25）
+  - chem-app/ios/ChemLab/Resources/chem-data.json（378 物质，含单质 61）
   - shared-data/mock-papers/*.json + shared-data/papers-structured/*.json
     （StudyBot 化学题库：模拟 + 真题化学部分）
   - chem-app/shared/chem-questions.json（现有 53 题精选，用于审计）
@@ -41,7 +41,10 @@ OUT_REPORT = ROOT / "CHEMX-SUBSTANCE-EXAMPLES-REPORT.md"
 
 SUB = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
 SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", "0123456789+-")
-IMPORTANT = ["二氧化硫", "氯气", "钠", "铁", "铝", "铜", "硫", "氮气", "氧气"]
+IMPORTANT = ["二氧化硫", "氯气", "钠", "铁", "铝", "铜", "硫", "氮气", "氧气",
+             # 重要单质（任务K集成：E线新单质+既有高频单质均≥3题）
+             "氢气", "溴", "碘", "硅", "镁", "锌", "钾", "钙", "氟气",
+             "锂", "铬", "锰", "硒", "碳（石墨）", "磷（白磷）"]
 TARGET = 2
 TARGET_IMPORTANT = 3
 
@@ -64,6 +67,11 @@ ATOMIC = {
     "Ag": 107.868, "I": 126.904, "Ba": 137.327, "Pb": 207.2, "Hg": 200.592,
     "Sn": 118.71, "Ti": 47.867, "V": 50.942, "Mo": 95.95, "W": 183.84,
     "Zr": 91.224, "Ce": 140.116, "Y": 88.906, "As": 74.922, "Sr": 87.62,
+    "Rb": 85.468, "Cs": 132.91, "Be": 9.012, "Ti": 47.867, "V": 50.942,
+    "Co": 58.933, "Ni": 58.693, "Cd": 112.41, "Au": 196.97, "Pt": 195.08,
+    "W": 183.84, "Ga": 69.723, "Sn": 118.71, "Pb": 207.2, "Bi": 208.98,
+    "B": 10.81, "Ge": 72.63, "Sb": 121.76, "Te": 127.6, "Se": 78.971,
+    "Ne": 20.18, "Ar": 39.948, "Kr": 83.798, "Xe": 131.29, "He": 4.003,
 }
 
 
@@ -256,25 +264,110 @@ def main():
     SUPMAP = str.maketrans("0123456789+-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻")
     SUBMAP = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
 
+    SUBLETTER = {"a": "ₐ", "e": "ₑ", "h": "ₕ", "i": "ᵢ", "j": "ⱼ",
+                 "k": "ₖ", "l": "ₗ", "m": "ₘ", "n": "ₙ", "o": "ₒ",
+                 "p": "ₚ", "r": "ᵣ", "s": "ₛ", "t": "ₜ", "u": "ᵤ",
+                 "v": "ᵥ", "x": "ₓ", "A": "ₐ", "-": "₋", "+": "₊"}
+    ELEMENTS = ("H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti "
+                "V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo "
+                "Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm "
+                "Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb "
+                "Bi Po At Rn").split()
+
+    def subscript_plain_formulas(s):
+        """普通写法化学式数字转下标（H2O→H₂O、Fe2(SO4)3→Fe₂(SO₄)₃）；
+        只转能完整解析为元素序列的词元，变量/单位/编号不动。"""
+        def parse(tok):
+            i, has_digit, out = 0, False, ""
+            while i < len(tok):
+                if tok[i] in "()[]":
+                    out += tok[i]; i += 1
+                    while i < len(tok) and tok[i].isdigit():
+                        out += tok[i].translate(SUBMAP)
+                        has_digit = True; i += 1
+                    continue
+                matched = None
+                for el in sorted(ELEMENTS, key=len, reverse=True):
+                    if tok.startswith(el, i):
+                        matched = el; break
+                if not matched:
+                    return None
+                out += matched; i += len(matched)
+                while i < len(tok) and tok[i].isdigit():
+                    out += tok[i].translate(SUBMAP)
+                    has_digit = True; i += 1
+            return out if has_digit else None
+
+        def repl(m):
+            tok = m.group(0)
+            if tok in ("cm3", "m3", "dm3", "mm3"):
+                return tok
+            return parse(tok) or tok
+        return re.sub(r"(?<![A-Za-z0-9])(?:[A-Z][a-z]?\d*|\([A-Z][^()]*\)\d*|"
+                      r"\[[A-Z][^\[\]]*\]\d*)+(?![A-Za-z0-9])", repl, s)
+
     def clean_text(t):
         s = t or ""
         s = s.replace("$", "")
+        # 全角数学符号转常规写法（方程式＋＝＜＞等）
+        s = s.translate(str.maketrans("＋＝＜＞－［］═", "+=<->[]="))
+        s = s.replace("===", "=").replace("-->", "→")
         s = re.sub(r"\\mathrm\{([^}]*)\}", r"\1", s)
         s = re.sub(r"\\text\{([^}]*)\}", r"\1", s)
+        s = re.sub(r"\\sqrt\{([^{}]+)\}", r"√\1", s)
         s = s.replace("\\times", "×").replace("\\cdot", "·")
         s = s.replace("\\le", "≤").replace("\\ge", "≥")
         s = s.replace("\\Delta", "Δ").replace("\\rightarrow", "→")
         s = s.replace("\\rightleftharpoons", "⇌").replace("\\uparrow", "↑")
         s = s.replace("\\downarrow", "↓").replace("\\approx", "≈")
-        s = re.sub(r"_\{(\d+)\}", lambda m: m.group(1).translate(SUBMAP), s)
-        s = re.sub(r"(?<=[A-Za-z])_(\d)", lambda m: m.group(1).translate(SUBMAP), s)
-        s = re.sub(r"\^\{([0-9+-]+)\}", lambda m: m.group(1).translate(SUPMAP), s)
-        s = re.sub(r"\^([0-9+-])", lambda m: m.group(1).translate(SUPMAP), s)
-        # 电荷普通写法 Fe3+ / CO32- -> 上标（避免界面下标化误转）
-        s = re.sub(r"(?<=[A-Za-z₀-₉)])(\d)([+-])(?![0-9A-Za-z])",
-                   lambda m: m.group(1).translate(SUPMAP) + m.group(2).translate(SUPMAP), s)
-        s = re.sub(r"(?<=[A-Za-z])([+-])(?=[\s，。；：、）)]|$)",
+        def sub_brace(m):
+            inner = m.group(1)
+            if re.fullmatch(r"[一-鿿]+", inner):
+                return m.group(0)  # _{正} 等保留基线偏移标记
+            return "".join(SUBLETTER.get(ch, ch.translate(SUBMAP))
+                           for ch in inner)
+        s = re.sub(r"_\{([^{}]+)\}", sub_brace, s)
+        s = re.sub(r"(?<=[A-Za-z)\]])_(\d)", lambda m: m.group(1).translate(SUBMAP), s)
+        s = s.replace("K_w", "Kw")
+        s = re.sub(r"(?<![A-Za-z])Ka([12])", lambda m: "Kₐ" + m.group(1).translate(SUBMAP), s)
+        s = re.sub(r"([A-Z])==([A-Z])", r"\1=\2", s)
+        s = re.sub(r"(?<=[A-Za-z])_A(?![A-Za-z])", "ₐ", s)
+        # 斜杠分数转横杠分数标记（手写式，渲染组件确认）
+        s = re.sub(r"(?<![\w/.])(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)"
+                   r"(?![\w/])", r"\\frac{\1}{\2}", s)
+        s = re.sub(r"(?<![\w/.])([a-z])\s*/\s*(\d+)(?![\w/])",
+                   r"\\frac{\1}{\2}", s)
+        s = re.sub(r"\^\{([0-9.+-]+)\}",
+                   lambda m: m.group(1).replace(".", "·").translate(SUPMAP), s)
+        s = re.sub(r"\^\{([0-9]+[+-])",
                    lambda m: m.group(1).translate(SUPMAP), s)
+        s = re.sub(r"\^([0-9+-])", lambda m: m.group(1).translate(SUPMAP), s)
+        # 电荷普通写法 -> 上标；多原子离子先行（NH4+→NH₄⁺、CO32-→CO₃²⁻），
+        # 再单元素离子（Fe3+→Fe³⁺），最后普通化学式数字下标。
+        def poly_charge(m):
+            base = re.sub(r"\d", lambda d: d.group(0).translate(SUBMAP),
+                          m.group(1))
+            return base + (m.group(2) + m.group(3)).translate(SUPMAP)
+        s = re.sub(r"(?<![A-Za-z0-9])(NH4|H3O|HCO3|HSO4|CO3|SO4|NO3|PO4|"
+                   r"CrO4|MnO4|ClO3|ClO4|OH)([23]?)([+-])(?![0-9A-Za-z])",
+                   poly_charge, s)
+        s = re.sub(r"(?<![A-Za-z0-9])(Fe|Al|Ca|Mg|Zn|Cu|Ba|Sr|Mn|Co|Ni|"
+                   r"Pb|Sn|Hg|Cr|Cd|Ga|In|Bi|Sb|Au|Pt|Pd|S|O)([23])([+-])"
+                   r"(?![0-9A-Za-z])",
+                   lambda m: m.group(1) + (m.group(2) + m.group(3))
+                   .translate(SUPMAP), s)
+        s = re.sub(r"(?<=\])([1-4])([+-])(?![0-9A-Za-z])",
+                   lambda m: (m.group(1) + m.group(2)).translate(SUPMAP), s)
+        s = subscript_plain_formulas(s)
+        s = re.sub(r"(?<=[A-Za-z₀-₉)])([+-])(?=[\s，。；：、）)]|$)",
+                   lambda m: m.group(1).translate(SUPMAP), s)
+        # 汉字语境半角标点转全角；含汉字括号组转全角括号
+        s = re.sub(r"([一-鿿]),", r"\1，", s)
+        s = re.sub(r"([一-鿿]);", r"\1；", s)
+        s = re.sub(r"([一-鿿]):", r"\1：", s)
+        s = re.sub(r"(?<=[A-Za-z₀-₉])\+(?=\()", " + ", s)
+        s = re.sub(r"\(([^()]*[一-鿿][^()]*)\)",
+                   lambda m: "（" + m.group(1).replace(",", "，") + "）", s)
         # 内部话术括注
         s = re.sub(r"[（(][^）)]*(?:原卷|独立复算|双验|预览|官方答案|自制|题干据|选项化学式据)[^）)]*[）)]", "", s)
         s = re.sub(r"(?:原参考答案对照|官方答案核对|自制复算|独立复算|双验一致|与原参考答案双验一致|与官方答案一致)[^。；：:]*[。；：:]?", "", s)
@@ -285,6 +378,13 @@ def main():
         # 独立成句的内部话术整句删除
         s = re.sub(r"[^。；]*(?:自制参考答案|原卷|官方答案|双验通过|独立复算一致|与原答案[^。；]*一致)[^。；]*[。；]", "", s)
         s = re.sub(r"自制参考答案[。；]?", "", s)
+        # 内部话术残留（原答案/官方参考答案/自制答案/复算一致/自做）
+        s = re.sub(r"官方参考答案\s*[A-D]\s*[。；，,]?", "", s)
+        s = re.sub(r"无原(?:参考)?答案[，,]?自(?:做并|解)[。；，,]?", "", s)
+        s = re.sub(r"自制答案[，；。]?", "", s)
+        s = re.sub(r"原答案\s*[A-D]\s*[，；。]?", "", s)
+        s = re.sub(r"[，；]?复算一致(?:（[^）]*）)?[。；]?", "。", s)
+        s = re.sub(r"。。+", "。", s)
         return s.strip(" ；;")
 
     # ---------- 质量门槛 ----------
@@ -312,7 +412,7 @@ def main():
         if len(ana) < 25:
             return "解析过短"
         blob = clean_text(stem + " ".join(opts) + ana)
-        if re.search(r"�|\\(?!frac\{)|□|_{2,}|预览截断|公式缺失|印刷错误", blob):
+        if re.search(r"�|\\(?!frac\{)|□|_{2,}|预览截断|公式缺失|印刷错误|印刷问题|疑为[^。；]*印刷", blob):
             return "乱码/LaTeX残留/印刷问题"
         if not re.search(r"双验|独立复算", ana + q.get("_paperNote", "")):
             return "无双验/独立复算标记(答案未核对)"
@@ -512,7 +612,7 @@ def main():
                 "sourceType": "题库",
                 "sourceRef": qid,
                 "source": f"{q['_pool']}题库精选",
-                "checkpoints": (q.get("checkpointTags") or [])[:4],
+                "checkpoints": [clean_text(x) for x in (q.get("checkpointTags") or [])[:4]],
                 "tags": (q.get("tags") or [])[:4],
                 "pitfalls": pitfalls_of(q, c),
                 "difficulty": difficulty_of(q),
@@ -569,21 +669,21 @@ def main():
         q = {
             "id": f"orig-{c['id']}-{n}",
             "kind": kind,
-            "stem": stem,
-            "options": options,
+            "stem": clean_text(stem),
+            "options": [clean_text(o) for o in options],
             "answerIndex": answer_index,
-            "answer": answer,
-            "analysis": analysis,
-            "steps": steps,
+            "answer": clean_text(answer),
+            "analysis": clean_text(analysis),
+            "steps": [clean_text(x) for x in steps],
             "substanceId": c["id"],
             "substanceIds": [c["id"]],
             "substances": [c["name"], c["formula"]],
             "sourceType": "原创",
             "sourceRef": "",
             "source": "原创题",
-            "checkpoints": checkpoints,
+            "checkpoints": [clean_text(x) for x in checkpoints],
             "tags": [c["category"], c["name"]],
-            "pitfalls": pitfalls,
+            "pitfalls": clean_text(pitfalls),
             "difficulty": difficulty,
             "figureSVG": "",
         }
@@ -999,16 +1099,16 @@ def main():
                     touched.add(c["id"])
 
     lines = []
-    lines.append("# 化境 ChemX 物质例题“真相关”重构报告（任务F）\n")
-    lines.append("基线：`chemx-ios-periodic-atom-1216 @5951345a`；本线只出 IPA 方向，"
-                 "不合 main、不出 IPA 包。\n")
+    lines.append("# 化境 ChemX 物质例题“真相关”重构报告（任务F，任务K集成重跑）\n")
+    lines.append("基线：D集成 fa8ec94f + E单质扩充（378物质/单质61）；"
+                 "任务K总集成重跑本生成器覆盖378物质，只出 IPA，不合 main。\n")
     lines.append("## 1. 现有 53 题审计\n")
     lines.append(f"- 53 题构成：iOS 内置精选 34 题（Questions.swift 硬编码）+ 安卓内置 19 题"
                  f"（chem-questions.json）；iOS 运行时只加载 34 题，53 题文件未进 iOS 包。")
     lines.append(f"- 逐题判定：真相关 {audit_counter['真相关']} 题、弱相关 "
                  f"{audit_counter['弱相关']} 题、无关 {audit_counter['无关']} 题"
                  f"（口径：题干核心考查该物质，换掉该物质题目不成立）。")
-    lines.append(f"- 53 题 substances/tags 能直达的物质约 {len(touched)}/342；其余物质在旧逻辑下"
+    lines.append(f"- 53 题 substances/tags 能直达的物质约 {len(touched)}/{len(compounds)}；其余物质在旧逻辑下"
                  f"只能靠类别标签弱匹配（score=5）或通用精选兜底，即与物质无关的题"
                  f"会出现在物质详情页——这是本次重构要消除的问题。")
     lines.append("- 重复同型：原电池 3 题、乙酸乙酯制备 3 题、合成氨平衡 3 题，"
@@ -1065,11 +1165,11 @@ def main():
     lines.append("- 每题带 substanceId/substanceIds、sourceType（题库/原创）、"
                  "sourceRef（题库题号）、checkpoints、difficulty、pitfalls。\n")
     lines.append("## 5. 未验证项与冲突点\n")
-    lines.append("- 未真机点验（选择题改为点选+提交后判分、物质页例题区、搜索）。"
-                 "未出 IPA。")
-    lines.append("- 与 E 线（新单质扩充）：本线覆盖现有 342（含单质 25）；新单质入 chem-data 后"
-                 "重跑本脚本即可按同一规则补题（substanceId 以新物质 id 为准）；"
-                 "若 E 线改动 chem-data.json 物质 id，本文件须重跑。")
+    lines.append("- 未真机点验（选择题点选+提交后判分、物质页例题区、搜索）；"
+                 "任务K出 IPA 后待 Victoria iPhone 点验，不称已验收。")
+    lines.append("- 与 E 线（新单质扩充）：任务K已在 E 合并后重跑本脚本，覆盖 378 物质"
+                 "（含单质 61，新36单质真相关例题补齐，重要单质≥3题）；"
+                 "substanceId 以 chem-data 物质 id 为准。")
     lines.append("- 与 D 集成线：本线新增 substance-examples.json 并注册 pbxproj/gen_pbxproj；"
                  "shared/安卓 chem-questions.json（53 题）未动，安卓例题仍为旧 53，"
                  "同步与否由集成线决策，避免两线互相覆盖。")

@@ -42,12 +42,15 @@ INTERNAL_KEYS = {
     "generatedFrom", "formulaNotation", "renderingNotes", "audit18",
     "logicSpec", "counts", "color", "colorZone", "source", "sources",
     "script", "themeId", "checkpointTags", "tags", "colorHex", "icon",
-    "sourceBase",
+    "sourceBase", "substanceId", "substanceIds", "sourceRef",
+    "sourceType", "figureSVG", "generatedBy", "action", "secondary",
+    "phenomenon", "grip", "equationIndex", "template", "scenePhenomenon",
     "image", "images", "figure", "figures", "asset", "assets",
 }
 
 RESOURCE_JSONS = ["chem-data.json", "industrial.json", "calc-topics.json",
-                  "exam-analysis.json", "diy-lab.json"]
+                  "exam-analysis.json", "diy-lab.json",
+                  "substance-examples.json", "step-choreography.json"]
 
 ELEMENTS = (
     "H|He|Li|Be|B|C|N|O|F|Ne|Na|Mg|Al|Si|P|S|Cl|Ar|K|Ca|Sc|Ti|V|Cr|Mn|"

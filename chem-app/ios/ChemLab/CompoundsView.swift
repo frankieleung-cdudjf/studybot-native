@@ -16,9 +16,11 @@ struct CompoundsView: View {
         return ["全部单质"] + Self.subgroupOrder.filter { present.contains($0) }
     }
 
-    init(initialQuery: String = "", initialCategory: String = "全部") {
+    init(initialQuery: String = "", initialCategory: String = "全部",
+         initialSubgroup: String = "全部单质") {
         _query = State(initialValue: initialQuery)
         _category = State(initialValue: initialCategory)
+        _subgroup = State(initialValue: initialSubgroup)
     }
 
     private var categories: [String] {

@@ -1176,6 +1176,61 @@ struct DiyBuildView: View {
     /// DIY 实验台聚焦槽位（托盘/光圈/幽灵轮廓同源，任务 H）
     @State private var focusedSlotId: String? = nil
 
+    /// 截图闸门预置态（仅 CI 启动参数传入）：building 已放一件 /
+    /// failed 选错后果演出 / running 搭对运行；正式入口恒为 nil。
+    init(item: Experiment, screenshotPreset: String? = nil) {
+        self.item = item
+        guard let preset = screenshotPreset else { return }
+        let cfg = Experiment3DCatalog.configs[item.id]
+            ?? ExperimentSceneConfig(
+                template: "testTube", phenomenon: "colorChange",
+                colorStart: 0x14B8A6, colorEnd: 0x0EA5E9,
+                particleLabel: "反应粒子", paramName: "温度",
+                paramUnit: "℃", paramMin: 20, paramMax: 100,
+                paramDefault: 40)
+        let slots: [DiySlot]
+        if let diy = DiyLabStore.data(for: item)?.diy, !diy.slots.isEmpty {
+            slots = diy.slots
+        } else {
+            slots = DiyFallback.build(for: item, config: cfg).slots
+        }
+        var picked: [String: String] = [:]
+        switch preset {
+        case "building":
+            if let first = slots.first,
+               let ok = first.options.first(where: { $0.correct }) {
+                picked[first.id] = ok.id
+            }
+            _selections = State(initialValue: picked)
+            _focusedSlotId = State(initialValue:
+                slots.dropFirst().first?.id ?? slots.first?.id)
+        case "failed":
+            for (i, slot) in slots.enumerated() {
+                let choice = i == 0
+                    ? (slot.options.first(where: { !$0.correct })
+                       ?? slot.options.first)
+                    : (slot.options.first(where: { $0.correct })
+                       ?? slot.options.first)
+                if let choice { picked[slot.id] = choice.id }
+            }
+            _selections = State(initialValue: picked)
+            _phase = State(initialValue: .failed)
+            _focusedSlotId = State(initialValue: slots.first?.id)
+        case "running":
+            for slot in slots {
+                if let ok = slot.options.first(where: { $0.correct })
+                    ?? slot.options.first {
+                    picked[slot.id] = ok.id
+                }
+            }
+            _selections = State(initialValue: picked)
+            _phase = State(initialValue: .running)
+            _progress = State(initialValue: 0.45)
+        default:
+            break
+        }
+    }
+
     private var config: ExperimentSceneConfig {
         Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
             template: "testTube", phenomenon: "colorChange",

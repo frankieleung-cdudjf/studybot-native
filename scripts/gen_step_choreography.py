@@ -16,6 +16,13 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+def zh_punct(t):
+    """用户可见解说半角标点转全角（文字扫描硬指标）。"""
+    t = (t.replace(", ", "，").replace(",", "，")
+         .replace("; ", "；").replace(";", "；"))
+    return re.sub(r"\(([^()]*[一-鿿][^()]*)\)", r"（\1）", t)
+
+
 ROOT = Path(__file__).resolve().parent.parent
 CHEM = ROOT / "chem-app/ios/ChemLab"
 DATA = CHEM / "Resources/chem-data.json"
@@ -336,11 +343,11 @@ def main():
             if action == "observeCompare":
                 generic.append(f"{exp['id']}#{i+1} {exp['name']}: {text}")
             steps.append({
-                "index": i, "text": text, "action": action,
+                "index": i, "text": zh_punct(text), "action": action,
                 "actionName": name, "secondary": sec,
-                "phenomenon": phen, "phenomenonName": PHENOMENA[phen],
-                "actor": actor_for(exp, action, text),
-                "grip": grip, "duration": dur, "caption": desc,
+                "phenomenon": phen, "phenomenonName": zh_punct(PHENOMENA[phen]),
+                "actor": zh_punct(actor_for(exp, action, text)),
+                "grip": grip, "duration": dur, "caption": zh_punct(desc),
                 "equationIndex": eq_idx,
             })
             total_steps += 1
@@ -361,7 +368,7 @@ def main():
         "experimentCount": len(out_exps), "stepCount": total_steps,
         "actionLibrary": [
             {"id": k, "name": v[0], "duration": v[1], "grip": v[2],
-             "caption": v[3], "usedSteps": action_use.get(k, 0)}
+             "caption": zh_punct(v[3]), "usedSteps": action_use.get(k, 0)}
             for k, v in ACTIONS.items()],
         "experiments": out_exps,
     }

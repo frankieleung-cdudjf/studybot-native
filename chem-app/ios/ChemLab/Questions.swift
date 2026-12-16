@@ -688,6 +688,13 @@ struct QuestionCardView: View {
     @State private var selected: Int? = nil
     @State private var revealed = false
 
+    init(question: ChemQuestion, presetSelected: Int? = nil,
+         presetRevealed: Bool = false) {
+        self.question = question
+        _selected = State(initialValue: presetSelected)
+        _revealed = State(initialValue: presetRevealed)
+    }
+
     private var letters: [String] { ["A", "B", "C", "D", "E", "F", "G", "H"] }
 
     var body: some View {

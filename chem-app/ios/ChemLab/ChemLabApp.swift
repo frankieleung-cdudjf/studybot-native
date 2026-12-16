@@ -104,9 +104,100 @@ struct ChemLabApp: App {
 struct ScreenshotRootView: View {
     var page: String
     var z: Int
+    @EnvironmentObject private var store: DataStore
+
+    private func compound(_ id: String) -> Compound? {
+        store.data.compounds.first { $0.id == id }
+    }
+    private func experiment(_ id: String) -> Experiment? {
+        store.data.experiments.first { $0.id == id }
+    }
 
     var body: some View {
         switch page {
+        // 任务K超级集成关键页：单质专区/新单质详情/例题判分/
+        // DIY台面三态/步骤动画演中帧（均独立导航栈，无底部Tab，
+        // 与真机推入差别在闸门报告明说）
+        case "singles":
+            NavigationStack {
+                CompoundsView(initialCategory: "单质")
+            }
+        case "singles-transition":
+            NavigationStack {
+                CompoundsView(initialCategory: "单质",
+                              initialSubgroup: "过渡金属")
+            }
+        case "single-li":
+            NavigationStack {
+                if let item = compound("cmp-0343") {
+                    SubstanceCenterView(item: item)
+                } else { CompoundsView(initialCategory: "单质") }
+            }
+        case "single-se":
+            NavigationStack {
+                if let item = compound("cmp-0374") {
+                    SubstanceCenterView(item: item)
+                } else { CompoundsView(initialCategory: "单质") }
+            }
+        case "example-judged":
+            NavigationStack {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        Text("物质例题 · 提交判分（铬）")
+                            .font(.headline)
+                        if let item = compound("cmp-0351"),
+                           let q = QuestionStore.shared
+                               .forSubstance(item).first {
+                            QuestionCardView(
+                                question: q,
+                                presetSelected:
+                                    ((q.answerIndex ?? 0) + 1)
+                                    % max(q.options.count, 1),
+                                presetRevealed: true)
+                        } else {
+                            Text("例题数据未载入")
+                        }
+                    }
+                    .padding(16)
+                }
+                .pageBackground()
+                .navigationTitle("例题判分")
+                .navigationBarTitleDisplayMode(.inline)
+            }
+        case "diy-build", "diy-fail", "diy-success":
+            NavigationStack {
+                if let item = experiment("exp-0027") {
+                    DiyBuildView(
+                        item: item,
+                        screenshotPreset: page == "diy-build"
+                            ? "building"
+                            : (page == "diy-fail" ? "failed" : "running"))
+                } else { RootView() }
+            }
+        case "step-pour":
+            NavigationStack {
+                if let item = experiment("exp-0011") {
+                    Experiment3DView(item: item, screenshotStep: 0)
+                } else { RootView() }
+            }
+        case "step-ignite":
+            NavigationStack {
+                if let item = experiment("exp-0004") {
+                    Experiment3DView(item: item, screenshotStep: 1)
+                } else { RootView() }
+            }
+        case "step-drop":
+            NavigationStack {
+                if let item = experiment("exp-0010") {
+                    Experiment3DView(item: item, screenshotStep: 1)
+                } else { RootView() }
+            }
+        case "step-filter":
+            NavigationStack {
+                if let item = experiment("exp-0018") {
+                    Experiment3DView(item: item, screenshotStep: 0)
+                } else { RootView() }
+            }
         case "periodic":
             NavigationStack { PeriodicTableView() }
         case "hall-shell":

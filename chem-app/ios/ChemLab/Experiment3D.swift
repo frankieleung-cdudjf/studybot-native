@@ -141,6 +141,30 @@ struct Experiment3DView: View {
     @State private var wireConnected = true
     @State private var fastForward = false
 
+    /// 截图闸门预置步（仅 CI 启动参数传入）：停在该步演中帧
+    /// （步内 55%）供截图核查动作姿态；正式入口恒为 nil。
+    init(item: Experiment,
+         configOverride: ExperimentSceneConfig? = nil,
+         screenshotStep: Int? = nil) {
+        self.item = item
+        self.configOverride = configOverride
+        guard let screenshotStep else { return }
+        let cfg = configOverride ?? Experiment3DCatalog.configs[item.id]
+            ?? ExperimentSceneConfig(
+                template: "testTube", phenomenon: "colorChange",
+                colorStart: 0x14B8A6, colorEnd: 0x0EA5E9,
+                particleLabel: "反应粒子", paramName: "温度",
+                paramUnit: "℃", paramMin: 20, paramMax: 100,
+                paramDefault: 40)
+        let choreo = StepChoreographyStore.choreography(
+            for: item, config: cfg)
+        let clamped = min(max(screenshotStep, 0),
+                          max(choreo.steps.count - 1, 0))
+        _step = State(initialValue: clamped)
+        _progress = State(initialValue:
+            choreo.progress(forStep: clamped, at: 0.55))
+    }
+
     private var config: ExperimentSceneConfig {
         configOverride ?? Experiment3DCatalog.configs[item.id] ?? ExperimentSceneConfig(
             template: "testTube", phenomenon: "colorChange", colorStart: 0x14B8A6, colorEnd: 0x0EA5E9,
