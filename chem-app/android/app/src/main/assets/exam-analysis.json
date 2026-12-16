@@ -11,7 +11,7 @@
   {
    "type": "方程式书写",
    "question": "写出除去粗盐中MgCl₂、Na₂SO₄、CaCl₂的离子方程式。",
-   "answer": "Mg²⁺＋2OH⁻＝Mg(OH)₂↓；Ba²⁺＋SO₄²⁻＝BaSO₄↓；Ca²⁺＋CO₃²⁻＝CaCO₃↓，过量Ba²⁺同样与CO₃²⁻生成BaCO₃↓。",
+   "answer": "Mg²⁺+2OH⁻=Mg(OH)₂↓；Ba²⁺+SO₄²⁻=BaSO₄↓；Ca²⁺+CO₃²⁻=CaCO₃↓，过量Ba²⁺同样与CO₃²⁻生成BaCO₃↓。",
    "principle": "难溶氢氧化物与难溶盐沉淀使杂质离子离开溶液，过滤后除去。",
    "pitfall": "Mg(OH)₂的OH⁻系数2易漏；BaCO₃虽溶于酸但在本步确为沉淀，不能写成不反应。",
    "variant": "若粗盐含K⁺能否用沉淀法除去？钾盐多易溶，常规沉淀法不能除K⁺。"
@@ -27,7 +27,7 @@
   {
    "type": "现象解释",
    "question": "最后滴加稀盐酸至不再冒气泡，气泡来自什么？为何以此为终点？",
-   "answer": "过量Na₂CO₃与盐酸反应生成CO₂，CO₃²⁻＋2H⁺＝CO₂↑＋H₂O；气泡停止说明CO₃²⁻基本除尽，同时过量NaOH也被中和。",
+   "answer": "过量Na₂CO₃与盐酸反应生成CO₂，CO₃²⁻+2H⁺=CO₂↑+H₂O；气泡停止说明CO₃²⁻基本除尽，同时过量NaOH也被中和。",
    "principle": "盐酸把CO₃²⁻和OH⁻转化为易挥发或无害物质，蒸发时多余HCl挥发。",
    "pitfall": "不能用过量硫酸代替盐酸除碳酸根，否则重新引入SO₄²⁻；也不能先加盐酸再过滤沉淀。",
    "variant": "盐酸稍过量为何不影响精盐纯度？蒸发加热时HCl挥发逸出。"
@@ -53,8 +53,8 @@
   {
    "type": "计算",
    "question": "配制100 mL 1.00 mol·L⁻¹ NaCl溶液需称取NaCl多少克？",
-   "answer": "n＝1.00 mol·L⁻¹×0.100 L＝0.100 mol，m＝0.100 mol×58.5 g·mol⁻¹＝5.85 g。",
-   "principle": "由c＝n÷V先求物质的量，再用摩尔质量换算质量，体积必须换成升。",
+   "answer": "n=1.00 mol·L⁻¹×0.100 L=0.100 mol，m=0.100 mol×58.5 g·mol⁻¹=5.85 g。",
+   "principle": "由c=n÷V先求物质的量，再用摩尔质量换算质量，体积必须换成升。",
    "pitfall": "把100 mL直接代入不换算，或用溶剂体积代替溶液体积。",
    "variant": "改配250 mL 0.50 mol·L⁻¹需多少克？0.125 mol，即7.31 g。"
   },
@@ -104,17 +104,17 @@
    "type": "现象解释",
    "question": "钠投入水中“浮、熔、游、响、红”各说明什么？",
    "answer": "浮说明钠密度小于水；熔成小球说明反应放热且钠熔点低；游动是生成H₂推动；嘶嘶响是气体逸出与反应剧烈；酚酞变红说明生成NaOH显碱性。",
-   "principle": "现象与性质一一对应：2Na＋2H₂O＝2NaOH＋H₂↑。",
+   "principle": "现象与性质一一对应：2Na+2H₂O=2NaOH+H₂↑。",
    "pitfall": "把“熔”误答成钠溶于水；熔是熔化成液态小球，溶解是另一概念。",
    "variant": "钠与乙醇反应为何较水缓和？乙醇羟基氢活泼性弱于水，放出H₂较慢。"
   },
   {
    "type": "方程式书写",
    "question": "写出钠与水反应的化学方程式并标出电子转移方向。",
-   "answer": "2Na＋2H₂O＝2NaOH＋H₂↑；Na失电子被氧化，H₂O中氢得电子被还原，2 mol Na转移2 mol电子。",
-   "principle": "钠是强还原剂，水中＋1价氢被还原为0价H₂。",
-   "pitfall": "漏配平写成Na＋H₂O＝NaOH＋H₂；H₂系数应为1而Na、H₂O、NaOH均为2。",
-   "variant": "钠投入稀盐酸先与谁反应？直接与H⁺反应更剧烈，2Na＋2HCl＝2NaCl＋H₂↑。"
+   "answer": "2Na+2H₂O=2NaOH+H₂↑；Na失电子被氧化，H₂O中氢得电子被还原，2 mol Na转移2 mol电子。",
+   "principle": "钠是强还原剂，水中+1价氢被还原为0价H₂。",
+   "pitfall": "漏配平写成Na+H₂O=NaOH+H₂；H₂系数应为1而Na、H₂O、NaOH均为2。",
+   "variant": "钠投入稀盐酸先与谁反应？直接与H⁺反应更剧烈，2Na+2HCl=2NaCl+H₂↑。"
   },
   {
    "type": "安全与环保",
@@ -143,7 +143,7 @@
   {
    "type": "计算",
    "question": "0.46 g钠与足量水反应生成H₂在标准状况下体积多少？",
-   "answer": "n(Na)＝0.46 g÷23 g·mol⁻¹＝0.020 mol，由方程式n(H₂)＝0.010 mol，体积为0.224 L。",
+   "answer": "n(Na)=0.46 g÷23 g·mol⁻¹=0.020 mol，由方程式n(H₂)=0.010 mol，体积为0.224 L。",
    "principle": "2 mol Na生成1 mol H₂，气体体积用22.4 L·mol⁻¹且须注明标准状况。",
    "pitfall": "误以为1 mol Na生成1 mol H₂，结果翻倍。",
    "variant": "同质量钠与足量盐酸生成H₂量是否相同？相同，均为每2 mol Na生成1 mol H₂。"
@@ -154,17 +154,17 @@
    "type": "现象解释",
    "question": "钠在坩埚中加热熔化、黄色火焰、淡黄色固体分别对应什么？",
    "answer": "熔化说明钠熔点低；黄色火焰是钠元素焰色；淡黄色固体是Na₂O₂。",
-   "principle": "加热燃烧：2Na＋O₂=△=Na₂O₂，产物颜色是鉴别关键。",
+   "principle": "加热燃烧：2Na+O₂=△=Na₂O₂，产物颜色是鉴别关键。",
    "pitfall": "把淡黄色固体答成Na₂O；Na₂O是白色，常温缓慢氧化生成。",
-   "variant": "钠切开后表面迅速变暗生成什么？白色Na₂O，4Na＋O₂＝2Na₂O。"
+   "variant": "钠切开后表面迅速变暗生成什么？白色Na₂O，4Na+O₂=2Na₂O。"
   },
   {
    "type": "方程式书写",
    "question": "对比写出钠常温氧化与加热燃烧的方程式。",
-   "answer": "常温4Na＋O₂＝2Na₂O；加热2Na＋O₂=△=Na₂O₂。",
-   "principle": "温度不同产物不同，过氧化钠中氧为－1价。",
-   "pitfall": "两式都写成Na₂O或漏△条件；Na₂O₂中钠仍为＋1价。",
-   "variant": "Na₂O₂与水反应方程式？2Na₂O₂＋2H₂O＝4NaOH＋O₂↑。"
+   "answer": "常温4Na+O₂=2Na₂O；加热2Na+O₂=△=Na₂O₂。",
+   "principle": "温度不同产物不同，过氧化钠中氧为−1价。",
+   "pitfall": "两式都写成Na₂O或漏△条件；Na₂O₂中钠仍为+1价。",
+   "variant": "Na₂O₂与水反应方程式？2Na₂O₂+2H₂O=4NaOH+O₂↑。"
   },
   {
    "type": "仪器作用",
@@ -185,10 +185,10 @@
   {
    "type": "计算",
    "question": "2.3 g钠完全燃烧生成Na₂O₂质量多少？转移电子多少摩尔？",
-   "answer": "n(Na)＝0.10 mol，n(Na₂O₂)＝0.050 mol，质量0.050 mol×78 g·mol⁻¹＝3.9 g；每摩尔Na失1 mol电子，共0.10 mol。",
+   "answer": "n(Na)=0.10 mol，n(Na₂O₂)=0.050 mol，质量0.050 mol×78 g·mol⁻¹=3.9 g；每摩尔Na失1 mol电子，共0.10 mol。",
    "principle": "由2Na到Na₂O₂的计量关系求产物，电子数只看钠价态变化。",
    "pitfall": "误算Na₂O₂摩尔质量为62 g·mol⁻¹，那是Na₂O。",
-   "variant": "2.3 g钠常温氧化成Na₂O质量多少？0.050 mol×62 g·mol⁻¹＝3.1 g。"
+   "variant": "2.3 g钠常温氧化成Na₂O质量多少？0.050 mol×62 g·mol⁻¹=3.1 g。"
   },
   {
    "type": "装置评价与改进",
@@ -253,8 +253,8 @@
   {
    "type": "方程式书写",
    "question": "写出实验室制Cl₂的方程式，并指出浓盐酸的两个作用。",
-   "answer": "MnO₂＋4HCl(浓)=△=MnCl₂＋Cl₂↑＋2H₂O；浓盐酸既作还原剂被氧化为Cl₂，又作酸提供H⁺生成MnCl₂和水。",
-   "principle": "Mn由＋4价降为＋2价，4 mol HCl中只有2 mol被氧化。",
+   "answer": "MnO₂+4HCl(浓)=△=MnCl₂+Cl₂↑+2H₂O；浓盐酸既作还原剂被氧化为Cl₂，又作酸提供H⁺生成MnCl₂和水。",
+   "principle": "Mn由+4价降为+2价，4 mol HCl中只有2 mol被氧化。",
    "pitfall": "漏写“浓”和△；稀盐酸与MnO₂加热不产生Cl₂。",
    "variant": "若改用KMnO₄与浓盐酸制Cl₂是否需加热？常温即可，氧化性更强。"
   },
@@ -278,14 +278,14 @@
    "type": "现象解释",
    "question": "湿润有色布条在Cl₂中褪色、干燥布条不褪色，说明什么？",
    "answer": "漂白作用来自Cl₂与水生成的HClO，而非Cl₂本身；干燥条件下无HClO生成。",
-   "principle": "Cl₂＋H₂O⇌HCl＋HClO，HClO强氧化性漂白。",
+   "principle": "Cl₂+H₂O⇌HCl+HClO，HClO强氧化性漂白。",
    "pitfall": "把漂白性归于Cl₂分子本身，是氯水成分题核心误区。",
    "variant": "Cl₂通入紫色石蕊溶液现象？先变红后褪色，酸性使变红、HClO漂白。"
   },
   {
    "type": "计算",
    "question": "用8.7 g MnO₂与足量浓盐酸反应，理论生成Cl₂多少升标准状况？被氧化的HCl多少摩尔？",
-   "answer": "n(MnO₂)＝8.7 g÷87 g·mol⁻¹＝0.10 mol，生成Cl₂ 0.10 mol即2.24 L；被氧化HCl为0.20 mol。",
+   "answer": "n(MnO₂)=8.7 g÷87 g·mol⁻¹=0.10 mol，生成Cl₂ 0.10 mol即2.24 L；被氧化HCl为0.20 mol。",
    "principle": "MnO₂与Cl₂计量比1比1，被氧化HCl与Cl₂计量比2比1。",
    "pitfall": "把参加反应的0.40 mol HCl全部算作被氧化。",
    "variant": "实际产量常低于理论值原因？浓盐酸变稀后反应停止、Cl₂溶解和泄漏损失。"
@@ -293,7 +293,7 @@
   {
    "type": "安全与环保",
    "question": "制氯气为何必须在通风橱中并设尾气吸收？多余Cl₂如何处理？",
-   "answer": "Cl₂剧毒刺激呼吸道，尾气通入NaOH溶液发生Cl₂＋2NaOH＝NaCl＋NaClO＋H₂O被吸收；集气瓶多余气体也不能直接排放。",
+   "answer": "Cl₂剧毒刺激呼吸道，尾气通入NaOH溶液发生Cl₂+2NaOH=NaCl+NaClO+H₂O被吸收；集气瓶多余气体也不能直接排放。",
    "principle": "有毒气体全程密闭、吸收后排放是环保底线。",
    "pitfall": "用NaOH吸收时导管口若浸入过深且气体吸收快可能倒吸，应注意防倒吸。",
    "variant": "尾气吸收能否用澄清石灰水？浓度低吸收不完全，工业制漂白粉才用石灰乳。"
@@ -311,7 +311,7 @@
   {
    "type": "方程式书写",
    "question": "写出Cl₂溶于水及HClO漂白原理的方程式。",
-   "answer": "Cl₂＋H₂O⇌H⁺＋Cl⁻＋HClO；HClO强氧化性破坏有色物质结构使其褪色，本身被还原为Cl⁻。",
+   "answer": "Cl₂+H₂O⇌H⁺+Cl⁻+HClO；HClO强氧化性破坏有色物质结构使其褪色，本身被还原为Cl⁻。",
    "principle": "氯水是混合物，含Cl₂、H₂O、HClO、H⁺、Cl⁻、ClO⁻及少量OH⁻。",
    "pitfall": "把Cl₂与水反应写成不可逆且生成HCl分子式漏可逆号。",
    "variant": "久置氯水成分接近什么？HClO分解后主要为稀盐酸。"
@@ -353,7 +353,7 @@
   {
    "type": "方程式书写",
    "question": "写出HClO光照分解方程式，并说明氯水酸性、漂白性如何变化。",
-   "answer": "2HClO=光照=2HCl＋O₂↑；HCl增多使pH减小酸性增强，HClO减少使漂白性减弱直至消失。",
+   "answer": "2HClO=光照=2HCl+O₂↑；HCl增多使pH减小酸性增强，HClO减少使漂白性减弱直至消失。",
    "principle": "分解把弱酸HClO转化为强酸HCl，氧化性成分被消耗。",
    "pitfall": "把产物写成Cl₂和H₂O；光照分解放出的是O₂。",
    "variant": "久置氯水加入AgNO₃现象？生成白色AgCl沉淀，Cl⁻增多。"
@@ -403,10 +403,10 @@
   {
    "type": "方程式书写",
    "question": "写出铁与水蒸气高温反应的方程式。",
-   "answer": "3Fe＋4H₂O(g)=高温=Fe₃O₄＋4H₂。",
+   "answer": "3Fe+4H₂O(g)=高温=Fe₃O₄+4H₂。",
    "principle": "铁在高温下被水蒸气氧化为Fe₃O₄，水中氢被还原为H₂。",
    "pitfall": "产物写成Fe₂O₃或FeO；与水蒸气反应特征产物是Fe₃O₄，水须标气态。",
-   "variant": "铁与盐酸反应产物为何是FeCl₂而非FeCl₃？H⁺氧化性弱，只把Fe氧化到＋2价。"
+   "variant": "铁与盐酸反应产物为何是FeCl₂而非FeCl₃？H⁺氧化性弱，只把Fe氧化到+2价。"
   },
   {
    "type": "仪器作用",
@@ -430,15 +430,15 @@
    "answer": "黑色磁性固体是Fe₃O₄；爆鸣说明生成可燃气体H₂。",
    "principle": "产物双证据：固体磁性加气体可燃性共同锁定方程式。",
    "pitfall": "把黑色固体答成铁粉本身；铁粉也磁性但反应后为Fe₃O₄，需结合H₂生成判断。",
-   "variant": "Fe₃O₄中铁的价态如何？含＋2价和＋3价，可看作FeO·Fe₂O₃。"
+   "variant": "Fe₃O₄中铁的价态如何？含+2价和+3价，可看作FeO·Fe₂O₃。"
   },
   {
    "type": "计算",
    "question": "16.8 g铁粉与足量水蒸气完全反应生成H₂标准状况体积多少？",
-   "answer": "n(Fe)＝16.8 g÷56 g·mol⁻¹＝0.30 mol，由3Fe生成4H₂得n(H₂)＝0.40 mol，体积8.96 L。",
+   "answer": "n(Fe)=16.8 g÷56 g·mol⁻¹=0.30 mol，由3Fe生成4H₂得n(H₂)=0.40 mol，体积8.96 L。",
    "principle": "按3比4计量比换算。",
    "pitfall": "误按1比1得6.72 L。",
-   "variant": "生成Fe₃O₄质量多少？0.10 mol×232 g·mol⁻¹＝23.2 g。"
+   "variant": "生成Fe₃O₄质量多少？0.10 mol×232 g·mol⁻¹=23.2 g。"
   },
   {
    "type": "安全与环保",
@@ -454,17 +454,17 @@
    "type": "现象解释",
    "question": "白色沉淀变灰绿色最终红褐色，各阶段物质是什么？",
    "answer": "白色是Fe(OH)₂，灰绿色是氧化中间产物，最终红褐色是Fe(OH)₃。",
-   "principle": "4Fe(OH)₂＋O₂＋2H₂O＝4Fe(OH)₃，＋2价铁被空气氧化。",
+   "principle": "4Fe(OH)₂+O₂+2H₂O=4Fe(OH)₃，+2价铁被空气氧化。",
    "pitfall": "把灰绿色答成Fe(OH)₂本身颜色；纯Fe(OH)₂为白色。",
    "variant": "Fe(OH)₃受热分解产物？Fe₂O₃和水。"
   },
   {
    "type": "方程式书写",
    "question": "写出制备Fe(OH)₂及被氧化的方程式。",
-   "answer": "FeSO₄＋2NaOH＝Fe(OH)₂↓＋Na₂SO₄；4Fe(OH)₂＋O₂＋2H₂O＝4Fe(OH)₃。",
-   "principle": "复分解生成沉淀，氧化反应中O₂得电子、Fe由＋2升＋3。",
+   "answer": "FeSO₄+2NaOH=Fe(OH)₂↓+Na₂SO₄；4Fe(OH)₂+O₂+2H₂O=4Fe(OH)₃。",
+   "principle": "复分解生成沉淀，氧化反应中O₂得电子、Fe由+2升+3。",
    "pitfall": "氧化方程式漏H₂O导致氢氧不平。",
-   "variant": "用FeCl₂与NaOH制备离子方程式？Fe²⁺＋2OH⁻＝Fe(OH)₂↓。"
+   "variant": "用FeCl₂与NaOH制备离子方程式？Fe²⁺+2OH⁻=Fe(OH)₂↓。"
   },
   {
    "type": "仪器作用",
@@ -511,7 +511,7 @@
   {
    "type": "方程式书写",
    "question": "写出Fe²⁺被氯水氧化、Fe³⁺被铁粉还原的离子方程式。",
-   "answer": "2Fe²⁺＋Cl₂＝2Fe³⁺＋2Cl⁻；2Fe³⁺＋Fe＝3Fe²⁺。",
+   "answer": "2Fe²⁺+Cl₂=2Fe³⁺+2Cl⁻；2Fe³⁺+Fe=3Fe²⁺。",
    "principle": "氧化剂使铁价态升高，还原剂使价态降低，构成铁三角。",
    "pitfall": "铁粉还原Fe³⁺方程式漏系数，Fe²⁺应为3。",
    "variant": "Fe²⁺被酸性KMnO₄氧化方程式中Mn产物？Mn²⁺，溶液紫色褪去。"
@@ -553,10 +553,10 @@
   {
    "type": "方程式书写",
    "question": "写出铝与NaOH溶液、与稀盐酸反应的方程式。",
-   "answer": "2Al＋2NaOH＋2H₂O＝2NaAlO₂＋3H₂↑；2Al＋6HCl＝2AlCl₃＋3H₂↑。",
-   "principle": "铝与碱反应实际是与水反应、NaOH溶解产物，铝被氧化为＋3价。",
-   "pitfall": "铝与碱方程式漏H₂O；产物NaAlO₂中铝为＋3价。",
-   "variant": "铝与NaOH反应离子方程式？2Al＋2OH⁻＋2H₂O＝2AlO₂⁻＋3H₂↑。"
+   "answer": "2Al+2NaOH+2H₂O=2NaAlO₂+3H₂↑；2Al+6HCl=2AlCl₃+3H₂↑。",
+   "principle": "铝与碱反应实际是与水反应、NaOH溶解产物，铝被氧化为+3价。",
+   "pitfall": "铝与碱方程式漏H₂O；产物NaAlO₂中铝为+3价。",
+   "variant": "铝与NaOH反应离子方程式？2Al+2OH⁻+2H₂O=2AlO₂⁻+3H₂↑。"
   },
   {
    "type": "现象解释",
@@ -577,7 +577,7 @@
   {
    "type": "计算",
    "question": "2.7 g铝分别与足量盐酸、足量NaOH反应生成H₂物质的量各多少？",
-   "answer": "n(Al)＝0.10 mol，两反应均2Al生成3H₂，故H₂均为0.15 mol，标准状况3.36 L。",
+   "answer": "n(Al)=0.10 mol，两反应均2Al生成3H₂，故H₂均为0.15 mol，标准状况3.36 L。",
    "principle": "铝失3电子，生成H₂量只取决于铝的物质的量，与酸碱无关。",
    "pitfall": "误以为与碱反应H₂量不同；电子守恒决定相同。",
    "variant": "等物质的量铝与镁与盐酸放H₂谁多？铝每摩尔放1.5 mol，镁放1 mol，铝多。"
@@ -606,13 +606,13 @@
    "answer": "Al(OH)₃既与强酸又与强碱反应，是两性氢氧化物；氨水碱性弱不能溶解它。",
    "principle": "两性指与强酸强碱都反应生成盐和水。",
    "pitfall": "把不溶于氨水误判为不与碱反应；关键是碱的强弱。",
-   "variant": "Al₂O₃两性方程式？Al₂O₃＋6HCl＝2AlCl₃＋3H₂O，Al₂O₃＋2NaOH＝2NaAlO₂＋H₂O。"
+   "variant": "Al₂O₃两性方程式？Al₂O₃+6HCl=2AlCl₃+3H₂O，Al₂O₃+2NaOH=2NaAlO₂+H₂O。"
   },
   {
    "type": "方程式书写",
    "question": "写出Al(OH)₃与盐酸、与NaOH反应的方程式。",
-   "answer": "Al(OH)₃＋3HCl＝AlCl₃＋3H₂O；Al(OH)₃＋NaOH＝NaAlO₂＋2H₂O。",
-   "principle": "酸中Al(OH)₃表现碱性，碱中表现酸性，产物铝均为＋3价。",
+   "answer": "Al(OH)₃+3HCl=AlCl₃+3H₂O；Al(OH)₃+NaOH=NaAlO₂+2H₂O。",
+   "principle": "酸中Al(OH)₃表现碱性，碱中表现酸性，产物铝均为+3价。",
    "pitfall": "与NaOH产物写成Al(OH)₄⁻时须注意体系，高中常用NaAlO₂加水形式。",
    "variant": "AlCl₃加过量NaOH先沉淀后溶解的离子方程式分两步写。"
   },
@@ -627,7 +627,7 @@
   {
    "type": "计算",
    "question": "向含0.10 mol AlCl₃的溶液逐滴加NaOH，沉淀最大时消耗NaOH多少？沉淀刚溶解时共消耗多少？",
-   "answer": "Al³⁺＋3OH⁻＝Al(OH)₃↓，最大沉淀耗0.30 mol；再溶解耗0.10 mol，共0.40 mol。",
+   "answer": "Al³⁺+3OH⁻=Al(OH)₃↓，最大沉淀耗0.30 mol；再溶解耗0.10 mol，共0.40 mol。",
    "principle": "铝盐与强碱分段反应，图像有上升平台下降三段。",
    "pitfall": "把溶解阶段OH⁻系数算成3，结果偏大。",
    "variant": "若改加氨水沉淀最大耗氨水多少？0.30 mol，过量沉淀不消失。"
@@ -653,10 +653,10 @@
   {
    "type": "方程式书写",
    "question": "写出铝热反应方程式并指出氧化剂还原剂。",
-   "answer": "2Al＋Fe₂O₃=高温=Al₂O₃＋2Fe；Al是还原剂，Fe₂O₃是氧化剂。",
+   "answer": "2Al+Fe₂O₃=高温=Al₂O₃+2Fe；Al是还原剂，Fe₂O₃是氧化剂。",
    "principle": "铝夺氧能力强，放热使铁熔化。",
    "pitfall": "漏高温条件；产物铁为熔融态不能写沉淀符号。",
-   "variant": "铝热法炼铬方程式？2Al＋Cr₂O₃=高温=Al₂O₃＋2Cr。"
+   "variant": "铝热法炼铬方程式？2Al+Cr₂O₃=高温=Al₂O₃+2Cr。"
   },
   {
    "type": "仪器作用",
@@ -677,7 +677,7 @@
   {
    "type": "计算",
    "question": "5.4 g铝与足量Fe₂O₃铝热反应生成铁多少克？",
-   "answer": "n(Al)＝0.20 mol，由2Al生成2Fe得n(Fe)＝0.20 mol，质量11.2 g。",
+   "answer": "n(Al)=0.20 mol，由2Al生成2Fe得n(Fe)=0.20 mol，质量11.2 g。",
    "principle": "铝与铁计量比1比1。",
    "pitfall": "误用Fe₂O₃摩尔质量算铁质量。",
    "variant": "转移电子多少摩尔？铝每摩尔失3 mol电子，共0.60 mol。"
@@ -711,7 +711,7 @@
   {
    "type": "方程式书写",
    "question": "写出NaHCO₃受热分解及两者与盐酸反应的方程式。",
-   "answer": "2NaHCO₃=△=Na₂CO₃＋CO₂↑＋H₂O；Na₂CO₃＋2HCl＝2NaCl＋CO₂↑＋H₂O；NaHCO₃＋HCl＝NaCl＋CO₂↑＋H₂O。",
+   "answer": "2NaHCO₃=△=Na₂CO₃+CO₂↑+H₂O；Na₂CO₃+2HCl=2NaCl+CO₂↑+H₂O；NaHCO₃+HCl=NaCl+CO₂↑+H₂O。",
    "principle": "碳酸氢盐热不稳定，碳酸盐与酸分步经HCO₃⁻。",
    "pitfall": "NaHCO₃分解漏系数2和H₂O。",
    "variant": "Na₂CO₃与少量盐酸反应产物？NaHCO₃和NaCl，无气泡。"
@@ -903,7 +903,7 @@
   {
    "type": "计算",
    "question": "称取胆矾2.50 g加热恒重后得无水CuSO₄ 1.60 g，求结晶水数目。",
-   "answer": "失水0.90 g即0.050 mol，无水CuSO₄ 1.60 g÷160 g·mol⁻¹＝0.010 mol，水与硫酸铜物质的量比5比1，化学式CuSO₄·5H₂O。",
+   "answer": "失水0.90 g即0.050 mol，无水CuSO₄ 1.60 g÷160 g·mol⁻¹=0.010 mol，水与硫酸铜物质的量比5比1，化学式CuSO₄·5H₂O。",
    "principle": "由失水质量和无水盐质量分别换算物质的量求比值。",
    "pitfall": "用质量比0.90比1.60直接当分子数比。",
    "variant": "胆矾摩尔质量多少？250 g·mol⁻¹。"
@@ -953,8 +953,8 @@
   {
    "type": "计算",
    "question": "50 mL 0.50 mol·L⁻¹盐酸与50 mL 0.55 mol·L⁻¹ NaOH混合，温度升高3.4 ℃，估算中和热。",
-   "answer": "生成水0.025 mol，溶液总质量约100 g，Q＝4.18 J·g⁻¹·℃⁻¹×100 g×3.4 ℃≈1.42 kJ，中和热约1.42 kJ÷0.025 mol＝56.8 kJ·mol⁻¹。",
-   "principle": "先由限制试剂盐酸求生成水物质的量，再用Q＝cmΔT。",
+   "answer": "生成水0.025 mol，溶液总质量约100 g，Q=4.18 J·g⁻¹·℃⁻¹×100 g×3.4 ℃≈1.42 kJ，中和热约1.42 kJ÷0.025 mol=56.8 kJ·mol⁻¹。",
+   "principle": "先由限制试剂盐酸求生成水物质的量，再用Q=cmΔT。",
    "pitfall": "用NaOH物质的量0.0275 mol作生成水量，忽略过量。",
    "variant": "理论中和热57.3 kJ·mol⁻¹指什么？强酸强碱稀溶液生成1 mol水放热。"
   },
@@ -979,13 +979,13 @@
    "question": "热量散失、用弱酸代替盐酸、酸碱量取偏少，结果如何偏？",
    "answer": "散失使温升偏小中和热偏低；弱酸电离吸热结果偏低；量取偏少生成水少而计算仍按理论量，结果偏低。",
    "principle": "中和热数值偏低是散热和不完全反应的共同方向。",
-   "pitfall": "把中和热写成正值；放热反应焓变为负，约－57.3 kJ·mol⁻¹。",
+   "pitfall": "把中和热写成正值；放热反应焓变为负，约−57.3 kJ·mol⁻¹。",
    "variant": "用浓硫酸与NaOH结果偏高原因？浓硫酸稀释放热叠加。"
   },
   {
    "type": "方程式书写",
    "question": "写出中和反应离子方程式并注明中和热定义。",
-   "answer": "H⁺＋OH⁻＝H₂O，ΔH＝－57.3 kJ·mol⁻¹，表示强酸强碱稀溶液生成1 mol水放热57.3 kJ。",
+   "answer": "H⁺+OH⁻=H₂O，ΔH=−57.3 kJ·mol⁻¹，表示强酸强碱稀溶液生成1 mol水放热57.3 kJ。",
    "principle": "中和热以生成1 mol水为基准，与酸碱种类无关前提是强酸强碱稀溶液。",
    "pitfall": "写成生成2 mol水的方程式时ΔH须翻倍。",
    "variant": "醋酸与NaOH中和热为何小于57.3？醋酸电离吸热。"
@@ -1027,7 +1027,7 @@
   {
    "type": "计算",
    "question": "移取25.00 mL NaOH待测液，用0.1000 mol·L⁻¹盐酸滴定消耗24.80 mL，求NaOH浓度。",
-   "answer": "n(HCl)＝0.1000 mol·L⁻¹×0.02480 L＝0.002480 mol，等于NaOH物质的量，浓度0.002480 mol÷0.02500 L＝0.09920 mol·L⁻¹。",
+   "answer": "n(HCl)=0.1000 mol·L⁻¹×0.02480 L=0.002480 mol，等于NaOH物质的量，浓度0.002480 mol÷0.02500 L=0.09920 mol·L⁻¹。",
    "principle": "恰好反应时酸碱物质的量相等。",
    "pitfall": "体积单位不换升或有效数字乱写。",
    "variant": "三次滴定体积24.78、24.80、25.60 mL如何处理？舍去偏差大的25.60取前两次平均。"
@@ -1053,7 +1053,7 @@
   {
    "type": "计算",
    "question": "锌与硫酸反应2 min收集H₂ 44.8 mL标准状况，求平均速率以H₂表示。",
-   "answer": "n(H₂)＝0.0448 L÷22.4 L·mol⁻¹＝0.0020 mol，速率0.0010 mol·min⁻¹；若溶液体积已知再除体积得浓度速率。",
+   "answer": "n(H₂)=0.0448 L÷22.4 L·mol⁻¹=0.0020 mol，速率0.0010 mol·min⁻¹；若溶液体积已知再除体积得浓度速率。",
    "principle": "速率可用单位时间气体物质的量变化表示。",
    "pitfall": "把气体体积直接当物质的量。",
    "variant": "相同时间H₂体积越大说明速率越快，前提是锌量和温度相同。"
@@ -1103,7 +1103,7 @@
   {
    "type": "方程式书写",
    "question": "写出Na₂S₂O₃与硫酸反应的方程式，浑浊物是什么？",
-   "answer": "Na₂S₂O₃＋H₂SO₄＝Na₂SO₄＋SO₂↑＋S↓＋H₂O，浑浊是单质硫沉淀。",
+   "answer": "Na₂S₂O₃+H₂SO₄=Na₂SO₄+SO₂↑+S↓+H₂O，浑浊是单质硫沉淀。",
    "principle": "硫代硫酸钠中硫歧化生成SO₂和S。",
    "pitfall": "把浑浊物答成Na₂SO₄；硫酸钠可溶。",
    "variant": "该反应为何适合测速率？浑浊出现时间可观测计时。"
@@ -1153,7 +1153,7 @@
   {
    "type": "方程式书写",
    "question": "写出CrO₄²⁻与Cr₂O₇²⁻转化的离子方程式。",
-   "answer": "2CrO₄²⁻＋2H⁺⇌Cr₂O₇²⁻＋H₂O，黄色铬酸根加酸变橙色重铬酸根。",
+   "answer": "2CrO₄²⁻+2H⁺⇌Cr₂O₇²⁻+H₂O，黄色铬酸根加酸变橙色重铬酸根。",
    "principle": "酸性条件利于重铬酸根生成，碱性条件逆向。",
    "pitfall": "漏系数2和H₂O。",
    "variant": "加NaOH颜色变黄的原理？OH⁻消耗H⁺平衡逆向移动。"
@@ -1163,7 +1163,7 @@
    "question": "K₂Cr₂O₇溶液加硫酸橙色加深、加NaOH变黄色，说明什么？",
    "answer": "加酸平衡正向移动生成更多橙色Cr₂O₇²⁻，加碱平衡逆向移动生成黄色CrO₄²⁻。",
    "principle": "颜色是两种离子浓度变化的指示。",
-   "pitfall": "把变黄答成Cr₂O₇²⁻被还原；铬价态始终＋6。",
+   "pitfall": "把变黄答成Cr₂O₇²⁻被还原；铬价态始终+6。",
    "variant": "反向滴加颜色可恢复说明平衡可逆。"
   },
   {
@@ -1176,7 +1176,7 @@
   },
   {
    "type": "计算",
-   "question": "平衡2CrO₄²⁻＋2H⁺⇌Cr₂O₇²⁻＋H₂O中，增大H⁺浓度平衡常数K如何变化？",
+   "question": "平衡2CrO₄²⁻+2H⁺⇌Cr₂O₇²⁻+H₂O中，增大H⁺浓度平衡常数K如何变化？",
    "answer": "温度不变K不变，平衡正向移动只是各离子浓度重新分配。",
    "principle": "K只与温度有关，与浓度无关。",
    "pitfall": "把平衡移动误答为K增大。",
@@ -1203,7 +1203,7 @@
   {
    "type": "方程式书写",
    "question": "写出NO₂与N₂O₄平衡方程式并注明颜色和热效应。",
-   "answer": "2NO₂(红棕色)⇌N₂O₄(无色)，正反应放热。",
+   "answer": "2NO₂（红棕色）⇌N₂O₄（无色），正反应放热。",
    "principle": "二聚反应放热，颜色由NO₂决定。",
    "pitfall": "把N₂O₄写成有色或漏可逆号。",
    "variant": "压缩体积颜色先深后浅原因？压缩瞬间NO₂浓度增大变深，随后平衡正向移动变浅。"
@@ -1246,14 +1246,14 @@
    "answer": "NO₂剧毒，平衡球轻拿轻放、不用明火加热、破损时通风并报告老师处理。",
    "principle": "密封有毒气体容器防破损是核心。",
    "pitfall": "把平衡球放入沸水长时间加热。",
-   "variant": "NO₂溶于水生成什么？硝酸和NO，3NO₂＋H₂O＝2HNO₃＋NO。"
+   "variant": "NO₂溶于水生成什么？硝酸和NO，3NO₂+H₂O=2HNO₃+NO。"
   }
  ],
  "exp-0026": [
   {
    "type": "方程式书写",
    "question": "写出Fe³⁺与SCN⁻生成血红色配合物的离子方程式。",
-   "answer": "Fe³⁺＋3SCN⁻⇌Fe(SCN)₃，血红色。",
+   "answer": "Fe³⁺+3SCN⁻⇌Fe(SCN)₃，血红色。",
    "principle": "配合平衡可逆，颜色深浅反映配合物浓度。",
    "pitfall": "写成沉淀符号；Fe(SCN)₃可溶。",
    "variant": "加KCl固体颜色变浅原因？Cl⁻与Fe³⁺配合竞争或离子强度影响，高中主要答平衡移动。"
@@ -1276,7 +1276,7 @@
   },
   {
    "type": "计算",
-   "question": "平衡Fe³⁺＋3SCN⁻⇌Fe(SCN)₃中增大SCN⁻浓度，Fe³⁺转化率如何变化？",
+   "question": "平衡Fe³⁺+3SCN⁻⇌Fe(SCN)₃中增大SCN⁻浓度，Fe³⁺转化率如何变化？",
    "answer": "平衡正向移动，Fe³⁺转化率增大，SCN⁻自身转化率减小。",
    "principle": "增大一种反应物提高另一种反应物转化率。",
    "pitfall": "误答两种反应物转化率都增大。",
@@ -1303,7 +1303,7 @@
   {
    "type": "方程式书写",
    "question": "写出锌铜稀硫酸原电池的电极反应和总反应。",
-   "answer": "负极Zn－2e⁻＝Zn²⁺，正极2H⁺＋2e⁻＝H₂↑，总反应Zn＋2H⁺＝Zn²⁺＋H₂↑。",
+   "answer": "负极Zn−2e⁻=Zn²⁺，正极2H⁺+2e⁻=H₂↑，总反应Zn+2H⁺=Zn²⁺+H₂↑。",
    "principle": "锌失电子氧化，氢离子在铜表面得电子还原。",
    "pitfall": "把正极反应写成Cu得电子；铜只作导体不参与反应。",
    "variant": "若铜片换成石墨作正极现象如何？石墨表面同样放H₂。"
@@ -1335,7 +1335,7 @@
   {
    "type": "计算",
    "question": "原电池中锌片减少6.5 g，转移电子多少摩尔？生成H₂标准状况体积多少？",
-   "answer": "n(Zn)＝6.5 g÷65 g·mol⁻¹＝0.10 mol，转移电子0.20 mol，生成H₂ 0.10 mol即2.24 L。",
+   "answer": "n(Zn)=6.5 g÷65 g·mol⁻¹=0.10 mol，转移电子0.20 mol，生成H₂ 0.10 mol即2.24 L。",
    "principle": "锌失2电子与生成1分子H₂对应。",
    "pitfall": "电子数误算0.10 mol。",
    "variant": "铜片质量如何变化？不变，铜不参与反应。"
@@ -1361,7 +1361,7 @@
   {
    "type": "方程式书写",
    "question": "写出盐桥锌铜原电池电极反应和总反应。",
-   "answer": "负极Zn－2e⁻＝Zn²⁺，正极Cu²⁺＋2e⁻＝Cu，总反应Zn＋Cu²⁺＝Zn²⁺＋Cu。",
+   "answer": "负极Zn−2e⁻=Zn²⁺，正极Cu²⁺+2e⁻=Cu，总反应Zn+Cu²⁺=Zn²⁺+Cu。",
    "principle": "锌置换铜的反应被拆成两半电池。",
    "pitfall": "正极反应写成H⁺得电子；本体系正极是Cu²⁺放电。",
    "variant": "该电池电动势约为多少？约1.10 V。"
@@ -1385,7 +1385,7 @@
   {
    "type": "计算",
    "question": "盐桥电池工作时铜片增重6.4 g，锌片减少多少克？转移电子多少？",
-   "answer": "n(Cu)＝6.4 g÷64 g·mol⁻¹＝0.10 mol，锌溶解0.10 mol减少6.5 g，转移电子0.20 mol。",
+   "answer": "n(Cu)=6.4 g÷64 g·mol⁻¹=0.10 mol，锌溶解0.10 mol减少6.5 g，转移电子0.20 mol。",
    "principle": "锌铜计量比1比1，电子2倍。",
    "pitfall": "用铜的摩尔质量算锌减少量。",
    "variant": "硫酸锌溶液中Zn²⁺浓度如何变？增大。"
@@ -1403,7 +1403,7 @@
   {
    "type": "方程式书写",
    "question": "写出电解CuCl₂溶液的电极反应和总反应。",
-   "answer": "阴极Cu²⁺＋2e⁻＝Cu，阳极2Cl⁻－2e⁻＝Cl₂↑，总反应CuCl₂=电解=Cu＋Cl₂↑。",
+   "answer": "阴极Cu²⁺+2e⁻=Cu，阳极2Cl⁻−2e⁻=Cl₂↑，总反应CuCl₂=电解=Cu+Cl₂↑。",
    "principle": "阴极阳离子得电子、阳极阴离子失电子，放电顺序决定产物。",
    "pitfall": "阳极反应漏系数2，Cl⁻放电生成Cl₂。",
    "variant": "电解后溶液pH如何变？CuCl₂减少，溶液酸性减弱pH增大。"
@@ -1435,7 +1435,7 @@
   {
    "type": "计算",
    "question": "电解CuCl₂溶液阴极析出6.4 g铜，阳极生成Cl₂标准状况体积多少？",
-   "answer": "n(Cu)＝0.10 mol，由总反应n(Cl₂)＝0.10 mol，体积2.24 L，转移电子0.20 mol。",
+   "answer": "n(Cu)=0.10 mol，由总反应n(Cl₂)=0.10 mol，体积2.24 L，转移电子0.20 mol。",
    "principle": "阴极阳极电子数相等。",
    "pitfall": "Cl₂体积误算4.48 L。",
    "variant": "若溶液含CuCl₂ 0.10 mol完全电解后溶质是什么？水，继续电解水。"
@@ -1453,10 +1453,10 @@
   {
    "type": "方程式书写",
    "question": "写出电解饱和食盐水的电极反应和总反应。",
-   "answer": "阳极2Cl⁻－2e⁻＝Cl₂↑，阴极2H⁺＋2e⁻＝H₂↑并生成OH⁻，总反应2NaCl＋2H₂O=电解=2NaOH＋H₂↑＋Cl₂↑。",
+   "answer": "阳极2Cl⁻−2e⁻=Cl₂↑，阴极2H⁺+2e⁻=H₂↑并生成OH⁻，总反应2NaCl+2H₂O=电解=2NaOH+H₂↑+Cl₂↑。",
    "principle": "阴极水得电子放H₂留OH⁻，与Na⁺构成NaOH。",
    "pitfall": "总反应漏H₂O或把阴极写成Na⁺得电子生成钠。",
-   "variant": "阴极反应也可写2H₂O＋2e⁻＝H₂↑＋2OH⁻。"
+   "variant": "阴极反应也可写2H₂O+2e⁻=H₂↑+2OH⁻。"
   },
   {
    "type": "现象解释",
@@ -1485,7 +1485,7 @@
   {
    "type": "计算",
    "question": "电解饱和食盐水生成NaOH 4.0 g，理论生成Cl₂和H₂各多少摩尔？",
-   "answer": "n(NaOH)＝4.0 g÷40 g·mol⁻¹＝0.10 mol，由总反应Cl₂和H₂各0.050 mol。",
+   "answer": "n(NaOH)=4.0 g÷40 g·mol⁻¹=0.10 mol，由总反应Cl₂和H₂各0.050 mol。",
    "principle": "2NaOH对应1Cl₂和1H₂。",
    "pitfall": "误算Cl₂ 0.10 mol。",
    "variant": "消耗NaCl多少克？0.10 mol即5.85 g。"
@@ -1511,7 +1511,7 @@
   {
    "type": "方程式书写",
    "question": "写出电镀铜的电极反应，说明溶液浓度为何基本不变。",
-   "answer": "阳极Cu－2e⁻＝Cu²⁺，阴极Cu²⁺＋2e⁻＝Cu，阳极补充量等于阴极消耗量，Cu²⁺浓度基本不变。",
+   "answer": "阳极Cu−2e⁻=Cu²⁺，阴极Cu²⁺+2e⁻=Cu，阳极补充量等于阴极消耗量，Cu²⁺浓度基本不变。",
    "principle": "电子守恒使溶解与析出等量。",
    "pitfall": "把总反应写成CuCl₂电解；电镀无净化学反应。",
    "variant": "电镀锌时阳极材料？锌板，阴极镀件。"
@@ -1535,7 +1535,7 @@
   {
    "type": "计算",
    "question": "电镀铜阴极增重3.2 g，阳极铜板减少多少克？转移电子多少？",
-   "answer": "n(Cu)＝3.2 g÷64 g·mol⁻¹＝0.050 mol，阳极减少3.2 g，转移电子0.10 mol。",
+   "answer": "n(Cu)=3.2 g÷64 g·mol⁻¹=0.050 mol，阳极减少3.2 g，转移电子0.10 mol。",
    "principle": "溶解与析出等物质的量。",
    "pitfall": "误以为阳极减少量大于阴极增重。",
    "variant": "镀层厚度与通电时间关系？时间越长镀层越厚，前提电流恒定。"
@@ -1561,7 +1561,7 @@
   {
    "type": "方程式书写",
    "question": "写出粗铜精炼主要电极反应，杂质锌铁镍和金银去向如何？",
-   "answer": "阳极Cu－2e⁻＝Cu²⁺，阴极Cu²⁺＋2e⁻＝Cu；活泼杂质Zn、Fe、Ni溶解成离子留在溶液，不活泼金银沉入阳极泥。",
+   "answer": "阳极Cu−2e⁻=Cu²⁺，阴极Cu²⁺+2e⁻=Cu；活泼杂质Zn、Fe、Ni溶解成离子留在溶液，不活泼金银沉入阳极泥。",
    "principle": "放电和溶解顺序按金属活动性区分杂质去向。",
    "pitfall": "把金银答成溶解进入溶液；它们不溶形成阳极泥。",
    "variant": "阳极泥为何有回收价值？含金银等贵金属。"
@@ -1577,7 +1577,7 @@
   {
    "type": "计算",
    "question": "精炼时阴极析出精铜12.8 g，转移电子多少？阳极粗铜减少量是否等于12.8 g？",
-   "answer": "n(Cu)＝0.20 mol，转移电子0.40 mol；阳极减少量大于12.8 g，因杂质也溶解或脱落。",
+   "answer": "n(Cu)=0.20 mol，转移电子0.40 mol；阳极减少量大于12.8 g，因杂质也溶解或脱落。",
    "principle": "电子数由析出铜决定，阳极质量含杂质损失。",
    "pitfall": "误答阳极减少恰12.8 g，忽略杂质。",
    "variant": "电解液Cu²⁺浓度略降原因？杂质溶解消耗电子而阴极只析铜。"
@@ -1611,10 +1611,10 @@
   {
    "type": "方程式书写",
    "question": "写出吸氧腐蚀的电极反应。",
-   "answer": "负极Fe－2e⁻＝Fe²⁺，正极O₂＋2H₂O＋4e⁻＝4OH⁻，Fe²⁺进一步氧化水解生成铁锈。",
+   "answer": "负极Fe−2e⁻=Fe²⁺，正极O₂+2H₂O+4e⁻=4OH⁻，Fe²⁺进一步氧化水解生成铁锈。",
    "principle": "中性或弱酸性潮湿环境以吸氧腐蚀为主。",
    "pitfall": "把正极反应写成H⁺得电子；那是析氢腐蚀条件。",
-   "variant": "酸性较强时腐蚀类型？析氢腐蚀，正极2H⁺＋2e⁻＝H₂↑。"
+   "variant": "酸性较强时腐蚀类型？析氢腐蚀，正极2H⁺+2e⁻=H₂↑。"
   },
   {
    "type": "操作顺序",
@@ -1661,7 +1661,7 @@
   {
    "type": "方程式书写",
    "question": "写出锌保护铁时的电极反应。",
-   "answer": "负极Zn－2e⁻＝Zn²⁺，正极O₂＋2H₂O＋4e⁻＝4OH⁻，铁作正极不被氧化。",
+   "answer": "负极Zn−2e⁻=Zn²⁺，正极O₂+2H₂O+4e⁻=4OH⁻，铁作正极不被氧化。",
    "principle": "活泼金属先失电子，铁被阴极保护。",
    "pitfall": "把铁写成负极溶解；连接锌后铁极性改变。",
    "variant": "船舶外壳锌块为何定期更换？锌被腐蚀消耗。"
@@ -1685,7 +1685,7 @@
   {
    "type": "计算",
    "question": "锌保护铁时锌消耗6.5 g，转移电子多少？理论上避免多少克铁腐蚀？",
-   "answer": "n(Zn)＝0.10 mol，转移电子0.20 mol；同电子数对应铁0.10 mol即5.6 g。",
+   "answer": "n(Zn)=0.10 mol，转移电子0.20 mol；同电子数对应铁0.10 mol即5.6 g。",
    "principle": "锌铁均失2电子，物质的量等量替代。",
    "pitfall": "用锌质量直接当铁质量。",
    "variant": "外加电流阴极保护中铁接电源哪极？负极。"
@@ -1703,7 +1703,7 @@
   {
    "type": "方程式书写",
    "question": "写出醋酸电离平衡方程式，说明加醋酸钠后移动方向。",
-   "answer": "CH₃COOH⇌CH₃COO⁻＋H⁺，加醋酸钠增大CH₃COO⁻浓度平衡逆向移动，H⁺浓度减小pH增大。",
+   "answer": "CH₃COOH⇌CH₃COO⁻+H⁺，加醋酸钠增大CH₃COO⁻浓度平衡逆向移动，H⁺浓度减小pH增大。",
    "principle": "同离子效应抑制弱电解质电离。",
    "pitfall": "把醋酸电离写成完全电离箭头。",
    "variant": "加NaOH后醋酸电离平衡如何？OH⁻消耗H⁺平衡正向移动。"
@@ -1727,7 +1727,7 @@
   {
    "type": "计算",
    "question": "0.10 mol·L⁻¹醋酸pH约为3，求电离度。",
-   "answer": "c(H⁺)＝0.001 mol·L⁻¹，电离度等于0.001除以0.10等于1%。",
+   "answer": "c(H⁺)=0.001 mol·L⁻¹，电离度等于0.001除以0.10等于1%。",
    "principle": "电离度是已电离分子占总分子百分数。",
    "pitfall": "把pH值3直接当电离度。",
    "variant": "同浓度盐酸pH多少？1，完全电离。"
@@ -1761,10 +1761,10 @@
   {
    "type": "方程式书写",
    "question": "写出CH₃COONa、NH₄Cl水解的离子方程式。",
-   "answer": "CH₃COO⁻＋H₂O⇌CH₃COOH＋OH⁻；NH₄⁺＋H₂O⇌NH₃·H₂O＋H⁺。",
+   "answer": "CH₃COO⁻+H₂O⇌CH₃COOH+OH⁻；NH₄⁺+H₂O⇌NH₃·H₂O+H⁺。",
    "principle": "弱酸根结合H⁺、弱碱阳离子结合OH⁻，水解可逆微弱。",
    "pitfall": "水解方程式写成完全反应或生成沉淀气体符号。",
-   "variant": "Al³⁺水解方程式？Al³⁺＋3H₂O⇌Al(OH)₃＋3H⁺。"
+   "variant": "Al³⁺水解方程式？Al³⁺+3H₂O⇌Al(OH)₃+3H⁺。"
   },
   {
    "type": "操作顺序",
@@ -1803,7 +1803,7 @@
   {
    "type": "方程式书写",
    "question": "写出FeCl₃水解的离子方程式，说明加盐酸作用。",
-   "answer": "Fe³⁺＋3H₂O⇌Fe(OH)₃＋3H⁺，加盐酸增大H⁺浓度抑制水解，溶液变澄清颜色变浅。",
+   "answer": "Fe³⁺+3H₂O⇌Fe(OH)₃+3H⁺，加盐酸增大H⁺浓度抑制水解，溶液变澄清颜色变浅。",
    "principle": "水解生成H⁺，酸性条件逆向移动。",
    "pitfall": "水解产物写沉淀符号；水解微弱生成胶体或少量沉淀加热才明显。",
    "variant": "配制FeCl₃溶液为何溶于稀盐酸？抑制水解防浑浊。"
@@ -1869,10 +1869,10 @@
   {
    "type": "计算",
    "question": "AgCl转化为AgI的平衡常数约为多少？说明什么？",
-   "answer": "K=Ksp(AgCl)÷Ksp(AgI)≈1.8×10⁻¹⁰÷8.3×10⁻¹⁷≈2.2×10⁶，远大于1，转化很完全。",
+   "answer": "K=Kₛₚ(AgCl)÷Kₛₚ(AgI)≈1.8×10⁻¹⁰÷8.3×10⁻¹⁷≈2.2×10⁶，远大于1，转化很完全。",
    "principle": "把AgCl溶解平衡与AgI沉淀平衡相加，Ag⁺约去后得到Ksp之比。",
    "pitfall": "不能把两个Ksp相加或相减；方向写反时K应取倒数。",
-   "variant": "若已知Ksp(AgBr)=5.0×10⁻¹³，估算AgCl转化为AgBr的K。"
+   "variant": "若已知Kₛₚ(AgBr)=5.0×10⁻¹³，估算AgCl转化为AgBr的K。"
   },
   {
    "type": "操作顺序",
@@ -1894,7 +1894,7 @@
    "type": "装置评价与改进",
    "question": "锅炉水垢中的CaSO₄难溶于酸，如何利用沉淀转化除去？",
    "answer": "先用Na₂CO₃溶液浸泡，使CaSO₄转化为更难溶的CaCO₃，再用稀盐酸溶解CaCO₃。",
-   "principle": "CaSO₄(s)+CO₃²⁻=CaCO₃(s)+SO₄²⁻，Ksp(CaCO₃)小于Ksp(CaSO₄)。",
+   "principle": "CaSO₄(s)+CO₃²⁻=CaCO₃(s)+SO₄²⁻，Kₛₚ(CaCO₃)小于Kₛₚ(CaSO₄)。",
    "pitfall": "不能直接加盐酸指望CaSO₄迅速溶解；转化后若不洗去硫酸根，效果也会打折。",
    "variant": "水垢主要成分为CaCO₃和Mg(OH)₂时，为什么可用稀盐酸处理？"
   },
@@ -2897,7 +2897,7 @@
   {
    "type": "现象解释",
    "question": "乙酸滴入Na₂CO₃溶液产生气泡，CO₂通入苯酚钠溶液变浑浊，结论是什么？",
-   "answer": "乙酸酸性强于碳酸，碳酸酸性强于苯酚，即乙酸＞碳酸＞苯酚。",
+   "answer": "乙酸酸性强于碳酸，碳酸酸性强于苯酚，即乙酸>碳酸>苯酚。",
    "principle": "强酸制弱酸，乙酸制碳酸放CO₂，碳酸制苯酚析出浑浊。",
    "pitfall": "苯酚钠溶液浓度太低时浑浊不明显，须用较浓溶液。",
    "variant": "乙酸直接滴入苯酚钠溶液，现象和结论如何？"
@@ -2920,7 +2920,7 @@
   },
   {
    "type": "装置评价与改进",
-   "question": "用一套装置连续证明乙酸＞碳酸＞苯酚，如何设计？",
+   "question": "用一套装置连续证明乙酸>碳酸>苯酚，如何设计？",
    "answer": "乙酸与碳酸盐反应制CO₂，气体先经饱和NaHCO₃溶液除去乙酸蒸气，再通入苯酚钠溶液观察浑浊。",
    "principle": "乙酸易挥发，蒸气直接进入苯酚钠也会使溶液浑浊，须先除杂。",
    "pitfall": "不除乙酸蒸气，浑浊可能来自乙酸而非碳酸，结论不严谨。",
@@ -3485,7 +3485,7 @@
   {
    "type": "方程式书写",
    "question": "写出制备Fe(OH)₃胶体的方程式。",
-   "answer": "FeCl₃+3H₂O=△=Fe(OH)₃(胶体)+3HCl。",
+   "answer": "FeCl₃+3H₂O=△=Fe(OH)₃（胶体）+3HCl。",
    "principle": "FeCl₃在沸水中水解生成氢氧化铁胶体。",
    "pitfall": "产物不能写沉淀符号，因为胶体不是沉淀。",
    "variant": "写出AlCl₃水解制备Al(OH)₃胶体的方程式。"
@@ -3559,7 +3559,7 @@
   {
    "type": "方程式书写",
    "question": "明矾净水时Al³⁺水解生成Al(OH)₃胶体，写出水解离子方程式。",
-   "answer": "Al³⁺+3H₂O⇌Al(OH)₃(胶体)+3H⁺。",
+   "answer": "Al³⁺+3H₂O⇌Al(OH)₃（胶体）+3H⁺。",
    "principle": "Al(OH)₃胶体吸附水中悬浮杂质而聚沉，起到净水作用。",
    "pitfall": "明矾净水是吸附沉降，不能杀菌消毒。",
    "variant": "明矾净水为什么要在中性或弱碱性水中效果好？"
@@ -4007,7 +4007,7 @@
   {
    "type": "方程式书写",
    "question": "写乙烯使溴水褪色的方程式。",
-   "answer": "CH₂=CH₂＋Br₂→CH₂BrCH₂Br，产物1，2-二溴乙烷为无色油状液体。",
+   "answer": "CH₂=CH₂+Br₂→CH₂BrCH₂Br，产物1，2-二溴乙烷为无色油状液体。",
    "principle": "双键中一个键断开，两个溴原子分别加到两个碳原子上。",
    "pitfall": "漏写产物结构或把Br₂写成HBr；加成无小分子生成。",
    "variant": "乙烯通入溴的四氯化碳溶液，现象与方程式是否改变？"
@@ -4057,7 +4057,7 @@
   {
    "type": "方程式书写",
    "question": "写乙酸与碳酸钠溶液反应的离子方程式。",
-   "answer": "2CH₃COOH＋CO₃²⁻→2CH₃COO⁻＋CO₂↑＋H₂O。",
+   "answer": "2CH₃COOH+CO₃²⁻→2CH₃COO⁻+CO₂↑+H₂O。",
    "principle": "乙酸酸性强于碳酸，能把碳酸盐转化为CO₂。",
    "pitfall": "把乙酸写成完全电离的H⁺；弱酸在离子方程式中保留分子式。",
    "variant": "乙酸与碳酸氢钠反应冒泡，离子方程式如何写？"
@@ -4107,7 +4107,7 @@
   {
    "type": "方程式书写",
    "question": "写葡萄糖银镜反应的方程式要点。",
-   "answer": "CH₂OH(CHOH)₄CHO＋2[Ag(NH₃)₂]OH =水浴加热= CH₂OH(CHOH)₄COONH₄＋2Ag↓＋3NH₃＋H₂O。",
+   "answer": "CH₂OH(CHOH)₄CHO+2[Ag(NH₃)₂]OH =水浴加热= CH₂OH(CHOH)₄COONH₄+2Ag↓+3NH₃+H₂O。",
    "principle": "葡萄糖含醛基，被银氨溶液氧化为葡萄糖酸铵，Ag⁺还原为银镜。",
    "pitfall": "把产物写成葡萄糖酸；银氨溶液呈碱性，产物为铵盐。",
    "variant": "葡萄糖与新制Cu(OH)₂加热生成砖红色沉淀，方程式如何写？"
@@ -4299,7 +4299,7 @@
   {
    "type": "方程式书写",
    "question": "写酸性KMnO₄滴定草酸的离子方程式并标计量比。",
-   "answer": "2MnO₄⁻＋5H₂C₂O₄＋6H⁺→2Mn²⁺＋10CO₂↑＋8H₂O，KMnO₄与草酸物质的量比为2比5。",
+   "answer": "2MnO₄⁻+5H₂C₂O₄+6H⁺→2Mn²⁺+10CO₂↑+8H₂O，KMnO₄与草酸物质的量比为2比5。",
    "principle": "Mn由正7价降至正2价，草酸碳由正3价升至正4价，电子守恒配平。",
    "pitfall": "把草酸写成C₂O₄²⁻且漏H⁺；酸性条件反应物以H₂C₂O₄为主。",
    "variant": "用此反应测草酸钙含量，前处理为何加稀硫酸溶解？"
@@ -4332,7 +4332,7 @@
    "type": "误差分析",
    "question": "用盐酸代替稀硫酸酸化，结果偏高还是偏低？",
    "answer": "偏高。Cl⁻被KMnO₄氧化消耗额外KMnO₄，耗量增大。",
-   "principle": "2MnO₄⁻＋10Cl⁻＋16H⁺→2Mn²⁺＋5Cl₂↑＋8H₂O。",
+   "principle": "2MnO₄⁻+10Cl⁻+16H⁺→2Mn²⁺+5Cl₂↑+8H₂O。",
    "pitfall": "认为酸只提供H⁺，忽略Cl⁻还原性。",
    "variant": "用硝酸酸化草酸有何干扰？"
   },
@@ -4349,7 +4349,7 @@
   {
    "type": "方程式书写",
    "question": "写维生素C与碘反应的本质，碘起什么作用？",
-   "answer": "C₆H₈O₆＋I₂→C₆H₆O₆＋2HI，碘作氧化剂，维生素C被氧化为脱氢抗坏血酸。",
+   "answer": "C₆H₈O₆+I₂→C₆H₆O₆+2HI，碘作氧化剂，维生素C被氧化为脱氢抗坏血酸。",
    "principle": "维生素C烯二醇结构易失氢被氧化，I₂还原为I⁻。",
    "pitfall": "把HI写成H⁺和I⁻时漏计量；1 mol维生素C消耗1 mol I₂。",
    "variant": "维生素C与溴水反应，现象和计量比如何？"
@@ -4373,7 +4373,7 @@
   {
    "type": "计算",
    "question": "维生素C样品耗0.01000 mol·L⁻¹ I₂溶液15.00 mL，样品中维生素C质量约多少？",
-   "answer": "n(I₂)为0.0001500 mol，等于n(维生素C)，质量为0.0001500乘176 g，约0.02640 g。",
+   "answer": "n(I₂)为0.0001500 mol，等于n（维生素C），质量为0.0001500乘176 g，约0.02640 g。",
    "principle": "计量比1比1，维生素C摩尔质量176 g·mol⁻¹。",
    "pitfall": "漏乘摩尔质量只报物质的量；单位写错。",
    "variant": "若样品总质量0.5000 g，维生素C质量分数是多少？"
@@ -4407,7 +4407,7 @@
   {
    "type": "方程式书写",
    "question": "写莫尔法主反应和指示反应的离子方程式。",
-   "answer": "Ag⁺＋Cl⁻→AgCl↓；2Ag⁺＋CrO₄²⁻→Ag₂CrO₄↓。",
+   "answer": "Ag⁺+Cl⁻→AgCl↓；2Ag⁺+CrO₄²⁻→Ag₂CrO₄↓。",
    "principle": "分步沉淀靠Ksp差异，AgCl先沉淀完全。",
    "pitfall": "指示反应漏系数2，电荷不守恒。",
    "variant": "用此法测溴离子，沉淀颜色有何不同？"
@@ -4449,7 +4449,7 @@
   {
    "type": "计算",
    "question": "1 mol CH₄完全燃烧生成CO₂气体和液态水放热890.3 kJ，写热化学方程式。",
-   "answer": "CH₄(g)＋2O₂(g)→CO₂(g)＋2H₂O(l)，ΔH等于负890.3 kJ·mol⁻¹。",
+   "answer": "CH₄(g)+2O₂(g)→CO₂(g)+2H₂O(l)，ΔH等于负890.3 kJ·mol⁻¹。",
    "principle": "燃烧热以1 mol可燃物完全燃烧生成稳定氧化物计。",
    "pitfall": "水写成气态；燃烧热规定水为液态。",
    "variant": "2 mol CH₄燃烧放热多少，ΔH如何写？"
@@ -4481,7 +4481,7 @@
   {
    "type": "方程式书写",
    "question": "写乙醇燃烧热的热化学方程式，注明状态。",
-   "answer": "C₂H₅OH(l)＋3O₂(g)→2CO₂(g)＋3H₂O(l)，ΔH为负值。",
+   "answer": "C₂H₅OH(l)+3O₂(g)→2CO₂(g)+3H₂O(l)，ΔH为负值。",
    "principle": "碳生成CO₂气体，氢生成液态水为稳定氧化物。",
    "pitfall": "乙醇系数写2却仍称燃烧热；燃烧热以1 mol计。",
    "variant": "H₂燃烧生成气态水放热为何不是燃烧热数值？"
@@ -4531,7 +4531,7 @@
   {
    "type": "方程式书写",
    "question": "写分步途径的两个热化学方程式形式。",
-   "answer": "NaOH(s)→NaOH(aq) ΔH₁为负值；NaOH(aq)＋HCl(aq)→NaCl(aq)＋H₂O(l) ΔH₂为负值。",
+   "answer": "NaOH(s)→NaOH(aq) ΔH₁为负值；NaOH(aq)+HCl(aq)→NaCl(aq)+H₂O(l) ΔH₂为负值。",
    "principle": "溶解和中和均放热，总ΔH等于ΔH₁加ΔH₂。",
    "pitfall": "状态符号漏写，固体与溶液混同。",
    "variant": "用盖斯定律求C(s)生成CO(g)的ΔH，为何不能直接测？"
@@ -4573,7 +4573,7 @@
   {
    "type": "方程式书写",
    "question": "写H₂与Cl₂反应的热化学方程式并注明ΔH符号。",
-   "answer": "H₂(g)＋Cl₂(g)→2HCl(g)，ΔH约负183 kJ·mol⁻¹。",
+   "answer": "H₂(g)+Cl₂(g)→2HCl(g)，ΔH约负183 kJ·mol⁻¹。",
    "principle": "每生成2 mol HCl放热约183 kJ。",
    "pitfall": "ΔH单位漏写或写成正值。",
    "variant": "N₂与H₂合成氨用键能估算需查哪些键？"
@@ -4630,8 +4630,8 @@
   },
   {
    "type": "方程式书写",
-   "question": "以2SO₂＋O₂可逆生成2SO₃为例，V₂O₅作用写在何处？",
-   "answer": "2SO₂＋O₂ =V₂O₅、加热= 2SO₃，催化剂写在等号上方，不写入计量关系。",
+   "question": "以2SO₂+O₂可逆生成2SO₃为例，V₂O₅作用写在何处？",
+   "answer": "2SO₂+O₂ =V₂O₅、加热= 2SO₃，催化剂写在等号上方，不写入计量关系。",
    "principle": "催化剂反应前后质量化学性质不变。",
    "pitfall": "把V₂O₅写成反应物并配平。",
    "variant": "催化剂参与中间步骤为何总方程式不出现？"
@@ -4674,7 +4674,7 @@
    "type": "误差分析",
    "question": "纯水久置空气中测pH偏低，原因是什么？",
    "answer": "溶解CO₂生成碳酸，电离出H⁺使pH小于中性值。",
-   "principle": "CO₂＋H₂O可逆生成H₂CO₃。",
+   "principle": "CO₂+H₂O可逆生成H₂CO₃。",
    "pitfall": "把偏低归因于温度；应使用新煮沸冷却的蒸馏水。",
    "variant": "测Kw时如何减少CO₂干扰？"
   },
@@ -4731,7 +4731,7 @@
   {
    "type": "方程式书写",
    "question": "写缓冲液抗酸、抗碱的离子方程式。",
-   "answer": "抗酸：CH₃COO⁻＋H⁺→CH₃COOH；抗碱：CH₃COOH＋OH⁻→CH₃COO⁻＋H₂O。",
+   "answer": "抗酸：CH₃COO⁻+H⁺→CH₃COOH；抗碱：CH₃COOH+OH⁻→CH₃COO⁻+H₂O。",
    "principle": "共轭酸碱互相转化吸收H⁺或OH⁻。",
    "pitfall": "抗碱写成CH₃COO⁻与OH⁻反应；实际是醋酸分子。",
    "variant": "氨水氯化铵缓冲液抗酸方程式如何写？"
@@ -4781,7 +4781,7 @@
   {
    "type": "方程式书写",
    "question": "写BaSO₄沉淀生成和溶解平衡表达式。",
-   "answer": "Ba²⁺＋SO₄²⁻→BaSO₄↓；溶解平衡BaSO₄(s)可逆生成Ba²⁺＋SO₄²⁻，Ksp等于c(Ba²⁺)乘c(SO₄²⁻)。",
+   "answer": "Ba²⁺+SO₄²⁻→BaSO₄↓；溶解平衡BaSO₄(s)可逆生成Ba²⁺+SO₄²⁻，Ksp等于c(Ba²⁺)乘c(SO₄²⁻)。",
    "principle": "难溶电解质存在溶解平衡。",
    "pitfall": "Ksp表达式写固体BaSO₄浓度；固体不写入。",
    "variant": "AgCl的Ksp表达式如何写？"
@@ -4965,7 +4965,7 @@
   {
    "type": "方程式书写",
    "question": "写检验海水中Cl⁻的离子方程式。",
-   "answer": "Ag⁺＋Cl⁻→AgCl↓，白色沉淀不溶于稀硝酸。",
+   "answer": "Ag⁺+Cl⁻→AgCl↓，白色沉淀不溶于稀硝酸。",
    "principle": "AgCl难溶于水和稀硝酸。",
    "pitfall": "把沉淀写成Ag₂O；酸化可排除干扰。",
    "variant": "馏出水若出现白色沉淀，说明蒸馏有何问题？"
@@ -4999,7 +4999,7 @@
   {
    "type": "方程式书写",
    "question": "写海水提镁中石灰乳沉淀Mg²⁺和盐酸溶解Mg(OH)₂的方程式。",
-   "answer": "Mg²⁺＋Ca(OH)₂→Mg(OH)₂↓＋Ca²⁺；Mg(OH)₂＋2HCl→MgCl₂＋2H₂O。",
+   "answer": "Mg²⁺+Ca(OH)₂→Mg(OH)₂↓+Ca²⁺；Mg(OH)₂+2HCl→MgCl₂+2H₂O。",
    "principle": "先富集为氢氧化镁沉淀，再转化为氯化镁。",
    "pitfall": "石灰乳写成澄清石灰水浓度太低；工业用石灰乳。",
    "variant": "最终电解熔融MgCl₂的方程式如何写？"
@@ -5024,7 +5024,7 @@
    "type": "误差分析",
    "question": "MgCl₂晶体直接加热脱水为何得不到无水MgCl₂？",
    "answer": "MgCl₂水解生成Mg(OH)Cl和HCl，最终得MgO，须在HCl气氛中加热抑制水解。",
-   "principle": "MgCl₂＋H₂O加热生成MgO＋2HCl。",
+   "principle": "MgCl₂+H₂O加热生成MgO+2HCl。",
    "pitfall": "直接蒸干就电解；含MgO杂质影响电解。",
    "variant": "浓缩结晶得到的是MgCl₂·6H₂O还是无水盐？"
   },
@@ -5049,7 +5049,7 @@
   {
    "type": "方程式书写",
    "question": "写双氧水氧化海带浸取液中I⁻的离子方程式。",
-   "answer": "2I⁻＋H₂O₂＋2H⁺→I₂＋2H₂O。",
+   "answer": "2I⁻+H₂O₂+2H⁺→I₂+2H₂O。",
    "principle": "H₂O₂在酸性条件下氧化I⁻为I₂，产物水绿色环保。",
    "pitfall": "漏H⁺电荷不守恒；需稀硫酸酸化。",
    "variant": "用Cl₂氧化I⁻的方程式如何写，过量Cl₂有何问题？"
@@ -5107,7 +5107,7 @@
   {
    "type": "方程式书写",
    "question": "写侯氏制碱析出NaHCO₃和煅烧制Na₂CO₃的方程式。",
-   "answer": "NaCl＋NH₃＋CO₂＋H₂O→NaHCO₃↓＋NH₄Cl；2NaHCO₃ =△= Na₂CO₃＋CO₂↑＋H₂O。",
+   "answer": "NaCl+NH₃+CO₂+H₂O→NaHCO₃↓+NH₄Cl；2NaHCO₃ =△= Na₂CO₃+CO₂↑+H₂O。",
    "principle": "NaHCO₃溶解度小析出，煅烧分解得纯碱。",
    "pitfall": "第一步把NaHCO₃写成溶液；饱和体系中析出固体。",
    "variant": "母液中NH₄Cl如何分离利用？"
@@ -5148,7 +5148,7 @@
  "exp-0098": [
   {
    "type": "计算",
-   "question": "合成氨反应N₂＋3H₂可逆生成2NH₃，ΔH为负92.4 kJ·mol⁻¹，升温平衡如何移动？",
+   "question": "合成氨反应N₂+3H₂可逆生成2NH₃，ΔH为负92.4 kJ·mol⁻¹，升温平衡如何移动？",
    "answer": "升温平衡逆向移动，NH₃转化率降低。",
    "principle": "正反应放热，升温抑制放热方向。",
    "pitfall": "认为升温速率快转化率必高；速率与平衡分开。",
@@ -5173,7 +5173,7 @@
   {
    "type": "方程式书写",
    "question": "写合成氨热化学方程式并注明条件。",
-   "answer": "N₂(g)＋3H₂(g) =铁催化剂、高温高压= 2NH₃(g)，ΔH等于负92.4 kJ·mol⁻¹。",
+   "answer": "N₂(g)+3H₂(g) =铁催化剂、高温高压= 2NH₃(g)，ΔH等于负92.4 kJ·mol⁻¹。",
    "principle": "可逆反应，气体分子数减少。",
    "pitfall": "漏可逆符号或状态符号。",
    "variant": "分离液氨后未反应气循环有何意义？"
@@ -5199,7 +5199,7 @@
   {
    "type": "方程式书写",
    "question": "写接触法制硫酸三阶段方程式。",
-   "answer": "4FeS₂＋11O₂ =高温= 2Fe₂O₃＋8SO₂；2SO₂＋O₂ =V₂O₅、加热= 2SO₃；SO₃＋H₂O→H₂SO₄。",
+   "answer": "4FeS₂+11O₂ =高温= 2Fe₂O₃+8SO₂；2SO₂+O₂ =V₂O₅、加热= 2SO₃；SO₃+H₂O→H₂SO₄。",
    "principle": "造气、接触氧化、吸收三阶段。",
    "pitfall": "第二步漏可逆和催化剂条件。",
    "variant": "用硫黄为原料时第一步方程式如何写？"
@@ -5257,7 +5257,7 @@
   {
    "type": "方程式书写",
    "question": "写电解精炼铜的电极反应。",
-   "answer": "阳极：Cu－2e⁻→Cu²⁺；阴极：Cu²⁺＋2e⁻→Cu。",
+   "answer": "阳极：Cu−2e⁻→Cu²⁺；阴极：Cu²⁺+2e⁻→Cu。",
    "principle": "铜在两极溶解与析出，电解液Cu²⁺浓度基本不变。",
    "pitfall": "阳极写成Cu²⁺得电子；阳极发生氧化。",
    "variant": "粗铜中金银在精炼时去向如何？"
@@ -5299,7 +5299,7 @@
   {
    "type": "方程式书写",
    "question": "写酸性介质氢氧燃料电池电极反应。",
-   "answer": "负极：2H₂－4e⁻→4H⁺；正极：O₂＋4H⁺＋4e⁻→2H₂O。",
+   "answer": "负极：2H₂−4e⁻→4H⁺；正极：O₂+4H⁺+4e⁻→2H₂O。",
    "principle": "H₂氧化、O₂还原，总反应生成水。",
    "pitfall": "酸性介质正极写出OH⁻；介质决定产物形式。",
    "variant": "碱性介质中电极反应如何改写？"
@@ -5349,7 +5349,7 @@
   {
    "type": "方程式书写",
    "question": "写铅酸蓄电池放电总反应和负极反应。",
-   "answer": "总反应：Pb＋PbO₂＋2H₂SO₄→2PbSO₄＋2H₂O；负极：Pb＋SO₄²⁻－2e⁻→PbSO₄。",
+   "answer": "总反应：Pb+PbO₂+2H₂SO₄→2PbSO₄+2H₂O；负极：Pb+SO₄²⁻−2e⁻→PbSO₄。",
    "principle": "放电铅和二氧化铅均转化为硫酸铅，硫酸被消耗。",
    "pitfall": "充电放电方程式方向写反。",
    "variant": "正极放电反应如何写？"
@@ -5431,7 +5431,7 @@
   {
    "type": "方程式书写",
    "question": "写乙醇完全燃烧方程式并说明C、H去向。",
-   "answer": "C₂H₅OH＋3O₂ =点燃= 2CO₂＋3H₂O，2个C生成2CO₂，6个H生成3H₂O。",
+   "answer": "C₂H₅OH+3O₂ =点燃= 2CO₂+3H₂O，2个C生成2CO₂，6个H生成3H₂O。",
    "principle": "元素守恒。",
    "pitfall": "系数配平错误导致碳氢比算错。",
    "variant": "含氮有机物燃烧产物还有什么？"
@@ -5607,7 +5607,7 @@
   {
    "type": "方程式书写",
    "question": "写乙醇氧化为乙酸和酯化反应的方程式要点。",
-   "answer": "2CH₃CH₂OH＋O₂ =催化剂、加热= 2CH₃CHO＋2H₂O，再氧化为CH₃COOH；CH₃COOH＋CH₃CH₂OH =浓硫酸、加热= CH₃COOCH₂CH₃＋H₂O。",
+   "answer": "2CH₃CH₂OH+O₂ =催化剂、加热= 2CH₃CHO+2H₂O，再氧化为CH₃COOH；CH₃COOH+CH₃CH₂OH =浓硫酸、加热= CH₃COOCH₂CH₃+H₂O。",
    "principle": "醇氧化经醛到酸，酯化可逆需浓硫酸催化脱水。",
    "pitfall": "酯化漏可逆符号和水。",
    "variant": "乙醇一步催化氧化直接写乙酸是否严谨？"
@@ -5807,7 +5807,7 @@
   {
    "type": "方程式书写",
    "question": "写铜氨配合物生成和铁硫氰显色的离子方程式。",
-   "answer": "Cu²⁺＋4NH₃→[Cu(NH₃)₄]²⁺；Fe³⁺＋3SCN⁻→Fe(SCN)₃，血红色。",
+   "answer": "Cu²⁺+4NH₃→[Cu(NH₃)₄]²⁺；Fe³⁺+3SCN⁻→Fe(SCN)₃，血红色。",
    "principle": "中心离子与配体形成配位键。",
    "pitfall": "配合物内界外界混写，电荷标错。",
    "variant": "Fe³⁺检验为何常用KSCN？"

@@ -17,7 +17,7 @@
    "steps": [],
    "substances": [
     "碳酸钠",
-    "Na2CO3",
+    "Na₂CO₃",
     "纯碱"
    ],
    "tags": [
@@ -48,7 +48,7 @@
    "steps": [],
    "substances": [
     "碳酸氢钠",
-    "NaHCO3",
+    "NaHCO₃",
     "小苏打"
    ],
    "tags": [
@@ -78,7 +78,7 @@
    "steps": [],
    "substances": [
     "氯化铁",
-    "FeCl3",
+    "FeCl₃",
     "硫氰化钾"
    ],
    "tags": [
@@ -108,7 +108,7 @@
    "steps": [],
    "substances": [
     "氯气",
-    "Cl2",
+    "Cl₂",
     "次氯酸"
    ],
    "tags": [
@@ -138,7 +138,7 @@
    "steps": [],
    "substances": [
     "二氧化硫",
-    "SO2"
+    "SO₂"
    ],
    "tags": [
     "二氧化硫",
@@ -167,7 +167,7 @@
    "steps": [],
    "substances": [
     "氨气",
-    "NH3"
+    "NH₃"
    ],
    "tags": [
     "氨",
@@ -196,7 +196,7 @@
    "steps": [],
    "substances": [
     "硫酸",
-    "H2SO4",
+    "H₂SO₄",
     "铜"
    ],
    "tags": [
@@ -257,7 +257,7 @@
    "steps": [],
    "substances": [
     "氨气",
-    "NH3",
+    "NH₃",
     "氮气"
    ],
    "tags": [
@@ -336,12 +336,12 @@
    "options": [
     "AgCl 溶解度增大",
     "AgCl 溶解度减小",
-    "Ksp(AgCl) 增大",
-    "Ksp(AgCl) 减小"
+    "Kₛₚ(AgCl) 增大",
+    "Kₛₚ(AgCl) 减小"
    ],
    "answerIndex": 1,
    "answer": "B",
-   "analysis": "加入 Cl⁻ 使沉淀溶解平衡 AgCl(s) ⇌ Ag⁺ + Cl⁻ 逆向移动，溶解度减小（同离子效应）；Ksp 只与温度有关，不变。",
+   "analysis": "加入 Cl⁻ 使沉淀溶解平衡 AgCl(s) ⇌ Ag⁺ + Cl⁻ 逆向移动，溶解度减小（同离子效应）；Kₛₚ 只与温度有关，不变。",
    "steps": [],
    "substances": [
     "氯化银",
@@ -375,7 +375,7 @@
    "steps": [],
    "substances": [
     "乙醇",
-    "C2H6O",
+    "C₂H₆O",
     "乙醛"
    ],
    "tags": [
@@ -406,7 +406,7 @@
    "steps": [],
    "substances": [
     "苯",
-    "C6H6"
+    "C₆H₆"
    ],
    "tags": [
     "苯",
@@ -436,7 +436,7 @@
    "steps": [],
    "substances": [
     "葡萄糖",
-    "C6H12O6"
+    "C₆H₁₂O₆"
    ],
    "tags": [
     "糖类",
@@ -612,7 +612,7 @@
    ],
    "substances": [
     "过氧化钠",
-    "Na2O2",
+    "Na₂O₂",
     "二氧化碳"
    ],
    "tags": [
@@ -759,7 +759,7 @@
    ],
    "substances": [
     "二氧化硫",
-    "SO2",
+    "SO₂",
     "溴"
    ],
    "tags": [
@@ -979,15 +979,15 @@
   {
    "id": "builtin-s14",
    "kind": "解答题",
-   "stem": "25 ℃ 时 Ksp(AgCl) = 1.8×10⁻¹⁰。计算 AgCl 在纯水中的溶解度（以 mol·L⁻¹ 计），并说明加入 NaCl 对其溶解度的影响。",
+   "stem": "25 ℃ 时 Kₛₚ(AgCl) = 1.8×10⁻¹⁰。计算 AgCl 在纯水中的溶解度（以 mol·L⁻¹ 计），并说明加入 NaCl 对其溶解度的影响。",
    "options": [],
    "answerIndex": -1,
    "answer": "溶解度约 1.3×10⁻⁵ mol·L⁻¹；加 NaCl 使溶解度减小。",
    "analysis": "",
    "steps": [
     "设溶解度为 s mol·L⁻¹，则 c(Ag⁺) = c(Cl⁻) = s。",
-    "Ksp = s² = 1.8×10⁻¹⁰，s = √(1.8×10⁻¹⁰) ≈ 1.3×10⁻⁵ mol·L⁻¹。",
-    "加入 NaCl 使 c(Cl⁻) 增大，平衡逆向移动，AgCl 溶解度减小（同离子效应），Ksp 不变。"
+    "Kₛₚ = s² = 1.8×10⁻¹⁰，s = √(1.8×10⁻¹⁰) ≈ 1.3×10⁻⁵ mol·L⁻¹。",
+    "加入 NaCl 使 c(Cl⁻) 增大，平衡逆向移动，AgCl 溶解度减小（同离子效应），Kₛₚ 不变。"
    ],
    "substances": [
     "氯化银",
@@ -1040,7 +1040,7 @@
    ],
    "answerIndex": 1,
    "answer": "B",
-   "analysis": "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂:还原剂=1:2。",
+   "analysis": "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂：还原剂=1:2。",
    "steps": [],
    "substances": [],
    "tags": [
@@ -1353,16 +1353,16 @@
   {
    "id": "bq-calc-1",
    "kind": "解答题",
-   "stem": "将 5.6 g 铁粉加入 100 mL 1.0 mol/L CuSO₄ 溶液中充分反应，求析出铜的质量与反应后溶液中 Fe²⁺ 的物质的量浓度（体积不变）。",
+   "stem": "将 5.6 g 铁粉加入 100 mL 1.0 mol·L⁻¹ CuSO₄ 溶液中充分反应，求析出铜的质量与反应后溶液中 Fe²⁺ 的物质的量浓度（体积不变）。",
    "options": [],
    "answerIndex": -1,
-   "answer": "析出 Cu 6.4 g；c(Fe²⁺)=1.0 mol/L",
+   "answer": "析出 Cu 6.4 g；c(Fe²⁺)=1.0 mol·L⁻¹",
    "analysis": "Fe 与 CuSO₄ 1:1 反应，先判过量。",
    "steps": [
-    "n(Fe)=5.6 g÷56 g/mol=0.10 mol；n(CuSO₄)=0.100 L×1.0 mol/L=0.10 mol",
+    "n(Fe)=5.6 g÷56 g·mol⁻¹=0.10 mol；n(CuSO₄)=0.100 L×1.0 mol·L⁻¹=0.10 mol",
     "Fe+CuSO₄=FeSO₄+Cu，两者恰好完全反应",
-    "n(Cu)=0.10 mol，m(Cu)=0.10 mol×64 g/mol=6.4 g",
-    "n(Fe²⁺)=0.10 mol，c(Fe²⁺)=0.10 mol÷0.100 L=1.0 mol/L"
+    "n(Cu)=0.10 mol，m(Cu)=0.10 mol×64 g·mol⁻¹=6.4 g",
+    "n(Fe²⁺)=0.10 mol，c(Fe²⁺)=0.10 mol÷0.100 L=1.0 mol·L⁻¹"
    ],
    "substances": [],
    "tags": [
@@ -1385,7 +1385,7 @@
    "answer": "pH=7",
    "analysis": "先算过量 H⁺/OH⁻，等体积等浓度恰好中和。",
    "steps": [
-    "pH=2 盐酸 c(H⁺)=0.01 mol/L；pH=12 NaOH c(OH⁻)=0.01 mol/L",
+    "pH=2 盐酸 c(H⁺)=0.01 mol·L⁻¹；pH=12 NaOH c(OH⁻)=0.01 mol·L⁻¹",
     "等体积混合 n(H⁺)=n(OH⁻)，恰好中和",
     "混合后溶液呈中性，pH=7"
    ],
@@ -1437,7 +1437,7 @@
    "answer": "0.2 mol",
    "analysis": "4 mol HCl 中只有 2 mol 被氧化，电子守恒或方程式比例均可。",
    "steps": [
-    "n(Cl₂)=2.24 L÷22.4 L/mol=0.1 mol",
+    "n(Cl₂)=2.24 L÷22.4 L·mol⁻¹=0.1 mol",
     "MnO₂+4HCl(浓) 加热 MnCl₂+Cl₂↑+2H₂O",
     "每生成 1 mol Cl₂，被氧化的 HCl 为 2 mol",
     "被氧化 n(HCl)=0.1×2=0.2 mol"

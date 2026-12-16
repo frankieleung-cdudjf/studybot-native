@@ -20,15 +20,24 @@ COPIES = {
     "industrial.json": (["chem-app/android/app/src/main/assets/industrial.json",
                          "chem-app/ios/ChemLab/Resources/industrial.json",
                          "chem-app/shared/industrial.json"], 1, ""),
+    "chem-questions.json": (["chem-app/android/app/src/main/assets/chem-questions.json",
+                             "chem-app/shared/chem-questions.json"], 1, ""),
+    "exam-analysis.json": (["chem-app/android/app/src/main/assets/exam-analysis.json",
+                             "chem-app/ios/ChemLab/Resources/exam-analysis.json",
+                             "chem-app/shared/exam-analysis.json"], 1, ""),
+    "diy-lab.json": (["chem-app/android/app/src/main/assets/diy-lab.json",
+                      "chem-app/ios/ChemLab/Resources/diy-lab.json",
+                      "chem-app/shared/diy-lab.json"], 2, "\n"),
     "calc-topics.json": (["chem-app/android/app/src/main/assets/calc-topics.json",
                           "chem-app/ios/ChemLab/Resources/calc-topics.json",
                           "chem-app/shared/calc-topics.json"], 2, "\n"),
 }
 SKIP_KEYS = {
     "id", "searchAliases", "aliases", "model3d", "model3dId", "sceneId",
-    "color", "colorZone", "english", "symbol", "schema", "schemaVersion",
+    "color", "colorZone", "colorHex", "icon", "english", "symbol", "schema", "schemaVersion",
     "kind", "generatedFrom", "formulaNotation", "renderingNotes", "audit18",
     "logicSpec", "counts", "sourceBase", "themeId", "priority", "priorityReason",
+    "shellConfig", "valenceConfig", "massText", "oxidationStates", "electronConfig",
 }
 NO_PUNCT_KEYS = {"equation", "ionicEquation", "ionic", "cond", "condition",
                  "relatedReactions"}

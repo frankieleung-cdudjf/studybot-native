@@ -32,7 +32,7 @@ INTERNAL_KEYS = {
     "generatedFrom", "formulaNotation", "renderingNotes", "audit18",
     "logicSpec", "counts", "color", "colorZone", "sourceBase", "source",
     "sources", "script", "themeId", "checkpointTags", "tags", "category",
-    "block", "groupCategory", "metallicity", "english", "symbol",
+    "block", "groupCategory", "metallicity", "english", "symbol", "colorHex", "icon",
 }
 # calc-topics.json 安卓未读取：整文件内部（定性见报告）
 INTERNAL_FILES = {"calc-topics.json"}
@@ -118,6 +118,8 @@ def scan_strings(items, label):
     for cat, pat in PATTERNS.items():
         occ, nstr, samples = 0, 0, []
         for path, s in items:
+            if cat == "formula_plain" and path.endswith(".shellConfig"):
+                continue  # 电子层记法 K2 L8 M8 本就是平写，非化学式下标丢失
             hits = pat.findall(s)
             if cat == "subsup_bare":
                 hits = [h for h in hits if not re.search(r"_(?:ad|[bciyzF])$", h)
@@ -142,6 +144,8 @@ def kt_literals():
         text = f.read_text(encoding="utf-8")
         # 去掉注释行，避免把注释里的说明算成可见文案
         lines = [ln for ln in text.splitlines() if not ln.strip().startswith(("//", "*", "/*"))]
+        # userFacingText 映射的键是待替换的旧文案（不上屏），只扫值
+        lines = [re.sub(r'^\s*"(?:\\.|[^"\\])*"\s+to\s+', ' ', ln) for ln in lines]
         body = "\n".join(lines)
         for m in re.finditer(r'"(?:\\.|[^"\\])*"', body):
             lit = m.group(0)[1:-1]
@@ -158,7 +162,8 @@ def main():
 
     report = {}
     hard_total = 0
-    for fname in ["chem-data.json", "industrial.json", "calc-topics.json"]:
+    for fname in ["chem-data.json", "industrial.json", "calc-topics.json",
+                  "chem-questions.json", "exam-analysis.json", "diy-lab.json"]:
         data = json.loads((ASSETS / fname).read_text(encoding="utf-8"))
         all_strs = list(walk(data))
         visible = [(p, s) for p, s in all_strs if not is_internal(p, fname, s)]
