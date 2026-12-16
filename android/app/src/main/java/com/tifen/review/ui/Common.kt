@@ -48,6 +48,9 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DoableQuestion
+import com.tifen.review.data.cleanAnalysisForDisplay
+import com.tifen.review.data.cleanStemForDisplay
+import com.tifen.review.data.hasMissingOptionFigure
 import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.screens.FigureSvgView
 
@@ -155,20 +158,20 @@ fun QuestionCard(
                 }
             }
             // v9.1：题干/解析可能含 $...$ 行内公式，转 Unicode 后再显示
-            LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
+            LatexText(cleanStemForDisplay(q.stem), style = MaterialTheme.typography.bodyLarge)
             // 题图真渲染（2026-12-12 修复：图依赖题此前无图）
             if (q.figure.isNotBlank()) {
                 Spacer(Modifier.height(8.dp))
                 FigureSvgView(q.figure)
             }
-            if (q.figureNote.isNotBlank()) {
-                Spacer(Modifier.height(6.dp))
-                LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
-                    .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
-            }
+            // figureNote 为内部图源备注，不进作答表面（线A）
             Spacer(Modifier.height(8.dp))
 
-            if (q.isChoice) {
+            if (q.hasMissingOptionFigure()) {
+                Text("本题选项为图形，暂缺，暂不可作答。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            } else if (q.isChoice) {
                 q.options.forEach { opt ->
                     val letter = opt.trim().firstOrNull()?.toString() ?: ""
                     Row(
@@ -246,7 +249,7 @@ fun QuestionCard(
                 exit = shrinkVertically(uiSpring()) + fadeOut(uiSpring())
             ) {
                 LatexText(
-                    q.analysis.ifBlank { "暂无解析，参考答案：${q.answer}" },
+                    cleanAnalysisForDisplay(q.analysis).ifBlank { "暂无解析，参考答案：${q.answer}" },
                     style = MaterialTheme.typography.bodyMedium
                 )
             }

@@ -194,7 +194,7 @@ object PdfExport {
             // 试题部分：只含题干与选项，答案解析在后面分区，避免做题时瞥见答案。
             // ANSWERS_ONLY 跳过整段（答案卷不带题干）。
             if (mode != Mode.ANSWERS_ONLY) questions.forEachIndexed { idx, q ->
-                drawWrappedRich("${idx + 1}. （${q.type}）${q.stem}", 0f, paint, 20f)
+                drawWrappedRich("${idx + 1}. （${q.type}）${cleanStemForDisplay(q.stem)}", 0f, paint, 20f)
                 // 题图矢量绘制（2026-12-12 修复：PDF 此前无图）
                 if (q.figure.isNotBlank()) {
                     val figW = minOf(pageWidth - margin * 2, 420f)
@@ -206,14 +206,17 @@ object PdfExport {
                     y += figH + 8f
                     lastBottom = y - 8f
                 }
-                if (q.figureNote.isNotBlank()) {
-                    drawWrappedRich(q.figureNote, 16f, smallPaint, 16f)
+                // figureNote 为内部图源备注，不进 PDF（线A）
+                if (q.hasMissingOptionFigure()) {
+                    drawWrapped("本题选项为图形，暂缺。", 16f, smallPaint, 20f)
+                } else {
+                    q.options.forEach { opt ->
+                        drawWrappedRich(opt, 16f, paint, 20f)
+                    }
                 }
-                q.options.forEach { opt ->
-                    drawWrappedRich(opt, 16f, paint, 20f)
-                }
-                if (q.source.isNotBlank()) {
-                    drawWrapped("来源：${q.source}", 16f, smallPaint, 16f)
+                val cleanSource = cleanSourceForDisplay(q.source)
+                if (cleanSource.isNotBlank()) {
+                    drawWrapped("来源：$cleanSource", 16f, smallPaint, 16f)
                 }
                 y += 10f
             }
@@ -230,7 +233,7 @@ object PdfExport {
                         "${idx + 1}. 答案：${if (answer.isEmpty()) "见解析" else answer}",
                         0f, paint, 20f
                     )
-                    val analysis = q.analysis.trim()
+                    val analysis = cleanAnalysisForDisplay(q.analysis)
                     drawWrappedRich(
                         "解析：${if (analysis.isEmpty()) "本题暂无解析。" else analysis}",
                         16f, paint, 20f

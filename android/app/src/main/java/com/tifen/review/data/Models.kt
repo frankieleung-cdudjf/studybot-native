@@ -326,6 +326,26 @@ object FlexibleFigureSerializer : KSerializer<String> {
     }
 }
 
+/**
+ * source 容错：个别批次把 source 写成 {name,url,access} 对象，严格 String
+ * 解码会让整套卷被静默丢弃（线A 实测 6 套 81 题）。对象取 name，原文数据层
+ * 已同步清洗为字符串 + internalSource，此处作防复发兜底。
+ */
+object FlexibleSourceSerializer : KSerializer<String> {
+    override val descriptor: SerialDescriptor =
+        PrimitiveSerialDescriptor("FlexibleSource", PrimitiveKind.STRING)
+    override fun serialize(encoder: Encoder, value: String) = encoder.encodeString(value)
+    override fun deserialize(decoder: Decoder): String {
+        val input = decoder as? JsonDecoder ?: return decoder.decodeString()
+        return when (val el = input.decodeJsonElement()) {
+            is JsonPrimitive -> if (el is JsonNull) "" else el.content
+            is kotlinx.serialization.json.JsonObject ->
+                (el["name"] as? JsonPrimitive)?.content ?: ""
+            else -> ""
+        }
+    }
+}
+
 @Serializable
 data class StructuredQuestion(
     val id: String,
@@ -346,6 +366,7 @@ data class StructuredQuestion(
     val tags: List<String> = emptyList(),
     // v9.50 多考点标签: review-catalog 二级考点原文名 (旧数据缺字段走默认值, 向后兼容)
     val checkpointTags: List<String> = emptyList(),
+    @Serializable(with = FlexibleSourceSerializer::class)
     val source: String = "",
     // 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段走默认值）
     @Serializable(with = FlexibleFigureSerializer::class)

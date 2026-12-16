@@ -298,7 +298,7 @@ object Repo {
                 structuredPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "真题") } } +
                 mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } } +
                 localQuestions.mapIndexed { i, q -> q.toDoable(i + 1) }
-        val pool0 = poolAll.filter { !it.matchExcluded }
+        val pool0 = poolAll.filter { !it.matchExcluded && !it.hasMissingOptionFigure() }
         val pool = if (subject == "全部") pool0 else pool0.filter { it.subject.contains(subject) || subject.contains(it.subject) && it.subject.isNotBlank() }
         fun score(q: DoableQuestion): Int {
             // v9.50: hay 纳入 tags+checkpointTags (原只搜题干/来源/题型, 多考点标签搜不到)

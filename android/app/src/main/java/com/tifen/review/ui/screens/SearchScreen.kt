@@ -44,6 +44,13 @@ import com.tifen.review.data.PdfExport
 import com.tifen.review.data.Repo
 import com.tifen.review.data.Store
 import com.tifen.review.data.toDoable
+import com.tifen.review.data.cleanAnalysisForDisplay
+import com.tifen.review.data.cleanPaperTitle
+import com.tifen.review.data.cleanSourceForDisplay
+import com.tifen.review.data.cleanStemForDisplay
+import com.tifen.review.data.formatScore
+import com.tifen.review.data.hasMissingOptionFigure
+import com.tifen.review.data.paperTitle
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.QuestionCard
@@ -201,7 +208,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             }
         } else {
             dlState = dlState + (entry.id to
-                "暂无来源页链接" + (if (entry.source.isNotBlank()) "（来源：${entry.source}）" else ""))
+                "暂无来源页链接" + (cleanSourceForDisplay(entry.source).takeIf { it.isNotBlank() }?.let { "（来源：$it）" } ?: ""))
         }
     }
 
@@ -261,14 +268,15 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                     border = glassCardBorder()
                 ) {
                     Column(Modifier.padding(12.dp)) {
-                        Text("${paper.year}年 ${paper.province} ${paper.subject}试卷", style = MaterialTheme.typography.titleMedium)
+                        Text("${paperTitle(paper.year, paper.province, paper.subject)}试卷", style = MaterialTheme.typography.titleMedium)
                         Text(
-                            "${paper.filename} · ${(paper.size / 1024)} KB · 考试时长 ${paper.duration} 分钟",
+                            "${cleanPaperTitle(paper.filename)} · ${(paper.size / 1024)} KB · 考试时长 ${paper.duration} 分钟",
                             style = MaterialTheme.typography.bodySmall
                         )
-                        if (paper.url.isBlank() && structuredPaper == null && paper.source.isNotBlank()) {
+                        val listSource = cleanSourceForDisplay(paper.source)
+                        if (paper.url.isBlank() && structuredPaper == null && listSource.isNotBlank()) {
                             Text(
-                                "来源：${paper.source}（${paper.credibility}）",
+                                "来源：$listSource（${paper.credibility}）",
                                 style = MaterialTheme.typography.bodySmall
                             )
                         }
@@ -355,7 +363,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             val ansFile = DownloadDirs.downloadedPaper(context, answer)
                             val ansState = dlState[answer.id]
                             Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text("答案：${answer.filename}", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
+                                Text("答案：${cleanPaperTitle(answer.filename)}", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
                                 TextButton(
                                     onClick = { previewEntry = answer },
                                     modifier = Modifier.height(44.dp)
@@ -444,7 +452,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
         ) {
             TextButton(onClick = onBack, modifier = Modifier.height(44.dp)) { Text("← 返回列表") }
             Text(
-                entry.filename,
+                cleanPaperTitle(entry.filename),
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.weight(1f)
             )
@@ -452,19 +460,13 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
         if (structured != null) {
             val meta = structured.paper
             Text(
-                "${meta.year}年${meta.province}${meta.subject} · 本地整卷预览（共 ${structured.questions.size} 题" +
+                "${paperTitle(meta.year, meta.province, meta.subject)} · 本地整卷预览（共 ${structured.questions.size} 题" +
                     (if (meta.duration > 0) " · 时长 ${meta.duration} 分钟" else "") +
-                    (if (meta.totalScore > 0) " · 满分 ${"%g".format(meta.totalScore)} 分" else "") + "）",
+                    (if (meta.totalScore > 0) " · 满分 ${formatScore(meta.totalScore)} 分" else "") + "）",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
             )
-            structured.answerNote?.takeIf { it.isNotBlank() }?.let { note ->
-                Text(
-                    note,
-                    style = MaterialTheme.typography.bodySmall,
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
-                )
-            }
+            // answerNote 为内部核查备注，不进用户表面（线A）
             Row(Modifier.padding(horizontal = 20.dp, vertical = 6.dp)) {
                 listOf("题目", "答案解析").forEachIndexed { i, label ->
                     Button(
@@ -492,7 +494,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                     ) {
                         Column(Modifier.padding(12.dp)) {
                             Text(
-                                "第 ${q.no} 题 · ${q.type} · ${"%g".format(q.score)} 分" +
+                                "第 ${q.no} 题 · ${q.type} · ${formatScore(q.score)} 分" +
                                     if (q.elective) " · 选考（二选一，只计一道）" else "",
                                 style = MaterialTheme.typography.labelLarge,
                                 color = MaterialTheme.colorScheme.primary
@@ -503,25 +505,23 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                                     style = MaterialTheme.typography.bodyLarge
                                 )
                                 if (q.analysis.isNotBlank()) {
-                                    LatexText(q.analysis, style = MaterialTheme.typography.bodyMedium)
+                                    LatexText(cleanAnalysisForDisplay(q.analysis), style = MaterialTheme.typography.bodyMedium)
                                 } else if (q.answer.isBlank()) {
                                     Text("本题暂无参考答案与解析。",
                                         style = MaterialTheme.typography.bodyMedium)
                                 }
                                 if (q.figure.isNotBlank()) FigureSvgView(q.figure)
-                                if (q.figureNote.isNotBlank()) {
-                                    LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
-                                        .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
-                                }
                             } else {
-                                LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
+                                LatexText(cleanStemForDisplay(q.stem), style = MaterialTheme.typography.bodyLarge)
                                 if (q.figure.isNotBlank()) FigureSvgView(q.figure)
-                                if (q.figureNote.isNotBlank()) {
-                                    LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
-                                        .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
-                                }
-                                q.options.forEach { opt ->
-                                    LatexText(opt, style = MaterialTheme.typography.bodyMedium)
+                                if (q.hasMissingOptionFigure()) {
+                                    Text("本题选项为图形，暂缺，已排除演练与考点匹配。",
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                } else {
+                                    q.options.forEach { opt ->
+                                        LatexText(opt, style = MaterialTheme.typography.bodyMedium)
+                                    }
                                 }
                             }
                         }
@@ -555,15 +555,13 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                     "原因：它还没有拆成题级结构化数据（无法本地整卷预览），也没有可直达的在线 PDF 地址（无法在线打开原卷）。这不是网络问题，换网络或重试都不会出现预览。",
                     style = MaterialTheme.typography.bodyMedium
                 )
-                if (entry.source.isNotBlank()) {
-                    Text("来源：${entry.source}（${entry.credibility}）",
+                val cleanSource = cleanSourceForDisplay(entry.source)
+                if (cleanSource.isNotBlank()) {
+                    Text("来源：$cleanSource（${entry.credibility}）",
                         style = MaterialTheme.typography.bodySmall,
                         modifier = Modifier.padding(top = 8.dp))
                 }
-                if (entry.note.isNotBlank()) {
-                    LatexText(entry.note, style = MaterialTheme.typography.bodySmall,
-                        modifier = Modifier.padding(top = 8.dp))
-                }
+                // entry.note 为内部入库备注，不进用户表面（线A）
                 if (entry.sourceUrl.startsWith("http")) {
                     Spacer(Modifier.height(10.dp))
                     Button(
@@ -617,9 +615,8 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
                 border = glassCardBorder()
             ) {
                 Column(Modifier.padding(12.dp)) {
-                    Text("${p.year}年 ${p.province} ${p.subject}", style = MaterialTheme.typography.titleMedium)
-                    Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${"%g".format(p.totalScore)} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
-                    if (p.answerNote.isNotBlank()) LatexText(p.answerNote, style = MaterialTheme.typography.bodySmall)
+                    Text(paperTitle(p.year, p.province, p.subject), style = MaterialTheme.typography.titleMedium)
+                    Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${formatScore(p.totalScore)} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
                     Spacer(Modifier.height(6.dp))
                     Button(onClick = { onNavigate("exam/${p.id}") }, modifier = Modifier.height(44.dp)) { Text("开始演练") }
                 }
@@ -654,7 +651,10 @@ fun ExamScreen(paperId: String) {
         if (remaining <= 0) submitted = true
     }
 
-    val objective = paper.questions.filter { it.options.isNotEmpty() }
+    // 选项图缺失题不进演练表面（数据保留在整卷预览可查），计分同步排除
+    val drillQuestions = paper.questions.filter { !it.hasMissingOptionFigure() }
+    val excludedCount = paper.questions.size - drillQuestions.size
+    val objective = drillQuestions.filter { it.options.isNotEmpty() }
     val correctCount = if (submitted) objective.count { q ->
         answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()
     } else 0
@@ -679,7 +679,7 @@ fun ExamScreen(paperId: String) {
 
     Column(Modifier.fillMaxSize()) {
         Text(
-            "${paper.paper.year}年 ${paper.paper.province} ${paper.paper.subject} · 演练",
+            "${paperTitle(paper.paper.year, paper.paper.province, paper.paper.subject)} · 演练",
             style = MaterialTheme.typography.titleLarge,
             modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp)
         )
@@ -687,14 +687,21 @@ fun ExamScreen(paperId: String) {
         val ss = remaining % 60
         Text(
             if (!started) "考试时长 ${paper.paper.duration} 分钟，点开始后倒计时"
-            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确，客观得分 ${"%g".format(objectiveScore)} / ${"%g".format(paper.paper.totalScore)} 分（主观题请对照答案自评）"
+            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确，客观得分 ${formatScore(objectiveScore)} / ${formatScore(paper.paper.totalScore)} 分（主观题请对照答案自评）"
             else "剩余时间 %02d:%02d".format(mm, ss),
             style = MaterialTheme.typography.bodyMedium,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
         if (hasElective) {
             Text(
-                "选考题（二选一）：只计其中一道（取较高分），满分按 ${"%g".format(paper.paper.totalScore)} 分计。",
+                "选考题（二选一）：只计其中一道（取较高分），满分按 ${formatScore(paper.paper.totalScore)} 分计。",
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+            )
+        }
+        if (excludedCount > 0) {
+            Text(
+                "本卷有 $excludedCount 题选项为图形且暂缺，已排除演练（整卷预览可查题干）。",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
             )
@@ -714,21 +721,17 @@ fun ExamScreen(paperId: String) {
             if (!started) {
                 item { EmptyHint("点“开始计时演练”后按当年官方考试时长倒计时，粉笔式作答：选择题点选，填空/大题键入。") }
             } else {
-                items(paper.questions, key = { it.id }) { q ->
+                items(drillQuestions, key = { it.id }) { q ->
                     Card(
                         Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                         colors = glassCardColors(),
                     border = glassCardBorder()
                     ) {
                         Column(Modifier.padding(14.dp)) {
-                            Text("${q.no}. （${q.type} · ${q.score} 分${if (q.elective) " · 选考" else ""}）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
-                            LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
+                            Text("${q.no}. （${q.type} · ${formatScore(q.score)} 分${if (q.elective) " · 选考" else ""}）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                            LatexText(cleanStemForDisplay(q.stem), style = MaterialTheme.typography.bodyLarge)
                             if (q.figure.isNotBlank()) {
                                 FigureSvgView(q.figure)
-                            }
-                            if (q.figureNote.isNotBlank()) {
-                                LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
-                                    .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
                             }
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->
@@ -762,7 +765,7 @@ fun ExamScreen(paperId: String) {
                                 modifier = Modifier.height(44.dp)
                             ) { Text(if (showAnswer[q.id] == true) "收起答案" else "查看答案") }
                             if (submitted && showAnswer[q.id] == true) {
-                                LatexText("答案：${q.answer}\n${q.analysis}", style = MaterialTheme.typography.bodyMedium)
+                                LatexText("答案：${q.answer}\n${cleanAnalysisForDisplay(q.analysis)}", style = MaterialTheme.typography.bodyMedium)
                             }
                         }
                     }
@@ -873,7 +876,7 @@ private fun MatchingTab() {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    "共匹配 ${displayResults.size} 题，已选篮子 $selectedCount 题；点开卡片即可预览题干/选项并立即看解析",
+                    "共匹配 ${displayResults.size} 题，已选 $selectedCount 题",
                     style = MaterialTheme.typography.bodySmall,
                     modifier = Modifier.weight(1f)
                 )
@@ -914,12 +917,6 @@ private fun MatchingTab() {
                         modifier = Modifier.height(48.dp).padding(start = 8.dp)
                     ) { Text("生成套卷（$selectedCount 题）") }
                 }
-            } else {
-                Text(
-                    "勾选多道题后，这里会出现「生成套卷」按钮；单题可点卡片下方「单题 PDF」直接下载。",
-                    style = MaterialTheme.typography.bodySmall,
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
-                )
             }
             if (exportMsg != null) {
                 Text(

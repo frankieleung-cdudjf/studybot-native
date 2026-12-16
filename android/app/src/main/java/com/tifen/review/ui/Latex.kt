@@ -447,7 +447,7 @@ object Latex {
     internal fun mixedNodes(s: String): List<Node> {
         if (s.isEmpty()) return emptyList()
         val out = mutableListOf<Node>()
-        val parts = decodeEntities(s).split('$')
+        val parts = normalizePlainScripts(decodeEntities(s)).split('$')
         for ((idx, seg) in parts.withIndex()) {
             if (seg.isEmpty()) continue
             out.addAll(
@@ -1138,6 +1138,230 @@ object Latex {
             }
         }
         return false
+    }
+
+    // ---------- 纯文本上下标规范化（线A 2026-12-16） ----------
+    // 数据里大量化学式/离子/科学计数/变量下标是纯 ASCII（FeSO4、S2-、K+、
+    // 1×103、t1、xB、sp3），此前原样显示上下标全丢。只处理 $...$ 外的散文段，
+    // 转成 Unicode 上/下标字形后由 normalizeSequence 合并为真 Sup/Sub 节点；
+    // 字母下标（N_A、x_B、K_a1）无字形，用 $...$ 插入后走公式管线。
+    // 防误伤：元素符号白名单全 token 解析（英文词 Carbon/DNA 不转）、
+    // 电荷符号后跟字母/数字不转（方程式 Fe+CuSO4 的 + 是加号）、
+    // ×100 档位不转科学计数、URL 段跳过、log/ln 后的数字不转下标。
+
+    private val ELEMENTS = setOf(
+        "H", "He", "Li", "Be", "B", "C", "N", "O", "F", "Ne", "Na", "Mg", "Al",
+        "Si", "P", "S", "Cl", "Ar", "K", "Ca", "Sc", "Ti", "V", "Cr", "Mn", "Fe",
+        "Co", "Ni", "Cu", "Zn", "Ga", "Ge", "As", "Se", "Br", "Kr", "Rb", "Sr",
+        "Y", "Zr", "Nb", "Mo", "Tc", "Ru", "Rh", "Pd", "Ag", "Cd", "In", "Sn",
+        "Sb", "Te", "I", "Xe", "Cs", "Ba", "La", "Ce", "Pt", "Au", "Hg", "Tl",
+        "Pb", "Bi", "Po", "At", "Rn", "Ra", "Th", "U", "Np", "Pu"
+    )
+
+    private fun subGlyphs(digits: String): String =
+        digits.map { SUB_MAP[it] ?: it }.joinToString("")
+
+    private fun supGlyphs(s: String): String =
+        s.map { SUP_MAP[it] ?: if (it == '−') '⁻' else it }.joinToString("")
+
+    /** 解析 s[start] 处的化学式，成功返回 (渲染文本, 结束下标)；无数字且无电荷返回 null。 */
+    private fun parseFormula(s: String, start: Int, allowPlain: Boolean = false): Pair<String, Int>? {
+        var i = start
+        val out = StringBuilder()
+        var elements = 0
+        var hasDigit = false
+        var lastDigitRun = "" // 最后一个元素/基团的数字串（电荷拆分用）
+        var lastDigitOutStart = -1
+        while (i < s.length) {
+            val c = s[i]
+            if (c == '(') {
+                val close = s.indexOf(')', i)
+                if (close < 0) break
+                val inner = parseFormula(s, i + 1, allowPlain = true)
+                if (inner == null || inner.second != close) break
+                out.append('(').append(inner.first).append(')')
+                i = close + 1
+                elements++
+                val dStart = i
+                while (i < s.length && s[i].isDigit()) i++
+                lastDigitRun = s.substring(dStart, i)
+                lastDigitOutStart = out.length
+                if (lastDigitRun.isNotEmpty()) {
+                    hasDigit = true
+                    out.append(subGlyphs(lastDigitRun))
+                }
+                continue
+            }
+            if (!c.isUpperCase()) break
+            val two = if (i + 1 < s.length && s[i + 1].isLowerCase())
+                s.substring(i, i + 2) else null
+            val el = when {
+                two != null && two in ELEMENTS -> two
+                c.toString() in ELEMENTS -> c.toString()
+                else -> break
+            }
+            out.append(el)
+            i += el.length
+            elements++
+            val dStart = i
+            while (i < s.length && s[i].isDigit()) i++
+            lastDigitRun = s.substring(dStart, i)
+            lastDigitOutStart = out.length
+            if (lastDigitRun.isNotEmpty()) {
+                hasDigit = true
+                out.append(subGlyphs(lastDigitRun))
+            }
+        }
+        if (elements == 0) return null
+        // token 必须完整消费：后面紧跟 ASCII 字母说明是英文词/缩写，不转
+        if (i < s.length && s[i].isLetter() && s[i].code < 128) return null
+        // 电荷：公式后 + / -，且符号后不跟字母/数字（否则是方程式加号/减号）
+        var charge = ""
+        if (i < s.length && (s[i] == '+' || s[i] == '-') &&
+            (i + 1 >= s.length || !(s[i + 1].isLetterOrDigit() && s[i + 1].code < 128))
+        ) {
+            val sign = s[i].toString()
+            charge = when {
+                // 单元素带数字：S2-、Fe3+、Cu2+ 数字是电荷量
+                elements == 1 && lastDigitRun.length == 1 -> {
+                    out.delete(lastDigitOutStart, out.length)
+                    supGlyphs(lastDigitRun + sign)
+                }
+                // 多元素末位两位数：CO32-、SO42- 前一位下标、末位电荷量
+                lastDigitRun.length >= 2 -> {
+                    out.delete(lastDigitOutStart, out.length)
+                    out.append(subGlyphs(lastDigitRun.dropLast(1)))
+                    supGlyphs(lastDigitRun.takeLast(1) + sign)
+                }
+                // NH4+、K+、OH-：数字是下标，符号本身上标
+                else -> supGlyphs(sign)
+            }
+            i++
+        }
+        if (!hasDigit && charge.isEmpty() && !allowPlain) return null
+        return (out.toString() + charge) to i
+    }
+
+    private fun normalizeFormulas(seg: String): String {
+        val out = StringBuilder()
+        var i = 0
+        while (i < seg.length) {
+            val c = seg[i]
+            val prevOk = i == 0 || !(seg[i - 1].isLetter() && seg[i - 1].code < 128)
+            if (prevOk && (c.isUpperCase() || c == '(')) {
+                val parsed = parseFormula(seg, i)
+                if (parsed != null) {
+                    out.append(parsed.first)
+                    i = parsed.second
+                    continue
+                }
+            }
+            out.append(c)
+            i++
+        }
+        return out.toString()
+    }
+
+    internal fun normalizePlainScripts(s: String): String {
+        if (s.isEmpty()) return s
+        val parts = s.split('$')
+        return parts.mapIndexed { idx, seg ->
+            if (idx % 2 == 1) seg else normalizePlainSegment(seg)
+        }.joinToString("$")
+    }
+
+    private fun normalizePlainSegment(seg0: String): String {
+        if (seg0.isBlank()) return seg0
+        // URL 段不规范化（链接里的字母+数字不是下标）
+        if (seg0.contains("://")) {
+            return seg0.split(Regex("\\s+")).joinToString(" ") { tok ->
+                if (tok.contains("://")) tok else normalizePlainSegment(tok)
+            }
+        }
+        var seg = seg0
+        val placeholders = mutableListOf<String>()
+        fun protect(latex: String): String {
+            placeholders.add(latex)
+            return "\uE000${placeholders.lastIndex}\uE001"
+        }
+        // K_a / pK_a / K_sp 等字母下标先保护，避免变量下标规则误伤
+        seg = Regex("""(?<![A-Za-z])(p?K)(sp|[abw])(\d)?(?![A-Za-z0-9])""")
+            .replace(seg) { m ->
+                val sub = m.groupValues[2] + m.groupValues[3]
+                protect("$" + m.groupValues[1] + "_{" + sub + "}$")
+            }
+        // 阿伏加德罗常数 N_A：只认数字后/明确语境，生物 NA（去甲肾上腺素）不转
+        seg = Regex("""(\d)NA(?![A-Za-z])""").replace(seg) { m ->
+            m.groupValues[1] + protect("$" + "N_A" + "$")
+        }
+        seg = Regex("""(?<![A-Za-z])NA(?=为阿伏加德罗|表示阿伏加德罗|的值|个)""")
+            .replace(seg) { protect("$" + "N_A" + "$") }
+        // 变量字母下标 x_B / x_C（点位下标）；m_B、p_A 等只认等号语境防单位误伤
+        seg = Regex("""(?<![A-Za-z])([xy])([A-Z])(?![A-Za-z])""").replace(seg) { m ->
+            protect("$" + m.groupValues[1] + "_" + m.groupValues[2] + "$")
+        }
+        seg = Regex("""(?<![A-Za-z])([mvptFVUT])([A-Z])(?=\s*=)""").replace(seg) { m ->
+            if (m.value == "pH") m.value
+            else protect("$" + m.groupValues[1] + "_" + m.groupValues[2] + "$")
+        }
+        // 动能/势能 E_k / E_p
+        seg = Regex("""(?<![A-Za-z])E([kp])(?![A-Za-z])""").replace(seg) { m ->
+            protect("$" + "E_" + m.groupValues[1] + "$")
+        }
+        // 科学计数：1×103、1.5×105、2.4×10−4、1×10^-5（×100 档位指数为 0 不转）
+        seg = Regex("""(\d+(?:\.\d+)?)\s*×\s*10(?:\^\{?([−-]?\d+)\}?|([−-]\d+)|([1-9]\d?))(?![0-9])""")
+            .replace(seg) { m ->
+                val exp = m.groupValues[2].ifEmpty { m.groupValues[3] }
+                    .ifEmpty { m.groupValues[4] }
+                if (exp.trimStart('−', '-').startsWith("0")) m.value
+                else m.groupValues[1] + "×10" + supGlyphs(exp)
+            }
+        // 裸 10^3 / 10^{-5}
+        seg = Regex("""(?<![0-9])10\^\{?([−-]?\d+)\}?""").replace(seg) { m ->
+            "10" + supGlyphs(m.groupValues[1])
+        }
+        // 离子电荷 ^ 写法：SO4^2-、Cu^2+、H^+
+        seg = Regex("""([A-Za-z0-9\)])\^(\d*[+-])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs(m.groupValues[2])
+        }
+        // 杂化 sp2/sp3、sp3d2、dsp2
+        seg = Regex("""(?<![A-Za-z])(d?sp)([23])d([12])(?![0-9])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs(m.groupValues[2]) + "d" + supGlyphs(m.groupValues[3])
+        }
+        seg = Regex("""(?<![A-Za-z])(d?sp)([23])(?![0-9A-Za-z])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs(m.groupValues[2])
+        }
+        // 电子排布 1s2、2p6、3d5（数字是电子数，上标）
+        seg = Regex("""(?<![A-Za-z0-9])([1-7][spdf])(\d{1,2})(?![0-9A-Za-z])""")
+            .replace(seg) { m -> m.groupValues[1] + supGlyphs(m.groupValues[2]) }
+        // 化学式/离子：FeSO4、S2-、K+、Ca(OH)2、CO32-
+        seg = normalizeFormulas(seg)
+        // 单位指数：5 m2、2.4 m3/s、kg/m3、m/s2
+        seg = Regex("""(?<=[0-9]\s)(m|cm|mm|km)([23])(?![0-9A-Za-z])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs(m.groupValues[2])
+        }
+        seg = Regex("""(?<![A-Za-z0-9])(m|cm|mm|km)([23])(?=/)""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs(m.groupValues[2])
+        }
+        seg = Regex("""(?<=/)(s|m|cm)([23])(?![0-9A-Za-z])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs(m.groupValues[2])
+        }
+        // 单位负指数：mol·L-1、kJ·mol-1、10 s-1
+        seg = Regex("""(·[A-Za-z]+)-([12])(?![0-9A-Za-z])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs("-" + m.groupValues[2])
+        }
+        seg = Regex("""(?<=[0-9]\s)([A-Za-z]+)-([12])(?![0-9A-Za-z])""").replace(seg) { m ->
+            m.groupValues[1] + supGlyphs("-" + m.groupValues[2])
+        }
+        // 变量数字下标：t1、v0、m1、x12、θ0（限 1-2 位，X100 类型号不转；
+        // log2/ln2 的字母前有字母已被 (?<![A-Za-z]) 排除）
+        seg = Regex("""(?<![A-Za-z0-9_])([A-Za-zα-ωΑ-Ω])(\d{1,2})(?![0-9A-Za-z])""")
+            .replace(seg) { m -> m.groupValues[1] + subGlyphs(m.groupValues[2]) }
+        // 还原字母下标占位
+        seg = Regex("\uE000(\\d+)\uE001").replace(seg) { m ->
+            placeholders[m.groupValues[1].toInt()]
+        }
+        return seg
     }
 
     // 兜底校验：渲染结果含裸露 _ \ {} 即不合格（cases 纯文本用 ⎧⎩，不触发）
