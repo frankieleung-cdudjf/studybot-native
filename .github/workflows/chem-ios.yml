@@ -96,7 +96,10 @@ jobs:
           path: chem-app/ios/ChemLab.ipa
           retention-days: 30
 
+      # 守卫：仅 main 更新对外 chem-latest；功能分支 dispatch 只出 artifact，
+      # 不覆盖 latest（2026-12-16 集成线加）。
       - name: Release chem-latest
+        if: github.ref == 'refs/heads/main'
         uses: ncipollo/release-action@v1
         with:
           tag: chem-latest
@@ -106,4 +109,4 @@ jobs:
           artifacts: chem-app/ios/ChemLab.ipa
           body: |
             化境ChemX iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.0.0，最低 iOS 18。
+            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.3.0，最低 iOS 18。

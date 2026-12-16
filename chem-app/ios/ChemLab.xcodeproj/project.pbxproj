@@ -21,6 +21,7 @@
 		21814CD4B1FED7F19EFF697B = {isa = PBXBuildFile; fileRef = E99C9BFB3D13DB183B27056A; };
 		E7A11A1512160001AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160001AB010001; };
 		357F32F8AC0E5D9AEDDB4F58 = {isa = PBXBuildFile; fileRef = 1B6BFDB1A663D200145404C8; };
+		8E5C84B84A1B51C1A00383DA = {isa = PBXBuildFile; fileRef = 650F2EE6626CD5D763099597; };
 		76898759E1B1B125566BD9DE = {isa = PBXBuildFile; fileRef = 2CC4A0FE37731FFA55E85794; };
 		76CE17C40D12125EB561E02B = {isa = PBXBuildFile; fileRef = 1E327938389A9670921ABA95; };
 		F018A947732A57F22D438779 = {isa = PBXBuildFile; fileRef = E57A2BC6D765CCD9AA0049E4; };
@@ -72,6 +73,7 @@
 		E99C9BFB3D13DB183B27056A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicTableView.swift; path = PeriodicTableView.swift; sourceTree = "<group>"; };
 		E7A11A1512160001AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AtomHallView.swift; path = AtomHallView.swift; sourceTree = "<group>"; };
 		1B6BFDB1A663D200145404C8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AtomStage3D.swift; path = AtomStage3D.swift; sourceTree = "<group>"; };
+		650F2EE6626CD5D763099597 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PeriodicSkyline3D.swift; path = PeriodicSkyline3D.swift; sourceTree = "<group>"; };
 		2CC4A0FE37731FFA55E85794 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = KnowledgeView.swift; path = KnowledgeView.swift; sourceTree = "<group>"; };
 		1E327938389A9670921ABA95 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FavoritesView.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 		E57A2BC6D765CCD9AA0049E4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AboutView.swift; path = AboutView.swift; sourceTree = "<group>"; };
@@ -151,6 +153,7 @@
 				E99C9BFB3D13DB183B27056A,
 				E7A11A1512160001AB010001,
 				1B6BFDB1A663D200145404C8,
+				650F2EE6626CD5D763099597,
 				2CC4A0FE37731FFA55E85794,
 				1E327938389A9670921ABA95,
 				E57A2BC6D765CCD9AA0049E4,
@@ -281,6 +284,7 @@
 				21814CD4B1FED7F19EFF697B,
 				E7A11A1512160001AB010002,
 				357F32F8AC0E5D9AEDDB4F58,
+				8E5C84B84A1B51C1A00383DA,
 				76898759E1B1B125566BD9DE,
 				76CE17C40D12125EB561E02B,
 				F018A947732A57F22D438779,
@@ -320,12 +324,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -348,12 +352,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -372,8 +376,8 @@
 				INFOPLIST_FILE = ChemLab/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.2.0;
-				CURRENT_PROJECT_VERSION = 2;
+				MARKETING_VERSION = 1.3.0;
+				CURRENT_PROJECT_VERSION = 3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -397,8 +401,8 @@
 				INFOPLIST_FILE = ChemLab/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.2.0;
-				CURRENT_PROJECT_VERSION = 2;
+				MARKETING_VERSION = 1.3.0;
+				CURRENT_PROJECT_VERSION = 3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.chem;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
