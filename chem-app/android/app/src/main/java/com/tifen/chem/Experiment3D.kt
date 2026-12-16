@@ -5,6 +5,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -57,6 +59,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.tifen.chem.gl3d.GlCamera
+import com.tifen.chem.gl3d.GlFullscreenDialog
 import com.tifen.chem.gl3d.GlSceneView
 import com.tifen.chem.gl3d.buildExperimentScene
 import kotlinx.coroutines.delay
@@ -549,8 +552,8 @@ fun Experiment3DScreen(id: String) {
         item { Spacer(Modifier.height(32.dp)) }
     }
     if (fullscreen) {
-        Dialog(onDismissRequest = { fullscreen = false },
-            properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        // 安卓沉浸式全屏：隐藏系统栏、边缘滑动临时唤出、返回手势关全屏
+        GlFullscreenDialog(onDismiss = { fullscreen = false }) {
             Box(Modifier.fillMaxSize().background(Color(0xFF031A21))) {
                 ExperimentSceneCanvas(item, config, yaw + if (autoRotate) time * 0.35f else 0f,
                     pitch, zoom, progress, time, activeIndex, showLabels, amount,
@@ -567,7 +570,7 @@ fun Experiment3DScreen(id: String) {
                         panTarget = panTarget - cam.right() * (dx * k) + cam.up() * (dy * k)
                     })
                 Column(
-                    Modifier.padding(16.dp).clip(RoundedCornerShape(14.dp))
+                    Modifier.statusBarsPadding().padding(16.dp).clip(RoundedCornerShape(14.dp))
                         .background(Color.Black.copy(alpha = 0.45f))
                         .padding(horizontal = 14.dp, vertical = 10.dp)
                 ) {
@@ -581,7 +584,7 @@ fun Experiment3DScreen(id: String) {
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 FlowRow(
-                    Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(16.dp),
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth().navigationBarsPadding().padding(16.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
