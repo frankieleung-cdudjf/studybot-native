@@ -75,7 +75,7 @@ struct PhysStageView: View {
         PhysSceneView(sceneKind: PhysSceneMap.mapped(sceneKind, title: title),
                       params: [:], dualView: true)
             // 3D 仪表盘控件封顶字号，AX 大字体下不撑宽整页（正文不受限）
-            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+            .dynamicTypeSize(...DynamicTypeSize.large)
             .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                         style: .continuous))
             .overlay(
