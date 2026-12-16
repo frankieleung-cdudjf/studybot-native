@@ -785,7 +785,7 @@ struct AtomHallView: View {
                     scale: scale, center: center).point
                 let name = AtomConfig.shellNames[min(layer, 6)]
                 drawLeaderLabel(
-                    context: context, anchor: anchor,
+                    context: &context, anchor: anchor,
                     labelPoint: CGPoint(x: anchor.x + 14,
                                         y: anchor.y - CGFloat(layer) * 2),
                     text: "\(name)层 \(count)e⁻",
@@ -834,7 +834,7 @@ struct AtomHallView: View {
                     radius: 0.13, time: time)
         if showLabels {
             drawLeaderLabel(
-                context: context,
+                context: &context,
                 anchor: CGPoint(x: center.x + CGFloat(scale * 0.55),
                                 y: center.y - CGFloat(scale * 0.45)),
                 labelPoint: CGPoint(x: center.x + CGFloat(scale * 0.62),
