@@ -1,0 +1,114 @@
+import SwiftUI
+
+/// 物境PhysX —— 高中物理独立专项 App：
+/// 首页（四大重点专区置顶）/ 实验 / 模型 / 考点 / 我的。
+/// 与化境 ChemX 同水准：蓝底调区分，外观跟随系统/浅/深三档。
+@main
+struct PhysLabApp: App {
+    @StateObject private var store = DataStore()
+    /// 外观三档：跟随系统（默认）/ 浅色 / 深色，我的页可调并持久化
+    @AppStorage(AppearanceMode.storageKey) private var appearanceRaw =
+        AppearanceMode.system.rawValue
+
+    var body: some Scene {
+        WindowGroup {
+            #if DEBUG
+            // CI 截图路由（仅 Debug 构建）：-physScreenshotPage <页>
+            // 直达关键页供 simctl 截图过闸门；Release 包不含此代码。
+            if let page = Self.screenshotPage {
+                ScreenshotRootView(page: page)
+                    .environmentObject(store)
+                    .preferredColorScheme(
+                        AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
+            } else {
+                rootView
+            }
+            #else
+            rootView
+            #endif
+        }
+    }
+
+    private var rootView: some View {
+        RootView()
+            .environmentObject(store)
+            .preferredColorScheme(
+                AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
+    }
+
+    #if DEBUG
+    static var screenshotPage: String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-physScreenshotPage"),
+              i + 1 < args.count else { return nil }
+        return args[i + 1]
+    }
+    #endif
+}
+
+#if DEBUG
+/// CI 截图根视图（仅 Debug）：按启动参数直达关键页，见 phys-ios.yml。
+/// 详情页以独立导航栈呈现（无底部 Tab 栏，与真机推入的差别在报告中明说）。
+struct ScreenshotRootView: View {
+    var page: String
+    @EnvironmentObject private var store: DataStore
+
+    var body: some View {
+        NavigationStack {
+            content
+                .navigationDestination(for: Experiment.self) {
+                    ExperimentDetailView(experiment: $0)
+                }
+                .navigationDestination(for: PhysModel.self) {
+                    ModelDetailView(model: $0)
+                }
+                .navigationDestination(for: Checkpoint.self) {
+                    CheckpointDetailView(checkpoint: $0)
+                }
+                .navigationDestination(for: FormulaItem.self) {
+                    FormulaDetailView(formula: $0)
+                }
+        }
+        .tint(Theme.accent)
+    }
+
+    @ViewBuilder
+    private var content: some View {
+        switch page {
+        case "home": HomeView()
+        case "experiments": ExperimentsView()
+        case "experiment-detail":
+            if let e = store.data.experiments.first(where: { $0.id.contains("pendulum") })
+                ?? store.data.experiments.first {
+                ExperimentDetailView(experiment: e)
+            } else { HomeView() }
+        case "experiment-electric":
+            if let e = store.data.experiments.first(where: { $0.id.contains("emf") })
+                ?? store.data.experiments.first {
+                ExperimentDetailView(experiment: e)
+            } else { HomeView() }
+        case "models": ModelsView()
+        case "model-detail":
+            if let m = store.data.models.first(where: { $0.id.contains("orbit") })
+                ?? store.data.models.first {
+                ModelDetailView(model: m)
+            } else { HomeView() }
+        case "topics": TopicsView()
+        case "checkpoint-detail":
+            if let cp = store.data.allCheckpoints.first {
+                CheckpointDetailView(checkpoint: cp)
+            } else { TopicsView() }
+        case "mine": MineView()
+        case "search": GlobalSearchView()
+        case "formulas": FormulasView()
+        case "constants": ConstantsView()
+        case "tools": CalculatorToolsView()
+        case "zone-electric", "zone-composite", "zone-orbit", "zone-wave":
+            if let zone = FocusZones.zone(String(page.dropFirst("zone-".count))) {
+                FocusZoneDetailView(zone: zone)
+            } else { HomeView() }
+        default: HomeView()
+        }
+    }
+}
+#endif

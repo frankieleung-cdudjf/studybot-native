@@ -1,0 +1,286 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		20CE71466ACC564B2115904D = {isa = PBXBuildFile; fileRef = 5DEE5E87DE317F1F96AEB45B; };
+		63BE17B81755800B4B173F4D = {isa = PBXBuildFile; fileRef = 3AC20CB1D7EE9E8744D043D8; };
+		FBC253C0140546A846236FF9 = {isa = PBXBuildFile; fileRef = 35B587D87C9F809125F88CA9; };
+		9FEAF8116CE4D2BF791675E9 = {isa = PBXBuildFile; fileRef = 98D3D8A7502D1001DFD3D3E5; };
+		641F4E6B79C446F5E534F954 = {isa = PBXBuildFile; fileRef = AF5073E2AAD6E887F258EBD5; };
+		57BBF67BB80C230F197CDDA4 = {isa = PBXBuildFile; fileRef = 23041A7820898B756868184B; };
+		DB56842EF38FA34F388C6B89 = {isa = PBXBuildFile; fileRef = ACD58403D4A2D17A1067314C; };
+		13043BA1D2D978134046AC86 = {isa = PBXBuildFile; fileRef = 98553BCB5D792B05A32B5225; };
+		FEF1ADE0A2AF7059EF3CD7DA = {isa = PBXBuildFile; fileRef = 6574BD9CB457299205A1642B; };
+		4D252EC267C69E1F5C85A638 = {isa = PBXBuildFile; fileRef = 8191875D5898032EC177B953; };
+		810E98B338FC13AB9FF5F250 = {isa = PBXBuildFile; fileRef = EF377F63FC60B006BFA55B6B; };
+		E22454BEC9C8DF1861B476DF = {isa = PBXBuildFile; fileRef = 54D9FF6D144367B7C19A234C; };
+		45BD5EC35FFA2798E589AA56 = {isa = PBXBuildFile; fileRef = 72F5B6E224B36852ADBE12AD; };
+		97AFB3A31BBA480759E0E8E1 = {isa = PBXBuildFile; fileRef = 6DC541B2AE945BA36BDCBDA7; };
+		D3D532C721F6E4FFA24BCBC7 = {isa = PBXBuildFile; fileRef = 1F5D9B68B2F46E4B702184F9; };
+		3BCB6F0D19FF57E85532C525 = {isa = PBXBuildFile; fileRef = 007C84A0C7F9AFD3FCC35235; };
+		5DEE5E87DE317F1F96AEB45B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysLabApp.swift; path = PhysLabApp.swift; sourceTree = "<group>"; };
+		3AC20CB1D7EE9E8744D043D8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = RootView.swift; sourceTree = "<group>"; };
+		35B587D87C9F809125F88CA9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = Theme.swift; sourceTree = "<group>"; };
+		98D3D8A7502D1001DFD3D3E5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
+		AF5073E2AAD6E887F258EBD5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataStore.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		23041A7820898B756868184B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SampleData.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		ACD58403D4A2D17A1067314C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		98553BCB5D792B05A32B5225 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExperimentsView.swift; path = ExperimentsView.swift; sourceTree = "<group>"; };
+		6574BD9CB457299205A1642B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ModelsView.swift; path = ModelsView.swift; sourceTree = "<group>"; };
+		8191875D5898032EC177B953 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TopicsView.swift; path = TopicsView.swift; sourceTree = "<group>"; };
+		EF377F63FC60B006BFA55B6B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchView.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		54D9FF6D144367B7C19A234C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ToolsView.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		72F5B6E224B36852ADBE12AD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MineView.swift; path = MineView.swift; sourceTree = "<group>"; };
+		6DC541B2AE945BA36BDCBDA7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Phys3DPlaceholder.swift; path = Phys3DPlaceholder.swift; sourceTree = "<group>"; };
+		6FE47013AFCAC9669279B0C5 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
+		007C84A0C7F9AFD3FCC35235 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		1F5D9B68B2F46E4B702184F9 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2E3BE103F8CBFEFBB48359E = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhysLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF0B5C14C530B4E04510DC25 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AC1C727C18972AF4528B81 = {
+			isa = PBXGroup;
+			children = (
+				276186FD0EAA003DB5A532D7,
+				A697736E4293E67D5CC79EA2,
+			);
+			sourceTree = "<group>";
+		};
+		A697736E4293E67D5CC79EA2 = {
+			isa = PBXGroup;
+			children = (
+				A2E3BE103F8CBFEFBB48359E,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		276186FD0EAA003DB5A532D7 = {
+			isa = PBXGroup;
+			children = (
+				5DEE5E87DE317F1F96AEB45B,
+				3AC20CB1D7EE9E8744D043D8,
+				35B587D87C9F809125F88CA9,
+				98D3D8A7502D1001DFD3D3E5,
+				AF5073E2AAD6E887F258EBD5,
+				23041A7820898B756868184B,
+				ACD58403D4A2D17A1067314C,
+				98553BCB5D792B05A32B5225,
+				6574BD9CB457299205A1642B,
+				8191875D5898032EC177B953,
+				EF377F63FC60B006BFA55B6B,
+				54D9FF6D144367B7C19A234C,
+				72F5B6E224B36852ADBE12AD,
+				6DC541B2AE945BA36BDCBDA7,
+				6FE47013AFCAC9669279B0C5,
+				007C84A0C7F9AFD3FCC35235,
+				1F5D9B68B2F46E4B702184F9,
+				6FDE3EB3823C267C59582084,
+			);
+			name = PhysLab;
+			path = PhysLab;
+			sourceTree = "<group>";
+		};
+		6FDE3EB3823C267C59582084 = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B8C72118A1EAC7B2AFF19A3E = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE71C9E984243CB78552E7C0;
+			buildPhases = (
+				EE87D96AF949E1627F7BFA96,
+				AF0B5C14C530B4E04510DC25,
+				2D6B151B1336BAE4D835B911,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhysLab;
+			productName = PhysLab;
+			productReference = A2E3BE103F8CBFEFBB48359E;
+			productType = "com.apple.product-type.application";
+		};
+		C06E0E35EEA362A955849BA8 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B8C72118A1EAC7B2AFF19A3E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B371FE0F52CCC4D7246CDFE4;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh-Hans,
+				Base,
+			);
+			mainGroup = 10AC1C727C18972AF4528B81;
+			productRefGroup = A697736E4293E67D5CC79EA2;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B8C72118A1EAC7B2AFF19A3E,
+			);
+		};
+		2D6B151B1336BAE4D835B911 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3D532C721F6E4FFA24BCBC7,
+				3BCB6F0D19FF57E85532C525,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE87D96AF949E1627F7BFA96 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20CE71466ACC564B2115904D,
+				63BE17B81755800B4B173F4D,
+				FBC253C0140546A846236FF9,
+				9FEAF8116CE4D2BF791675E9,
+				641F4E6B79C446F5E534F954,
+				57BBF67BB80C230F197CDDA4,
+				DB56842EF38FA34F388C6B89,
+				13043BA1D2D978134046AC86,
+				FEF1ADE0A2AF7059EF3CD7DA,
+				4D252EC267C69E1F5C85A638,
+				810E98B338FC13AB9FF5F250,
+				E22454BEC9C8DF1861B476DF,
+				45BD5EC35FFA2798E589AA56,
+				97AFB3A31BBA480759E0E8E1,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E119BC14681CF35E93221DBE = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.phys;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		E545D58D9FF4215A17BCD1D9 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.phys;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			};
+			name = Release;
+		};
+		EA2CB7FB6A45D2697D05C680 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = PhysLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.phys;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		9E54154F7FD6ECA080E3EC5D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = PhysLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.phys;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B371FE0F52CCC4D7246CDFE4 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E119BC14681CF35E93221DBE,
+				E545D58D9FF4215A17BCD1D9,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE71C9E984243CB78552E7C0 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2CB7FB6A45D2697D05C680,
+				9E54154F7FD6ECA080E3EC5D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = C06E0E35EEA362A955849BA8;
+}
