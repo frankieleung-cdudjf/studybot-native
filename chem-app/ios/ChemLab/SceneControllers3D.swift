@@ -209,7 +209,7 @@ func addLabSet(to world: SCNNode, benchWidth: Double = 9.2) {
                             at: Vec3(x: 0, y: 1.4, z: -3.6), castShadow: false)
     world.addChildNode(wall)
     // 窗光板（解释主光方向）
-    let panelMat = Chem3D.clone(Chem3D.colorMaterial(0xDFF6FF, roughness: 1, emissive: 0.85))
+    let panelMat = Chem3D.clone(Chem3D.colorMaterial(0x9FC4CE, roughness: 1, emissive: 0.32))
     let panel = NodeKit.node(GeoCache.plane(2.7, 3.6), panelMat,
                              at: Vec3(x: -5.1, y: 1.9, z: -3.5), castShadow: false)
     world.addChildNode(panel)
@@ -224,7 +224,7 @@ func addLabSet(to world: SCNNode, benchWidth: Double = 9.2) {
     }
     // 地面
     let floor = NodeKit.node(GeoCache.plane(34, 22),
-                             Chem3D.clone(Chem3D.colorMaterial(0x0A2A30, roughness: 0.92)),
+                             Chem3D.clone(Chem3D.colorMaterial(0x07202A, roughness: 0.92)),
                              at: Vec3(x: 0, y: -1.72, z: 2), castShadow: false)
     floor.eulerAngles = v3(-.pi / 2, 0, 0)
     world.addChildNode(floor)
@@ -237,7 +237,7 @@ func addLabSet(to world: SCNNode, benchWidth: Double = 9.2) {
         GeoCache.box(benchWidth, 0.26, 5.0, chamfer: 0.04), benchMat,
         at: Vec3(x: 0, y: -1.58, z: 0)))
     let stripMat = Chem3D.clone(Chem3D.colorMaterial(Chem3D.tealHex, roughness: 0.4,
-                                                     emissive: 0.9))
+                                                     emissive: 0.32))
     world.addChildNode(NodeKit.node(
         GeoCache.box(benchWidth, 0.045, 0.045), stripMat,
         at: Vec3(x: 0, y: -1.50, z: 2.51), castShadow: false))
@@ -254,11 +254,14 @@ func addLabSet(to world: SCNNode, benchWidth: Double = 9.2) {
     let bottleProfile: [(Double, Double)] = [(0.001, 0), (0.30, 0), (0.34, 0.06),
                                              (0.34, 0.72), (0.16, 0.92), (0.16, 1.12),
                                              (0.19, 1.18)]
-    let tints: [UInt32] = [0x2563EB, 0x92400E, 0x0F766E, 0x7C3AED, 0xD97706, 0x38BDF8, 0xEC4899]
+    // 白曝光/品红饰边修复: 原架瓶高饱和原色(含0xEC4899品红、
+    // 0x7C3AED紫)以0.45透明玻璃整瓶发色, 背景抢戏且成饰边。
+    // 改低饱和深色调、透明度0.32, 只留纵深剪影。
+    let tints: [UInt32] = [0x2E4A6B, 0x5C3D24, 0x1E4D4A, 0x443A63, 0x6B4E22, 0x2E5A6E, 0x5E3A4A]
     for i in 0..<7 {
         let tint = Chem3D.clone(Chem3D.material("glass"))
         tint.diffuse.contents = uiColor(tints[i])
-        tint.transparency = 0.45
+        tint.transparency = 0.32
         let bottle = NodeKit.node(GeoCache.lathe(profile: bottleProfile, segments: 36),
                                   tint, at: Vec3(x: -2.2 + Double(i) * 1.05, y: 1.83, z: -2.95),
                                   castShadow: false)

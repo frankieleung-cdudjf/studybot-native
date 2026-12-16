@@ -48,10 +48,13 @@ final class LiquidHandle {
         setFill(fill, force: true)
     }
     func setColor(_ hex: UInt32, alpha: CGFloat? = nil) {
-        let a = alpha ?? material.transparency
-        material.diffuse.contents = uiColor(hex, alpha: a)
+        // 白曝光修复: 原 diffuse alpha 与 transparency 双乘
+        // (0.72²≈0.52)使变色后液体发灰发白、颜色身份丢失。
+        // diffuse 只给颜色, 不透明度只由 transparency 一处
+        // 决定并封顶0.68(与 liquidMaterial 一致)。
+        material.diffuse.contents = uiColor(hex)
         material.emission.contents = uiColor(hex)
-        if let alpha { material.transparency = alpha }
+        if let alpha { material.transparency = min(max(alpha, 0), 0.68) }
     }
     func setFill(_ newFill: Double, force: Bool = false) {
         fill = min(max(newFill, 0.0), 1.0)
@@ -246,7 +249,7 @@ final class ApparatusBuilder {
     var copper: SCNMaterial { mat("copper") }
     var zinc: SCNMaterial { mat("zinc") }
     var tickMat: SCNMaterial {
-        color(0xFFFFFF, roughness: 0.4, emissive: 0.38, weight: 0.4)
+        color(0xD7E3E8, roughness: 0.4, emissive: 0.10, weight: 0.4)
     }
 
     /// 接触阴影盘：径向渐变暗盘贴在台面，仪器「站稳」不漂浮
@@ -398,17 +401,17 @@ func reagentColor(_ name: String, fallback: UInt32) -> (UInt32, CGFloat) {
         ("品红", 0xEC4899, 0.85), ("氢氧化铜", 0x38BDF8, 0.85),
         ("重铬酸钾", 0xF97316, 0.90), ("铬酸钾", 0xFACC15, 0.88),
         ("氯水", 0xA3E635, 0.60), ("氯化亚铁", 0xA7C4A0, 0.70),
-        ("硫酸亚铁", 0xA7C4A0, 0.70), ("淀粉", 0xE0F2FE, 0.55),
-        ("葡萄糖", 0xFEF3C7, 0.60), ("乙醛", 0xE0F2FE, 0.50),
-        ("银氨", 0xE2E8F0, 0.50), ("石灰水", 0xE2E8F0, 0.45),
+        ("硫酸亚铁", 0xA7C4A0, 0.70), ("淀粉", 0xA8C8D8, 0.58),
+        ("葡萄糖", 0xE3C98F, 0.60), ("乙醛", 0xA8C8D8, 0.54),
+        ("银氨", 0xB4C4CC, 0.54), ("石灰水", 0xB4C4CC, 0.52),
         ("植物油", 0xFDE68A, 0.80), ("煤油", 0xFDE68A, 0.70),
         ("石油", 0x57534E, 0.92), ("液溴", 0x991B1B, 0.95),
         ("胶体", 0x92400E, 0.88), ("泥水", 0xA8A29E, 0.85),
-        ("海水", 0x7DD3FC, 0.60), ("食盐水", 0xE0F2FE, 0.45),
-        ("盐酸", 0xE0F2FE, 0.42), ("硫酸", 0xE0F2FE, 0.42),
-        ("硝酸", 0xFEF9C3, 0.50), ("氢氧化钠", 0xE0F2FE, 0.42),
-        ("蒸馏水", 0xBAE6FD, 0.38), ("乙醇", 0xE0F2FE, 0.40),
-        ("酒精", 0xE0F2FE, 0.40), ("水", 0xBAE6FD, 0.40),
+        ("海水", 0x7DD3FC, 0.60), ("食盐水", 0x9CC8DC, 0.54),
+        ("盐酸", 0x9CC8DC, 0.54), ("硫酸", 0x9CC8DC, 0.54),
+        ("硝酸", 0xE3D29A, 0.54), ("氢氧化钠", 0x9CC8DC, 0.54),
+        ("蒸馏水", 0x8FC3DC, 0.52), ("乙醇", 0x9CC8DC, 0.52),
+        ("酒精", 0x9CC8DC, 0.52), ("水", 0x8FC3DC, 0.52),
     ]
     for (key, hex, alpha) in table where name.contains(key) { return (hex, alpha) }
     return (fallback, 0.82)

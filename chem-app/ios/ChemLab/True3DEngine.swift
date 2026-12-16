@@ -205,8 +205,8 @@ enum Chem3D {
         let variant: (base: String, tint: UInt32, opacity: CGFloat,
                       roughness: CGFloat)?
         switch name {
-        case "frosted_glass": variant = ("glass", 0xF5FAFA, 0.48, 0.52)
-        case "amber_glass":   variant = ("glass", 0x6B330B, 0.38, 0.14)
+        case "frosted_glass": variant = ("glass", 0x8FA8B0, 0.30, 0.52)
+        case "amber_glass":   variant = ("glass", 0x6B330B, 0.32, 0.30)
         case "liquid_blue":   variant = ("liquid", 0x1A57C7, 0.58, 0.16)
         case "liquid_amber":  variant = ("liquid", 0xB86B1A, 0.62, 0.16)
         case "lead_dioxide":  variant = ("lead_plate", 0x6B4D38, 1.0, 0.68)
@@ -276,15 +276,23 @@ enum Chem3D {
             // 单面剔除（原双面）：双面时前后壁各叠一层 alpha，
             // 0.55 叠成 ~0.80 发白实心柱且糊死溶液内粒子；单面后
             // 液体层（liquidVolume）只给粒子罩一层溶液色，粒子可见。
-            m.transparency = name == "liquid" ? 0.50 : 0.66
+            // 白曝光修复(2026-12-16真机): liquid_albedo 均值
+            // (238,248,253) 近纯白 + roughness图均值0.06镜面,
+            // 原 reflective0.8+clearCoat1.0 叠成白柱。改中明度
+            // 青灰 diffuse、粗糙度标量0.24、反射/清漆压到
+            // skyline 档以下, 液体靠自身颜色而非白高光成立。
+            m.diffuse.contents = uiColor(name == "liquid" ? 0x7FB6C9 : 0xC9B98A)
+            m.roughness.contents = 0.24
+            m.normal.intensity = 0.25
+            m.transparency = name == "liquid" ? 0.55 : 0.66
             applyTransparentPolicy(m)
-            m.fresnelExponent = 1.8
+            m.fresnelExponent = 2.4
             if let env = environmentImage {
                 m.reflective.contents = env
-                m.reflective.intensity = 0.8
+                m.reflective.intensity = 0.15
             }
-            m.clearCoat.contents = 1.0
-            m.clearCoatRoughness.contents = 0.08
+            m.clearCoat.contents = 0.35
+            m.clearCoatRoughness.contents = 0.20
         }
         if name == "glass" {
             // 玻璃：低粗糙 PBR + 低透明度 + 环境反射近似折射/菲涅尔。
@@ -295,16 +303,28 @@ enum Chem3D {
             // 基础透明度 0.20 配合着色器 alpha 整形：中心有效
             // alpha≈0.08（近乎全透、看清溶液内粒子），边缘
             // ≈0.48（轮廓/壁厚读得出来），不再整面一层均匀灰雾
-            m.transparency = 0.20
+            // 白曝光修复: glass_albedo 均值(247,251,253)近纯白
+            // 且 roughness 图均值0.047 镜面——diffuse 被三点光
+            // 打满 + reflective0.55 + clearCoat1.0 + 着色器
+            // emission(不随alpha衰减)四层叠白, 容器内液体/
+            // 气泡被白纱吞掉。玻璃 diffuse 改中明度蓝灰(只
+            // 提供微弱壁色), 粗糙度标量0.18弃镜面图, 法线
+            // 0.35, 反射0.18/清漆0.35(对齐 skyline reflective
+            // 0.45 以下), 中心有效alpha≈0.14*0.5=0.07 真透明,
+            // 边缘≈0.31 只勾轮廓。
+            m.diffuse.contents = uiColor(0x6E93A3)
+            m.roughness.contents = 0.18
+            m.normal.intensity = 0.35
+            m.transparency = 0.14
             applyTransparentPolicy(m)
-            m.fresnelExponent = 1.6
+            m.fresnelExponent = 2.6
             ChemShaderKit.applyGlass(m, variant: "glass", wall: .front)
             if let env = environmentImage {
                 m.reflective.contents = env
-                m.reflective.intensity = 0.55
+                m.reflective.intensity = 0.18
             }
-            m.clearCoat.contents = 1.0
-            m.clearCoatRoughness.contents = 0.06
+            m.clearCoat.contents = 0.35
+            m.clearCoatRoughness.contents = 0.18
         }
         if let variant {
             // 变体因子：multiply 着色（贴图之上）、不透明度、粗糙度标量
@@ -318,13 +338,25 @@ enum Chem3D {
                 m.transparency = variant.opacity
                 applyTransparentPolicy(m)
                 if variant.opacity >= 0.9 { m.writesToDepthBuffer = true }
-                m.fresnelExponent = 2.0
+                m.fresnelExponent = 2.6
+                // 变体同白曝光修复: 玻璃变体 diffuse 不用近白
+                // albedo(乘色后仍被打满), 改中明度壁色; 液体
+                // 变体保留乘色身份但弃镜面粗糙图。
+                if variant.base == "glass" {
+                    m.diffuse.contents = uiColor(name == "amber_glass"
+                        ? 0x8A5A28 : 0x7E9AA4)
+                    m.roughness.contents = max(variant.roughness, 0.28)
+                    m.normal.intensity = 0.3
+                } else if variant.base == "liquid" {
+                    m.roughness.contents = 0.24
+                    m.normal.intensity = 0.25
+                }
                 if let env = environmentImage {
                     m.reflective.contents = env
-                    m.reflective.intensity = 0.75
+                    m.reflective.intensity = 0.18
                 }
-                m.clearCoat.contents = 0.9
-                m.clearCoatRoughness.contents = 0.1
+                m.clearCoat.contents = 0.35
+                m.clearCoatRoughness.contents = 0.18
                 if variant.base == "glass" {
                     ChemShaderKit.applyGlass(m, variant: name, wall: .front)
                 } else if variant.base == "liquid" {
@@ -335,8 +367,20 @@ enum Chem3D {
                 applyOpaquePolicy(m)
             }
         }
+        if name == "bench" {
+            // 台面发青过曝修复: roughness 图均值0.38 偏镜面,
+            // 标量0.62 哑光 + 乘色压暗, 台面退后不抢容器。
+            m.roughness.contents = 0.62
+            m.multiply.contents = uiColor(0x93A7AC)
+        }
+        if name == "ceramic" {
+            // ceramic_albedo 均值(241,242,240)近白, 乘色压到
+            // 中明度防坩埚/蒸发皿裁切成白团。
+            m.multiply.contents = uiColor(0xAEB9BC)
+            m.roughness.contents = 0.42
+        }
         if name == "ceramic" || name == "teal_plastic" {
-            m.clearCoat.contents = 0.55
+            m.clearCoat.contents = 0.30
             m.clearCoatRoughness.contents = 0.28
         }
         // 金属极板/钢架 CG 质感：环境反射拉满，锌/铜/钢一眼可辨
@@ -425,20 +469,26 @@ enum Chem3D {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
         m.diffuse.contents = uiColor(hex)
-        m.roughness.contents = 0.05
+        // 白曝光修复: 原 roughness0.05+clearCoat1.0+reflective
+        // 0.45 把任何液体(尤其近无色试剂)打成白镜面, 液面/
+        // 气泡/沉淀全被吞。粗糙0.24、清漆0.35、反射0.15;
+        // emission 抬到0.10 只保液体自身颜色在暗场可辨
+        // (彩色自发光, 不是白光), alpha 封顶0.68 让颜色
+        // 本体成立、仍透得出气泡与离子。
+        m.roughness.contents = 0.24
         m.metalness.contents = 0.0
-        m.transparency = min(max(alpha, 0), 0.62)
+        m.transparency = min(max(alpha, 0), 0.68)
         applyTransparentPolicy(m)
         m.emission.contents = uiColor(hex)
-        m.emission.intensity = 0.05
+        m.emission.intensity = 0.10
         // 液体体积感：清漆液面高光 + 环境反射（强度下调防发白），
         // 半透明里仍有厚度
-        m.clearCoat.contents = 1.0
-        m.clearCoatRoughness.contents = 0.05
-        m.fresnelExponent = 1.8
+        m.clearCoat.contents = 0.35
+        m.clearCoatRoughness.contents = 0.20
+        m.fresnelExponent = 2.4
         if let env = environmentImage {
             m.reflective.contents = env
-            m.reflective.intensity = 0.45
+            m.reflective.intensity = 0.15
         }
         // 体积感着色器：深度衰减（深处更暗更饱和）+ 液面高光环
         // + 弯月面亮带。默认高度 0…1.6，LiquidHandle.configure
@@ -548,7 +598,10 @@ enum Chem3D {
         camera.wantsHDR = RenderSettings.shared.hdrEnabled
         camera.exposureOffset = p.exposureOffset
         camera.minimumExposure = -0.7
-        camera.maximumExposure = 1.2
+        // 白曝光修复: HDR 自动曝光上限原+1.2EV, 暗场舞台被
+        // 自动抬亮裁切高光(skyline 深色 albedo 不显, 玻璃/
+        // 液体直接白团)。封顶+0.35EV, 曝光只由预设决定。
+        camera.maximumExposure = 0.35
         camera.bloomIntensity = RenderSettings.shared.hdrEnabled
             ? p.bloomIntensity : 0
         camera.bloomThreshold = p.bloomThreshold
@@ -727,19 +780,19 @@ enum ChemShaderKit {
                    strip: Double, rimHex: UInt32, tintHex: UInt32)
         switch (variant, wall) {
         case ("frosted_glass", .front):
-            spec = (0.30, 0.88, 1.45, 0.18, 0xE8FBFF, 0xDFF3F5)
+            spec = (0.10, 0.88, 1.45, 0.05, 0xB9D6DE, 0x8FA8B0)
         case ("frosted_glass", .back):
-            spec = (0.18, 0.80, 1.25, 0.10, 0xBFE3EA, 0xCFE8EC)
+            spec = (0.06, 0.80, 1.25, 0.03, 0x9FC2CC, 0x7E9AA4)
         case ("amber_glass", .front):
-            spec = (0.55, 0.55, 2.10, 0.40, 0xFFC98A, 0x8A4A12)
+            spec = (0.20, 0.55, 2.10, 0.12, 0xD9A55E, 0x8A4A12)
         case ("amber_glass", .back):
-            spec = (0.32, 0.45, 1.70, 0.22, 0xD99A55, 0x6B330B)
+            spec = (0.12, 0.45, 1.70, 0.07, 0xB98548, 0x6B330B)
         case ("mercury_red", _):
-            spec = (0.22, 1.00, 1.00, 0.30, 0xFF9A8A, 0xC70D0B)
+            spec = (0.10, 1.00, 1.00, 0.12, 0xFF9A8A, 0xC70D0B)
         case (_, .back):
-            spec = (0.42, 0.34, 1.65, 0.30, 0x9FD8E8, 0xBFE9F2)
+            spec = (0.12, 0.40, 1.90, 0.07, 0x7FB2C4, 0x5E8291)
         default:  // glass 前壁
-            spec = (0.72, 0.40, 2.40, 0.55, 0xCFF6FF, 0xD9F2FF)
+            spec = (0.22, 0.50, 2.20, 0.14, 0x9CC8D8, 0x7FA8B8)
         }
         let surface = """
         #pragma body
@@ -796,8 +849,8 @@ enum ChemShaderKit {
                             0.0, 1.0);
         vec3 chemBase = _surface.diffuse.rgb;
         float chemLuma = dot(chemBase, vec3(0.299, 0.587, 0.114));
-        vec3 chemDeep = mix(vec3(chemLuma), chemBase, 1.38) * 0.68;
-        vec3 chemShallow = mix(vec3(chemLuma), chemBase, 1.08) * 1.06;
+        vec3 chemDeep = mix(vec3(chemLuma), chemBase, 1.55) * 0.60;
+        vec3 chemShallow = mix(vec3(chemLuma), chemBase, 1.18) * 0.92;
         _surface.diffuse.rgb = mix(chemDeep, chemShallow,
                                    pow(chemH, 0.75));
         _surface.diffuse.a = clamp(_surface.diffuse.a
@@ -812,11 +865,11 @@ enum ChemShaderKit {
             * (1.0 - smoothstep(0.82, 0.97, chemUp))
             * smoothstep(0.55, 0.92, chemH);
         _surface.emission.rgb += chemBase
-            * (chemSurface * (0.10 + chemFres * 0.55)
-               + chemMeniscus * 0.38)
-            + vec3(0.90, 0.98, 1.0)
-            * (chemSurface * chemFres * 0.30
-               + chemMeniscus * chemFres * 0.22);
+            * (chemSurface * (0.08 + chemFres * 0.25)
+               + chemMeniscus * 0.30)
+            + vec3(0.75, 0.85, 0.90)
+            * (chemSurface * chemFres * 0.10
+               + chemMeniscus * chemFres * 0.08);
         _surface.roughness = clamp(_surface.roughness
             - chemSurface * 0.03, 0.02, 1.0);
         """
@@ -928,188 +981,188 @@ struct ChemLightingPreset {
 
     /// 通用实验台（默认）：暗场三点光基准档
     static let bench = ChemLightingPreset(
-        keyIntensity: 1250, keyHex: 0xFFF1DC,
+        keyIntensity: 1050, keyHex: 0xFFF1DC,
         keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
-        fillIntensity: 185, fillHex: 0xBFE8FF,
+        fillIntensity: 139, fillHex: 0xBFE8FF,
         fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
-        rimIntensity: 660, rimHex: 0x9FF5E2,
+        rimIntensity: 475, rimHex: 0x9FF5E2,
         rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
         accentIntensity: 6, accentHex: 0xFFD9A8,
         accentPosition: Vec3(x: 0, y: 0.6, z: 2.2),
-        iblIntensity: 0.55, backgroundHex: 0x06222A,
-        glowHex: 0x1AD9B2, glowAlpha: 0.30, glowCenterY: 0.42,
+        iblIntensity: 0.37, backgroundHex: 0x06222A,
+        glowHex: 0x1AD9B2, glowAlpha: 0.18, glowCenterY: 0.42,
         fogHex: 0x04161C, fogStart: 13, fogEnd: 30, fogExponent: 1.6,
-        exposureOffset: -0.15, bloomIntensity: 0.32,
-        bloomThreshold: 0.82, bloomBlurRadius: 9,
+        exposureOffset: -0.28, bloomIntensity: 0.20,
+        bloomThreshold: 0.86, bloomBlurRadius: 6,
         vignetteIntensity: 0.42, vignettePower: 0.62,
         shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 6.0)
 
     /// 电化学：冷青舞台，表盘暖光与电子辉光成对比，轮廓光最强
     /// 勾电极板边，点光模拟外电路辉光
     static let electrochemistry = ChemLightingPreset(
-        keyIntensity: 1180, keyHex: 0xFFF4E2,
+        keyIntensity: 991, keyHex: 0xFFF4E2,
         keyPosition: Vec3(x: 6.0, y: 9.0, z: 6.5),
-        fillIntensity: 150, fillHex: 0xA8DCFF,
+        fillIntensity: 112, fillHex: 0xA8DCFF,
         fillPosition: Vec3(x: -7, y: 3.0, z: 4.5),
-        rimIntensity: 820, rimHex: 0x7DF0DC,
+        rimIntensity: 590, rimHex: 0x7DF0DC,
         rimPosition: Vec3(x: -3.0, y: 6.0, z: -8),
         accentIntensity: 15, accentHex: 0xFFB84D,
         accentPosition: Vec3(x: 0, y: 1.0, z: 1.8),
-        iblIntensity: 0.48, backgroundHex: 0x052028,
-        glowHex: 0x14C8DC, glowAlpha: 0.34, glowCenterY: 0.40,
+        iblIntensity: 0.33, backgroundHex: 0x052028,
+        glowHex: 0x14C8DC, glowAlpha: 0.20, glowCenterY: 0.40,
         fogHex: 0x03141A, fogStart: 13, fogEnd: 29, fogExponent: 1.7,
-        exposureOffset: -0.18, bloomIntensity: 0.40,
-        bloomThreshold: 0.78, bloomBlurRadius: 10,
+        exposureOffset: -0.31, bloomIntensity: 0.24,
+        bloomThreshold: 0.86, bloomBlurRadius: 6,
         vignetteIntensity: 0.46, vignettePower: 0.66,
         shadowRadius: 7, shadowAlpha: 0.58, shadowOrthoScale: 6.0)
 
     /// 气体制备/收集：补光与 IBL 抬高，气泡与导管内气体分子
     /// 在暗部也读得清，辉光偏绿呼应气体氛围
     static let gas = ChemLightingPreset(
-        keyIntensity: 1220, keyHex: 0xFFF6E4,
+        keyIntensity: 1025, keyHex: 0xFFF6E4,
         keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
-        fillIntensity: 300, fillHex: 0xCFF2E4,
+        fillIntensity: 225, fillHex: 0xCFF2E4,
         fillPosition: Vec3(x: -7, y: 4.0, z: 5.0),
-        rimIntensity: 720, rimHex: 0xA8F5C8,
+        rimIntensity: 518, rimHex: 0xA8F5C8,
         rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
         accentIntensity: 8, accentHex: 0xD8FFD0,
         accentPosition: Vec3(x: 0, y: 1.2, z: 2.0),
-        iblIntensity: 0.62, backgroundHex: 0x06241E,
-        glowHex: 0x2AD98A, glowAlpha: 0.30, glowCenterY: 0.42,
+        iblIntensity: 0.42, backgroundHex: 0x06241E,
+        glowHex: 0x2AD98A, glowAlpha: 0.18, glowCenterY: 0.42,
         fogHex: 0x041A14, fogStart: 13.5, fogEnd: 31, fogExponent: 1.5,
-        exposureOffset: -0.10, bloomIntensity: 0.30,
-        bloomThreshold: 0.84, bloomBlurRadius: 8,
+        exposureOffset: -0.23, bloomIntensity: 0.19,
+        bloomThreshold: 0.88, bloomBlurRadius: 6,
         vignetteIntensity: 0.38, vignettePower: 0.58,
         shadowRadius: 7, shadowAlpha: 0.52, shadowOrthoScale: 6.0)
 
     /// 加热/焰色：主光压暗转暖，橙色点光贴台面模拟火焰照亮
     /// 器壁，Bloom 阈值最低让火焰/焰芯起辉，暗角最重聚光
     static let heating = ChemLightingPreset(
-        keyIntensity: 1020, keyHex: 0xFFE8C8,
+        keyIntensity: 857, keyHex: 0xFFE8C8,
         keyPosition: Vec3(x: 6.5, y: 9.0, z: 6.0),
-        fillIntensity: 130, fillHex: 0xB8D8F0,
+        fillIntensity: 98, fillHex: 0xB8D8F0,
         fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
-        rimIntensity: 560, rimHex: 0xFFD9A8,
+        rimIntensity: 403, rimHex: 0xFFD9A8,
         rimPosition: Vec3(x: -2.5, y: 5.0, z: -8),
         accentIntensity: 30, accentHex: 0xFF9A3C,
         accentPosition: Vec3(x: 0, y: -0.4, z: 1.6),
-        iblIntensity: 0.42, backgroundHex: 0x1E1408,
-        glowHex: 0xF59E0B, glowAlpha: 0.32, glowCenterY: 0.48,
+        iblIntensity: 0.29, backgroundHex: 0x1E1408,
+        glowHex: 0xF59E0B, glowAlpha: 0.19, glowCenterY: 0.48,
         fogHex: 0x140E06, fogStart: 12.5, fogEnd: 28, fogExponent: 1.7,
-        exposureOffset: -0.20, bloomIntensity: 0.44,
-        bloomThreshold: 0.72, bloomBlurRadius: 11,
+        exposureOffset: -0.33, bloomIntensity: 0.24,
+        bloomThreshold: 0.86, bloomBlurRadius: 6,
         vignetteIntensity: 0.50, vignettePower: 0.70,
         shadowRadius: 8, shadowAlpha: 0.60, shadowOrthoScale: 6.0)
 
     /// 滴定/定量：全场最亮最中性，刻度与弯月面读数优先，
     /// Bloom/暗角压到最低不干扰终点变色判断
     static let titration = ChemLightingPreset(
-        keyIntensity: 1380, keyHex: 0xFFFBF2,
+        keyIntensity: 1159, keyHex: 0xFFFBF2,
         keyPosition: Vec3(x: 6.0, y: 10.0, z: 6.5),
-        fillIntensity: 380, fillHex: 0xD8F0FF,
+        fillIntensity: 285, fillHex: 0xD8F0FF,
         fillPosition: Vec3(x: -7, y: 4.5, z: 5.5),
-        rimIntensity: 520, rimHex: 0xB8F0E4,
+        rimIntensity: 374, rimHex: 0xB8F0E4,
         rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
         accentIntensity: 8, accentHex: 0xFFF2D8,
         accentPosition: Vec3(x: 0, y: 1.4, z: 2.4),
-        iblIntensity: 0.72, backgroundHex: 0x0A2A30,
-        glowHex: 0x3AD9C8, glowAlpha: 0.24, glowCenterY: 0.42,
+        iblIntensity: 0.49, backgroundHex: 0x0A2A30,
+        glowHex: 0x3AD9C8, glowAlpha: 0.14, glowCenterY: 0.42,
         fogHex: 0x06202A, fogStart: 14.5, fogEnd: 33, fogExponent: 1.4,
-        exposureOffset: 0.0, bloomIntensity: 0.18,
-        bloomThreshold: 0.88, bloomBlurRadius: 7,
+        exposureOffset: -0.13, bloomIntensity: 0.11,
+        bloomThreshold: 0.92, bloomBlurRadius: 6,
         vignetteIntensity: 0.28, vignettePower: 0.50,
         shadowRadius: 6, shadowAlpha: 0.48, shadowOrthoScale: 6.0)
 
     /// 分离/萃取/蒸馏/胶体：青绿轮廓突出分层界面与冷凝管
     static let separation = ChemLightingPreset(
-        keyIntensity: 1200, keyHex: 0xFFF2DE,
+        keyIntensity: 1008, keyHex: 0xFFF2DE,
         keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
-        fillIntensity: 220, fillHex: 0xBFE8FF,
+        fillIntensity: 165, fillHex: 0xBFE8FF,
         fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
-        rimIntensity: 780, rimHex: 0x6EE7D8,
+        rimIntensity: 562, rimHex: 0x6EE7D8,
         rimPosition: Vec3(x: -3.0, y: 6.0, z: -8),
         accentIntensity: 9, accentHex: 0xA8F0DC,
         accentPosition: Vec3(x: 0, y: 0.8, z: 2.0),
-        iblIntensity: 0.54, backgroundHex: 0x06222A,
-        glowHex: 0x14B8A6, glowAlpha: 0.32, glowCenterY: 0.42,
+        iblIntensity: 0.37, backgroundHex: 0x06222A,
+        glowHex: 0x14B8A6, glowAlpha: 0.19, glowCenterY: 0.42,
         fogHex: 0x04161C, fogStart: 13, fogEnd: 30, fogExponent: 1.6,
-        exposureOffset: -0.14, bloomIntensity: 0.30,
-        bloomThreshold: 0.83, bloomBlurRadius: 9,
+        exposureOffset: -0.27, bloomIntensity: 0.19,
+        bloomThreshold: 0.87, bloomBlurRadius: 6,
         vignetteIntensity: 0.42, vignettePower: 0.62,
         shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 6.0)
 
     /// 速率/平衡/量热：琥珀与青对比，温度/颜色变化读数优先
     static let equilibrium = ChemLightingPreset(
-        keyIntensity: 1210, keyHex: 0xFFF0D8,
+        keyIntensity: 1016, keyHex: 0xFFF0D8,
         keyPosition: Vec3(x: 6.5, y: 9.5, z: 6.0),
-        fillIntensity: 210, fillHex: 0xC4E4FF,
+        fillIntensity: 158, fillHex: 0xC4E4FF,
         fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
-        rimIntensity: 680, rimHex: 0xFFC98A,
+        rimIntensity: 490, rimHex: 0xFFC98A,
         rimPosition: Vec3(x: -2.5, y: 5.5, z: -8),
         accentIntensity: 12, accentHex: 0xFFB84D,
         accentPosition: Vec3(x: 0, y: 0.8, z: 2.0),
-        iblIntensity: 0.52, backgroundHex: 0x14202A,
-        glowHex: 0xF59E0B, glowAlpha: 0.26, glowCenterY: 0.44,
+        iblIntensity: 0.35, backgroundHex: 0x14202A,
+        glowHex: 0xF59E0B, glowAlpha: 0.16, glowCenterY: 0.44,
         fogHex: 0x0A161E, fogStart: 13, fogEnd: 30, fogExponent: 1.6,
-        exposureOffset: -0.14, bloomIntensity: 0.32,
-        bloomThreshold: 0.82, bloomBlurRadius: 9,
+        exposureOffset: -0.27, bloomIntensity: 0.20,
+        bloomThreshold: 0.86, bloomBlurRadius: 6,
         vignetteIntensity: 0.42, vignettePower: 0.62,
         shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 6.0)
 
     /// 分子/晶体：小场景近距离，雾效拉近只压背景，阴影覆盖
     /// 收小换精度（仍 ≤1024），轮廓光勾球棍/晶胞棱边
     static let molecule = ChemLightingPreset(
-        keyIntensity: 1300, keyHex: 0xFFF4E4,
+        keyIntensity: 1092, keyHex: 0xFFF4E4,
         keyPosition: Vec3(x: 5.0, y: 7.5, z: 5.5),
-        fillIntensity: 240, fillHex: 0xBFE8FF,
+        fillIntensity: 180, fillHex: 0xBFE8FF,
         fillPosition: Vec3(x: -6, y: 3.0, z: 4.5),
-        rimIntensity: 760, rimHex: 0x9FF5E2,
+        rimIntensity: 547, rimHex: 0x9FF5E2,
         rimPosition: Vec3(x: -2.0, y: 4.5, z: -7),
         accentIntensity: 5, accentHex: 0xFFE1A8,
         accentPosition: Vec3(x: 0, y: 0.5, z: 2.0),
-        iblIntensity: 0.60, backgroundHex: 0x05202A,
-        glowHex: 0x1AD9B2, glowAlpha: 0.36, glowCenterY: 0.44,
+        iblIntensity: 0.41, backgroundHex: 0x05202A,
+        glowHex: 0x1AD9B2, glowAlpha: 0.22, glowCenterY: 0.44,
         fogHex: 0x03141A, fogStart: 9, fogEnd: 22, fogExponent: 1.8,
-        exposureOffset: -0.12, bloomIntensity: 0.30,
-        bloomThreshold: 0.84, bloomBlurRadius: 8,
+        exposureOffset: -0.25, bloomIntensity: 0.19,
+        bloomThreshold: 0.88, bloomBlurRadius: 6,
         vignetteIntensity: 0.46, vignettePower: 0.66,
         shadowRadius: 6, shadowAlpha: 0.55, shadowOrthoScale: 3.6)
 
     /// 微观钻进：身份离子/电极表面特写，点光贴近溶液区，
     /// Bloom 让离子标签与电子辉光起晕，雾只压远景玻璃
     static let micro = ChemLightingPreset(
-        keyIntensity: 1160, keyHex: 0xFFF2DE,
+        keyIntensity: 974, keyHex: 0xFFF2DE,
         keyPosition: Vec3(x: 6.0, y: 9.0, z: 6.5),
-        fillIntensity: 200, fillHex: 0xA8DCFF,
+        fillIntensity: 150, fillHex: 0xA8DCFF,
         fillPosition: Vec3(x: -7, y: 3.5, z: 4.5),
-        rimIntensity: 800, rimHex: 0x7DF0DC,
+        rimIntensity: 576, rimHex: 0x7DF0DC,
         rimPosition: Vec3(x: -3.0, y: 6.0, z: -8),
         accentIntensity: 13, accentHex: 0x6EE7D8,
         accentPosition: Vec3(x: 0, y: 0.6, z: 2.0),
-        iblIntensity: 0.50, backgroundHex: 0x052028,
-        glowHex: 0x14C8DC, glowAlpha: 0.34, glowCenterY: 0.42,
+        iblIntensity: 0.34, backgroundHex: 0x052028,
+        glowHex: 0x14C8DC, glowAlpha: 0.20, glowCenterY: 0.42,
         fogHex: 0x03141A, fogStart: 12, fogEnd: 28, fogExponent: 1.7,
-        exposureOffset: -0.16, bloomIntensity: 0.38,
-        bloomThreshold: 0.79, bloomBlurRadius: 10,
+        exposureOffset: -0.29, bloomIntensity: 0.24,
+        bloomThreshold: 0.86, bloomBlurRadius: 6,
         vignetteIntensity: 0.46, vignettePower: 0.66,
         shadowRadius: 7, shadowAlpha: 0.58, shadowOrthoScale: 5.2)
 
     /// 工业全过程：宽幅流水线，阴影覆盖放宽（图仍 1024），
     /// 雾效拉远让远端装置渐隐出纵深，相机横移不穿雾墙
     static let industrial = ChemLightingPreset(
-        keyIntensity: 1240, keyHex: 0xFFF1DC,
+        keyIntensity: 1042, keyHex: 0xFFF1DC,
         keyPosition: Vec3(x: 7.0, y: 10.0, z: 6.5),
-        fillIntensity: 230, fillHex: 0xBFE8FF,
+        fillIntensity: 172, fillHex: 0xBFE8FF,
         fillPosition: Vec3(x: -8, y: 4.0, z: 5.0),
-        rimIntensity: 700, rimHex: 0x9FF5E2,
+        rimIntensity: 504, rimHex: 0x9FF5E2,
         rimPosition: Vec3(x: -3.0, y: 6.0, z: -9),
         accentIntensity: 10, accentHex: 0xFFD9A8,
         accentPosition: Vec3(x: 0, y: 1.6, z: 2.6),
-        iblIntensity: 0.52, backgroundHex: 0x06222A,
-        glowHex: 0x1AD9B2, glowAlpha: 0.28, glowCenterY: 0.40,
+        iblIntensity: 0.35, backgroundHex: 0x06222A,
+        glowHex: 0x1AD9B2, glowAlpha: 0.17, glowCenterY: 0.40,
         fogHex: 0x04161C, fogStart: 16, fogEnd: 38, fogExponent: 1.5,
-        exposureOffset: -0.14, bloomIntensity: 0.32,
-        bloomThreshold: 0.82, bloomBlurRadius: 9,
+        exposureOffset: -0.27, bloomIntensity: 0.20,
+        bloomThreshold: 0.86, bloomBlurRadius: 6,
         vignetteIntensity: 0.40, vignettePower: 0.60,
         shadowRadius: 7, shadowAlpha: 0.55, shadowOrthoScale: 9.0)
 

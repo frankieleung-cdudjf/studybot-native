@@ -178,6 +178,19 @@ enum DiyBenchClassifier {
         return 0x7DD3FC
     }
 
+    /// 背景架瓶降饱和: 向灰蓝混合55%, 保留色相身份但退后
+    /// 不抢主体(品红/高饱和饰边修复); 台面放置的试剂瓶仍用
+    /// reagentHex 原色, 身份可辨不受影响。
+    static func backdropHex(_ label: String) -> UInt32 {
+        let hex = reagentHex(label)
+        func mix(_ shift: UInt32, _ target: UInt32) -> UInt32 {
+            let a = (hex >> shift) & 0xFF, b = (target >> shift) & 0xFF
+            return (a * 45 + b * 55) / 100
+        }
+        let t: UInt32 = 0x3D5560
+        return (mix(16, t) << 16) | (mix(8, t) << 8) | mix(0, t)
+    }
+
     /// 电极材质（锌/铜/铁/石墨/铂/塑料绝缘一眼可辨）
     static func electrodeMaterialName(_ label: String) -> String {
         if label.contains("铜") { return "copper" }
@@ -368,7 +381,7 @@ final class DiyBenchSceneController: ChemSceneController {
              at: Vec3(x: 0, y: 1.5, z: -4.1), shadow: false)
         // 地面（低粗糙清漆，承接台面/窗光的弱反射感）
         let floorMat = colorMat(0x0A2A30, roughness: 0.38)
-        floorMat.clearCoat.contents = 0.65
+        floorMat.clearCoat.contents = 0.20
         floorMat.clearCoatRoughness.contents = 0.22
         let floor = node(GeoCache.plane(36, 24), floorMat,
                          at: Vec3(x: 0, y: -3.05, z: 2.5), shadow: false)
@@ -381,7 +394,7 @@ final class DiyBenchSceneController: ChemSceneController {
 
     /// 左侧窗光：发光窗格 + 窗框 + 两束斜射光柱（解释主光方向）
     private func buildWindow() {
-        let panelMat = colorMat(0xE6F7FF, roughness: 1, emissive: 0.95)
+        let panelMat = colorMat(0x9FC4CE, roughness: 1, emissive: 0.36)
         node(GeoCache.plane(2.9, 3.9), panelMat,
              at: Vec3(x: -5.6, y: 2.0, z: -4.0), shadow: false)
         let frame = mat("cast_iron")
@@ -436,10 +449,10 @@ final class DiyBenchSceneController: ChemSceneController {
              at: Vec3(x: 0, y: 3.95, z: -0.25), parent: hood, shadow: false)
         // 内腔灯带 + 橱内两只试剂瓶剪影
         node(GeoCache.box(2.3, 0.05, 0.08),
-             colorMat(0xDFF6FF, roughness: 1, emissive: 0.9),
+             colorMat(0x9FC4CE, roughness: 1, emissive: 0.38),
              at: Vec3(x: 0, y: 2.96, z: 0.45), parent: hood, shadow: false)
-        for (x, hex) in [(-0.65, UInt32(0x2563EB)), (0.15, UInt32(0x92400E)),
-                         (0.8, UInt32(0x0F766E))] {
+        for (x, hex) in [(-0.65, UInt32(0x2E4A6B)), (0.15, UInt32(0x5C3D24)),
+                         (0.8, UInt32(0x1E4D4A))] {
             let bottle = makeReagentBottle(label: "", hex: hex, scale: 0.78)
             bottle.position = v3(x, 0.12, -0.3)
             hood.addChildNode(bottle)
@@ -483,7 +496,7 @@ final class DiyBenchSceneController: ChemSceneController {
                 let label = labels[(tier * 7 + i) % labels.count]
                 let bottle = makeReagentBottle(
                     label: label,
-                    hex: DiyBenchClassifier.reagentHex(label),
+                    hex: DiyBenchClassifier.backdropHex(label),
                     scale: 0.72 + Double((i + tier) % 3) * 0.13)
                 bottle.position = v3(-2.25 + Double(i) * (4.5 / Double(max(perTier - 1, 1))),
                                      y + 0.04, 0)
@@ -500,12 +513,12 @@ final class DiyBenchSceneController: ChemSceneController {
                      benchMat.roughness, benchMat.metalness] {
             prop.contentsTransform = SCNMatrix4MakeScale(4, 2, 1)
         }
-        benchMat.roughness.contents = 0.30
-        benchMat.clearCoat.contents = 0.75
+        benchMat.roughness.contents = 0.58
+        benchMat.clearCoat.contents = 0.25
         benchMat.clearCoatRoughness.contents = 0.16
         if let env = Chem3D.environmentImage {
             benchMat.reflective.contents = env
-            benchMat.reflective.intensity = 0.42
+            benchMat.reflective.intensity = 0.15
         }
         node(GeoCache.box(10.4, 0.26, 5.6, chamfer: 0.06), benchMat,
              at: Vec3(x: 0, y: benchTopY - 0.13, z: 0.15))
@@ -513,7 +526,7 @@ final class DiyBenchSceneController: ChemSceneController {
         node(GeoCache.box(10.4, 0.07, 0.07), mat("brushed_steel"),
              at: Vec3(x: 0, y: benchTopY - 0.05, z: 2.96), shadow: false)
         node(GeoCache.box(10.4, 0.04, 0.04),
-             colorMat(Chem3D.tealHex, roughness: 0.4, emissive: 0.9),
+             colorMat(Chem3D.tealHex, roughness: 0.4, emissive: 0.32),
              at: Vec3(x: 0, y: benchTopY - 0.16, z: 2.97), shadow: false)
         // 柜体 + 抽屉面 + 拉手
         let cabinet = colorMat(0x12333C, roughness: 0.62)
