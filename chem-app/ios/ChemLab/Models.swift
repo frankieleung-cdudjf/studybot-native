@@ -355,6 +355,9 @@ struct ElementItem: Identifiable, Hashable, Decodable {
     var valenceElectrons: Int = 0
     var valenceDistribution: String = ""
     var commonValence: String = ""
+    var massText: String = ""        // 相对原子质量文本（如 [294]）
+    var valenceConfig: String = ""   // 价电子排布，如 3d⁶4s²
+    var shellConfig: String = ""     // 电子层，如 K2 L8 M14 N2
 
     var id: Int { z }
 
@@ -362,6 +365,7 @@ struct ElementItem: Identifiable, Hashable, Decodable {
         case z, symbol, name, english, mass, group, period
         case category, electronConfig, properties
         case valenceElectrons, valenceDistribution, electronShells, commonValence, valence
+        case massText, valenceConfig, shellConfig
     }
 
     init(z: Int, symbol: String, name: String, english: String, mass: Double,
@@ -388,6 +392,9 @@ struct ElementItem: Identifiable, Hashable, Decodable {
         valenceElectrons = c.int(.valenceElectrons)
         valenceDistribution = c.flexibleText(anyOf: [.valenceDistribution, .electronShells])
         commonValence = c.flexibleText(anyOf: [.commonValence, .valence])
+        massText = c.string(.massText)
+        valenceConfig = c.string(.valenceConfig)
+        shellConfig = c.string(.shellConfig)
     }
 }
 

@@ -263,6 +263,28 @@ struct PeriodicTableView: View {
 
     private var controlPanel: some View {
         VStack(spacing: 10) {
+            NavigationLink {
+                AtomHallView(initialZ: selected?.z ?? 26)
+            } label: {
+                HStack(spacing: 10) {
+                    Image(systemName: "atom").font(.title3.weight(.bold))
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text("原子结构展厅").font(.headline)
+                        Text("电子层 · 电子云 · 轨道形状 · 周期律 · 立体周期表")
+                            .font(.caption).opacity(0.85)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right").font(.caption.weight(.bold))
+                }
+                .foregroundStyle(.white)
+                .padding(.horizontal, 16)
+                .frame(minHeight: 56)
+                .background(Theme.heroGradient,
+                            in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(PressableStyle(scale: 0.98))
+            .accessibilityLabel("打开原子结构展厅")
             CapsuleSearchField(placeholder: "搜元素：符号 / 名称 / 原子序数", text: $query)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
@@ -364,6 +386,19 @@ struct PeriodicTableView: View {
 
     private var floatingButtons: some View {
         HStack(spacing: 10) {
+            NavigationLink {
+                AtomHallView(initialZ: selected?.z ?? 26)
+            } label: {
+                Label("原子展厅", systemImage: "atom")
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 16)
+                    .frame(minHeight: 48)
+                    .background(Color(red: 0.10, green: 0.22, blue: 0.48), in: Capsule())
+                    .shadow(color: .black.opacity(0.25), radius: 10, x: 0, y: 4)
+            }
+            .buttonStyle(PressableStyle(scale: 0.94))
+            .accessibilityLabel("打开原子结构展厅")
             #if !targetEnvironment(macCatalyst)
             Button { toggleLandscape() } label: {
                 Label(isLandscape ? "竖屏" : "横屏",
@@ -814,6 +849,31 @@ struct ElementDetailView: View {
             ScrollView {
                 LazyVStack(spacing: 14) {
                     hero.staggered(0)
+                    NavigationLink {
+                        AtomHallView(initialZ: element.z)
+                    } label: {
+                        HStack(spacing: 10) {
+                            Image(systemName: "atom").font(.title3.weight(.bold))
+                            VStack(alignment: .leading, spacing: 1) {
+                                Text("在原子结构展厅打开\(element.name)")
+                                    .font(.headline)
+                                Text("电子层绕行 · 电子云 · 轨道形状 · 立体周期表")
+                                    .font(.caption).opacity(0.85)
+                            }
+                            Spacer()
+                            Image(systemName: "chevron.right")
+                                .font(.caption.weight(.bold))
+                        }
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 16)
+                        .frame(minHeight: 56)
+                        .background(Theme.heroGradient,
+                                    in: RoundedRectangle(cornerRadius: 16,
+                                                         style: .continuous))
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.98))
+                    .accessibilityLabel("在原子结构展厅打开\(element.name)")
                     infoCard.staggered(1)
                     trendCard.staggered(2)
                     if !element.electronConfig.isEmpty {

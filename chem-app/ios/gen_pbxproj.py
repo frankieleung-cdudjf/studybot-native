@@ -28,7 +28,7 @@ SWIFT_FILES = [
     "Elements.swift", "FormulaParser.swift", "Theme.swift",
     "HomeView.swift", "CompoundsView.swift", "ExperimentsView.swift",
     "ReactionsView.swift", "FormulasView.swift", "CalculatorView.swift",
-    "PeriodicTableView.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
+    "PeriodicTableView.swift", "AtomHallView.swift", "KnowledgeView.swift", "FavoritesView.swift", "AboutView.swift",
     "Molecule3D.swift", "Experiment3D.swift", "VirtualLab.swift",
     "True3DEngine.swift", "Apparatus3D.swift", "ObjModels3D.swift",
     "SceneControllers3D.swift",

@@ -66,6 +66,10 @@ final class DataStore: ObservableObject {
                 category: e.category.isEmpty ? (base?.category ?? "") : e.category,
                 electronConfig: e.electronConfig.isEmpty ? (base?.electronConfig ?? "") : e.electronConfig,
                 properties: e.properties)
+            byZ[e.z]?.valenceElectrons = e.valenceElectrons
+            byZ[e.z]?.massText = e.massText
+            byZ[e.z]?.valenceConfig = e.valenceConfig
+            byZ[e.z]?.shellConfig = e.shellConfig
         }
         return byZ.values.sorted { $0.z < $1.z }
     }
