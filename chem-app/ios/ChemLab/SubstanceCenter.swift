@@ -525,13 +525,6 @@ struct SubstanceCenterView: View {
         }
         return out
     }
-    private var moleculeModel: MoleculeModel? {
-        let keys = SubstanceAliases.formulaKeys(for: item)
-        return MoleculeCatalog.all.first {
-            keys.contains(EquationResolver.normalized($0.formula))
-                || $0.name == item.name
-        }
-    }
     private var relatedExperiments: [Experiment] {
         Array(store.data.experiments.filter { exp in
             exp.name.contains(item.name) || exp.principle.contains(item.name)
@@ -638,7 +631,9 @@ struct SubstanceCenterView: View {
             LazyVStack(spacing: 14) {
                 hero.staggered(0)
                 quickFacts.staggered(1)
-                if let model = moleculeModel { moleculeBanner(model).staggered(2) }
+                // 线C：378 单质+化合物详情内嵌动态结构（键/共用电子双视角），
+                // 搜索直达同一详情页同样可达；不挤占下方反应圈与例题。
+                SubstanceStructureCard(compound: item).staggered(2)
                 DetailSection(title: "物理性质", icon: "eye",
                               text: propertySplit.physical).staggered(3)
                 DetailSection(title: "化学性质", icon: "atom",
@@ -792,29 +787,6 @@ struct SubstanceCenterView: View {
             }
         }
         .chemCard()
-    }
-
-    private func moleculeBanner(_ model: MoleculeModel) -> some View {
-        NavigationLink { MoleculeDetailView(model: model) } label: {
-            HStack(spacing: 14) {
-                Image(systemName: "atom").font(.title2).foregroundStyle(.white)
-                    .frame(width: 54, height: 54)
-                    .background(.white.opacity(0.22),
-                                in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-                VStack(alignment: .leading, spacing: 4) {
-                    Text("查看 3D 分子 / 晶体模型").font(.headline).foregroundStyle(.white)
-                    Text("\(model.geometry) · 键角 \(model.angle) · 拖动旋转、点原子看电负性")
-                        .font(.footnote).foregroundStyle(.white.opacity(0.9))
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                Spacer()
-                Image(systemName: "chevron.right").foregroundStyle(.white.opacity(0.9))
-            }
-            .padding(16).frame(maxWidth: .infinity, alignment: .leading)
-            .background(Theme.tileGradient(5),
-                        in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-            .contentShape(Rectangle())
-        }.buttonStyle(PressableStyle(scale: 0.97))
     }
 
     // MARK: 反应全景分组

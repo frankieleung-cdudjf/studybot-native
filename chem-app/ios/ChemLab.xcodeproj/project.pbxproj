@@ -49,6 +49,8 @@
 		E7A11A1512150001AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512150001AB010001; };
 		C46F22A696F5DE0B893412A9 = {isa = PBXBuildFile; fileRef = 317D27AF811E4A76AD92DF9D; };
 		E7A11A1512160002AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160002AB010001; };
+		E7A11A1512160003AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160003AB010001; };
+		E7A11A1512160004AB010002 = {isa = PBXBuildFile; fileRef = E7A11A1512160004AB010001; };
 		2F5D15B8B914D2EFF3EA6F4B = {isa = PBXBuildFile; fileRef = 64333655B9EAB0ED2789679B; };
 		E7A11A1512150001AB010004 = {isa = PBXBuildFile; fileRef = E7A11A1512150001AB010003; };
 		F1F2DE812BC8C7441F1948A3 = {isa = PBXBuildFile; fileRef = 2EE9278DC28926A8A6C8B178; };
@@ -108,12 +110,14 @@
 		E7A11A1512150001AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExamAnalysis.swift; path = ExamAnalysis.swift; sourceTree = "<group>"; };
 		317D27AF811E4A76AD92DF9D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiveCamera.swift; path = DiveCamera.swift; sourceTree = "<group>"; };
 		E7A11A1512160002AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiyBench3D.swift; path = DiyBench3D.swift; sourceTree = "<group>"; };
+		E7A11A1512160003AB010001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubstanceStructure3D.swift; path = SubstanceStructure3D.swift; sourceTree = "<group>"; };
 		2EE9278DC28926A8A6C8B178 = {isa = PBXFileReference; lastKnownFileType = text.json; name = chem-data.json; path = chem-data.json; sourceTree = "<group>"; };
 		A059BE8A5C36168A4E1C4E95 = {isa = PBXFileReference; lastKnownFileType = text.json; name = calc-topics.json; path = calc-topics.json; sourceTree = "<group>"; };
 		C1D401A57BE0DF37B4FD7969 = {isa = PBXFileReference; lastKnownFileType = text.json; name = industrial.json; path = industrial.json; sourceTree = "<group>"; };
 		64333655B9EAB0ED2789679B = {isa = PBXFileReference; lastKnownFileType = text.json; name = diy-lab.json; path = diy-lab.json; sourceTree = "<group>"; };
 		E7A11A1512150001AB010003 = {isa = PBXFileReference; lastKnownFileType = text.json; name = exam-analysis.json; path = exam-analysis.json; sourceTree = "<group>"; };
 		1CCBE31A40F99918765F8A33 = {isa = PBXFileReference; lastKnownFileType = text.json; name = substance-examples.json; path = substance-examples.json; sourceTree = "<group>"; };
+		E7A11A1512160004AB010001 = {isa = PBXFileReference; lastKnownFileType = text.json; name = substance-structures.json; path = substance-structures.json; sourceTree = "<group>"; };
 		3E37CB5085FC8E690AC056CF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationEngine.swift; path = StepAnimationEngine.swift; sourceTree = "<group>"; };
 		D388378B118E79B29B45891D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationHand.swift; path = StepAnimationHand.swift; sourceTree = "<group>"; };
 		E4DD9F8652D8BE6D4AF7F0B4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepAnimationActions.swift; path = StepAnimationActions.swift; sourceTree = "<group>"; };
@@ -195,6 +199,7 @@
 				E7A11A1512150001AB010001,
 				317D27AF811E4A76AD92DF9D,
 				E7A11A1512160002AB010001,
+				E7A11A1512160003AB010001,
 				3E37CB5085FC8E690AC056CF,
 				D388378B118E79B29B45891D,
 				E4DD9F8652D8BE6D4AF7F0B4,
@@ -217,6 +222,7 @@
 				64333655B9EAB0ED2789679B,
 				E7A11A1512150001AB010003,
 				1CCBE31A40F99918765F8A33,
+				E7A11A1512160004AB010001,
 				AFCEB8C1E27083B13348239A,
 				B7CD292714E1017D18291C67,
 				3F2493873506A602F3821D05,
@@ -279,6 +285,7 @@
 				2F5D15B8B914D2EFF3EA6F4B,
 				E7A11A1512150001AB010004,
 				68FB068BD92AADE02DFC7CD4,
+				E7A11A1512160004AB010002,
 				EB9E9BB3106B695D304E0574,
 				06567540934332F51AE1FD2B,
 				1E502299B44BE687F2251315,
@@ -334,6 +341,7 @@
 				4AA46C05E6392E6640A97BD4,
 				E7A11A1512150001AB010002,
 				C46F22A696F5DE0B893412A9,
+				E7A11A1512160003AB010002,
 				E7A11A1512160002AB010002,
 				FA7C8424A413E2C538139C48,
 				10AEFF42C8F456C724EC013A,
