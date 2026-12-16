@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""程序生成物境 PhysX 占位图标（蓝底调 + 轨道/摆球元素，满幅无白角）。
+"""物境 PhysX 图标生成：优先用指定原图满幅裁切，缺失时程序生成占位。
 
-正式 logo 由设计线替换时只需重跑本脚本或直接覆盖同名 PNG。
+指定原图（2026-12-17 Victoria 拍板，集成以此为准）：
+~/workspace/imagine_media/media-generation-square-app-icon-artwork-center-0-2f0339bb-47a6-4a8f-b022-ce3c649bf12d.webp
+（1600×1600 深蓝玻璃砖 + 发光原子轨道；裁切框为玻璃砖外框
+132..1468，满幅无白角，iOS 圆角遮罩自然切齐玻璃边框。）
+原图不在本机时回退程序生成蓝底轨道摆球占位图。
 输出：
 - PhysLab/Assets.xcassets/AppIcon.appiconset/icon-<px>.png 全尺寸
   + Contents.json（iphone/ipad/ios-marketing）
@@ -112,10 +116,26 @@ def rounded(img, radius_ratio=0.225):
     return out
 
 
+SOURCE = os.path.expanduser(
+    "~/workspace/imagine_media/"
+    "media-generation-square-app-icon-artwork-center-0-"
+    "2f0339bb-47a6-4a8f-b022-ce3c649bf12d.webp")
+SOURCE_CROP = (132, 132, 1468, 1468)  # 玻璃砖外框满幅裁切
+
+
+def load_master():
+    if os.path.exists(SOURCE):
+        src = Image.open(SOURCE).convert("RGB")
+        print("icon source:", SOURCE, src.size, "crop", SOURCE_CROP)
+        return src.crop(SOURCE_CROP).resize((S, S), Image.LANCZOS)
+    print("icon source missing, procedural placeholder")
+    return draw_icon(S)
+
+
 def main():
     os.makedirs(ICONSET, exist_ok=True)
     os.makedirs(LAUNCHSET, exist_ok=True)
-    master = draw_icon(S)
+    master = load_master()
     master.save(os.path.join(ICONSET, "icon-1024.png"))
 
     # (idiom, point size, scale) -> pixel size
