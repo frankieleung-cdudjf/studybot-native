@@ -995,7 +995,7 @@ struct WrongQuestionsView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("错题本 · \(wrongQuestions.count) 道")
                         .font(.title3.bold()).foregroundStyle(.white)
-                    Text("例题答错自动收进这里；重做答对后自动移出。选择题点选判对错，解答题展开分步解答后自评。")
+                    Text("例题答错自动收进这里；重做答对后自动移出。选择题点选后提交判分，解答题展开分步解答后自评。")
                         .font(.footnote).foregroundStyle(.white.opacity(0.9))
                         .fixedSize(horizontal: false, vertical: true)
                 }

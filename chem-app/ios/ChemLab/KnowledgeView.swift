@@ -275,7 +275,7 @@ struct KnowledgePointDetailView: View {
                 }
 
                 QuestionSectionView(
-                    subtitle: "按考点「\(point.name)」匹配 · 选择题点选判对错，解答题分步展开",
+                    subtitle: "按考点「\(point.name)」匹配 · 选择题点选后提交判分，解答题分步展开",
                     questions: QuestionStore.shared.forCheckpoint(
                         name: point.name, chapter: chapter),
                     generalFallback: QuestionStore.shared.general())

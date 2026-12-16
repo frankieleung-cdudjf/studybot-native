@@ -637,9 +637,8 @@ struct SubstanceCenterView: View {
                               items: item.examPoints).staggered(11)
                 relatedExperimentsSection.staggered(12)
                 QuestionSectionView(
-                    subtitle: "按物质「\(item.name)」\(aliases.first.map { "（\($0)）" } ?? "")匹配 · 选择题点选判对错，解答题分步展开",
-                    questions: QuestionStore.shared.forSubstance(item, aliases: aliases),
-                    generalFallback: QuestionStore.shared.general())
+                    subtitle: "与「\(item.name)」真相关的例题 · 选择题点选后提交判分，解答题分步展开",
+                    questions: QuestionStore.shared.forSubstance(item, aliases: aliases))
                     .staggered(13)
                 sameCategorySection.staggered(14)
             }
@@ -985,7 +984,7 @@ struct ReactionDetailView: View {
                 processAnalysisSection.staggered(8)
                 relatedReactionsSection.staggered(9)
                 QuestionSectionView(
-                    subtitle: "按本反应及参与物质匹配 · 选择题点选判对错，解答题分步展开",
+                    subtitle: "按本反应及参与物质匹配 · 选择题点选后提交判分，解答题分步展开",
                     questions: QuestionStore.shared.forReaction(item),
                     generalFallback: QuestionStore.shared.general())
                     .staggered(10)
