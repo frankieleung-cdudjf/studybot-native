@@ -1197,14 +1197,16 @@ final class DiyBenchSceneController: ChemSceneController {
         } else {
             sedimentNode?.scale = v3(1, 0.05, 1)
         }
-        nonePlate?.opacity = consequence == .none ? 1 : 0
+        nonePlate?.opacity = consequence == .some(.none) ? 1 : 0
         // 液体颜色后果：变色→浑浊紫灰，冒烟→焦灰，无反应→灰暗，
         // 气泡/沉淀保留原色由粒子讲故事；无后果恢复条件联动色
         switch consequence {
-        case .colorChange: reactorLiquid?.setColor(0x6B21A8, alpha: 0.72)
-        case .smoke: reactorLiquid?.setColor(0x475569, alpha: 0.78)
-        case .none: reactorLiquid?.setColor(0x64748B, alpha: 0.55)
-        case .bubbles, .precipitate, nil: applyLiquidColor()
+        case .some(.colorChange):
+            reactorLiquid?.setColor(0x6B21A8, alpha: 0.72)
+        case .some(.smoke): reactorLiquid?.setColor(0x475569, alpha: 0.78)
+        case .some(.none): reactorLiquid?.setColor(0x64748B, alpha: 0.55)
+        case .some(.bubbles), .some(.precipitate), .none:
+            applyLiquidColor()
         }
     }
 
