@@ -7,7 +7,6 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.RectF
 import android.opengl.GLES30
-import android.opengl.GLUtils
 import android.opengl.Matrix
 import android.util.Log
 import com.tifen.chem.AppSettings
@@ -55,6 +54,8 @@ class TextureStore(
     private var fallbackNormal = 0
     private var fallbackWhite = 0
     var envTexture = 0; private set
+    /** 纯白回退纹理 id（阴影不可用时绑到阴影单元，避免采样不完整深度纹理） */
+    val fallbackWhiteId: Int get() = fallbackWhite
     var envFromAsset = false; private set
     val loadedSets = ArrayList<String>()
     val missingSets = ArrayList<String>()
@@ -78,11 +79,16 @@ class TextureStore(
     }
 
     fun init() {
-        fallbackAlbedo = solidTexture(255, 255, 255, 255, srgb = true)
-        fallbackNormal = solidTexture(128, 128, 255, 255, srgb = false)
-        fallbackWhite = solidTexture(255, 255, 255, 255, srgb = false)
+        // 任一回退纹理失败只降级为 id=0（采样返回黑），不许拖垮整个引擎初始化
+        fallbackAlbedo = runCatching { solidTexture(255, 255, 255, 255, srgb = true) }
+            .onFailure { Log.e(TAG, "fallback albedo failed", it) }.getOrDefault(0)
+        fallbackNormal = runCatching { solidTexture(128, 128, 255, 255, srgb = false) }
+            .onFailure { Log.e(TAG, "fallback normal failed", it) }.getOrDefault(0)
+        fallbackWhite = runCatching { solidTexture(255, 255, 255, 255, srgb = false) }
+            .onFailure { Log.e(TAG, "fallback white failed", it) }.getOrDefault(0)
         // 环境图：先程序化占位，后台解码完成后在 pollUploads 里替换
-        envTexture = proceduralEnvironment()
+        envTexture = runCatching { proceduralEnvironment() }
+            .onFailure { Log.e(TAG, "procedural env failed", it) }.getOrDefault(fallbackWhite)
         requestDecode(ENV_KEY, 0, "textures3d/environment_lab.png", srgb = true,
             clampV = true, maxSize = preset.textureMaxSize)
         Log.i(TAG, "textures async preset=${preset.label} max=${preset.textureMaxSize}")
@@ -225,11 +231,25 @@ class TextureStore(
         }
     }
 
+    /**
+     * 直传纹理（不再走 GLUtils.texImage2D）：GLUtils 带 internalFormat 的
+     * 重载在部分 Mali/联发科驱动上对 sRGB8_ALPHA8 抛 IllegalArgument 或
+     * 生成 GL 错误且被吞，表现为整页 3D 不可用。现手动 copyPixelsToBuffer
+     * + glTexImage2D，并逐级校验 glGetError：sRGB 失败退 RGBA8，mipmap
+     * 失败（如 NPOT 在旧驱动上）退 LINEAR 无 mipmap，绝不因一张贴图挂全场。
+     */
     private fun uploadBitmap(bitmap: Bitmap, srgb: Boolean, clampV: Boolean = false): Int {
         val ids = IntArray(1)
         GLES30.glGenTextures(1, ids, 0)
         val id = ids[0]
         if (id == 0) return 0
+        val bmp = if (bitmap.config == Bitmap.Config.ARGB_8888) bitmap
+            else bitmap.copy(Bitmap.Config.ARGB_8888, false) ?: return 0
+        val pixels = ByteBuffer.allocateDirect(bmp.width * bmp.height * 4)
+            .order(ByteOrder.nativeOrder())
+        bmp.copyPixelsToBuffer(pixels)
+        pixels.position(0)
+        if (bmp !== bitmap) bmp.recycle()
         GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, id)
         GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_S, GLES30.GL_REPEAT)
         GLES30.glTexParameteri(
@@ -237,10 +257,34 @@ class TextureStore(
             if (clampV) GLES30.GL_CLAMP_TO_EDGE else GLES30.GL_REPEAT
         )
         GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MAG_FILTER, GLES30.GL_LINEAR)
-        GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR_MIPMAP_LINEAR)
+        fun upload(internal: Int): Boolean {
+            while (GLES30.glGetError() != GLES30.GL_NO_ERROR) { /* 清残留错误 */ }
+            pixels.position(0)
+            GLES30.glTexImage2D(
+                GLES30.GL_TEXTURE_2D, 0, internal, bitmap.width, bitmap.height, 0,
+                GLES30.GL_RGBA, GLES30.GL_UNSIGNED_BYTE, pixels
+            )
+            return GLES30.glGetError() == GLES30.GL_NO_ERROR
+        }
         val internal = if (srgb) GLES30.GL_SRGB8_ALPHA8 else GLES30.GL_RGBA8
-        GLUtils.texImage2D(GLES30.GL_TEXTURE_2D, 0, internal, bitmap, GLES30.GL_UNSIGNED_BYTE, 0)
+        if (!upload(internal) && internal != GLES30.GL_RGBA8) {
+            Log.w(TAG, "sRGB texture upload rejected, retry RGBA8 ${bitmap.width}x${bitmap.height}")
+            if (!upload(GLES30.GL_RGBA8)) {
+                GLES30.glDeleteTextures(1, ids, 0)
+                GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, 0)
+                return 0
+            }
+        }
+        GLES30.glTexParameteri(
+            GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR_MIPMAP_LINEAR
+        )
         GLES30.glGenerateMipmap(GLES30.GL_TEXTURE_2D)
+        if (GLES30.glGetError() != GLES30.GL_NO_ERROR) {
+            Log.w(TAG, "mipmap generation rejected, LINEAR only ${bitmap.width}x${bitmap.height}")
+            GLES30.glTexParameteri(
+                GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR
+            )
+        }
         applyAnisotropy()
         GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, 0)
         return id
@@ -310,6 +354,7 @@ class TextureStore(
 private class GpuMesh(val vao: Int, val vbo: Int, val ebo: Int, val indexCount: Int)
 
 private class Program(val id: Int) {
+    fun delete() { if (id != 0) GLES30.glDeleteProgram(id) }
     private val locations = HashMap<String, Int>()
     fun loc(name: String): Int = locations.getOrPut(name) { GLES30.glGetUniformLocation(id, name) }
     fun use() = GLES30.glUseProgram(id)
@@ -324,23 +369,46 @@ private fun compileProgram(vert: String, frag: String, name: String): Program {
         GLES30.glGetShaderiv(s, GLES30.GL_COMPILE_STATUS, status, 0)
         if (status[0] == 0) {
             val log = GLES30.glGetShaderInfoLog(s)
+            GLES30.glDeleteShader(s)
             Log.e(TAG, "$name shader compile failed: $log")
-            throw IllegalStateException("shader $name compile failed: $log")
+            throw IllegalStateException("着色器 $name 编译失败：${log?.trim()?.take(300)}")
         }
         return s
     }
     val p = GLES30.glCreateProgram()
-    GLES30.glAttachShader(p, shader(GLES30.GL_VERTEX_SHADER, vert))
-    GLES30.glAttachShader(p, shader(GLES30.GL_FRAGMENT_SHADER, frag))
+    if (p == 0) throw IllegalStateException("着色器 $name 创建失败（glCreateProgram=0）")
+    val vs = shader(GLES30.GL_VERTEX_SHADER, vert)
+    val fs = try { shader(GLES30.GL_FRAGMENT_SHADER, frag) } catch (t: Throwable) {
+        GLES30.glDeleteShader(vs); GLES30.glDeleteProgram(p); throw t
+    }
+    GLES30.glAttachShader(p, vs)
+    GLES30.glAttachShader(p, fs)
     GLES30.glLinkProgram(p)
+    GLES30.glDeleteShader(vs)
+    GLES30.glDeleteShader(fs)
     val status = IntArray(1)
     GLES30.glGetProgramiv(p, GLES30.GL_LINK_STATUS, status, 0)
     if (status[0] == 0) {
         val log = GLES30.glGetProgramInfoLog(p)
+        GLES30.glDeleteProgram(p)
         Log.e(TAG, "$name program link failed: $log")
-        throw IllegalStateException("program $name link failed: $log")
+        throw IllegalStateException("着色器 $name 链接失败：${log?.trim()?.take(300)}")
     }
     return Program(p)
+}
+
+/**
+ * 渲染路径三级（线 A）：FULL 完整 PBR+阴影+环境；SIMPLE 简化光照
+ * （单贴图、无阴影/环境/法线贴图、粒子减半）；MINIMAL 极简纯色
+ * （零纹理、无阴影/粒子）。初始化或绘制在某级失败时自动降到下一级
+ * 真正换程序重试，而不是原样重试同一程序。降级原因经 diagnostics
+ * 上报宿主明示，绝不悄悄缩水。
+ */
+enum class GlRenderPath(val label: String, val detail: String) {
+    FULL("完整画质", "PBR 光照 · 阴影 · 环境反射"),
+    SIMPLE("简化画质", "简化光照 · 无阴影/环境反射 · 粒子减半"),
+    MINIMAL("极简画质", "纯色光照 · 无贴图/阴影/粒子，装置与步骤完整保留");
+    fun next(): GlRenderPath? = entries.getOrNull(ordinal + 1)
 }
 
 /**
@@ -349,14 +417,38 @@ private fun compileProgram(vert: String, frag: String, name: String): Program {
  * 玻璃背面+正面两遍）-> 粒子（GL_POINTS）-> 标签广告牌与引线。
  * 支持 MSAA（EGL 配置由宿主选择 4×，不可用回退 0×）。
  */
-class GlEngine(private val context: Context) {
+class GlEngine(
+    private val context: Context,
+    private val startPath: GlRenderPath = GlRenderPath.FULL
+) {
     private lateinit var textures: TextureStore
     private lateinit var pbr: Program
-    private lateinit var depthProg: Program
-    private lateinit var bgProg: Program
-    private lateinit var particleProg: Program
-    private lateinit var labelProg: Program
-    private lateinit var lineProg: Program
+    private var depthProg: Program? = null
+    private var bgProg: Program? = null
+    private var particleProg: Program? = null
+    private var labelProg: Program? = null
+    private var lineProg: Program? = null
+    /** 实际生效路径（可能低于 startPath：完整程序编译失败时自动降级） */
+    var activePath: GlRenderPath = startPath
+        private set
+    /** 降级/子系统关闭原因（用户可读短句），宿主据此明示，不吞错误 */
+    val diagnostics = ArrayList<String>()
+    /** 诊断新增回调（GL 线程）：宿主投递主线程显示降级提示 */
+    @Volatile var onDiagnostic: ((String) -> Unit)? = null
+    private val failedMeshes = java.util.Collections.newSetFromMap(
+        java.util.IdentityHashMap<MeshData, Boolean>())
+    private val failedItems = java.util.Collections.newSetFromMap(
+        java.util.IdentityHashMap<DrawItem, Boolean>())
+    private var onFrameDisabled = false
+    private var particlesDisabled = false
+    private var labelsDisabled = false
+    private var bgDisabled = false
+
+    private fun diagnose(message: String) {
+        Log.e(TAG, "GL degrade: $message")
+        synchronized(diagnostics) { if (message !in diagnostics) diagnostics.add(message) }
+        onDiagnostic?.invoke(message)
+    }
 
     /** 本引擎实例的画质（创建时锁定，切换画质后新开 3D 页生效） */
     val preset: QualityPreset = AppSettings.effectivePreset()
@@ -406,20 +498,79 @@ class GlEngine(private val context: Context) {
         MeshLod.factor = preset.lodFactor
         textures = TextureStore(context, preset)
         textures.init()
-        pbr = compileProgram(GlShaders.PBR_VERT, GlShaders.PBR_FRAG, "pbr")
-        depthProg = compileProgram(GlShaders.DEPTH_VERT, GlShaders.DEPTH_FRAG, "depth")
-        bgProg = compileProgram(GlShaders.BG_VERT, GlShaders.BG_FRAG, "bg")
-        particleProg = compileProgram(GlShaders.PARTICLE_VERT, GlShaders.PARTICLE_FRAG, "particle")
-        labelProg = compileProgram(GlShaders.LABEL_VERT, GlShaders.LABEL_FRAG, "label")
-        lineProg = compileProgram(GlShaders.LINE_VERT, GlShaders.LINE_FRAG, "line")
-        createShadowMap()
+        // 主程序逐级降级：完整 PBR 编译/链接失败（Mali 驱动确定性失败的
+        // 最可能点）自动换简化/极简程序，而不是整页不可用、重试原样再挂。
+        var path = startPath
+        while (true) {
+            try {
+                pbr = when (path) {
+                    GlRenderPath.FULL ->
+                        compileProgram(GlShaders.PBR_VERT, GlShaders.PBR_FRAG, "pbr")
+                    GlRenderPath.SIMPLE ->
+                        compileProgram(GlShaders.SIMPLE_VERT, GlShaders.SIMPLE_FRAG, "simple")
+                    GlRenderPath.MINIMAL ->
+                        compileProgram(GlShaders.SIMPLE_VERT, GlShaders.MINIMAL_FRAG, "minimal")
+                }
+                activePath = path
+                break
+            } catch (t: Throwable) {
+                val next = path.next() ?: throw t
+                diagnose("${path.label}程序不可用（${t.message}），已自动切换${next.label}")
+                path = next
+            }
+        }
+        // 子系统程序各自独立：任一失败只关该子系统，不拖垮整场
+        if (activePath == GlRenderPath.FULL) {
+            depthProg = try {
+                compileProgram(GlShaders.DEPTH_VERT, GlShaders.DEPTH_FRAG, "depth")
+            } catch (t: Throwable) {
+                diagnose("阴影程序不可用，已关闭阴影：${t.message}"); null
+            }
+            if (depthProg != null) {
+                try { createShadowMap() } catch (t: Throwable) {
+                    shadowOk = false
+                    diagnose("阴影贴图创建失败，已关闭阴影：${t.message}")
+                }
+                if (!shadowOk && diagnostics.none { it.contains("阴影") }) {
+                    diagnose("阴影贴图不完整，已关闭阴影（其余画质不变）")
+                }
+            }
+        }
+        bgProg = try {
+            compileProgram(GlShaders.BG_VERT, GlShaders.BG_FRAG, "bg")
+        } catch (t: Throwable) {
+            bgDisabled = true
+            diagnose("背景程序不可用，已改纯色背景：${t.message}"); null
+        }
+        if (activePath != GlRenderPath.MINIMAL) {
+            particleProg = try {
+                compileProgram(GlShaders.PARTICLE_VERT, GlShaders.PARTICLE_FRAG, "particle")
+            } catch (t: Throwable) {
+                particlesDisabled = true
+                diagnose("粒子程序不可用，已关闭粒子：${t.message}"); null
+            }
+        } else {
+            particlesDisabled = true
+        }
+        labelProg = try {
+            compileProgram(GlShaders.LABEL_VERT, GlShaders.LABEL_FRAG, "label")
+        } catch (t: Throwable) {
+            labelsDisabled = true
+            diagnose("标注程序不可用，已关闭仪器标注：${t.message}"); null
+        }
+        lineProg = try {
+            compileProgram(GlShaders.LINE_VERT, GlShaders.LINE_FRAG, "line")
+        } catch (t: Throwable) {
+            diagnose("引线程序不可用，已关闭标注引线：${t.message}"); null
+        }
         createDynamicBuffers()
         GLES30.glEnable(GLES30.GL_DEPTH_TEST)
         GLES30.glDepthFunc(GLES30.GL_LEQUAL)
         GLES30.glEnable(GLES30.GL_CULL_FACE)
         GLES30.glCullFace(GLES30.GL_BACK)
         initialized = true
-        Log.i(TAG, "GL ${GLES30.glGetString(GLES30.GL_VERSION)} renderer=${GLES30.glGetString(GLES30.GL_RENDERER)}")
+        Log.i(TAG, "GL ${GLES30.glGetString(GLES30.GL_VERSION)} " +
+            "renderer=${GLES30.glGetString(GLES30.GL_RENDERER)} path=$activePath preset=${preset.label}")
     }
 
     fun resize(w: Int, h: Int) {
@@ -472,6 +623,12 @@ class GlEngine(private val context: Context) {
         particleVao = 0; labelVao = 0; lineVao = 0; bgVao = 0
         particleVbo = 0; labelVbo = 0; lineVbo = 0
         if (::textures.isInitialized) textures.release()
+        if (::pbr.isInitialized) pbr.delete()
+        depthProg?.delete(); bgProg?.delete(); particleProg?.delete()
+        labelProg?.delete(); lineProg?.delete()
+        depthProg = null; bgProg = null; particleProg = null
+        labelProg = null; lineProg = null
+        failedMeshes.clear(); failedItems.clear()
         scene = null
         initialized = false
         Log.i(TAG, "GL engine released preset=${preset.label}")
@@ -547,8 +704,20 @@ class GlEngine(private val context: Context) {
         GLES30.glBindVertexArray(0)
     }
 
-    private fun gpuMesh(mesh: MeshData): GpuMesh {
+    private fun gpuMesh(mesh: MeshData): GpuMesh? {
         gpuMeshes[mesh]?.let { return it }
+        if (mesh in failedMeshes) return null
+        return try {
+            uploadMesh(mesh)
+        } catch (t: Throwable) {
+            // 单个网格上传 OOM/驱动异常只跳过该件仪器，其余场景继续渲染
+            failedMeshes.add(mesh)
+            diagnose("一件仪器模型加载失败已跳过（${t.javaClass.simpleName}：${t.message}）")
+            null
+        }
+    }
+
+    private fun uploadMesh(mesh: MeshData): GpuMesh {
         val vaoIds = IntArray(1); GLES30.glGenVertexArrays(1, vaoIds, 0)
         val bufIds = IntArray(2); GLES30.glGenBuffers(2, bufIds, 0)
         GLES30.glBindVertexArray(vaoIds[0])
@@ -596,7 +765,14 @@ class GlEngine(private val context: Context) {
             GLES30.glClear(GLES30.GL_COLOR_BUFFER_BIT or GLES30.GL_DEPTH_BUFFER_BIT)
             return
         }
-        sc.onFrame?.invoke(frame, sc)
+        if (!onFrameDisabled) {
+            try {
+                sc.onFrame?.invoke(frame, sc)
+            } catch (t: Throwable) {
+                onFrameDisabled = true
+                diagnose("场景动画更新失败，已停在静态装置：${t.javaClass.simpleName}：${t.message}")
+            }
+        }
 
         val aspect = width.toFloat() / height
         if (fitWidth > 0f) {
@@ -623,8 +799,15 @@ class GlEngine(private val context: Context) {
         // 阴影隔帧更新（省电档 4 帧一次）：静态/慢动画下阴影变化肉眼难辨，
         // 却省下整遍深度渲染，是降发热的关键一刀；换场景时强制刷新。
         frameCounter++
-        if (shadowOk && (shadowDirty || frameCounter % preset.shadowEveryFrames == 0L)) {
-            renderShadow(sc, lightVP)
+        if (shadowOk && depthProg != null &&
+            (shadowDirty || frameCounter % preset.shadowEveryFrames == 0L)) {
+            try {
+                renderShadow(sc, lightVP)
+            } catch (t: Throwable) {
+                shadowOk = false
+                diagnose("阴影渲染失败，已关闭阴影：${t.javaClass.simpleName}：${t.message}")
+                GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0)
+            }
             shadowDirty = false
         }
 
@@ -633,7 +816,15 @@ class GlEngine(private val context: Context) {
         GLES30.glViewport(0, 0, width, height)
         GLES30.glClearColor(0.012f, 0.05f, 0.06f, 1f)
         GLES30.glClear(GLES30.GL_COLOR_BUFFER_BIT or GLES30.GL_DEPTH_BUFFER_BIT)
-        drawBackground(sc, aspect)
+        if (!bgDisabled && bgProg != null) {
+            try {
+                drawBackground(sc, aspect)
+            } catch (t: Throwable) {
+                bgDisabled = true
+                diagnose("背景渲染失败，已改纯色背景：${t.javaClass.simpleName}：${t.message}")
+                GLES30.glDepthMask(true); GLES30.glEnable(GLES30.GL_DEPTH_TEST)
+            }
+        }
 
         GLES30.glEnable(GLES30.GL_DEPTH_TEST)
         GLES30.glDepthMask(true)
@@ -657,7 +848,7 @@ class GlEngine(private val context: Context) {
         val opaque = opaqueBuf
         val transparent = transparentBuf
 
-        for (item in opaque) drawItem(item)
+        for (item in opaque) drawItemSafe(item)
         // 透明：玻璃/液体后到前混合，不写深度（避免互相遮挡伪影）
         GLES30.glEnable(GLES30.GL_BLEND)
         GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE_MINUS_SRC_ALPHA)
@@ -667,17 +858,33 @@ class GlEngine(private val context: Context) {
                 // 先背面后正面，呈现双壁厚度感
                 GLES30.glEnable(GLES30.GL_CULL_FACE)
                 GLES30.glCullFace(GLES30.GL_FRONT)
-                drawItem(item)
+                drawItemSafe(item)
                 GLES30.glCullFace(GLES30.GL_BACK)
-                drawItem(item)
+                drawItemSafe(item)
             } else {
-                drawItem(item)
+                drawItemSafe(item)
             }
         }
         GLES30.glDepthMask(true)
 
-        drawParticles(sc, viewProj)
-        if (frame.showLabels) drawLabels(sc, viewProj)
+        if (!particlesDisabled && particleProg != null) {
+            try {
+                drawParticles(sc, viewProj)
+            } catch (t: Throwable) {
+                particlesDisabled = true
+                diagnose("粒子渲染失败，已关闭粒子：${t.javaClass.simpleName}：${t.message}")
+                GLES30.glDepthMask(true)
+            }
+        }
+        if (frame.showLabels && !labelsDisabled && labelProg != null) {
+            try {
+                drawLabels(sc, viewProj)
+            } catch (t: Throwable) {
+                labelsDisabled = true
+                diagnose("仪器标注渲染失败，已关闭标注：${t.javaClass.simpleName}：${t.message}")
+                GLES30.glDepthMask(true)
+            }
+        }
         GLES30.glDisable(GLES30.GL_BLEND)
         GLES30.glBindVertexArray(0)
     }
@@ -691,12 +898,13 @@ class GlEngine(private val context: Context) {
         GLES30.glDisable(GLES30.GL_BLEND)
         GLES30.glEnable(GLES30.GL_CULL_FACE)
         GLES30.glCullFace(GLES30.GL_FRONT) // 正面剔除减小 peter-panning/痤疮
-        depthProg.use()
-        GLES30.glUniformMatrix4fv(depthProg.loc("uLightVP"), 1, false, lightVP, 0)
+        val depth = depthProg ?: return
+        depth.use()
+        GLES30.glUniformMatrix4fv(depth.loc("uLightVP"), 1, false, lightVP, 0)
         for (item in sc.items) {
             if (!item.visible || !item.material.castShadow || item.material.transparent) continue
-            val gpu = gpuMesh(item.mesh)
-            GLES30.glUniformMatrix4fv(depthProg.loc("uModel"), 1, false, item.model, 0)
+            val gpu = gpuMesh(item.mesh) ?: continue
+            GLES30.glUniformMatrix4fv(depth.loc("uModel"), 1, false, item.model, 0)
             GLES30.glBindVertexArray(gpu.vao)
             GLES30.glDrawElements(GLES30.GL_TRIANGLES, gpu.indexCount, GLES30.GL_UNSIGNED_INT, 0)
         }
@@ -707,18 +915,19 @@ class GlEngine(private val context: Context) {
     private fun drawBackground(sc: GlScene, aspect: Float) {
         GLES30.glDisable(GLES30.GL_DEPTH_TEST)
         GLES30.glDepthMask(false)
-        bgProg.use()
+        val bg = bgProg ?: return
+        bg.use()
         GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
         GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, textures.envTexture)
-        GLES30.glUniform1i(bgProg.loc("uEnvMap"), 0)
+        GLES30.glUniform1i(bg.loc("uEnvMap"), 0)
         val right = camera.right(); val up = camera.up(); val fwd = camera.forward()
-        GLES30.glUniform3f(bgProg.loc("uCamRight"), right.x, right.y, right.z)
-        GLES30.glUniform3f(bgProg.loc("uCamUp"), up.x, up.y, up.z)
-        GLES30.glUniform3f(bgProg.loc("uCamForward"), fwd.x, fwd.y, fwd.z)
-        GLES30.glUniform1f(bgProg.loc("uTanHalfFov"), tan(camera.fovDeg * PI.toFloat() / 360f))
-        GLES30.glUniform1f(bgProg.loc("uAspect"), aspect)
-        GLES30.glUniform1f(bgProg.loc("uDim"), sc.backgroundDim)
-        GLES30.glUniform1f(bgProg.loc("uExposure"), sc.exposure)
+        GLES30.glUniform3f(bg.loc("uCamRight"), right.x, right.y, right.z)
+        GLES30.glUniform3f(bg.loc("uCamUp"), up.x, up.y, up.z)
+        GLES30.glUniform3f(bg.loc("uCamForward"), fwd.x, fwd.y, fwd.z)
+        GLES30.glUniform1f(bg.loc("uTanHalfFov"), tan(camera.fovDeg * PI.toFloat() / 360f))
+        GLES30.glUniform1f(bg.loc("uAspect"), aspect)
+        GLES30.glUniform1f(bg.loc("uDim"), sc.backgroundDim)
+        GLES30.glUniform1f(bg.loc("uExposure"), sc.exposure)
         // 空 VAO 绘制全屏三角
         if (bgVao == 0) {
             val ids = IntArray(1)
@@ -749,51 +958,82 @@ class GlEngine(private val context: Context) {
         } else {
             GLES30.glUniform1f(pbr.loc("uPointLightIntensity"), 0f)
         }
-        GLES30.glUniform1f(pbr.loc("uEnvIntensity"), sc.envIntensity)
         GLES30.glUniform1f(pbr.loc("uExposure"), sc.exposure)
-        GLES30.glUniform1f(pbr.loc("uTime"), frame.time)
-        // 环境与阴影固定在 4/5 号纹理单元
-        GLES30.glActiveTexture(GLES30.GL_TEXTURE4)
-        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, textures.envTexture)
-        GLES30.glUniform1i(pbr.loc("uEnvMap"), 4)
-        GLES30.glActiveTexture(GLES30.GL_TEXTURE5)
-        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, shadowTex)
-        GLES30.glUniform1i(pbr.loc("uShadowMap"), 5)
+        if (activePath == GlRenderPath.FULL) {
+            GLES30.glUniform1f(pbr.loc("uEnvIntensity"), sc.envIntensity)
+            GLES30.glUniform1f(pbr.loc("uTime"), frame.time)
+            // 环境与阴影固定在 4/5 号纹理单元；阴影不可用时绑纯白，
+            // 避免采样不完整深度纹理把全场压暗
+            GLES30.glActiveTexture(GLES30.GL_TEXTURE4)
+            GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, textures.envTexture)
+            GLES30.glUniform1i(pbr.loc("uEnvMap"), 4)
+            GLES30.glActiveTexture(GLES30.GL_TEXTURE5)
+            GLES30.glBindTexture(
+                GLES30.GL_TEXTURE_2D,
+                if (shadowOk) shadowTex else textures.fallbackWhiteId
+            )
+            GLES30.glUniform1i(pbr.loc("uShadowMap"), 5)
+        }
+    }
+
+    private fun drawItemSafe(item: DrawItem) {
+        if (item in failedItems) return
+        try {
+            drawItem(item)
+        } catch (t: Throwable) {
+            failedItems.add(item)
+            diagnose("一件仪器绘制失败已跳过（${t.javaClass.simpleName}：${t.message}）")
+            GLES30.glEnable(GLES30.GL_CULL_FACE)
+            GLES30.glCullFace(GLES30.GL_BACK)
+        }
     }
 
     private fun drawItem(item: DrawItem) {
         val m = item.material
-        val set = textures.set(m.texSet)
-        GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
-        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.albedo)
-        GLES30.glUniform1i(pbr.loc("uAlbedoMap"), 0)
-        GLES30.glActiveTexture(GLES30.GL_TEXTURE1)
-        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.normal)
-        GLES30.glUniform1i(pbr.loc("uNormalMap"), 1)
-        GLES30.glActiveTexture(GLES30.GL_TEXTURE2)
-        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.roughness)
-        GLES30.glUniform1i(pbr.loc("uRoughMap"), 2)
-        GLES30.glActiveTexture(GLES30.GL_TEXTURE3)
-        GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.metalness)
-        GLES30.glUniform1i(pbr.loc("uMetalMap"), 3)
+        if (activePath != GlRenderPath.MINIMAL) {
+            val set = textures.set(m.texSet)
+            GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
+            GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.albedo)
+            GLES30.glUniform1i(pbr.loc("uAlbedoMap"), 0)
+            if (activePath == GlRenderPath.FULL) {
+                GLES30.glActiveTexture(GLES30.GL_TEXTURE1)
+                GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.normal)
+                GLES30.glUniform1i(pbr.loc("uNormalMap"), 1)
+                GLES30.glActiveTexture(GLES30.GL_TEXTURE2)
+                GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.roughness)
+                GLES30.glUniform1i(pbr.loc("uRoughMap"), 2)
+                GLES30.glActiveTexture(GLES30.GL_TEXTURE3)
+                GLES30.glBindTexture(GLES30.GL_TEXTURE_2D, set.metalness)
+                GLES30.glUniform1i(pbr.loc("uMetalMap"), 3)
+            }
+        }
 
         GLES30.glUniformMatrix4fv(pbr.loc("uModel"), 1, false, item.model, 0)
         GLES30.glUniformMatrix3fv(pbr.loc("uNormalMat"), 1, false, Mat.normalMatrix(item.model), 0)
         GLES30.glUniform1f(pbr.loc("uUvScale"), m.uvScale)
         GLES30.glUniform3f(pbr.loc("uAlbedo"), m.albedo[0], m.albedo[1], m.albedo[2])
         GLES30.glUniform1f(pbr.loc("uAlpha"), m.alpha)
-        GLES30.glUniform1f(pbr.loc("uRoughness"), m.roughness)
-        GLES30.glUniform1f(pbr.loc("uMetalness"), m.metalness)
+        if (activePath != GlRenderPath.MINIMAL) {
+            GLES30.glUniform1f(pbr.loc("uRoughness"), m.roughness)
+        }
+        if (activePath == GlRenderPath.FULL) {
+            GLES30.glUniform1f(pbr.loc("uMetalness"), m.metalness)
+        }
         GLES30.glUniform3f(pbr.loc("uEmissive"), m.emissive[0], m.emissive[1], m.emissive[2])
         GLES30.glUniform1f(pbr.loc("uEmissiveIntensity"), m.emissiveIntensity)
         GLES30.glUniform1f(pbr.loc("uGlass"), if (m.glass) 1f else 0f)
-        GLES30.glUniform1f(pbr.loc("uLiquid"), if (m.liquid) 1f else 0f)
         GLES30.glUniform1f(pbr.loc("uHighlight"), m.highlight)
-        GLES30.glUniform1f(pbr.loc("uReceiveShadow"), if (m.receiveShadow) 1f else 0f)
+        if (activePath == GlRenderPath.FULL) {
+            GLES30.glUniform1f(
+                pbr.loc("uReceiveShadow"),
+                if (m.receiveShadow && shadowOk) 1f else 0f
+            )
+            GLES30.glUniform1f(pbr.loc("uLiquid"), if (m.liquid) 1f else 0f)
+        }
 
         if (m.doubleSided) GLES30.glDisable(GLES30.GL_CULL_FACE)
         else GLES30.glEnable(GLES30.GL_CULL_FACE)
-        val gpu = gpuMesh(item.mesh)
+        val gpu = gpuMesh(item.mesh) ?: return
         GLES30.glBindVertexArray(gpu.vao)
         GLES30.glDrawElements(GLES30.GL_TRIANGLES, gpu.indexCount, GLES30.GL_UNSIGNED_INT, 0)
     }
@@ -821,10 +1061,11 @@ class GlEngine(private val context: Context) {
     }
 
     private fun uploadAndDrawParticles(start: Int, n: Int, viewProj: FloatArray, additive: Boolean) {
-        particleProg.use()
-        GLES30.glUniformMatrix4fv(particleProg.loc("uViewProj"), 1, false, viewProj, 0)
+        val particle = particleProg ?: return
+        particle.use()
+        GLES30.glUniformMatrix4fv(particle.loc("uViewProj"), 1, false, viewProj, 0)
         val pixelScale = height / (2f * tan(camera.fovDeg * PI.toFloat() / 360f))
-        GLES30.glUniform1f(particleProg.loc("uPixelScale"), pixelScale)
+        GLES30.glUniform1f(particle.loc("uPixelScale"), pixelScale)
         GLES30.glEnable(GLES30.GL_BLEND)
         if (additive) GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE)
         else GLES30.glBlendFunc(GLES30.GL_SRC_ALPHA, GLES30.GL_ONE_MINUS_SRC_ALPHA)
@@ -843,7 +1084,10 @@ class GlEngine(private val context: Context) {
     private fun putParticle(
         count: Int, pos: Vec3, hex: Int, alpha: Float, size: Float, kind: Float
     ): Int {
-        if (count >= min(maxParticles, preset.particleBudget)) return count
+        val budget = if (activePath == GlRenderPath.SIMPLE) {
+            min(preset.particleBudget, 1200)
+        } else preset.particleBudget
+        if (count >= min(maxParticles, budget)) return count
         // 颜色线性化缓存：旧版每粒子分配 FloatArray + pow，数千粒子/帧纯浪费
         if (hex != lastHex) { lastHex = hex; lastHexLinear = hexToLinear(hex) }
         val c = lastHexLinear
@@ -1035,8 +1279,21 @@ class GlEngine(private val context: Context) {
         GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_WRAP_T, GLES30.GL_CLAMP_TO_EDGE)
         GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MAG_FILTER, GLES30.GL_LINEAR)
         GLES30.glTexParameteri(GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR_MIPMAP_LINEAR)
-        GLUtils.texImage2D(GLES30.GL_TEXTURE_2D, 0, GLES30.GL_RGBA8, bmp, GLES30.GL_UNSIGNED_BYTE, 0)
+        val labelPixels = ByteBuffer.allocateDirect(bmp.width * bmp.height * 4)
+            .order(ByteOrder.nativeOrder())
+        bmp.copyPixelsToBuffer(labelPixels)
+        labelPixels.position(0)
+        GLES30.glTexImage2D(
+            GLES30.GL_TEXTURE_2D, 0, GLES30.GL_RGBA8, bmp.width, bmp.height, 0,
+            GLES30.GL_RGBA, GLES30.GL_UNSIGNED_BYTE, labelPixels
+        )
         GLES30.glGenerateMipmap(GLES30.GL_TEXTURE_2D)
+        if (GLES30.glGetError() != GLES30.GL_NO_ERROR) {
+            // NPOT 标签在个别驱动上 mipmap 不完整会采样出黑块，退 LINEAR
+            GLES30.glTexParameteri(
+                GLES30.GL_TEXTURE_2D, GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_LINEAR
+            )
+        }
         bmp.recycle()
         val result = ids[0] to (w.toFloat() / h)
         // 标签纹理缓存封顶，防长时间浏览多场景无限增长
@@ -1076,9 +1333,10 @@ class GlEngine(private val context: Context) {
                 lineCount++
             }
         }
-        if (lineCount > 0) {
-            lineProg.use()
-            GLES30.glUniformMatrix4fv(lineProg.loc("uViewProj"), 1, false, viewProj, 0)
+        val line = lineProg
+        if (lineCount > 0 && line != null) {
+            line.use()
+            GLES30.glUniformMatrix4fv(line.loc("uViewProj"), 1, false, viewProj, 0)
             GLES30.glEnable(GLES30.GL_DEPTH_TEST)
             GLES30.glBindVertexArray(lineVao)
             GLES30.glBindBuffer(GLES30.GL_ARRAY_BUFFER, lineVbo)
@@ -1090,10 +1348,11 @@ class GlEngine(private val context: Context) {
             GLES30.glDrawArrays(GLES30.GL_LINES, 0, lineCount)
         }
 
-        labelProg.use()
-        GLES30.glUniformMatrix4fv(labelProg.loc("uViewProj"), 1, false, viewProj, 0)
-        GLES30.glUniform1i(labelProg.loc("uTex"), 0)
-        GLES30.glUniform1f(labelProg.loc("uAlpha"), 1f)
+        val label = labelProg ?: return
+        label.use()
+        GLES30.glUniformMatrix4fv(label.loc("uViewProj"), 1, false, viewProj, 0)
+        GLES30.glUniform1i(label.loc("uTex"), 0)
+        GLES30.glUniform1f(label.loc("uAlpha"), 1f)
         GLES30.glActiveTexture(GLES30.GL_TEXTURE0)
         for (label in labels) {
             val (texId, aspect) = labelTexture(label.text, label.style, label.highlighted)

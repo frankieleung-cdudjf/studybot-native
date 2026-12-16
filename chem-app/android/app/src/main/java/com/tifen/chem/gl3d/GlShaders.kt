@@ -318,21 +318,21 @@ void main() {
     vec3 rgb = vColor.rgb;
     if (vKind < 0.5) {
         // 柔和圆点（沉淀/离子/尘埃）
-        alpha *= smoothstep(1.0, 0.25, r);
+        alpha *= 1.0 - smoothstep(0.25, 1.0, r);
     } else if (vKind < 1.5) {
         // 气泡：透明内腔 + 亮环 + 高光点
-        float ring = smoothstep(0.55, 0.92, r) * smoothstep(1.0, 0.94, r);
-        float spec = smoothstep(0.35, 0.0, length(pc - vec2(-0.38, -0.38)));
+        float ring = smoothstep(0.55, 0.92, r) * (1.0 - smoothstep(0.94, 1.0, r));
+        float spec = 1.0 - smoothstep(0.0, 0.35, length(pc - vec2(-0.38, -0.38)));
         alpha *= 0.16 + ring * 0.85 + spec * 0.9;
         rgb += vec3(spec * 0.8);
     } else if (vKind < 2.5) {
         // 火花/火焰：热核
-        float core = smoothstep(1.0, 0.0, r);
+        float core = 1.0 - smoothstep(0.0, 1.0, r);
         alpha *= core * core;
         rgb += vec3(1.0, 0.75, 0.35) * pow(core, 3.0) * 1.6;
     } else {
         // 烟雾/蒸汽：极柔
-        alpha *= smoothstep(1.0, 0.0, r) * 0.55;
+        alpha *= (1.0 - smoothstep(0.0, 1.0, r)) * 0.55;
     }
     fragColor = vec4(toSrgb(rgb), alpha);
 }
@@ -377,5 +377,114 @@ precision highp float;
 in vec4 vColor;
 out vec4 fragColor;
 void main() { fragColor = vColor; }
+"""
+
+    // ---- 降级路径（2026-12-16 线 A）----
+    // vivo X100（天玑 9300 / Mali-G720）上完整 PBR 程序若因驱动编译/链接
+    // 失败，旧版整页锁死「暂时不可用」且省电重试原样重编同一程序必然再挂。
+    // 现引擎自动逐级换程序：SIMPLE（mediump、单张 albedo、Lambert+高光，
+    // 无阴影/无环境采样/无法线贴图）-> MINIMAL（零纹理、纯色 Lambert）。
+    // 两级都不用 textureLod/textureSize/多采样器，避开 Mali 上最易出问题的
+    // 构造；顶点属性 location 与完整路径一致，同一 VAO 可直接复用。
+    const val SIMPLE_VERT = """#version 300 es
+layout(location = 0) in vec3 aPos;
+layout(location = 1) in vec3 aNormal;
+layout(location = 2) in vec2 aUv;
+uniform mat4 uModel;
+uniform mat4 uView;
+uniform mat4 uProj;
+uniform mat3 uNormalMat;
+uniform float uUvScale;
+out vec3 vWorldPos;
+out vec3 vNormal;
+out vec2 vUv;
+void main() {
+    vec4 world = uModel * vec4(aPos, 1.0);
+    vWorldPos = world.xyz;
+    vNormal = normalize(uNormalMat * aNormal);
+    vUv = aUv * uUvScale;
+    gl_Position = uProj * uView * world;
+}
+"""
+
+    const val SIMPLE_FRAG = """#version 300 es
+precision mediump float;
+in vec3 vWorldPos;
+in vec3 vNormal;
+in vec2 vUv;
+out vec4 fragColor;
+uniform sampler2D uAlbedoMap;
+uniform vec3 uAlbedo;
+uniform float uAlpha;
+uniform float uRoughness;
+uniform vec3 uEmissive;
+uniform float uEmissiveIntensity;
+uniform float uGlass;
+uniform float uHighlight;
+uniform vec3 uCamPos;
+uniform vec3 uDirLightDir;
+uniform vec3 uDirLightColor;
+uniform float uExposure;
+vec3 toSrgb(vec3 c) {
+    vec3 x = clamp(c, 0.0, 1.0);
+    return mix(x * 12.92, 1.055 * pow(x, vec3(0.4167)) - 0.055,
+               step(vec3(0.0031308), x));
+}
+void main() {
+    vec4 tex = texture(uAlbedoMap, vUv);
+    vec3 albedo = uAlbedo * tex.rgb;
+    float alpha = uAlpha * tex.a;
+    vec3 N = normalize(vNormal);
+    if (!gl_FrontFacing) N = -N;
+    vec3 V = normalize(uCamPos - vWorldPos);
+    vec3 L = normalize(-uDirLightDir);
+    float nDotL = max(dot(N, L), 0.0);
+    vec3 H = normalize(V + L);
+    float shininess = mix(96.0, 8.0, clamp(uRoughness, 0.0, 1.0));
+    float spec = pow(max(dot(N, H), 0.0), shininess) * 0.35;
+    vec3 color = albedo * (0.32 + 0.85 * nDotL) + spec * nDotL;
+    color += uEmissive * uEmissiveIntensity;
+    if (uHighlight > 0.001) color += vec3(1.0, 0.62, 0.12) * uHighlight * 0.22;
+    if (uGlass > 0.5) {
+        float fres = pow(1.0 - max(dot(N, V), 0.0), 3.0);
+        alpha = clamp(alpha + fres * 0.62, 0.0, 0.94);
+    }
+    fragColor = vec4(toSrgb(color * uExposure * 0.72), alpha);
+}
+"""
+
+    const val MINIMAL_FRAG = """#version 300 es
+precision mediump float;
+in vec3 vWorldPos;
+in vec3 vNormal;
+in vec2 vUv;
+out vec4 fragColor;
+uniform vec3 uAlbedo;
+uniform float uAlpha;
+uniform vec3 uEmissive;
+uniform float uEmissiveIntensity;
+uniform float uGlass;
+uniform float uHighlight;
+uniform vec3 uCamPos;
+uniform vec3 uDirLightDir;
+uniform vec3 uDirLightColor;
+uniform float uExposure;
+void main() {
+    vec3 N = normalize(vNormal);
+    if (!gl_FrontFacing) N = -N;
+    vec3 V = normalize(uCamPos - vWorldPos);
+    vec3 L = normalize(-uDirLightDir);
+    float nDotL = max(dot(N, L), 0.0);
+    vec3 color = uAlbedo * (0.38 + 0.9 * nDotL) * clamp(uDirLightColor, 0.0, 1.2);
+    color += uEmissive * uEmissiveIntensity;
+    if (uHighlight > 0.001) color += vec3(1.0, 0.62, 0.12) * uHighlight * 0.22;
+    float alpha = uAlpha;
+    if (uGlass > 0.5) {
+        float fres = pow(1.0 - max(dot(N, V), 0.0), 3.0);
+        alpha = clamp(alpha + fres * 0.62, 0.0, 0.94);
+    }
+    color = pow(clamp(color * uExposure * 0.8, 0.0, 1.0), vec3(0.4545));
+    fragColor = vec4(color, alpha);
+}
 """
 }
