@@ -168,6 +168,7 @@ jobs:
           PAGES="periodic:26 hall-shell:26 hall-shell:1 hall-shell:118 hall-cloud:26 hall-orbital-s:26 hall-orbital-p:26 hall-orbital-d:26 hall-trend:26 hall-skyline:26"
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance "$appearance"
+            sleep 4
             for size in large accessibility-extra-extra-extra-large; do
               if [ "$size" = "large" ]; then tag="Large"; else tag="AX3"; fi
               xcrun simctl ui "$UDID" content_size "$size"

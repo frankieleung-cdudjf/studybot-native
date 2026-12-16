@@ -209,12 +209,14 @@ enum AtomStageMaterials {
                            doubleSided: Bool = true) -> SCNMaterial {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
-        m.diffuse.contents = uiColor(hex)
+        // alpha 必须烘进 diffuse：shader 整形 diffuse.a 时 transparency
+        // 不参与，若 diffuse 不透明，additive 层会糊成实心（截图关实测）。
+        m.diffuse.contents = uiColor(hex, alpha: alpha)
         m.roughness.contents = 0.4
         m.metalness.contents = 0.0
         m.emission.contents = uiColor(hex)
-        m.emission.intensity = 0.55
-        m.transparency = alpha
+        m.emission.intensity = 0.16
+        m.transparency = 1
         m.blendMode = .add
         m.readsFromDepthBuffer = true
         m.writesToDepthBuffer = false
@@ -223,7 +225,7 @@ enum AtomStageMaterials {
         if RenderSettings.shared.shaderEffectsEnabled {
             m.shaderModifiers = [.surface: fresnelShader(
                 rimHex: hex, rimStrength: rimStrength,
-                alphaCenter: 0.30, alphaEdge: 1.45)]
+                alphaCenter: 0.22, alphaEdge: 1.0)]
         }
         return m
     }
@@ -249,12 +251,12 @@ enum AtomStageMaterials {
     static func isosurface(alpha: CGFloat) -> SCNMaterial {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
-        m.diffuse.contents = UIColor.white
+        m.diffuse.contents = UIColor(white: 1, alpha: alpha)
         m.roughness.contents = 0.12
         m.metalness.contents = 0.0
         m.clearCoat.contents = 1.0
         m.clearCoatRoughness.contents = 0.06
-        m.transparency = alpha
+        m.transparency = 1
         m.blendMode = .alpha
         m.readsFromDepthBuffer = true
         m.writesToDepthBuffer = false
@@ -267,9 +269,9 @@ enum AtomStageMaterials {
             float atomNdv = clamp(abs(dot(atomN, atomV)), 0.0, 1.0);
             float atomFres = pow(1.0 - atomNdv, 2.2);
             _surface.emission.rgb += _surface.diffuse.rgb
-                * (0.16 + atomFres * 0.95);
+                * (0.05 + atomFres * 0.38);
             _surface.diffuse.a = clamp(_surface.diffuse.a
-                * mix(0.55, 1.50, atomFres), 0.0, 1.0);
+                * mix(0.45, 1.25, atomFres), 0.0, 1.0);
             """]
         } else {
             m.emission.contents = UIColor.white
@@ -1340,9 +1342,10 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
                 pulse.mat.emission.intensity = pulse.base
                     * (1 - pulse.depth + pulse.depth * CGFloat(wave) * 2)
             } else {
+                // alpha 已烘进 diffuse，transparency 只做 ± 脉动乘子
                 pulse.mat.transparency = min(max(
-                    pulse.base + pulse.depth * CGFloat(wave - 0.5) * 2,
-                    0.02), 1)
+                    0.85 + pulse.depth * CGFloat(wave - 0.5) * 4,
+                    0.55), 1)
             }
         }
     }

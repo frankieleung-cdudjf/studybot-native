@@ -754,9 +754,9 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
     private var lastResetToken = 0
 
     // 相机轨道状态（自研手势：惯性阻尼 + 边缘返回不抢）
-    private var yaw: Double = -0.32
+    private var yaw: Double = -0.18
     private var pitch: Double = 0.72       // 俯角（弧度）
-    private var distance: Double = 19.5
+    private var distance: Double = 22.5
     private var yawVelocity: Double = 0
     private var pitchVelocity: Double = 0
     private var lastPanTranslation: CGPoint = .zero
@@ -769,9 +769,9 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
 
     private static let pitchRange = (0.18, 1.25)
     private static let distanceRange = (9.0, 30.0)
-    private static let homeYaw = -0.32
+    private static let homeYaw = -0.18
     private static let homePitch = 0.72
-    private static let homeDistance = 19.5
+    private static let homeDistance = 22.5
 
     init(elements: [ElementItem], onSelect: @escaping (Int) -> Void,
          onOpenAtom: @escaping () -> Void) {
