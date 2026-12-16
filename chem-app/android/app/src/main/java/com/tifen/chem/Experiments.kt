@@ -106,6 +106,21 @@ fun ExperimentsScreen(navigate: (Route) -> Unit) {
         }
         Spacer(Modifier.height(12.dp))
         Box(Modifier.padding(horizontal = 20.dp)) {
+            PressableCard(onClick = { navigate(Route.DiyHub) }, corner = 20,
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("DIY 实验台", color = Palette.TextMain,
+                            fontSize = 15.sp, fontWeight = FontWeight.ExtraBold)
+                        Text("7 大类 · ${ParityData.diyByExperiment.size} 个实验自己搭，选错看后果",
+                            color = Palette.Muted, fontSize = 12.sp)
+                    }
+                    Text("›", color = Palette.Teal, fontSize = 22.sp)
+                }
+            }
+        }
+        Spacer(Modifier.height(12.dp))
+        Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜实验名称 / 目的")
         }
         Spacer(Modifier.height(12.dp))
@@ -218,6 +233,29 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                     BulletBlock("高考考点", e.examPoints.map { subFormula(it) })
                 }
             }
+        }
+        // 考场视角全解析（详情下方专门区域，五段完整）
+        item { ExamAnalysisSection(e.id) }
+        // DIY 紧凑入口（不占大片）
+        item {
+            PressableCard(onClick = { navigate(Route.DiyBuild(e.id)) }, corner = 20,
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("自己搭这个实验（DIY）", color = Palette.TextMain,
+                            fontSize = 15.sp, fontWeight = FontWeight.ExtraBold)
+                        Text("选器材与试剂、调条件，选错看后果，微观粒子同步看",
+                            color = Palette.Muted, fontSize = 12.sp)
+                    }
+                    Text("›", color = Palette.Teal, fontSize = 22.sp)
+                }
+            }
+        }
+        item {
+            QuestionSection(
+                keywords = listOf(e.name, e.category) + e.apparatus + e.examPoints,
+                title = "例题精练 · 本实验"
+            )
         }
         item { Spacer(Modifier.height(32.dp)) }
     }

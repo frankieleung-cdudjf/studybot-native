@@ -1,0 +1,1483 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "builtin-c01",
+   "kind": "选择题",
+   "stem": "下列物质中，俗名是「纯碱」、其水溶液呈碱性的是",
+   "options": [
+    "NaHCO₃",
+    "Na₂CO₃",
+    "NaOH",
+    "Ca(OH)₂"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "Na₂CO₃ 俗名纯碱（苏打），是盐，CO₃²⁻ 水解使溶液呈碱性；NaHCO₃ 俗名小苏打，NaOH 俗名烧碱，Ca(OH)₂ 俗名熟石灰。",
+   "steps": [],
+   "substances": [
+    "碳酸钠",
+    "Na2CO3",
+    "纯碱"
+   ],
+   "tags": [
+    "钠",
+    "碳酸钠",
+    "俗名",
+    "无机盐"
+   ],
+   "checkpoints": [
+    "碳酸钠与碳酸氢钠"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c02",
+   "kind": "选择题",
+   "stem": "加热 NaHCO₃ 固体，充分反应后剩余的固体是",
+   "options": [
+    "Na₂O",
+    "NaOH",
+    "Na₂CO₃",
+    "NaHCO₃"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "2NaHCO₃ △= Na₂CO₃ + CO₂↑ + H₂O，剩余固体为 Na₂CO₃；这是除去 Na₂CO₃ 固体中 NaHCO₃ 杂质的方法。",
+   "steps": [],
+   "substances": [
+    "碳酸氢钠",
+    "NaHCO3",
+    "小苏打"
+   ],
+   "tags": [
+    "钠",
+    "碳酸氢钠",
+    "热稳定性"
+   ],
+   "checkpoints": [
+    "碳酸钠与碳酸氢钠"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c03",
+   "kind": "选择题",
+   "stem": "向某溶液中滴加 KSCN 溶液，溶液变为血红色，说明溶液中含有",
+   "options": [
+    "Fe²⁺",
+    "Fe³⁺",
+    "Cu²⁺",
+    "Na⁺"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "Fe³⁺ 与 SCN⁻ 结合生成血红色的 Fe(SCN)₃，这是检验 Fe³⁺ 的特征反应；Fe²⁺ 需先氧化为 Fe³⁺ 才显色。",
+   "steps": [],
+   "substances": [
+    "氯化铁",
+    "FeCl3",
+    "硫氰化钾"
+   ],
+   "tags": [
+    "铁",
+    "检验",
+    "氯化铁"
+   ],
+   "checkpoints": [
+    "铁盐与亚铁盐的检验"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c04",
+   "kind": "选择题",
+   "stem": "氯气能使湿润的有色布条褪色，起漂白作用的物质是",
+   "options": [
+    "Cl₂",
+    "HCl",
+    "HClO",
+    "Cl⁻"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "Cl₂ 与水反应 Cl₂ + H₂O ⇌ HCl + HClO，次氯酸 HClO 具有强氧化性，能漂白有色物质；干燥氯气无漂白性。",
+   "steps": [],
+   "substances": [
+    "氯气",
+    "Cl2",
+    "次氯酸"
+   ],
+   "tags": [
+    "氯气",
+    "漂白",
+    "次氯酸"
+   ],
+   "checkpoints": [
+    "氯气的性质"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c05",
+   "kind": "选择题",
+   "stem": "SO₂ 使品红溶液褪色后加热，溶液又恢复红色。这一现象说明 SO₂ 的漂白",
+   "options": [
+    "是强氧化漂白，不可逆",
+    "生成不稳定无色物质，可逆",
+    "是吸附作用",
+    "与氯气漂白原理相同"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "SO₂ 与有色物质结合生成不稳定的无色物质，加热分解恢复原色，属可逆漂白；氯气（HClO）为氧化漂白，不可逆。",
+   "steps": [],
+   "substances": [
+    "二氧化硫",
+    "SO2"
+   ],
+   "tags": [
+    "二氧化硫",
+    "漂白",
+    "硫"
+   ],
+   "checkpoints": [
+    "二氧化硫的性质"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c06",
+   "kind": "选择题",
+   "stem": "干燥氨气应选用的干燥剂是",
+   "options": [
+    "浓硫酸",
+    "无水氯化钙",
+    "碱石灰",
+    "五氧化二磷"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "NH₃ 是碱性气体，不能用酸性干燥剂（浓硫酸、P₂O₅）；CaCl₂ 会与 NH₃ 结合生成 CaCl₂·8NH₃；应选碱石灰。",
+   "steps": [],
+   "substances": [
+    "氨气",
+    "NH3"
+   ],
+   "tags": [
+    "氨",
+    "干燥",
+    "氮"
+   ],
+   "checkpoints": [
+    "氨的性质与制备"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c07",
+   "kind": "选择题",
+   "stem": "铜与浓硫酸加热反应，下列说法正确的是",
+   "options": [
+    "生成 H₂，体现硫酸的酸性",
+    "生成 SO₂，浓硫酸只体现强氧化性",
+    "生成 SO₂，浓硫酸既体现强氧化性又体现酸性",
+    "铜与稀硫酸也能发生同样反应"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "Cu + 2H₂SO₄(浓) △= CuSO₄ + SO₂↑ + 2H₂O：一个 H₂SO₄ 被还原为 SO₂（强氧化性），另一个生成 CuSO₄（酸性）；铜不与稀硫酸反应。",
+   "steps": [],
+   "substances": [
+    "硫酸",
+    "H2SO4",
+    "铜"
+   ],
+   "tags": [
+    "硫酸",
+    "强氧化性",
+    "硫"
+   ],
+   "checkpoints": [
+    "浓硫酸的性质"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c08",
+   "kind": "选择题",
+   "stem": "下列关于铝及其化合物的说法正确的是",
+   "options": [
+    "Al 与 NaOH 溶液反应生成 H₂",
+    "Al₂O₃ 只与酸反应不与碱反应",
+    "Al(OH)₃ 是强碱",
+    "铝在空气中因被腐蚀而不能使用"
+   ],
+   "answerIndex": 0,
+   "answer": "A",
+   "analysis": "2Al + 2NaOH + 2H₂O = 2NaAlO₂ + 3H₂↑；Al₂O₃、Al(OH)₃ 都是两性化合物；铝表面致密氧化膜起保护作用。",
+   "steps": [],
+   "substances": [
+    "铝",
+    "Al",
+    "氧化铝",
+    "氢氧化铝"
+   ],
+   "tags": [
+    "铝",
+    "两性",
+    "氧化铝"
+   ],
+   "checkpoints": [
+    "铝及其化合物的两性"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c09",
+   "kind": "选择题",
+   "stem": "合成氨反应 N₂ + 3H₂ ⇌ 2NH₃（放热），下列措施能使平衡正向移动的是",
+   "options": [
+    "升高温度",
+    "减小压强",
+    "增大压强",
+    "加入催化剂"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "正反应气体分子数减小（4→2），增大压强平衡正向移动；放热反应升温平衡逆向移动；催化剂不改变平衡位置。",
+   "steps": [],
+   "substances": [
+    "氨气",
+    "NH3",
+    "氮气"
+   ],
+   "tags": [
+    "化学平衡",
+    "勒夏特列",
+    "氨"
+   ],
+   "checkpoints": [
+    "化学平衡的移动"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c10",
+   "kind": "选择题",
+   "stem": "锌—铜原电池（稀硫酸为电解质溶液）工作时，下列说法正确的是",
+   "options": [
+    "铜是负极，被氧化",
+    "电子由铜经导线流向锌",
+    "锌是负极，发生氧化反应",
+    "溶液中 H⁺ 向锌极移动"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "活泼金属锌作负极：Zn − 2e⁻ = Zn²⁺（氧化）；电子经导线由锌流向铜，H⁺ 在铜极得电子生成 H₂，阳离子向正极移动。",
+   "steps": [],
+   "substances": [
+    "锌",
+    "铜",
+    "硫酸"
+   ],
+   "tags": [
+    "原电池",
+    "电化学"
+   ],
+   "checkpoints": [
+    "原电池的工作原理"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c11",
+   "kind": "选择题",
+   "stem": "常温下 0.01 mol·L⁻¹ 盐酸的 pH 为",
+   "options": [
+    "1",
+    "2",
+    "12",
+    "0.01"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "盐酸完全电离，c(H⁺) = 0.01 mol·L⁻¹ = 10⁻² mol·L⁻¹，pH = −lg c(H⁺) = 2。",
+   "steps": [],
+   "substances": [
+    "盐酸",
+    "HCl"
+   ],
+   "tags": [
+    "ph",
+    "酸碱",
+    "浓度"
+   ],
+   "checkpoints": [
+    "溶液的酸碱性与pH"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c12",
+   "kind": "选择题",
+   "stem": "向 AgCl 饱和溶液中加入少量 NaCl 固体，下列说法正确的是",
+   "options": [
+    "AgCl 溶解度增大",
+    "AgCl 溶解度减小",
+    "Ksp(AgCl) 增大",
+    "Ksp(AgCl) 减小"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "加入 Cl⁻ 使沉淀溶解平衡 AgCl(s) ⇌ Ag⁺ + Cl⁻ 逆向移动，溶解度减小（同离子效应）；Ksp 只与温度有关，不变。",
+   "steps": [],
+   "substances": [
+    "氯化银",
+    "AgCl",
+    "氯化钠"
+   ],
+   "tags": [
+    "沉淀溶解平衡",
+    "ksp",
+    "溶度积"
+   ],
+   "checkpoints": [
+    "沉淀溶解平衡"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c13",
+   "kind": "选择题",
+   "stem": "乙醇在铜作催化剂、加热条件下被氧气氧化，生成的有机物是",
+   "options": [
+    "乙酸",
+    "乙醛",
+    "乙烯",
+    "乙酸乙酯"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "2CH₃CH₂OH + O₂（Cu，△）= 2CH₃CHO + 2H₂O，乙醇催化氧化生成乙醛；继续氧化可得乙酸。",
+   "steps": [],
+   "substances": [
+    "乙醇",
+    "C2H6O",
+    "乙醛"
+   ],
+   "tags": [
+    "乙醇",
+    "醇",
+    "有机",
+    "氧化"
+   ],
+   "checkpoints": [
+    "乙醇的性质"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c14",
+   "kind": "选择题",
+   "stem": "下列关于苯的说法正确的是",
+   "options": [
+    "能使溴水因化学反应褪色",
+    "能使酸性 KMnO₄ 溶液褪色",
+    "与液溴在 FeBr₃ 催化下发生取代反应",
+    "分子中含有碳碳双键"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "苯环为大 π 键，无碳碳双键，不能使溴水、酸性 KMnO₄ 褪色（溴水褪色是萃取）；与液溴在 FeBr₃ 催化下取代生成溴苯。",
+   "steps": [],
+   "substances": [
+    "苯",
+    "C6H6"
+   ],
+   "tags": [
+    "苯",
+    "芳香",
+    "有机",
+    "取代"
+   ],
+   "checkpoints": [
+    "苯的结构与性质"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c15",
+   "kind": "选择题",
+   "stem": "检验葡萄糖溶液可用",
+   "options": [
+    "碘水",
+    "新制氢氧化铜悬浊液加热",
+    "石蕊试液",
+    "氯化钡溶液"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "葡萄糖含醛基，与新制 Cu(OH)₂ 悬浊液加热生成砖红色 Cu₂O 沉淀；碘水检验淀粉。",
+   "steps": [],
+   "substances": [
+    "葡萄糖",
+    "C6H12O6"
+   ],
+   "tags": [
+    "糖类",
+    "葡萄糖",
+    "检验",
+    "醛"
+   ],
+   "checkpoints": [
+    "糖类的性质"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c16",
+   "kind": "选择题",
+   "stem": "Na、Mg、Al 三种元素，下列递变规律正确的是",
+   "options": [
+    "原子半径依次增大",
+    "金属性依次增强",
+    "最高价氧化物对应水化物的碱性依次减弱",
+    "单质与水反应越来越剧烈"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "同周期从左到右原子半径减小、金属性减弱：NaOH 强碱、Mg(OH)₂ 中强碱、Al(OH)₃ 两性，碱性依次减弱。",
+   "steps": [],
+   "substances": [
+    "钠",
+    "镁",
+    "铝"
+   ],
+   "tags": [
+    "周期律",
+    "周期表",
+    "金属性"
+   ],
+   "checkpoints": [
+    "元素周期律"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c17",
+   "kind": "选择题",
+   "stem": "下列各组离子在溶液中能大量共存的是",
+   "options": [
+    "H⁺、CO₃²⁻、Na⁺",
+    "Fe³⁺、I⁻、K⁺",
+    "Na⁺、K⁺、NO₃⁻、SO₄²⁻",
+    "Ba²⁺、SO₄²⁻、Cl⁻"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "H⁺ 与 CO₃²⁻ 生成 CO₂；Fe³⁺ 氧化 I⁻；Ba²⁺ 与 SO₄²⁻ 生成 BaSO₄ 沉淀；C 组离子互不反应，能大量共存。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "离子反应",
+    "离子共存"
+   ],
+   "checkpoints": [
+    "离子反应与离子共存"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c18",
+   "kind": "选择题",
+   "stem": "5.85 g NaCl 的物质的量及所含 Na⁺ 数目（Nᴀ 为阿伏伽德罗常数的值）为",
+   "options": [
+    "0.1 mol，0.1Nᴀ",
+    "1 mol，Nᴀ",
+    "0.1 mol，0.2Nᴀ",
+    "0.01 mol，0.01Nᴀ"
+   ],
+   "answerIndex": 0,
+   "answer": "A",
+   "analysis": "n(NaCl) = 5.85 g ÷ 58.5 g·mol⁻¹ = 0.1 mol，1 mol NaCl 含 1 mol Na⁺，故 Na⁺ 数目为 0.1Nᴀ。",
+   "steps": [],
+   "substances": [
+    "氯化钠",
+    "NaCl"
+   ],
+   "tags": [
+    "物质的量",
+    "摩尔质量",
+    "阿伏伽德罗"
+   ],
+   "checkpoints": [
+    "物质的量与摩尔质量"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c19",
+   "kind": "选择题",
+   "stem": "实验室制乙酸乙酯时，饱和 Na₂CO₃ 溶液的作用不包括",
+   "options": [
+    "吸收乙醇",
+    "中和乙酸",
+    "降低乙酸乙酯的溶解度",
+    "作催化剂"
+   ],
+   "answerIndex": 3,
+   "answer": "D",
+   "analysis": "饱和 Na₂CO₃ 吸收挥发的乙醇、中和乙酸、降低乙酸乙酯溶解度便于分层；催化剂是浓硫酸。",
+   "steps": [],
+   "substances": [
+    "乙酸乙酯",
+    "乙酸",
+    "乙醇",
+    "碳酸钠"
+   ],
+   "tags": [
+    "酯化",
+    "酯",
+    "有机",
+    "制备"
+   ],
+   "checkpoints": [
+    "乙酸乙酯的制备"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-c20",
+   "kind": "选择题",
+   "stem": "电解饱和食盐水时，阳极产生的气体是",
+   "options": [
+    "H₂",
+    "O₂",
+    "Cl₂",
+    "HCl"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "阳极 Cl⁻ 放电：2Cl⁻ − 2e⁻ = Cl₂↑；阴极 H⁺ 放电生成 H₂，溶液中生成 NaOH（氯碱工业）。",
+   "steps": [],
+   "substances": [
+    "氯化钠",
+    "氯气",
+    "氢氧化钠"
+   ],
+   "tags": [
+    "电解",
+    "电解池",
+    "氯气"
+   ],
+   "checkpoints": [
+    "电解原理"
+   ],
+   "difficulty": 2,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s01",
+   "kind": "解答题",
+   "stem": "7.8 g Na₂O₂ 与足量 CO₂ 充分反应。写出化学方程式，并计算生成 O₂ 在标准状况下的体积。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "生成 O₂ 0.05 mol，标准状况下体积 1.12 L。",
+   "analysis": "",
+   "steps": [
+    "方程式：2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂。",
+    "n(Na₂O₂) = 7.8 g ÷ 78 g·mol⁻¹ = 0.1 mol。",
+    "由系数比 2 : 1 得 n(O₂) = 0.05 mol。",
+    "标准状况下 V(O₂) = 0.05 mol × 22.4 L·mol⁻¹ = 1.12 L。"
+   ],
+   "substances": [
+    "过氧化钠",
+    "Na2O2",
+    "二氧化碳"
+   ],
+   "tags": [
+    "钠",
+    "过氧化钠",
+    "物质的量",
+    "气体摩尔体积"
+   ],
+   "checkpoints": [
+    "过氧化钠的性质"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s02",
+   "kind": "解答题",
+   "stem": "5.6 g 铁粉与足量稀硫酸充分反应。写出化学方程式与离子方程式，计算生成 H₂ 在标准状况下的体积。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "生成 H₂ 0.1 mol，标准状况下体积 2.24 L。",
+   "analysis": "",
+   "steps": [
+    "化学方程式：Fe + H₂SO₄ = FeSO₄ + H₂↑；离子方程式：Fe + 2H⁺ = Fe²⁺ + H₂↑。",
+    "n(Fe) = 5.6 g ÷ 56 g·mol⁻¹ = 0.1 mol。",
+    "由系数比 1 : 1 得 n(H₂) = 0.1 mol。",
+    "V(H₂) = 0.1 mol × 22.4 L·mol⁻¹ = 2.24 L。"
+   ],
+   "substances": [
+    "铁",
+    "Fe",
+    "硫酸"
+   ],
+   "tags": [
+    "铁",
+    "离子方程式",
+    "物质的量"
+   ],
+   "checkpoints": [
+    "铁的性质"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s03",
+   "kind": "解答题",
+   "stem": "用 0.1000 mol·L⁻¹ NaOH 标准溶液滴定 25.00 mL 盐酸，终点时消耗 NaOH 溶液 20.00 mL。计算盐酸的物质的量浓度。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "盐酸浓度为 0.08000 mol·L⁻¹。",
+   "analysis": "",
+   "steps": [
+    "反应：HCl + NaOH = NaCl + H₂O，系数比 1 : 1。",
+    "n(NaOH) = 0.1000 mol·L⁻¹ × 0.02000 L = 0.002000 mol。",
+    "n(HCl) = n(NaOH) = 0.002000 mol。",
+    "c(HCl) = 0.002000 mol ÷ 0.02500 L = 0.08000 mol·L⁻¹。"
+   ],
+   "substances": [
+    "盐酸",
+    "氢氧化钠"
+   ],
+   "tags": [
+    "滴定",
+    "酸碱中和滴定",
+    "浓度"
+   ],
+   "checkpoints": [
+    "酸碱中和滴定"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s04",
+   "kind": "解答题",
+   "stem": "在恒容密闭容器中充入 1 mol N₂ 和 3 mol H₂ 发生合成氨反应，达到平衡时生成 0.4 mol NH₃。计算 N₂ 的转化率。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "N₂ 的转化率为 20%（H₂ 转化率同为 20%）。",
+   "analysis": "",
+   "steps": [
+    "方程式：N₂ + 3H₂ ⇌ 2NH₃。",
+    "生成 0.4 mol NH₃，消耗 N₂ 为 0.2 mol（系数比 1 : 2）。",
+    "转化率 = 消耗量 ÷ 起始量 = 0.2 mol ÷ 1 mol = 20%。"
+   ],
+   "substances": [
+    "氨气",
+    "氮气",
+    "氢气"
+   ],
+   "tags": [
+    "化学平衡",
+    "转化率",
+    "氨"
+   ],
+   "checkpoints": [
+    "化学平衡的计算"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s05",
+   "kind": "解答题",
+   "stem": "铝热反应可用于焊接钢轨。写出 Al 与 Fe₂O₃ 反应的化学方程式，并指出氧化剂与还原剂。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "氧化剂 Fe₂O₃，还原剂 Al；系数比 Al : Fe₂O₃ : Al₂O₃ : Fe = 2 : 1 : 1 : 2。",
+   "analysis": "",
+   "steps": [
+    "方程式：2Al + Fe₂O₃（高温）= Al₂O₃ + 2Fe。",
+    "Al 化合价 0 → +3，被氧化，Al 是还原剂。",
+    "Fe 化合价 +3 → 0，被还原，Fe₂O₃ 是氧化剂。"
+   ],
+   "substances": [
+    "铝",
+    "氧化铁",
+    "铁"
+   ],
+   "tags": [
+    "铝",
+    "氧化还原",
+    "铁"
+   ],
+   "checkpoints": [
+    "铝热反应"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s06",
+   "kind": "解答题",
+   "stem": "将 SO₂ 通入溴水中，溴水褪色。写出反应的化学方程式，并判断 SO₂ 在反应中表现的性质。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "SO₂ 表现还原性（被 Br₂ 氧化为硫酸）。",
+   "analysis": "",
+   "steps": [
+    "方程式：SO₂ + Br₂ + 2H₂O = H₂SO₄ + 2HBr。",
+    "S 化合价 +4 → +6，被氧化，SO₂ 作还原剂，表现还原性。",
+    "这与 SO₂ 使品红褪色的可逆漂白原理不同。"
+   ],
+   "substances": [
+    "二氧化硫",
+    "SO2",
+    "溴"
+   ],
+   "tags": [
+    "二氧化硫",
+    "氧化还原",
+    "硫"
+   ],
+   "checkpoints": [
+    "二氧化硫的性质"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s07",
+   "kind": "解答题",
+   "stem": "实验室用乙醇、乙酸和浓硫酸制乙酸乙酯：写出化学方程式，说明浓硫酸的作用，并说明提纯产物的分离方法。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "浓硫酸催化并吸水；产物用饱和碳酸钠洗涤后分液提纯。",
+   "analysis": "",
+   "steps": [
+    "方程式：CH₃COOH + CH₃CH₂OH（浓硫酸，△）⇌ CH₃COOCH₂CH₃ + H₂O。",
+    "浓硫酸作催化剂和吸水剂，使平衡正向移动、提高产率。",
+    "产物与饱和 Na₂CO₃ 溶液分层，用分液漏斗分液，取上层乙酸乙酯。"
+   ],
+   "substances": [
+    "乙酸乙酯",
+    "乙酸",
+    "乙醇"
+   ],
+   "tags": [
+    "酯化",
+    "有机",
+    "制备",
+    "分离"
+   ],
+   "checkpoints": [
+    "乙酸乙酯的制备"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s08",
+   "kind": "解答题",
+   "stem": "锌—铜原电池（Zn 浸入 ZnSO₄ 溶液、Cu 浸入 CuSO₄ 溶液，盐桥连接）工作时，写出两极的电极反应式并说明电子流向。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "总反应 Zn + Cu²⁺ = Zn²⁺ + Cu，电子由 Zn 流向 Cu。",
+   "analysis": "",
+   "steps": [
+    "负极（Zn，氧化）：Zn − 2e⁻ = Zn²⁺。",
+    "正极（Cu，还原）：Cu²⁺ + 2e⁻ = Cu。",
+    "电子经导线由负极 Zn 流向正极 Cu；盐桥中阳离子移向正极区、阴离子移向负极区，保持电荷平衡。"
+   ],
+   "substances": [
+    "锌",
+    "铜",
+    "硫酸铜"
+   ],
+   "tags": [
+    "原电池",
+    "电化学"
+   ],
+   "checkpoints": [
+    "原电池的工作原理"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s09",
+   "kind": "解答题",
+   "stem": "NaCl 晶体中 Na⁺ 位于晶胞的顶点和面心，Cl⁻ 位于体心和棱心。用均摊法计算一个晶胞中 Na⁺ 与 Cl⁻ 的数目，并写出化学式。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "晶胞含 4 个 Na⁺、4 个 Cl⁻，化学式 NaCl。",
+   "analysis": "",
+   "steps": [
+    "Na⁺：顶点 8 × \\frac{1}{8} + 面心 6 × \\frac{1}{2} = 1 + 3 = 4 个。",
+    "Cl⁻：体心 1 + 棱心 12 × \\frac{1}{4} = 1 + 3 = 4 个。",
+    "Na⁺ : Cl⁻ = 1 : 1，化学式为 NaCl；Na⁺ 与 Cl⁻ 配位数均为 6。"
+   ],
+   "substances": [
+    "氯化钠",
+    "NaCl"
+   ],
+   "tags": [
+    "晶体",
+    "晶胞",
+    "氯化钠"
+   ],
+   "checkpoints": [
+    "晶胞的计算"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s10",
+   "kind": "解答题",
+   "stem": "配制 100 mL 0.10 mol·L⁻¹ NaCl 溶液：计算需称取 NaCl 的质量，列出主要仪器，并说明定容时俯视刻度线对浓度的影响。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "称取 0.585 g NaCl；俯视定容使浓度偏高。",
+   "analysis": "",
+   "steps": [
+    "n(NaCl) = 0.10 mol·L⁻¹ × 0.100 L = 0.010 mol，m = 0.010 × 58.5 = 0.585 g。",
+    "主要仪器：天平、烧杯、玻璃棒、100 mL 容量瓶、胶头滴管。",
+    "俯视刻度线使实际加水量偏少，溶液体积偏小，浓度偏高。"
+   ],
+   "substances": [
+    "氯化钠",
+    "NaCl"
+   ],
+   "tags": [
+    "配制",
+    "浓度",
+    "误差分析"
+   ],
+   "checkpoints": [
+    "一定物质的量浓度溶液的配制"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s11",
+   "kind": "解答题",
+   "stem": "实验室用 MnO₂ 与浓盐酸加热制氯气：写出化学方程式，并依次说明除杂、干燥、收集与尾气处理的方法。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "饱和食盐水除 HCl → 浓硫酸干燥 → 向上排空气法收集 → NaOH 吸收尾气。",
+   "analysis": "",
+   "steps": [
+    "方程式：MnO₂ + 4HCl(浓) △= MnCl₂ + Cl₂↑ + 2H₂O。",
+    "除杂：气体先通过饱和食盐水除去 HCl。",
+    "干燥：再通过浓硫酸除去水蒸气。",
+    "收集：Cl₂ 密度比空气大，用向上排空气法收集。",
+    "尾气：用 NaOH 溶液吸收多余 Cl₂。"
+   ],
+   "substances": [
+    "氯气",
+    "二氧化锰",
+    "盐酸"
+   ],
+   "tags": [
+    "氯气",
+    "制备",
+    "检验"
+   ],
+   "checkpoints": [
+    "氯气的实验室制法"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s12",
+   "kind": "解答题",
+   "stem": "Na₂CO₃ 固体中混有少量 NaHCO₃，如何除去？Na₂CO₃ 溶液中混有 NaHCO₃ 又如何除去？写出有关方程式。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "固体加热、溶液加适量 NaOH，均可将 NaHCO₃ 转化为 Na₂CO₃。",
+   "analysis": "",
+   "steps": [
+    "固体混合物加热：2NaHCO₃ △= Na₂CO₃ + CO₂↑ + H₂O，NaHCO₃ 分解转化为 Na₂CO₃。",
+    "溶液中加入适量 NaOH：NaHCO₃ + NaOH = Na₂CO₃ + H₂O。",
+    "注意：向 Na₂CO₃ 溶液通 CO₂ 会生成 NaHCO₃，方向恰好相反，不能用于除杂。"
+   ],
+   "substances": [
+    "碳酸钠",
+    "碳酸氢钠"
+   ],
+   "tags": [
+    "碳酸钠",
+    "碳酸氢钠",
+    "除杂",
+    "钠"
+   ],
+   "checkpoints": [
+    "碳酸钠与碳酸氢钠"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s13",
+   "kind": "解答题",
+   "stem": "已知：① C(s) + O₂(g) = CO₂(g)，ΔH = −393.5 kJ·mol⁻¹；② CO(g) + \\frac{1}{2}O₂(g) = CO₂(g)，ΔH = −283.0 kJ·mol⁻¹。用盖斯定律计算 C(s) + \\frac{1}{2}O₂(g) = CO(g) 的 ΔH。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "ΔH = −110.5 kJ·mol⁻¹，放热反应。",
+   "analysis": "",
+   "steps": [
+    "目标反应 = ① − ②：消去 CO₂ 与 \\frac{1}{2}O₂。",
+    "ΔH = (−393.5) − (−283.0) = −110.5 kJ·mol⁻¹。",
+    "ΔH < 0，该反应为放热反应。"
+   ],
+   "substances": [
+    "碳",
+    "一氧化碳",
+    "二氧化碳"
+   ],
+   "tags": [
+    "盖斯定律",
+    "焓变",
+    "热化学"
+   ],
+   "checkpoints": [
+    "盖斯定律"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "builtin-s14",
+   "kind": "解答题",
+   "stem": "25 ℃ 时 Ksp(AgCl) = 1.8×10⁻¹⁰。计算 AgCl 在纯水中的溶解度（以 mol·L⁻¹ 计），并说明加入 NaCl 对其溶解度的影响。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "溶解度约 1.3×10⁻⁵ mol·L⁻¹；加 NaCl 使溶解度减小。",
+   "analysis": "",
+   "steps": [
+    "设溶解度为 s mol·L⁻¹，则 c(Ag⁺) = c(Cl⁻) = s。",
+    "Ksp = s² = 1.8×10⁻¹⁰，s = √(1.8×10⁻¹⁰) ≈ 1.3×10⁻⁵ mol·L⁻¹。",
+    "加入 NaCl 使 c(Cl⁻) 增大，平衡逆向移动，AgCl 溶解度减小（同离子效应），Ksp 不变。"
+   ],
+   "substances": [
+    "氯化银",
+    "AgCl"
+   ],
+   "tags": [
+    "沉淀溶解平衡",
+    "ksp",
+    "溶度积"
+   ],
+   "checkpoints": [
+    "沉淀溶解平衡"
+   ],
+   "difficulty": 3,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-na-1",
+   "kind": "选择题",
+   "stem": "将一小块金属钠投入滴有酚酞的水中，下列现象描述错误的是（　）",
+   "options": [
+    "钠浮在水面上",
+    "钠熔化成小球",
+    "溶液变红色",
+    "钠沉入水底剧烈反应"
+   ],
+   "answerIndex": 3,
+   "answer": "D",
+   "analysis": "钠密度小于水浮于水面；反应放热使钠熔化；生成 NaOH 使酚酞变红。浮、熔、游、响、红。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "Na",
+    "钠",
+    "NaOH"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-cl2-1",
+   "kind": "选择题",
+   "stem": "实验室制取氯气的反应 MnO₂+4HCl(浓) 加热 MnCl₂+Cl₂↑+2H₂O 中，氧化剂与还原剂的物质的量之比为（　）",
+   "options": [
+    "1:1",
+    "1:2",
+    "1:4",
+    "2:1"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂:还原剂=1:2。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "Cl₂",
+    "氯气",
+    "HCl",
+    "MnO₂"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-fe-1",
+   "kind": "选择题",
+   "stem": "检验溶液中是否含 Fe²⁺，下列操作正确的是（　）",
+   "options": [
+    "加入 KSCN 溶液变血红色",
+    "先加氯水再加 KSCN 变血红色",
+    "先加 KSCN 无现象，再加氯水变血红色",
+    "加入 NaOH 溶液生成红褐色沉淀"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "Fe²⁺ 本身与 KSCN 不显色；加氯水氧化为 Fe³⁺ 后变血红，证明原溶液含 Fe²⁺。直接变红只能证明含 Fe³⁺。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "Fe²⁺",
+    "Fe³⁺",
+    "铁",
+    "FeCl₃",
+    "FeCl₂"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-al-1",
+   "kind": "选择题",
+   "stem": "下列物质既能与盐酸反应又能与 NaOH 溶液反应的是（　）",
+   "options": [
+    "Al₂O₃",
+    "Na₂CO₃",
+    "SiO₂",
+    "CuO"
+   ],
+   "answerIndex": 0,
+   "answer": "A",
+   "analysis": "Al、Al₂O₃、Al(OH)₃ 具两性；Na₂CO₃ 只与酸反应，SiO₂ 只与碱（及 HF）反应，CuO 只与酸反应。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "Al",
+    "铝",
+    "Al₂O₃"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-nh3-1",
+   "kind": "选择题",
+   "stem": "工业合成氨 N₂+3H₂⇌2NH₃（ΔH<0）采取 400~500 ℃ 的主要原因是（　）",
+   "options": [
+    "该温度下平衡转化率最高",
+    "兼顾反应速率与催化剂活性",
+    "该温度下氨的产率最大",
+    "防止催化剂中毒"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "升温转化率降低但速率加快；400~500 ℃ 是铁催化剂活性较高的温度，兼顾速率与产率。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "NH₃",
+    "氨",
+    "N₂",
+    "平衡"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-eq-1",
+   "kind": "选择题",
+   "stem": "反应 2NO₂(g)⇌N₂O₄(g) ΔH<0，升高温度时气体颜色（　）",
+   "options": [
+    "变浅",
+    "变深",
+    "不变",
+    "先变深后变浅"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "升温平衡向吸热的逆反应方向移动，NO₂ 浓度增大，红棕色变深。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "NO₂",
+    "N₂O₄",
+    "平衡"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-h2so4-1",
+   "kind": "选择题",
+   "stem": "浓硫酸与铜加热反应中，浓硫酸表现出的性质是（　）",
+   "options": [
+    "只有酸性",
+    "只有强氧化性",
+    "酸性和强氧化性",
+    "吸水性和脱水性"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "Cu+2H₂SO₄(浓) 加热 CuSO₄+SO₂↑+2H₂O：一半硫酸被还原（强氧化性），一半生成 CuSO₄（酸性）。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "H₂SO₄",
+    "硫酸",
+    "Cu",
+    "SO₂"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-na2co3-1",
+   "kind": "选择题",
+   "stem": "鉴别 Na₂CO₃ 与 NaHCO₃ 溶液，下列试剂不能区分的是（　）",
+   "options": [
+    "BaCl₂ 溶液",
+    "稀盐酸逐滴加入的产气快慢",
+    "Ca(OH)₂ 溶液",
+    "酚酞试液颜色深浅（同浓度）"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "两者与 Ca(OH)₂ 都生成 CaCO₃ 白色沉淀，不能区分；BaCl₂ 只与 Na₂CO₃ 沉淀。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "Na₂CO₃",
+    "NaHCO₃",
+    "碳酸钠",
+    "碳酸氢钠"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-galv-1",
+   "kind": "选择题",
+   "stem": "锌铜原电池（稀硫酸）工作时，下列说法正确的是（　）",
+   "options": [
+    "锌片为正极",
+    "电子由铜片经导线流向锌片",
+    "铜片上有气泡产生",
+    "溶液中 H⁺ 向锌片移动"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "锌为负极失电子，电子经外电路流向铜（正极），H⁺ 在铜片得电子生成 H₂ 气泡，阳离子移向正极。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "Zn",
+    "Cu",
+    "原电池",
+    "H₂SO₄"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-titr-1",
+   "kind": "选择题",
+   "stem": "用 NaOH 标准溶液滴定未知浓度盐酸，下列操作会使测定结果偏高的是（　）",
+   "options": [
+    "锥形瓶用待测液润洗",
+    "终点读数时俯视液面",
+    "滴定前仰视读数、滴定后俯视读数",
+    "锥形瓶用蒸馏水洗净后未干燥"
+   ],
+   "answerIndex": 0,
+   "answer": "A",
+   "analysis": "锥形瓶用待测液润洗使待测酸增多，消耗 NaOH 偏多，结果偏高。俯视终点读数使体积偏小结果偏低；锥形瓶有蒸馏水不影响待测物质量。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "滴定",
+    "NaOH",
+    "HCl",
+    "pH"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-org-1",
+   "kind": "选择题",
+   "stem": "乙醇在浓硫酸作用下 170 ℃ 与 140 ℃ 的产物分别是（　）",
+   "options": [
+    "乙烯、乙醚",
+    "乙醚、乙烯",
+    "乙醛、乙酸",
+    "乙烯、乙醛"
+   ],
+   "answerIndex": 0,
+   "answer": "A",
+   "analysis": "170 ℃ 分子内脱水消去成乙烯；140 ℃ 分子间脱水成乙醚。温度计水银球须插入液面以下测反应液温度。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "乙醇",
+    "C₂H₅OH",
+    "乙烯",
+    "有机"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-benz-1",
+   "kind": "选择题",
+   "stem": "苯与液溴在 FeBr₃ 催化下反应的类型与现象是（　）",
+   "options": [
+    "加成反应，溴色褪去",
+    "取代反应，逸出 HBr 白雾",
+    "氧化反应，溶液变红",
+    "聚合反应，生成沉淀"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "苯易取代难加成：C₆H₆+Br₂—FeBr₃→C₆H₅Br+HBr，HBr 遇水汽成白雾，与 AgNO₃ 生成淡黄色 AgBr。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "苯",
+    "C₆H₆",
+    "Br₂",
+    "有机"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-crystal-1",
+   "kind": "选择题",
+   "stem": "金刚石与石墨的下列比较正确的是（　）",
+   "options": [
+    "金刚石导电、石墨不导电",
+    "两者碳原子杂化方式相同",
+    "金刚石硬度大，石墨质软且导电",
+    "两者熔点都很低"
+   ],
+   "answerIndex": 2,
+   "answer": "C",
+   "analysis": "金刚石 sp³ 三维网状硬度大不导电；石墨 sp² 层状，大 π 键导电、层间滑动质软。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "金刚石",
+    "石墨",
+    "晶体",
+    "C"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-so2-1",
+   "kind": "选择题",
+   "stem": "SO₂ 通入下列溶液中，现象与解释对应正确的是（　）",
+   "options": [
+    "品红溶液褪色——强氧化性",
+    "酸性 KMnO₄ 褪色——还原性",
+    "石灰水变浑浊——漂白性",
+    "溴水褪色——酸性氧化物"
+   ],
+   "answerIndex": 1,
+   "answer": "B",
+   "analysis": "SO₂ 使品红褪色是漂白性（加热恢复）；使酸性 KMnO₄、溴水褪色是还原性。",
+   "steps": [],
+   "substances": [],
+   "tags": [
+    "SO₂",
+    "二氧化硫"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-calc-1",
+   "kind": "解答题",
+   "stem": "将 5.6 g 铁粉加入 100 mL 1.0 mol/L CuSO₄ 溶液中充分反应，求析出铜的质量与反应后溶液中 Fe²⁺ 的物质的量浓度（体积不变）。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "析出 Cu 6.4 g；c(Fe²⁺)=1.0 mol/L",
+   "analysis": "Fe 与 CuSO₄ 1:1 反应，先判过量。",
+   "steps": [
+    "n(Fe)=5.6 g÷56 g/mol=0.10 mol；n(CuSO₄)=0.100 L×1.0 mol/L=0.10 mol",
+    "Fe+CuSO₄=FeSO₄+Cu，两者恰好完全反应",
+    "n(Cu)=0.10 mol，m(Cu)=0.10 mol×64 g/mol=6.4 g",
+    "n(Fe²⁺)=0.10 mol，c(Fe²⁺)=0.10 mol÷0.100 L=1.0 mol/L"
+   ],
+   "substances": [],
+   "tags": [
+    "Fe",
+    "铁",
+    "CuSO₄",
+    "Cu",
+    "计算"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-calc-2",
+   "kind": "解答题",
+   "stem": "25 ℃ 时将 pH=2 的盐酸与 pH=12 的 NaOH 溶液等体积混合，求混合后溶液的 pH。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "pH=7",
+   "analysis": "先算过量 H⁺/OH⁻，等体积等浓度恰好中和。",
+   "steps": [
+    "pH=2 盐酸 c(H⁺)=0.01 mol/L；pH=12 NaOH c(OH⁻)=0.01 mol/L",
+    "等体积混合 n(H⁺)=n(OH⁻)，恰好中和",
+    "混合后溶液呈中性，pH=7"
+   ],
+   "substances": [],
+   "tags": [
+    "pH",
+    "HCl",
+    "NaOH",
+    "计算",
+    "滴定"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-eq-2",
+   "kind": "解答题",
+   "stem": "恒容容器中 N₂+3H₂⇌2NH₃，起始 n(N₂)=1 mol、n(H₂)=3 mol，达平衡时 n(NH₃)=0.8 mol。求 N₂ 的转化率与平衡时各组分物质的量。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "N₂ 转化率 40%；平衡 n(N₂)=0.6 mol、n(H₂)=1.8 mol、n(NH₃)=0.8 mol",
+   "analysis": "三段式列量，变化量之比等于化学计量数之比。",
+   "steps": [
+    "设 N₂ 转化 x mol，则 H₂ 转化 3x mol、生成 NH₃ 2x mol",
+    "2x=0.8，解得 x=0.4 mol",
+    "N₂ 转化率=0.4÷1=40%",
+    "平衡量：N₂ 0.6 mol、H₂ 3−1.2=1.8 mol、NH₃ 0.8 mol"
+   ],
+   "substances": [],
+   "tags": [
+    "NH₃",
+    "氨",
+    "平衡",
+    "N₂",
+    "H₂",
+    "计算"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-gas-1",
+   "kind": "解答题",
+   "stem": "实验室用 MnO₂ 与浓盐酸制 Cl₂，若生成标准状况下 Cl₂ 2.24 L，求被氧化的 HCl 的物质的量。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "0.2 mol",
+   "analysis": "4 mol HCl 中只有 2 mol 被氧化，电子守恒或方程式比例均可。",
+   "steps": [
+    "n(Cl₂)=2.24 L÷22.4 L/mol=0.1 mol",
+    "MnO₂+4HCl(浓) 加热 MnCl₂+Cl₂↑+2H₂O",
+    "每生成 1 mol Cl₂，被氧化的 HCl 为 2 mol",
+    "被氧化 n(HCl)=0.1×2=0.2 mol"
+   ],
+   "substances": [],
+   "tags": [
+    "Cl₂",
+    "氯气",
+    "HCl",
+    "计算"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  },
+  {
+   "id": "bq-org-2",
+   "kind": "解答题",
+   "stem": "写出乙酸乙酯制备的化学方程式，并说明饱和碳酸钠溶液的作用与导管口位置要求。",
+   "options": [],
+   "answerIndex": -1,
+   "answer": "CH₃COOH+CH₃CH₂OH⇌CH₃COOCH₂CH₃+H₂O（浓硫酸、加热）；饱和 Na₂CO₃ 吸收乙醇与乙酸、降低乙酸乙酯溶解度便于分层；导管口在液面上方防倒吸。",
+   "analysis": "酯化是可逆的取代反应，浓硫酸作催化剂与吸水剂。",
+   "steps": [
+    "方程式：CH₃COOH+CH₃CH₂OH⇌CH₃COOCH₂CH₃+H₂O，条件浓硫酸、加热（等号上方）",
+    "饱和碳酸钠：溶解乙醇、中和乙酸、降低酯的溶解度，使油层分明",
+    "导管口位于饱和碳酸钠液面上方，防止倒吸",
+    "长导管兼起冷凝回流作用；先加乙醇再加浓硫酸与乙酸防暴沸"
+   ],
+   "substances": [],
+   "tags": [
+    "乙酸乙酯",
+    "乙醇",
+    "乙酸",
+    "有机",
+    "酯化"
+   ],
+   "checkpoints": [],
+   "difficulty": 0,
+   "source": "精选例题"
+  }
+ ]
+}

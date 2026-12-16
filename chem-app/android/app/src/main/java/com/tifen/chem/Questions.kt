@@ -1,23 +1,41 @@
 package com.tifen.chem
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.clickable
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -27,17 +45,17 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 
 /**
- * 例题区：选择题点选项即判对错并展开解析；解答题展开分步解答。
- * 数据优先 lane6 chem-questions.json（ChemData.questions，合并带入后自动生效），
- * 缺失/无匹配时用内置精选兜底，按物质化学式/名称/关键词匹配。
+ * 例题区：全量题库 assets/chem-questions.json（iOS 精选 34 + 安卓精选 19，
+ * 合并 53 题，见 chem-app/shared/gen_chem_questions.py）；文件损坏时用下方
+ * 内置精选兜底。选择题先点选、可改选，点「提交答案」才判对错并展开解析
+ * （提交前不显示答案）；解答题点开才看分步解答。
+ * 现代安卓交互：Material3 Card/RadioButton/Button/FilterChip，
+ * 字体随系统缩放、无固定高度、触控区 ≥48dp、颜色随外观三档。
  */
 object BuiltinQuestions {
     val all: List<ChemQuestion> = listOf(
@@ -49,7 +67,7 @@ object BuiltinQuestions {
         ChemQuestion("bq-cl2-1", true,
             "实验室制取氯气的反应 MnO₂+4HCl(浓) 加热 MnCl₂+Cl₂↑+2H₂O 中，氧化剂与还原剂的物质的量之比为（　）",
             listOf("1:1", "1:2", "1:4", "2:1"), 1, "B",
-            "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂：还原剂=1:2。",
+            "MnO₂ 为氧化剂 1 mol；4 mol HCl 中只有 2 mol Cl⁻ 被氧化为 Cl₂（另 2 mol 起酸性作用），故氧化剂∶还原剂=1:2。",
             tags = listOf("Cl₂", "氯气", "HCl", "MnO₂")),
         ChemQuestion("bq-fe-1", true,
             "检验溶液中是否含 Fe²⁺，下列操作正确的是（　）",
@@ -176,183 +194,324 @@ object BuiltinQuestions {
     )
 }
 
-/** 按关键词匹配例题：数据题优先，内置兜底；无匹配时给精选通用题，保证例题区不空。 */
+/** 全部例题：题库文件全量优先，内置精选去重补齐（文件损坏时仍有题可做）。 */
+fun allQuestions(): List<ChemQuestion> =
+    (ChemData.questions + BuiltinQuestions.all).distinctBy { it.id }
+
+/**
+ * 按关键词匹配例题（实验/物质/反应详情共用）：关联物质/考点/标签强匹配，
+ * 题干出现弱匹配；无匹配时给精选通用题，保证例题区不空。
+ */
 fun matchedQuestions(keywords: List<String>, limit: Int = 6): List<ChemQuestion> {
-    val keys = keywords.map { it.trim() }.filter { it.isNotEmpty() }.distinct()
-    fun matches(q: ChemQuestion): Boolean = keys.any { key ->
-        q.tags.any { it.equals(key, true) || it.contains(key, true) || key.contains(it, true) } ||
-            q.stem.contains(key, true)
+    val keys = keywords.map { it.trim() }.filter { it.length >= 2 }.distinct()
+    fun score(q: ChemQuestion): Int {
+        var s = 0
+        val strong = q.substances + q.checkpoints + q.tags
+        for (key in keys) {
+            if (strong.any { it.equals(key, true) }) s += 100
+            else if (strong.any {
+                    it.contains(key, true) || key.contains(it, true)
+                }) s += 60
+            else if (q.stem.contains(key, true)) s += 20
+        }
+        return s
     }
-    val fromData = ChemData.questions.filter(::matches)
-    val fromBuiltin = BuiltinQuestions.all.filter(::matches)
-    val merged = (fromData + fromBuiltin).distinctBy { it.id }
-    if (merged.isNotEmpty()) {
-        // 选择题与解答题都尽量出现
-        val choices = merged.filter { it.isChoice }
-        val solutions = merged.filter { !it.isChoice }
-        val picked = (choices.take(3) + solutions.take(3) +
-            merged.filter { it !in choices.take(3) && it !in solutions.take(3) })
-        return picked.take(limit)
-    }
-    if (ChemData.questions.isNotEmpty()) return ChemData.questions.take(limit)
-    return BuiltinQuestions.all.take(limit)
+    val ranked = allQuestions()
+        .map { it to score(it) }
+        .filter { it.second > 0 }
+        .sortedByDescending { it.second }
+        .map { it.first }
+    if (ranked.isEmpty()) return allQuestions().take(limit)
+    // 选择题与解答题都尽量出现
+    val choices = ranked.filter { it.isChoice }
+    val solutions = ranked.filter { !it.isChoice }
+    val picked = (choices.take(3) + solutions.take(3) +
+        ranked.filter { it !in choices.take(3) && it !in solutions.take(3) })
+    return picked.take(limit)
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun QuestionCard(question: ChemQuestion, index: Int) {
     var selected by remember(question.id) { mutableIntStateOf(-1) }
+    var submitted by remember(question.id) { mutableStateOf(false) }
     var expanded by remember(question.id) { mutableStateOf(false) }
-    PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                TagChip(if (question.isChoice) "选择题" else "解答题",
-                    if (question.isChoice) Palette.Teal else Palette.Amber)
+    Card(
+        colors = CardDefaults.cardColors(containerColor = Palette.Surface),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(
+            Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            FlowRow(verticalAlignment = Alignment.CenterVertically, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Surface(
+                    color = (if (question.isChoice) Palette.Teal else Palette.Amber)
+                        .copy(alpha = 0.16f),
+                    shape = MaterialTheme.shapes.small
+                ) {
+                    Text(
+                        if (question.isChoice) "选择题" else "解答题",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.Bold,
+                        color = if (question.isChoice) Palette.Teal else Palette.Amber,
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                    )
+                }
                 Spacer(Modifier.size(8.dp))
-                Text("例题 ${index + 1}", color = Palette.Faint, fontSize = 12.sp,
-                    maxLines = 1, softWrap = false)
+                Text(
+                    "例题 ${index + 1}",
+                    style = MaterialTheme.typography.bodySmall, color = Palette.Faint
+                )
                 if (question.difficulty > 0) {
                     Spacer(Modifier.size(8.dp))
                     LevelStars(question.difficulty.coerceIn(0, 5))
                 }
             }
-            ChemText(subFormula(question.stem), color = Palette.TextMain,
-                fontSize = 15.sp, lineHeight = 23.sp)
+            ChemText(
+                subFormula(question.stem), color = Palette.TextMain,
+                fontSize = MaterialTheme.typography.bodyLarge.fontSize,
+                lineHeight = MaterialTheme.typography.bodyLarge.lineHeight
+            )
             if (question.isChoice) {
-                question.options.forEachIndexed { i, option ->
-                    val isSelected = selected == i
-                    val isCorrect = i == question.answerIndex
-                    val bg = when {
-                        selected < 0 -> Palette.Surface2
-                        isCorrect -> Color(0xFF14532D)
-                        isSelected -> Color(0xFF7F1D1D)
-                        else -> Palette.Surface2
-                    }
-                    val border = when {
-                        selected < 0 -> Palette.Stroke
-                        isCorrect -> Color(0xFF22C55E)
-                        isSelected -> Palette.Red
-                        else -> Palette.Stroke
-                    }
-                    Row(
-                        Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                            .background(bg)
-                            .border(1.2.dp, border, RoundedCornerShape(14.dp))
-                            .clickable {
-                                if (selected < 0) {
-                                    selected = i; expanded = true
-                                    ProgressStore.recordAnswer(
-                                        question.id, i == question.answerIndex
+                Column(Modifier.selectableGroup()) {
+                    question.options.forEachIndexed { i, option ->
+                        val isSelected = selected == i
+                        val isCorrect = i == question.answerIndex
+                        val bg = when {
+                            !submitted -> Palette.Surface2
+                            isCorrect -> Palette.Teal.copy(alpha = 0.18f)
+                            isSelected -> Palette.Red.copy(alpha = 0.16f)
+                            else -> Palette.Surface2
+                        }
+                        Surface(
+                            color = bg,
+                            shape = MaterialTheme.shapes.medium,
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
+                        ) {
+                            Row(
+                                Modifier.fillMaxWidth().heightIn(min = 52.dp)
+                                    .selectable(
+                                        selected = isSelected,
+                                        enabled = !submitted,
+                                        role = Role.RadioButton
+                                    ) { selected = i }
+                                    .padding(horizontal = 8.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                RadioButton(
+                                    selected = isSelected,
+                                    onClick = { if (!submitted) selected = i },
+                                    enabled = !submitted
+                                )
+                                Text(
+                                    "${'A' + i}.",
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    fontWeight = FontWeight.Bold,
+                                    color = Palette.TextMain
+                                )
+                                Spacer(Modifier.size(8.dp))
+                                ChemText(
+                                    subFormula(option), color = Palette.TextMain,
+                                    fontSize = MaterialTheme.typography.bodyLarge.fontSize,
+                                    lineHeight = MaterialTheme.typography.bodyLarge.lineHeight,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                if (submitted && isCorrect) {
+                                    Icon(
+                                        Icons.Filled.CheckCircle,
+                                        contentDescription = "正确选项",
+                                        tint = Palette.Teal
+                                    )
+                                } else if (submitted && isSelected) {
+                                    Icon(
+                                        Icons.Filled.ErrorOutline,
+                                        contentDescription = "你选的选项不正确",
+                                        tint = Palette.Red
                                     )
                                 }
                             }
-                            .padding(horizontal = 14.dp, vertical = 12.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Box(Modifier.size(28.dp).clip(CircleShape)
-                            .background(if (isSelected) Palette.Teal else Palette.Surface),
-                            contentAlignment = Alignment.Center) {
-                            Text("${'A' + i}", color = if (isSelected) Color(0xFF04211D) else Palette.Muted,
-                                fontSize = 13.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
-                        }
-                        Spacer(Modifier.size(10.dp))
-                        ChemText(subFormula(option), color = Palette.TextMain, fontSize = 14.sp,
-                            lineHeight = 20.sp, modifier = Modifier.weight(1f))
-                        if (selected >= 0 && isCorrect) {
-                            Text("✓ 正确", color = readableOnSurface(Color(0xFF22C55E)), fontSize = 13.sp,
-                                fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
-                        } else if (isSelected && selected >= 0) {
-                            Text("✕ 错误", color = Palette.Red, fontSize = 13.sp,
-                                fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false)
                         }
                     }
                 }
-                if (selected >= 0) {
+                if (!submitted) {
+                    Button(
+                        onClick = {
+                            submitted = true
+                            expanded = true
+                            ProgressStore.recordAnswer(
+                                question.id, selected == question.answerIndex
+                            )
+                        },
+                        enabled = selected >= 0,
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
+                    ) {
+                        Text(
+                            if (selected >= 0) "提交答案" else "先选一个选项",
+                            style = MaterialTheme.typography.titleMedium
+                        )
+                    }
                     Text(
-                        if (selected == question.answerIndex) "回答正确！" else
-                            "回答错误，正确答案是 ${'A' + question.answerIndex}。",
-                        color = if (selected == question.answerIndex) Color(0xFF4ADE80) else Palette.Red,
-                        fontSize = 14.sp, fontWeight = FontWeight.Bold
+                        "提交前可以改选；提交后才显示对错与解析。",
+                        style = MaterialTheme.typography.bodySmall, color = Palette.Faint
                     )
                 } else {
-                    Text("点选一个选项，立即判对错并展开解析。", color = Palette.Faint, fontSize = 12.sp)
-                }
-            } else {
-                ToggleChip(if (expanded) "收起分步解答" else "展开分步解答", expanded) {
-                    expanded = !expanded
-                    if (expanded) ProgressStore.recordViewedSolution(question.id)
-                }
-            }
-            if (expanded) {
-                if (question.steps.isNotEmpty()) {
-                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        question.steps.forEachIndexed { i, step ->
-                            Row(verticalAlignment = Alignment.Top) {
-                                Box(Modifier.size(24.dp).clip(CircleShape).background(Palette.Teal),
-                                    contentAlignment = Alignment.Center) {
-                                    Text("${i + 1}", color = Color(0xFF04211D), fontSize = 12.sp,
-                                        fontWeight = FontWeight.ExtraBold, maxLines = 1)
-                                }
-                                Spacer(Modifier.size(10.dp))
-                                ChemText(subFormula(step), color = Palette.TextMain, fontSize = 14.sp,
-                                    lineHeight = 21.sp, modifier = Modifier.weight(1f))
-                            }
-                        }
+                    val right = selected == question.answerIndex
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            if (right) Icons.Filled.CheckCircle
+                            else Icons.Filled.ErrorOutline,
+                            contentDescription = null,
+                            tint = if (right) Palette.Teal else Palette.Red
+                        )
+                        Spacer(Modifier.size(8.dp))
+                        Text(
+                            if (right) "回答正确！"
+                            else "回答错误，正确答案是 ${'A' + question.answerIndex}。",
+                            style = MaterialTheme.typography.bodyLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = if (right) Palette.Teal else Palette.Red,
+                            modifier = Modifier.weight(1f)
+                        )
+                        OutlinedButton(
+                            onClick = {
+                                selected = -1
+                                submitted = false
+                                expanded = false
+                            },
+                            modifier = Modifier.heightIn(min = 48.dp)
+                        ) { Text("再试一次") }
                     }
                 }
-                if (question.answer.isNotBlank() && !question.isChoice) {
-                    ChemText("答案：${question.answer}", color = Palette.Teal,
-                        fontSize = 14.sp, fontWeight = FontWeight.Bold, lineHeight = 21.sp)
+            } else {
+                OutlinedButton(
+                    onClick = {
+                        expanded = !expanded
+                        if (expanded) ProgressStore.recordViewedSolution(question.id)
+                    },
+                    modifier = Modifier.heightIn(min = 48.dp)
+                ) {
+                    Text(if (expanded) "收起分步解答" else "查看分步解答")
                 }
-                if (question.explanation.isNotBlank()) {
-                    ChemText("解析：${question.explanation}", color = Palette.Muted,
-                        fontSize = 13.sp, lineHeight = 20.sp)
+            }
+            AnimatedVisibility(
+                visible = expanded,
+                enter = expandVertically() + fadeIn(),
+                exit = shrinkVertically() + fadeOut()
+            ) {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    question.steps.forEachIndexed { i, step ->
+                        Row(verticalAlignment = Alignment.Top) {
+                            Surface(
+                                color = Palette.Teal,
+                                shape = MaterialTheme.shapes.small
+                            ) {
+                                Text(
+                                    "${i + 1}",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    color = Palette.Surface,
+                                    modifier = Modifier.padding(
+                                        horizontal = 7.dp, vertical = 3.dp
+                                    )
+                                )
+                            }
+                            Spacer(Modifier.size(10.dp))
+                            ChemText(
+                                subFormula(step), color = Palette.TextMain,
+                                fontSize = MaterialTheme.typography.bodyLarge.fontSize,
+                                lineHeight = MaterialTheme.typography.bodyLarge.lineHeight,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                    }
+                    if (question.answer.isNotBlank() && !question.isChoice) {
+                        ChemText(
+                            subFormula("答案：${question.answer}"),
+                            color = Palette.Teal,
+                            fontSize = MaterialTheme.typography.bodyLarge.fontSize,
+                            fontWeight = FontWeight.Bold,
+                            lineHeight = MaterialTheme.typography.bodyLarge.lineHeight
+                        )
+                    }
+                    if (question.explanation.isNotBlank()) {
+                        ChemText(
+                            subFormula("解析：${question.explanation}"),
+                            color = Palette.Muted,
+                            fontSize = MaterialTheme.typography.bodyMedium.fontSize,
+                            lineHeight = MaterialTheme.typography.bodyMedium.lineHeight
+                        )
+                    }
                 }
             }
         }
     }
 }
 
-/** 详情页下方例题区（物质/反应详情共用）。 */
+/** 详情页下方例题区（实验/物质/反应详情共用）。 */
 @Composable
 fun QuestionSection(keywords: List<String>, title: String = "例题精练") {
-    val questions = remember(keywords, ChemData.questions.size) { matchedQuestions(keywords) }
+    val questions = remember(keywords, ChemData.questions.size) {
+        matchedQuestions(keywords)
+    }
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(title, color = Palette.TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold,
-                maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
             Text(
-                if (ChemData.questions.isNotEmpty()) "题库 ${ChemData.questions.size} 题" else "精选例题",
-                color = Palette.Faint, fontSize = 12.sp, maxLines = 1, softWrap = false
+                title, style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold, color = Palette.TextMain,
+                modifier = Modifier.weight(1f)
+            )
+            Text(
+                "题库 ${allQuestions().size} 题",
+                style = MaterialTheme.typography.bodySmall, color = Palette.Faint
             )
         }
         questions.forEachIndexed { i, q -> QuestionCard(q, i) }
     }
 }
 
-/** 题库入口页：全部例题可搜可筛（数据题 + 内置精选）。 */
+/** 题库入口页：全部例题可搜可筛。 */
 @Composable
 fun QuestionBankScreen() {
     var query by remember { mutableStateOf("") }
     var typeFilter by remember { mutableStateOf("全部") }
-    val all = remember(ChemData.questions.size) {
-        (ChemData.questions + BuiltinQuestions.all).distinctBy { it.id }
-    }
+    val all = remember(ChemData.questions.size) { allQuestions() }
     val filtered = all.filter { q ->
         (typeFilter == "全部" || (typeFilter == "选择题") == q.isChoice) &&
             (query.isBlank() || q.stem.contains(query, true) ||
-                q.tags.any { it.contains(query, true) })
+                (q.tags + q.substances + q.checkpoints)
+                    .any { it.contains(query, true) })
     }
     Column(Modifier.fillMaxSize()) {
-        ScreenHeader("题库 · 例题精练",
-            "共 ${all.size} 题（选择 ${all.count { it.isChoice }} · 解答 ${all.count { !it.isChoice }}）" +
-                " · 已答 ${ProgressStore.attemptedCount} 题 · 答对 ${ProgressStore.correctCount} 题" +
-                if (ChemData.questions.isEmpty()) " · 精选例题" else "")
+        ScreenHeader(
+            "题库 · 例题精练",
+            "共 ${all.size} 题（选择 ${all.count { it.isChoice }} · " +
+                "解答 ${all.count { !it.isChoice }}）" +
+                " · 已答 ${ProgressStore.attemptedCount} 题 · " +
+                "答对 ${ProgressStore.correctCount} 题"
+        )
         Box(Modifier.padding(horizontal = 20.dp)) {
-            CapsuleSearch(query, { query = it }, "搜题干 / 物质 / 考点，如 氯气 / 平衡")
+            OutlinedTextField(
+                value = query, onValueChange = { query = it },
+                label = { Text("搜题干 / 物质 / 考点，如 氯气 / 平衡") },
+                singleLine = true, modifier = Modifier.fillMaxWidth()
+            )
         }
-        Spacer(Modifier.height(12.dp))
-        CategoryCapsules(listOf("全部", "选择题", "解答题"), typeFilter, { typeFilter = it })
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(10.dp))
+        Row(
+            Modifier.padding(horizontal = 20.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            listOf("全部", "选择题", "解答题").forEach { type ->
+                FilterChip(
+                    selected = typeFilter == type,
+                    onClick = { typeFilter = type },
+                    label = { Text(type) },
+                    modifier = Modifier.heightIn(min = 40.dp)
+                )
+            }
+        }
+        Spacer(Modifier.height(10.dp))
         if (filtered.isEmpty()) {
             EmptyState("没有符合条件的题目")
         } else {

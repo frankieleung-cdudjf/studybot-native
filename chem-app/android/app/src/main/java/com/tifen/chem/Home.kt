@@ -75,7 +75,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
             listOf(Color(0xFFB45309), Color(0xFFF59E0B)), Route.TopicHub),
         GridEntry("计算工具", "18 个工具 · 公式速查", Icons.Filled.Calculate,
             listOf(Color(0xFFD97706), Color(0xFFFBBF24)), Route.Calculator),
-        GridEntry("题库例题", "选择判对错 · 解答分步", Icons.Filled.Functions,
+        GridEntry("题库例题", "${allQuestions().size} 题 · 提交后判对错", Icons.Filled.Functions,
             listOf(Color(0xFF0F766E), Color(0xFF5EEAD4)), Route.QuestionBank),
         GridEntry("元素周期表", "${ChemData.elements.size} 种元素", Icons.Filled.GridView,
             listOf(Color(0xFFDB2777), Color(0xFFF472B6)), Route.Periodic),
@@ -208,6 +208,7 @@ fun HomeScreen(navigate: (Route) -> Unit) {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     ToggleChip("化合物查询", false) { navigate(Route.Compounds) }
+                    ToggleChip("DIY 实验台", false) { navigate(Route.DiyHub) }
                     ToggleChip("虚拟实验模拟", false) { navigate(Route.VirtualLab) }
                     ToggleChip("分子晶体 3D", false) { navigate(Route.MoleculeLab) }
                     ToggleChip("计算公式", false) { navigate(Route.Formulas) }

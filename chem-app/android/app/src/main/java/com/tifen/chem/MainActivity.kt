@@ -52,6 +52,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
@@ -59,6 +60,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlin.coroutines.cancellation.CancellationException
 
 sealed interface Route {
     data object Home : Route
@@ -89,6 +91,9 @@ sealed interface Route {
     data class CompoundDetail(val id: String) : Route
     data class ExperimentDetail(val id: String) : Route
     data class ElementDetail(val z: Int) : Route
+    data object DiyHub : Route
+    data class DiyCategory(val id: String) : Route
+    data class DiyBuild(val experimentId: String) : Route
 }
 
 private data class Tab(val route: Route, val label: String, val icon: ImageVector)
@@ -106,6 +111,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         ChemData.load(this)
+        ParityData.load(this)
         IndustrialData.load(this)
         Favorites.init(this)
         ProgressStore.init(this)
@@ -145,6 +151,7 @@ fun ChemApp() {
     val context = LocalContext.current
     LaunchedEffect(Unit) {
         ChemData.load(context)
+        ParityData.load(context)
         IndustrialData.load(context)
         Favorites.init(context)
         ProgressStore.init(context)
@@ -185,6 +192,7 @@ fun ChemApp() {
         is Route.ExperimentDetail -> Route.Experiments
         is Route.ElementDetail -> Route.Periodic
         Route.MoleculeLab, Route.VirtualLab, Route.Experiment3DHub,
+        Route.DiyHub, is Route.DiyCategory, is Route.DiyBuild,
         is Route.MoleculeDetail, is Route.VirtualSim, is Route.Experiment3D -> Route.Experiments
         Route.TopicHub, is Route.TopicDetail, Route.Reactions, is Route.ReactionDetail,
         Route.QuestionBank, Route.Calculator, Route.Formulas, Route.Knowledge,
@@ -267,6 +275,9 @@ fun ChemApp() {
                     is Route.CompoundDetail -> CompoundDetailScreen(route.id, navigate)
                     is Route.ExperimentDetail -> ExperimentDetailScreen(route.id, navigate)
                     is Route.ElementDetail -> ElementDetailScreen(route.z, navigate)
+                    Route.DiyHub -> DiyHubScreen(navigate)
+                    is Route.DiyCategory -> DiyCategoryScreen(route.id, navigate)
+                    is Route.DiyBuild -> DiyBuildScreen(route.experimentId, navigate)
                 }
             }
         }
@@ -298,6 +309,9 @@ private fun routeTitle(route: Route): String = when (route) {
     is Route.CompoundDetail -> "化合物详情"
     is Route.ExperimentDetail -> "实验详情"
     is Route.ElementDetail -> "元素详情"
+    Route.DiyHub -> "DIY 实验台"
+    is Route.DiyCategory -> "DIY 实验台"
+    is Route.DiyBuild -> "DIY 搭建"
     else -> "化境ChemX"
 }
 
