@@ -13,8 +13,8 @@ android {
         applicationId = "com.tifen.review"
         minSdk = 26
         targetSdk = 34
-        versionCode = 5
-        versionName = "11.0.0"
+        versionCode = 6
+        versionName = "11.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
