@@ -36,8 +36,7 @@ fun ExperimentRow(e: Experiment, onClick: () -> Unit) {
                 Text(e.name, color = Palette.TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold,
                     maxLines = 2, overflow = TextOverflow.Ellipsis)
                 Spacer(Modifier.height(5.dp))
-                Row(verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     if (e.category.isNotBlank()) TagChip(e.category)
                     LevelStars(e.level.coerceIn(0, 5))
                 }
@@ -74,10 +73,10 @@ fun ExperimentsScreen(navigate: (Route) -> Unit) {
                 brush = Palette.HeroGradient, contentPadding = PaddingValues(16.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
-                        Text("全部实验 3D 装置（${Experiment3DCatalog.coveredCount}/${ChemData.experiments.size}）",
+                        Text("实验 3D 装置（共 ${ChemData.experiments.size} 个）",
                             color = androidx.compose.ui.graphics.Color.White, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold)
                         Spacer(Modifier.height(4.dp))
-                        Text("逐件仪器建模 · 自由视角 · 步骤动画 · 现象粒子 · 参数可调",
+                        Text("拖动旋转看装置 · 分步动画 · 现象演示 · 参数可调",
                             color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.9f), fontSize = 12.sp)
                     }
                     Text("›", color = androidx.compose.ui.graphics.Color.White, fontSize = 24.sp)
@@ -113,7 +112,7 @@ fun ExperimentsScreen(navigate: (Route) -> Unit) {
         CategoryCapsules(categories, category, { category = it })
         Spacer(Modifier.height(12.dp))
         if (filtered.isEmpty()) {
-            EmptyState(if (ChemData.experiments.isEmpty()) "实验数据加载中或暂无数据" else "没有符合条件的实验")
+            EmptyState(if (ChemData.experiments.isEmpty()) "实验加载中…" else "没有符合条件的实验")
         } else {
             LazyColumn(
                 contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
@@ -151,15 +150,15 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                         Text(e.name, color = androidx.compose.ui.graphics.Color.White,
                             fontSize = 23.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 30.sp)
                         Spacer(Modifier.height(10.dp))
-                        Row(verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        // 难度行可换行：分类长/大字体时整块折行，不逐字竖排挤压
+                        WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                             if (e.category.isNotBlank()) {
                                 TagChip(e.category, androidx.compose.ui.graphics.Color.White)
                             }
                             LevelStars(e.level.coerceIn(0, 5))
                             Text("难度 ${e.level.coerceIn(0, 5)}/5",
-                                color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.9f),
-                                fontSize = 12.sp)
+                                color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.95f),
+                                fontSize = 12.sp, maxLines = 1, softWrap = false)
                         }
                     }
                     FavStar(e.id in Favorites.experiments, { Favorites.toggleExperiment(e.id) })
@@ -174,7 +173,7 @@ fun ExperimentDetailScreen(id: String, navigate: (Route) -> Unit = {}) {
                         Text("打开本实验 3D 装置", color = androidx.compose.ui.graphics.Color.White,
                             fontSize = 17.sp, fontWeight = FontWeight.ExtraBold)
                         Spacer(Modifier.height(4.dp))
-                        Text("${e.apparatus.size} 件仪器逐件建模 · ${e.steps.size} 步动画 · 参数可调",
+                        Text("${e.apparatus.size} 件仪器 · ${e.steps.size} 步动画 · 参数可调",
                             color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.9f), fontSize = 12.sp)
                     }
                     Text("▶", color = androidx.compose.ui.graphics.Color.White, fontSize = 22.sp)

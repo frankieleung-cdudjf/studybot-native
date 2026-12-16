@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -206,7 +207,7 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
 
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Box(
-            Modifier.fillMaxWidth().height(400.dp).clip(RoundedCornerShape(26.dp))
+            Modifier.fillMaxWidth().heightIn(min = 360.dp, max = 460.dp).clip(RoundedCornerShape(26.dp))
                 .background(Brush.linearGradient(listOf(Color(0xFF031A21), Color(0xFF05383D))))
         ) {
             if (!fullscreen) canvas(Modifier.fillMaxSize())
@@ -221,7 +222,7 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
                     overflow = TextOverflow.Ellipsis
                 )
                 Text(
-                    "真 3D 全过程 · 模型简标，详情见下方分步卡",
+                    "3D 全过程 · 拖动旋转，详情见下方分步卡",
                     color = Palette.Mint, fontSize = 12.sp, fontWeight = FontWeight.Bold,
                     maxLines = 1, overflow = TextOverflow.Ellipsis
                 )
@@ -365,9 +366,8 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
                 // 画质档 + 帧率上限联动（与设置页同一套 AppSettings，防发烫）
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        "画质 ${preset.label} · 帧率上限 ${AppSettings.effectiveFpsCap()} fps" +
-                            "（过热自动降至 ${AppSettings.fpsCapWithThermal(context)} fps）" +
-                            " · 粒子预算 ${preset.particleBudget}",
+                        "画质 ${preset.label} · 流畅度上限 ${AppSettings.effectiveFpsCap()} 帧/秒" +
+                            "（发热时自动降至 ${AppSettings.fpsCapWithThermal(context)} 帧/秒）",
                         color = Palette.Faint, fontSize = 12.sp, lineHeight = 17.sp
                     )
                     FlowRow(
@@ -383,7 +383,7 @@ fun IndustrialPlayer(theme: IndustrialTheme, playback: IndustrialPlayback) {
                         ToggleChip("省电模式", AppSettings.lowPowerMode) {
                             AppSettings.setLowPower(!AppSettings.lowPowerMode)
                         }
-                        listOf(0 to "帧率跟随", 30 to "30fps", 60 to "60fps")
+                        listOf(0 to "跟随画质", 30 to "30 帧/秒", 60 to "60 帧/秒")
                             .forEach { (cap, label) ->
                                 ToggleChip(label, AppSettings.fpsCapOverride == cap) {
                                     AppSettings.setFpsCap(cap)
@@ -490,7 +490,7 @@ fun IndustrialHubScreen(navigate: (Route) -> Unit) {
                     Spacer(Modifier.height(4.dp))
                     Text(
                         "${IndustrialData.themes.size} 个工业主题 · ${IndustrialData.questions.size} 道流程题" +
-                            "（近十年真题/模拟）· 3D 全过程逐步生成 · ${IndustrialData.sourceNote}",
+                            "（近十年真题/模拟）· 3D 全过程分步看",
                         color = Color.White.copy(alpha = 0.92f), fontSize = 13.sp, lineHeight = 19.sp
                     )
                 }
@@ -598,7 +598,7 @@ fun IndustrialHubScreen(navigate: (Route) -> Unit) {
                         corner = 20, contentPadding = PaddingValues(16.dp)
                     ) {
                         Column {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
+                            WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 TagChip(
                                     q.sourceType,
                                     if (q.sourceType == "真题") Palette.Amber else Color(0xFF60A5FA)
@@ -607,7 +607,6 @@ fun IndustrialHubScreen(navigate: (Route) -> Unit) {
                                 if (q.year > 0) TagChip("${q.year}年")
                                 Spacer(Modifier.width(7.dp))
                                 if (q.province.isNotBlank()) TagChip(q.province, Palette.Mint)
-                                Spacer(Modifier.weight(1f))
                                 Text("›", color = Palette.Faint, fontSize = 20.sp)
                             }
                             Spacer(Modifier.height(8.dp))

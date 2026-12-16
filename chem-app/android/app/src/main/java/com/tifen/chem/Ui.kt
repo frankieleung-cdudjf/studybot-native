@@ -20,6 +20,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyRow
@@ -70,13 +72,15 @@ import kotlinx.coroutines.delay
  */
 object Palette {
     var isDark by mutableStateOf(true)
+    /** 动态取色（Android 12+，设置可选）：开启时由 MainActivity 写入系统主色。 */
+    var accentOverride by mutableStateOf<Color?>(null)
 
     val Bg: Color get() = if (isDark) Color(0xFF0B141D) else Color(0xFFF3F7F9)
     val BgDeep: Color get() = if (isDark) Color(0xFF08101A) else Color(0xFFE7EEF2)
     val Surface: Color get() = if (isDark) Color(0xFF15222E) else Color(0xFFFFFFFF)
     val Surface2: Color get() = if (isDark) Color(0xFF1C2E3D) else Color(0xFFE4EDF2)
     val Stroke: Color get() = if (isDark) Color(0xFF24384A) else Color(0xFFCBD9E2)
-    val Teal: Color get() = if (isDark) Color(0xFF2DD4BF) else Color(0xFF0D9488)
+    val Teal: Color get() = accentOverride ?: if (isDark) Color(0xFF2DD4BF) else Color(0xFF0D9488)
     val TealDeep: Color get() = if (isDark) Color(0xFF0D9488) else Color(0xFF0F766E)
     val Mint: Color get() = if (isDark) Color(0xFF5EEAD4) else Color(0xFF0F766E)
     val TextMain: Color get() = if (isDark) Color(0xFFF2F7F9) else Color(0xFF12212B)
@@ -120,7 +124,7 @@ fun chemColorScheme(dark: Boolean) = if (dark) darkColorScheme(
     error = Palette.Red
 )
 
-/** iOS 风按压缩放回弹：按下缩到 0.96，松手 spring 弹回。 */
+/** 按压缩放回弹（保留丝滑动画质感）：按下缩到 0.96，松手 spring 弹回。 */
 @Composable
 fun Modifier.pressScale(interaction: MutableInteractionSource): Modifier {
     val pressed by interaction.collectIsPressedAsState()
@@ -135,7 +139,7 @@ fun Modifier.pressScale(interaction: MutableInteractionSource): Modifier {
     return this.scale(scale)
 }
 
-/** 可点击卡片（带按压回弹、无涟漪，贴近 iOS 质感）。 */
+/** 可点击卡片：安卓 Material 涟漪 + 按压回弹弹簧动画。 */
 @Composable
 fun PressableCard(
     onClick: () -> Unit,
@@ -151,7 +155,7 @@ fun PressableCard(
             .pressScale(interaction)
             .clip(RoundedCornerShape(corner.dp))
             .background(brush)
-            .clickable(interactionSource = interaction, indication = null) { onClick() }
+            .clickable(interactionSource = interaction) { onClick() }
             .padding(contentPadding)
     ) { content() }
 }
@@ -188,6 +192,7 @@ fun CapsuleSearch(
             .fillMaxWidth()
             .clip(CircleShape)
             .background(Palette.Surface2)
+            .heightIn(min = 56.dp)
             .padding(horizontal = 16.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
@@ -207,14 +212,15 @@ fun CapsuleSearch(
             )
         }
         if (value.isNotEmpty()) {
-            IconButton(onClick = { onValueChange("") }, modifier = Modifier.size(36.dp)) {
+            IconButton(onClick = { onValueChange("") }, modifier = Modifier.size(48.dp)) {
                 Icon(Icons.Filled.Clear, contentDescription = "清空", tint = Palette.Muted, modifier = Modifier.size(18.dp))
             }
         }
     }
 }
 
-/** 胶囊筛选行（分类动态生成）。 */
+/** 胶囊筛选行（分类动态生成，自动换行）。 */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CategoryCapsules(
     categories: List<String>,
@@ -222,12 +228,13 @@ fun CategoryCapsules(
     onSelect: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    LazyRow(
-        modifier = modifier.fillMaxWidth(),
+    // 筛选 chip 自动换行（大字体/长分类不横向裁切），安卓 Material 筛选习惯
+    FlowRow(
+        modifier = modifier.fillMaxWidth().padding(horizontal = 20.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
-        contentPadding = PaddingValues(horizontal = 20.dp)
+        verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        items(categories, key = { it }) { cat ->
+        categories.forEach { cat ->
             val isSel = cat == selected
             val interaction = remember { MutableInteractionSource() }
             Box(
@@ -238,13 +245,14 @@ fun CategoryCapsules(
                         if (isSel) Palette.HeroGradient
                         else Brush.linearGradient(listOf(Palette.Surface2, Palette.Surface2))
                     )
-                    .clickable(interactionSource = interaction, indication = null) { onSelect(cat) }
+                    .heightIn(min = 40.dp)
+                    .clickable(interactionSource = interaction) { onSelect(cat) }
                     .padding(horizontal = 16.dp, vertical = 9.dp)
             ) {
                 Text(
                     cat,
                     color = if (isSel) Color(0xFF04211D) else Palette.Muted,
-                    fontSize = 14.sp, maxLines = 1, softWrap = false,
+                    fontSize = 14.sp, maxLines = 2,
                     fontWeight = if (isSel) FontWeight.Bold else FontWeight.Normal
                 )
             }
@@ -267,7 +275,7 @@ fun FavStar(fav: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier) {
     )
     IconButton(
         onClick = { bounce = true; onToggle() },
-        modifier = modifier.size(44.dp)
+        modifier = modifier.size(48.dp)
     ) {
         Icon(
             imageVector = if (fav) Icons.Filled.Star else Icons.Outlined.StarBorder,
@@ -346,16 +354,72 @@ fun BulletBlock(title: String, items: List<String>, numbered: Boolean = false) {
     }
 }
 
+/**
+ * 标签色可读性：浅色模式下把亮色标签字压暗（白字在深色渐变上保留），
+ * 避免黄/绿/蓝亮字压浅底看不清；深色模式原样。
+ */
+fun readableOnSurface(color: Color): Color {
+    if (Palette.isDark) return color
+    if (color.red > 0.9f && color.green > 0.9f && color.blue > 0.9f) return color
+    val k = 0.52f
+    return Color(color.red * k, color.green * k, color.blue * k, color.alpha)
+}
+
 @Composable
 fun TagChip(text: String, color: Color = Palette.Teal) {
     Box(
         Modifier.clip(CircleShape)
             .background(color.copy(alpha = 0.16f))
-            .padding(horizontal = 10.dp, vertical = 4.dp)
+            .heightIn(min = 28.dp)
+            .padding(horizontal = 10.dp, vertical = 4.dp),
+        contentAlignment = Alignment.Center
     ) {
-        Text(text, color = color, fontSize = 12.sp, fontWeight = FontWeight.Medium,
-            maxLines = 1, softWrap = false)
+        Text(text, color = readableOnSurface(color), fontSize = 12.sp,
+            fontWeight = FontWeight.Medium, maxLines = 2)
     }
+}
+
+/**
+ * 可换行横排（chip/标签/难度行专用）：窄屏与大字体下自动折行，
+ * 杜绝 Row 挤压逐字竖排。内部统一 OptIn，调用方无需标注。
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun WrapRow(
+    modifier: Modifier = Modifier,
+    horizontalArrangement: Arrangement.Horizontal = Arrangement.spacedBy(8.dp),
+    verticalArrangement: Arrangement.Vertical = Arrangement.spacedBy(8.dp),
+    content: @Composable () -> Unit
+) {
+    FlowRow(
+        modifier = modifier,
+        horizontalArrangement = horizontalArrangement,
+        verticalArrangement = verticalArrangement,
+        content = { content() }
+    )
+}
+
+/**
+ * 用户可见文案兜底清洗：数据侧模板句/内部话术即使被某表面直显，
+ * 也先转成用户语言（不改数据文件，避免与数据线冲突）。
+ */
+fun userFacingText(raw: String): String {
+    var s = raw
+    val replacements = listOf(
+        "高中阶段不要求ΔH数值,仅定性判断见反应类型" to "只需判断吸热还是放热，不要求记 ΔH 数值。",
+        "高中阶段不要求ΔH数值，仅定性判断见反应类型" to "只需判断吸热还是放热，不要求记 ΔH 数值。",
+        "ΔH数值未收录" to "只需判断吸热还是放热",
+        "有现成实验 3D 场景,高考核心实验反应" to "高考核心实验反应",
+        "有现成实验 3D 场景，高考核心实验反应" to "高考核心实验反应",
+        "高考核心类别(离子反应/电化学/气体制备与检验)" to "高考核心：离子反应、电化学、气体制备与检验",
+        "数据标注：" to "", "数据标注 " to "", "内置精选：" to "",
+        "真 3D PBR 渲染" to "3D 模型", "真3D" to "3D", "真 3D" to "3D",
+        "逐件建模" to "完整装置", "逐条建模" to "完整装置",
+        "模型简标" to "模型标注", "粒子预算" to "画面效果",
+        "防发烫" to "发热控制"
+    )
+    for ((a, b) in replacements) s = s.replace(a, b)
+    return s
 }
 
 @Composable
@@ -542,12 +606,12 @@ fun ChemText(
     modifier: Modifier = Modifier,
     centered: Boolean = false
 ) {
-    val normalized = remember(text) { ChemTextParser.normalize(text) }
-    if (!normalized.contains("\\frac{")) {
-        ChemAnnotatedText(normalized, color, fontSize, fontWeight, lineHeight, modifier)
+    val display = remember(text) { ChemTextParser.normalize(userFacingText(text)) }
+    if (!display.contains("\\frac{")) {
+        ChemAnnotatedText(display, color, fontSize, fontWeight, lineHeight, modifier)
         return
     }
-    val tokens = remember(normalized) { ChemTextParser.flatten(normalized) }
+    val tokens = remember(display) { ChemTextParser.flatten(display) }
     FlowRow(
         modifier = modifier,
         horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,

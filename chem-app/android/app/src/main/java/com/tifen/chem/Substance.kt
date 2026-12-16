@@ -436,11 +436,11 @@ private data class DeltaHInfo(val value: Double?, val label: String, val note: S
 private fun deltaHInfo(eq: ParsedEquation, matched: Reaction?): DeltaHInfo {
     matched?.deltaH?.let {
         return DeltaHInfo(it, if (it < 0) "放热反应" else "吸热反应",
-            "数据标注 ΔH=${trimNum(it)} kJ·mol⁻¹")
+            "ΔH = ${trimNum(it)} kJ·mol⁻¹")
     }
     if (!matched?.heatType.isNullOrBlank()) {
         val exothermic = matched!!.heatType.contains("放热")
-        return DeltaHInfo(null, if (exothermic) "放热反应" else "吸热反应", "数据标注：${matched.heatType}")
+        return DeltaHInfo(null, if (exothermic) "放热反应" else "吸热反应", matched.heatType)
     }
     val key = eq.key
     val curated: List<Pair<String, Pair<Double, String>>> = listOf(
@@ -466,7 +466,7 @@ private fun deltaHInfo(eq: ParsedEquation, matched: Reaction?): DeltaHInfo {
         if (key.contains(pattern.replace("+", "")) || eq.left.replace(" ", "").contains(pattern)) {
             val v = info.first
             return DeltaHInfo(v, if ((v ?: 0.0) < 0) "放热反应" else "吸热反应",
-                "内置精选：ΔH≈${v?.let { trimNum(it) }} kJ·mol⁻¹，${info.second}")
+                "ΔH ≈ ${v?.let { trimNum(it) }} kJ·mol⁻¹，${info.second}")
         }
     }
     // 定性判断（不臆造数值）
@@ -612,7 +612,7 @@ fun ReactionDetailScreen(equation: String, condition: String, navigate: (Route) 
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("吸热 / 放热 · ΔH", color = Palette.Mint, fontSize = 16.sp,
                         fontWeight = FontWeight.ExtraBold)
-                    Row(verticalAlignment = Alignment.CenterVertically) {
+                    WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         TagChip(deltaH.label,
                             if (deltaH.label.contains("放热")) Color(0xFFF97316) else Color(0xFF60A5FA))
                         if (deltaH.value != null) {

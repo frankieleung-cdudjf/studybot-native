@@ -43,7 +43,7 @@ fun ReactionCard(r: Reaction, navigate: (Route) -> Unit = {}) {
     PressableCard(onClick = { navigate(Route.ReactionDetail(r.equation, r.condition)) }, corner = 20, contentPadding = PaddingValues(16.dp)) {
         Row(verticalAlignment = Alignment.Top) {
             Column(Modifier.weight(1f)) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                WrapRow {
                     if (r.category.isNotBlank()) TagChip(r.category)
                     if (r.type.isNotBlank()) TagChip(r.type, Palette.Amber)
                 }
@@ -93,7 +93,7 @@ fun ReactionsScreen(navigate: (Route) -> Unit = {}) {
         }
     }
     Column(Modifier.fillMaxSize()) {
-        ScreenHeader("反应方程式", "共 ${ChemData.reactions.size} 条 · 当前 ${filtered.size} 条 · 离子式全覆盖 · 每条可进精细 3D")
+        ScreenHeader("反应方程式", "共 ${ChemData.reactions.size} 条 · 当前 ${filtered.size} 条 · 含离子方程式 · 可打开 3D 装置")
         Box(Modifier.padding(horizontal = 20.dp)) {
             CapsuleSearch(query, { query = it }, "搜方程式 / 物质 / 描述")
         }
@@ -103,7 +103,7 @@ fun ReactionsScreen(navigate: (Route) -> Unit = {}) {
         CategoryCapsules(types, type, { type = it })
         Spacer(Modifier.height(12.dp))
         if (filtered.isEmpty()) {
-            EmptyState(if (ChemData.reactions.isEmpty()) "方程式数据加载中或暂无数据" else "没有符合条件的方程式")
+            EmptyState(if (ChemData.reactions.isEmpty()) "方程式加载中…" else "没有符合条件的方程式")
         } else {
             LazyColumn(
                 contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
@@ -125,10 +125,10 @@ fun FormulaCard(f: ChemFormula) {
     PressableCard(onClick = {}, corner = 20, contentPadding = PaddingValues(16.dp)) {
         Row(verticalAlignment = Alignment.Top) {
             Column(Modifier.weight(1f)) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalAlignment = Alignment.CenterVertically) {
+                WrapRow(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     if (f.category.isNotBlank()) TagChip(f.category)
-                    Text(f.name, color = Palette.TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    Text(f.name, color = Palette.TextMain, fontSize = 16.sp,
+                        fontWeight = FontWeight.Bold, maxLines = 2)
                 }
                 Spacer(Modifier.height(10.dp))
                 Box(
@@ -188,7 +188,7 @@ fun FormulasScreen() {
         CategoryCapsules(categories, category, { category = it })
         Spacer(Modifier.height(12.dp))
         if (filtered.isEmpty()) {
-            EmptyState(if (ChemData.formulas.isEmpty()) "公式数据加载中或暂无数据" else "没有符合条件的公式")
+            EmptyState(if (ChemData.formulas.isEmpty()) "公式加载中…" else "没有符合条件的公式")
         } else {
             LazyColumn(
                 contentPadding = PaddingValues(horizontal = 20.dp, vertical = 4.dp),
@@ -231,7 +231,7 @@ fun KnowledgeScreen() {
         }
         Spacer(Modifier.height(12.dp))
         if (ChemData.knowledge.isEmpty()) {
-            EmptyState("知识点数据加载中或暂无数据")
+            EmptyState("知识点加载中…")
             return@Column
         }
         if (searching) {

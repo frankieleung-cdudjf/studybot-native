@@ -70,7 +70,7 @@ fun ProcessDetailSection(
     steps: List<ProcessStepDetail>,
     activeStep: Int,
     onStepSelect: (Int) -> Unit,
-    subtitle: String = "仪器作用 · 步骤 · 产物 · 考场可能问题，点卡展开并同步 3D"
+    subtitle: String = "仪器作用 · 步骤 · 产物 · 考场可能问题，点开看详情"
 ) {
     if (steps.isEmpty()) return
     var expanded by remember { mutableStateOf(setOf(activeStep.coerceIn(0, steps.size - 1))) }
