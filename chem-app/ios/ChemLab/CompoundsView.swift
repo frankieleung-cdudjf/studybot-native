@@ -4,6 +4,17 @@ struct CompoundsView: View {
     @EnvironmentObject private var store: DataStore
     @State private var query: String
     @State private var category: String
+    @State private var subgroup: String = "全部单质"
+
+    /// 单质专区分组顺序（与 chem-data subgroup 字段一致）
+    private static let subgroupOrder = ["碱金属", "碱土金属", "过渡金属", "主族金属",
+                                        "类金属", "非金属气体", "卤素单质",
+                                        "非金属固体", "稀有气体"]
+    private var subgroups: [String] {
+        let present = Set(store.data.compounds
+            .filter { $0.category == "单质" }.map(\.subgroup))
+        return ["全部单质"] + Self.subgroupOrder.filter { present.contains($0) }
+    }
 
     init(initialQuery: String = "", initialCategory: String = "全部") {
         _query = State(initialValue: initialQuery)
@@ -20,14 +31,18 @@ struct CompoundsView: View {
 
     private var filtered: [Compound] {
         // 有关键词时按化学式/中文名/俗名相关性排序（与首页搜索同一套排名）
+        let base: [Compound]
         if !query.trimmingCharacters(in: .whitespaces).isEmpty {
-            return SubstanceSearch.search(query, in: store.data.compounds, limit: 400)
+            base = SubstanceSearch.search(query, in: store.data.compounds, limit: 400)
                 .map(\.compound)
                 .filter { category == "全部" || $0.category == category }
+        } else {
+            base = store.data.compounds.filter {
+                category == "全部" || $0.category == category
+            }
         }
-        return store.data.compounds.filter {
-            category == "全部" || $0.category == category
-        }
+        guard category == "单质", subgroup != "全部单质" else { return base }
+        return base.filter { $0.subgroup == subgroup }
     }
 
     var body: some View {
@@ -35,16 +50,19 @@ struct CompoundsView: View {
             LazyVStack(spacing: 14) {
                 CapsuleSearchField(placeholder: "搜化学式 / 中文名 / 俗名，如 H2SO4、硫酸、纯碱", text: $query)
                 ChipRow(options: categories, selection: $category)
+                if category == "单质" {
+                    ChipRow(options: subgroups, selection: $subgroup)
+                }
                 HStack {
                     Text(query.isEmpty && category == "全部"
                          ? "共 \(filtered.count) 种化合物"
                          : "找到 \(filtered.count) 种化合物")
                         .font(.footnote).foregroundStyle(.secondary)
                     Spacer()
-                    if !query.isEmpty || category != "全部" {
+                    if !query.isEmpty || category != "全部" || subgroup != "全部单质" {
                         Button("清除筛选") {
                             withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-                                query = ""; category = "全部"
+                                query = ""; category = "全部"; subgroup = "全部单质"
                             }
                         }
                         .font(.footnote.weight(.bold)).foregroundStyle(Theme.teal)
@@ -109,7 +127,9 @@ struct CompoundRow: View {
             }
             Spacer(minLength: 8)
             VStack(alignment: .trailing, spacing: 6) {
-                if !item.category.isEmpty { TagChip(text: item.category) }
+                if !item.subgroup.isEmpty {
+                    TagChip(text: item.subgroup)
+                } else if !item.category.isEmpty { TagChip(text: item.category) }
                 if item.molarMass > 0 {
                     Text("\(formatMass(item.molarMass)) g/mol")
                         .font(.footnote.weight(.semibold))

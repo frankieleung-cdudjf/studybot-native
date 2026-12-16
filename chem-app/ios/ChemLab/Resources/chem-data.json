@@ -49,7 +49,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "气相燃烧/燃料电池总反应以分子方程式表示，电极反应式另列",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "H₂ + CuO = Cu + H₂O",
@@ -57,7 +58,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "加热固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Na + 2H₂O = 2NaOH + H₂↑",
@@ -65,7 +67,8 @@
      "ionic": "2Na + 2H₂O = 2Na⁺ + 2OH⁻ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "浮熔游响红，生成氢氧化钠与氢气"
+     "note": "浮熔游响红，生成氢氧化钠与氢气",
+     "heat": ""
     },
     {
      "equation": "Mg + 2HCl = MgCl₂ + H₂↑",
@@ -73,7 +76,8 @@
      "ionic": "Mg + 2H⁺ = Mg²⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "剧烈气泡，速率快于铁锌"
+     "note": "剧烈气泡，速率快于铁锌",
+     "heat": ""
     },
     {
      "equation": "2Al + 6HCl = 2AlCl₃ + 3H₂↑",
@@ -81,7 +85,8 @@
      "ionic": "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "气泡产生，氧化膜除去后加速"
+     "note": "气泡产生，氧化膜除去后加速",
+     "heat": ""
     },
     {
      "equation": "2Al + 2NaOH + 2H₂O = 2NaAlO₂ + 3H₂↑",
@@ -89,7 +94,8 @@
      "ionic": "2Al + 2OH⁻ + 2H₂O = 2AlO₂⁻ + 3H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "铝溶于强碱放氢气，两性金属证据"
+     "note": "铝溶于强碱放氢气，两性金属证据",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -191,7 +197,9 @@
      "2Al + 6HCl = 2AlCl₃ + 3H₂↑",
      "2Al + 2NaOH + 2H₂O = 2NaAlO₂ + 3H₂↑"
     ]
-   }
+   },
+   "subgroup": "非金属气体",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0002",
@@ -241,7 +249,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "固体/分子受热分解，以分子方程式表示，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2H₂O₂ = 2H₂O + O₂↑",
@@ -249,7 +258,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "固体/分子受热或催化分解，以分子方程式表示，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "4Na + O₂ = 2Na₂O",
@@ -257,7 +267,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "钠切面迅速变暗生成白色氧化钠"
+     "note": "钠切面迅速变暗生成白色氧化钠",
+     "heat": ""
     },
     {
      "equation": "2Na + O₂ = Na₂O₂",
@@ -265,7 +276,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "钠剧烈燃烧黄色火焰生成淡黄色过氧化钠"
+     "note": "钠剧烈燃烧黄色火焰生成淡黄色过氧化钠",
+     "heat": ""
     },
     {
      "equation": "2Na₂O₂ + 2H₂O = 4NaOH + O₂↑",
@@ -273,7 +285,8 @@
      "ionic": "2Na₂O₂ + 2H₂O = 4Na⁺ + 4OH⁻ + O₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "过氧化钠与水放氧气，呼吸面具供氧"
+     "note": "过氧化钠与水放氧气，呼吸面具供氧",
+     "heat": ""
     },
     {
      "equation": "2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂",
@@ -281,7 +294,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "固气/固固氧化物化合反应，无水溶液介质，不写离子方程式",
-     "note": "潜艇供氧原理，吸收二氧化碳放氧气"
+     "note": "潜艇供氧原理，吸收二氧化碳放氧气",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -415,7 +429,11 @@
      "2Na₂O₂ + 2H₂O = 4NaOH + O₂↑",
      "2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂"
     ]
-   }
+   },
+   "subgroup": "非金属气体",
+   "allotropeIds": [
+    "cmp-0025"
+   ]
   },
   {
    "id": "cmp-0003",
@@ -455,16 +473,17 @@
     "高温高压催化剂下与氢气合成氨"
    ],
    "preparation": "工业：分离液态空气；实验室：加热亚硝酸铵溶液或空气除氧",
-   "test": "按特征反应检验（见反应方程式与考点）",
+   "test": "常温无特征检验法；可由镁在氮气中燃烧生成氮化镁、遇水放氨气（使湿润红色石蕊试纸变蓝）间接检验",
    "storage": "密封干燥保存于阴凉处",
    "reactionDetails": [
     {
      "equation": "N₂ + 3H₂ ⇌ 2NH₃",
-     "cond": "高温、高压、Fe",
+     "cond": "高温、高压、Fe催化剂",
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "N₂ + O₂ = 2NO",
@@ -472,7 +491,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "气相放电反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "3Mg + N₂ = Mg₃N₂",
@@ -480,7 +500,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "镁在氮气中燃烧生成氮化镁"
+     "note": "镁在氮气中燃烧生成氮化镁",
+     "heat": ""
     },
     {
      "equation": "2NH₃ + 3Cl₂ = N₂ + 6HCl",
@@ -488,7 +509,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "气体间反应，非水溶液离子反应，不写离子方程式",
-     "note": "氯气泄漏氨气检验白烟"
+     "note": "氯气泄漏氨气检验白烟",
+     "heat": ""
     },
     {
      "equation": "8NH₃ + 3Cl₂ = N₂ + 6NH₄Cl",
@@ -496,7 +518,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "气体间反应，非水溶液离子反应，不写离子方程式",
-     "note": "过量氨气与氯气白烟"
+     "note": "过量氨气与氯气白烟",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -538,7 +561,9 @@
      "2NH₃ + 3Cl₂ = N₂ + 6HCl",
      "8NH₃ + 3Cl₂ = N₂ + 6NH₄Cl"
     ]
-   }
+   },
+   "subgroup": "非金属气体",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0004",
@@ -567,7 +592,7 @@
    "physical": {
     "state": "气体",
     "color": "黄绿色",
-    "odor": "见外观描述",
+    "odor": "刺激性气味",
     "solubility": "能溶于水（1体积水约溶2体积氯气），易溶于碱液",
     "meltingPoint": "-101",
     "boilingPoint": "-34",
@@ -580,7 +605,7 @@
    ],
    "preparation": "实验室：二氧化锰与浓盐酸加热，饱和食盐水除氯化氢、浓硫酸干燥、氢氧化钠溶液吸收尾气；工业：电解饱和食盐水",
    "test": "黄绿色；使湿润淀粉碘化钾试纸变蓝",
-   "storage": "密封保存，专柜管理，取用戴手套；密封保存，取用防腐蚀，远离皮肤眼睛",
+   "storage": "钢瓶密封保存于阴凉处，远离火源与还原剂，泄漏用碱液吸收",
    "reactionDetails": [
     {
      "equation": "MnO₂ + 4HCl = MnCl₂ + Cl₂↑ + 2H₂O",
@@ -588,7 +613,8 @@
      "ionic": "MnO₂ + 4H⁺ + 2Cl⁻ = Mn²⁺ + Cl₂↑ + 2H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Cl₂ + 2NaOH = NaCl + NaClO + H₂O",
@@ -596,7 +622,8 @@
      "ionic": "Cl₂ + 2OH⁻ = Cl⁻ + ClO⁻ + H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Fe + 3Cl₂ = 2FeCl₃",
@@ -604,7 +631,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "棕黄色烟生成氯化铁"
+     "note": "棕黄色烟生成氯化铁",
+     "heat": ""
     },
     {
      "equation": "2FeCl₂ + Cl₂ = 2FeCl₃",
@@ -612,7 +640,8 @@
      "ionic": "2Fe²⁺ + Cl₂ = 2Fe³⁺ + 2Cl⁻",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "溶液浅绿变黄色"
+     "note": "溶液浅绿变黄色",
+     "heat": ""
     },
     {
      "equation": "H₂ + Cl₂ = 2HCl",
@@ -620,7 +649,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "苍白色火焰瓶口白雾"
+     "note": "苍白色火焰瓶口白雾",
+     "heat": ""
     },
     {
      "equation": "Cl₂ + H₂O ⇌ HCl + HClO",
@@ -628,7 +658,8 @@
      "ionic": "Cl₂ + H₂O ⇌ H⁺ + Cl⁻ + HClO",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "氯水黄绿色漂白性"
+     "note": "氯水黄绿色漂白性",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -704,7 +735,9 @@
     "detailAsProduct": [
      "MnO₂ + 4HCl = MnCl₂ + Cl₂↑ + 2H₂O"
     ]
-   }
+   },
+   "subgroup": "卤素单质",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0005",
@@ -733,7 +766,7 @@
    "physical": {
     "state": "液体",
     "color": "深红棕色",
-    "odor": "见外观描述",
+    "odor": "刺激性气味",
     "solubility": "微溶于水（约3.5 g/100mL），易溶于有机溶剂",
     "meltingPoint": "-7.2",
     "boilingPoint": "58.8",
@@ -745,8 +778,8 @@
     "氧化性强于碘弱于氯，能氧化亚铁离子"
    ],
    "preparation": "海水提溴：氯气氧化溴离子后空气吹出、吸收、再氧化",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封水封保存于阴凉处，磨口玻璃塞",
+   "test": "深红棕色液体、蒸气红棕色；使淀粉碘化钾试纸变蓝；加入四氯化碳萃取后有机层呈橙红色",
+   "storage": "密封水封保存于阴凉处，用磨口玻璃塞（溴腐蚀橡胶）",
    "reactionDetails": [
     {
      "equation": "2NaBr + Cl₂ = 2NaCl + Br₂",
@@ -754,7 +787,8 @@
      "ionic": "2Br⁻ + Cl₂ = 2Cl⁻ + Br₂",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Br₂ + 2Fe²⁺ = 2Br⁻ + 2Fe³⁺",
@@ -762,7 +796,8 @@
      "ionic": "Br₂ + 2Fe²⁺ = 2Br⁻ + 2Fe³⁺",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2KI + Br₂ = 2KBr + I₂",
@@ -770,7 +805,8 @@
      "ionic": "2I⁻ + Br₂ = 2Br⁻ + I₂",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "溴氧化碘离子"
+     "note": "溴氧化碘离子",
+     "heat": ""
     },
     {
      "equation": "SO₂ + Br₂ + 2H₂O = H₂SO₄ + 2HBr",
@@ -778,7 +814,8 @@
      "ionic": "SO₂ + Br₂ + 2H₂O = SO₄²⁻ + 2Br⁻ + 4H⁺",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "溴水褪色二氧化硫还原性"
+     "note": "溴水褪色二氧化硫还原性",
+     "heat": ""
     },
     {
      "equation": "H₂S + Br₂ = 2HBr + S↓",
@@ -786,7 +823,8 @@
      "ionic": "H₂S + Br₂ = 2H⁺ + 2Br⁻ + S↓",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "溴水褪色析硫"
+     "note": "溴水褪色析硫",
+     "heat": ""
     },
     {
      "equation": "C₂H₄ + Br₂ = C₂H₄Br₂",
@@ -794,7 +832,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "有机分子反应（加成/取代/酯化/聚合/燃烧等）以分子方程式表示，无水溶液净离子反应",
-     "note": "乙烯使溴水褪色生成1,2-二溴乙烷"
+     "note": "乙烯使溴水褪色生成1,2-二溴乙烷",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -847,7 +886,9 @@
     "detailAsProduct": [
      "2NaBr + Cl₂ = 2NaCl + Br₂"
     ]
-   }
+   },
+   "subgroup": "卤素单质",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0006",
@@ -898,7 +939,8 @@
      "ionic": "I₂ + 2S₂O₃²⁻ = 2I⁻ + S₄O₆²⁻",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2KI + Cl₂ = 2KCl + I₂",
@@ -906,7 +948,8 @@
      "ionic": "2I⁻ + Cl₂ = 2Cl⁻ + I₂",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2KI + Br₂ = 2KBr + I₂",
@@ -914,7 +957,8 @@
      "ionic": "2I⁻ + Br₂ = 2Br⁻ + I₂",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "溴氧化碘离子"
+     "note": "溴氧化碘离子",
+     "heat": ""
     },
     {
      "equation": "2Fe³⁺ + 2I⁻ = 2Fe²⁺ + I₂",
@@ -922,7 +966,8 @@
      "ionic": "2Fe³⁺ + 2I⁻ = 2Fe²⁺ + I₂",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "铁离子氧化碘离子"
+     "note": "铁离子氧化碘离子",
+     "heat": ""
     },
     {
      "equation": "I₂ + H₂ ⇌ 2HI",
@@ -930,7 +975,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "卤素单质与氢气化合"
+     "note": "卤素单质与氢气化合",
+     "heat": ""
     },
     {
      "equation": "I₂ + 2NaOH = NaI + NaIO + H₂O",
@@ -938,7 +984,8 @@
      "ionic": "I₂ + 2OH⁻ = I⁻ + IO⁻ + H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "卤素与碱溶液反应（歧化）"
+     "note": "卤素与碱溶液反应（歧化）",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -979,7 +1026,9 @@
      "2KI + Br₂ = 2KBr + I₂",
      "2Fe³⁺ + 2I⁻ = 2Fe²⁺ + I₂"
     ]
-   }
+   },
+   "subgroup": "卤素单质",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0007",
@@ -988,7 +1037,7 @@
    "english": "Sulfur",
    "category": "单质",
    "molarMass": 32.06,
-   "appearance": "黄色固体，俗称硫黄",
+   "appearance": "黄色晶体（斜方硫，常温最稳定），俗称硫黄，熔点约 115 ℃",
    "properties": "不溶于水，微溶于酒精，易溶于二硫化碳；燃烧生成二氧化硫，有氧化性与还原性",
    "uses": "制硫酸、橡胶硫化、农药、火药",
    "hazards": "粉尘可燃，燃烧产物二氧化硫有毒",
@@ -1020,8 +1069,8 @@
     "燃烧生成二氧化硫，有氧化性与还原性"
    ],
    "preparation": "开采硫矿或石油脱硫回收",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封保存，专柜管理，取用戴手套",
+   "test": "黄色固体；燃烧生成有刺激性气味的二氧化硫，可使品红溶液褪色",
+   "storage": "密封阴凉保存，远离火源",
    "reactionDetails": [
     {
      "equation": "Fe + S = FeS",
@@ -1029,7 +1078,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "S + O₂ = SO₂",
@@ -1037,7 +1087,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Cu + S = Cu₂S",
@@ -1045,7 +1096,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2H₂S + SO₂ = 3S↓ + 2H₂O",
@@ -1053,7 +1105,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "气体间反应，非水溶液离子反应，不写离子方程式",
-     "note": "生成淡黄色硫沉淀"
+     "note": "生成淡黄色硫沉淀",
+     "heat": ""
     },
     {
      "equation": "H₂S + Br₂ = 2HBr + S↓",
@@ -1061,7 +1114,8 @@
      "ionic": "H₂S + Br₂ = 2H⁺ + 2Br⁻ + S↓",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "溴水褪色析硫"
+     "note": "溴水褪色析硫",
+     "heat": ""
     },
     {
      "equation": "S + H₂ ⇌ H₂S",
@@ -1069,7 +1123,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "硫与氢气化合"
+     "note": "硫与氢气化合",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1110,7 +1165,11 @@
      "2H₂S + SO₂ = 3S↓ + 2H₂O",
      "H₂S + Br₂ = 2HBr + S↓"
     ]
-   }
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0369"
+   ]
   },
   {
    "id": "cmp-0008",
@@ -1137,7 +1196,7 @@
    "physical": {
     "state": "固体",
     "color": "白色",
-    "odor": "无明显气味",
+    "odor": "大蒜样气味",
     "solubility": "不溶于水，易溶于二硫化碳",
     "meltingPoint": "44",
     "boilingPoint": "280",
@@ -1149,7 +1208,7 @@
     "在氧气中燃烧生成五氧化二磷"
    ],
    "preparation": "磷矿石与焦炭、二氧化硅高温电炉还原",
-   "test": "按特征反应检验（见反应方程式与考点）",
+   "test": "白色蜡状固体、着火点约 40 ℃；暗处与空气接触发磷光；燃烧生成五氧化二磷白色烟雾",
    "storage": "保存在水中隔绝空气，远离热源",
    "reactionDetails": [
     {
@@ -1158,7 +1217,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "白磷在不足量氧气中燃烧"
+     "note": "白磷在不足量氧气中燃烧",
+     "heat": ""
     },
     {
      "equation": "P₄ + 10Cl₂ = 4PCl₅",
@@ -1166,7 +1226,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "白磷在过量氯气中燃烧"
+     "note": "白磷在过量氯气中燃烧",
+     "heat": ""
     },
     {
      "equation": "P₄ + 5O₂ = 2P₂O₅",
@@ -1174,7 +1235,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "P₄ + 6Cl₂ = 4PCl₃",
@@ -1182,7 +1244,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "磷在氯气中燃烧生成三氯化磷"
+     "note": "磷在氯气中燃烧生成三氯化磷",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1209,7 +1272,12 @@
      "P₄ + 6Cl₂ = 4PCl₃"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0009",
+    "cmp-0370"
+   ]
   },
   {
    "id": "cmp-0009",
@@ -1247,9 +1315,9 @@
     "着火点约240℃，较稳定，不溶于水",
     "燃烧生成五氧化二磷"
    ],
-   "preparation": "工业冶炼/分离提纯得磷（红磷）（见性质与用途）",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封保存，取用防腐蚀，远离皮肤眼睛",
+   "preparation": "白磷在隔绝空气条件下加热（约 260 ℃）转化制得",
+   "test": "暗红色粉末；燃烧生成五氧化二磷白色烟雾，产物溶于水呈酸性",
+   "storage": "密封干燥保存，远离火源与氧化剂",
    "reactionDetails": [
     {
      "equation": "4P + 3O₂ = 2P₂O₃",
@@ -1257,7 +1325,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "红磷在不足量氧气中燃烧"
+     "note": "红磷在不足量氧气中燃烧",
+     "heat": ""
     },
     {
      "equation": "2P + 5Cl₂ = 2PCl₅",
@@ -1265,7 +1334,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "红磷在过量氯气中燃烧"
+     "note": "红磷在过量氯气中燃烧",
+     "heat": ""
     },
     {
      "equation": "4P + 5O₂ = 2P₂O₅",
@@ -1273,7 +1343,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2P + 3Cl₂ = 2PCl₃",
@@ -1281,7 +1352,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "磷在氯气中燃烧生成三氯化磷"
+     "note": "磷在氯气中燃烧生成三氯化磷",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1309,7 +1381,12 @@
      "2P + 3Cl₂ = 2PCl₃"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0008",
+    "cmp-0370"
+   ]
   },
   {
    "id": "cmp-0010",
@@ -1346,10 +1423,12 @@
     "notes": "无色透明晶体，硬度最大"
    },
    "chemicalPoints": [
-    "共价晶体，碳原子sp³杂化四面体网状结构，不导电，熔点极高"
+    "共价晶体，碳原子 sp³ 杂化四面体网状结构，不导电，熔点极高",
+    "常温化学性质稳定，高温燃烧生成二氧化碳",
+    "隔绝空气高温可转化为石墨"
    ],
-   "preparation": "工业冶炼/分离提纯得碳（金刚石）（见性质与用途）",
-   "test": "按特征反应检验（见反应方程式与考点）",
+   "preparation": "天然开采；工业以石墨为原料高温高压合成，或化学气相沉积生长",
+   "test": "无色透明、硬度最大；燃烧生成使澄清石灰水变浑浊的二氧化碳",
    "storage": "密封干燥保存于阴凉处",
    "reactionDetails": [
     {
@@ -1358,7 +1437,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Mg + CO₂ = 2MgO + C",
@@ -1366,7 +1446,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "镁在二氧化碳中继续燃烧生成黑色碳"
+     "note": "镁在二氧化碳中继续燃烧生成黑色碳",
+     "heat": ""
     },
     {
      "equation": "C + 2H₂SO₄ = CO₂↑ + 2SO₂↑ + 2H₂O",
@@ -1374,7 +1455,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "浓硫酸强氧化/脱水反应，非水溶液离子反应，不写离子方程式",
-     "note": "炭化后氧化产生混合气体"
+     "note": "炭化后氧化产生混合气体",
+     "heat": ""
     },
     {
      "equation": "SiO₂ + 2C = Si + 2CO↑",
@@ -1382,7 +1464,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": "工业制粗硅"
+     "note": "工业制粗硅",
+     "heat": ""
     },
     {
      "equation": "2C + O₂ = 2CO",
@@ -1390,7 +1473,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "碳不完全燃烧生成有毒一氧化碳"
+     "note": "碳不完全燃烧生成有毒一氧化碳",
+     "heat": ""
     },
     {
      "equation": "CO₂ + C = 2CO",
@@ -1398,7 +1482,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": "二氧化碳被碳还原吸热"
+     "note": "二氧化碳被碳还原吸热",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1439,7 +1524,14 @@
     "detailAsProduct": [
      "2Mg + CO₂ = 2MgO + C"
     ]
-   }
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0011",
+    "cmp-0371",
+    "cmp-0372",
+    "cmp-0373"
+   ]
   },
   {
    "id": "cmp-0011",
@@ -1476,11 +1568,13 @@
     "notes": "灰黑色固体，有金属光泽，质软"
    },
    "chemicalPoints": [
-    "层状结构，层内共价键、层间范德华力，导电导热，润滑性好"
+    "层状结构，层内共价键、层间范德华力，导电导热，润滑性好",
+    "常温稳定，高温燃烧生成二氧化碳或一氧化碳",
+    "能形成层间化合物"
    ],
-   "preparation": "工业冶炼/分离提纯得碳（石墨）（见性质与用途）",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封保存，取用防腐蚀，远离皮肤眼睛",
+   "preparation": "天然开采；工业由石油焦高温石墨化制得",
+   "test": "灰黑色、质软滑腻、能导电；燃烧生成二氧化碳",
+   "storage": "密封干燥保存",
    "reactionDetails": [
     {
      "equation": "C + O₂ = CO₂",
@@ -1488,7 +1582,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2C + O₂ = 2CO",
@@ -1496,7 +1591,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Mg + CO₂ = 2MgO + C",
@@ -1504,7 +1600,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "镁在二氧化碳中继续燃烧生成黑色碳"
+     "note": "镁在二氧化碳中继续燃烧生成黑色碳",
+     "heat": ""
     },
     {
      "equation": "C + 2H₂SO₄ = CO₂↑ + 2SO₂↑ + 2H₂O",
@@ -1512,7 +1609,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "浓硫酸强氧化/脱水反应，非水溶液离子反应，不写离子方程式",
-     "note": "炭化后氧化产生混合气体"
+     "note": "炭化后氧化产生混合气体",
+     "heat": ""
     },
     {
      "equation": "SiO₂ + 2C = Si + 2CO↑",
@@ -1520,7 +1618,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": "工业制粗硅"
+     "note": "工业制粗硅",
+     "heat": ""
     },
     {
      "equation": "CO₂ + C = 2CO",
@@ -1528,7 +1627,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": "二氧化碳被碳还原吸热"
+     "note": "二氧化碳被碳还原吸热",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1557,7 +1657,14 @@
     "detailAsProduct": [
      "2Mg + CO₂ = 2MgO + C"
     ]
-   }
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0010",
+    "cmp-0371",
+    "cmp-0372",
+    "cmp-0373"
+   ]
   },
   {
    "id": "cmp-0012",
@@ -1593,11 +1700,13 @@
     "notes": "灰黑色晶体，有金属光泽"
    },
    "chemicalPoints": [
-    "类金属，半导体，常温性质稳定，能与氢氟酸、强碱反应"
+    "类金属，半导体，常温性质稳定",
+    "能与氢氟酸、强碱反应放氢气",
+    "高温与氧气、氯气化合"
    ],
    "preparation": "二氧化硅与焦炭高温还原得粗硅，再提纯",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封保存，取用防腐蚀，远离皮肤眼睛",
+   "test": "灰黑色晶体、有金属光泽；半导体导电性随温度升高而增强",
+   "storage": "密封干燥保存",
    "reactionDetails": [
     {
      "equation": "SiO₂ + 2C = Si + 2CO↑",
@@ -1605,7 +1714,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Si + 2NaOH + H₂O = Na₂SiO₃ + 2H₂↑",
@@ -1613,7 +1723,8 @@
      "ionic": "Si + 2OH⁻ + H₂O = SiO₃²⁻ + 2H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "3Si + 18HF + 4HNO₃ = 3H₂SiF₆ + 4NO↑ + 8H₂O",
@@ -1621,7 +1732,8 @@
      "ionic": "3Si + 18HF + 4NO₃⁻ = 2H⁺ + 3SiF₆²⁻ + 4NO↑ + 8H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "硅溶于氢氟酸与硝酸混合酸"
+     "note": "硅溶于氢氟酸与硝酸混合酸",
+     "heat": ""
     },
     {
      "equation": "Si + O₂ = SiO₂",
@@ -1629,7 +1741,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "硅在氧气中加热氧化"
+     "note": "硅在氧气中加热氧化",
+     "heat": ""
     },
     {
      "equation": "Si + 2Cl₂ = SiCl₄",
@@ -1637,7 +1750,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "硅与氯气化合"
+     "note": "硅与氯气化合",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1671,7 +1785,9 @@
     "detailAsProduct": [
      "SiO₂ + 2C = Si + 2CO↑"
     ]
-   }
+   },
+   "subgroup": "类金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0013",
@@ -1723,7 +1839,8 @@
      "ionic": "2Na + 2H₂O = 2Na⁺ + 2OH⁻ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Na + O₂ = Na₂O₂",
@@ -1731,7 +1848,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "4Na + O₂ = 2Na₂O",
@@ -1739,7 +1857,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "钠切面迅速变暗生成白色氧化钠"
+     "note": "钠切面迅速变暗生成白色氧化钠",
+     "heat": ""
     },
     {
      "equation": "2NaCl = 2Na + Cl₂↑",
@@ -1747,7 +1866,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "熔融盐/熔融氧化物/熔融碱反应，无水溶液，不写离子方程式（电极反应式另列）",
-     "note": "电解熔融氯化钠制钠"
+     "note": "电解熔融氯化钠制钠",
+     "heat": ""
     },
     {
      "equation": "2C₂H₆O + 2Na = 2C₂H₅ONa + H₂↑",
@@ -1755,7 +1875,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "有机分子反应（加成/取代/酯化/聚合/燃烧等）以分子方程式表示，无水溶液净离子反应",
-     "note": "乙醇与钠气泡慢于水"
+     "note": "乙醇与钠气泡慢于水",
+     "heat": ""
     },
     {
      "equation": "2Na + 2HCl = 2NaCl + H₂↑",
@@ -1763,7 +1884,8 @@
      "ionic": "2Na + 2H⁺ = 2Na⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "钠与盐酸剧烈反应爆炸风险"
+     "note": "钠与盐酸剧烈反应爆炸风险",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1806,7 +1928,9 @@
     "detailAsProduct": [
      "2NaCl = 2Na + Cl₂↑"
     ]
-   }
+   },
+   "subgroup": "碱金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0014",
@@ -1848,7 +1972,7 @@
     "能在二氧化碳中燃烧"
    ],
    "preparation": "电解熔融氯化镁（海水提镁）",
-   "test": "按特征反应检验（见反应方程式与考点）",
+   "test": "银白色轻金属；燃烧发出耀眼白光，生成白色氧化镁",
    "storage": "密封阴凉保存，远离火源与氧化剂",
    "reactionDetails": [
     {
@@ -1857,7 +1981,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Mg + 2HCl = MgCl₂ + H₂↑",
@@ -1865,7 +1990,8 @@
      "ionic": "Mg + 2H⁺ = Mg²⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Mg + O₂ = 2MgO",
@@ -1873,7 +1999,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "耀眼白光生成白色粉末，照明弹原理"
+     "note": "耀眼白光生成白色粉末，照明弹原理",
+     "heat": ""
     },
     {
      "equation": "3Mg + N₂ = Mg₃N₂",
@@ -1881,7 +2008,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "镁在氮气中燃烧生成氮化镁"
+     "note": "镁在氮气中燃烧生成氮化镁",
+     "heat": ""
     },
     {
      "equation": "MgCl₂ = Mg + Cl₂↑",
@@ -1889,7 +2017,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "熔融盐/熔融氧化物/熔融碱反应，无水溶液，不写离子方程式（电极反应式另列）",
-     "note": "电解氯化镁制镁"
+     "note": "电解氯化镁制镁",
+     "heat": ""
     },
     {
      "equation": "Mg + H₂SO₄ = MgSO₄ + H₂↑",
@@ -1897,7 +2026,8 @@
      "ionic": "Mg + 2H⁺ = Mg²⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "镁与稀硫酸气泡生成氢气"
+     "note": "镁与稀硫酸气泡生成氢气",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -1942,7 +2072,9 @@
     "detailAsProduct": [
      "MgCl₂ = Mg + Cl₂↑"
     ]
-   }
+   },
+   "subgroup": "碱土金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0015",
@@ -1983,7 +2115,7 @@
     "既能与酸也能与强碱反应放氢气，两性金属"
    ],
    "preparation": "电解熔融氧化铝（冰晶石助熔）",
-   "test": "按特征反应检验（见反应方程式与考点）",
+   "test": "银白色轻金属；既溶于盐酸又溶于氢氧化钠溶液并放出氢气（两性）",
    "storage": "密封阴凉保存，远离火源与氧化剂",
    "reactionDetails": [
     {
@@ -1992,7 +2124,8 @@
      "ionic": "2Al + 2OH⁻ + 2H₂O = 2AlO₂⁻ + 3H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Al + Fe₂O₃ = Al₂O₃ + 2Fe",
@@ -2000,7 +2133,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "高温固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Al + 6HCl = 2AlCl₃ + 3H₂↑",
@@ -2008,7 +2142,8 @@
      "ionic": "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "气泡产生，氧化膜除去后加速"
+     "note": "气泡产生，氧化膜除去后加速",
+     "heat": ""
     },
     {
      "equation": "2Al₂O₃ = 4Al + 3O₂↑",
@@ -2016,7 +2151,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "熔融盐/熔融氧化物/熔融碱反应，无水溶液，不写离子方程式（电极反应式另列）",
-     "note": "电解氧化铝制铝"
+     "note": "电解氧化铝制铝",
+     "heat": ""
     },
     {
      "equation": "2Al + 3H₂SO₄ = Al₂(SO₄)₃ + 3H₂↑",
@@ -2024,7 +2160,8 @@
      "ionic": "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "铝与稀硫酸气泡生成硫酸铝"
+     "note": "铝与稀硫酸气泡生成硫酸铝",
+     "heat": ""
     },
     {
      "equation": "2Al + 3CuSO₄ = Al₂(SO₄)₃ + 3Cu",
@@ -2032,7 +2169,8 @@
      "ionic": "2Al + 3Cu²⁺ = 2Al³⁺ + 3Cu",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "铝置换铜溶液蓝色变无色"
+     "note": "铝置换铜溶液蓝色变无色",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -2077,7 +2215,9 @@
     "detailAsProduct": [
      "2Al₂O₃ = 4Al + 3O₂↑"
     ]
-   }
+   },
+   "subgroup": "主族金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0016",
@@ -2128,7 +2268,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Fe + CuSO₄ = FeSO₄ + Cu",
@@ -2136,7 +2277,8 @@
      "ionic": "Fe + Cu²⁺ = Fe²⁺ + Cu",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Fe + 3Cl₂ = 2FeCl₃",
@@ -2144,7 +2286,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Al + Fe₂O₃ = Al₂O₃ + 2Fe",
@@ -2152,7 +2295,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "熔融盐/熔融氧化物/熔融碱反应，无水溶液，不写离子方程式（电极反应式另列）",
-     "note": "铝热反应火花四溅生成熔融铁"
+     "note": "铝热反应火花四溅生成熔融铁",
+     "heat": ""
     },
     {
      "equation": "Fe + 2HCl = FeCl₂ + H₂↑",
@@ -2160,7 +2304,8 @@
      "ionic": "Fe + 2H⁺ = Fe²⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "气泡，溶液浅绿色"
+     "note": "气泡，溶液浅绿色",
+     "heat": ""
     },
     {
      "equation": "Fe + S = FeS",
@@ -2168,7 +2313,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "生成黑色硫化亚铁"
+     "note": "生成黑色硫化亚铁",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -2225,7 +2371,9 @@
     "detailAsProduct": [
      "2Al + Fe₂O₃ = Al₂O₃ + 2Fe"
     ]
-   }
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0017",
@@ -2269,7 +2417,7 @@
    ],
    "preparation": "火法冶炼/湿法炼铜（铁置换硫酸铜），电解精炼",
    "test": "焰色绿色",
-   "storage": "密封保存，专柜管理，取用戴手套",
+   "storage": "密封干燥保存，防潮防氧化",
    "reactionDetails": [
     {
      "equation": "Cu + 2H₂SO₄ = CuSO₄ + SO₂↑ + 2H₂O",
@@ -2277,7 +2425,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "浓硫酸强氧化/脱水反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "3Cu + 8HNO₃ = 3Cu(NO₃)₂ + 2NO↑ + 4H₂O",
@@ -2285,7 +2434,8 @@
      "ionic": "3Cu + 8H⁺ + 2NO₃⁻ = 3Cu²⁺ + 2NO↑ + 4H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Fe + CuSO₄ = FeSO₄ + Cu",
@@ -2293,7 +2443,8 @@
      "ionic": "Fe + Cu²⁺ = Fe²⁺ + Cu",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "铁表面析出红色铜，溶液蓝色变浅绿"
+     "note": "铁表面析出红色铜，溶液蓝色变浅绿",
+     "heat": ""
     },
     {
      "equation": "2FeCl₃ + Cu = 2FeCl₂ + CuCl₂",
@@ -2301,7 +2452,8 @@
      "ionic": "2Fe³⁺ + Cu = 2Fe²⁺ + Cu²⁺",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "腐蚀铜制电路板"
+     "note": "腐蚀铜制电路板",
+     "heat": ""
     },
     {
      "equation": "H₂ + CuO = Cu + H₂O",
@@ -2309,7 +2461,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "加热固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": "黑色变红色试管口水珠"
+     "note": "黑色变红色试管口水珠",
+     "heat": ""
     },
     {
      "equation": "CO + CuO = Cu + CO₂",
@@ -2317,7 +2470,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "加热固相/气相反应，非水溶液离子反应，不写离子方程式",
-     "note": "黑色变红色气体使石灰水浑浊"
+     "note": "黑色变红色气体使石灰水浑浊",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -2387,7 +2541,9 @@
      "H₂ + CuO = Cu + H₂O",
      "CO + CuO = Cu + CO₂"
     ]
-   }
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0018",
@@ -2429,8 +2585,8 @@
     "能与强碱反应"
    ],
    "preparation": "碳还原氧化锌或电解硫酸锌溶液",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封阴凉保存，远离火源与氧化剂；密封保存，专柜管理，取用戴手套",
+   "test": "蓝白色金属；与稀硫酸反应平稳放出氢气（实验室制氢气）",
+   "storage": "密封阴凉干燥保存，远离酸与火源",
    "reactionDetails": [
     {
      "equation": "Zn + H₂SO₄ = ZnSO₄ + H₂↑",
@@ -2438,7 +2594,8 @@
      "ionic": "Zn + 2H⁺ = Zn²⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Zn + 2NaOH = Na₂ZnO₂ + H₂↑",
@@ -2446,7 +2603,8 @@
      "ionic": "Zn + 2OH⁻ = ZnO₂²⁻ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Zn + CuSO₄ = ZnSO₄ + Cu",
@@ -2454,7 +2612,8 @@
      "ionic": "Zn + Cu²⁺ = Zn²⁺ + Cu",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "锌表面析铜溶液蓝色变无色"
+     "note": "锌表面析铜溶液蓝色变无色",
+     "heat": ""
     },
     {
      "equation": "Zn + Cu²⁺ = Zn²⁺ + Cu",
@@ -2462,7 +2621,8 @@
      "ionic": "Zn + Cu²⁺ = Zn²⁺ + Cu",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "锌置换铜离子原电池反应"
+     "note": "锌置换铜离子原电池反应",
+     "heat": ""
     },
     {
      "equation": "Zn = Zn²⁺ + 2e⁻",
@@ -2470,7 +2630,8 @@
      "ionic": "Zn = Zn²⁺ + 2e⁻",
      "ionicApplicable": true,
      "ionicNote": "电极反应式",
-     "note": "锌负极失电子溶解"
+     "note": "锌负极失电子溶解",
+     "heat": ""
     },
     {
      "equation": "Zn + 2HCl = ZnCl₂ + H₂↑",
@@ -2478,7 +2639,8 @@
      "ionic": "Zn + 2H⁺ = Zn²⁺ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "锌与稀盐酸气泡生成氢气"
+     "note": "锌与稀盐酸气泡生成氢气",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -2527,7 +2689,9 @@
      "Zn + 2HCl = ZnCl₂ + H₂↑"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0019",
@@ -2569,8 +2733,8 @@
     "表面硫化变黑"
    ],
    "preparation": "电解精炼或氰化法浸出后锌置换",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封保存，取用防腐蚀，远离皮肤眼睛",
+   "test": "银白色金属；溶于稀硝酸，所得溶液加盐酸生成白色氯化银沉淀",
+   "storage": "密封干燥保存，远离含硫物质防变黑",
    "reactionDetails": [
     {
      "equation": "3Ag + 4HNO₃ = 3AgNO₃ + NO↑ + 2H₂O",
@@ -2578,7 +2742,8 @@
      "ionic": "3Ag + 4H⁺ + NO₃⁻ = 3Ag⁺ + NO↑ + 2H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "Ag⁺ + Cl⁻ = AgCl↓",
@@ -2586,7 +2751,8 @@
      "ionic": "Ag⁺ + Cl⁻ = AgCl↓",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "4AgNO₃ + 2H₂O = 4Ag + O₂↑ + 4HNO₃",
@@ -2594,7 +2760,8 @@
      "ionic": "4Ag⁺ + 2H₂O = 4Ag + O₂↑ + 4H⁺",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "电解硝酸银溶液"
+     "note": "电解硝酸银溶液",
+     "heat": ""
     },
     {
      "equation": "Cu + 2AgNO₃ = Cu(NO₃)₂ + 2Ag",
@@ -2602,7 +2769,8 @@
      "ionic": "Cu + 2Ag⁺ = Cu²⁺ + 2Ag",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "铜置换银溶液变蓝银白色析出"
+     "note": "铜置换银溶液变蓝银白色析出",
+     "heat": ""
     },
     {
      "equation": "Zn + 2AgNO₃ = Zn(NO₃)₂ + 2Ag",
@@ -2610,7 +2778,8 @@
      "ionic": "Zn + 2Ag⁺ = Zn²⁺ + 2Ag",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "锌置换银"
+     "note": "锌置换银",
+     "heat": ""
     },
     {
      "equation": "Mg + 2AgNO₃ = Mg(NO₃)₂ + 2Ag",
@@ -2618,7 +2787,8 @@
      "ionic": "Mg + 2Ag⁺ = Mg²⁺ + 2Ag",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "镁置换银"
+     "note": "镁置换银",
+     "heat": ""
     }
    ],
    "noTypicalReactionNote": "",
@@ -2663,7 +2833,9 @@
      "Zn + 2AgNO₃ = Zn(NO₃)₂ + 2Ag",
      "Mg + 2AgNO₃ = Mg(NO₃)₂ + 2Ag"
     ]
-   }
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0020",
@@ -2684,7 +2856,10 @@
    "relatedReactions": [
     "2K + 2H₂O = 2KOH + H₂↑",
     "K + O₂ = KO₂",
-    "2K + Cl₂ = 2KCl"
+    "2K + Cl₂ = 2KCl",
+    "4K + O₂ = 2K₂O",
+    "2K + 2HCl = 2KCl + H₂↑",
+    "2K + S = K₂S"
    ],
    "physical": {
     "state": "固体",
@@ -2710,7 +2885,8 @@
      "ionic": "2K + 2H₂O = 2K⁺ + 2OH⁻ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "K + O₂ = KO₂",
@@ -2718,7 +2894,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "金属与氧气反应"
+     "note": "金属与氧气反应",
+     "heat": ""
     },
     {
      "equation": "2K + Cl₂ = 2KCl",
@@ -2726,7 +2903,35 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "金属在氯气中燃烧"
+     "note": "金属在氯气中燃烧",
+     "heat": ""
+    },
+    {
+     "equation": "4K + O₂ = 2K₂O",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "常温氧化生成氧化钾，切面迅速变暗",
+     "heat": "放热"
+    },
+    {
+     "equation": "2K + 2HCl = 2KCl + H₂↑",
+     "cond": "",
+     "ionic": "2K + 2H⁺ = 2K⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与酸爆炸式放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "2K + S = K₂S",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硫化合生成硫化钾",
+     "heat": "放热"
     }
    ],
    "noTypicalReactionNote": "",
@@ -2754,7 +2959,9 @@
      "2K + Cl₂ = 2KCl"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "碱金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0021",
@@ -2775,7 +2982,10 @@
    "relatedReactions": [
     "Ca + 2H₂O = Ca(OH)₂ + H₂↑",
     "2Ca + O₂ = 2CaO",
-    "Ca + Cl₂ = CaCl₂"
+    "Ca + Cl₂ = CaCl₂",
+    "Ca + 2HCl = CaCl₂ + H₂↑",
+    "Ca + 2C = CaC₂",
+    "3Ca + N₂ = Ca₃N₂"
    ],
    "physical": {
     "state": "固体",
@@ -2801,7 +3011,8 @@
      "ionic": "Ca + 2H₂O = Ca²⁺ + 2OH⁻ + H₂↑",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Ca + O₂ = 2CaO",
@@ -2809,7 +3020,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "金属与氧气反应"
+     "note": "金属与氧气反应",
+     "heat": ""
     },
     {
      "equation": "Ca + Cl₂ = CaCl₂",
@@ -2817,7 +3029,35 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "燃烧反应（气相/固气），非水溶液离子反应，不写离子方程式",
-     "note": "金属在氯气中燃烧"
+     "note": "金属在氯气中燃烧",
+     "heat": ""
+    },
+    {
+     "equation": "Ca + 2HCl = CaCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Ca + 2H⁺ = Ca²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与酸剧烈放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ca + 2C = CaC₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与焦炭高温生成电石（碳化钙）",
+     "heat": "吸热"
+    },
+    {
+     "equation": "3Ca + N₂ = Ca₃N₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热与氮气化合生成氮化钙",
+     "heat": "放热"
     }
    ],
    "noTypicalReactionNote": "",
@@ -2845,7 +3085,9 @@
      "Ca + Cl₂ = CaCl₂"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "碱土金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0022",
@@ -2866,10 +3108,13 @@
    "relatedReactions": [
     "Hg + S = HgS",
     "2Hg + O₂ = 2HgO",
-    "3Hg + 8HNO₃ = 3Hg(NO₃)₂ + 2NO↑ + 4H₂O"
+    "3Hg + 8HNO₃ = 3Hg(NO₃)₂ + 2NO↑ + 4H₂O",
+    "Hg + Cl₂ = HgCl₂",
+    "Hg + 2H₂SO₄ = HgSO₄ + SO₂↑ + 2H₂O",
+    "2HgO = 2Hg + O₂↑"
    ],
    "physical": {
-    "state": "固体",
+    "state": "液体",
     "color": "银白色",
     "odor": "无明显气味",
     "solubility": "不溶于水与稀酸",
@@ -2884,7 +3129,7 @@
    ],
    "preparation": "辰砂（硫化汞）加热分解",
    "test": "银白色液态金属，密度大",
-   "storage": "密封保存，洒落用硫粉覆盖收集",
+   "storage": "密封保存于厚壁容器中；洒落用硫粉覆盖收集，严禁倒入下水道",
    "reactionDetails": [
     {
      "equation": "Hg + S = HgS",
@@ -2892,7 +3137,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "2Hg + O₂ = 2HgO",
@@ -2900,7 +3146,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "汞加热氧化生成氧化汞"
+     "note": "汞加热氧化生成氧化汞",
+     "heat": ""
     },
     {
      "equation": "3Hg + 8HNO₃ = 3Hg(NO₃)₂ + 2NO↑ + 4H₂O",
@@ -2908,7 +3155,35 @@
      "ionic": "3Hg + 8H⁺ + 2NO₃⁻ = 3Hg²⁺ + 2NO↑ + 4H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "汞与稀硝酸反应"
+     "note": "汞与稀硝酸反应",
+     "heat": ""
+    },
+    {
+     "equation": "Hg + Cl₂ = HgCl₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成氯化汞（升汞，剧毒）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Hg + 2H₂SO₄ = HgSO₄ + SO₂↑ + 2H₂O",
+     "cond": "浓H₂SO₄、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硫酸强氧化体系，不写离子方程式",
+     "note": "热浓硫酸氧化汞生成硫酸汞",
+     "heat": "放热"
+    },
+    {
+     "equation": "2HgO = 2Hg + O₂↑",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氧化汞加热分解（拉瓦锡测定空气成分实验）",
+     "heat": "吸热"
     }
    ],
    "noTypicalReactionNote": "",
@@ -2933,7 +3208,9 @@
      "3Hg + 8HNO₃ = 3Hg(NO₃)₂ + 2NO↑ + 4H₂O"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0023",
@@ -2954,12 +3231,15 @@
    "relatedReactions": [
     "2F₂ + 2H₂O = 4HF + O₂",
     "F₂ + H₂ = 2HF",
-    "2F₂ + 4NaOH = 4NaF + O₂↑ + 2H₂O"
+    "2F₂ + 4NaOH = 4NaF + O₂↑ + 2H₂O",
+    "2Na + F₂ = 2NaF",
+    "Si + 2F₂ = SiF₄",
+    "S + 3F₂ = SF₆"
    ],
    "physical": {
     "state": "气体",
-    "color": "黄绿色",
-    "odor": "见外观描述",
+    "color": "淡黄绿色",
+    "odor": "刺激性气味",
     "solubility": "与水剧烈反应",
     "meltingPoint": "-220",
     "boilingPoint": "-188",
@@ -2971,8 +3251,8 @@
     "与几乎所有元素化合"
    ],
    "preparation": "电解熔融氟化氢钾",
-   "test": "按特征反应检验（见反应方程式与考点）",
-   "storage": "密封保存，专柜管理，取用戴手套；密封保存，取用防腐蚀，远离皮肤眼睛",
+   "test": "淡黄绿色气体；与水剧烈反应放出氧气；使湿润淀粉碘化钾试纸变蓝",
+   "storage": "特制钢瓶密封保存，专柜管理，严格隔绝水与有机物",
    "reactionDetails": [
     {
      "equation": "2F₂ + 2H₂O = 4HF + O₂",
@@ -2980,7 +3260,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "无强电解质电离参与的净离子反应（弱电解质/难溶物/气体分子反应），以分子方程式表示",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "F₂ + H₂ = 2HF",
@@ -2988,7 +3269,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "单质间气相/固相反应，非水溶液离子反应，不写离子方程式",
-     "note": "卤素单质与氢气化合"
+     "note": "卤素单质与氢气化合",
+     "heat": ""
     },
     {
      "equation": "2F₂ + 4NaOH = 4NaF + O₂↑ + 2H₂O",
@@ -2996,7 +3278,35 @@
      "ionic": "2F₂ + 4OH⁻ = 4F⁻ + O₂↑ + 2H₂O",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": "氟气与水剧烈反应"
+     "note": "氟气与水剧烈反应",
+     "heat": ""
+    },
+    {
+     "equation": "2Na + F₂ = 2NaF",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与钠常温剧烈化合生成氟化钠",
+     "heat": "放热"
+    },
+    {
+     "equation": "Si + 2F₂ = SiF₄",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硅常温化合生成四氟化硅（氟气腐蚀玻璃的原理）",
+     "heat": "放热"
+    },
+    {
+     "equation": "S + 3F₂ = SF₆",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硫化合生成六氟化硫（绝缘气体）",
+     "heat": "放热"
     }
    ],
    "noTypicalReactionNote": "",
@@ -3022,7 +3332,9 @@
      "2F₂ + 4NaOH = 4NaF + O₂↑ + 2H₂O"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "卤素单质",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0024",
@@ -3052,10 +3364,11 @@
     "notes": "无色无味气体"
    },
    "chemicalPoints": [
-    "惰性气体，密度小，化学性质极不活泼，液氦温度极低"
+    "稀有气体，化学性质极不活泼，无稳定化合物",
+    "液氦温度极低（-269 ℃），作低温冷却剂"
    ],
    "preparation": "天然气分离提纯",
-   "test": "按特征反应检验（见反应方程式与考点）",
+   "test": "无色无味、密度小；光谱检验（特征谱线）；不助燃、不燃烧",
    "storage": "密封干燥保存于阴凉处",
    "reactionDetails": [],
    "noTypicalReactionNote": "稀有气体化学性质极不活泼，高中阶段无典型化学反应",
@@ -3076,7 +3389,9 @@
     "experimentIds": [],
     "detailAsReactant": [],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "稀有气体",
+   "allotropeIds": []
   },
   {
    "id": "cmp-0025",
@@ -3097,12 +3412,15 @@
    "relatedReactions": [
     "O₃ + NO = NO₂ + O₂",
     "2O₃ = 3O₂",
-    "O₃ + 2KI + H₂O = 2KOH + I₂ + O₂"
+    "O₃ + 2KI + H₂O = 2KOH + I₂ + O₂",
+    "2Ag + O₃ = Ag₂O + O₂",
+    "O₃ + H₂S = S↓ + H₂O + O₂",
+    "3O₂ = 2O₃"
    ],
    "physical": {
     "state": "气体",
     "color": "淡蓝色",
-    "odor": "见外观描述",
+    "odor": "鱼腥味",
     "solubility": "比氧气易溶于水",
     "meltingPoint": "-193",
     "boilingPoint": "-112",
@@ -3115,7 +3433,7 @@
    ],
    "preparation": "氧气高压放电（臭氧发生器）",
    "test": "使湿润淀粉碘化钾试纸变蓝（氧化性强于氧气）",
-   "storage": "密封保存，取用防腐蚀，远离皮肤眼睛",
+   "storage": "现制现用，低温密封保存（常温易分解为氧气）",
    "reactionDetails": [
     {
      "equation": "O₃ + NO = NO₂ + O₂",
@@ -3123,7 +3441,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "无强电解质电离参与的净离子反应（弱电解质/难溶物/气体分子反应），以分子方程式表示",
-     "note": "臭氧氧化一氧化氮"
+     "note": "臭氧氧化一氧化氮",
+     "heat": ""
     },
     {
      "equation": "2O₃ = 3O₂",
@@ -3131,7 +3450,8 @@
      "ionic": "",
      "ionicApplicable": false,
      "ionicNote": "固体/分子受热或催化分解，以分子方程式表示，不写离子方程式",
-     "note": ""
+     "note": "",
+     "heat": ""
     },
     {
      "equation": "O₃ + 2KI + H₂O = 2KOH + I₂ + O₂",
@@ -3139,7 +3459,35 @@
      "ionic": "O₃ + 2I⁻ + H₂O = 2OH⁻ + I₂ + O₂",
      "ionicApplicable": true,
      "ionicNote": "",
-     "note": ""
+     "note": "",
+     "heat": ""
+    },
+    {
+     "equation": "2Ag + O₃ = Ag₂O + O₂",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "使银表面变黑（氧化性强于氧气）",
+     "heat": "放热"
+    },
+    {
+     "equation": "O₃ + H₂S = S↓ + H₂O + O₂",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氧化硫化氢析出硫单质",
+     "heat": "放热"
+    },
+    {
+     "equation": "3O₂ = 2O₃",
+     "cond": "放电",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氧气高压放电生成臭氧（同素异形体转化）",
+     "heat": "吸热"
     }
    ],
    "noTypicalReactionNote": "",
@@ -3165,7 +3513,11 @@
      "O₃ + 2KI + H₂O = 2KOH + I₂ + O₂"
     ],
     "detailAsProduct": []
-   }
+   },
+   "subgroup": "非金属气体",
+   "allotropeIds": [
+    "cmp-0002"
+   ]
   },
   {
    "id": "cmp-0026",
@@ -38530,6 +38882,3623 @@
     ],
     "detailAsProduct": []
    }
+  },
+  {
+   "id": "cmp-0343",
+   "name": "锂",
+   "formula": "Li",
+   "english": "Lithium",
+   "category": "单质",
+   "molarMass": 6.94,
+   "appearance": "银白色软金属，密度 0.534 g·cm⁻³，是密度最小的金属（小于煤油）；熔点 180.5 ℃，沸点 1342 ℃；硬度大于钠、钾，可用刀切割",
+   "properties": "碱金属中最不活泼者：与水反应较钠缓和，不熔化、不燃烧；燃烧只生成氧化锂 Li₂O，不生成过氧化物；唯一常温下能与氮气直接化合的碱金属，生成氮化锂；焰色呈紫红色",
+   "uses": "锂电池负极与电解质原料、铝锂合金、核工业氚的来源、润滑脂",
+   "hazards": "遇水放出氢气并生成腐蚀性氢氧化锂；粉尘刺激皮肤与呼吸道",
+   "examPoints": [
+    "燃烧只生成 Li₂O（与 Na 生成 Na₂O₂ 对比）",
+    "与水反应不如钠剧烈（同族递变）",
+    "常温与 N₂ 化合生成 Li₃N",
+    "密度小于煤油，保存方式与钠不同",
+    "焰色紫红色"
+   ],
+   "relatedReactions": [
+    "4Li + O₂ = 2Li₂O",
+    "2Li + 2H₂O = 2LiOH + H₂↑",
+    "6Li + N₂ = 2Li₃N",
+    "2Li + 2HCl = 2LiCl + H₂↑",
+    "2LiCl = 2Li + Cl₂↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "与水反应",
+    "meltingPoint": "180.5",
+    "boilingPoint": "1342",
+    "density": "0.534",
+    "notes": "银白色软金属，密度最小的金属"
+   },
+   "chemicalPoints": [
+    "与氧气燃烧生成氧化锂，不生成过氧化锂",
+    "与水反应放氢气，剧烈程度弱于钠",
+    "常温与氮气化合生成氮化锂",
+    "与酸反应放氢气"
+   ],
+   "preparation": "工业：电解熔融氯化锂（加氯化钾助熔）得金属锂",
+   "test": "焰色试验呈紫红色；与水反应放出的气体可点燃并发出爆鸣声（验氢气）",
+   "storage": "密封保存于干燥惰性气氛或石蜡中；密度小于煤油，不能像钠那样沉在煤油下保存",
+   "reactionDetails": [
+    {
+     "equation": "4Li + O₂ = 2Li₂O",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧生成白色氧化锂，不生成过氧化物",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Li + 2H₂O = 2LiOH + H₂↑",
+     "cond": "",
+     "ionic": "2Li + 2H₂O = 2Li⁺ + 2OH⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "反应较钠缓和，锂不熔化，氢气平稳逸出",
+     "heat": "放热"
+    },
+    {
+     "equation": "6Li + N₂ = 2Li₃N",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "常温即可化合，碱金属中独有；产物遇水放氨气",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Li + 2HCl = 2LiCl + H₂↑",
+     "cond": "",
+     "ionic": "2Li + 2H⁺ = 2Li⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "剧烈放出氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "2LiCl = 2Li + Cl₂↑",
+     "cond": "电解（熔融）",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "工业制锂的电解反应",
+     "heat": "吸热（电能转化）"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "锂",
+    "Li",
+    "li",
+    "Lithium",
+    "锂单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "钠的物理性质、保存与与氧气、水的反应",
+    "焰色试验 *"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0256"
+    ],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "碱金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0344",
+   "name": "铷",
+   "formula": "Rb",
+   "english": "Rubidium",
+   "category": "单质",
+   "molarMass": 85.47,
+   "appearance": "银白色软金属，熔点 39.3 ℃（手温即可熔化），沸点 688 ℃，密度 1.53 g·cm⁻³",
+   "properties": "金属性强于钾：遇水剧烈反应甚至爆炸；在氧气中燃烧生成超氧化铷 RbO₂；焰色呈紫色（带红）",
+   "uses": "光电管、原子钟、特种玻璃与催化剂",
+   "hazards": "遇水、遇空气极易燃烧爆炸，腐蚀性强",
+   "examPoints": [
+    "金属性：Li<Na<K<Rb<Cs 同族递增",
+    "燃烧生成超氧化物 RbO₂",
+    "熔点低、手温熔化",
+    "保存须隔绝空气与水"
+   ],
+   "relatedReactions": [
+    "Rb + O₂ = RbO₂",
+    "2Rb + 2H₂O = 2RbOH + H₂↑",
+    "2Rb + Cl₂ = 2RbCl",
+    "2Rb + 2HCl = 2RbCl + H₂↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "与水剧烈反应",
+    "meltingPoint": "39.3",
+    "boilingPoint": "688",
+    "density": "1.53",
+    "notes": "银白色软金属，熔点接近手温"
+   },
+   "chemicalPoints": [
+    "与水爆炸式反应放氢气",
+    "在氧气中生成超氧化铷",
+    "与卤素剧烈化合"
+   ],
+   "preparation": "工业：真空蒸馏还原铷盐或电解熔融铷盐提纯",
+   "test": "焰色试验呈紫色；化学检验靠其与水爆炸式反应及光谱特征",
+   "storage": "密封于惰性气氛或煤油中，隔绝空气与水，专柜管理",
+   "reactionDetails": [
+    {
+     "equation": "Rb + O₂ = RbO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "生成超氧化铷（钾、铷、铯燃烧的共同产物类型）",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Rb + 2H₂O = 2RbOH + H₂↑",
+     "cond": "",
+     "ionic": "2Rb + 2H₂O = 2Rb⁺ + 2OH⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "遇水立即爆炸燃烧，比钾更剧烈",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Rb + Cl₂ = 2RbCl",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "在氯气中剧烈燃烧生成氯化铷",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Rb + 2HCl = 2RbCl + H₂↑",
+     "cond": "",
+     "ionic": "2Rb + 2H⁺ = 2Rb⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与酸爆炸式放氢气",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铷",
+    "Rb",
+    "rb",
+    "Rubidium",
+    "铷单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "焰色试验 *"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "碱金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0345",
+   "name": "铯",
+   "formula": "Cs",
+   "english": "Caesium",
+   "category": "单质",
+   "molarMass": 132.91,
+   "appearance": "金黄色软金属（碱金属中少见的带金色），熔点 28.4 ℃，沸点 671 ℃，密度 1.93 g·cm⁻³",
+   "properties": "稳定元素中金属性最强：遇水立即爆炸；在氧气中生成超氧化铯 CsO₂；焰色呈紫色（带蓝）",
+   "uses": "铯原子钟（秒的定义基准）、光电管、离子推进器推进剂",
+   "hazards": "遇水、遇空气爆炸燃烧，腐蚀性极强",
+   "examPoints": [
+    "金属性最强的稳定元素",
+    "燃烧生成超氧化铯 CsO₂",
+    "熔点 28.4 ℃，夏日常温即熔化",
+    "铯原子钟与秒的定义"
+   ],
+   "relatedReactions": [
+    "Cs + O₂ = CsO₂",
+    "2Cs + 2H₂O = 2CsOH + H₂↑",
+    "2Cs + Cl₂ = 2CsCl",
+    "2Cs + 2HCl = 2CsCl + H₂↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "金黄色",
+    "odor": "无明显气味",
+    "solubility": "与水爆炸式反应",
+    "meltingPoint": "28.4",
+    "boilingPoint": "671",
+    "density": "1.93",
+    "notes": "金黄色软金属，熔点仅 28.4 ℃"
+   },
+   "chemicalPoints": [
+    "与水爆炸式反应",
+    "在氧气中生成超氧化铯",
+    "与卤素剧烈化合"
+   ],
+   "preparation": "工业：真空蒸馏或电解熔融铯盐提纯",
+   "test": "焰色试验呈紫色（带蓝）；原子钟用其光谱跃迁校准时间",
+   "storage": "密封于惰性气氛的安瓿中，隔绝空气与水",
+   "reactionDetails": [
+    {
+     "equation": "Cs + O₂ = CsO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "生成超氧化铯",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Cs + 2H₂O = 2CsOH + H₂↑",
+     "cond": "",
+     "ionic": "2Cs + 2H₂O = 2Cs⁺ + 2OH⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "遇水立即爆炸，金属性最强的直接证据",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Cs + Cl₂ = 2CsCl",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "在氯气中剧烈燃烧",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Cs + 2HCl = 2CsCl + H₂↑",
+     "cond": "",
+     "ionic": "2Cs + 2H⁺ = 2Cs⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与酸爆炸式放氢气",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铯",
+    "Cs",
+    "cs",
+    "Caesium",
+    "铯单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "焰色试验 *"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "碱金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0346",
+   "name": "铍",
+   "formula": "Be",
+   "english": "Beryllium",
+   "category": "单质",
+   "molarMass": 9.01,
+   "appearance": "钢灰色轻金属，熔点 1287 ℃，沸点 2469 ℃，密度 1.85 g·cm⁻³，硬度大、质脆",
+   "properties": "碱土金属中最不活泼：表面氧化膜致密，常温耐空气与水；既溶于酸又溶于强碱（两性，与铝对角线相似）；与冷水不反应",
+   "uses": "铍铜合金（弹性元件）、航空航天轻质结构、X 射线窗口",
+   "hazards": "铍及其化合物粉尘剧毒，可致铍肺病，须严格防护",
+   "examPoints": [
+    "两性金属：溶于酸也溶于强碱（对角线规则 Be-Al）",
+    "常温不与水反应（与 Ca 对比）",
+    "氧化膜致密耐腐蚀",
+    "铍粉尘剧毒"
+   ],
+   "relatedReactions": [
+    "2Be + O₂ = 2BeO",
+    "Be + 2HCl = BeCl₂ + H₂↑",
+    "Be + 2NaOH + 2H₂O = Na₂[Be(OH)₄] + H₂↑",
+    "Be + F₂ = BeF₂",
+    "BeCl₂ = Be + Cl₂↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "钢灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于酸与强碱",
+    "meltingPoint": "1287",
+    "boilingPoint": "2469",
+    "density": "1.85",
+    "notes": "钢灰色轻金属，质硬而脆"
+   },
+   "chemicalPoints": [
+    "加热与氧气生成氧化铍",
+    "溶于酸放氢气",
+    "溶于强碱生成四羟基合铍酸盐并放氢气"
+   ],
+   "preparation": "工业：电解熔融氯化铍或镁热还原氟化铍",
+   "test": "无特征焰色；靠两性（溶于酸与强碱）及光谱检验鉴别",
+   "storage": "密封干燥保存，粉末操作须防尘防毒",
+   "reactionDetails": [
+    {
+     "equation": "2Be + O₂ = 2BeO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热生成白色氧化铍；常温氧化膜致密而稳定",
+     "heat": "放热"
+    },
+    {
+     "equation": "Be + 2HCl = BeCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Be + 2H⁺ = Be²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于酸放出氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Be + 2NaOH + 2H₂O = Na₂[Be(OH)₄] + H₂↑",
+     "cond": "",
+     "ionic": "Be + 2OH⁻ + 2H₂O = [Be(OH)₄]²⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于强碱，两性的证据（与铝相似）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Be + F₂ = BeF₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氟气化合生成氟化铍",
+     "heat": "放热"
+    },
+    {
+     "equation": "BeCl₂ = Be + Cl₂↑",
+     "cond": "电解（熔融）",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "电解熔融氯化铍制铍",
+     "heat": "吸热（电能转化）"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铍",
+    "Be",
+    "be",
+    "Beryllium",
+    "铍单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "铝的性质（与氧气、酸、强碱反应）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "碱土金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0347",
+   "name": "锶",
+   "formula": "Sr",
+   "english": "Strontium",
+   "category": "单质",
+   "molarMass": 87.62,
+   "appearance": "银白色金属，熔点 777 ℃，沸点 1382 ℃，密度 2.64 g·cm⁻³，质较软",
+   "properties": "金属性强于钙、弱于钡：与水反应放氢气较钙剧烈；焰色呈洋红色，是烟花红色来源",
+   "uses": "烟花与信号弹红色发色剂、锶铁氧体磁性材料、特种玻璃",
+   "hazards": "遇水放氢气，粉末易燃；可溶性锶盐有毒",
+   "examPoints": [
+    "焰色洋红色（烟花红）",
+    "金属性 Ca<Sr<Ba 同族递增",
+    "与水反应比钙剧烈"
+   ],
+   "relatedReactions": [
+    "2Sr + O₂ = 2SrO",
+    "Sr + 2H₂O = Sr(OH)₂ + H₂↑",
+    "Sr + 2HCl = SrCl₂ + H₂↑",
+    "Sr + Cl₂ = SrCl₂"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "与水反应",
+    "meltingPoint": "777",
+    "boilingPoint": "1382",
+    "density": "2.64",
+    "notes": "银白色金属，焰色洋红色"
+   },
+   "chemicalPoints": [
+    "与水反应生成氢氧化锶与氢气",
+    "燃烧生成氧化锶",
+    "与酸、卤素剧烈反应"
+   ],
+   "preparation": "工业：电解熔融氯化锶或铝热还原氧化锶",
+   "test": "焰色试验呈洋红色",
+   "storage": "密封保存于煤油或惰性气氛中，隔绝空气与水",
+   "reactionDetails": [
+    {
+     "equation": "2Sr + O₂ = 2SrO",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧生成氧化锶",
+     "heat": "放热"
+    },
+    {
+     "equation": "Sr + 2H₂O = Sr(OH)₂ + H₂↑",
+     "cond": "",
+     "ionic": "Sr + 2H₂O = Sr²⁺ + 2OH⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与水反应放氢气，比钙剧烈",
+     "heat": "放热"
+    },
+    {
+     "equation": "Sr + 2HCl = SrCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Sr + 2H⁺ = Sr²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与酸剧烈放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Sr + Cl₂ = SrCl₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "在氯气中燃烧生成氯化锶",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "锶",
+    "Sr",
+    "sr",
+    "Strontium",
+    "锶单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "焰色试验 *"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "碱土金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0348",
+   "name": "钡",
+   "formula": "Ba",
+   "english": "Barium",
+   "category": "单质",
+   "molarMass": 137.33,
+   "appearance": "银白色金属，熔点 727 ℃，沸点 1897 ℃，密度 3.51 g·cm⁻³，质软",
+   "properties": "碱土金属中金属性最强：与水剧烈反应；在氧气中加热可生成过氧化钡 BaO₂；焰色呈黄绿色；与硫酸反应生成难溶硫酸钡而钝化",
+   "uses": "钡盐原料、真空管吸气剂、合金添加剂",
+   "hazards": "可溶性钡盐剧毒；遇水放氢气，粉末易燃",
+   "examPoints": [
+    "焰色黄绿色",
+    "加热生成过氧化钡 BaO₂（制氧与双氧水的历史方法）",
+    "与硫酸生成 BaSO₄ 覆盖表面",
+    "可溶性钡盐有毒、BaSO₄ 无毒（钡餐）"
+   ],
+   "relatedReactions": [
+    "2Ba + O₂ = 2BaO",
+    "Ba + O₂ = BaO₂",
+    "Ba + 2H₂O = Ba(OH)₂ + H₂↑",
+    "Ba + 2HCl = BaCl₂ + H₂↑",
+    "Ba + H₂SO₄ = BaSO₄↓ + H₂↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "与水剧烈反应",
+    "meltingPoint": "727",
+    "boilingPoint": "1897",
+    "density": "3.51",
+    "notes": "银白色金属，焰色黄绿色"
+   },
+   "chemicalPoints": [
+    "与水剧烈反应放氢气",
+    "与氧气生成氧化钡、过氧化钡",
+    "与酸反应，硫酸使之钝化"
+   ],
+   "preparation": "工业：电解熔融氯化钡或铝热还原氧化钡",
+   "test": "焰色试验呈黄绿色；钡离子遇硫酸根生成不溶于酸的白色沉淀",
+   "storage": "密封保存于煤油或惰性气氛中，隔绝空气与水",
+   "reactionDetails": [
+    {
+     "equation": "2Ba + O₂ = 2BaO",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧生成氧化钡",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ba + O₂ = BaO₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "在氧气流中加热生成过氧化钡",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ba + 2H₂O = Ba(OH)₂ + H₂↑",
+     "cond": "",
+     "ionic": "Ba + 2H₂O = Ba²⁺ + 2OH⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与水剧烈反应放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ba + 2HCl = BaCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Ba + 2H⁺ = Ba²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与盐酸剧烈放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ba + H₂SO₄ = BaSO₄↓ + H₂↑",
+     "cond": "",
+     "ionic": "Ba + 2H⁺ + SO₄²⁻ = BaSO₄↓ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "生成难溶硫酸钡覆盖表面，反应逐渐停止",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "钡",
+    "Ba",
+    "ba",
+    "Barium",
+    "钡单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "焰色试验 *"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0255"
+    ],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "碱土金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0349",
+   "name": "钛",
+   "formula": "Ti",
+   "english": "Titanium",
+   "category": "单质",
+   "molarMass": 47.87,
+   "appearance": "银白色金属，熔点 1668 ℃，沸点 3287 ℃，密度 4.51 g·cm⁻³，强度高、密度小（比强度高）",
+   "properties": "表面致密氧化膜使之耐腐蚀（耐海水、耐王水腐蚀优于不锈钢）；高温下活泼，与氧、氮、氯化合；常温不与稀酸、水反应",
+   "uses": "航空航天结构材料、化工耐蚀设备、医用植入材料（生物相容性好）",
+   "hazards": "钛粉易燃易爆；块状钛安全",
+   "examPoints": [
+    "Kroll 法：TiCl₄ 用镁在氩气中还原",
+    "耐腐蚀靠致密氧化膜",
+    "比强度高称太空金属",
+    "冶炼须隔绝空气（高温与 O₂、N₂ 化合）"
+   ],
+   "relatedReactions": [
+    "Ti + O₂ = TiO₂",
+    "Ti + 2Cl₂ = TiCl₄",
+    "TiCl₄ + 2Mg = Ti + 2MgCl₂",
+    "2Ti + 6HCl = 2TiCl₃ + 3H₂↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，常温不与稀酸反应",
+    "meltingPoint": "1668",
+    "boilingPoint": "3287",
+    "density": "4.51",
+    "notes": "银白色金属，比强度高、耐腐蚀"
+   },
+   "chemicalPoints": [
+    "高温与氧气生成二氧化钛",
+    "与氯气生成四氯化钛",
+    "常温耐腐蚀不与稀酸反应"
+   ],
+   "preparation": "工业（Kroll 法）：钛铁矿制 TiCl₄ 后，镁在氩气保护下还原得海绵钛",
+   "test": "无特征焰色；靠耐蚀性、密度与光谱检验鉴别",
+   "storage": "块状密封干燥保存；钛粉远离火源防爆",
+   "reactionDetails": [
+    {
+     "equation": "Ti + O₂ = TiO₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温氧化生成二氧化钛；常温氧化膜致密保护内部",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ti + 2Cl₂ = TiCl₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成四氯化钛（冶炼中间产物）",
+     "heat": "放热"
+    },
+    {
+     "equation": "TiCl₄ + 2Mg = Ti + 2MgCl₂",
+     "cond": "△、氩气",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "Kroll 法核心反应：镁还原四氯化钛，须氩气隔绝空气",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Ti + 6HCl = 2TiCl₃ + 3H₂↑",
+     "cond": "△",
+     "ionic": "2Ti + 6H⁺ = 2Ti³⁺ + 3H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "热浓盐酸中缓慢溶解，常温稀酸中钝化",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "钛",
+    "Ti",
+    "ti",
+    "Titanium",
+    "钛单质",
+    "海绵钛"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0350",
+   "name": "钒",
+   "formula": "V",
+   "english": "Vanadium",
+   "category": "单质",
+   "molarMass": 50.94,
+   "appearance": "银灰色金属，熔点 1910 ℃，沸点 3407 ℃，密度 6.11 g·cm⁻³，质硬",
+   "properties": "常温耐空气与水；高温氧化生成五氧化二钒（接触法制硫酸催化剂）；化合物价态多变、颜色丰富",
+   "uses": "钒钢（工具钢、弹簧钢）、钒电池电解液、催化剂原料",
+   "hazards": "钒化合物粉尘有毒，须防尘",
+   "examPoints": [
+    "V₂O₅ 是接触法制硫酸催化剂",
+    "多价态多颜色（VO₂⁺ 蓝、VO²⁺ 黄等）",
+    "钒钢硬度大"
+   ],
+   "relatedReactions": [
+    "4V + 5O₂ = 2V₂O₅",
+    "V + 2Cl₂ = VCl₄",
+    "V₂O₅ + 5Ca = 2V + 5CaO",
+    "2V + 3Cl₂ = 2VCl₃"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，常温不与稀酸反应",
+    "meltingPoint": "1910",
+    "boilingPoint": "3407",
+    "density": "6.11",
+    "notes": "银灰色硬金属"
+   },
+   "chemicalPoints": [
+    "高温氧化生成五氧化二钒",
+    "与氯气生成四氯化钒",
+    "常温性质稳定"
+   ],
+   "preparation": "工业：钙热还原五氧化二钒或铝热法制钒铁",
+   "test": "靠化合物多价态颜色变化与光谱检验鉴别",
+   "storage": "密封干燥保存，粉末防尘",
+   "reactionDetails": [
+    {
+     "equation": "4V + 5O₂ = 2V₂O₅",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温氧化生成橙黄色五氧化二钒",
+     "heat": "放热"
+    },
+    {
+     "equation": "V + 2Cl₂ = VCl₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与过量氯气化合生成四氯化钒",
+     "heat": "放热"
+    },
+    {
+     "equation": "V₂O₅ + 5Ca = 2V + 5CaO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "钙热还原五氧化二钒制钒",
+     "heat": "放热"
+    },
+    {
+     "equation": "2V + 3Cl₂ = 2VCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氯气不足时生成三氯化钒（少量/过量分支）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "钒",
+    "V",
+    "v",
+    "Vanadium",
+    "钒单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0351",
+   "name": "铬",
+   "formula": "Cr",
+   "english": "Chromium",
+   "category": "单质",
+   "molarMass": 52.0,
+   "appearance": "银白色金属，熔点 1907 ℃，沸点 2671 ℃，密度 7.19 g·cm⁻³，硬度大（最硬的金属之一）",
+   "properties": "表面氧化膜致密，耐空气、水腐蚀（不锈钢含铬防锈）；溶于稀盐酸、稀硫酸放氢气；在冷浓硝酸、浓硫酸中钝化",
+   "uses": "不锈钢与镀铬、电热合金、铬盐原料",
+   "hazards": "六价铬化合物剧毒致癌；金属铬本身低毒",
+   "examPoints": [
+    "不锈钢防锈靠铬的氧化膜",
+    "冷浓硝酸中钝化",
+    "与稀盐酸生成 CrCl₂（蓝色）再被空气氧化为 CrCl₃（绿色）",
+    "铝热法制铬"
+   ],
+   "relatedReactions": [
+    "4Cr + 3O₂ = 2Cr₂O₃",
+    "Cr + 2HCl = CrCl₂ + H₂↑",
+    "2Cr + 3Cl₂ = 2CrCl₃",
+    "Cr₂O₃ + 2Al = Al₂O₃ + 2Cr"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于稀酸",
+    "meltingPoint": "1907",
+    "boilingPoint": "2671",
+    "density": "7.19",
+    "notes": "银白色硬金属，耐腐蚀"
+   },
+   "chemicalPoints": [
+    "溶于稀酸放氢气",
+    "高温氧化生成三氧化二铬",
+    "与氯气生成三氯化铬",
+    "浓酸中钝化"
+   ],
+   "preparation": "工业：铝热还原三氧化二铬，或电解铬盐溶液",
+   "test": "溶于稀盐酸先呈蓝色（Cr²⁺），空气中渐变绿色（Cr³⁺）",
+   "storage": "密封干燥保存；含铬废液须专门处理",
+   "reactionDetails": [
+    {
+     "equation": "4Cr + 3O₂ = 2Cr₂O₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温氧化生成绿色三氧化二铬",
+     "heat": "放热"
+    },
+    {
+     "equation": "Cr + 2HCl = CrCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Cr + 2H⁺ = Cr²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于稀盐酸放氢气，溶液先蓝（Cr²⁺）后绿（Cr³⁺）",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Cr + 3Cl₂ = 2CrCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成三氯化铬",
+     "heat": "放热"
+    },
+    {
+     "equation": "Cr₂O₃ + 2Al = Al₂O₃ + 2Cr",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "铝热法制铬（铝热反应应用）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铬",
+    "Cr",
+    "cr",
+    "Chromium",
+    "铬单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*",
+    "金属防护的方法（涂层、改变结构、电化学保护：牺牲阳极、外加电流）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0352",
+   "name": "锰",
+   "formula": "Mn",
+   "english": "Manganese",
+   "category": "单质",
+   "molarMass": 54.94,
+   "appearance": "银白色金属，熔点 1246 ℃，沸点 2061 ℃，密度 7.21 g·cm⁻³，质硬脆",
+   "properties": "活动性介于铝与锌之间：溶于稀酸放氢气；能置换铜盐中的铜；高温与氧、硫化合；化合物价态多（+2 粉红、+7 紫红）",
+   "uses": "炼钢脱硫脱氧剂、锰钢、干电池二氧化锰原料",
+   "hazards": "锰粉尘长期吸入有害神经系统",
+   "examPoints": [
+    "金属活动性 Al>Mn>Zn",
+    "MnO₂ 制氯气与催化过氧化氢分解",
+    "高锰酸钾紫红色强氧化性"
+   ],
+   "relatedReactions": [
+    "Mn + 2HCl = MnCl₂ + H₂↑",
+    "Mn + CuSO₄ = MnSO₄ + Cu",
+    "3Mn + 2O₂ = Mn₃O₄",
+    "Mn + S = MnS",
+    "3MnO₂ + 4Al = 2Al₂O₃ + 3Mn"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于稀酸",
+    "meltingPoint": "1246",
+    "boilingPoint": "2061",
+    "density": "7.21",
+    "notes": "银白色硬脆金属"
+   },
+   "chemicalPoints": [
+    "溶于稀酸生成锰盐与氢气",
+    "置换硫酸铜中的铜",
+    "高温与氧气、硫化合"
+   ],
+   "preparation": "工业：铝热还原二氧化锰，或电解硫酸锰溶液",
+   "test": "溶于稀酸得近无色/淡粉色 Mn²⁺ 溶液；靠光谱与锰的特征氧化反应鉴别",
+   "storage": "密封干燥保存，粉末防尘防潮",
+   "reactionDetails": [
+    {
+     "equation": "Mn + 2HCl = MnCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Mn + 2H⁺ = Mn²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于稀盐酸放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Mn + CuSO₄ = MnSO₄ + Cu",
+     "cond": "",
+     "ionic": "Mn + Cu²⁺ = Mn²⁺ + Cu",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "置换出红色铜，证明活动性 Mn>Cu",
+     "heat": "放热"
+    },
+    {
+     "equation": "3Mn + 2O₂ = Mn₃O₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成四氧化三锰",
+     "heat": "放热"
+    },
+    {
+     "equation": "Mn + S = MnS",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硫化合生成硫化锰",
+     "heat": "放热"
+    },
+    {
+     "equation": "3MnO₂ + 4Al = 2Al₂O₃ + 3Mn",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "铝热法制锰",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "锰",
+    "Mn",
+    "mn",
+    "Manganese",
+    "锰单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0353",
+   "name": "钴",
+   "formula": "Co",
+   "english": "Cobalt",
+   "category": "单质",
+   "molarMass": 58.93,
+   "appearance": "银白色金属，熔点 1495 ℃，沸点 2927 ℃，密度 8.90 g·cm⁻³，有铁磁性",
+   "properties": "活动性弱于铁：溶于稀酸缓慢放氢气，生成粉红色 Co²⁺；能置换铜；常温耐空气，高温氧化",
+   "uses": "钴基高温合金、锂电池正极材料、磁性材料、蓝色颜料（钴蓝）",
+   "hazards": "钴粉尘与可溶性钴盐有毒",
+   "examPoints": [
+    "Co²⁺ 溶液粉红色、变色硅胶指示剂（CoCl₂ 吸水变粉红）",
+    "铁磁性金属（Fe、Co、Ni）",
+    "活动性 Fe>Co>Ni>Cu"
+   ],
+   "relatedReactions": [
+    "3Co + 2O₂ = Co₃O₄",
+    "Co + 2HCl = CoCl₂ + H₂↑",
+    "Co + CuSO₄ = CoSO₄ + Cu",
+    "Co + Cl₂ = CoCl₂"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于稀酸",
+    "meltingPoint": "1495",
+    "boilingPoint": "2927",
+    "density": "8.90",
+    "notes": "银白色金属，有铁磁性"
+   },
+   "chemicalPoints": [
+    "溶于稀酸生成粉红色钴盐",
+    "置换硫酸铜中的铜",
+    "高温氧化生成四氧化三钴"
+   ],
+   "preparation": "工业：镍钴矿浸出后电解或氢还原制钴",
+   "test": "溶于稀酸得粉红色溶液；无水氯化钴蓝色、吸水变粉红色",
+   "storage": "密封干燥保存，粉末防尘",
+   "reactionDetails": [
+    {
+     "equation": "3Co + 2O₂ = Co₃O₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成四氧化三钴",
+     "heat": "放热"
+    },
+    {
+     "equation": "Co + 2HCl = CoCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Co + 2H⁺ = Co²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于稀盐酸，溶液呈粉红色",
+     "heat": "放热"
+    },
+    {
+     "equation": "Co + CuSO₄ = CoSO₄ + Cu",
+     "cond": "",
+     "ionic": "Co + Cu²⁺ = Co²⁺ + Cu",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "置换出红色铜",
+     "heat": "放热"
+    },
+    {
+     "equation": "Co + Cl₂ = CoCl₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成氯化钴",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "钴",
+    "Co",
+    "co",
+    "Cobalt",
+    "钴单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0354",
+   "name": "镍",
+   "formula": "Ni",
+   "english": "Nickel",
+   "category": "单质",
+   "molarMass": 58.69,
+   "appearance": "银白色金属，熔点 1455 ℃，沸点 2913 ℃，密度 8.91 g·cm⁻³，有铁磁性、延展性好",
+   "properties": "活动性弱于铁、强于铜：溶于稀酸缓慢；耐空气与水腐蚀（镀镍防锈）；是加氢催化剂（雷尼镍）；与一氧化碳生成四羰基镍（蒙德法精炼）",
+   "uses": "不锈钢与镀镍、镍氢/锂电池、加氢催化剂、硬币合金",
+   "hazards": "镍粉尘与可溶性镍盐有毒，四羰基镍剧毒",
+   "examPoints": [
+    "雷尼镍催化加氢",
+    "蒙德法：Ni 与 CO 生成 Ni(CO)₄ 再分解精炼",
+    "镀镍防锈",
+    "Ni²⁺ 溶液绿色"
+   ],
+   "relatedReactions": [
+    "2Ni + O₂ = 2NiO",
+    "Ni + 2HCl = NiCl₂ + H₂↑",
+    "Ni + CuSO₄ = NiSO₄ + Cu",
+    "Ni + 4CO = Ni(CO)₄",
+    "Ni(CO)₄ = Ni + 4CO"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于稀酸",
+    "meltingPoint": "1455",
+    "boilingPoint": "2913",
+    "density": "8.91",
+    "notes": "银白色金属，有铁磁性"
+   },
+   "chemicalPoints": [
+    "溶于稀酸生成绿色镍盐",
+    "置换硫酸铜中的铜",
+    "与一氧化碳生成四羰基镍"
+   ],
+   "preparation": "工业：硫化镍矿焙烧还原，或蒙德法羰基精炼",
+   "test": "溶于稀酸得绿色溶液；有铁磁性可被磁铁吸引",
+   "storage": "密封干燥保存，粉末防尘防燃",
+   "reactionDetails": [
+    {
+     "equation": "2Ni + O₂ = 2NiO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成绿色氧化镍；常温耐腐蚀",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ni + 2HCl = NiCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Ni + 2H⁺ = Ni²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于稀盐酸缓慢放氢气，溶液呈绿色",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ni + CuSO₄ = NiSO₄ + Cu",
+     "cond": "",
+     "ionic": "Ni + Cu²⁺ = Ni²⁺ + Cu",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "置换出红色铜",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ni + 4CO = Ni(CO)₄",
+     "cond": "50 ℃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "蒙德法：生成挥发性四羰基镍（剧毒）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ni(CO)₄ = Ni + 4CO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热分解得高纯镍，循环一氧化碳",
+     "heat": "吸热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "镍",
+    "Ni",
+    "ni",
+    "Nickel",
+    "镍单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*",
+    "金属防护的方法（涂层、改变结构、电化学保护：牺牲阳极、外加电流）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0355",
+   "name": "镉",
+   "formula": "Cd",
+   "english": "Cadmium",
+   "category": "单质",
+   "molarMass": 112.41,
+   "appearance": "银白色金属，熔点 321 ℃，沸点 767 ℃，密度 8.65 g·cm⁻³，质软",
+   "properties": "活动性介于锌与铁之间：溶于稀酸放氢气；与硫生成黄色硫化镉（镉黄颜料）；镍镉电池负极材料",
+   "uses": "镍镉电池、镉黄颜料、合金与镀层（逐步被替代）",
+   "hazards": "镉及其化合物剧毒，蓄积于肾脏（痛痛病），严格管控",
+   "examPoints": [
+    "镍镉电池负极反应",
+    "CdS 黄色难溶（硫化物颜色推断）",
+    "镉污染与痛痛病"
+   ],
+   "relatedReactions": [
+    "2Cd + O₂ = 2CdO",
+    "Cd + 2HCl = CdCl₂ + H₂↑",
+    "Cd + CuSO₄ = CdSO₄ + Cu",
+    "Cd + S = CdS",
+    "Cd + 2NiOOH + 2H₂O = Cd(OH)₂ + 2Ni(OH)₂"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于稀酸",
+    "meltingPoint": "321",
+    "boilingPoint": "767",
+    "density": "8.65",
+    "notes": "银白色软金属，剧毒"
+   },
+   "chemicalPoints": [
+    "溶于稀酸放氢气",
+    "与硫生成黄色硫化镉",
+    "置换硫酸铜中的铜"
+   ],
+   "preparation": "工业：锌冶炼副产品回收，电解硫酸镉溶液",
+   "test": "与硫化氢/硫化钠生成黄色 CdS 沉淀",
+   "storage": "密封保存，专柜管理，废弃物按危废处理",
+   "reactionDetails": [
+    {
+     "equation": "2Cd + O₂ = 2CdO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成氧化镉",
+     "heat": "放热"
+    },
+    {
+     "equation": "Cd + 2HCl = CdCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Cd + 2H⁺ = Cd²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于稀盐酸放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "Cd + CuSO₄ = CdSO₄ + Cu",
+     "cond": "",
+     "ionic": "Cd + Cu²⁺ = Cd²⁺ + Cu",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "置换出红色铜",
+     "heat": "放热"
+    },
+    {
+     "equation": "Cd + S = CdS",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "生成黄色硫化镉（镉黄）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Cd + 2NiOOH + 2H₂O = Cd(OH)₂ + 2Ni(OH)₂",
+     "cond": "放电",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "镍镉电池放电总反应（负极镉被氧化）",
+     "heat": "放热（电能输出）"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "镉",
+    "Cd",
+    "cd",
+    "Cadmium",
+    "镉单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0356",
+   "name": "金",
+   "formula": "Au",
+   "english": "Gold",
+   "category": "单质",
+   "molarMass": 196.97,
+   "appearance": "金黄色金属，熔点 1064 ℃，沸点 2856 ℃，密度 19.32 g·cm⁻³，延展性极好（可拉成极细金丝、压成金箔）",
+   "properties": "化学性质极不活泼：不与氧气、水、单一酸反应；只溶于王水（浓盐酸与浓硝酸体积比 3∶1）和氰化物溶液（有氧气参与）；不生锈、不变色",
+   "uses": "货币与首饰、电子触点镀金、催化剂、航天反射涂层",
+   "hazards": "金属金无毒；氰化提金废液剧毒须处理",
+   "examPoints": [
+    "只溶于王水（盐酸∶硝酸=3∶1）",
+    "氰化法提金须有氧气",
+    "活动性顺序末端（Au 最不活泼）",
+    "延展性最好"
+   ],
+   "relatedReactions": [
+    "Au + HNO₃ + 4HCl = HAuCl₄ + NO↑ + 2H₂O",
+    "4Au + 8NaCN + O₂ + 2H₂O = 4Na[Au(CN)₂] + 4NaOH",
+    "2Au + 3Cl₂ = 2AuCl₃",
+    "2Na[Au(CN)₂] + Zn = Na₂[Zn(CN)₄] + 2Au"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "金黄色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与单一酸，溶于王水",
+    "meltingPoint": "1064",
+    "boilingPoint": "2856",
+    "density": "19.32",
+    "notes": "金黄色金属，延展性极好"
+   },
+   "chemicalPoints": [
+    "溶于王水生成氯金酸",
+    "在氧气存在下溶于氰化钠溶液",
+    "与氯气加热生成氯化金"
+   ],
+   "preparation": "工业：氰化浸出后锌置换，或重选/浮选富集后熔炼；电解精炼提纯",
+   "test": "不溶于单一盐酸、硝酸，溶于王水；密度大、金黄色、不变色",
+   "storage": "密封干燥保存，防盗防磨损",
+   "reactionDetails": [
+    {
+     "equation": "Au + HNO₃ + 4HCl = HAuCl₄ + NO↑ + 2H₂O",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓酸混合体系且生成配合物，不写简单离子方程式",
+     "note": "溶于王水生成氯金酸（硝酸氧化、盐酸配位缺一不可）",
+     "heat": "放热"
+    },
+    {
+     "equation": "4Au + 8NaCN + O₂ + 2H₂O = 4Na[Au(CN)₂] + 4NaOH",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "生成配合物且氰根水解，不写简单离子方程式",
+     "note": "氰化提金：氧气氧化、氰根配位使金溶解",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Au + 3Cl₂ = 2AuCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热与氯气化合生成氯化金",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Na[Au(CN)₂] + Zn = Na₂[Zn(CN)₄] + 2Au",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "配合物溶液中的置换，不写简单离子方程式",
+     "note": "锌置换氰化金溶液析出金（提金步骤）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "金",
+    "Au",
+    "au",
+    "Gold",
+    "金单质",
+    "黄金"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0357",
+   "name": "铂",
+   "formula": "Pt",
+   "english": "Platinum",
+   "category": "单质",
+   "molarMass": 195.08,
+   "appearance": "银白色金属，熔点 1768 ℃，沸点 3825 ℃，密度 21.45 g·cm⁻³（密度最大的常见金属之一）",
+   "properties": "化学性质极不活泼：不与氧气、水、单一酸反应，只溶于王水；催化活性强（氨氧化、汽车尾气净化、燃料电池电极）",
+   "uses": "催化剂（硝酸工业铂铑网、汽车尾气三元催化）、燃料电池电极、首饰、坩埚",
+   "hazards": "金属铂低毒；铂盐可致过敏",
+   "examPoints": [
+    "氨催化氧化用铂铑合金网",
+    "只溶于王水",
+    "氢氧燃料电池铂电极",
+    "铂坩埚耐高温耐腐蚀"
+   ],
+   "relatedReactions": [
+    "3Pt + 4HNO₃ + 18HCl = 3H₂PtCl₆ + 4NO↑ + 8H₂O",
+    "4NH₃ + 5O₂ = 4NO + 6H₂O",
+    "2H₂ + O₂ = 2H₂O"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与单一酸，溶于王水",
+    "meltingPoint": "1768",
+    "boilingPoint": "3825",
+    "density": "21.45",
+    "notes": "银白色金属，密度极大"
+   },
+   "chemicalPoints": [
+    "溶于王水生成氯铂酸",
+    "催化氨的氧化与氢氧反应（本身不消耗）"
+   ],
+   "preparation": "工业：铂族金属矿富集后化学分离、电解精炼",
+   "test": "不溶于单一酸、溶于王水；能催化氢氧混合气化合",
+   "storage": "密封干燥保存，防盗",
+   "reactionDetails": [
+    {
+     "equation": "3Pt + 4HNO₃ + 18HCl = 3H₂PtCl₆ + 4NO↑ + 8H₂O",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓酸混合体系且生成配合物，不写简单离子方程式",
+     "note": "溶于王水生成氯铂酸",
+     "heat": "放热"
+    },
+    {
+     "equation": "4NH₃ + 5O₂ = 4NO + 6H₂O",
+     "cond": "Pt-Rh催化剂、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "铂铑网催化氨氧化（硝酸工业第一步），铂本身不消耗",
+     "heat": "放热"
+    },
+    {
+     "equation": "2H₂ + O₂ = 2H₂O",
+     "cond": "Pt催化剂",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "铂催化氢氧在常温化合（燃料电池原理）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铂",
+    "Pt",
+    "pt",
+    "Platinum",
+    "铂单质",
+    "白金"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0358",
+   "name": "钨",
+   "formula": "W",
+   "english": "Tungsten",
+   "category": "单质",
+   "molarMass": 183.84,
+   "appearance": "银灰色金属，熔点 3422 ℃（金属中最高），沸点 5555 ℃，密度 19.25 g·cm⁻³，硬度大",
+   "properties": "常温耐空气与酸；高温氧化生成三氧化钨；与碳生成碳化钨（硬质合金）；与氟生成六氟化钨",
+   "uses": "灯丝、硬质合金刀具、高温电极、配重材料",
+   "hazards": "钨粉尘刺激呼吸道；块状钨安全",
+   "examPoints": [
+    "熔点最高的金属（灯丝材料）",
+    "碳化钨硬质合金",
+    "氢还原 WO₃ 制钨粉"
+   ],
+   "relatedReactions": [
+    "2W + 3O₂ = 2WO₃",
+    "WO₃ + 3H₂ = W + 3H₂O",
+    "W + C = WC",
+    "W + 3F₂ = WF₆"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与稀酸",
+    "meltingPoint": "3422",
+    "boilingPoint": "5555",
+    "density": "19.25",
+    "notes": "银灰色金属，熔点最高"
+   },
+   "chemicalPoints": [
+    "高温氧化生成三氧化钨",
+    "与碳化合生成碳化钨",
+    "与氟化合生成六氟化钨"
+   ],
+   "preparation": "工业：钨酸铵煅烧得 WO₃，氢气还原得钨粉，粉末冶金成型",
+   "test": "密度大、熔点极高；靠光谱与密度鉴别",
+   "storage": "密封干燥保存，粉末防尘",
+   "reactionDetails": [
+    {
+     "equation": "2W + 3O₂ = 2WO₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温氧化生成黄色三氧化钨",
+     "heat": "放热"
+    },
+    {
+     "equation": "WO₃ + 3H₂ = W + 3H₂O",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氢气还原三氧化钨制钨粉",
+     "heat": "吸热"
+    },
+    {
+     "equation": "W + C = WC",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "生成碳化钨（硬质合金主要成分）",
+     "heat": "放热"
+    },
+    {
+     "equation": "W + 3F₂ = WF₆",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氟气化合生成六氟化钨",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "钨",
+    "W",
+    "w",
+    "Tungsten",
+    "钨单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0359",
+   "name": "钼",
+   "formula": "Mo",
+   "english": "Molybdenum",
+   "category": "单质",
+   "molarMass": 95.95,
+   "appearance": "银灰色金属，熔点 2623 ℃，沸点 4639 ℃，密度 10.28 g·cm⁻³",
+   "properties": "常温耐空气；高温氧化生成三氧化钼；二硫化钼是固体润滑剂；钼钢耐高温强度高",
+   "uses": "钼钢（高温强度）、二硫化钼润滑剂、电极与加热元件",
+   "hazards": "钼粉尘刺激呼吸道",
+   "examPoints": [
+    "MoS₂ 固体润滑剂（层状结构）",
+    "氢还原 MoO₃ 制钼",
+    "钼钢耐热"
+   ],
+   "relatedReactions": [
+    "2Mo + 3O₂ = 2MoO₃",
+    "MoO₃ + 3H₂ = Mo + 3H₂O",
+    "Mo + 2S = MoS₂",
+    "Mo + 3F₂ = MoF₆"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与稀酸",
+    "meltingPoint": "2623",
+    "boilingPoint": "4639",
+    "density": "10.28",
+    "notes": "银灰色耐高温金属"
+   },
+   "chemicalPoints": [
+    "高温氧化生成三氧化钼",
+    "与硫生成二硫化钼",
+    "与氟生成六氟化钼"
+   ],
+   "preparation": "工业：辉钼矿焙烧得 MoO₃，氢气还原制钼粉",
+   "test": "靠光谱与钼酸盐特征反应鉴别",
+   "storage": "密封干燥保存，粉末防尘",
+   "reactionDetails": [
+    {
+     "equation": "2Mo + 3O₂ = 2MoO₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温氧化生成三氧化钼",
+     "heat": "放热"
+    },
+    {
+     "equation": "MoO₃ + 3H₂ = Mo + 3H₂O",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氢气还原三氧化钼制钼",
+     "heat": "吸热"
+    },
+    {
+     "equation": "Mo + 2S = MoS₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "生成层状二硫化钼（固体润滑剂）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Mo + 3F₂ = MoF₆",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氟气化合生成六氟化钼",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "钼",
+    "Mo",
+    "mo",
+    "Molybdenum",
+    "钼单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "过渡金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0360",
+   "name": "镓",
+   "formula": "Ga",
+   "english": "Gallium",
+   "category": "单质",
+   "molarMass": 69.72,
+   "appearance": "银白色金属，熔点 29.8 ℃（放在手心即熔化），沸点 2204 ℃，密度 5.91 g·cm⁻³；凝固时体积膨胀",
+   "properties": "性质与铝相似（同族）：溶于酸也溶于强碱放氢气（两性）；常温表面氧化膜保护；液态镓腐蚀铝等金属（使铝脆化）",
+   "uses": "砷化镓半导体、LED 与太阳能电池、液态金属合金、低熔点合金",
+   "hazards": "液态镓腐蚀铝合金结构件；镓盐低毒",
+   "examPoints": [
+    "熔点 29.8 ℃手心熔化",
+    "与铝同族、两性相似",
+    "砷化镓半导体材料",
+    "凝固膨胀（与水相似）"
+   ],
+   "relatedReactions": [
+    "4Ga + 3O₂ = 2Ga₂O₃",
+    "2Ga + 6HCl = 2GaCl₃ + 3H₂↑",
+    "2Ga + 2NaOH + 6H₂O = 2Na[Ga(OH)₄] + 3H₂↑",
+    "2Ga + 3Cl₂ = 2GaCl₃"
+   ],
+   "physical": {
+    "state": "固体（手温熔化）",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于酸与强碱",
+    "meltingPoint": "29.8",
+    "boilingPoint": "2204",
+    "density": "5.91",
+    "notes": "银白色金属，熔点仅 29.8 ℃"
+   },
+   "chemicalPoints": [
+    "溶于酸放氢气",
+    "溶于强碱生成四羟基合镓酸盐",
+    "加热氧化生成氧化镓"
+   ],
+   "preparation": "工业：铝土矿提铝副产品回收，电解镓盐溶液",
+   "test": "手温熔化是标志性鉴别特征；两性（溶于酸与强碱）",
+   "storage": "密封于塑料容器保存（液态镓腐蚀玻璃与铝），阴凉处",
+   "reactionDetails": [
+    {
+     "equation": "4Ga + 3O₂ = 2Ga₂O₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成氧化镓",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Ga + 6HCl = 2GaCl₃ + 3H₂↑",
+     "cond": "",
+     "ionic": "2Ga + 6H⁺ = 2Ga³⁺ + 3H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于酸放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Ga + 2NaOH + 6H₂O = 2Na[Ga(OH)₄] + 3H₂↑",
+     "cond": "",
+     "ionic": "2Ga + 2OH⁻ + 6H₂O = 2[Ga(OH)₄]⁻ + 3H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于强碱，两性与铝相似",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Ga + 3Cl₂ = 2GaCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成氯化镓",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "镓",
+    "Ga",
+    "ga",
+    "Gallium",
+    "镓单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "铝的性质（与氧气、酸、强碱反应）",
+    "元素周期表的应用（农药、半导体、催化剂元素区域）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "主族金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0361",
+   "name": "锡",
+   "formula": "Sn",
+   "english": "Tin",
+   "category": "单质",
+   "molarMass": 118.71,
+   "appearance": "银白色金属（白锡），熔点 231.9 ℃，沸点 2602 ℃，密度 7.29 g·cm⁻³，质软、延展性好；低温变灰锡（锡疫）",
+   "properties": "活动性弱于铁、强于铜：溶于稀盐酸放氢气；与浓硝酸生成难溶 β-锡酸；热浓碱中溶解；表面氧化膜耐腐蚀（镀锡铁皮）",
+   "uses": "镀锡铁皮（马口铁）、焊锡、青铜合金、锡箔",
+   "hazards": "金属锡低毒；有机锡化合物剧毒",
+   "examPoints": [
+    "马口铁是镀锡铁（镀层破损后铁更易腐蚀）",
+    "锡疫：低温白锡变灰锡粉末",
+    "与浓硝酸生成 β-锡酸（与铜、银不同）",
+    "焊锡是锡铅合金"
+   ],
+   "relatedReactions": [
+    "Sn + O₂ = SnO₂",
+    "Sn + 2HCl = SnCl₂ + H₂↑",
+    "Sn + 4HNO₃ = H₂SnO₃↓ + 4NO₂↑ + H₂O",
+    "Sn + 2NaOH + 2H₂O = Na₂[Sn(OH)₄] + H₂↑",
+    "SnO₂ + 2C = Sn + 2CO↑"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于酸与热浓碱",
+    "meltingPoint": "231.9",
+    "boilingPoint": "2602",
+    "density": "7.29",
+    "notes": "银白色软金属"
+   },
+   "chemicalPoints": [
+    "溶于稀盐酸生成氯化亚锡",
+    "与浓硝酸生成锡酸沉淀",
+    "高温氧化生成二氧化锡",
+    "热浓碱中溶解"
+   ],
+   "preparation": "工业：锡石（SnO₂）碳热还原熔炼",
+   "test": "溶于稀盐酸得 Sn²⁺ 溶液（强还原性）；弯折锡条有响声（锡鸣）",
+   "storage": "密封干燥保存，避免长期低温存放防锡疫",
+   "reactionDetails": [
+    {
+     "equation": "Sn + O₂ = SnO₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成二氧化锡",
+     "heat": "放热"
+    },
+    {
+     "equation": "Sn + 2HCl = SnCl₂ + H₂↑",
+     "cond": "",
+     "ionic": "Sn + 2H⁺ = Sn²⁺ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "溶于稀盐酸生成氯化亚锡（强还原剂）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Sn + 4HNO₃ = H₂SnO₃↓ + 4NO₂↑ + H₂O",
+     "cond": "浓HNO₃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硝酸强氧化体系，不写离子方程式",
+     "note": "与浓硝酸生成白色 β-锡酸沉淀，不生成硝酸盐",
+     "heat": "放热"
+    },
+    {
+     "equation": "Sn + 2NaOH + 2H₂O = Na₂[Sn(OH)₄] + H₂↑",
+     "cond": "△",
+     "ionic": "Sn + 2OH⁻ + 2H₂O = [Sn(OH)₄]²⁻ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "热浓碱中溶解放氢气",
+     "heat": "放热"
+    },
+    {
+     "equation": "SnO₂ + 2C = Sn + 2CO↑",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "碳热还原锡石制锡",
+     "heat": "吸热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "锡",
+    "Sn",
+    "sn",
+    "Tin",
+    "锡单质",
+    "白锡"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "金属防护的方法（涂层、改变结构、电化学保护：牺牲阳极、外加电流）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "主族金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0362",
+   "name": "铅",
+   "formula": "Pb",
+   "english": "Lead",
+   "category": "单质",
+   "molarMass": 207.2,
+   "appearance": "蓝灰色金属，熔点 327.5 ℃，沸点 1749 ℃，密度 11.34 g·cm⁻³，质软、密度大",
+   "properties": "活动性弱于铁、强于铜：与稀硫酸、盐酸生成难溶盐覆盖表面而钝化；溶于稀硝酸；铅蓄电池负极材料；化合物多有毒",
+   "uses": "铅蓄电池、防辐射屏蔽、焊锡与铅合金、电缆护套",
+   "hazards": "铅及其化合物剧毒，蓄积损害神经与造血系统",
+   "examPoints": [
+    "铅蓄电池充放电反应",
+    "与硫酸生成 PbSO₄ 钝化",
+    "Pb²⁺ 遇 I⁻ 生成黄色 PbI₂ 沉淀",
+    "防辐射靠密度大"
+   ],
+   "relatedReactions": [
+    "2Pb + O₂ = 2PbO",
+    "3Pb + 8HNO₃ = 3Pb(NO₃)₂ + 2NO↑ + 4H₂O",
+    "Pb + H₂SO₄ = PbSO₄↓ + H₂↑",
+    "Pb + CuSO₄ = PbSO₄↓ + Cu",
+    "Pb + S = PbS"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "蓝灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于稀硝酸",
+    "meltingPoint": "327.5",
+    "boilingPoint": "1749",
+    "density": "11.34",
+    "notes": "蓝灰色软金属，密度大"
+   },
+   "chemicalPoints": [
+    "溶于稀硝酸生成硝酸铅",
+    "与硫酸生成硫酸铅钝化",
+    "加热氧化生成氧化铅",
+    "置换硫酸铜中的铜"
+   ],
+   "preparation": "工业：方铅矿（PbS）焙烧还原熔炼，电解精炼",
+   "test": "铅离子遇碘化钾生成黄色碘化铅沉淀；遇硫酸根生成白色硫酸铅",
+   "storage": "密封保存，操作防尘，废弃物按危废处理",
+   "reactionDetails": [
+    {
+     "equation": "2Pb + O₂ = 2PbO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成黄色氧化铅",
+     "heat": "放热"
+    },
+    {
+     "equation": "3Pb + 8HNO₃ = 3Pb(NO₃)₂ + 2NO↑ + 4H₂O",
+     "cond": "稀HNO₃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "硝酸氧化性酸，不写简单离子方程式",
+     "note": "溶于稀硝酸生成硝酸铅与一氧化氮",
+     "heat": "放热"
+    },
+    {
+     "equation": "Pb + H₂SO₄ = PbSO₄↓ + H₂↑",
+     "cond": "",
+     "ionic": "Pb + 2H⁺ + SO₄²⁻ = PbSO₄↓ + H₂↑",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "生成难溶硫酸铅覆盖表面，反应很快停止",
+     "heat": "放热"
+    },
+    {
+     "equation": "Pb + CuSO₄ = PbSO₄↓ + Cu",
+     "cond": "",
+     "ionic": "Pb + Cu²⁺ + SO₄²⁻ = PbSO₄↓ + Cu",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "置换出铜并生成硫酸铅沉淀",
+     "heat": "放热"
+    },
+    {
+     "equation": "Pb + S = PbS",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硫化合生成黑色硫化铅",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铅",
+    "Pb",
+    "pb",
+    "Lead",
+    "铅单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0335"
+    ],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "主族金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0363",
+   "name": "铋",
+   "formula": "Bi",
+   "english": "Bismuth",
+   "category": "单质",
+   "molarMass": 208.98,
+   "appearance": "银白色带粉红色金属，熔点 271.4 ℃，沸点 1564 ℃，密度 9.78 g·cm⁻³，质脆；凝固时体积膨胀",
+   "properties": "活动性弱于铜（氢后金属）：不与稀盐酸、稀硫酸反应；溶于硝酸；加热氧化生成氧化铋；低熔点合金成分",
+   "uses": "低熔点合金（保险丝）、铋盐医药（胃药）、无铅焊料、化妆品颜料",
+   "hazards": "金属铋低毒（重金属中少见）；铋盐过量有害",
+   "examPoints": [
+    "氢后金属不与稀盐酸反应",
+    "凝固膨胀（与水、镓相似）",
+    "低熔点合金成分",
+    "Bi³⁺ 水解生成 BiOCl 白色沉淀"
+   ],
+   "relatedReactions": [
+    "4Bi + 3O₂ = 2Bi₂O₃",
+    "Bi + 6HNO₃ = Bi(NO₃)₃ + 3NO₂↑ + 3H₂O",
+    "2Bi + 3Cl₂ = 2BiCl₃",
+    "BiCl₃ + H₂O = BiOCl↓ + 2HCl"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "银白色带粉红",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与稀盐酸，溶于硝酸",
+    "meltingPoint": "271.4",
+    "boilingPoint": "1564",
+    "density": "9.78",
+    "notes": "银白色带粉红脆金属"
+   },
+   "chemicalPoints": [
+    "溶于硝酸生成硝酸铋",
+    "加热氧化生成氧化铋",
+    "与氯气生成氯化铋"
+   ],
+   "preparation": "工业：铅、铜冶炼副产品回收精炼",
+   "test": "不溶于稀盐酸、溶于硝酸；铋盐溶液稀释水解变浑浊",
+   "storage": "密封干燥保存",
+   "reactionDetails": [
+    {
+     "equation": "4Bi + 3O₂ = 2Bi₂O₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成黄色氧化铋",
+     "heat": "放热"
+    },
+    {
+     "equation": "Bi + 6HNO₃ = Bi(NO₃)₃ + 3NO₂↑ + 3H₂O",
+     "cond": "浓HNO₃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硝酸强氧化体系，不写离子方程式",
+     "note": "溶于浓硝酸生成硝酸铋与二氧化氮",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Bi + 3Cl₂ = 2BiCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成氯化铋",
+     "heat": "放热"
+    },
+    {
+     "equation": "BiCl₃ + H₂O = BiOCl↓ + 2HCl",
+     "cond": "",
+     "ionic": "Bi³⁺ + Cl⁻ + H₂O = BiOCl↓ + 2H⁺",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "氯化铋水解生成白色氯氧化铋沉淀（加盐酸可溶解）",
+     "heat": ""
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "铋",
+    "Bi",
+    "bi",
+    "Bismuth",
+    "铋单质"
+   ],
+   "examTags": [
+    "金属矿物资源的开发利用（热分解、热还原、电解三种冶炼方法）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "主族金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0364",
+   "name": "硼",
+   "formula": "B",
+   "english": "Boron",
+   "category": "单质",
+   "molarMass": 10.81,
+   "appearance": "黑色/棕色固体（无定形）或灰黑色晶体，熔点约 2076 ℃，沸点约 3927 ℃，密度约 2.3 g·cm⁻³，硬度大",
+   "properties": "常温性质稳定；高温与氧、氮、卤素化合；与热浓硝酸、浓硫酸反应生成硼酸；硼酸是弱酸，硼砂水溶液呈碱性",
+   "uses": "硼钢与硼硅玻璃、硼砂、半导体掺杂、耐高温陶瓷（氮化硼）",
+   "hazards": "单质硼低毒；硼酸过量有害",
+   "examPoints": [
+    "硼酸 H₃BO₃ 是一元弱酸（电离方式特殊）",
+    "硼砂水溶液碱性",
+    "镁热还原 B₂O₃ 制硼",
+    "氮化硼耐高温"
+   ],
+   "relatedReactions": [
+    "4B + 3O₂ = 2B₂O₃",
+    "2B + 3F₂ = 2BF₃",
+    "2B + N₂ = 2BN",
+    "B + 3HNO₃ = H₃BO₃ + 3NO₂↑",
+    "B₂O₃ + 3Mg = 2B + 3MgO"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "黑色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水、酸与碱（常温）",
+    "meltingPoint": "2076",
+    "boilingPoint": "3927",
+    "density": "2.3",
+    "notes": "黑色固体，硬度大"
+   },
+   "chemicalPoints": [
+    "高温燃烧生成三氧化二硼",
+    "与氟气生成三氟化硼",
+    "与氮气生成氮化硼",
+    "热浓硝酸氧化为硼酸"
+   ],
+   "preparation": "实验室：镁粉还原三氧化二硼；工业：电解熔融硼酸盐或氢还原卤化硼",
+   "test": "硼酸盐焰色呈绿色；硼酸使姜黄试纸变红棕色",
+   "storage": "密封干燥保存",
+   "reactionDetails": [
+    {
+     "equation": "4B + 3O₂ = 2B₂O₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温燃烧生成三氧化二硼",
+     "heat": "放热"
+    },
+    {
+     "equation": "2B + 3F₂ = 2BF₃",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氟气常温化合生成三氟化硼",
+     "heat": "放热"
+    },
+    {
+     "equation": "2B + N₂ = 2BN",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温生成氮化硼（耐高温陶瓷）",
+     "heat": "放热"
+    },
+    {
+     "equation": "B + 3HNO₃ = H₃BO₃ + 3NO₂↑",
+     "cond": "浓HNO₃、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硝酸强氧化体系，不写离子方程式",
+     "note": "热浓硝酸氧化硼为硼酸",
+     "heat": "放热"
+    },
+    {
+     "equation": "B₂O₃ + 3Mg = 2B + 3MgO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "镁热还原三氧化二硼制硼",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "硼",
+    "B",
+    "b",
+    "Boron",
+    "硼单质"
+   ],
+   "examTags": [
+    "元素周期表的应用（农药、半导体、催化剂元素区域）*",
+    "元素金属性、非金属性的递变（同周期、同主族）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "类金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0365",
+   "name": "锗",
+   "formula": "Ge",
+   "english": "Germanium",
+   "category": "单质",
+   "molarMass": 72.63,
+   "appearance": "灰白色晶体，熔点 938 ℃，沸点 2833 ℃，密度 5.32 g·cm⁻³，有金属光泽、质脆",
+   "properties": "半导体（第一代半导体材料）；常温性质稳定，不与水、稀酸反应；加热氧化生成二氧化锗；与氯气生成四氯化锗",
+   "uses": "红外光学材料、光纤掺杂、半导体器件、太阳能电池",
+   "hazards": "单质锗低毒；锗化合物粉尘须防护",
+   "examPoints": [
+    "门捷列夫预言的类硅元素",
+    "半导体材料（与硅对比）",
+    "红外透射材料"
+   ],
+   "relatedReactions": [
+    "Ge + O₂ = GeO₂",
+    "Ge + 2Cl₂ = GeCl₄",
+    "Ge + 4HNO₃ = GeO₂ + 4NO₂↑ + 2H₂O",
+    "GeO₂ + 2H₂ = Ge + 2H₂O"
+   ],
+   "physical": {
+    "state": "晶体",
+    "color": "灰白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与稀酸",
+    "meltingPoint": "938",
+    "boilingPoint": "2833",
+    "density": "5.32",
+    "notes": "灰白色晶体，有金属光泽"
+   },
+   "chemicalPoints": [
+    "加热氧化生成二氧化锗",
+    "与氯气生成四氯化锗",
+    "浓硝酸氧化为二氧化锗"
+   ],
+   "preparation": "工业：锌冶炼副产品回收，GeCl₄ 水解得 GeO₂ 后氢气还原",
+   "test": "靠半导体特性与光谱检验鉴别",
+   "storage": "密封干燥保存，防潮防氧化",
+   "reactionDetails": [
+    {
+     "equation": "Ge + O₂ = GeO₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成二氧化锗",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ge + 2Cl₂ = GeCl₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成四氯化锗（提纯中间产物）",
+     "heat": "放热"
+    },
+    {
+     "equation": "Ge + 4HNO₃ = GeO₂ + 4NO₂↑ + 2H₂O",
+     "cond": "浓HNO₃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硝酸强氧化体系，不写离子方程式",
+     "note": "浓硝酸氧化锗为二氧化锗",
+     "heat": "放热"
+    },
+    {
+     "equation": "GeO₂ + 2H₂ = Ge + 2H₂O",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氢气还原二氧化锗制高纯锗",
+     "heat": "吸热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "锗",
+    "Ge",
+    "ge",
+    "Germanium",
+    "锗单质"
+   ],
+   "examTags": [
+    "硅单质与半导体",
+    "元素周期表的应用（农药、半导体、催化剂元素区域）*",
+    "元素金属性、非金属性的递变（同周期、同主族）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "类金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0366",
+   "name": "砷",
+   "formula": "As",
+   "english": "Arsenic",
+   "category": "单质",
+   "molarMass": 74.92,
+   "appearance": "灰色晶体（灰砷），密度 5.73 g·cm⁻³，加热升华（约 614 ℃），有金属光泽、质脆；另有黄砷、黑砷同素异形体",
+   "properties": "常温较稳定；加热在空气中燃烧生成剧毒三氧化二砷（砒霜）；与氯气、硫化合；浓硝酸氧化为砷酸",
+   "uses": "砷化镓半导体、合金添加剂、木材防腐（受限）",
+   "hazards": "砷及其化合物剧毒（三氧化二砷即砒霜），严格管控",
+   "examPoints": [
+    "As₂O₃ 俗称砒霜剧毒",
+    "砷化镓半导体",
+    "与磷同族性质递变"
+   ],
+   "relatedReactions": [
+    "4As + 3O₂ = 2As₂O₃",
+    "2As + 3Cl₂ = 2AsCl₃",
+    "As + 5HNO₃ = H₃AsO₄ + 5NO₂↑ + H₂O",
+    "2As + 3S = As₂S₃"
+   ],
+   "physical": {
+    "state": "晶体",
+    "color": "灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水",
+    "meltingPoint": "817（三相点）",
+    "boilingPoint": "614（升华）",
+    "density": "5.73",
+    "notes": "灰色晶体，有金属光泽，易升华"
+   },
+   "chemicalPoints": [
+    "燃烧生成三氧化二砷",
+    "与氯气生成三氯化砷",
+    "浓硝酸氧化为砷酸"
+   ],
+   "preparation": "工业：含砷矿石焙烧回收三氧化二砷后碳热还原",
+   "test": "马氏试砷法：砷化氢受热分解出砷镜（经典检验）",
+   "storage": "密封保存，专柜管理，按剧毒品管控",
+   "reactionDetails": [
+    {
+     "equation": "4As + 3O₂ = 2As₂O₃",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧生成白色剧毒三氧化二砷烟雾",
+     "heat": "放热"
+    },
+    {
+     "equation": "2As + 3Cl₂ = 2AsCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成三氯化砷",
+     "heat": "放热"
+    },
+    {
+     "equation": "As + 5HNO₃ = H₃AsO₄ + 5NO₂↑ + H₂O",
+     "cond": "浓HNO₃、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硝酸强氧化体系，不写离子方程式",
+     "note": "浓硝酸氧化砷为砷酸",
+     "heat": "放热"
+    },
+    {
+     "equation": "2As + 3S = As₂S₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硫化合生成黄色三硫化二砷（雌黄）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "砷",
+    "As",
+    "as",
+    "Arsenic",
+    "砷单质",
+    "灰砷"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "元素周期表的应用（农药、半导体、催化剂元素区域）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "类金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0367",
+   "name": "锑",
+   "formula": "Sb",
+   "english": "Antimony",
+   "category": "单质",
+   "molarMass": 121.76,
+   "appearance": "银白色晶体，熔点 630.6 ℃，沸点 1587 ℃，密度 6.70 g·cm⁻³，质脆、有金属光泽",
+   "properties": "常温稳定；加热氧化生成三氧化二锑（阻燃剂）；与氯气化合（少量 SbCl₃、过量 SbCl₅）；不与稀盐酸反应",
+   "uses": "阻燃剂（三氧化二锑）、铅锑合金（蓄电池极板）、半导体材料",
+   "hazards": "锑化合物有毒，粉尘须防护",
+   "examPoints": [
+    "Sb₂O₃ 阻燃剂",
+    "与氯气少量/过量产物不同",
+    "铅锑合金"
+   ],
+   "relatedReactions": [
+    "4Sb + 3O₂ = 2Sb₂O₃",
+    "2Sb + 3Cl₂ = 2SbCl₃",
+    "2Sb + 5Cl₂ = 2SbCl₅",
+    "2Sb + 3S = Sb₂S₃"
+   ],
+   "physical": {
+    "state": "晶体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与稀盐酸",
+    "meltingPoint": "630.6",
+    "boilingPoint": "1587",
+    "density": "6.70",
+    "notes": "银白色脆晶体，有金属光泽"
+   },
+   "chemicalPoints": [
+    "加热氧化生成三氧化二锑",
+    "与氯气生成三氯化锑或五氯化锑",
+    "与硫生成三硫化二锑"
+   ],
+   "preparation": "工业：辉锑矿（Sb₂S₃）焙烧还原熔炼",
+   "test": "锑盐水解生成白色沉淀；靠光谱与特征水解鉴别",
+   "storage": "密封干燥保存，粉尘防护",
+   "reactionDetails": [
+    {
+     "equation": "4Sb + 3O₂ = 2Sb₂O₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成三氧化二锑（阻燃剂）",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Sb + 3Cl₂ = 2SbCl₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氯气少量生成三氯化锑",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Sb + 5Cl₂ = 2SbCl₅",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氯气过量生成五氯化锑（少量/过量分支）",
+     "heat": "放热"
+    },
+    {
+     "equation": "2Sb + 3S = Sb₂S₃",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与硫化合生成三硫化二锑",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "锑",
+    "Sb",
+    "sb",
+    "Antimony",
+    "锑单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "类金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0368",
+   "name": "碲",
+   "formula": "Te",
+   "english": "Tellurium",
+   "category": "单质",
+   "molarMass": 127.6,
+   "appearance": "银白色晶体，熔点 449.5 ℃，沸点 988 ℃，密度 6.24 g·cm⁻³，有金属光泽、质脆，半导体",
+   "properties": "与硫、硒同族：加热氧化生成二氧化碲；与氢气生成碲化氢（剧毒）；浓硫酸氧化之；非金属性弱于硒",
+   "uses": "碲化镉薄膜太阳能电池、热电材料、合金添加剂",
+   "hazards": "碲化合物有毒，碲化氢剧毒",
+   "examPoints": [
+    "与 S、Se 同族递变",
+    "碲化镉太阳能电池",
+    "半导体材料"
+   ],
+   "relatedReactions": [
+    "Te + O₂ = TeO₂",
+    "Te + 2Cl₂ = TeCl₄",
+    "Te + 2H₂SO₄ = TeO₂ + 2SO₂↑ + 2H₂O",
+    "H₂ + Te = H₂Te"
+   ],
+   "physical": {
+    "state": "晶体",
+    "color": "银白色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水",
+    "meltingPoint": "449.5",
+    "boilingPoint": "988",
+    "density": "6.24",
+    "notes": "银白色晶体，半导体"
+   },
+   "chemicalPoints": [
+    "加热氧化生成二氧化碲",
+    "与氯气生成四氯化碲",
+    "浓硫酸氧化碲",
+    "与氢气生成碲化氢"
+   ],
+   "preparation": "工业：铜电解阳极泥回收提纯",
+   "test": "靠光谱与碲的特征化合物颜色鉴别",
+   "storage": "密封干燥保存，粉尘防护",
+   "reactionDetails": [
+    {
+     "equation": "Te + O₂ = TeO₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "加热氧化生成二氧化碲",
+     "heat": "放热"
+    },
+    {
+     "equation": "Te + 2Cl₂ = TeCl₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氯气化合生成四氯化碲",
+     "heat": "放热"
+    },
+    {
+     "equation": "Te + 2H₂SO₄ = TeO₂ + 2SO₂↑ + 2H₂O",
+     "cond": "浓H₂SO₄、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硫酸强氧化体系，不写离子方程式",
+     "note": "浓硫酸氧化碲生成二氧化碲与二氧化硫",
+     "heat": "放热"
+    },
+    {
+     "equation": "H₂ + Te = H₂Te",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氢气化合生成剧毒碲化氢（稳定性弱于 H₂Se、H₂S）",
+     "heat": "吸热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "碲",
+    "Te",
+    "te",
+    "Tellurium",
+    "碲单质"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "元素周期表的应用（农药、半导体、催化剂元素区域）*"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "类金属",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0369",
+   "name": "硫（单斜硫）",
+   "formula": "S",
+   "english": "Sulfur (monoclinic)",
+   "category": "单质",
+   "molarMass": 32.06,
+   "appearance": "淡黄色针状晶体，熔点 119 ℃，沸点 445 ℃，密度 1.96 g·cm⁻³；不溶于水，微溶于酒精，易溶于二硫化碳",
+   "properties": "与斜方硫互为同素异形体，化学性质相同：燃烧生成二氧化硫，既有氧化性（与金属、氢气）又有还原性（与氧气、浓硫酸）；95.5 ℃以上稳定，冷却后逐渐转变为斜方硫",
+   "uses": "制硫酸、橡胶硫化、农药；单斜硫是硫的同素异形体教学实例",
+   "hazards": "粉尘可燃，燃烧产物二氧化硫有毒",
+   "examPoints": [
+    "与斜方硫互为同素异形体（95.5 ℃为转变温度）",
+    "化学性质与斜方硫相同",
+    "硫的氧化性弱于氯气（Fe+S 生成 FeS、2Cu+S 生成 Cu₂S）"
+   ],
+   "relatedReactions": [
+    "S + O₂ = SO₂",
+    "Fe + S = FeS",
+    "S + H₂ ⇌ H₂S",
+    "S + 2H₂SO₄ = 3SO₂↑ + 2H₂O",
+    "3S + 6NaOH = 2Na₂S + Na₂SO₃ + 3H₂O"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "淡黄色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，易溶于二硫化碳",
+    "meltingPoint": "119",
+    "boilingPoint": "445",
+    "density": "1.96",
+    "notes": "淡黄色针状晶体"
+   },
+   "chemicalPoints": [
+    "燃烧生成二氧化硫",
+    "与铁、铜生成低价硫化物",
+    "与热浓碱歧化",
+    "浓硫酸氧化为二氧化硫"
+   ],
+   "preparation": "熔融硫缓慢冷却结晶得单斜硫；工业硫来自开采或石油脱硫回收",
+   "test": "燃烧生成有刺激性气味的二氧化硫，可使品红溶液褪色",
+   "storage": "密封阴凉保存，远离火源",
+   "reactionDetails": [
+    {
+     "equation": "S + O₂ = SO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧发出淡蓝色火焰，生成刺激性二氧化硫",
+     "heat": "放热"
+    },
+    {
+     "equation": "Fe + S = FeS",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与铁生成硫化亚铁（硫氧化性弱，只氧化到低价）",
+     "heat": "放热"
+    },
+    {
+     "equation": "S + H₂ ⇌ H₂S",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氢气化合生成硫化氢（可逆，△表示加热）",
+     "heat": "放热"
+    },
+    {
+     "equation": "S + 2H₂SO₄ = 3SO₂↑ + 2H₂O",
+     "cond": "浓H₂SO₄、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硫酸强氧化体系，不写离子方程式",
+     "note": "浓硫酸氧化硫，自身被还原为二氧化硫",
+     "heat": "放热"
+    },
+    {
+     "equation": "3S + 6NaOH = 2Na₂S + Na₂SO₃ + 3H₂O",
+     "cond": "△",
+     "ionic": "3S + 6OH⁻ = 2S²⁻ + SO₃²⁻ + 3H₂O",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "热浓碱中歧化（清洗硫附着的试管）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "硫（单斜硫）",
+    "S",
+    "s",
+    "Sulfur (monoclinic)",
+    "单斜硫"
+   ],
+   "examTags": [
+    "硫单质的性质",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0032",
+     "rxn-0069"
+    ],
+    "asProduct": [
+     "rxn-0074",
+     "rxn-0075"
+    ],
+    "preparation": []
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0007"
+   ]
+  },
+  {
+   "id": "cmp-0370",
+   "name": "磷（黑磷）",
+   "formula": "P",
+   "english": "Phosphorus (black)",
+   "category": "单质",
+   "molarMass": 30.97,
+   "appearance": "黑色片层状固体，密度 2.69 g·cm⁻³，不溶于水与二硫化碳；层状结构与石墨相似，能导电（半导体）",
+   "properties": "磷的同素异形体中最稳定者：着火点高、常温不易自燃、无毒（与白磷剧毒易自燃形成鲜明对比）；加热燃烧仍生成五氧化二磷",
+   "uses": "新型二维半导体材料研究、电池负极材料",
+   "hazards": "本身低毒；加热燃烧产物五氧化二磷有刺激性",
+   "examPoints": [
+    "白磷、红磷、黑磷互为同素异形体，稳定性黑>红>白",
+    "黑磷层状结构能导电",
+    "白磷高压加热可转化为黑磷"
+   ],
+   "relatedReactions": [
+    "4P + 5O₂ = 2P₂O₅",
+    "2P + 3Cl₂ = 2PCl₃",
+    "2P + 5Cl₂ = 2PCl₅",
+    "P₄ = 4P"
+   ],
+   "physical": {
+    "state": "固体",
+    "color": "黑色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与二硫化碳",
+    "meltingPoint": "—（加热升华）",
+    "boilingPoint": "—",
+    "density": "2.69",
+    "notes": "黑色片层状固体，能导电"
+   },
+   "chemicalPoints": [
+    "燃烧生成五氧化二磷",
+    "与氯气生成三氯化磷或五氯化磷（少量/过量）"
+   ],
+   "preparation": "白磷在高压下加热转化制得黑磷",
+   "test": "黑色片层状、能导电；燃烧产物使湿润蓝色石蕊试纸变红（五氧化二磷吸水成磷酸）",
+   "storage": "密封干燥保存，远离热源",
+   "reactionDetails": [
+    {
+     "equation": "4P + 5O₂ = 2P₂O₅",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧生成五氧化二磷白色烟雾",
+     "heat": "放热"
+    },
+    {
+     "equation": "2P + 3Cl₂ = 2PCl₃",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氯气少量生成三氯化磷",
+     "heat": "放热"
+    },
+    {
+     "equation": "2P + 5Cl₂ = 2PCl₅",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氯气过量生成五氯化磷（少量/过量分支）",
+     "heat": "放热"
+    },
+    {
+     "equation": "P₄ = 4P",
+     "cond": "高压、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "白磷高压加热转化为黑磷（同素异形体转化）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "磷（黑磷）",
+    "P",
+    "p",
+    "Phosphorus (black)",
+    "黑磷"
+   ],
+   "examTags": [
+    "物质间的转化关系（单质→氧化物→酸或碱→盐的转化链）",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0092"
+    ],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0008",
+    "cmp-0009"
+   ]
+  },
+  {
+   "id": "cmp-0371",
+   "name": "碳（富勒烯 C₆₀）",
+   "formula": "C₆₀",
+   "english": "Fullerene C60",
+   "category": "单质",
+   "molarMass": 720.66,
+   "appearance": "紫红色晶体（溶液呈紫红色），密度约 1.65 g·cm⁻³，不溶于水，溶于苯、甲苯等有机溶剂；分子为足球状笼形结构",
+   "properties": "碳的同素异形体（分子晶体）：60 个碳原子构成截角二十面体，含 12 个五边形与 20 个六边形；化学性质以加成反应为主，燃烧生成二氧化碳",
+   "uses": "超导与光电材料研究、药物载体、催化剂载体",
+   "hazards": "粉尘防护；溶剂苯有毒须通风",
+   "examPoints": [
+    "C₆₀ 是分子晶体（与金刚石共价晶体对比）",
+    "12 个五边形、20 个六边形",
+    "金刚石、石墨、C₆₀ 互为同素异形体",
+    "摩尔质量 720 g·mol⁻¹ 计算题素材"
+   ],
+   "relatedReactions": [
+    "C₆₀ + 60O₂ = 60CO₂",
+    "C₆₀ + 30H₂ = C₆₀H₆₀",
+    "3K + C₆₀ = K₃C₆₀"
+   ],
+   "physical": {
+    "state": "晶体",
+    "color": "紫红色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水，溶于苯、甲苯",
+    "meltingPoint": "—（升华）",
+    "boilingPoint": "—",
+    "density": "1.65",
+    "notes": "足球状笼形分子晶体"
+   },
+   "chemicalPoints": [
+    "燃烧生成二氧化碳",
+    "与氢气加成生成氢化富勒烯"
+   ],
+   "preparation": "石墨电弧放电蒸发后萃取分离制得",
+   "test": "溶于甲苯呈紫红色溶液；质谱分子量 720",
+   "storage": "密封避光干燥保存",
+   "reactionDetails": [
+    {
+     "equation": "C₆₀ + 60O₂ = 60CO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "完全燃烧生成二氧化碳",
+     "heat": "放热"
+    },
+    {
+     "equation": "C₆₀ + 30H₂ = C₆₀H₆₀",
+     "cond": "催化剂、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "催化加氢生成氢化富勒烯（加成反应）",
+     "heat": "放热"
+    },
+    {
+     "equation": "3K + C₆₀ = K₃C₆₀",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "钾掺杂生成 K₃C₆₀（低温超导材料）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "碳（富勒烯 C₆₀）",
+    "C₆₀",
+    "C60",
+    "c60",
+    "Fullerene C60",
+    "富勒烯",
+    "足球烯"
+   ],
+   "examTags": [
+    "分子晶体的结构特点与性质（熔点低、硬度小）",
+    "共价晶体的结构与性质（金刚石、二氧化硅的空间网状结构）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0010",
+    "cmp-0011",
+    "cmp-0372",
+    "cmp-0373"
+   ]
+  },
+  {
+   "id": "cmp-0372",
+   "name": "碳（石墨烯）",
+   "formula": "C",
+   "english": "Graphene",
+   "category": "单质",
+   "molarMass": 12.01,
+   "appearance": "单层碳原子蜂窝状平面结构，几乎透明，强度极高，导电导热性能优异；是石墨的单层剥离产物",
+   "properties": "碳的同素异形体：碳原子 sp² 杂化成平面六边形网络；常温化学性质稳定，强氧化条件下可被氧化；化学反应以碳骨架氧化为主",
+   "uses": "柔性电极、超级电容器、导热膜、传感器与复合材料",
+   "hazards": "粉尘防护；纳米材料长期毒性研究中",
+   "examPoints": [
+    "石墨烯是单层石墨（混合型晶体层内结构）",
+    "sp² 杂化平面六边形",
+    "导电性源于未杂化 p 电子离域",
+    "与金刚石 sp³ 对比"
+   ],
+   "relatedReactions": [
+    "C + O₂ = CO₂",
+    "C + 2H₂SO₄ = CO₂↑ + 2SO₂↑ + 2H₂O",
+    "C + H₂O = CO + H₂"
+   ],
+   "physical": {
+    "state": "固体（单层）",
+    "color": "灰黑色（单层近透明）",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与有机溶剂",
+    "meltingPoint": "—",
+    "boilingPoint": "—",
+    "density": "—（单层材料）",
+    "notes": "单层蜂窝状碳原子平面"
+   },
+   "chemicalPoints": [
+    "强氧化条件下燃烧生成二氧化碳",
+    "浓硫酸加热氧化",
+    "高温与水蒸气生成水煤气（碳骨架反应）"
+   ],
+   "preparation": "机械剥离石墨、化学气相沉积或氧化石墨还原制得",
+   "test": "拉曼光谱特征峰；单层透光率约 97.7%",
+   "storage": "密封干燥保存，防团聚",
+   "reactionDetails": [
+    {
+     "equation": "C + O₂ = CO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "强氧化条件下碳骨架燃烧生成二氧化碳",
+     "heat": "放热"
+    },
+    {
+     "equation": "C + 2H₂SO₄ = CO₂↑ + 2SO₂↑ + 2H₂O",
+     "cond": "浓H₂SO₄、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硫酸强氧化体系，不写离子方程式",
+     "note": "热浓硫酸氧化碳骨架（石墨烯氧化制备的原理基础）",
+     "heat": "放热"
+    },
+    {
+     "equation": "C + H₂O = CO + H₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温与水蒸气反应生成水煤气",
+     "heat": "吸热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "碳（石墨烯）",
+    "C",
+    "c",
+    "Graphene",
+    "石墨烯"
+   ],
+   "examTags": [
+    "石墨的混合型晶体（层状、导电）",
+    "共价晶体的结构与性质（金刚石、二氧化硅的空间网状结构）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0078",
+     "rxn-0094",
+     "rxn-0100",
+     "rxn-0101",
+     "rxn-0102",
+     "rxn-0153"
+    ],
+    "asProduct": [
+     "rxn-0014"
+    ],
+    "preparation": []
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0010",
+    "cmp-0011",
+    "cmp-0371",
+    "cmp-0373"
+   ]
+  },
+  {
+   "id": "cmp-0373",
+   "name": "碳（无定形碳）",
+   "formula": "C",
+   "english": "Amorphous carbon",
+   "category": "单质",
+   "molarMass": 12.01,
+   "appearance": "黑色粉末或多孔固体（木炭、活性炭、焦炭、炭黑），密度约 1.8～2.1 g·cm⁻³，不溶于水；活性炭疏松多孔、吸附能力强",
+   "properties": "碳的同素异形体（微晶石墨无序堆积）：常温稳定，高温有还原性（冶炼金属、制水煤气）；氧气不足燃烧生成一氧化碳；活性炭靠物理吸附除色除味",
+   "uses": "活性炭净水除味、焦炭炼铁、炭黑橡胶填料与墨水、木炭燃料",
+   "hazards": "粉尘刺激呼吸道；燃烧不完全产生有毒一氧化碳",
+   "examPoints": [
+    "活性炭吸附是物理变化",
+    "氧气充足生成 CO₂、不足生成 CO（少量/过量分支）",
+    "焦炭炼铁还原氧化铁",
+    "碳的还原性高温才显著"
+   ],
+   "relatedReactions": [
+    "C + O₂ = CO₂",
+    "2C + O₂ = 2CO",
+    "C + CO₂ = 2CO",
+    "C + 2CuO = 2Cu + CO₂↑",
+    "C + H₂O = CO + H₂",
+    "3C + Fe₂O₃ = 2Fe + 3CO↑"
+   ],
+   "physical": {
+    "state": "粉末",
+    "color": "黑色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水与有机溶剂",
+    "meltingPoint": "—（升华）",
+    "boilingPoint": "—",
+    "density": "1.8～2.1",
+    "notes": "黑色多孔固体，吸附性强"
+   },
+   "chemicalPoints": [
+    "燃烧生成二氧化碳或一氧化碳",
+    "高温还原氧化铜、氧化铁",
+    "与水蒸气生成水煤气",
+    "与二氧化碳生成一氧化碳"
+   ],
+   "preparation": "木材干馏得木炭、煤干馏得焦炭、烃类不完全燃烧得炭黑、活化处理得活性炭",
+   "test": "燃烧生成使澄清石灰水变浑浊的二氧化碳；活性炭使红墨水褪色（吸附）",
+   "storage": "密封干燥保存，远离火源（粉尘防爆）",
+   "reactionDetails": [
+    {
+     "equation": "C + O₂ = CO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氧气充足完全燃烧生成二氧化碳",
+     "heat": "放热"
+    },
+    {
+     "equation": "2C + O₂ = 2CO",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氧气不足不完全燃烧生成有毒一氧化碳",
+     "heat": "放热"
+    },
+    {
+     "equation": "C + CO₂ = 2CO",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温与二氧化碳反应生成一氧化碳（吸热）",
+     "heat": "吸热"
+    },
+    {
+     "equation": "C + 2CuO = 2Cu + CO₂↑",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "高温还原氧化铜，黑色粉末变红色",
+     "heat": "吸热"
+    },
+    {
+     "equation": "C + H₂O = CO + H₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与水蒸气生成水煤气",
+     "heat": "吸热"
+    },
+    {
+     "equation": "3C + Fe₂O₃ = 2Fe + 3CO↑",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "焦炭（经一氧化碳）炼铁的还原基础",
+     "heat": "吸热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "碳（无定形碳）",
+    "C",
+    "c",
+    "Amorphous carbon",
+    "木炭",
+    "活性炭",
+    "焦炭",
+    "炭黑",
+    "无定形碳"
+   ],
+   "examTags": [
+    "氧化性、还原性强弱比较",
+    "物质间的转化关系（单质→氧化物→酸或碱→盐的转化链）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [
+     "rxn-0078",
+     "rxn-0094",
+     "rxn-0100",
+     "rxn-0101",
+     "rxn-0102",
+     "rxn-0153"
+    ],
+    "asProduct": [
+     "rxn-0014"
+    ],
+    "preparation": []
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": [
+    "cmp-0010",
+    "cmp-0011",
+    "cmp-0371",
+    "cmp-0372"
+   ]
+  },
+  {
+   "id": "cmp-0374",
+   "name": "硒",
+   "formula": "Se",
+   "english": "Selenium",
+   "category": "单质",
+   "molarMass": 78.97,
+   "appearance": "灰色晶体（灰硒），熔点 221 ℃，沸点 685 ℃，密度 4.81 g·cm⁻³；另有红硒同素异形体；半导体，光照下导电性增强",
+   "properties": "与硫同族：非金属性弱于硫；加热燃烧生成二氧化硒；与氢气生成硒化氢（剧毒，稳定性弱于硫化氢）；浓硫酸氧化之",
+   "uses": "光电管与复印机光导材料、太阳能电池、玻璃脱色剂、微量元素补充剂",
+   "hazards": "硒过量中毒；硒化氢剧毒",
+   "examPoints": [
+    "与 S 同族：H₂Se 稳定性弱于 H₂S、酸性强于 H₂S",
+    "光导电性（光电材料）",
+    "人体必需微量元素、过量中毒"
+   ],
+   "relatedReactions": [
+    "Se + O₂ = SeO₂",
+    "Se + 2H₂SO₄ = SeO₂ + 2SO₂↑ + 2H₂O",
+    "H₂ + Se = H₂Se",
+    "Na₂SO₃ + Se = Na₂SeSO₃"
+   ],
+   "physical": {
+    "state": "晶体",
+    "color": "灰色",
+    "odor": "无明显气味",
+    "solubility": "不溶于水",
+    "meltingPoint": "221",
+    "boilingPoint": "685",
+    "density": "4.81",
+    "notes": "灰色晶体，半导体、光导电"
+   },
+   "chemicalPoints": [
+    "燃烧生成二氧化硒",
+    "浓硫酸氧化硒",
+    "与氢气生成硒化氢",
+    "与亚硫酸钠生成硒代硫酸钠"
+   ],
+   "preparation": "铜电解阳极泥回收提纯",
+   "test": "燃烧生成二氧化硒；硒的化合物特征颜色与光谱鉴别",
+   "storage": "密封避光干燥保存",
+   "reactionDetails": [
+    {
+     "equation": "Se + O₂ = SeO₂",
+     "cond": "点燃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "燃烧生成二氧化硒",
+     "heat": "放热"
+    },
+    {
+     "equation": "Se + 2H₂SO₄ = SeO₂ + 2SO₂↑ + 2H₂O",
+     "cond": "浓H₂SO₄、△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "浓硫酸强氧化体系，不写离子方程式",
+     "note": "浓硫酸氧化硒生成二氧化硒",
+     "heat": "放热"
+    },
+    {
+     "equation": "H₂ + Se = H₂Se",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "与氢气化合生成剧毒硒化氢（稳定性弱于 H₂S）",
+     "heat": "吸热"
+    },
+    {
+     "equation": "Na₂SO₃ + Se = Na₂SeSO₃",
+     "cond": "△",
+     "ionic": "SO₃²⁻ + Se = SeSO₃²⁻",
+     "ionicApplicable": true,
+     "ionicNote": "",
+     "note": "与亚硫酸钠化合生成硒代硫酸钠（与硫的反应类比）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "硒",
+    "Se",
+    "se",
+    "Selenium",
+    "硒单质",
+    "灰硒"
+   ],
+   "examTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "硫单质的性质"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "非金属固体",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0375",
+   "name": "氖气",
+   "formula": "Ne",
+   "english": "Neon",
+   "category": "单质",
+   "molarMass": 20.18,
+   "appearance": "无色无味气体，熔点 -248.6 ℃，沸点 -246.1 ℃，密度 0.900 g·L⁻¹（标况）；通电发出红光",
+   "properties": "稀有气体，化学性质极不活泼，至今未制得稳定的氖化合物；放电发红光是霓虹灯原理",
+   "uses": "霓虹灯与指示灯、低温制冷、激光器工作气体",
+   "hazards": "高浓度可致窒息；高压气瓶防爆",
+   "examPoints": [
+    "稀有气体极不活泼的原因（稳定电子层结构）",
+    "通电发红光（霓虹灯）",
+    "空气中含量极少、分离液态空气制取"
+   ],
+   "relatedReactions": [],
+   "physical": {
+    "state": "气体",
+    "color": "无色",
+    "odor": "无味",
+    "solubility": "难溶于水",
+    "meltingPoint": "-248.6",
+    "boilingPoint": "-246.1",
+    "density": "0.900 g·L⁻¹（标况）",
+    "notes": "无色无味气体，通电发红光"
+   },
+   "chemicalPoints": [
+    "无典型化学反应（无稳定化合物）",
+    "放电发光是物理变化"
+   ],
+   "preparation": "分离液态空气提纯（空气中体积分数约 0.0018%）",
+   "test": "放电管中发出特征红光，光谱检验",
+   "storage": "高压气瓶密封保存，远离热源",
+   "reactionDetails": [],
+   "noTypicalReactionNote": "稀有气体电子层结构稳定，氖至今无稳定化合物，高中阶段无典型化学反应；通电发红光为物理变化",
+   "searchAliases": [
+    "氖气",
+    "Ne",
+    "ne",
+    "Neon",
+    "氖"
+   ],
+   "examTags": [
+    "物质间的转化关系（单质→氧化物→酸或碱→盐的转化链）",
+    "元素金属性、非金属性的递变（同周期、同主族）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "稀有气体",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0376",
+   "name": "氩气",
+   "formula": "Ar",
+   "english": "Argon",
+   "category": "单质",
+   "molarMass": 39.95,
+   "appearance": "无色无味气体，熔点 -189.3 ℃，沸点 -185.8 ℃，密度 1.784 g·L⁻¹（标况）；空气中含量最高的稀有气体（约 0.93%）",
+   "properties": "稀有气体，化学性质极不活泼，不与任何物质化合（常温常压）；用作保护气隔绝氧气与水蒸气",
+   "uses": "焊接与冶炼保护气（氩弧焊、钛镁冶炼）、灯泡充气、食品保鲜",
+   "hazards": "高浓度可致窒息；液氩冻伤",
+   "examPoints": [
+    "空气中含量最高的稀有气体",
+    "氩弧焊保护气",
+    "镁、钛冶炼须氩气保护的原因"
+   ],
+   "relatedReactions": [],
+   "physical": {
+    "state": "气体",
+    "color": "无色",
+    "odor": "无味",
+    "solubility": "难溶于水",
+    "meltingPoint": "-189.3",
+    "boilingPoint": "-185.8",
+    "density": "1.784 g·L⁻¹（标况）",
+    "notes": "无色无味气体，常用保护气"
+   },
+   "chemicalPoints": [
+    "无典型化学反应",
+    "作保护气隔绝空气（物理作用）"
+   ],
+   "preparation": "分离液态空气制取（空气体积分数约 0.93%）",
+   "test": "光谱检验；化学上以不助燃、不燃烧且使带火星木条熄灭辅助判断",
+   "storage": "高压气瓶密封保存，远离热源",
+   "reactionDetails": [],
+   "noTypicalReactionNote": "稀有气体电子层结构稳定，常温常压下不与任何物质化合，高中阶段无典型化学反应；用途以作保护气为主",
+   "searchAliases": [
+    "氩气",
+    "Ar",
+    "ar",
+    "Argon",
+    "氩"
+   ],
+   "examTags": [
+    "物质间的转化关系（单质→氧化物→酸或碱→盐的转化链）",
+    "元素金属性、非金属性的递变（同周期、同主族）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "稀有气体",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0377",
+   "name": "氪气",
+   "formula": "Kr",
+   "english": "Krypton",
+   "category": "单质",
+   "molarMass": 83.8,
+   "appearance": "无色无味气体，熔点 -157.4 ℃，沸点 -153.4 ℃，密度 3.75 g·L⁻¹（标况）",
+   "properties": "稀有气体中相对活泼者：极端条件下（放电、低温）可与氟气生成二氟化氪，产物极不稳定、遇水剧烈分解；常温无典型反应",
+   "uses": "高亮度灯泡与激光器、绝缘气体、航天推进工质",
+   "hazards": "高浓度可致窒息；二氟化氪强氧化腐蚀",
+   "examPoints": [
+    "稀有气体活泼性随原子序数增大而增强（Xe>Kr>Ar）",
+    "KrF₂ 极不稳定",
+    "分离液态空气制取"
+   ],
+   "relatedReactions": [
+    "Kr + F₂ = KrF₂",
+    "2KrF₂ + 2H₂O = 2Kr + 4HF + O₂↑"
+   ],
+   "physical": {
+    "state": "气体",
+    "color": "无色",
+    "odor": "无味",
+    "solubility": "难溶于水",
+    "meltingPoint": "-157.4",
+    "boilingPoint": "-153.4",
+    "density": "3.75 g·L⁻¹（标况）",
+    "notes": "无色无味气体"
+   },
+   "chemicalPoints": [
+    "极端条件下与氟气生成二氟化氪",
+    "二氟化氪遇水分解放氧气"
+   ],
+   "preparation": "分离液态空气提纯（空气中含量极微）",
+   "test": "光谱检验（特征谱线）",
+   "storage": "高压气瓶密封保存，远离热源",
+   "reactionDetails": [
+    {
+     "equation": "Kr + F₂ = KrF₂",
+     "cond": "放电、-196 ℃",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "极端条件下生成二氟化氪，极不稳定",
+     "heat": "吸热"
+    },
+    {
+     "equation": "2KrF₂ + 2H₂O = 2Kr + 4HF + O₂↑",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "二氟化氪遇水剧烈分解放出氧气",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "常温常压下无典型化学反应；仅在放电低温等极端条件下与氟气生成极不稳定的二氟化氪",
+   "searchAliases": [
+    "氪气",
+    "Kr",
+    "kr",
+    "Krypton",
+    "氪"
+   ],
+   "examTags": [
+    "物质间的转化关系（单质→氧化物→酸或碱→盐的转化链）",
+    "元素金属性、非金属性的递变（同周期、同主族）"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "稀有气体",
+   "allotropeIds": []
+  },
+  {
+   "id": "cmp-0378",
+   "name": "氙气",
+   "formula": "Xe",
+   "english": "Xenon",
+   "category": "单质",
+   "molarMass": 131.29,
+   "appearance": "无色无味气体，熔点 -111.8 ℃，沸点 -108.1 ℃，密度 5.90 g·L⁻¹（标况），密度大于空气",
+   "properties": "稀有气体中最活泼：可与氟气生成 XeF₂、XeF₄、XeF₆（氟气用量不同产物不同），氟化物遇水水解；打破稀有气体不能化合的旧观念",
+   "uses": "氙灯（汽车大灯、电影放映）、离子推进器推进剂、麻醉剂研究",
+   "hazards": "高浓度可致窒息；氙的氟化物强氧化腐蚀、水解产物有毒",
+   "examPoints": [
+    "XeF₂/XeF₄/XeF₆ 随氟气用量变化（少量/过量分支）",
+    "稀有气体化合物发现史",
+    "氙灯发强白光"
+   ],
+   "relatedReactions": [
+    "Xe + F₂ = XeF₂",
+    "Xe + 2F₂ = XeF₄",
+    "Xe + 3F₂ = XeF₆",
+    "2XeF₂ + 2H₂O = 2Xe + 4HF + O₂↑",
+    "XeF₆ + 3H₂O = XeO₃ + 6HF"
+   ],
+   "physical": {
+    "state": "气体",
+    "color": "无色",
+    "odor": "无味",
+    "solubility": "难溶于水",
+    "meltingPoint": "-111.8",
+    "boilingPoint": "-108.1",
+    "density": "5.90 g·L⁻¹（标况）",
+    "notes": "无色无味气体，密度大"
+   },
+   "chemicalPoints": [
+    "与氟气化合生成二、四、六氟化氙",
+    "氟化氙遇水水解"
+   ],
+   "preparation": "分离液态空气提纯（空气中含量极微）",
+   "test": "光谱检验；氙灯放电发强白光",
+   "storage": "高压气瓶密封保存，远离热源",
+   "reactionDetails": [
+    {
+     "equation": "Xe + F₂ = XeF₂",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氟气少量生成二氟化氙",
+     "heat": "放热"
+    },
+    {
+     "equation": "Xe + 2F₂ = XeF₄",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氟气较多生成四氟化氙",
+     "heat": "放热"
+    },
+    {
+     "equation": "Xe + 3F₂ = XeF₆",
+     "cond": "△",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "氟气过量生成六氟化氙（少量/过量分支）",
+     "heat": "放热"
+    },
+    {
+     "equation": "2XeF₂ + 2H₂O = 2Xe + 4HF + O₂↑",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "二氟化氙遇水水解，放出氙气与氧气",
+     "heat": "放热"
+    },
+    {
+     "equation": "XeF₆ + 3H₂O = XeO₃ + 6HF",
+     "cond": "",
+     "ionic": "",
+     "ionicApplicable": false,
+     "ionicNote": "非水溶液离子反应（气相/固相/熔融体系），不写离子方程式",
+     "note": "六氟化氙完全水解生成三氧化氙（易爆）",
+     "heat": "放热"
+    }
+   ],
+   "noTypicalReactionNote": "",
+   "searchAliases": [
+    "氙气",
+    "Xe",
+    "xe",
+    "Xenon",
+    "氙"
+   ],
+   "examTags": [
+    "物质间的转化关系（单质→氧化物→酸或碱→盐的转化链）",
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "氧化性、还原性强弱比较"
+   ],
+   "centerReactionIds": {
+    "asReactant": [],
+    "asProduct": [],
+    "preparation": []
+   },
+   "subgroup": "稀有气体",
+   "allotropeIds": []
   }
  ],
  "experiments": [
@@ -107279,6 +111248,587 @@
     "NaBO₃·4H₂O + HCl = NaCl + H₃BO₃ + H₂O₂ + 2H₂O"
    ],
    "detailAsProduct": []
+  },
+  "cmp-0343": {
+   "name": "锂",
+   "formula": "Li",
+   "asReactant": [
+    "rxn-0256"
+   ],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4Li + O₂ = 2Li₂O",
+    "2Li + 2H₂O = 2LiOH + H₂↑",
+    "6Li + N₂ = 2Li₃N",
+    "2Li + 2HCl = 2LiCl + H₂↑"
+   ],
+   "detailAsProduct": [
+    "2LiCl = 2Li + Cl₂↑"
+   ]
+  },
+  "cmp-0344": {
+   "name": "铷",
+   "formula": "Rb",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Rb + O₂ = RbO₂",
+    "2Rb + 2H₂O = 2RbOH + H₂↑",
+    "2Rb + Cl₂ = 2RbCl",
+    "2Rb + 2HCl = 2RbCl + H₂↑"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0345": {
+   "name": "铯",
+   "formula": "Cs",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Cs + O₂ = CsO₂",
+    "2Cs + 2H₂O = 2CsOH + H₂↑",
+    "2Cs + Cl₂ = 2CsCl",
+    "2Cs + 2HCl = 2CsCl + H₂↑"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0346": {
+   "name": "铍",
+   "formula": "Be",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Be + O₂ = 2BeO",
+    "Be + 2HCl = BeCl₂ + H₂↑",
+    "Be + 2NaOH + 2H₂O = Na₂[Be(OH)₄] + H₂↑",
+    "Be + F₂ = BeF₂"
+   ],
+   "detailAsProduct": [
+    "BeCl₂ = Be + Cl₂↑"
+   ]
+  },
+  "cmp-0347": {
+   "name": "锶",
+   "formula": "Sr",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Sr + O₂ = 2SrO",
+    "Sr + 2H₂O = Sr(OH)₂ + H₂↑",
+    "Sr + 2HCl = SrCl₂ + H₂↑",
+    "Sr + Cl₂ = SrCl₂"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0348": {
+   "name": "钡",
+   "formula": "Ba",
+   "asReactant": [
+    "rxn-0255"
+   ],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Ba + O₂ = 2BaO",
+    "Ba + O₂ = BaO₂",
+    "Ba + 2H₂O = Ba(OH)₂ + H₂↑",
+    "Ba + 2HCl = BaCl₂ + H₂↑",
+    "Ba + H₂SO₄ = BaSO₄↓ + H₂↑"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0349": {
+   "name": "钛",
+   "formula": "Ti",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Ti + O₂ = TiO₂",
+    "Ti + 2Cl₂ = TiCl₄",
+    "2Ti + 6HCl = 2TiCl₃ + 3H₂↑"
+   ],
+   "detailAsProduct": [
+    "TiCl₄ + 2Mg = Ti + 2MgCl₂"
+   ]
+  },
+  "cmp-0350": {
+   "name": "钒",
+   "formula": "V",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4V + 5O₂ = 2V₂O₅",
+    "V + 2Cl₂ = VCl₄",
+    "2V + 3Cl₂ = 2VCl₃"
+   ],
+   "detailAsProduct": [
+    "V₂O₅ + 5Ca = 2V + 5CaO"
+   ]
+  },
+  "cmp-0351": {
+   "name": "铬",
+   "formula": "Cr",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4Cr + 3O₂ = 2Cr₂O₃",
+    "Cr + 2HCl = CrCl₂ + H₂↑",
+    "2Cr + 3Cl₂ = 2CrCl₃"
+   ],
+   "detailAsProduct": [
+    "Cr₂O₃ + 2Al = Al₂O₃ + 2Cr"
+   ]
+  },
+  "cmp-0352": {
+   "name": "锰",
+   "formula": "Mn",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Mn + 2HCl = MnCl₂ + H₂↑",
+    "Mn + CuSO₄ = MnSO₄ + Cu",
+    "3Mn + 2O₂ = Mn₃O₄",
+    "Mn + S = MnS"
+   ],
+   "detailAsProduct": [
+    "3MnO₂ + 4Al = 2Al₂O₃ + 3Mn"
+   ]
+  },
+  "cmp-0353": {
+   "name": "钴",
+   "formula": "Co",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "3Co + 2O₂ = Co₃O₄",
+    "Co + 2HCl = CoCl₂ + H₂↑",
+    "Co + CuSO₄ = CoSO₄ + Cu",
+    "Co + Cl₂ = CoCl₂"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0354": {
+   "name": "镍",
+   "formula": "Ni",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Ni + O₂ = 2NiO",
+    "Ni + 2HCl = NiCl₂ + H₂↑",
+    "Ni + CuSO₄ = NiSO₄ + Cu",
+    "Ni + 4CO = Ni(CO)₄"
+   ],
+   "detailAsProduct": [
+    "Ni(CO)₄ = Ni + 4CO"
+   ]
+  },
+  "cmp-0355": {
+   "name": "镉",
+   "formula": "Cd",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Cd + O₂ = 2CdO",
+    "Cd + 2HCl = CdCl₂ + H₂↑",
+    "Cd + CuSO₄ = CdSO₄ + Cu",
+    "Cd + S = CdS",
+    "Cd + 2NiOOH + 2H₂O = Cd(OH)₂ + 2Ni(OH)₂"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0356": {
+   "name": "金",
+   "formula": "Au",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Au + HNO₃ + 4HCl = HAuCl₄ + NO↑ + 2H₂O",
+    "4Au + 8NaCN + O₂ + 2H₂O = 4Na[Au(CN)₂] + 4NaOH",
+    "2Au + 3Cl₂ = 2AuCl₃"
+   ],
+   "detailAsProduct": [
+    "2Na[Au(CN)₂] + Zn = Na₂[Zn(CN)₄] + 2Au"
+   ]
+  },
+  "cmp-0357": {
+   "name": "铂",
+   "formula": "Pt",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "3Pt + 4HNO₃ + 18HCl = 3H₂PtCl₆ + 4NO↑ + 8H₂O"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0358": {
+   "name": "钨",
+   "formula": "W",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2W + 3O₂ = 2WO₃",
+    "W + C = WC",
+    "W + 3F₂ = WF₆"
+   ],
+   "detailAsProduct": [
+    "WO₃ + 3H₂ = W + 3H₂O"
+   ]
+  },
+  "cmp-0359": {
+   "name": "钼",
+   "formula": "Mo",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Mo + 3O₂ = 2MoO₃",
+    "Mo + 2S = MoS₂",
+    "Mo + 3F₂ = MoF₆"
+   ],
+   "detailAsProduct": [
+    "MoO₃ + 3H₂ = Mo + 3H₂O"
+   ]
+  },
+  "cmp-0360": {
+   "name": "镓",
+   "formula": "Ga",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4Ga + 3O₂ = 2Ga₂O₃",
+    "2Ga + 6HCl = 2GaCl₃ + 3H₂↑",
+    "2Ga + 2NaOH + 6H₂O = 2Na[Ga(OH)₄] + 3H₂↑",
+    "2Ga + 3Cl₂ = 2GaCl₃"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0361": {
+   "name": "锡",
+   "formula": "Sn",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Sn + O₂ = SnO₂",
+    "Sn + 2HCl = SnCl₂ + H₂↑",
+    "Sn + 4HNO₃ = H₂SnO₃↓ + 4NO₂↑ + H₂O",
+    "Sn + 2NaOH + 2H₂O = Na₂[Sn(OH)₄] + H₂↑"
+   ],
+   "detailAsProduct": [
+    "SnO₂ + 2C = Sn + 2CO↑"
+   ]
+  },
+  "cmp-0362": {
+   "name": "铅",
+   "formula": "Pb",
+   "asReactant": [
+    "rxn-0335"
+   ],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "2Pb + O₂ = 2PbO",
+    "3Pb + 8HNO₃ = 3Pb(NO₃)₂ + 2NO↑ + 4H₂O",
+    "Pb + H₂SO₄ = PbSO₄↓ + H₂↑",
+    "Pb + CuSO₄ = PbSO₄↓ + Cu",
+    "Pb + S = PbS"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0363": {
+   "name": "铋",
+   "formula": "Bi",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4Bi + 3O₂ = 2Bi₂O₃",
+    "Bi + 6HNO₃ = Bi(NO₃)₃ + 3NO₂↑ + 3H₂O",
+    "2Bi + 3Cl₂ = 2BiCl₃"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0364": {
+   "name": "硼",
+   "formula": "B",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4B + 3O₂ = 2B₂O₃",
+    "2B + 3F₂ = 2BF₃",
+    "2B + N₂ = 2BN",
+    "B + 3HNO₃ = H₃BO₃ + 3NO₂↑"
+   ],
+   "detailAsProduct": [
+    "B₂O₃ + 3Mg = 2B + 3MgO"
+   ]
+  },
+  "cmp-0365": {
+   "name": "锗",
+   "formula": "Ge",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Ge + O₂ = GeO₂",
+    "Ge + 2Cl₂ = GeCl₄",
+    "Ge + 4HNO₃ = GeO₂ + 4NO₂↑ + 2H₂O"
+   ],
+   "detailAsProduct": [
+    "GeO₂ + 2H₂ = Ge + 2H₂O"
+   ]
+  },
+  "cmp-0366": {
+   "name": "砷",
+   "formula": "As",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4As + 3O₂ = 2As₂O₃",
+    "2As + 3Cl₂ = 2AsCl₃",
+    "As + 5HNO₃ = H₃AsO₄ + 5NO₂↑ + H₂O",
+    "2As + 3S = As₂S₃"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0367": {
+   "name": "锑",
+   "formula": "Sb",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4Sb + 3O₂ = 2Sb₂O₃",
+    "2Sb + 3Cl₂ = 2SbCl₃",
+    "2Sb + 5Cl₂ = 2SbCl₅",
+    "2Sb + 3S = Sb₂S₃"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0368": {
+   "name": "碲",
+   "formula": "Te",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Te + O₂ = TeO₂",
+    "Te + 2Cl₂ = TeCl₄",
+    "Te + 2H₂SO₄ = TeO₂ + 2SO₂↑ + 2H₂O",
+    "H₂ + Te = H₂Te"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0369": {
+   "name": "硫（单斜硫）",
+   "formula": "S",
+   "asReactant": [
+    "rxn-0032",
+    "rxn-0069"
+   ],
+   "asProduct": [
+    "rxn-0074",
+    "rxn-0075"
+   ],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "S + O₂ = SO₂",
+    "Fe + S = FeS",
+    "S + H₂ ⇌ H₂S",
+    "S + 2H₂SO₄ = 3SO₂↑ + 2H₂O",
+    "3S + 6NaOH = 2Na₂S + Na₂SO₃ + 3H₂O"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0370": {
+   "name": "磷（黑磷）",
+   "formula": "P",
+   "asReactant": [
+    "rxn-0092"
+   ],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "4P + 5O₂ = 2P₂O₅",
+    "2P + 3Cl₂ = 2PCl₃",
+    "2P + 5Cl₂ = 2PCl₅"
+   ],
+   "detailAsProduct": [
+    "P₄ = 4P"
+   ]
+  },
+  "cmp-0371": {
+   "name": "碳（富勒烯 C₆₀）",
+   "formula": "C₆₀",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "C₆₀ + 60O₂ = 60CO₂",
+    "C₆₀ + 30H₂ = C₆₀H₆₀"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0372": {
+   "name": "碳（石墨烯）",
+   "formula": "C",
+   "asReactant": [
+    "rxn-0078",
+    "rxn-0094",
+    "rxn-0100",
+    "rxn-0101",
+    "rxn-0102",
+    "rxn-0153"
+   ],
+   "asProduct": [
+    "rxn-0014"
+   ],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "C + O₂ = CO₂",
+    "C + 2H₂SO₄ = CO₂↑ + 2SO₂↑ + 2H₂O",
+    "C + H₂O = CO + H₂"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0373": {
+   "name": "碳（无定形碳）",
+   "formula": "C",
+   "asReactant": [
+    "rxn-0078",
+    "rxn-0094",
+    "rxn-0100",
+    "rxn-0101",
+    "rxn-0102",
+    "rxn-0153"
+   ],
+   "asProduct": [
+    "rxn-0014"
+   ],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "C + O₂ = CO₂",
+    "2C + O₂ = 2CO",
+    "C + CO₂ = 2CO",
+    "C + 2CuO = 2Cu + CO₂↑",
+    "C + H₂O = CO + H₂",
+    "3C + Fe₂O₃ = 2Fe + 3CO↑"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0374": {
+   "name": "硒",
+   "formula": "Se",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Se + O₂ = SeO₂",
+    "Se + 2H₂SO₄ = SeO₂ + 2SO₂↑ + 2H₂O",
+    "H₂ + Se = H₂Se",
+    "Na₂SO₃ + Se = Na₂SeSO₃"
+   ],
+   "detailAsProduct": []
+  },
+  "cmp-0375": {
+   "name": "氖气",
+   "formula": "Ne",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [],
+   "detailAsProduct": []
+  },
+  "cmp-0376": {
+   "name": "氩气",
+   "formula": "Ar",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [],
+   "detailAsProduct": []
+  },
+  "cmp-0377": {
+   "name": "氪气",
+   "formula": "Kr",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Kr + F₂ = KrF₂"
+   ],
+   "detailAsProduct": [
+    "2KrF₂ + 2H₂O = 2Kr + 4HF + O₂↑"
+   ]
+  },
+  "cmp-0378": {
+   "name": "氙气",
+   "formula": "Xe",
+   "asReactant": [],
+   "asProduct": [],
+   "preparation": [],
+   "experimentIds": [],
+   "detailAsReactant": [
+    "Xe + F₂ = XeF₂",
+    "Xe + 2F₂ = XeF₄",
+    "Xe + 3F₂ = XeF₆"
+   ],
+   "detailAsProduct": [
+    "2XeF₂ + 2H₂O = 2Xe + 4HF + O₂↑"
+   ]
   }
  }
 }

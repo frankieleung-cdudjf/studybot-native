@@ -5,7 +5,7 @@
 用法: python3 validate_chem_data.py [chem-data.json 路径]
 校验:计数/字段向后兼容/全部方程式原子守恒+电荷守恒/方程式无汉字条件标注
 (条件只在 cond,加热=△)/尾随括号注释清零/化合物反应覆盖/实验方程式覆盖/
-离子方程式全覆盖(353反应+1548化合物明细+173实验方程式:适用者离子式非空
+离子方程式全覆盖(353反应+1707化合物明细+173实验方程式:适用者离子式非空
 且守恒,不适用者 ionicNote 必填原因)/课本方程式3D映射(353条 sceneId/
 sceneType/priority/parametric 参数化场景齐全)/搜索别名与物质中心/
 考点标签挂372考点/topics schema/三副本 MD5 一致。
@@ -44,7 +44,7 @@ def main():
         errors.append(msg)
 
     # 计数
-    expect = {"compounds": 342, "experiments": 111, "reactions": 353,
+    expect = {"compounds": 378, "experiments": 111, "reactions": 353,
               "formulas": 112, "elements": 118}
     for k, n in expect.items():
         if len(data.get(k, [])) != n:
@@ -235,8 +235,8 @@ def main():
 
     # 物质中心索引
     center = data.get("substanceCenter", {})
-    if len(center) != 342:
-        err(f"substanceCenter 条目 {len(center)} != 342")
+    if len(center) != 378:
+        err(f"substanceCenter 条目 {len(center)} != 378")
     stats["center_with_reactions"] = sum(
         1 for v in center.values()
         if v.get("asReactant") or v.get("asProduct")
@@ -272,7 +272,7 @@ def main():
         err(f"三副本 MD5 不一致: {md5s}")
 
     # 离子式覆盖率汇总(诚实计数:适用+不适用=总数)
-    for prefix, total in (("reactions", 353), ("compound_details", 1548),
+    for prefix, total in (("reactions", 353), ("compound_details", 1707),
                           ("experiment_equations", 173)):
         applicable = stats[f"{prefix}_ionic_applicable"]
         not_applicable = stats[f"{prefix}_ionic_not_applicable"]
