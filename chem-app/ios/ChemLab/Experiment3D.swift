@@ -254,11 +254,13 @@ struct Experiment3DView: View {
                 let dt = min(now.timeIntervalSince(last), 0.05)
                 last = now
                 guard playing else { break }
-                let duration = Double(max(steps.count, 1)) * 3.2
+                // 按编排表真实秒数推进(各步时长不同), 步号由累计时长派生
+                let choreo = StepChoreographyStore.choreography(
+                    for: item, config: config)
+                let duration = max(choreo.totalDuration, 1)
                     / (fastForward ? 4 : 1)
                 progress = min(progress + dt * speed / duration, 1)
-                step = min(steps.count - 1,
-                           Int(progress * Double(max(steps.count, 1))))
+                step = choreo.locate(progress: progress).step
                 if progress >= 1 { playing = false }
             }
         }
@@ -297,64 +299,16 @@ struct Experiment3DView: View {
     }
 
     private var stepsCard: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack {
-                Label("步骤引导（与 3D 高亮同步）", systemImage: "list.number")
-                    .font(.headline).foregroundStyle(Theme.teal)
-                Spacer()
-                Button {
-                    withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) {
-                        if !playing, progress >= 1 {
-                            step = 0; progress = 0
-                        }
-                        playing.toggle()
-                    }
-                } label: {
-                    Label(playing ? "暂停" : "播放动画",
-                          systemImage: playing ? "pause.fill" : "play.fill")
-                        .font(.subheadline.weight(.bold)).foregroundStyle(.white)
-                        .padding(.horizontal, 16).frame(minHeight: 48)
-                        .background(Theme.heroGradient, in: Capsule())
-                }.buttonStyle(PressableStyle(scale: 0.93))
-            }
-            ForEach(Array(steps.enumerated()), id: \.offset) { i, text in
-                Button {
-                    withAnimation(.spring(response: 0.42, dampingFraction: 0.78)) {
-                        step = i; syncProgress()
-                    }
-                } label: {
-                    HStack(alignment: .top, spacing: 12) {
-                        Text("\(i + 1)").font(.subheadline.bold()).foregroundStyle(.white)
-                            .frame(width: 30, height: 30)
-                            .background(i == step ? AnyShapeStyle(Theme.heroGradient)
-                                        : AnyShapeStyle(Color.secondary.opacity(0.45)), in: Circle())
-                            .scaleEffect(i == step ? 1.12 : 1)
-                        Text(text)
-                            .font(.body.weight(i == step ? .semibold : .regular))
-                            .foregroundStyle(.primary).lineSpacing(4)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                    .padding(10)
-                    .frame(minHeight: 52)
-                    .background(i == step ? Theme.teal.opacity(0.13) : Color.clear,
-                                in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
-                        .stroke(i == step ? Theme.teal.opacity(0.45) : Color.clear, lineWidth: 1))
-                    .contentShape(Rectangle())
-                }.buttonStyle(PressableStyle(scale: 0.98))
-            }
-            HStack(spacing: 10) {
-                ControlChip(title: "上一步", icon: "chevron.left") {
-                    step = max(0, step - 1); syncProgress()
-                }
-                ControlChip(title: "下一步", icon: "chevron.right") {
-                    step = min(steps.count - 1, step + 1); syncProgress()
-                }
-            }
-            ProgressView(value: progress).tint(Theme.teal)
-                .accessibilityLabel("反应进度 \(Int(progress * 100))%")
-        }.chemCard()
+        // 步骤全可视化动画播放器: 页签/拖动/单步/重播/参数读数,
+        // 解说与方程式对应在模型下方(任务 I)
+        StepAnimationPlayerView(
+            item: item, config: config, equations: equations.chemical,
+            progress: $progress, step: $step, playing: $playing,
+            speed: $speed, paramValue: param, amount: amount,
+            onJumpStep: { index in
+                step = index
+                syncProgress()
+            })
     }
 
     private var parameterCard: some View {
@@ -461,8 +415,10 @@ struct Experiment3DView: View {
     }
 
     private func syncProgress() {
-        // 跳步落到该步片段中段，播放时从此处连续往下演（一条龙不回退）
-        progress = (Double(step) + 0.35) / Double(max(steps.count, 1))
+        // 跳步落到该步编排片段中段，播放时从此处连续往下演（一条龙不回退）
+        let choreo = StepChoreographyStore.choreography(
+            for: item, config: config)
+        progress = choreo.progress(forStep: step, at: 0.35)
     }
 }
 
