@@ -1,12 +1,18 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
 import android.content.Context
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -36,6 +42,7 @@ import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.QuestionCard
 import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
+import com.tifen.review.ui.UiTokens
 import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -136,7 +143,8 @@ fun ExerciseScreen() {
         Text(
             "内置向量题库 ${Repo.vectorBank.size} 道 + 题库包 ${manifest.downloadable.sumOf { it.count }} 道（15 包已随安装包内置，见下方直接打开，无需下载）+ 本机搜集入库 ${Repo.localQuestions.count { !it.matchExcluded }} 道。",
             style = MaterialTheme.typography.bodySmall,
-            modifier = Modifier.padding(horizontal = 16.dp)
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(horizontal = UiTokens.screenPadding)
         )
         OutlinedTextField(
             value = query,
@@ -145,16 +153,16 @@ fun ExerciseScreen() {
             singleLine = true,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
-        Row(Modifier.padding(horizontal = 16.dp)) {
+        FlowRow(Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             listOf("全部", "单选", "解答", "判断", "实验").forEach { t ->
                 val selected = typeFilter == t
                 Button(
                     onClick = { typeFilter = t },
-                    modifier = Modifier.padding(end = 6.dp).height(44.dp)
-                ) { Text(t) }
+                    modifier = Modifier.heightIn(min = 44.dp)
+                ) { Text(t, maxLines = 1) }
             }
         }
-        LazyColumn(Modifier.weight(1f)) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.tabBarClearance)) {
             item { SectionTitle("题目（${questions.size} 道）") }
             if (questions.isEmpty()) item { EmptyHint("没有匹配的题目，换个关键词或类型试试。") }
             items(questions, key = { it.id }) { q ->
@@ -177,7 +185,7 @@ fun ExerciseScreen() {
                 val done = file?.exists() == true && (file.length() > 0)
                 Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)) {
                     Text("${entry.title} · ${entry.count} 道", style = MaterialTheme.typography.titleSmall)
-                    Text("${entry.subject} · ${entry.chapter}", style = MaterialTheme.typography.bodySmall)
+                    Text("${entry.subject} · ${entry.chapter}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     if (state?.startsWith("downloading") == true) {
                         LinearProgressIndicator(modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp))
                     }
@@ -196,7 +204,7 @@ fun ExerciseScreen() {
                         if (entry.bundled || done) {
                             Button(
                                 onClick = { openPack(entry) },
-                                modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                                modifier = Modifier.heightIn(min = 44.dp).padding(end = 8.dp)
                             ) { Text("打开") }
                         }
                         if (entry.bundled) {
@@ -204,7 +212,7 @@ fun ExerciseScreen() {
                             Button(
                                 onClick = {},
                                 enabled = false,
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text("已内置") }
                         } else {
                             Button(
@@ -220,7 +228,7 @@ fun ExerciseScreen() {
                                     }
                                 },
                                 enabled = !done && entry.downloadUrl != null,
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text(if (done) "已下载" else "下载") }
                         }
                     }
@@ -250,7 +258,7 @@ fun ExerciseScreen() {
                             onClick = { openedVisibleCount += 100 },
                             modifier = Modifier.fillMaxWidth()
                                 .padding(horizontal = 16.dp, vertical = 8.dp)
-                                .height(48.dp)
+                                .heightIn(min = 48.dp)
                         ) {
                             Text(
                                 "加载更多（已显示 $openedVisibleCount / 共 ${openedQuestions.size} 道）"
@@ -259,7 +267,6 @@ fun ExerciseScreen() {
                     }
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
         }
     }
 }

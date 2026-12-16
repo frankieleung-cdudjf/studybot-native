@@ -2,12 +2,14 @@ package com.tifen.review.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -142,10 +144,19 @@ fun StudyBotTheme(
     darkTheme: Boolean = mode.resolveDark(isSystemInDarkTheme()),
     content: @Composable () -> Unit
 ) {
+    val colors = if (darkTheme) DarkColors else LightColors
     MaterialTheme(
-        colorScheme = if (darkTheme) DarkColors else LightColors,
+        colorScheme = colors,
         typography = StudyBotTypography,
-        shapes = StudyBotShapes,
-        content = content
-    )
+        shapes = StudyBotShapes
+    ) {
+        // 根因修复（2026-12-16 真机深色黑字）：MaterialTheme 本身不提供
+        // LocalContentColor，未显式写 color 的 Text/Icon/LatexText 会继承
+        // Compose 默认的黑色，深色底上不可读（首页大标题/数字、设置说明）。
+        // 在主题根统一提供 onBackground，三档外观下所有隐式文字/图标/
+        // 公式颜色都跟随主题；卡片/按钮等组件仍可用自己的 contentColor 覆盖。
+        CompositionLocalProvider(LocalContentColor provides colors.onBackground) {
+            content()
+        }
+    }
 }

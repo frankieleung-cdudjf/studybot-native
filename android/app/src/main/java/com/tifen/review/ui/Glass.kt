@@ -71,6 +71,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -90,6 +91,11 @@ object UiTokens {
     val stackRadius = 32.dp
     val iconTileRadius = 12.dp
     val minTouch = 48.dp
+    // 悬浮胶囊 Tab 总高约 98dp（导航栏 80 + 上 8 + 下 10）；根列表底部
+    // 预留此净空 + 呼吸距，最后一张卡片永不被 Tab 压住（真机截图实证
+    // 内容会延伸到胶囊之下，不能只靠 Scaffold innerPadding）。
+    val tabBarClearance = 116.dp
+    val detailBottomPadding = 32.dp
 }
 
 /** 统一弹簧规格：按压/展开/转场共用，避免各处手感不一致。 */
@@ -174,7 +180,10 @@ fun GlassBackgroundBox(isDark: Boolean, content: @Composable () -> Unit) {
 /** 内容卡片：半透明标准材质 + 细亮边（不是纯白死板大卡片）。 */
 @Composable
 fun glassCardColors(): CardColors = CardDefaults.cardColors(
-    containerColor = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.82f)
+    containerColor = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.82f),
+    // 半透明容器色无法被 contentColorFor 精确匹配，必须显式给内容色，
+    // 否则卡内隐式文字回落默认黑（深色下黑字压深卡）。
+    contentColor = MaterialTheme.colorScheme.onSurface
 )
 
 @Composable
@@ -206,7 +215,7 @@ fun GlassCircleButton(
             .pressable(onClick),
         contentAlignment = Alignment.Center
     ) {
-        Icon(icon, contentDescription = contentDescription, modifier = Modifier.size(22.dp))
+        Icon(icon, contentDescription = contentDescription, tint = MaterialTheme.colorScheme.onSurface, modifier = Modifier.size(22.dp))
     }
 }
 
@@ -261,7 +270,7 @@ fun GroupedRow(
                 Spacer(Modifier.width(12.dp))
             }
             Column(Modifier.weight(1f)) {
-                Text(title, style = MaterialTheme.typography.titleSmall)
+                Text(title, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onSurface)
                 if (!subtitle.isNullOrBlank()) {
                     Text(
                         subtitle,
@@ -320,10 +329,13 @@ fun SegmentedControl(
 ) {
     if (options.isEmpty()) return
     val safeIndex = selectedIndex.coerceIn(0, options.lastIndex)
+    // 大字体（真机 fontScale>1）下固定 44dp 会裁切/压住相邻内容：
+    // 轨道高随字号缩放（封顶 1.4 倍，避免极端字号撑爆页面）。
+    val fontScale = LocalDensity.current.fontScale.coerceIn(1f, 1.4f)
     BoxWithConstraints(
         modifier = modifier
             .fillMaxWidth()
-            .height(44.dp)
+            .height(44.dp * fontScale)
             .clip(RoundedCornerShape(22.dp))
             .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.72f))
             .padding(3.dp)
@@ -408,6 +420,10 @@ fun CapsuleSearchField(
         singleLine = singleLine,
         shape = RoundedCornerShape(24.dp),
         colors = TextFieldDefaults.colors(
+            focusedTextColor = MaterialTheme.colorScheme.onSurface,
+            unfocusedTextColor = MaterialTheme.colorScheme.onSurface,
+            disabledTextColor = MaterialTheme.colorScheme.onSurfaceVariant,
+            cursorColor = MaterialTheme.colorScheme.primary,
             focusedContainerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.85f),
             unfocusedContainerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f),
             focusedIndicatorColor = Color.Transparent,

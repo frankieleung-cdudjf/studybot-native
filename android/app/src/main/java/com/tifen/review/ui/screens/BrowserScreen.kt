@@ -1,14 +1,20 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
 import android.content.Context
 import android.net.Uri
 import androidx.browser.customtabs.CustomTabsIntent
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -31,6 +37,7 @@ import com.tifen.review.data.Store
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
+import com.tifen.review.ui.UiTokens
 import kotlinx.coroutines.launch
 
 /**
@@ -70,7 +77,8 @@ fun BrowserScreen(initialQuery: String = "") {
         Text(
             "App 内浏览器（Chrome Custom Tabs）。视频在系统浏览器内原生播放；下载的文件进“我的 → 下载管理 → 浏览器下载”。",
             style = MaterialTheme.typography.bodySmall,
-            modifier = Modifier.padding(horizontal = 16.dp)
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(horizontal = UiTokens.screenPadding)
         )
         if (initialQuery.isNotBlank()) {
             Text(
@@ -87,24 +95,24 @@ fun BrowserScreen(initialQuery: String = "") {
             singleLine = true,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
-        Row(Modifier.padding(horizontal = 16.dp)) {
-            Button(onClick = { openUrl(input) }, modifier = Modifier.height(48.dp).padding(end = 8.dp)) { Text("打开") }
+        FlowRow(Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(onClick = { openUrl(input) }, modifier = Modifier.heightIn(min = 48.dp).padding(end = 8.dp)) { Text("打开") }
             Button(
                 onClick = { scope.launch { Store.setEngine(context, if (engine == "bing") "baidu" else "bing") } },
-                modifier = Modifier.height(48.dp)
+                modifier = Modifier.heightIn(min = 48.dp)
             ) { Text("搜索引擎：${if (engine == "bing") "必应 Bing" else "百度"}（点我切换）") }
         }
         if (notice != null) Text(notice ?: "", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(16.dp, 8.dp, 16.dp, 0.dp))
-        LazyColumn(Modifier.weight(1f)) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = UiTokens.detailBottomPadding)) {
             item { SectionTitle("收藏（${bookmarks.size}）") }
             if (bookmarks.isEmpty()) item { EmptyHint("暂无收藏。在下方历史里点“收藏”即可加入。") }
             items(bookmarks.toList(), key = { it }) { url ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)) {
                     Text(url, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
-                    TextButton(onClick = { openUrl(url) }, modifier = Modifier.height(44.dp)) { Text("打开") }
+                    TextButton(onClick = { openUrl(url) }, modifier = Modifier.heightIn(min = 44.dp)) { Text("打开") }
                     TextButton(
                         onClick = { scope.launch { Store.toggleBookmark(context, url) } },
-                        modifier = Modifier.height(44.dp)
+                        modifier = Modifier.heightIn(min = 44.dp)
                     ) { Text("删除") }
                 }
             }
@@ -113,14 +121,13 @@ fun BrowserScreen(initialQuery: String = "") {
             items(history.toList().reversed(), key = { it }) { url ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)) {
                     Text(url, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
-                    TextButton(onClick = { openUrl(url) }, modifier = Modifier.height(44.dp)) { Text("打开") }
+                    TextButton(onClick = { openUrl(url) }, modifier = Modifier.heightIn(min = 44.dp)) { Text("打开") }
                     TextButton(
                         onClick = { scope.launch { Store.toggleBookmark(context, url) } },
-                        modifier = Modifier.height(44.dp)
+                        modifier = Modifier.heightIn(min = 44.dp)
                     ) { Text(if (bookmarks.contains(url)) "已收藏" else "收藏") }
                 }
             }
-            item { Spacer(Modifier.height(24.dp)) }
         }
     }
 }

@@ -1,3 +1,5 @@
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
 package com.tifen.review.ui.screens
 
 import android.content.Intent
@@ -19,11 +21,14 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -397,7 +402,7 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
         }
     }
 
-    LazyColumn(Modifier.fillMaxSize()) {
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = UiTokens.detailBottomPadding)) {
         item(key = "header") {
             ScreenTitle(
                 "搜集入库",
@@ -458,13 +463,13 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                                     .ifBlank { "2026 高三${currentSubject}模拟卷 PDF" }
                                 onNavigate("browser?q=${Uri.encode(q)}")
                             },
-                            modifier = Modifier.height(48.dp)
+                            modifier = Modifier.heightIn(min = 48.dp)
                         ) { Text("去搜试卷") }
                         Spacer(Modifier.width(8.dp))
                         TextButton(
                             onClick = { scope.launch { refresh() } },
                             enabled = !refreshing,
-                            modifier = Modifier.height(48.dp)
+                            modifier = Modifier.heightIn(min = 48.dp)
                         ) {
                             if (refreshing) {
                                 CircularProgressIndicator(
@@ -487,9 +492,10 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
         }
         item(key = "step3-head") {
             SectionTitle("3. 待入库文件（${pending.size} 个）")
-            Row(
-                Modifier.padding(horizontal = UiTokens.screenPadding),
-                verticalAlignment = Alignment.CenterVertically
+            FlowRow(
+                Modifier.fillMaxWidth().padding(horizontal = UiTokens.screenPadding),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Button(
                     onClick = {
@@ -498,13 +504,13 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                         )
                     },
                     enabled = !importing && !running,
-                    modifier = Modifier.height(48.dp)
+                    modifier = Modifier.heightIn(min = 48.dp)
                 ) { Text(if (importing) "导入中…" else "从文件导入（可多选）") }
                 Spacer(Modifier.width(8.dp))
                 Button(
                     onClick = { ingest(pending.map { it.file }) },
                     enabled = !running && pending.isNotEmpty(),
-                    modifier = Modifier.height(48.dp)
+                    modifier = Modifier.heightIn(min = 48.dp)
                 ) { Text("一键转录入库（全部）") }
             }
             if (!hasRealKey) {
@@ -528,7 +534,7 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                         )
                         Button(
                             onClick = { onNavigate("settings") },
-                            modifier = Modifier.height(44.dp)
+                            modifier = Modifier.heightIn(min = 44.dp)
                         ) { Text("去设置填 API Key") }
                     }
                 }
@@ -561,7 +567,7 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                             TextButton(
                                 onClick = { cancelRequested = true },
                                 enabled = !cancelRequested,
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text(if (cancelRequested) "取消中…" else "取消") }
                         }
                         LinearProgressIndicator(
@@ -612,25 +618,25 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.padding(top = 2.dp)
                         )
-                        Row(Modifier.padding(top = 6.dp)) {
+                        FlowRow(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Button(
                                 onClick = { ingest(listOf(info.file)) },
                                 enabled = !running,
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text("转录入库") }
                             TextButton(
                                 onClick = { previewFile(info) },
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text("预览") }
                             TextButton(
                                 onClick = { shareFile(info.file) },
                                 enabled = !running,
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) { Text("分享") }
                             TextButton(
                                 onClick = { confirmDeleteFile = info },
                                 enabled = !running,
-                                modifier = Modifier.height(44.dp)
+                                modifier = Modifier.heightIn(min = 44.dp)
                             ) {
                                 Text("删除", color = MaterialTheme.colorScheme.error)
                             }
@@ -789,10 +795,10 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                             }
                         }
                     }
-                    Row {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         TextButton(
                             onClick = { expandedLocalId = if (expanded) null else q.id },
-                            modifier = Modifier.height(44.dp)
+                            modifier = Modifier.heightIn(min = 44.dp)
                         ) {
                             Text(if (expanded) "收起预览" else "预览答案解析")
                             Icon(
@@ -803,7 +809,7 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                         }
                         TextButton(
                             onClick = { confirmDeleteLocal = q },
-                            modifier = Modifier.height(44.dp)
+                            modifier = Modifier.heightIn(min = 44.dp)
                         ) {
                             Text("删除这道本机题", color = MaterialTheme.colorScheme.error)
                         }
@@ -811,7 +817,6 @@ fun CollectIngestScreen(onNavigate: (String) -> Unit) {
                 }
             }
         }
-        item(key = "bottom-spacer") { Spacer(Modifier.height(24.dp)) }
     }
 
     confirmDeleteFile?.let { info ->
@@ -878,6 +883,7 @@ private fun StatCell(label: String, value: String) {
         Text(
             value,
             style = MaterialTheme.typography.titleMedium,
+            color = MaterialTheme.colorScheme.onSurface,
             fontWeight = FontWeight.Bold,
             maxLines = 1, overflow = TextOverflow.Ellipsis
         )
