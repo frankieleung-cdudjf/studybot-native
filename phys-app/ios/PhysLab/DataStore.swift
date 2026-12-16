@@ -130,9 +130,9 @@ final class DataStore: ObservableObject {
     // MARK: 全局搜索（实验 / 模型 / 考点 / 公式 / 常数）
 
     struct SearchResults {
-        var experiments: [RawExperiment] = []
+        var experiments: [Experiment] = []
         var models: [PhysModel] = []
-        var checkpoints: [RawCheckpoint] = []
+        var checkpoints: [Checkpoint] = []
         var formulas: [FormulaItem] = []
         var constants: [ConstantItem] = []
         var isEmpty: Bool {
@@ -244,8 +244,8 @@ private struct RawPhysData: Decodable {
     }
 
     var chapters: [RawChapter]
-    var checkpoints: [Checkpoint]
-    var experiments: [Experiment]
+    var checkpoints: [RawCheckpoint]
+    var experiments: [RawExperiment]
     var models: [RawModel]
     var formulas: [RawFormula]
     var constants: [RawConstant]
