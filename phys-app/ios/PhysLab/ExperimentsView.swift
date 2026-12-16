@@ -105,19 +105,13 @@ struct ExperimentRow: View {
 struct ExperimentDetailView: View {
     var experiment: Experiment
     @EnvironmentObject private var store: DataStore
-    @State private var params = PhysSceneParams()
-
-    private var isElectric: Bool {
-        ["circuit", "electricField"].contains(experiment.sceneKind)
-            || experiment.category.contains("电")
-    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 header
-                PhysSceneView(sceneKind: experiment.sceneKind, params: params)
-                PhysSceneControls(params: $params, showMicroToggle: isElectric)
+                PhysStageView(sceneKind: experiment.sceneKind,
+                              title: experiment.title)
                 if !experiment.apparatus.isEmpty {
                     listCard(title: "实验器材", icon: "wrench.and.screwdriver.fill",
                              color: Theme.accent, items: experiment.apparatus,
@@ -128,6 +122,7 @@ struct ExperimentDetailView: View {
                              color: Color(red: 0.05, green: 0.62, blue: 0.75),
                              items: experiment.steps, numbered: true)
                 }
+                PhysStepsSectionView(experimentTitle: experiment.title)
                 if !experiment.phenomena.isEmpty {
                     listCard(title: "现象观察", icon: "eye.fill",
                              color: Color(red: 0.15, green: 0.72, blue: 0.40),

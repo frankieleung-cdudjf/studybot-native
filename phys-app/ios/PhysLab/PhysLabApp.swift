@@ -78,19 +78,22 @@ struct ScreenshotRootView: View {
         case "home": HomeView()
         case "experiments": ExperimentsView()
         case "experiment-detail":
-            if let e = store.data.experiments.first(where: { $0.id.contains("pendulum") })
-                ?? store.data.experiments.first {
+            if let e = store.data.experiments.first(where: {
+                $0.title.contains("单摆")
+            }) ?? store.data.experiments.first {
                 ExperimentDetailView(experiment: e)
             } else { HomeView() }
         case "experiment-electric":
-            if let e = store.data.experiments.first(where: { $0.id.contains("emf") })
-                ?? store.data.experiments.first {
+            if let e = store.data.experiments.first(where: {
+                $0.title.contains("电动势")
+            }) ?? store.data.experiments.first {
                 ExperimentDetailView(experiment: e)
             } else { HomeView() }
         case "models": ModelsView()
         case "model-detail":
-            if let m = store.data.models.first(where: { $0.id.contains("orbit") })
-                ?? store.data.models.first {
+            if let m = store.data.models.first(where: {
+                $0.sceneKind == "orbit" || $0.title.contains("卫星")
+            }) ?? store.data.models.first {
                 ModelDetailView(model: m)
             } else { HomeView() }
         case "topics": TopicsView()
@@ -99,6 +102,17 @@ struct ScreenshotRootView: View {
                 CheckpointDetailView(checkpoint: cp)
             } else { TopicsView() }
         case "mine": MineView()
+        case "diy": PhysDiyView()
+        case "examples":
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    PhysExampleSectionView(topic: "复合场")
+                    PhysExamAnalysisSectionView(title: "复合场")
+                }
+                .padding(16)
+            }
+            .pageBackground()
+            .navigationTitle("例题与考场解析")
         case "search": GlobalSearchView()
         case "formulas": FormulasView()
         case "constants": ConstantsView()

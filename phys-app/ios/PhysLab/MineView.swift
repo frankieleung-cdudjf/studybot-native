@@ -183,6 +183,11 @@ struct MineView: View {
                 entryRow(icon: "magnifyingglass", title: "全局搜索",
                          subtitle: "实验 / 模型 / 考点 / 公式 / 常数")
             }
+            NavigationLink { PhysDiyView() } label: {
+                entryRow(icon: "wrench.and.screwdriver.fill",
+                         title: "DIY 实验台",
+                         subtitle: "69 实验 · 290 槽位 · 选错看真实后果")
+            }
         }
         .physCard()
     }
@@ -211,8 +216,8 @@ struct MineView: View {
             aboutRow("应用", "物境PhysX（高中物理专项）")
             aboutRow("版本", "\(appVersion)（\(appBuild)）")
             aboutRow("数据", store.usingSampleData
-                     ? "内置样本数据（正式数据包入包后自动接管）"
-                     : "正式数据包 phys-data.json")
+                     ? "内置样本数据"
+                     : "正式数据包：考点/实验/模型/公式 + 例题 296 + 考场解析 300 + DIY 69")
             aboutRow("内容", "\(store.data.experiments.count) 个实验 · \(store.data.models.count) 个模型 · \(store.data.allCheckpoints.count) 个考点 · \(store.data.formulas.count) 条公式")
             Text("定位：把抽象变可见、把模型变可调。重点专区——电学双层、复合场、天体圆周、波动单摆。")
                 .font(.caption).foregroundStyle(.secondary)

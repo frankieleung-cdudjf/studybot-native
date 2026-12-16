@@ -258,13 +258,13 @@ struct CheckpointDetailView: View {
                     Text(checkpoint.title).font(.title2.weight(.bold))
                 }
                 section(number: "一", title: "核心结论", color: Theme.accent) {
-                    Text(checkpoint.core.isEmpty ? "核心结论待补充。" : checkpoint.core)
+                    Text(checkpoint.core.isEmpty ? "本考点以概念辨析为主，结合下方公式理解。" : checkpoint.core)
                         .font(.body)
                 }
                 section(number: "二", title: "推导过程",
                         color: Color(red: 0.05, green: 0.62, blue: 0.75)) {
                     Text(checkpoint.derivation.isEmpty
-                         ? "推导过程待补充。" : checkpoint.derivation)
+                         ? "推导见核心结论与下方公式。" : checkpoint.derivation)
                         .font(.body)
                 }
                 section(number: "三", title: "公式",
@@ -275,8 +275,7 @@ struct CheckpointDetailView: View {
                     } else {
                         VStack(spacing: 10) {
                             ForEach(checkpoint.formulas, id: \.self) { f in
-                                Text(f)
-                                    .font(.title3.weight(.semibold).monospaced())
+                                PhysFormulaText(expression: f, fontSize: 19)
                                     .frame(maxWidth: .infinity)
                                     .padding(.vertical, 10)
                                     .background(Theme.cardMuted,
@@ -296,8 +295,9 @@ struct CheckpointDetailView: View {
                             .font(.caption).foregroundStyle(.secondary)
                     }
                 }
-                PhysExampleSectionView(topic: checkpoint.title,
-                                       exampleIds: checkpoint.exampleIds)
+                PhysExampleSectionView(
+                    topic: checkpoint.title + checkpoint.chapterTitle,
+                    exampleIds: checkpoint.exampleIds)
                 section(number: "五", title: "易错提醒", color: Theme.amber) {
                     if checkpoint.pitfalls.isEmpty {
                         Text("暂无易错记录，做题后把错因记到错题本。")

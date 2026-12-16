@@ -1,6 +1,6 @@
 # 物境 PhysX iOS（PhysLab）
 
-高中物理独立专项 App，与化境 ChemX 同水准、蓝底调区分。先出 IPA（未签名，SideStore 自签），最低 iOS 18，Bundle ID `com.tifen.phys`，显示名「物境PhysX」，版本 1.0.0 (1)。
+高中物理独立专项 App，与化境 ChemX 同水准、蓝底调区分。先出 IPA（未签名，SideStore 自签），最低 iOS 18，Bundle ID `com.tifen.phys`，显示名「物境PhysX」，版本 1.0.0 (2)。
 
 ## 结构
 
@@ -23,8 +23,10 @@ phys-app/ios/
     ├── SearchView.swift      # 全局搜索
     ├── ToolsView.swift       # 公式库/常数表/计算工具
     ├── MineView.swift        # 收藏/进度 JSON 导出导入/外观/关于
-    ├── Phys3DPlaceholder.swift # 3D/DIY/例题/考场解析接口层（集成线替换点）
-    └── Resources/            # phys-data.json 集成时放入此处
+    ├── Phys3D.swift          # 真 3D 参数化场景引擎（25 场景 + 双视角）
+    ├── PhysDiy.swift         # DIY 实验台（69 实验/290 槽位/1160 选项）
+    ├── PhysIntegration.swift # 五线集成适配：sceneKind 映射/例题考场/步骤/横线分数
+    └── Resources/            # 五个 phys-*.json 数据包（与 phys-app/shared 同步）
 ```
 
 ## 数据接入（数据线/集成线）

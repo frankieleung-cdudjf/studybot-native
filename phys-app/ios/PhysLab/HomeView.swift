@@ -87,6 +87,7 @@ struct HomeView: View {
             VStack(alignment: .leading, spacing: 20) {
                 hero
                 focusZones
+                diyEntry
                 categoryGrid
                 featuredExperiments
                 featuredModels
@@ -204,6 +205,34 @@ struct HomeView: View {
         store.data.experiments.filter { zone.matches([$0.title, $0.category, $0.summary] + $0.tags) }.count
             + store.data.models.filter { zone.matches([$0.title, $0.category, $0.summary] + $0.tags) }.count
             + store.data.allCheckpoints.filter { zone.matches([$0.title, $0.chapterTitle] + $0.tags) }.count
+    }
+
+    private var diyEntry: some View {
+        NavigationLink { PhysDiyView() } label: {
+            HStack(spacing: 14) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 16, style: .continuous)
+                        .fill(Theme.tileGradient(3))
+                        .frame(width: 56, height: 56)
+                    Image(systemName: "wrench.and.screwdriver.fill")
+                        .font(.title3.weight(.semibold))
+                        .foregroundStyle(.white)
+                }
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("DIY 实验台")
+                        .font(.headline).foregroundStyle(Color.primary)
+                    Text("69 实验亲手搭建 · 选错看真实后果 · 重点：交直流 / 复合场 / 单摆测 g / 波长测量")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                        .multilineTextAlignment(.leading)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.tertiary)
+            }
+            .physCard(padding: 14)
+        }
+        .buttonStyle(PressableStyle())
     }
 
     private var categoryGrid: some View {
@@ -337,7 +366,6 @@ struct HomeView: View {
 struct FocusZoneDetailView: View {
     var zone: FocusZone
     @EnvironmentObject private var store: DataStore
-    @State private var params = PhysSceneParams()
 
     private var experiments: [Experiment] {
         store.data.experiments.filter {
@@ -373,9 +401,7 @@ struct FocusZoneDetailView: View {
                 .padding(18)
                 .background(Theme.tileGradient(zone.gradientIndex),
                             in: RoundedRectangle(cornerRadius: 24, style: .continuous))
-                PhysSceneView(sceneKind: zone.sceneKind, params: params)
-                PhysSceneControls(params: $params,
-                                  showMicroToggle: zone.id == "electric")
+                PhysStageView(sceneKind: zone.sceneKind, title: zone.title)
                 VStack(alignment: .leading, spacing: 12) {
                     SectionHeader(title: "专区攻坚路线", subtitle: "按这条线把抽象变可见")
                     ForEach(Array(zone.subtopics.enumerated()), id: \.offset) { i, topic in
@@ -434,6 +460,7 @@ struct FocusZoneDetailView: View {
                     EmptyStateView(icon: zone.icon, title: "专区内容建设中",
                                    message: "相关实验、模型与考点将陆续入区，先从上方攻坚路线预习。")
                 }
+                PhysExamAnalysisSectionView(title: zone.title)
                 PhysExampleSectionView(topic: zone.title + zone.subtitle)
             }
             .padding(16)

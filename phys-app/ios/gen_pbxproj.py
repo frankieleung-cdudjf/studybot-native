@@ -24,11 +24,14 @@ SWIFT_FILES = [
     "DataStore.swift", "SampleData.swift", "HomeView.swift",
     "ExperimentsView.swift", "ModelsView.swift", "TopicsView.swift",
     "SearchView.swift", "ToolsView.swift", "MineView.swift",
-    "Phys3DPlaceholder.swift",
+    "Phys3D.swift", "PhysDiy.swift",
+    "PhysIntegration.swift",
 ]
 # phys-data.json 由数据/集成线产出：放入 Resources 后重跑本脚本即自动注册打包；
 # 文件缺失时不注册（App 内置样本兜底），不阻断工程生成。
-RESOURCE_FILES = [f for f in ["phys-data.json"]
+RESOURCE_FILES = [f for f in ["phys-data.json", "phys-examples.json",
+                              "phys-exam-analysis.json", "phys-diy.json",
+                              "phys-steps.json"]
                   if os.path.exists(os.path.join(RES, f))]
 
 
@@ -272,7 +275,7 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "1",
+    "CURRENT_PROJECT_VERSION": "2",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
@@ -300,7 +303,7 @@ tgt_common = {
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
     "MARKETING_VERSION": "1.0.0",
-    "CURRENT_PROJECT_VERSION": "1",
+    "CURRENT_PROJECT_VERSION": "2",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.phys",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",

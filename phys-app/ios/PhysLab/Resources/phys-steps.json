@@ -1,0 +1,3877 @@
+{
+ "version": 1,
+ "app": "物境 PhysX",
+ "generatedBy": "physx-diy-1217",
+ "experimentCount": 69,
+ "stepCount": 367,
+ "actionLibrary": [
+  {
+   "id": "adjust",
+   "name": "adjust",
+   "duration": 3.8,
+   "automation": "hoverTool",
+   "cameraHint": "侧面特写：调节机构自转/自滑",
+   "usedSteps": 77
+  },
+  {
+   "id": "assemble",
+   "name": "assemble",
+   "duration": 4.0,
+   "automation": "selfActing",
+   "cameraHint": "全景缓推：器材自入画就位",
+   "usedSteps": 69
+  },
+  {
+   "id": "clampLift",
+   "name": "clampLift",
+   "duration": 3.8,
+   "automation": "roboticArm",
+   "cameraHint": "夹具升降特写：器材被稳稳送达",
+   "usedSteps": 15
+  },
+  {
+   "id": "connect",
+   "name": "connect",
+   "duration": 3.6,
+   "automation": "roboticArm",
+   "cameraHint": "特写接线柱：导线自吸附锁紧",
+   "usedSteps": 20
+  },
+  {
+   "id": "ignite",
+   "name": "ignite",
+   "duration": 3.2,
+   "automation": "selfActing",
+   "cameraHint": "中景：开关自合，现象开始",
+   "usedSteps": 28
+  },
+  {
+   "id": "measure",
+   "name": "measure",
+   "duration": 4.0,
+   "automation": "hoverTool",
+   "cameraHint": "推近读数面：刻度与指针放大",
+   "usedSteps": 64
+  },
+  {
+   "id": "pour",
+   "name": "pour",
+   "duration": 4.2,
+   "automation": "selfActing",
+   "cameraHint": "俯角：液体自流，液面变化可见",
+   "usedSteps": 3
+  },
+  {
+   "id": "read",
+   "name": "read",
+   "duration": 3.4,
+   "automation": "selfActing",
+   "cameraHint": "定格特写：读数与公式同框",
+   "usedSteps": 69
+  },
+  {
+   "id": "release",
+   "name": "release",
+   "duration": 4.4,
+   "automation": "selfActing",
+   "cameraHint": "跟随镜头：运动体轨迹全程",
+   "usedSteps": 21
+  },
+  {
+   "id": "weigh",
+   "name": "weigh",
+   "duration": 4.0,
+   "automation": "hoverTool",
+   "cameraHint": "俯角特写：天平指针趋稳",
+   "usedSteps": 1
+  }
+ ],
+ "experiments": [
+  {
+   "experimentId": "meas-vernier",
+   "experimentTopic": "游标卡尺测金属圆筒外径",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "卡尺自检清零",
+     "action": "assemble",
+     "description": "量爪闭合，支架托起卡尺对光检查零刻线对齐",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：量爪闭合，支架托起卡尺对光检查零刻线对齐"
+    },
+    {
+     "title": "夹具送圆筒入爪",
+     "action": "clampLift",
+     "description": "机械夹爪把圆筒竖直送入外测量爪之间",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：机械夹爪把圆筒竖直送入外测量爪之间"
+    },
+    {
+     "title": "游标自滑夹紧",
+     "action": "adjust",
+     "description": "游标沿主尺滑至轻触筒壁，锁紧螺钉自旋",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：游标沿主尺滑至轻触筒壁，锁紧螺钉自旋"
+    },
+    {
+     "title": "多方向复测",
+     "action": "measure",
+     "description": "圆筒自转90°再测一次，两次读数并排显示",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：圆筒自转90°再测一次，两次读数并排显示"
+    },
+    {
+     "title": "对齐刻线读数",
+     "action": "read",
+     "description": "镜头推近游标，第7条刻线对齐高亮，读数拼合显示",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：镜头推近游标，第7条刻线对齐高亮，读数拼合显示"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-micrometer",
+   "experimentTopic": "螺旋测微器测金属丝直径",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "测砧闭合查零",
+     "action": "assemble",
+     "description": "微分筒自旋闭合测砧，零误差读数定格",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：微分筒自旋闭合测砧，零误差读数定格"
+    },
+    {
+     "title": "细丝送入测砧间",
+     "action": "clampLift",
+     "description": "悬浮夹把金属丝横送入测砧与测杆之间",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：悬浮夹把金属丝横送入测砧与测杆之间"
+    },
+    {
+     "title": "棘轮打滑夹紧",
+     "action": "adjust",
+     "description": "棘轮自转发出打滑声，压力恒定",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：棘轮自转发出打滑声，压力恒定"
+    },
+    {
+     "title": "换位置复测三次",
+     "action": "measure",
+     "description": "细丝沿长度移位复测，三组读数取平均",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：细丝沿长度移位复测，三组读数取平均"
+    },
+    {
+     "title": "半毫米线判读",
+     "action": "read",
+     "description": "镜头推近固定刻度，半毫米线露出高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：镜头推近固定刻度，半毫米线露出高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-ticker",
+   "experimentTopic": "打点计时器测小车加速度",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "打点器固定接线",
+     "action": "assemble",
+     "description": "计时器夹在长木板端，导线自接6V交流",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：计时器夹在长木板端，导线自接6V交流"
+    },
+    {
+     "title": "纸带穿孔就位",
+     "action": "connect",
+     "description": "纸带自穿限位孔，复写纸压在其上",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：纸带自穿限位孔，复写纸压在其上"
+    },
+    {
+     "title": "接通电源打点",
+     "action": "ignite",
+     "description": "振针高频振动，纸带上开始落点",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：振针高频振动，纸带上开始落点"
+    },
+    {
+     "title": "小车自释放加速",
+     "action": "release",
+     "description": "电磁铁松开小车，点距渐疏",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：电磁铁松开小车，点距渐疏"
+    },
+    {
+     "title": "计数点逐差计算",
+     "action": "measure",
+     "description": "纸带展开，计数点逐段量距，Δx恒定高亮",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：纸带展开，计数点逐段量距，Δx恒定高亮"
+    },
+    {
+     "title": "加速度读数定格",
+     "action": "read",
+     "description": "a=Δx/T²代入，数值定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：a=Δx/T²代入，数值定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-vt",
+   "experimentTopic": "探究小车速度随时间变化",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "木板垫高固定",
+     "action": "assemble",
+     "description": "支架升起木板一端，倾角定格",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：支架升起木板一端，倾角定格"
+    },
+    {
+     "title": "小车挂纸带",
+     "action": "connect",
+     "description": "纸带自粘小车尾，穿过打点器",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：纸带自粘小车尾，穿过打点器"
+    },
+    {
+     "title": "小车自释放",
+     "action": "release",
+     "description": "电磁铁松开，点迹由密渐疏",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：电磁铁松开，点迹由密渐疏"
+    },
+    {
+     "title": "计数点量距算速",
+     "action": "measure",
+     "description": "各段位移自动量取，速度逐个算出",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：各段位移自动量取，速度逐个算出"
+    },
+    {
+     "title": "v-t描点成线",
+     "action": "read",
+     "description": "数据点飞入坐标系排成直线，斜率读出",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点飞入坐标系排成直线，斜率读出"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-gfall",
+   "experimentTopic": "打点法测重力加速度",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "打点器竖直固定",
+     "action": "assemble",
+     "description": "支架夹紧计时器，限位孔竖直对齐",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：支架夹紧计时器，限位孔竖直对齐"
+    },
+    {
+     "title": "电磁铁吸住重锤",
+     "action": "clampLift",
+     "description": "重锤被吸在高处，纸带竖直下垂",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：重锤被吸在高处，纸带竖直下垂"
+    },
+    {
+     "title": "通电打点",
+     "action": "ignite",
+     "description": "振针振动，纸带上落下起始点",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：振针振动，纸带上落下起始点"
+    },
+    {
+     "title": "断电释放下落",
+     "action": "release",
+     "description": "重锤自由下落，点距渐疏",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：重锤自由下落，点距渐疏"
+    },
+    {
+     "title": "逐差求g",
+     "action": "measure",
+     "description": "点距差恒定高亮，g=Δh/T²",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：点距差恒定高亮，g=Δh/T²"
+    },
+    {
+     "title": "与9.8对比",
+     "action": "read",
+     "description": "测得值与标准值并排，偏差方向标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：测得值与标准值并排，偏差方向标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-ruler",
+   "experimentTopic": "刻度尺测长度与估读",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "钢尺贴边就位",
+     "action": "assemble",
+     "description": "钢直尺自滑至刻度面贴紧被测边",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：钢直尺自滑至刻度面贴紧被测边"
+    },
+    {
+     "title": "零点对齐校准",
+     "action": "adjust",
+     "description": "尺身微移，零刻线与端面对齐",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：尺身微移，零刻线与端面对齐"
+    },
+    {
+     "title": "视线垂直读数",
+     "action": "measure",
+     "description": "镜头正对刻度，端面位置放大",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：镜头正对刻度，端面位置放大"
+    },
+    {
+     "title": "估读位定格",
+     "action": "read",
+     "description": "整毫米与估读位分色显示",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：整毫米与估读位分色显示"
+    },
+    {
+     "title": "换位复测取平均",
+     "action": "measure",
+     "description": "钢尺移位复测，三次读数平均",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：钢尺移位复测，三次读数平均"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-density",
+   "experimentTopic": "天平量筒测固体密度",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "天平调平",
+     "action": "assemble",
+     "description": "游码自归零，平衡螺母自旋指针居中",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：游码自归零，平衡螺母自旋指针居中"
+    },
+    {
+     "title": "石块称量",
+     "action": "weigh",
+     "description": "石块入左盘，砝码镊子自夹入右盘",
+     "cameraHint": "俯角特写：天平指针趋稳",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：石块入左盘，砝码镊子自夹入右盘"
+    },
+    {
+     "title": "量筒注水读初值",
+     "action": "pour",
+     "description": "水自流入量筒，凹液面读数定格",
+     "cameraHint": "俯角：液体自流，液面变化可见",
+     "automation": "selfActing",
+     "duration": 4.2,
+     "narration": "无手自动化：水自流入量筒，凹液面读数定格"
+    },
+    {
+     "title": "细线系石浸没",
+     "action": "clampLift",
+     "description": "石块被细线缓降入水，水面上升",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：石块被细线缓降入水，水面上升"
+    },
+    {
+     "title": "体积差算密度",
+     "action": "read",
+     "description": "两次读数相减，ρ=m/V定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：两次读数相减，ρ=m/V定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "meas-photogate",
+   "experimentTopic": "光电门测瞬时速度",
+   "categoryId": "measure",
+   "steps": [
+    {
+     "title": "光电门固定对准",
+     "action": "assemble",
+     "description": "光电门夹上轨道，光束对准遮光片高度",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：光电门夹上轨道，光束对准遮光片高度"
+    },
+    {
+     "title": "计时器接线自检",
+     "action": "connect",
+     "description": "导线自接，遮光测试信号灯闪烁",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：导线自接，遮光测试信号灯闪烁"
+    },
+    {
+     "title": "小车自释放过门",
+     "action": "release",
+     "description": "小车加速冲过光电门，信号灯熄灭再亮",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：小车加速冲过光电门，信号灯熄灭再亮"
+    },
+    {
+     "title": "遮光时间定格",
+     "action": "measure",
+     "description": "Δt读数定格，宽度同步显示",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：Δt读数定格，宽度同步显示"
+    },
+    {
+     "title": "速度计算显示",
+     "action": "read",
+     "description": "v=d/Δt代入数值定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：v=d/Δt代入数值定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-fma",
+   "experimentTopic": "探究加速度与力、质量的关系",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "木板垫高平衡摩擦",
+     "action": "assemble",
+     "description": "支架升木板一端，小车轻推匀速下滑点距均匀",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：支架升木板一端，小车轻推匀速下滑点距均匀"
+    },
+    {
+     "title": "细绳绕滑轮挂钩码",
+     "action": "connect",
+     "description": "绳自系小车绕过定滑轮，钩码悬垂",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：绳自系小车绕过定滑轮，钩码悬垂"
+    },
+    {
+     "title": "小车自释放打点",
+     "action": "release",
+     "description": "纸带点距渐疏，加速度算出",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：纸带点距渐疏，加速度算出"
+    },
+    {
+     "title": "增减钩码重复",
+     "action": "adjust",
+     "description": "钩码自动增减，多组a-F数据生成",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：钩码自动增减，多组a-F数据生成"
+    },
+    {
+     "title": "a-F图成正比",
+     "action": "read",
+     "description": "数据点排成过原点直线",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点排成过原点直线"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-incline",
+   "experimentTopic": "斜面小车加速度探究",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "木板倾角定格",
+     "action": "assemble",
+     "description": "支架升起木板，量角器读数定格",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：支架升起木板，量角器读数定格"
+    },
+    {
+     "title": "小车送至标记处",
+     "action": "clampLift",
+     "description": "夹具把小车放在释放标记线",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：夹具把小车放在释放标记线"
+    },
+    {
+     "title": "静止释放下滑",
+     "action": "release",
+     "description": "电磁铁松开，小车加速下滑",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：电磁铁松开，小车加速下滑"
+    },
+    {
+     "title": "光电门测速算a",
+     "action": "measure",
+     "description": "两光电门速度差与时间算加速度",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两光电门速度差与时间算加速度"
+    },
+    {
+     "title": "改变倾角重复",
+     "action": "adjust",
+     "description": "支架升降改倾角，多组数据生成",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：支架升降改倾角，多组数据生成"
+    },
+    {
+     "title": "a-sinθ成线",
+     "action": "read",
+     "description": "数据点排成直线，截距标注摩擦",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点排成直线，截距标注摩擦"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-airtrack",
+   "experimentTopic": "气垫导轨验证牛顿第二定律",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "导轨通气调平",
+     "action": "assemble",
+     "description": "气泵启动，滑块浮起静止不动",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：气泵启动，滑块浮起静止不动"
+    },
+    {
+     "title": "细绳挂钩码",
+     "action": "connect",
+     "description": "绳绕滑轮，钩码悬垂拉力就绪",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：绳绕滑轮，钩码悬垂拉力就绪"
+    },
+    {
+     "title": "滑块自释放加速",
+     "action": "release",
+     "description": "电磁铁松开，滑块匀加速",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：电磁铁松开，滑块匀加速"
+    },
+    {
+     "title": "双光电门测速",
+     "action": "measure",
+     "description": "两门速度与时间差算加速度",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两门速度与时间差算加速度"
+    },
+    {
+     "title": "a-F正比验证",
+     "action": "read",
+     "description": "多组数据成过原点直线",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：多组数据成过原点直线"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-staticfriction",
+   "experimentTopic": "探究静摩擦力大小",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "木块测力计就位",
+     "action": "assemble",
+     "description": "木块放长木板，测力计水平钩住",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：木块放长木板，测力计水平钩住"
+    },
+    {
+     "title": "拉力缓慢增大",
+     "action": "adjust",
+     "description": "测力计自移拉力渐增，指针上爬",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：测力计自移拉力渐增，指针上爬"
+    },
+    {
+     "title": "临界滑动瞬间",
+     "action": "measure",
+     "description": "木块将动未动，读数定格为最大值",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：木块将动未动，读数定格为最大值"
+    },
+    {
+     "title": "滑动后读数对比",
+     "action": "release",
+     "description": "木块匀速滑动，读数略回落",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：木块匀速滑动，读数略回落"
+    },
+    {
+     "title": "f-F关系图",
+     "action": "read",
+     "description": "静摩擦随拉力成正比后封顶的图像生成",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：静摩擦随拉力成正比后封顶的图像生成"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-kineticfriction",
+   "experimentTopic": "测动摩擦因数",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "木块砝码叠放",
+     "action": "assemble",
+     "description": "砝码自落木块顶部居中",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：砝码自落木块顶部居中"
+    },
+    {
+     "title": "测力计水平匀速拉",
+     "action": "adjust",
+     "description": "测力计匀速自移，指针稳定",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：测力计匀速自移，指针稳定"
+    },
+    {
+     "title": "读数定格算μ",
+     "action": "measure",
+     "description": "拉力与正压力并排，μ=f/N",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：拉力与正压力并排，μ=f/N"
+    },
+    {
+     "title": "增减砝码重复",
+     "action": "adjust",
+     "description": "砝码增减，多组f-N数据",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：砝码增减，多组f-N数据"
+    },
+    {
+     "title": "f-N图斜率即μ",
+     "action": "read",
+     "description": "数据点成线，斜率读出",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点成线，斜率读出"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-overweight",
+   "experimentTopic": "超重与失重探究",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "传感器挂物校准",
+     "action": "assemble",
+     "description": "物块自挂传感器，静止读数等于重力",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：物块自挂传感器，静止读数等于重力"
+    },
+    {
+     "title": "加速上升超重",
+     "action": "clampLift",
+     "description": "升降台加速上升，读数冲高",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：升降台加速上升，读数冲高"
+    },
+    {
+     "title": "减速上升失重",
+     "action": "adjust",
+     "description": "升降台减速，读数跌破重力",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：升降台减速，读数跌破重力"
+    },
+    {
+     "title": "自由下落完全失重",
+     "action": "release",
+     "description": "物块自由下落，读数归零",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：物块自由下落，读数归零"
+    },
+    {
+     "title": "F-t曲线对照阶段",
+     "action": "read",
+     "description": "曲线与运动阶段一一标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：曲线与运动阶段一一标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-actionreaction",
+   "experimentTopic": "探究作用力与反作用力",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "两测力计对钩",
+     "action": "assemble",
+     "description": "测力计水平相连，调零完成",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：测力计水平相连，调零完成"
+    },
+    {
+     "title": "缓慢对拉增大",
+     "action": "adjust",
+     "description": "两端自移拉开，读数同步爬升",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：两端自移拉开，读数同步爬升"
+    },
+    {
+     "title": "静止读数对比",
+     "action": "measure",
+     "description": "两读数相等定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两读数相等定格"
+    },
+    {
+     "title": "整体加速移动",
+     "action": "clampLift",
+     "description": "整套装置加速平移，读数仍相等",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：整套装置加速平移，读数仍相等"
+    },
+    {
+     "title": "等大反向结论",
+     "action": "read",
+     "description": "力箭头等长反向高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：力箭头等长反向高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "newton-parallelogram",
+   "experimentTopic": "验证力的平行四边形定则",
+   "categoryId": "newton",
+   "steps": [
+    {
+     "title": "木板白纸橡皮筋就位",
+     "action": "assemble",
+     "description": "橡皮筋一端固定，结点位置标记O",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：橡皮筋一端固定，结点位置标记O"
+    },
+    {
+     "title": "双测力计拉至O点",
+     "action": "adjust",
+     "description": "两测力计成夹角拉结点到O，方向描点",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：两测力计成夹角拉结点到O，方向描点"
+    },
+    {
+     "title": "单测力计拉至O点",
+     "action": "measure",
+     "description": "一支测力计拉结点回O，读数方向记录",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：一支测力计拉结点回O，读数方向记录"
+    },
+    {
+     "title": "平行四边形作图",
+     "action": "read",
+     "description": "分力图示生成，对角线与单拉力重合",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：分力图示生成，对角线与单拉力重合"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-collision",
+   "experimentTopic": "验证动量守恒定律（斜槽碰撞）",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "斜槽固定调水平",
+     "action": "assemble",
+     "description": "斜槽夹紧，末端切线水平校准",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：斜槽夹紧，末端切线水平校准"
+    },
+    {
+     "title": "被碰球置槽口",
+     "action": "clampLift",
+     "description": "支柱托被碰球于槽口正前方",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：支柱托被碰球于槽口正前方"
+    },
+    {
+     "title": "入射球下滑碰撞",
+     "action": "release",
+     "description": "入射球滚下撞击，两球平抛落纸",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：入射球滚下撞击，两球平抛落纸"
+    },
+    {
+     "title": "落点平均定位",
+     "action": "measure",
+     "description": "多次落点痕迹圈出平均圆心",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：多次落点痕迹圈出平均圆心"
+    },
+    {
+     "title": "动量守恒验证",
+     "action": "read",
+     "description": "三段位移乘质量，左右相等定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：三段位移乘质量，左右相等定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-energy",
+   "experimentTopic": "验证机械能守恒定律",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "打点器竖直固定",
+     "action": "assemble",
+     "description": "计时器夹紧，纸带竖直下垂",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：计时器夹紧，纸带竖直下垂"
+    },
+    {
+     "title": "重锤吸住待放",
+     "action": "clampLift",
+     "description": "电磁铁吸重锤于高处",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：电磁铁吸重锤于高处"
+    },
+    {
+     "title": "通电后释放下落",
+     "action": "release",
+     "description": "点迹由密渐疏",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：点迹由密渐疏"
+    },
+    {
+     "title": "计数点测h算v",
+     "action": "measure",
+     "description": "高度与速度逐点对应",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：高度与速度逐点对应"
+    },
+    {
+     "title": "能量对比定格",
+     "action": "read",
+     "description": "mgh与½mv²并排，差值标注阻力功",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：mgh与½mv²并排，差值标注阻力功"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-workenergy",
+   "experimentTopic": "探究动能定理",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "木板平衡摩擦",
+     "action": "assemble",
+     "description": "垫高木板，小车轻推匀速",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：垫高木板，小车轻推匀速"
+    },
+    {
+     "title": "橡皮筋挂小车拉伸",
+     "action": "connect",
+     "description": "橡皮筋拉至标记长度",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：橡皮筋拉至标记长度"
+    },
+    {
+     "title": "释放加速后匀速",
+     "action": "release",
+     "description": "小车加速后点距均匀",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：小车加速后点距均匀"
+    },
+    {
+     "title": "均匀段算速度",
+     "action": "measure",
+     "description": "点距除以周期得末速度",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：点距除以周期得末速度"
+    },
+    {
+     "title": "增加橡皮筋条数",
+     "action": "adjust",
+     "description": "橡皮筋逐条增加，重复实验",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：橡皮筋逐条增加，重复实验"
+    },
+    {
+     "title": "W-v²成正比",
+     "action": "read",
+     "description": "数据点排成过原点直线",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点排成过原点直线"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-elastic",
+   "experimentTopic": "气垫导轨弹性碰撞探究",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "导轨通气调平",
+     "action": "assemble",
+     "description": "滑块浮起静止",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：滑块浮起静止"
+    },
+    {
+     "title": "静止滑块置中部",
+     "action": "clampLift",
+     "description": "被碰滑块停在导轨中段",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：被碰滑块停在导轨中段"
+    },
+    {
+     "title": "入射滑块撞击",
+     "action": "release",
+     "description": "弹簧片压缩再弹开，两滑块分离",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：弹簧片压缩再弹开，两滑块分离"
+    },
+    {
+     "title": "光电门测四速度",
+     "action": "measure",
+     "description": "碰前碰后速度逐个定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：碰前碰后速度逐个定格"
+    },
+    {
+     "title": "双守恒验证",
+     "action": "read",
+     "description": "动量与动能碰前碰后并排相等",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：动量与动能碰前碰后并排相等"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-recoil",
+   "experimentTopic": "反冲小车探究",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "两车弹簧压缩锁定",
+     "action": "assemble",
+     "description": "弹簧压在两车之间，细线锁定",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：弹簧压在两车之间，细线锁定"
+    },
+    {
+     "title": "烧断细线释放",
+     "action": "ignite",
+     "description": "细线自燃断开，两车弹开",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：细线自燃断开，两车弹开"
+    },
+    {
+     "title": "光电门测双速度",
+     "action": "measure",
+     "description": "两车速度方向相反定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两车速度方向相反定格"
+    },
+    {
+     "title": "加配重重复",
+     "action": "adjust",
+     "description": "一车加配重，速度比改变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：一车加配重，速度比改变"
+    },
+    {
+     "title": "m1v1=m2v2验证",
+     "action": "read",
+     "description": "两动量等大反向高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：两动量等大反向高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-gravitywork",
+   "experimentTopic": "探究重力做功与路径无关",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "双路径同高架设",
+     "action": "assemble",
+     "description": "竖直导轨与斜面顶端等高",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：竖直导轨与斜面顶端等高"
+    },
+    {
+     "title": "两滑块同时释放",
+     "action": "release",
+     "description": "一竖直下落一斜面下滑",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：一竖直下落一斜面下滑"
+    },
+    {
+     "title": "末端光电门测速",
+     "action": "measure",
+     "description": "两末速度相等定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两末速度相等定格"
+    },
+    {
+     "title": "改变斜面倾角",
+     "action": "adjust",
+     "description": "倾角改变时间变，末速度不变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：倾角改变时间变，末速度不变"
+    },
+    {
+     "title": "W=mgh结论",
+     "action": "read",
+     "description": "高度差与做功对应高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：高度差与做功对应高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-pendulumenergy",
+   "experimentTopic": "单摆机械能守恒观察",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "摆线悬点固定",
+     "action": "assemble",
+     "description": "支架夹紧摆线，摆长定格",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：支架夹紧摆线，摆长定格"
+    },
+    {
+     "title": "摆球拉至标记高度",
+     "action": "clampLift",
+     "description": "夹具托摆球至小角度位置",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：夹具托摆球至小角度位置"
+    },
+    {
+     "title": "静止释放摆动",
+     "action": "release",
+     "description": "摆球往复，能量条此消彼长",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：摆球往复，能量条此消彼长"
+    },
+    {
+     "title": "最低点光电门测速",
+     "action": "measure",
+     "description": "最大速度定格与高度对应",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：最大速度定格与高度对应"
+    },
+    {
+     "title": "能量守恒验证",
+     "action": "read",
+     "description": "mgh与½mv²并排接近相等",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：mgh与½mv²并排接近相等"
+    }
+   ]
+  },
+  {
+   "experimentId": "mom-springenergy",
+   "experimentTopic": "探究弹簧弹性势能",
+   "categoryId": "momentum",
+   "steps": [
+    {
+     "title": "弹簧弹射器固定",
+     "action": "assemble",
+     "description": "弹射管水平固定，高度定格",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：弹射管水平固定，高度定格"
+    },
+    {
+     "title": "压缩弹簧至标记",
+     "action": "adjust",
+     "description": "推杆压缩弹簧，压缩量读数",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：推杆压缩弹簧，压缩量读数"
+    },
+    {
+     "title": "释放弹射小球",
+     "action": "release",
+     "description": "小球平抛落复写纸",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：小球平抛落复写纸"
+    },
+    {
+     "title": "射程测量",
+     "action": "measure",
+     "description": "落点水平距离量取",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：落点水平距离量取"
+    },
+    {
+     "title": "改变压缩量重复",
+     "action": "adjust",
+     "description": "压缩量倍增，射程倍增",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：压缩量倍增，射程倍增"
+    },
+    {
+     "title": "Ep∝x²验证",
+     "action": "read",
+     "description": "能量与x²成正比直线",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：能量与x²成正比直线"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-voltammetry",
+   "experimentTopic": "伏安法测电阻",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "器材摆台布局",
+     "action": "assemble",
+     "description": "电源电表电阻变阻器按电路图就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：电源电表电阻变阻器按电路图就位"
+    },
+    {
+     "title": "导线自接成回路",
+     "action": "connect",
+     "description": "导线逐根连接，开关断开状态",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：导线逐根连接，开关断开状态"
+    },
+    {
+     "title": "滑片置最大阻值",
+     "action": "adjust",
+     "description": "滑片自滑至阻值最大端",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：滑片自滑至阻值最大端"
+    },
+    {
+     "title": "闭合开关通电",
+     "action": "ignite",
+     "description": "开关闭合，电表指针偏转",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：开关闭合，电表指针偏转"
+    },
+    {
+     "title": "滑片移动多测几组",
+     "action": "adjust",
+     "description": "滑片滑动，U-I数据逐组生成",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：滑片滑动，U-I数据逐组生成"
+    },
+    {
+     "title": "U-I图斜率求R",
+     "action": "read",
+     "description": "数据点成线，斜率读出电阻",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点成线，斜率读出电阻"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-emf",
+   "experimentTopic": "测电源电动势和内阻",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "电源电表就位",
+     "action": "assemble",
+     "description": "干电池入电池盒，电表按图摆台",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：干电池入电池盒，电表按图摆台"
+    },
+    {
+     "title": "回路自接开关断开",
+     "action": "connect",
+     "description": "导线连接，滑片置最大阻值",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：导线连接，滑片置最大阻值"
+    },
+    {
+     "title": "闭合开关读第一组",
+     "action": "ignite",
+     "description": "U、I读数定格",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：U、I读数定格"
+    },
+    {
+     "title": "滑片移动改变电流",
+     "action": "adjust",
+     "description": "电流逐组增大，U逐组减小",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：电流逐组增大，U逐组减小"
+    },
+    {
+     "title": "U-I图截距斜率",
+     "action": "read",
+     "description": "直线外推，E与r读出",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：直线外推，E与r读出"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-bulb",
+   "experimentTopic": "描绘小灯泡伏安特性曲线",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "分压电路摆台",
+     "action": "assemble",
+     "description": "变阻器三端接入，滑片置电压零端",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：变阻器三端接入，滑片置电压零端"
+    },
+    {
+     "title": "灯泡电表入回路",
+     "action": "connect",
+     "description": "导线自接，开关断开",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：导线自接，开关断开"
+    },
+    {
+     "title": "闭合开关电压渐增",
+     "action": "ignite",
+     "description": "滑片自滑，灯泡由暗渐亮",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：滑片自滑，灯泡由暗渐亮"
+    },
+    {
+     "title": "多组U-I记录",
+     "action": "measure",
+     "description": "数据点逐组生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：数据点逐组生成"
+    },
+    {
+     "title": "I-U曲线弯曲",
+     "action": "read",
+     "description": "数据点连成弯曲曲线，斜率渐小",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点连成弯曲曲线，斜率渐小"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-resistivity",
+   "experimentTopic": "测金属丝电阻率",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "金属丝拉直固定",
+     "action": "assemble",
+     "description": "金属丝绷直在接线柱间",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：金属丝绷直在接线柱间"
+    },
+    {
+     "title": "测微器测直径",
+     "action": "measure",
+     "description": "多处测量取平均",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：多处测量取平均"
+    },
+    {
+     "title": "伏安电路自接",
+     "action": "connect",
+     "description": "电压表接有效长度两端",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：电压表接有效长度两端"
+    },
+    {
+     "title": "短时通电读数",
+     "action": "ignite",
+     "description": "快速读U、I后断电",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：快速读U、I后断电"
+    },
+    {
+     "title": "电阻率计算",
+     "action": "read",
+     "description": "ρ公式代入定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：ρ公式代入定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-multimeter",
+   "experimentTopic": "多用电表测电阻与判二极管",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "表笔插入插孔",
+     "action": "assemble",
+     "description": "红黑表笔自插对应孔，拨欧姆挡",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：红黑表笔自插对应孔，拨欧姆挡"
+    },
+    {
+     "title": "短接调零",
+     "action": "adjust",
+     "description": "表笔短接，指针调至零欧姆",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：表笔短接，指针调至零欧姆"
+    },
+    {
+     "title": "测电阻读数",
+     "action": "measure",
+     "description": "表笔接电阻两端，指针居中读数",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：表笔接电阻两端，指针居中读数"
+    },
+    {
+     "title": "二极管正反测",
+     "action": "measure",
+     "description": "表笔换向，两次阻值悬殊",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：表笔换向，两次阻值悬殊"
+    },
+    {
+     "title": "判极性定格",
+     "action": "read",
+     "description": "正向小反向大，极性标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：正向小反向大，极性标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-seriesparallel",
+   "experimentTopic": "探究串并联电路规律",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "串联电路摆台",
+     "action": "assemble",
+     "description": "两电阻串联，电表就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：两电阻串联，电表就位"
+    },
+    {
+     "title": "回路自接通电",
+     "action": "connect",
+     "description": "开关闭合，两电压表读数对比",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：开关闭合，两电压表读数对比"
+    },
+    {
+     "title": "改接并联电路",
+     "action": "adjust",
+     "description": "导线自重组为并联",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：导线自重组为并联"
+    },
+    {
+     "title": "支路电流测量",
+     "action": "measure",
+     "description": "电流表逐支路测电流",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：电流表逐支路测电流"
+    },
+    {
+     "title": "分压分流规律",
+     "action": "read",
+     "description": "比值关系高亮定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：比值关系高亮定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-capacitor",
+   "experimentTopic": "观察电容器充放电",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "充放电电路摆台",
+     "action": "assemble",
+     "description": "电源电阻电容开关就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：电源电阻电容开关就位"
+    },
+    {
+     "title": "传感器接入回路",
+     "action": "connect",
+     "description": "电流电压传感器自接",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：电流电压传感器自接"
+    },
+    {
+     "title": "切换充电",
+     "action": "ignite",
+     "description": "开关拨向电源，电流冲高后衰减",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：开关拨向电源，电流冲高后衰减"
+    },
+    {
+     "title": "切换放电",
+     "action": "adjust",
+     "description": "开关拨向电阻，电流反向衰减",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：开关拨向电阻，电流反向衰减"
+    },
+    {
+     "title": "双曲线对照",
+     "action": "read",
+     "description": "电流电压曲线同步生成",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：电流电压曲线同步生成"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-sensor",
+   "experimentTopic": "热敏电阻温度传感器",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "水浴装置就位",
+     "action": "assemble",
+     "description": "烧杯水浴，热敏电阻与温度计浸入",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：烧杯水浴，热敏电阻与温度计浸入"
+    },
+    {
+     "title": "欧姆表接热敏电阻",
+     "action": "connect",
+     "description": "表笔自接，调零完成",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：表笔自接，调零完成"
+    },
+    {
+     "title": "加热水浴升温",
+     "action": "ignite",
+     "description": "加热器启动，水温渐升",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：加热器启动，水温渐升"
+    },
+    {
+     "title": "逐温度记录阻值",
+     "action": "measure",
+     "description": "温度与阻值数据逐组生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：温度与阻值数据逐组生成"
+    },
+    {
+     "title": "R-T曲线生成",
+     "action": "read",
+     "description": "阻值随温度下降曲线定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：阻值随温度下降曲线定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-acdc-build",
+   "experimentTopic": "交直流电路搭建台",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "交直流双台摆位",
+     "action": "assemble",
+     "description": "左侧直流台右侧交流台，负载电阻同阻值",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：左侧直流台右侧交流台，负载电阻同阻值"
+    },
+    {
+     "title": "直流回路自接",
+     "action": "connect",
+     "description": "电池开关电阻电表成回路",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：电池开关电阻电表成回路"
+    },
+    {
+     "title": "交流回路自接",
+     "action": "connect",
+     "description": "低压交流源接同阻值电阻",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：低压交流源接同阻值电阻"
+    },
+    {
+     "title": "双台同时通电",
+     "action": "ignite",
+     "description": "直流表指针稳定，交流表读有效值",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：直流表指针稳定，交流表读有效值"
+    },
+    {
+     "title": "发热对比测温",
+     "action": "measure",
+     "description": "两电阻温度传感器读数对比",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两电阻温度传感器读数对比"
+    },
+    {
+     "title": "接入桥式整流",
+     "action": "adjust",
+     "description": "四只二极管自接成桥，波形变脉动",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：四只二极管自接成桥，波形变脉动"
+    },
+    {
+     "title": "并联电容滤波",
+     "action": "adjust",
+     "description": "电容并入，波形平滑",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：电容并入，波形平滑"
+    },
+    {
+     "title": "交直流波形对照",
+     "action": "read",
+     "description": "直流恒定线与交流正弦线并排定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：直流恒定线与交流正弦线并排定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "circ-ac-generator",
+   "experimentTopic": "交流发电机与正弦电动势",
+   "categoryId": "circuit",
+   "steps": [
+    {
+     "title": "发电机模型就位",
+     "action": "assemble",
+     "description": "磁极与线圈同轴安装，滑环电刷接触",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：磁极与线圈同轴安装，滑环电刷接触"
+    },
+    {
+     "title": "匀速转动线圈",
+     "action": "adjust",
+     "description": "电机驱动线圈匀速旋转",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：电机驱动线圈匀速旋转"
+    },
+    {
+     "title": "示波器记录波形",
+     "action": "measure",
+     "description": "正弦波形同步生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：正弦波形同步生成"
+    },
+    {
+     "title": "中性面位置标记",
+     "action": "measure",
+     "description": "线圈过中性面时电动势过零高亮",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：线圈过中性面时电动势过零高亮"
+    },
+    {
+     "title": "提高转速重复",
+     "action": "adjust",
+     "description": "转速提升，峰值与频率同步增大",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：转速提升，峰值与频率同步增大"
+    },
+    {
+     "title": "Em=NBSω验证",
+     "action": "read",
+     "description": "峰值与转速正比关系定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：峰值与转速正比关系定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-ampere",
+   "experimentTopic": "探究安培力方向与大小",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "磁铁导线就位",
+     "action": "assemble",
+     "description": "蹄形磁铁固定，导线悬于磁极间",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：蹄形磁铁固定，导线悬于磁极间"
+    },
+    {
+     "title": "导线接电源开关",
+     "action": "connect",
+     "description": "回路自接，开关断开",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：回路自接，开关断开"
+    },
+    {
+     "title": "通电导线偏转",
+     "action": "ignite",
+     "description": "开关闭合，导线摆向一侧",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：开关闭合，导线摆向一侧"
+    },
+    {
+     "title": "电流反向再通电",
+     "action": "adjust",
+     "description": "换向开关拨动，偏转反向",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：换向开关拨动，偏转反向"
+    },
+    {
+     "title": "增大电流测偏转",
+     "action": "measure",
+     "description": "电流增大偏转角增大",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：电流增大偏转角增大"
+    },
+    {
+     "title": "左手定则标注",
+     "action": "read",
+     "description": "三方向箭头垂直关系高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：三方向箭头垂直关系高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-lorentz",
+   "experimentTopic": "观察洛伦兹力（电子束偏转）",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "射线管通电预热",
+     "action": "assemble",
+     "description": "阴极加热，高压加速电子成束",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：阴极加热，高压加速电子成束"
+    },
+    {
+     "title": "光斑位置标记",
+     "action": "measure",
+     "description": "荧光屏光斑定格基准",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：荧光屏光斑定格基准"
+    },
+    {
+     "title": "磁铁靠近管颈",
+     "action": "adjust",
+     "description": "磁铁移近，光斑偏转",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：磁铁移近，光斑偏转"
+    },
+    {
+     "title": "磁极翻转再测",
+     "action": "adjust",
+     "description": "磁极对调，偏转反向",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：磁极对调，偏转反向"
+    },
+    {
+     "title": "左手定则验证",
+     "action": "read",
+     "description": "电子速度磁场力三方向标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：电子速度磁场力三方向标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-induction",
+   "experimentTopic": "探究电磁感应产生条件",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "线圈电流计成回路",
+     "action": "assemble",
+     "description": "线圈接灵敏电流计，指针居中",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：线圈接灵敏电流计，指针居中"
+    },
+    {
+     "title": "磁铁悬于线圈口",
+     "action": "clampLift",
+     "description": "夹具持磁铁对准线圈轴线",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：夹具持磁铁对准线圈轴线"
+    },
+    {
+     "title": "磁铁插入线圈",
+     "action": "adjust",
+     "description": "磁铁自插入，指针偏转",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：磁铁自插入，指针偏转"
+    },
+    {
+     "title": "磁铁拔出线圈",
+     "action": "adjust",
+     "description": "磁铁拔出，指针反偏",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：磁铁拔出，指针反偏"
+    },
+    {
+     "title": "快速插入对比",
+     "action": "measure",
+     "description": "插入加速，偏转角增大",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：插入加速，偏转角增大"
+    },
+    {
+     "title": "磁通变化结论",
+     "action": "read",
+     "description": "磁感线条数变化与电流对应",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：磁感线条数变化与电流对应"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-lenz",
+   "experimentTopic": "验证楞次定律",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "电流计方向标定",
+     "action": "assemble",
+     "description": "干电池试触，偏转方向标注",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：干电池试触，偏转方向标注"
+    },
+    {
+     "title": "N极对准线圈",
+     "action": "clampLift",
+     "description": "磁铁悬于线圈口",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：磁铁悬于线圈口"
+    },
+    {
+     "title": "N极插入",
+     "action": "adjust",
+     "description": "指针偏转，感应磁场向上标注",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：指针偏转，感应磁场向上标注"
+    },
+    {
+     "title": "N极拔出",
+     "action": "adjust",
+     "description": "指针反偏，感应磁场向下",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：指针反偏，感应磁场向下"
+    },
+    {
+     "title": "增反减同结论",
+     "action": "read",
+     "description": "原磁场与感应磁场箭头对照",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：原磁场与感应磁场箭头对照"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-selfinduction",
+   "experimentTopic": "观察自感现象",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "双灯并联电路",
+     "action": "assemble",
+     "description": "线圈与灯A串联后与灯B并联",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：线圈与灯A串联后与灯B并联"
+    },
+    {
+     "title": "闭合开关通电",
+     "action": "ignite",
+     "description": "灯B立即亮，灯A渐亮",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：灯B立即亮，灯A渐亮"
+    },
+    {
+     "title": "插入铁芯重复",
+     "action": "adjust",
+     "description": "铁芯插入，灯A亮得更慢",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：铁芯插入，灯A亮得更慢"
+    },
+    {
+     "title": "断开开关观察",
+     "action": "release",
+     "description": "灯闪亮后渐熄",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：灯闪亮后渐熄"
+    },
+    {
+     "title": "自感阻碍变化结论",
+     "action": "read",
+     "description": "电流曲线渐变标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：电流曲线渐变标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-transformer",
+   "experimentTopic": "探究变压器电压比",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "变压器铁芯闭合",
+     "action": "assemble",
+     "description": "原副线圈套铁芯，铁芯闭合",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：原副线圈套铁芯，铁芯闭合"
+    },
+    {
+     "title": "原线圈接低压交流",
+     "action": "connect",
+     "description": "交流源接原线圈，电压表测副线圈",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：交流源接原线圈，电压表测副线圈"
+    },
+    {
+     "title": "通电测副电压",
+     "action": "ignite",
+     "description": "副线圈电压读数定格",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：副线圈电压读数定格"
+    },
+    {
+     "title": "改变副线圈抽头",
+     "action": "adjust",
+     "description": "匝数改变，电压成比例变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：匝数改变，电压成比例变"
+    },
+    {
+     "title": "电压比等于匝数比",
+     "action": "read",
+     "description": "比值对照定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：比值对照定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-motor",
+   "experimentTopic": "电动机与发电机模型",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "电机模型就位",
+     "action": "assemble",
+     "description": "线圈磁极换向器电刷安装",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：线圈磁极换向器电刷安装"
+    },
+    {
+     "title": "通电作电动机",
+     "action": "connect",
+     "description": "开关闭合线圈转动",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：开关闭合线圈转动"
+    },
+    {
+     "title": "电流反向转动反向",
+     "action": "adjust",
+     "description": "换向开关拨动，转动反向",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：换向开关拨动，转动反向"
+    },
+    {
+     "title": "断电手摇发电",
+     "action": "adjust",
+     "description": "摇柄转动，小灯发亮",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：摇柄转动，小灯发亮"
+    },
+    {
+     "title": "能量互化结论",
+     "action": "read",
+     "description": "电能机械能双向箭头标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：电能机械能双向箭头标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-deflection",
+   "experimentTopic": "带电粒子在电场中偏转（示波管）",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "示波管通电",
+     "action": "assemble",
+     "description": "阴极加热，加速电压建立电子束",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：阴极加热，加速电压建立电子束"
+    },
+    {
+     "title": "光斑居中标记",
+     "action": "measure",
+     "description": "无偏转时光斑在屏中心",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：无偏转时光斑在屏中心"
+    },
+    {
+     "title": "竖直偏转加压",
+     "action": "adjust",
+     "description": "光斑竖直移动",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：光斑竖直移动"
+    },
+    {
+     "title": "水平扫描接入",
+     "action": "adjust",
+     "description": "光斑扫成水平线",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：光斑扫成水平线"
+    },
+    {
+     "title": "信号电压接入",
+     "action": "measure",
+     "description": "正弦波形显示",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：正弦波形显示"
+    },
+    {
+     "title": "偏转规律标注",
+     "action": "read",
+     "description": "y与U偏正比关系定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：y与U偏正比关系定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-velocity-selector",
+   "experimentTopic": "复合场·速度选择器",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "正交场装置就位",
+     "action": "assemble",
+     "description": "极板与磁极正交安装，场区标注",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：极板与磁极正交安装，场区标注"
+    },
+    {
+     "title": "电场磁场建立",
+     "action": "adjust",
+     "description": "极板加压，磁场开启",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：极板加压，磁场开启"
+    },
+    {
+     "title": "粒子束入射",
+     "action": "release",
+     "description": "粒子自左射入场区",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：粒子自左射入场区"
+    },
+    {
+     "title": "特定速度直行",
+     "action": "measure",
+     "description": "平衡粒子直线穿出小孔",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：平衡粒子直线穿出小孔"
+    },
+    {
+     "title": "改变入射速度",
+     "action": "adjust",
+     "description": "快慢粒子分别上下偏转",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：快慢粒子分别上下偏转"
+    },
+    {
+     "title": "调节场强选速",
+     "action": "adjust",
+     "description": "E改变，直行速度随之改变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：E改变，直行速度随之改变"
+    },
+    {
+     "title": "v=E/B定格",
+     "action": "read",
+     "description": "两力等大反向高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：两力等大反向高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "em-composite-three",
+   "experimentTopic": "三场叠加·电磁流量计与磁流体",
+   "categoryId": "electromagnet",
+   "steps": [
+    {
+     "title": "流量计管道就位",
+     "action": "assemble",
+     "description": "绝缘管穿磁场，上下电极安装",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：绝缘管穿磁场，上下电极安装"
+    },
+    {
+     "title": "导电液体流入",
+     "action": "pour",
+     "description": "液体自流入管道，流速稳定",
+     "cameraHint": "俯角：液体自流，液面变化可见",
+     "automation": "selfActing",
+     "duration": 4.2,
+     "narration": "无手自动化：液体自流入管道，流速稳定"
+    },
+    {
+     "title": "离子分离建电压",
+     "action": "measure",
+     "description": "正负离子聚向两极，电压表读数",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：正负离子聚向两极，电压表读数"
+    },
+    {
+     "title": "改变流速测电压",
+     "action": "adjust",
+     "description": "流速改变，电压成比例变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：流速改变，电压成比例变"
+    },
+    {
+     "title": "切换磁流体发电",
+     "action": "adjust",
+     "description": "等离子体喷入，两极接负载灯亮",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：等离子体喷入，两极接负载灯亮"
+    },
+    {
+     "title": "U=Bdv定格",
+     "action": "read",
+     "description": "公式与读数对照",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：公式与读数对照"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-refraction",
+   "experimentTopic": "测玻璃折射率",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "玻璃砖描轮廓",
+     "action": "assemble",
+     "description": "砖放白纸，轮廓线自描",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：砖放白纸，轮廓线自描"
+    },
+    {
+     "title": "入射侧插两针",
+     "action": "adjust",
+     "description": "大头针竖直插入定入射线",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：大头针竖直插入定入射线"
+    },
+    {
+     "title": "出射侧对齐插针",
+     "action": "measure",
+     "description": "透过砖看针像对齐再插两针",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：透过砖看针像对齐再插两针"
+    },
+    {
+     "title": "移砖画光路",
+     "action": "measure",
+     "description": "光路连线，入射折射角量取",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：光路连线，入射折射角量取"
+    },
+    {
+     "title": "n=sinθ1/sinθ2",
+     "action": "read",
+     "description": "正弦比定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：正弦比定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-doubleslit",
+   "experimentTopic": "双缝干涉测光波长",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "光具座依次摆台",
+     "action": "assemble",
+     "description": "光源滤光片单缝双缝屏就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：光源滤光片单缝双缝屏就位"
+    },
+    {
+     "title": "调共轴平行",
+     "action": "adjust",
+     "description": "各元件中心等高，缝互相平行",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：各元件中心等高，缝互相平行"
+    },
+    {
+     "title": "点亮光源看条纹",
+     "action": "ignite",
+     "description": "屏上等间距亮暗条纹出现",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：屏上等间距亮暗条纹出现"
+    },
+    {
+     "title": "手轮测多条纹总宽",
+     "action": "measure",
+     "description": "分划板移动对准条纹读数",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：分划板移动对准条纹读数"
+    },
+    {
+     "title": "米尺测L",
+     "action": "measure",
+     "description": "双缝到屏距离量取",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：双缝到屏距离量取"
+    },
+    {
+     "title": "λ=dΔx/L定格",
+     "action": "read",
+     "description": "波长数值与颜色对应",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：波长数值与颜色对应"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-totalreflection",
+   "experimentTopic": "观察全反射现象",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "半圆砖圆心对光源",
+     "action": "assemble",
+     "description": "激光束对准圆心射向平面",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：激光束对准圆心射向平面"
+    },
+    {
+     "title": "入射角渐增",
+     "action": "adjust",
+     "description": "转台自转，折射光渐偏向界面",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：转台自转，折射光渐偏向界面"
+    },
+    {
+     "title": "折射光消失瞬间",
+     "action": "measure",
+     "description": "折射光贴界面消失，角度定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：折射光贴界面消失，角度定格"
+    },
+    {
+     "title": "sinC=1/n验证",
+     "action": "read",
+     "description": "临界角与折射率对应",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：临界角与折射率对应"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-lens",
+   "experimentTopic": "探究凸透镜成像规律",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "光具座三件等高",
+     "action": "assemble",
+     "description": "蜡烛透镜光屏中心等高就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：蜡烛透镜光屏中心等高就位"
+    },
+    {
+     "title": "点燃蜡烛成像",
+     "action": "ignite",
+     "description": "光屏上倒立烛焰像出现",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：光屏上倒立烛焰像出现"
+    },
+    {
+     "title": "移动蜡烛改变物距",
+     "action": "adjust",
+     "description": "物距减小像距增大像变大",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：物距减小像距增大像变大"
+    },
+    {
+     "title": "物距等于2f等大像",
+     "action": "measure",
+     "description": "像与物等大定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：像与物等大定格"
+    },
+    {
+     "title": "物距小于f看虚像",
+     "action": "adjust",
+     "description": "撤光屏，透过透镜看正立放大像",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：撤光屏，透过透镜看正立放大像"
+    },
+    {
+     "title": "成像规律表",
+     "action": "read",
+     "description": "物距像距性质对照生成",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：物距像距性质对照生成"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-diffraction",
+   "experimentTopic": "观察光的衍射",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "激光单缝屏就位",
+     "action": "assemble",
+     "description": "激光器单缝光屏同轴",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：激光器单缝光屏同轴"
+    },
+    {
+     "title": "激光照射单缝",
+     "action": "ignite",
+     "description": "屏上衍射条纹出现",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：屏上衍射条纹出现"
+    },
+    {
+     "title": "缝宽渐窄",
+     "action": "adjust",
+     "description": "中央亮纹变宽",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：中央亮纹变宽"
+    },
+    {
+     "title": "换短波长光源",
+     "action": "adjust",
+     "description": "条纹变窄",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：条纹变窄"
+    },
+    {
+     "title": "衍射条件结论",
+     "action": "read",
+     "description": "缝宽波长与条纹宽对照",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：缝宽波长与条纹宽对照"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-polarization",
+   "experimentTopic": "观察光的偏振",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "光源双偏振片就位",
+     "action": "assemble",
+     "description": "起偏器检偏器同轴放置",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：起偏器检偏器同轴放置"
+    },
+    {
+     "title": "光源点亮透射",
+     "action": "ignite",
+     "description": "屏上光斑明亮",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：屏上光斑明亮"
+    },
+    {
+     "title": "旋转检偏器",
+     "action": "adjust",
+     "description": "光斑渐暗至消失再变亮",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：光斑渐暗至消失再变亮"
+    },
+    {
+     "title": "转360°记录亮度",
+     "action": "measure",
+     "description": "两明两暗周期定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：两明两暗周期定格"
+    },
+    {
+     "title": "横波结论",
+     "action": "read",
+     "description": "振动方向筛选示意高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：振动方向筛选示意高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-thinfilm",
+   "experimentTopic": "观察薄膜干涉",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "铁丝框蘸液成膜",
+     "action": "assemble",
+     "description": "框自蘸肥皂液竖直提起",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：框自蘸肥皂液竖直提起"
+    },
+    {
+     "title": "白光照射膜面",
+     "action": "ignite",
+     "description": "彩色水平条纹出现",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：彩色水平条纹出现"
+    },
+    {
+     "title": "条纹随时间下移",
+     "action": "measure",
+     "description": "膜变薄条纹移动",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：膜变薄条纹移动"
+    },
+    {
+     "title": "改变观察角度",
+     "action": "adjust",
+     "description": "条纹颜色改变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：条纹颜色改变"
+    },
+    {
+     "title": "等厚干涉结论",
+     "action": "read",
+     "description": "膜厚与条纹对应标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：膜厚与条纹对应标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "opt-spectrum",
+   "experimentTopic": "观察光谱与光谱分析",
+   "categoryId": "optics",
+   "steps": [
+    {
+     "title": "狭缝棱镜屏就位",
+     "action": "assemble",
+     "description": "光源狭缝棱镜光屏同轴",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：光源狭缝棱镜光屏同轴"
+    },
+    {
+     "title": "白光入射分光",
+     "action": "ignite",
+     "description": "屏上彩色光谱带展开",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：屏上彩色光谱带展开"
+    },
+    {
+     "title": "换钠灯光源",
+     "action": "adjust",
+     "description": "光谱变黄色亮线",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：光谱变黄色亮线"
+    },
+    {
+     "title": "偏折角对比",
+     "action": "measure",
+     "description": "紫光偏折大于红光标注",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：紫光偏折大于红光标注"
+    },
+    {
+     "title": "光谱类型结论",
+     "action": "read",
+     "description": "连续与线状光谱对照",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：连续与线状光谱对照"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-oilfilm",
+   "experimentTopic": "油膜法测分子直径",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "浅盘盛水撒粉",
+     "action": "assemble",
+     "description": "水面平静，痱子粉均匀薄撒",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：水面平静，痱子粉均匀薄撒"
+    },
+    {
+     "title": "滴一滴油酸溶液",
+     "action": "pour",
+     "description": "注射器滴液，油膜扩散推开粉末",
+     "cameraHint": "俯角：液体自流，液面变化可见",
+     "automation": "selfActing",
+     "duration": 4.2,
+     "narration": "无手自动化：注射器滴液，油膜扩散推开粉末"
+    },
+    {
+     "title": "描油膜轮廓",
+     "action": "measure",
+     "description": "玻璃板覆上描边",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：玻璃板覆上描边"
+    },
+    {
+     "title": "坐标纸数格算面积",
+     "action": "measure",
+     "description": "格数统计面积生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：格数统计面积生成"
+    },
+    {
+     "title": "d=V/S定格",
+     "action": "read",
+     "description": "分子直径数量级标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：分子直径数量级标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-boyle",
+   "experimentTopic": "探究气体等温变化",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "注射器传感器连接",
+     "action": "assemble",
+     "description": "活塞润滑密封，传感器接注射器",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：活塞润滑密封，传感器接注射器"
+    },
+    {
+     "title": "活塞缓慢压缩",
+     "action": "adjust",
+     "description": "体积减小，压强读数上升",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：体积减小，压强读数上升"
+    },
+    {
+     "title": "多组p-V记录",
+     "action": "measure",
+     "description": "数据逐组生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：数据逐组生成"
+    },
+    {
+     "title": "活塞拉伸膨胀",
+     "action": "adjust",
+     "description": "体积增大压强减小",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：体积增大压强减小"
+    },
+    {
+     "title": "p-1/V成正比",
+     "action": "read",
+     "description": "数据点排成直线",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：数据点排成直线"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-charles",
+   "experimentTopic": "探究气体等容变化",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "烧瓶水浴密封",
+     "action": "assemble",
+     "description": "烧瓶浸水浴，传感器连接",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：烧瓶浸水浴，传感器连接"
+    },
+    {
+     "title": "水浴加热升温",
+     "action": "ignite",
+     "description": "加热器启动，水温渐升",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：加热器启动，水温渐升"
+    },
+    {
+     "title": "逐温度记录压强",
+     "action": "measure",
+     "description": "温度压强数据逐组生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：温度压强数据逐组生成"
+    },
+    {
+     "title": "冰水冷却降温",
+     "action": "adjust",
+     "description": "换冰水浴，压强减小",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：换冰水浴，压强减小"
+    },
+    {
+     "title": "p-T成正比",
+     "action": "read",
+     "description": "图线外推过绝对零度",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：图线外推过绝对零度"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-gaylussac",
+   "experimentTopic": "探究气体等压变化",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "注射器活塞自由",
+     "action": "assemble",
+     "description": "活塞润滑可自由滑动",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：活塞润滑可自由滑动"
+    },
+    {
+     "title": "水浴加热升温",
+     "action": "ignite",
+     "description": "水温渐升，活塞外移",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：水温渐升，活塞外移"
+    },
+    {
+     "title": "逐温度记录体积",
+     "action": "measure",
+     "description": "温度体积数据生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：温度体积数据生成"
+    },
+    {
+     "title": "冷却降温收缩",
+     "action": "adjust",
+     "description": "活塞内移体积减小",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：活塞内移体积减小"
+    },
+    {
+     "title": "V-T成正比",
+     "action": "read",
+     "description": "图线外推绝对零度",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：图线外推绝对零度"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-specificheat",
+   "experimentTopic": "测液体比热容",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "双杯等质量液体",
+     "action": "assemble",
+     "description": "水与油等质量入相同烧杯",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：水与油等质量入相同烧杯"
+    },
+    {
+     "title": "同功率加热器浸入",
+     "action": "connect",
+     "description": "加热器与温度计就位",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：加热器与温度计就位"
+    },
+    {
+     "title": "同时通电加热",
+     "action": "ignite",
+     "description": "两液体温度同步上升，油升更快",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：两液体温度同步上升，油升更快"
+    },
+    {
+     "title": "搅拌读温记录",
+     "action": "measure",
+     "description": "温度时间数据生成",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：温度时间数据生成"
+    },
+    {
+     "title": "比热容大小结论",
+     "action": "read",
+     "description": "升温慢者比热容大标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：升温慢者比热容大标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-brownian",
+   "experimentTopic": "观察布朗运动",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "悬浊液制片",
+     "action": "assemble",
+     "description": "花粉悬浊液滴载玻片盖盖玻片",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：花粉悬浊液滴载玻片盖盖玻片"
+    },
+    {
+     "title": "显微镜调焦",
+     "action": "adjust",
+     "description": "低倍找颗粒高倍追踪",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：低倍找颗粒高倍追踪"
+    },
+    {
+     "title": "颗粒折线运动记录",
+     "action": "measure",
+     "description": "位置逐时描点成折线",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：位置逐时描点成折线"
+    },
+    {
+     "title": "加热样品再观察",
+     "action": "adjust",
+     "description": "温度升高运动加剧",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：温度升高运动加剧"
+    },
+    {
+     "title": "分子热运动证据",
+     "action": "read",
+     "description": "分子撞击示意叠加",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：分子撞击示意叠加"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-surfacetension",
+   "experimentTopic": "观察液体表面张力",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "铁丝框成膜",
+     "action": "assemble",
+     "description": "框蘸肥皂液，棉线圈浮膜上",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：框蘸肥皂液，棉线圈浮膜上"
+    },
+    {
+     "title": "刺破圈内膜",
+     "action": "adjust",
+     "description": "棉线被拉成圆形",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：棉线被拉成圆形"
+    },
+    {
+     "title": "硬币轻放水面",
+     "action": "clampLift",
+     "description": "夹具平放硬币，液面凹陷托住",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：夹具平放硬币，液面凹陷托住"
+    },
+    {
+     "title": "滴入洗涤剂",
+     "action": "adjust",
+     "description": "表面张力减小硬币下沉",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：表面张力减小硬币下沉"
+    },
+    {
+     "title": "表面收缩结论",
+     "action": "read",
+     "description": "分子受力示意叠加",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：分子受力示意叠加"
+    }
+   ]
+  },
+  {
+   "experimentId": "therm-joule",
+   "experimentTopic": "验证焦耳定律",
+   "categoryId": "thermal",
+   "steps": [
+    {
+     "title": "量热器加热装置",
+     "action": "assemble",
+     "description": "电阻丝浸液体，温度计搅拌器就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：电阻丝浸液体，温度计搅拌器就位"
+    },
+    {
+     "title": "电路接电流表",
+     "action": "connect",
+     "description": "回路自接，滑片限流",
+     "cameraHint": "特写接线柱：导线自吸附锁紧",
+     "automation": "roboticArm",
+     "duration": 3.6,
+     "narration": "无手自动化：回路自接，滑片限流"
+    },
+    {
+     "title": "通电加热计时",
+     "action": "ignite",
+     "description": "液体温度渐升",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：液体温度渐升"
+    },
+    {
+     "title": "增大电流重复",
+     "action": "adjust",
+     "description": "升温明显加快",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：升温明显加快"
+    },
+    {
+     "title": "Q∝I²验证",
+     "action": "read",
+     "description": "热量与电流平方成正比",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：热量与电流平方成正比"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-pendulum-g",
+   "experimentTopic": "单摆测重力加速度",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "铁架台悬摆",
+     "action": "assemble",
+     "description": "细线夹紧悬点，钢球下垂",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：细线夹紧悬点，钢球下垂"
+    },
+    {
+     "title": "米尺测摆长",
+     "action": "measure",
+     "description": "线长加球半径，读数定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：线长加球半径，读数定格"
+    },
+    {
+     "title": "摆球拉至小角度",
+     "action": "clampLift",
+     "description": "夹具托球至5°内位置",
+     "cameraHint": "夹具升降特写：器材被稳稳送达",
+     "automation": "roboticArm",
+     "duration": 3.8,
+     "narration": "无手自动化：夹具托球至5°内位置"
+    },
+    {
+     "title": "静止释放摆动",
+     "action": "release",
+     "description": "摆球往复摆动平面稳定",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：摆球往复摆动平面稳定"
+    },
+    {
+     "title": "最低点累积计时",
+     "action": "measure",
+     "description": "光电计数30次总时间",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：光电计数30次总时间"
+    },
+    {
+     "title": "改变摆长重复",
+     "action": "adjust",
+     "description": "摆长改变，周期随之变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：摆长改变，周期随之变"
+    },
+    {
+     "title": "T²-L图斜率求g",
+     "action": "read",
+     "description": "直线斜率换算g定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：直线斜率换算g定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-spring",
+   "experimentTopic": "探究弹簧振子周期",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "气垫导轨弹簧滑块",
+     "action": "assemble",
+     "description": "弹簧连接滑块，导轨通气",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：弹簧连接滑块，导轨通气"
+    },
+    {
+     "title": "拉开滑块至标记",
+     "action": "adjust",
+     "description": "位移定格后锁定",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：位移定格后锁定"
+    },
+    {
+     "title": "释放振动",
+     "action": "release",
+     "description": "滑块往复简谐运动",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：滑块往复简谐运动"
+    },
+    {
+     "title": "光电门累积计时",
+     "action": "measure",
+     "description": "多次全振动总时间",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：多次全振动总时间"
+    },
+    {
+     "title": "增加配重重复",
+     "action": "adjust",
+     "description": "质量增大周期变长",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：质量增大周期变长"
+    },
+    {
+     "title": "T∝√m验证",
+     "action": "read",
+     "description": "周期与质量平方根成正比",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：周期与质量平方根成正比"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-pendulum-factors",
+   "experimentTopic": "探究单摆周期影响因素",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "单摆装置就位",
+     "action": "assemble",
+     "description": "悬点固定摆长定格",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：悬点固定摆长定格"
+    },
+    {
+     "title": "小角度释放测周期",
+     "action": "release",
+     "description": "累积计时周期定格",
+     "cameraHint": "跟随镜头：运动体轨迹全程",
+     "automation": "selfActing",
+     "duration": 4.4,
+     "narration": "无手自动化：累积计时周期定格"
+    },
+    {
+     "title": "改变摆长重复",
+     "action": "adjust",
+     "description": "周期随摆长变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：周期随摆长变"
+    },
+    {
+     "title": "换重球重复",
+     "action": "adjust",
+     "description": "周期不变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：周期不变"
+    },
+    {
+     "title": "改变摆角重复",
+     "action": "adjust",
+     "description": "小角度内周期不变",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：小角度内周期不变"
+    },
+    {
+     "title": "影响因素结论",
+     "action": "read",
+     "description": "只有摆长影响周期高亮",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：只有摆长影响周期高亮"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-water",
+   "experimentTopic": "观察水波干涉与衍射",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "水波槽注水调平",
+     "action": "assemble",
+     "description": "水深均匀，投影光源就位",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：水深均匀，投影光源就位"
+    },
+    {
+     "title": "双振子同频振动",
+     "action": "ignite",
+     "description": "两列圆形波扩散叠加",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：两列圆形波扩散叠加"
+    },
+    {
+     "title": "干涉图样投影",
+     "action": "measure",
+     "description": "加强减弱条纹清晰",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：加强减弱条纹清晰"
+    },
+    {
+     "title": "换挡板小孔",
+     "action": "adjust",
+     "description": "波通过小孔衍射扩散",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：波通过小孔衍射扩散"
+    },
+    {
+     "title": "波的特有现象结论",
+     "action": "read",
+     "description": "干涉衍射图样对照",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：干涉衍射图样对照"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-resonance",
+   "experimentTopic": "观察声音共振与驻波",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "双音叉共鸣箱就位",
+     "action": "assemble",
+     "description": "同频音叉相对放置",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：同频音叉相对放置"
+    },
+    {
+     "title": "敲击一支音叉",
+     "action": "ignite",
+     "description": "另一支自发声振动",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：另一支自发声振动"
+    },
+    {
+     "title": "换不同频音叉",
+     "action": "adjust",
+     "description": "不发生共振",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：不发生共振"
+    },
+    {
+     "title": "弦线驻波驱动",
+     "action": "adjust",
+     "description": "振动器驱动弦线驻波形成",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：振动器驱动弦线驻波形成"
+    },
+    {
+     "title": "共振曲线峰值",
+     "action": "read",
+     "description": "振幅频率曲线峰值标注",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：振幅频率曲线峰值标注"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-doppler",
+   "experimentTopic": "观察多普勒效应",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "蜂鸣器装小车",
+     "action": "assemble",
+     "description": "声源固定小车，传感器定点",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：声源固定小车，传感器定点"
+    },
+    {
+     "title": "声源发声小车启动",
+     "action": "ignite",
+     "description": "小车加速靠近传感器",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：小车加速靠近传感器"
+    },
+    {
+     "title": "靠近音调升高",
+     "action": "measure",
+     "description": "接收频率曲线上升",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：接收频率曲线上升"
+    },
+    {
+     "title": "小车远离",
+     "action": "adjust",
+     "description": "频率曲线下降",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：频率曲线下降"
+    },
+    {
+     "title": "多普勒结论",
+     "action": "read",
+     "description": "波前压缩示意叠加",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：波前压缩示意叠加"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-forced",
+   "experimentTopic": "探究受迫振动与共振曲线",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "驱动振子系统就位",
+     "action": "assemble",
+     "description": "电机驱动台连接振子",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：电机驱动台连接振子"
+    },
+    {
+     "title": "测固有频率",
+     "action": "measure",
+     "description": "自由振动周期测定",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：自由振动周期测定"
+    },
+    {
+     "title": "驱动频率扫描",
+     "action": "adjust",
+     "description": "频率渐增，振幅先增后减",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：频率渐增，振幅先增后减"
+    },
+    {
+     "title": "共振峰记录",
+     "action": "measure",
+     "description": "振幅最大频率定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：振幅最大频率定格"
+    },
+    {
+     "title": "共振曲线生成",
+     "action": "read",
+     "description": "峰值与固有频率对应",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：峰值与固有频率对应"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-soundspeed",
+   "experimentTopic": "测声速（共鸣管法）",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "共鸣管水槽就位",
+     "action": "assemble",
+     "description": "玻璃管竖直，水位可调",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：玻璃管竖直，水位可调"
+    },
+    {
+     "title": "敲击音叉置管口",
+     "action": "ignite",
+     "description": "音叉振动发声",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：音叉振动发声"
+    },
+    {
+     "title": "水位缓慢下降",
+     "action": "adjust",
+     "description": "声音渐强至最响共鸣",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：声音渐强至最响共鸣"
+    },
+    {
+     "title": "记录共鸣管长",
+     "action": "measure",
+     "description": "第一共鸣位置定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：第一共鸣位置定格"
+    },
+    {
+     "title": "继续降水位找第二共鸣",
+     "action": "adjust",
+     "description": "相邻共鸣位置差量取",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：相邻共鸣位置差量取"
+    },
+    {
+     "title": "v=fλ算声速",
+     "action": "read",
+     "description": "声速数值定格",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：声速数值定格"
+    }
+   ]
+  },
+  {
+   "experimentId": "wave-wavelength-measure",
+   "experimentTopic": "机械波波长与波速测量",
+   "categoryId": "wave",
+   "steps": [
+    {
+     "title": "波源介质就位",
+     "action": "assemble",
+     "description": "振动器连接绳或水槽",
+     "cameraHint": "全景缓推：器材自入画就位",
+     "automation": "selfActing",
+     "duration": 4.0,
+     "narration": "无手自动化：振动器连接绳或水槽"
+    },
+    {
+     "title": "波源振动产生波",
+     "action": "ignite",
+     "description": "横波波形传播",
+     "cameraHint": "中景：开关自合，现象开始",
+     "automation": "selfActing",
+     "duration": 3.2,
+     "narration": "无手自动化：横波波形传播"
+    },
+    {
+     "title": "冻结波形量波长",
+     "action": "measure",
+     "description": "相邻波峰距离量取",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：相邻波峰距离量取"
+    },
+    {
+     "title": "振动图量周期",
+     "action": "measure",
+     "description": "单质点振动图像周期定格",
+     "cameraHint": "推近读数面：刻度与指针放大",
+     "automation": "hoverTool",
+     "duration": 4.0,
+     "narration": "无手自动化：单质点振动图像周期定格"
+    },
+    {
+     "title": "改变频率观察",
+     "action": "adjust",
+     "description": "波长随频率反比变化",
+     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "automation": "hoverTool",
+     "duration": 3.8,
+     "narration": "无手自动化：波长随频率反比变化"
+    },
+    {
+     "title": "v=λf定格",
+     "action": "read",
+     "description": "三量联动数值对照",
+     "cameraHint": "定格特写：读数与公式同框",
+     "automation": "selfActing",
+     "duration": 3.4,
+     "narration": "无手自动化：三量联动数值对照"
+    }
+   ]
+  }
+ ]
+}

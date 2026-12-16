@@ -9,6 +9,7 @@ on:
     branches: ["physx-**"]
     paths:
       - "phys-app/ios/**"
+      - "phys-app/shared/**"
       - ".github/workflows/phys-ios.yml"
   workflow_dispatch:
 
@@ -33,15 +34,14 @@ jobs:
           xcodebuild -version
           swift --version
 
-      - name: Sync phys-data.json from shared (if present)
+      - name: Sync phys json from shared (if present)
         run: |
-          if [ -f phys-app/shared/phys-data.json ]; then
-            cp phys-app/shared/phys-data.json phys-app/ios/PhysLab/Resources/phys-data.json
-            echo "synced phys-data.json from phys-app/shared/"
-            # 数据入包后重新生成工程以注册打包
+          if ls phys-app/shared/*.json >/dev/null 2>&1; then
+            cp phys-app/shared/*.json phys-app/ios/PhysLab/Resources/
+            echo "synced phys json from phys-app/shared/"
             python3 phys-app/ios/gen_pbxproj.py
           else
-            echo "phys-app/shared/phys-data.json not present; App falls back to built-in sample data"
+            echo "phys-app/shared json not present; App falls back to built-in sample data"
           fi
           ls -lh phys-app/ios/PhysLab/Resources/ || true
 
@@ -81,7 +81,7 @@ jobs:
           /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "Payload/PhysLab.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/PhysLab.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/PhysLab.app/Info.plist" || true
-          ls -lh Payload/PhysLab.app/phys-data.json || echo "no phys-data.json bundled (sample data fallback)"
+          ls -lh Payload/PhysLab.app/*.json
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
@@ -109,10 +109,10 @@ jobs:
           done
           xcodebuild -version
 
-      - name: Sync phys-data.json from shared (if present)
+      - name: Sync phys json from shared (if present)
         run: |
-          if [ -f phys-app/shared/phys-data.json ]; then
-            cp phys-app/shared/phys-data.json phys-app/ios/PhysLab/Resources/phys-data.json
+          if ls phys-app/shared/*.json >/dev/null 2>&1; then
+            cp phys-app/shared/*.json phys-app/ios/PhysLab/Resources/
             python3 phys-app/ios/gen_pbxproj.py
           fi
 
@@ -143,7 +143,7 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP_PATH"
           mkdir -p screenshots
-          PAGES="home zone-electric zone-composite zone-orbit zone-wave experiments experiment-detail experiment-electric models model-detail topics checkpoint-detail search formulas constants tools mine"
+          PAGES="home zone-electric zone-composite zone-orbit zone-wave experiments experiment-detail experiment-electric models model-detail topics checkpoint-detail search formulas constants tools mine diy examples"
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance "$appearance"
             # 外观切换后先空启动一次再截图，否则首张仍是旧外观（化境实测）

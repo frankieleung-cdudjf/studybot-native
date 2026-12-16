@@ -64,8 +64,8 @@ struct FormulaRow: View {
                             .font(.caption).foregroundStyle(Theme.amber)
                     }
                 }
-                Text(formula.expression)
-                    .font(.title3.weight(.semibold).monospaced())
+                PhysFormulaText(expression: formula.expression,
+                                fontSize: 19)
                     .foregroundStyle(Theme.accent)
                 HStack(spacing: 6) {
                     TagPill(text: formula.category,
@@ -100,9 +100,10 @@ struct FormulaDetailView: View {
                     }
                     Text(formula.title).font(.title2.weight(.bold))
                 }
-                Text(formula.expression)
-                    .font(.largeTitle.weight(.bold).monospaced())
+                PhysFormulaText(expression: formula.expression,
+                                fontSize: 30, weight: .bold)
                     .frame(maxWidth: .infinity)
+                    .padding(.horizontal, 16)
                     .padding(.vertical, 22)
                     .background(Theme.heroGradient,
                                 in: RoundedRectangle(cornerRadius: Theme.corner,

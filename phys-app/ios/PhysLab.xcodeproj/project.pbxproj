@@ -18,7 +18,14 @@
 		810E98B338FC13AB9FF5F250 = {isa = PBXBuildFile; fileRef = EF377F63FC60B006BFA55B6B; };
 		E22454BEC9C8DF1861B476DF = {isa = PBXBuildFile; fileRef = 54D9FF6D144367B7C19A234C; };
 		45BD5EC35FFA2798E589AA56 = {isa = PBXBuildFile; fileRef = 72F5B6E224B36852ADBE12AD; };
-		97AFB3A31BBA480759E0E8E1 = {isa = PBXBuildFile; fileRef = 6DC541B2AE945BA36BDCBDA7; };
+		94DF5BF34F48F49225EEAAA7 = {isa = PBXBuildFile; fileRef = 1384D1724AE05D6E2C612668; };
+		A985E2A3AB163D71707EB5D4 = {isa = PBXBuildFile; fileRef = 73C6D56232DB3EE66581B142; };
+		38FD32CF59B788F1F0C02775 = {isa = PBXBuildFile; fileRef = 04D5BD5E5916C5C0BEA4CF8F; };
+		42091F23DCDCA651F0D0BA60 = {isa = PBXBuildFile; fileRef = F73F9CD8611874089F4A167D; };
+		7DFF0782FCCAE138C3F13927 = {isa = PBXBuildFile; fileRef = 6473AE815C86DE5946E2B973; };
+		284B9F94B713A2FBA590B147 = {isa = PBXBuildFile; fileRef = 6EB09DD5C2FDAC245F2E69D4; };
+		4DC77095FCEC7C79FB53F524 = {isa = PBXBuildFile; fileRef = 02B19CB3B930C3780AB51869; };
+		15C4D60DF8A4F4D07491AB87 = {isa = PBXBuildFile; fileRef = 045E26D6319489C340DFAEF5; };
 		D3D532C721F6E4FFA24BCBC7 = {isa = PBXBuildFile; fileRef = 1F5D9B68B2F46E4B702184F9; };
 		3BCB6F0D19FF57E85532C525 = {isa = PBXBuildFile; fileRef = 007C84A0C7F9AFD3FCC35235; };
 		5DEE5E87DE317F1F96AEB45B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysLabApp.swift; path = PhysLabApp.swift; sourceTree = "<group>"; };
@@ -34,7 +41,14 @@
 		EF377F63FC60B006BFA55B6B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchView.swift; path = SearchView.swift; sourceTree = "<group>"; };
 		54D9FF6D144367B7C19A234C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ToolsView.swift; path = ToolsView.swift; sourceTree = "<group>"; };
 		72F5B6E224B36852ADBE12AD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MineView.swift; path = MineView.swift; sourceTree = "<group>"; };
-		6DC541B2AE945BA36BDCBDA7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Phys3DPlaceholder.swift; path = Phys3DPlaceholder.swift; sourceTree = "<group>"; };
+		1384D1724AE05D6E2C612668 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Phys3D.swift; path = Phys3D.swift; sourceTree = "<group>"; };
+		73C6D56232DB3EE66581B142 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysDiy.swift; path = PhysDiy.swift; sourceTree = "<group>"; };
+		04D5BD5E5916C5C0BEA4CF8F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysIntegration.swift; path = PhysIntegration.swift; sourceTree = "<group>"; };
+		F73F9CD8611874089F4A167D = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-data.json; path = phys-data.json; sourceTree = "<group>"; };
+		6473AE815C86DE5946E2B973 = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-examples.json; path = phys-examples.json; sourceTree = "<group>"; };
+		6EB09DD5C2FDAC245F2E69D4 = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-exam-analysis.json; path = phys-exam-analysis.json; sourceTree = "<group>"; };
+		02B19CB3B930C3780AB51869 = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-diy.json; path = phys-diy.json; sourceTree = "<group>"; };
+		045E26D6319489C340DFAEF5 = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-steps.json; path = phys-steps.json; sourceTree = "<group>"; };
 		6FE47013AFCAC9669279B0C5 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
 		007C84A0C7F9AFD3FCC35235 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		1F5D9B68B2F46E4B702184F9 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -78,7 +92,9 @@
 				EF377F63FC60B006BFA55B6B,
 				54D9FF6D144367B7C19A234C,
 				72F5B6E224B36852ADBE12AD,
-				6DC541B2AE945BA36BDCBDA7,
+				1384D1724AE05D6E2C612668,
+				73C6D56232DB3EE66581B142,
+				04D5BD5E5916C5C0BEA4CF8F,
 				6FE47013AFCAC9669279B0C5,
 				007C84A0C7F9AFD3FCC35235,
 				1F5D9B68B2F46E4B702184F9,
@@ -91,7 +107,11 @@
 		6FDE3EB3823C267C59582084 = {
 			isa = PBXGroup;
 			children = (
-
+				F73F9CD8611874089F4A167D,
+				6473AE815C86DE5946E2B973,
+				6EB09DD5C2FDAC245F2E69D4,
+				02B19CB3B930C3780AB51869,
+				045E26D6319489C340DFAEF5,
 			);
 			name = Resources;
 			path = Resources;
@@ -145,6 +165,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				42091F23DCDCA651F0D0BA60,
+				7DFF0782FCCAE138C3F13927,
+				284B9F94B713A2FBA590B147,
+				4DC77095FCEC7C79FB53F524,
+				15C4D60DF8A4F4D07491AB87,
 				D3D532C721F6E4FFA24BCBC7,
 				3BCB6F0D19FF57E85532C525,
 			);
@@ -167,7 +192,9 @@
 				810E98B338FC13AB9FF5F250,
 				E22454BEC9C8DF1861B476DF,
 				45BD5EC35FFA2798E589AA56,
-				97AFB3A31BBA480759E0E8E1,
+				94DF5BF34F48F49225EEAAA7,
+				A985E2A3AB163D71707EB5D4,
+				38FD32CF59B788F1F0C02775,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,7 +208,7 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
@@ -209,7 +236,7 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
@@ -234,7 +261,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
 				MARKETING_VERSION = 1.0.0;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.phys;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -254,7 +281,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
 				MARKETING_VERSION = 1.0.0;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.phys;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;

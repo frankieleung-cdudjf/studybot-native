@@ -98,12 +98,6 @@ struct ModelRow: View {
 struct ModelDetailView: View {
     var model: PhysModel
     @EnvironmentObject private var store: DataStore
-    @State private var params = PhysSceneParams()
-
-    private var isElectric: Bool {
-        ["circuit", "electricField", "compositeField"].contains(model.sceneKind)
-            || model.category.contains("电")
-    }
 
     var body: some View {
         ScrollView {
@@ -122,8 +116,7 @@ struct ModelDetailView: View {
                             .font(.subheadline).foregroundStyle(.secondary)
                     }
                 }
-                PhysSceneView(sceneKind: model.sceneKind, params: params)
-                PhysSceneControls(params: $params, showMicroToggle: isElectric)
+                PhysStageView(sceneKind: model.sceneKind, title: model.title)
                 if !model.principle.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: "模型原理", color: Theme.accent)
@@ -136,8 +129,7 @@ struct ModelDetailView: View {
                         SectionHeader(title: "核心公式",
                                       color: Color(red: 0.05, green: 0.62, blue: 0.75))
                         ForEach(model.formulas, id: \.self) { f in
-                            Text(f)
-                                .font(.title3.weight(.semibold).monospaced())
+                            PhysFormulaText(expression: f, fontSize: 19)
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, 10)
                                 .background(Theme.cardMuted,
@@ -156,6 +148,7 @@ struct ModelDetailView: View {
                     bulletCard(title: "易错提醒", icon: "exclamationmark.triangle.fill",
                                color: Theme.amber, items: model.pitfalls)
                 }
+                PhysExamAnalysisSectionView(title: model.title)
                 PhysExampleSectionView(topic: model.title + model.category,
                                        exampleIds: model.exampleIds)
             }
