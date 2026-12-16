@@ -213,6 +213,8 @@ struct PeriodicSkylineStage: View {
         .padding(.vertical, 8)
         .background(Color.black.opacity(0.35), in: Capsule())
         .allowsHitTesting(false)
+        // 大字体封顶：徽章是舞台浮层，AX 档不许膨胀遮挡 3D（截图关实测）
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
     }
 
     private var metricChips: some View {

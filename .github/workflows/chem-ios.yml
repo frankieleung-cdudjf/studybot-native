@@ -168,7 +168,10 @@ jobs:
           PAGES="periodic:26 hall-shell:26 hall-shell:1 hall-shell:118 hall-cloud:26 hall-orbital-s:26 hall-orbital-p:26 hall-orbital-d:26 hall-trend:26 hall-skyline:26"
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance "$appearance"
+            # 外观切换后先空启动一次再截图，否则首张仍是旧外观（实测）
+            xcrun simctl launch "$UDID" com.tifen.chem >/dev/null || true
             sleep 4
+            xcrun simctl terminate "$UDID" com.tifen.chem || true
             for size in large accessibility-extra-extra-extra-large; do
               if [ "$size" = "large" ]; then tag="Large"; else tag="AX3"; fi
               xcrun simctl ui "$UDID" content_size "$size"

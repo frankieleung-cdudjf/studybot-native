@@ -485,6 +485,7 @@ struct AtomHallView: View {
         .padding(.vertical, 8)
         .background(Color.black.opacity(0.35), in: Capsule())
         .allowsHitTesting(false)
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
     }
 
     private var stageAccessibilityLabel: String {
