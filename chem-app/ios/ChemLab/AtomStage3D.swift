@@ -607,7 +607,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         // 地面光池：原子正下方柔和蓝辉光（反射之外的氛围补光）
         let pool = NodeKit.node(
             GeoCache.plane(5.6, 5.6),
-            AtomStageMaterials.haloSprite(hex: 0x1E90FF, alpha: 0.30),
+            AtomStageMaterials.haloSprite(hex: 0x1E90FF, alpha: 0.15),
             at: Vec3(x: 0, y: Self.floorY + 0.14, z: 0), castShadow: false)
         pool.eulerAngles = v3(-.pi / 2, 0, 0)
         pool.renderingOrder = ChemRenderLayer.phenomenon.rawValue
@@ -666,7 +666,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         // 展厅光锥：顶部射灯体积光（低功耗档隐藏，界面已明说降档）
         do {
             let coneMat = AtomStageMaterials.volumeGlow(
-                hex: 0x7DD3FC, alpha: 0.05, rimStrength: 0.25)
+                hex: 0x7DD3FC, alpha: 0.026, rimStrength: 0.18)
             let cone = NodeKit.node(
                 GeoCache.cone(top: 0.45, bottom: 2.7, height: 5.6, radial: 48),
                 coneMat, at: Vec3(x: 0, y: 1.15, z: 0), castShadow: false)
@@ -870,7 +870,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         // 体积光晕壳 + 辉光精灵：核外一层暖色光晕，呼吸脉动
         let haloShell = NodeKit.node(
             GeoCache.sphere(radius: clusterRadius * 1.28, segments: 40),
-            AtomStageMaterials.volumeGlow(hex: 0xFF8A50, alpha: 0.16,
+            AtomStageMaterials.volumeGlow(hex: 0xFF8A50, alpha: 0.09,
                                           rimStrength: 0.7),
             at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
         haloShell.renderingOrder = ChemRenderLayer.phenomenon.rawValue
@@ -878,7 +878,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         group.addChildNode(haloShell)
         let halo = NodeKit.node(
             GeoCache.plane(clusterRadius * 4.6, clusterRadius * 4.6),
-            AtomStageMaterials.haloSprite(hex: 0xFF9A5C, alpha: 0.42),
+            AtomStageMaterials.haloSprite(hex: 0xFF9A5C, alpha: 0.24),
             at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
         halo.constraints = [SCNBillboardConstraint()]
         halo.renderingOrder = ChemRenderLayer.phenomenon.rawValue
@@ -1034,7 +1034,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
                 let sinTheta = sqrt(max(0, 1 - cosTheta * cosTheta))
                 let phi = rng.next() * 2 * .pi
                 let density = exp(-pow((r / layerR - 0.82) / 0.34, 2))
-                let alpha = Float(0.10 + 0.55 * density * rng.next())
+                let alpha = Float(0.05 + 0.30 * density * rng.next())
                 points.append((
                     Vec3(x: r * sinTheta * cos(phi),
                          y: r * cosTheta,
@@ -1044,14 +1044,14 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
             }
             // 每层菲涅尔半透明壳：概率分布的体积轮廓
             let shellMat = AtomStageMaterials.volumeGlow(
-                hex: hex, alpha: 0.085, rimStrength: 0.65)
+                hex: hex, alpha: 0.05, rimStrength: 0.5)
             let shell = NodeKit.node(
                 GeoCache.sphere(radius: layerR * 1.04, segments: 48),
                 shellMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
             shell.renderingOrder = ChemRenderLayer.liquidVolume.rawValue
             shell.categoryBitMask = 2
             cloud.addChildNode(shell)
-            pulseMaterials.append((shellMat, 0.085, Double(layer) * 1.3, 0.025))
+            pulseMaterials.append((shellMat, 0.05, Double(layer) * 1.3, 0.025))
         }
         let cloudNode = SCNNode(
             geometry: AtomStageGeometry.particleCloud(points))
