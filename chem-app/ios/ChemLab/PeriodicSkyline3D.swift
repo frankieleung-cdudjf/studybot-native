@@ -186,7 +186,7 @@ struct PeriodicSkylineStage: View {
             readoutCard
             Text(metric.note
                  + (missingCount > 0 ? " 本指标 \(missingCount) 个元素无可靠数据，已灰显压低、不填假数。" : "")
-                 + " 拖动旋转（带惯性）、捏合缩放，点键帽选中并升起，双击或点「看原子结构」回电子层舞台。")
+                 + " 拖动 360° 旋转（俯仰 ±80°、带惯性，拖动后自动旋转暂停、复位恢复）、捏合缩放，点键帽选中并升起，双击或点「看原子结构」回电子层舞台。")
                 .font(.footnote).foregroundStyle(.secondary).lineSpacing(3)
                 .fixedSize(horizontal: false, vertical: true)
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -710,6 +710,10 @@ struct SkylineSceneView: UIViewRepresentable {
 
     func updateUIView(_ view: SCNView, context: Context) {
         context.coordinator.linkScrollIfNeeded(view: view)
+        if view.bounds.height > 1 {
+            context.coordinator.adaptViewport(
+                aspect: Double(view.bounds.width / view.bounds.height))
+        }
         context.coordinator.update(metric: metric, selectedZ: selectedZ,
                                    autoRotate: autoRotate, showArcs: showArcs,
                                    resetToken: resetToken)
@@ -768,12 +772,19 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
     private var idleStopGeneration = 0
     private var panRecognizer: UIPanGestureRecognizer?
     private var scrollLinked = false
+    private var hallFadeNodes: [SCNNode] = []  // 俯仰到水平面以下淡出地面/展台
+    private var autoRotateSuspended = false    // 用户拖动后暂停自转，复位恢复
+    private var homeDistance = 22.5            // 按宽高比适配（见 adaptViewport）
+    private var lastAspect = 0.0
+    private var hasLaidOut = false
 
-    private static let pitchRange = (0.18, 1.25)
-    private static let distanceRange = (9.0, 30.0)
+    // 俯仰 ±80°（旧版 0.18…1.25rad = 10°…72° 且只能在水平面
+    // 以上，2026-12-16 真机反馈「很多角度扭不过来、受阻」）；
+    // 水平 yaw 无钳制 360°；距极点留 10°，look(at:) 不翻转。
+    private static let pitchRange = (-1.40, 1.40)
+    private static let distanceRange = (10.0, 36.0)
     private static let homeYaw = -0.18
     private static let homePitch = 0.72
-    private static let homeDistance = 22.5
 
     init(elements: [ElementItem], onSelect: @escaping (Int) -> Void,
          onOpenAtom: @escaping () -> Void) {
@@ -960,6 +971,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         floorNode.position = v3(0, -0.62, 0)
         floorNode.castsShadow = false
         world.addChildNode(floorNode)
+        hallFadeNodes.append(floorNode)
 
         // 椭圆展台圆盘 + 青色光圈
         let plinthMat = pbrMaterial(hex: 0x0A1E38, roughness: 0.28, metalness: 0.72)
@@ -971,6 +983,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         plinthNode.scale = v3(1, 1, 0.60)
         plinthNode.castsShadow = false
         world.addChildNode(plinthNode)
+        hallFadeNodes.append(plinthNode)
 
         let ringMat = emissiveMaterial(hex: 0x22D3EE, intensity: 1.5)
         let ring = SCNTorus(ringRadius: 8.6, pipeRadius: 0.035)
@@ -984,6 +997,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         ringNode.eulerAngles = v3(Double.pi / 2, 0, 0)
         ringNode.castsShadow = false
         world.addChildNode(ringNode)
+        hallFadeNodes.append(ringNode)
 
         // 键盘底座托盘（深蓝金属机身，键帽柱立于其上）
         let trayMat = pbrMaterial(hex: 0x0D2242, roughness: 0.34, metalness: 0.68)
@@ -1197,7 +1211,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         }
         // 无变化的 SwiftUI 重渲染不唤醒渲染循环（防滚动页面时空转）
         if metricChanged || selectionChanged || arcsChanged || resetChanged
-            || autoRotate {
+            || (autoRotate && !autoRotateSuspended) {
             wake()
             scheduleIdleStop()
         }
@@ -1365,9 +1379,13 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         let x = target.x + distance * cos(pitch) * sin(yaw)
         let y = target.y + distance * sin(pitch)
         let z = target.z + distance * cos(pitch) * cos(yaw)
+        // 俯仰转到水平面以下时地面/椭圆展台淡出，否则无限地面
+        // 整片遮住键帽（托盘本体保留，从下方看是桌体 underside）
+        let hallOpacity = CGFloat(min(max((pitch + 0.12) / 0.35, 0), 1))
         let apply = {
             self.cameraNode.position = v3(x, y, z)
             self.cameraNode.look(at: v3(target.x, target.y, target.z))
+            for node in self.hallFadeNodes { node.opacity = hallOpacity }
         }
         if animated {
             SCNTransaction.begin()
@@ -1381,12 +1399,37 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         }
     }
 
+    /// 宽高比自适应 FOV + 适配距离：旧版固定 FOV40/距离 22.5，
+    /// 窄屏横向可视宽仅约 13，托盘 12.35 贴边、选中浮牌与反常
+    /// 弧线转到斜角即穿出画面（2026-12-16 真机截图）。包围半径
+    /// 7.55（含浮牌/弧顶）完整入画，任意角度不裁切；用户已缩放
+    /// 时不抢距离，只更新复位距离。
+    func adaptViewport(aspect: Double) {
+        guard aspect > 0.2, abs(aspect - lastAspect) > 0.02 else { return }
+        lastAspect = aspect
+        let base = tan(40.0 * .pi / 360)
+        let fov = 2 * atan(base * sqrt(1.0 / aspect)) * 180 / .pi
+        let clampedFOV = min(max(fov, 38), 54)
+        cameraNode.camera?.fieldOfView = CGFloat(clampedFOV)
+        let vHalf = clampedFOV * .pi / 360
+        let hHalf = atan(tan(vHalf) * aspect)
+        let fit = 7.55 / sin(min(vHalf, hHalf))
+        let oldHome = homeDistance
+        homeDistance = min(max(fit, 20.0), 30.0)
+        if !hasLaidOut || abs(distance - oldHome) < 0.01 {
+            distance = homeDistance
+            applyCamera(animated: false)
+        }
+        hasLaidOut = true
+    }
+
     private func resetCamera() {
         yaw = Self.homeYaw
         pitch = Self.homePitch
-        distance = Self.homeDistance
+        distance = homeDistance
         yawVelocity = 0
         pitchVelocity = 0
+        autoRotateSuspended = false
         world.eulerAngles = v3(0, 0, 0)
         applyCamera(animated: true)
         wake()
@@ -1438,6 +1481,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         switch gesture.state {
         case .began:
             isDragging = true
+            autoRotateSuspended = true  // 用户定角度后自转不再把表转走
             yawVelocity = 0
             pitchVelocity = 0
             lastPanTranslation = .zero
@@ -1465,6 +1509,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
     @objc private func handlePinch(_ gesture: UIPinchGestureRecognizer) {
         switch gesture.state {
         case .began:
+            autoRotateSuspended = true
             lastPinchScale = 1
             wake()
         case .changed:
@@ -1522,7 +1567,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         lastRenderTime = time
         guard dt > 0, !isDragging else { return }
         var moved = false
-        if autoRotate {
+        if autoRotate && !autoRotateSuspended {
             world.eulerAngles.y += Float(dt * 0.10)   // 约 63 秒一圈
             moved = true
         }
@@ -1536,7 +1581,7 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
             applyCamera(animated: false)
             moved = true
         }
-        if !moved && !autoRotate {
+        if !moved && !(autoRotate && !autoRotateSuspended) {
             DispatchQueue.main.async { [weak self] in
                 self?.scheduleIdleStop()
             }
@@ -1554,7 +1599,8 @@ final class SkylineCoordinator: NSObject, SCNSceneRendererDelegate,
         let generation = idleStopGeneration
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { [weak self] in
             guard let self, generation == self.idleStopGeneration else { return }
-            if !self.autoRotate && !self.isDragging
+            if !(self.autoRotate && !self.autoRotateSuspended)
+                && !self.isDragging
                 && abs(self.yawVelocity) <= 0.02
                 && abs(self.pitchVelocity) <= 0.02 {
                 self.scnView?.isPlaying = false

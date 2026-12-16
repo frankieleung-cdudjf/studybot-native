@@ -23,6 +23,11 @@ import UIKit
 //    + 内部粒子流光（三组相位脉动）+ 坐标轴/节面/相位标签引线。
 //  · 展厅：SCNFloor 真平面反射地面（按画质档开关/强度）、展台
 //    光圈圆盘、背景光带与星尘、雾效、PBR + IBL + 单阴影图。
+//    顶部光束是 additive 渐变贴图面片（非实体锥体）：2026-12-16
+//    真机实测实体 SCNCone 双面+盖面叠加成不透明发光圆锥遮住主体
+//    底部，已弃。相机为自研轨道手势（水平 360° 无钳制、俯仰
+//    ±80°、惯性、捏合钳制、双击/按钮复位），弃 allowsCameraControl
+//    orbitTurntable（俯仰受限、缩放无界、与页面滚动抢手势）。
 //  · 性能：60fps 硬封顶（RenderSettings.effectiveFPS 再钳），
 //    粒子/核球/反射/阴影/HDR 按画质档与发热自动降档，降档在
 //    界面明说（AtomStageQuality.summary）；离屏停渲染，页面
@@ -132,7 +137,8 @@ enum AtomStagePalette {
 enum AtomStageMaterials {
     private static func fresnelShader(rimHex: UInt32, rimStrength: Double,
                                       alphaCenter: Double? = nil,
-                                      alphaEdge: Double? = nil) -> String {
+                                      alphaEdge: Double? = nil,
+                                      stripStrength: Double = 0.35) -> String {
         let r = Double((rimHex >> 16) & 0xFF) / 255
         let g = Double((rimHex >> 8) & 0xFF) / 255
         let b = Double(rimHex & 0xFF) / 255
@@ -148,7 +154,7 @@ enum AtomStageMaterials {
             normalize(vec3(-0.45, 0.60, 0.66))), 0.0, 1.0), 36.0);
         _surface.emission.rgb += vec3(\(f(r)), \(f(g)), \(f(b)))
             * atomFres * \(f(rimStrength))
-            + vec3(0.90, 0.97, 1.0) * atomStrip * 0.35;
+            + vec3(0.90, 0.97, 1.0) * atomStrip * \(f(stripStrength));
         """
         if let center = alphaCenter, let edge = alphaEdge {
             body += """
@@ -215,7 +221,11 @@ enum AtomStageMaterials {
         m.roughness.contents = 0.4
         m.metalness.contents = 0.0
         m.emission.contents = uiColor(hex)
-        m.emission.intensity = 0.16
+        // 根因修复（2026-12-16 圆锥遮挡）：additive 混合下 emission
+        // 不乘 diffuse.a，旧版固定 0.16 + 着色器 rim/strip 全强度，
+        // alpha 0.026 的光锥照样糊成不透明发光实体。emission 与
+        // 着色器辉光一律按 alpha 缩放，淡层必须真淡。
+        m.emission.intensity = min(alpha * 1.1, 0.30)
         m.transparency = 1
         m.blendMode = .add
         m.readsFromDepthBuffer = true
@@ -224,8 +234,10 @@ enum AtomStageMaterials {
         if !doubleSided { m.cullMode = .back }
         if RenderSettings.shared.shaderEffectsEnabled {
             m.shaderModifiers = [.surface: fresnelShader(
-                rimHex: hex, rimStrength: rimStrength,
-                alphaCenter: 0.22, alphaEdge: 1.0)]
+                rimHex: hex,
+                rimStrength: rimStrength * Double(alpha) * 3,
+                alphaCenter: 0.18, alphaEdge: 1.0,
+                stripStrength: min(Double(alpha) * 1.2, 0.30))]
         }
         return m
     }
@@ -271,7 +283,7 @@ enum AtomStageMaterials {
             _surface.emission.rgb += _surface.diffuse.rgb
                 * (0.05 + atomFres * 0.38);
             _surface.diffuse.a = clamp(_surface.diffuse.a
-                * mix(0.45, 1.25, atomFres), 0.0, 1.0);
+                * mix(0.35, 1.0, atomFres), 0.0, 1.0);
             """]
         } else {
             m.emission.contents = UIColor.white
@@ -468,7 +480,8 @@ enum AtomStageGeometry {
 
 // MARK: - 舞台控制器（场景搭建 + 逐帧动画 + 交互状态）
 
-final class AtomStageController: NSObject, SCNSceneRendererDelegate {
+final class AtomStageController: NSObject, SCNSceneRendererDelegate,
+                                 UIGestureRecognizerDelegate {
     let stage: Chem3D.Stage
     private var world: SCNNode { stage.world }
     private var cameraNode: SCNNode { stage.cameraNode }
@@ -491,7 +504,8 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
     private var nucleusLight: SCNLight?
     private let nucleusBaseLight: CGFloat = 9
     private var floorGeometry: SCNFloor?
-    private var lightCone: SCNNode?
+    private var lightShaft: SCNNode?
+    private var hallFadeNodes: [SCNNode] = []  // 俯仰转到水平面以下时淡出地面/展台，不遮主体
     private var cloudGroup: SCNNode?
     private var orbitalGroup: SCNNode?
     private var pulseMaterials: [(mat: SCNMaterial, base: CGFloat,
@@ -499,12 +513,29 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
     private var labelNodes: [SCNNode] = []
     private var atomGroup: SCNNode?
 
-    private static let atomCenterY = 0.25
+    private static let atomCenterY = 0.45
     private static let floorY = -2.45
-    private static let defaultAzimuth = 0.50
-    private static let defaultElevation = 0.30
-    private static let defaultDistance = 8.8
-    private static let focus = Vec3(x: 0, y: 0.05, z: 0)
+    private static let homeYaw = 0.50
+    private static let homePitch = 0.30
+    private static let focus = Vec3(x: 0, y: 0.30, z: 0)
+    // 自研轨道相机：水平 360° 无钳制，俯仰 ±80°（1.40rad，距极点
+    // 10° 余量，look(at:) 不翻转/不万向锁），距离钳制防钻进主体
+    // 或飞出画面；homeDistance 按宽高比自适应保证旋转全程不裁切。
+    private static let pitchRange = (-1.40, 1.40)
+    private static let distanceRange = (4.2, 15.0)
+    private var yaw = homeYaw
+    private var pitch = homePitch
+    private var distance = 9.4
+    private var homeDistance = 9.4
+    private var yawVelocity: Double = 0
+    private var pitchVelocity: Double = 0
+    private var isDragging = false
+    private var lastPanTranslation: CGPoint = .zero
+    private var lastPinchScale: CGFloat = 1
+    private weak var scnView: SCNView?
+    private var panRecognizer: UIPanGestureRecognizer?
+    private var scrollLinked = false
+    private var hasLaidOut = false
 
     override init() {
         // 蓝色科技展厅光照预设（原创调光：冷蓝主光 + 青色轮廓 +
@@ -529,7 +560,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         super.init()
         stage.scene.background.contents = Self.hallBackgroundTexture()
         buildHall()
-        placeCamera(animated: false)
+        applyCamera(animated: false)
     }
 
     /// 深蓝展厅背景：纵向渐变 + 中央辉光 + 底部暗角（原创绘制）。
@@ -580,15 +611,19 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         floorNode.position = v3(0, Self.floorY, 0)
         floorNode.castsShadow = false
         world.addChildNode(floorNode)
+        hallFadeNodes.append(floorNode)
 
         // 展台圆盘：深色金属台面（承接原子阴影）+ 三道发光光圈
+        // 台面提亮+略收半径：旧版深色大圆盘在低角度读作黑椭圆盖住
+        // 轨道环底部（2026-12-16 真机截图），原子中心亦已抬高留隙
         let podiumMat = Chem3D.clone(Chem3D.colorMaterial(
-            0x0A1E38, roughness: 0.24, metalness: 0.72))
+            0x14335E, roughness: 0.34, metalness: 0.62))
         let podium = NodeKit.node(
-            GeoCache.cylinder(radius: 3.0, height: 0.12, radial: 72),
+            GeoCache.cylinder(radius: 2.75, height: 0.12, radial: 72),
             podiumMat, at: Vec3(x: 0, y: Self.floorY + 0.06, z: 0),
             castShadow: false)
         world.addChildNode(podium)
+        hallFadeNodes.append(podium)
         let ringSpecs: [(radius: Double, pipe: Double, intensity: CGFloat)] = [
             (1.10, 0.018, 1.9), (1.90, 0.014, 1.2), (2.70, 0.022, 2.3),
         ]
@@ -602,6 +637,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
                 castShadow: false)
             ring.eulerAngles = v3(.pi / 2, 0, 0)   // torus 躺平为地面光圈
             world.addChildNode(ring)
+            hallFadeNodes.append(ring)
             pulseMaterials.append((mat, spec.intensity, spec.radius, 0.18))
         }
         // 地面光池：原子正下方柔和蓝辉光（反射之外的氛围补光）
@@ -612,6 +648,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         pool.eulerAngles = v3(-.pi / 2, 0, 0)
         pool.renderingOrder = ChemRenderLayer.phenomenon.rawValue
         world.addChildNode(pool)
+        hallFadeNodes.append(pool)
 
         // 背景光带：弧形竖光柱 + 双层大光环，雾效压出纵深
         let stripMat = AtomStageMaterials.glowCore(
@@ -663,33 +700,91 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         dustNode.renderingOrder = ChemRenderLayer.phenomenon.rawValue
         world.addChildNode(dustNode)
 
-        // 展厅光锥：顶部射灯体积光（低功耗档隐藏，界面已明说降档）
+        // 展厅光束：additive 渐变贴图面片（梯形光柱、上下左右全
+        // 渐隐、绕 Y 轴朝向相机），不是实体几何——旧 SCNCone 双面
+        // 侧壁+上下盖面在 additive 下叠成不透明发光圆锥+底部黑椭
+        // 圆，盖住原子核与轨道环下半（2026-12-16 真机否决）。
+        // 面片只加光不遮挡：读深度不写深度，主体永远在其前可见；
+        // 低功耗档隐藏，界面已明说降档。
         do {
-            let coneMat = AtomStageMaterials.volumeGlow(
-                hex: 0x7DD3FC, alpha: 0.026, rimStrength: 0.18)
-            let cone = NodeKit.node(
-                GeoCache.cone(top: 0.45, bottom: 2.7, height: 5.6, radial: 48),
-                coneMat, at: Vec3(x: 0, y: 1.15, z: 0), castShadow: false)
-            cone.renderingOrder = ChemRenderLayer.beam.rawValue
-            cone.categoryBitMask = 2   // 不进地面反射，避免糊成一团
-            cone.isHidden = quality.floorReflectivity == 0
-            world.addChildNode(cone)
-            lightCone = cone
+            let shaftMat = SCNMaterial()
+            shaftMat.lightingModel = .constant
+            shaftMat.diffuse.contents = Self.lightShaftTexture()
+            shaftMat.transparency = 0.55
+            shaftMat.blendMode = .add
+            shaftMat.readsFromDepthBuffer = true
+            shaftMat.writesToDepthBuffer = false
+            shaftMat.isDoubleSided = true
+            let shaft = NodeKit.node(
+                GeoCache.plane(5.6, 6.4), shaftMat,
+                at: Vec3(x: 0, y: 0.85, z: 0), castShadow: false)
+            let billboard = SCNBillboardConstraint()
+            billboard.freeAxes = .Y   // 只绕竖轴转，光柱永远竖直
+            shaft.constraints = [billboard]
+            shaft.renderingOrder = ChemRenderLayer.beam.rawValue
+            shaft.categoryBitMask = 2   // 不进地面反射
+            shaft.isHidden = quality.floorReflectivity == 0
+            world.addChildNode(shaft)
+            lightShaft = shaft
         }
     }
 
-    // MARK: 相机（orbit 惯性由 SCNView allowsCameraControl 提供）
+    // MARK: 相机（自研轨道手势：360° 水平 / ±80° 俯仰 / 惯性）
 
-    private func placeCamera(animated: Bool) {
+    /// 顶部光束渐变贴图：梯形光柱（上窄下宽），纵向向下渐隐至
+    /// 0（底部不形成任何轮廓），横向两边渐隐；additive 只加光。
+    private static func lightShaftTexture() -> UIImage {
+        LabelKit.texture("atom-light-shaft",
+                         size: CGSize(width: 256, height: 512)) { ctx, size in
+            let path = CGMutablePath()
+            path.move(to: CGPoint(x: size.width * 0.41, y: 0))
+            path.addLine(to: CGPoint(x: size.width * 0.59, y: 0))
+            path.addLine(to: CGPoint(x: size.width * 0.98,
+                                     y: size.height))
+            path.addLine(to: CGPoint(x: size.width * 0.02,
+                                     y: size.height))
+            path.closeSubpath()
+            ctx.addPath(path)
+            ctx.clip()
+            let vertical = [uiColor(0xBFE9FF, alpha: 0.34).cgColor,
+                            uiColor(0x7DD3FC, alpha: 0.10).cgColor,
+                            uiColor(0x7DD3FC, alpha: 0).cgColor] as CFArray
+            if let grad = CGGradient(
+                colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                colors: vertical, locations: [0, 0.55, 1]) {
+                ctx.drawLinearGradient(
+                    grad, start: .zero,
+                    end: CGPoint(x: 0, y: size.height), options: [])
+            }
+            // 横向 destination-in 渐隐：光柱两边无硬轮廓线
+            ctx.setBlendMode(.destinationIn)
+            let horizontal = [uiColor(0xFFFFFF, alpha: 0).cgColor,
+                              uiColor(0xFFFFFF, alpha: 1).cgColor,
+                              uiColor(0xFFFFFF, alpha: 1).cgColor,
+                              uiColor(0xFFFFFF, alpha: 0).cgColor] as CFArray
+            if let grad = CGGradient(
+                colorsSpace: CGColorSpaceCreateDeviceRGB(),
+                colors: horizontal, locations: [0, 0.30, 0.70, 1]) {
+                ctx.drawLinearGradient(
+                    grad, start: .zero,
+                    end: CGPoint(x: size.width, y: 0), options: [])
+            }
+        }
+    }
+
+    private func applyCamera(animated: Bool) {
         let offset = Vec3(
-            x: Self.defaultDistance * cos(Self.defaultElevation)
-                * sin(Self.defaultAzimuth),
-            y: Self.defaultDistance * sin(Self.defaultElevation),
-            z: Self.defaultDistance * cos(Self.defaultElevation)
-                * cos(Self.defaultAzimuth))
+            x: distance * cos(pitch) * sin(yaw),
+            y: distance * sin(pitch),
+            z: distance * cos(pitch) * cos(yaw))
+        // 俯仰转到水平面以下时地面/展台淡出：否则无限地面与台面
+        // 会整片遮住主体（旧版俯仰被钳在水平面以上的原因之一）
+        let hallOpacity = CGFloat(min(max((pitch + 0.12) / 0.35, 0), 1))
         let apply = { [self] in
             cameraNode.position = v3(Self.focus + offset)
             cameraNode.look(at: v3(Self.focus))
+            for node in hallFadeNodes { node.opacity = hallOpacity }
+            lightShaft?.opacity = 0.35 + 0.65 * hallOpacity
         }
         if animated {
             SCNTransaction.begin()
@@ -703,14 +798,135 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         }
     }
 
-    /// 窗口宽高比自适应 FOV：只调 FOV 不抢用户 orbit 位置，
-    /// 窄屏放宽防横向裁切，宽屏收窄保主体占比。
+    private func resetCamera() {
+        yaw = Self.homeYaw
+        pitch = Self.homePitch
+        distance = homeDistance
+        yawVelocity = 0
+        pitchVelocity = 0
+        applyCamera(animated: true)
+    }
+
+    /// 窗口宽高比自适应 FOV + 适配距离：包围球半径 3.15（含标签）
+    /// 在当前 FOV/宽高比下完整入画，旋转到任意角度不裁切；用户
+    /// 已捏合缩放时不抢距离，只更新复位用的 homeDistance。
     func adaptFOV(aspect: Double) {
         guard aspect > 0.2, abs(aspect - lastAspect) > 0.02 else { return }
         lastAspect = aspect
         let base = tan(40.0 * .pi / 360)
         let fov = 2 * atan(base * sqrt(1.0 / aspect)) * 180 / .pi
-        cameraNode.camera?.fieldOfView = CGFloat(min(max(fov, 34), 50))
+        let clampedFOV = min(max(fov, 34), 50)
+        cameraNode.camera?.fieldOfView = CGFloat(clampedFOV)
+        let vHalf = clampedFOV * .pi / 360
+        let hHalf = atan(tan(vHalf) * aspect)
+        let fit = 3.15 / sin(min(vHalf, hHalf))
+        let oldHome = homeDistance
+        homeDistance = min(max(fit, 8.6), 12.5)
+        if !hasLaidOut || abs(distance - oldHome) < 0.01 {
+            distance = homeDistance
+            applyCamera(animated: false)
+        }
+        hasLaidOut = true
+    }
+
+    // MARK: 手势（舞台区优先、左缘 28pt 让系统返回、滚动避让）
+
+    func installGestures(on view: SCNView) {
+        scnView = view
+        let pan = UIPanGestureRecognizer(
+            target: self, action: #selector(handlePan(_:)))
+        pan.delegate = self
+        pan.maximumNumberOfTouches = 1
+        view.addGestureRecognizer(pan)
+        panRecognizer = pan
+        let pinch = UIPinchGestureRecognizer(
+            target: self, action: #selector(handlePinch(_:)))
+        pinch.delegate = self
+        view.addGestureRecognizer(pinch)
+        let doubleTap = UITapGestureRecognizer(
+            target: self, action: #selector(handleDoubleTap(_:)))
+        doubleTap.numberOfTapsRequired = 2
+        doubleTap.delegate = self
+        view.addGestureRecognizer(doubleTap)
+    }
+
+    func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer,
+                           shouldReceive touch: UITouch) -> Bool {
+        guard let view = scnView else { return true }
+        return touch.location(in: view).x >= 28
+    }
+
+    func gestureRecognizer(
+        _ gestureRecognizer: UIGestureRecognizer,
+        shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer
+    ) -> Bool {
+        let kinds = [gestureRecognizer, other]
+        return kinds.contains { $0 is UIPinchGestureRecognizer }
+            && kinds.contains { $0 is UIPanGestureRecognizer }
+    }
+
+    @objc private func handlePan(_ gesture: UIPanGestureRecognizer) {
+        guard let view = scnView else { return }
+        switch gesture.state {
+        case .began:
+            isDragging = true
+            yawVelocity = 0
+            pitchVelocity = 0
+            lastPanTranslation = .zero
+        case .changed:
+            let translation = gesture.translation(in: view)
+            let dx = Double(translation.x - lastPanTranslation.x)
+            let dy = Double(translation.y - lastPanTranslation.y)
+            lastPanTranslation = translation
+            yaw -= dx * 0.0075            // 水平 360° 无钳制
+            pitch = min(max(pitch + dy * 0.0055,
+                            Self.pitchRange.0), Self.pitchRange.1)
+            let velocity = gesture.velocity(in: view)
+            yawVelocity = -Double(velocity.x) * 0.0075
+            pitchVelocity = Double(velocity.y) * 0.0055
+            applyCamera(animated: false)
+        case .ended, .cancelled, .failed:
+            isDragging = false
+        default:
+            break
+        }
+    }
+
+    @objc private func handlePinch(_ gesture: UIPinchGestureRecognizer) {
+        switch gesture.state {
+        case .began:
+            lastPinchScale = 1
+        case .changed:
+            let factor = Double(gesture.scale
+                                / max(lastPinchScale, 0.01))
+            lastPinchScale = gesture.scale
+            distance = min(max(distance / factor,
+                               Self.distanceRange.0),
+                           Self.distanceRange.1)
+            applyCamera(animated: false)
+        default:
+            break
+        }
+    }
+
+    @objc private func handleDoubleTap(
+        _ gesture: UITapGestureRecognizer) {
+        resetCamera()
+    }
+
+    /// 页面 ScrollView 滚动等舞台拖动失败后才生效：舞台区拖动
+    /// 旋转时页面不跟着滚，舞台外滚动不受影响。
+    func linkScrollIfNeeded(view: SCNView) {
+        guard !scrollLinked, let pan = panRecognizer else { return }
+        var ancestor: UIView? = view.superview
+        while let current = ancestor {
+            if let scroll = current as? UIScrollView {
+                scroll.panGestureRecognizer.require(toFail: pan)
+                scrollLinked = true
+                return
+            }
+            ancestor = current.superview
+        }
     }
 
     // MARK: 外部状态应用（SwiftUI updateUIView 调用）
@@ -722,12 +938,12 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         if appliedResetToken != resetToken {
             let first = appliedResetToken == nil
             appliedResetToken = resetToken
-            if !first { placeCamera(animated: true) }
+            if !first { resetCamera() }
         }
         // 地面反射/光锥随画质档热更新（与界面明说行一致）
         let quality = AtomStageQuality.current()
         floorGeometry?.reflectivity = quality.floorReflectivity
-        lightCone?.isHidden = quality.floorReflectivity == 0
+        lightShaft?.isHidden = quality.floorReflectivity == 0
         let key = "\(z)-\(mode.rawValue)-\(shape.rawValue)"
             + "-\(quality.signature)"
         if key != builtKey {
@@ -741,6 +957,12 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
     }
 
     func teardown() {
+        if let view = scnView {
+            for recognizer in view.gestureRecognizers ?? [] {
+                view.removeGestureRecognizer(recognizer)
+            }
+        }
+        scnView = nil
         rebuilding = true
         electrons.removeAll()
         pulseMaterials.removeAll()
@@ -1044,14 +1266,14 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
             }
             // 每层菲涅尔半透明壳：概率分布的体积轮廓
             let shellMat = AtomStageMaterials.volumeGlow(
-                hex: hex, alpha: 0.05, rimStrength: 0.5)
+                hex: hex, alpha: 0.035, rimStrength: 0.5)
             let shell = NodeKit.node(
                 GeoCache.sphere(radius: layerR * 1.04, segments: 48),
                 shellMat, at: Vec3(x: 0, y: 0, z: 0), castShadow: false)
             shell.renderingOrder = ChemRenderLayer.liquidVolume.rawValue
             shell.categoryBitMask = 2
             cloud.addChildNode(shell)
-            pulseMaterials.append((shellMat, 0.05, Double(layer) * 1.3, 0.025))
+            pulseMaterials.append((shellMat, 0.035, Double(layer) * 1.3, 0.018))
         }
         let cloudNode = SCNNode(
             geometry: AtomStageGeometry.particleCloud(points))
@@ -1151,7 +1373,7 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
                 return phaseColor(positive: positive, alpha: 1)
             })
         // 双层体积：外等值面 + 内缩 0.70 层，叠出厚度与内发光
-        for (scale, alpha) in [(1.0, 0.34), (0.70, 0.20)] {
+        for (scale, alpha) in [(1.0, 0.24), (0.70, 0.14)] {  // 双面双层叠加，旧值糊住核与内层粒子
             let mat = AtomStageMaterials.isosurface(alpha: CGFloat(alpha))
             let node = SCNNode(geometry: GeoCache.withMaterial(surfaceGeo,
                                                                mat))
@@ -1314,6 +1536,17 @@ final class AtomStageController: NSObject, SCNSceneRendererDelegate {
         lastTime = time
         if !paused { animTime += dt }
         let t = animTime
+        // 相机惯性：松手后指数阻尼滑行，俯仰到 ±80° 软停不跳变
+        if !isDragging,
+           abs(yawVelocity) > 0.02 || abs(pitchVelocity) > 0.02 {
+            yaw += yawVelocity * dt
+            pitch = min(max(pitch + pitchVelocity * dt,
+                            Self.pitchRange.0), Self.pitchRange.1)
+            let damping = pow(0.08, dt)
+            yawVelocity *= damping
+            pitchVelocity *= damping
+            applyCamera(animated: false)
+        }
 
         // 电子绕行 + 拖尾跟随（环平面 XY，角度绕 z 轴）
         for electron in electrons {
@@ -1375,10 +1608,11 @@ struct AtomStage3DView: UIViewRepresentable {
         let view = SCNView()
         Chem3D.configure(view, stage: controller.stage, interactive: true)
         view.delegate = controller
-        // 拖动旋转带惯性、捏合缩放（orbitTurntable），目标锁定原子
-        view.defaultCameraController.interactionMode = .orbitTurntable
-        view.defaultCameraController.inertiaEnabled = true
-        view.defaultCameraController.target = v3(0, 0.05, 0)
+        // 自研轨道手势接管：关系统相机控制（orbitTurntable 俯仰
+        // 受限、缩放无界、与页面滚动抢手势，2026-12-16 真机反馈
+        // 「很多角度扭不过来」），水平 360°/俯仰 ±80°/惯性/复位
+        view.allowsCameraControl = false
+        controller.installGestures(on: view)
         view.backgroundColor = uiColor(0x04101F)
         view.preferredFramesPerSecond =
             min(RenderSettings.shared.effectiveFPS, 60)
@@ -1387,6 +1621,7 @@ struct AtomStage3DView: UIViewRepresentable {
 
     func updateUIView(_ view: SCNView, context: Context) {
         guard let controller = context.coordinator.controller else { return }
+        controller.linkScrollIfNeeded(view: view)
         controller.apply(z: z, mass: mass, mode: mode, shape: shape,
                          showLabels: showLabels, paused: paused,
                          resetToken: resetToken)
