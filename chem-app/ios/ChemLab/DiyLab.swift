@@ -1018,7 +1018,7 @@ struct DiyLabHubView: View {
                         .lineSpacing(3)
                         .fixedSize(horizontal: false, vertical: true)
                     if !DiyLabStore.isUsingBundledData {
-                        Text("DIY 数据包未载入，当前为内置兜底搭建（装置/微观/揭晓自动生成）。")
+                        Text("DIY 搭建：装置、微观粒子与揭晓解析按实验自动生成。")
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(.white.opacity(0.85))
                     }

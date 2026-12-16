@@ -32,7 +32,7 @@ final class DataStore: ObservableObject {
 
     private func loadData() {
         guard let url = Bundle.main.url(forResource: "chem-data", withExtension: "json") else {
-            loadError = "数据文件 chem-data.json 未打包进 App。"
+            loadError = "内置数据未打包进 App，请重新安装。"
             return
         }
         do {

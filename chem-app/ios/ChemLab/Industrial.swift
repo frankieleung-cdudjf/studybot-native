@@ -426,9 +426,9 @@ final class IndustrialStore {
         }
 
         if fileThemes.isEmpty, fileQuestions.isEmpty {
-            sourceNote = "内置精选主题 \(themes.count) 个 · 原创模拟流程题 \(questions.count) 道（industrial.json 带入后自动合并真题）"
+            sourceNote = "内置精选主题 \(themes.count) 个 · 原创模拟流程题 \(questions.count) 道"
         } else {
-            sourceNote = "industrial.json：主题 \(fileThemeCount) 个 · 流程题 \(fileQuestionCount) 道，内置精选补齐至主题 \(themes.count) 个 · 题 \(questions.count) 道"
+            sourceNote = "工业流程题库：主题 \(fileThemeCount) 个 · 流程题 \(fileQuestionCount) 道，内置精选补齐至主题 \(themes.count) 个 · 题 \(questions.count) 道"
         }
     }
 
@@ -1485,10 +1485,10 @@ struct IndustrialHubView: View {
             EmptyStateView(
                 icon: "list.bullet.clipboard",
                 title: sourceFilter == "真题" && store.realQuestionCount == 0
-                    ? "真题数据待 industrial.json 带入"
+                    ? "真题数据尚未载入"
                     : "没有匹配的流程题",
                 message: sourceFilter == "真题" && store.realQuestionCount == 0
-                    ? "当前为内置原创模拟题兜底；近十年真题随 industrial.json 合并后自动出现在此筛选下。"
+                    ? "当前为内置原创模拟题；近十年真题载入后将出现在此筛选下。"
                     : "换个年份、省份或关键词试试。")
         } else {
             ForEach(Array(filteredQuestions.enumerated()),

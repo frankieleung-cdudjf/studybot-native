@@ -98,7 +98,7 @@ enum SkylineMetric3D: String, CaseIterable {
         case .ionization:
             return "柱高 = 第一电离能：同周期总体升高，但 ⅡA>ⅢA、ⅤA>ⅥA 有反常（金色弧线标注 Be>B、Mg>Al、N>O、P>S）——全满/半满亚层更稳定。He 最高。"
         case .electronegativity:
-            return "柱高 = 鲍林电负性：同周期自左向右升高、同主族自上而下降低，F 最高（3.98）；稀有气体无可靠数值，灰显压低。"
+            return "柱高 = 鲍林电负性：同周期自左向右升高、同主族自上而下降低，F 最高（3.98）；稀有气体无可靠数值，灰显压低。Pm、Eu、Tb、Yb 与 103 号以后共 19 个元素的电负性为估算值，只看趋势、勿当实测值记。"
         case .radius:
             return "柱高 = 经验原子半径（pm）：同周期自左向右减小、同主族自上而下增大；超重元素多无可靠数值，灰显压低。"
         case .mass:

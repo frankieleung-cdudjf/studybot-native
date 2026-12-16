@@ -11,10 +11,21 @@ struct ChemLabApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView()
-                .environmentObject(store)
-                .preferredColorScheme(
-                    AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
+            #if DEBUG
+            // CI 截图路由（仅 Debug 构建）：-chemScreenshotPage <页>
+            // -chemScreenshotZ <序数>，直达展厅各模式供 simctl 截图过闸门；
+            // Release 包不含此代码，正式行为不受影响。
+            if let page = Self.screenshotPage {
+                ScreenshotRootView(page: page, z: Self.screenshotZ)
+                    .environmentObject(store)
+                    .preferredColorScheme(
+                        AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
+            } else {
+                rootView
+            }
+            #else
+            rootView
+            #endif
         }
         // Mac Catalyst 窗口比例：默认 1280x860（约 3:2，宽窗一屏看全
         // 周期表/3D 详情），最小尺寸由 RootView 的 Catalyst frame 钳制；
@@ -43,6 +54,29 @@ struct ChemLabApp: App {
         }
     }
 
+    private var rootView: some View {
+        RootView()
+            .environmentObject(store)
+            .preferredColorScheme(
+                AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
+    }
+
+    #if DEBUG
+    static var screenshotPage: String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-chemScreenshotPage"),
+              i + 1 < args.count else { return nil }
+        return args[i + 1]
+    }
+
+    static var screenshotZ: Int {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-chemScreenshotZ"),
+              i + 1 < args.count, let z = Int(args[i + 1]) else { return 26 }
+        return min(max(z, 1), 118)
+    }
+    #endif
+
     private func appearanceButton(
         _ mode: AppearanceMode) -> Button<Label<Text, Image>> {
         Button {
@@ -62,3 +96,47 @@ struct ChemLabApp: App {
             name: selectTabNotification, object: index)
     }
 }
+
+#if DEBUG
+/// CI 截图根视图（仅 Debug）：按启动参数直达关键页，见
+/// .github/workflows/chem-ios-screenshots.yml。展厅页以独立导航栈呈现
+/// （无底部 Tab 栏，与真机从周期表 Tab 推入的差别在闸门报告中明说）。
+struct ScreenshotRootView: View {
+    var page: String
+    var z: Int
+
+    var body: some View {
+        switch page {
+        case "periodic":
+            NavigationStack { PeriodicTableView() }
+        case "hall-shell":
+            NavigationStack { AtomHallView(initialZ: z, initialMode: .shell) }
+        case "hall-cloud":
+            NavigationStack { AtomHallView(initialZ: z, initialMode: .cloud) }
+        case "hall-orbital-s":
+            NavigationStack {
+                AtomHallView(initialZ: z, initialMode: .orbital,
+                             initialShape: .s)
+            }
+        case "hall-orbital-p":
+            NavigationStack {
+                AtomHallView(initialZ: z, initialMode: .orbital,
+                             initialShape: .p)
+            }
+        case "hall-orbital-d":
+            NavigationStack {
+                AtomHallView(initialZ: z, initialMode: .orbital,
+                             initialShape: .d)
+            }
+        case "hall-trend":
+            NavigationStack { AtomHallView(initialZ: z, initialMode: .trend) }
+        case "hall-skyline":
+            NavigationStack {
+                AtomHallView(initialZ: z, initialMode: .skyline)
+            }
+        default:
+            RootView()
+        }
+    }
+}
+#endif

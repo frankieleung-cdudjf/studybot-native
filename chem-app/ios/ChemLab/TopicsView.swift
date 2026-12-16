@@ -45,7 +45,7 @@ enum BuiltinTopics {
                 "NaCl：离子晶体，配位数 6∶6；CsCl 配位数 8∶8；CaF₂ 中 Ca²⁺ 配位 8、F⁻ 配位 4",
                 "金属晶体：金属键越强（价电子越多、半径越小）熔沸点越高、硬度越大",
                 "分子晶体：相对分子质量越大熔沸点越高；含氢键者异常升高（H₂O > H₂S）",
-                "晶胞计算：均摊法数粒子（顶角 1/8、棱上 1/4、面上 1/2、体内 1），再代入密度公式",
+                "晶胞计算：均摊法数粒子（顶角 \\frac{1}{8}、棱上 \\frac{1}{4}、面上 \\frac{1}{2}、体内 1），再代入密度公式",
             ],
             equations: [
                 EquationItem(equation: "C(金刚石) = C(石墨)", note: "石墨能量更低、更稳定，但转化需高温高压催化剂", kind: "同素异形体"),
@@ -812,7 +812,7 @@ struct CalcTopicsListView: View {
                 CapsuleSearchField(placeholder: "搜计算专题，如 晶胞 / 守恒 / 滴定", text: $query)
                 if CalcTopicsStore.shared.topics.isEmpty {
                     EmptyStateView(icon: "function", title: "计算专题数据未打包",
-                                   message: "calc-topics.json 未进入 App 包时显示此说明；可先使用计算工具箱。")
+                                   message: "计算专题数据未载入，可先使用计算工具箱。")
                     NavigationLink { CalculatorView() } label: {
                         Text("打开计算工具箱")
                             .font(.subheadline.weight(.bold)).foregroundStyle(.white)

@@ -611,8 +611,8 @@ enum BuiltinQuestions {
               checkpoints: ["原电池的工作原理"]),
         solve("builtin-s09",
               "NaCl 晶体中 Na⁺ 位于晶胞的顶点和面心，Cl⁻ 位于体心和棱心。用均摊法计算一个晶胞中 Na⁺ 与 Cl⁻ 的数目，并写出化学式。",
-              ["Na⁺：顶点 8 × 1/8 + 面心 6 × 1/2 = 1 + 3 = 4 个。",
-               "Cl⁻：体心 1 + 棱心 12 × 1/4 = 1 + 3 = 4 个。",
+              ["Na⁺：顶点 8 × \\frac{1}{8} + 面心 6 × \\frac{1}{2} = 1 + 3 = 4 个。",
+               "Cl⁻：体心 1 + 棱心 12 × \\frac{1}{4} = 1 + 3 = 4 个。",
                "Na⁺ : Cl⁻ = 1 : 1，化学式为 NaCl；Na⁺ 与 Cl⁻ 配位数均为 6。"],
               "晶胞含 4 个 Na⁺、4 个 Cl⁻，化学式 NaCl。",
               substances: ["氯化钠", "NaCl"], tags: ["晶体", "晶胞", "氯化钠"],
@@ -919,8 +919,8 @@ struct QuestionSectionView: View {
                 }
             } else {
                 EmptyStateView(icon: "list.bullet.clipboard",
-                               title: "例题待补充",
-                               message: "题库合并后，这里会按物质 / 反应 / 考点自动匹配例题。")
+                               title: "暂无匹配例题",
+                               message: "换个物质、反应或考点试试，这里会匹配对应例题。")
             }
             Text(QuestionStore.shared.sourceNote)
                 .font(.caption).foregroundStyle(.secondary)

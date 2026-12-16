@@ -248,8 +248,11 @@ struct AtomHallView: View {
     @State private var isVisible = false
     @State private var atomResetToken = 0   // 真 3D 舞台复位视角信号
 
-    init(initialZ: Int = 26) {
+    init(initialZ: Int = 26, initialMode: AtomHallMode = .shell,
+         initialShape: AtomOrbitalShape = .p) {
         _selectedZ = State(initialValue: min(max(initialZ, 1), 118))
+        _mode = State(initialValue: initialMode)
+        _orbitalShape = State(initialValue: initialShape)
     }
 
     private var element: ElementItem {

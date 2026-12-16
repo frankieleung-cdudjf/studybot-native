@@ -270,8 +270,8 @@ struct KnowledgePointDetailView: View {
 
                 if point.summary.isEmpty && point.keyPoints.isEmpty {
                     EmptyStateView(icon: "doc.text",
-                                   title: "这个考点的内容待补充",
-                                   message: "数据文件更新后，这里会显示概览与核心要点。")
+                                   title: "这个考点暂无概览",
+                                   message: "可先通过下方匹配例题练习这个考点。")
                 }
 
                 QuestionSectionView(
