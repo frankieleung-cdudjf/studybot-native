@@ -1,0 +1,348 @@
+// PhysHDAssets.swift — 物境 PhysX 线A高清资产加载层（原创资产，零第三方依赖）
+// 集成方式（放行后）：
+//   1. 把 PhysXAssets/ 文件夹以 folder reference（蓝色文件夹）加入 PhysLab target，
+//      保持 PhysXAssets/Textures、PhysXAssets/Models 子目录结构进 bundle。
+//   2. 本文件加入 PhysLab target（Sources）。
+//   3. Phys3D.swift 中 PhysMat/PhysTextures 改走 PhysHD.material(_:) /
+//      PhysHD.texture(_:)；器材改用 PhysHD.modelNode(_:) 加载逐件建模 OBJ，
+//      动态件按 group 名取子节点（needle / bob / slider_block / cart_body 等）。
+// 降档明说：资产全量高清随包（不缩水）；运行时均衡档贴图解码封顶
+// 2048（防爆内存/发烫）、60fps 封顶 +
+// MSAA 2x + 阴影 1024；高清档 MSAA 4x + 阴影 2048，仍 60fps 封顶防发热。
+// 防白曝光：全部 albedo 亮度封顶 235（生成期校验），相机曝光封顶 +0.3EV，
+// Bloom 阈值 0.85 只让自发光轨迹起辉，玻璃单面剔除防发白成实心柱。
+
+import SceneKit
+import ModelIO
+import UIKit
+import ImageIO
+
+enum PhysHDQuality {
+    case balanced   // 默认：60fps / MSAA 2x / 阴影 1024
+    case high       // 高清：60fps / MSAA 4x / 阴影 2048（仍封顶防发热）
+
+    var antialiasing: SCNAntialiasingMode {
+        switch self {
+        case .balanced: return .multisampling2X
+        case .high: return .multisampling4X
+        }
+    }
+    var shadowMapSize: CGSize {
+        switch self {
+        case .balanced: return CGSize(width: 1024, height: 1024)
+        case .high: return CGSize(width: 2048, height: 2048)
+        }
+    }
+}
+
+enum PhysHD {
+    /// 25 件逐件建模器材（与 PhysXAssets/models-manifest.json 一一对应）
+    static let modelNames: [String] = [
+        "ammeter", "voltmeter", "galvanometer", "power_supply",
+        "resistance_box", "oscilloscope", "sliding_rheostat",
+        "pendulum_stand", "double_slit_bench", "air_track_cart",
+        "optical_bench_lens", "bar_magnet", "solenoid_coil",
+        "transformer_core", "capacitor_plates", "generator_model",
+        "spring_oscillator", "incline_plane", "conveyor_belt",
+        "ticker_timer", "vernier_caliper", "micrometer",
+        "prism_spectrometer", "photoelectric_tube", "ripple_tank",
+    ]
+
+    /// 29 套 PBR 材质（albedo/roughness/normal/metalness 四图齐全）；
+    /// 另有 starfield/stage_backdrop/environment_ibl 三张场景/IBL 单图
+    static let materialNames: [String] = [
+        "brushed_steel", "dark_anodized", "copper", "brass", "iron_core",
+        "wood_bench", "rubber_mat", "belt_rubber", "friction_surface",
+        "bakelite_black", "white_enamel", "red_enamel", "blue_enamel",
+        "cream_plastic", "circuit_board", "solar_panel",
+        "dial_ammeter", "dial_voltmeter", "dial_galvanometer",
+        "scope_screen", "ruler_scale", "track_scale", "protractor",
+        "resistor_bands", "magnet_poles", "paper_tape", "earth",
+        "glass_clear", "lens_glass",
+    ]
+
+    private static var textureCache: [String: UIImage] = [:]
+    private static var materialCache: [String: SCNMaterial] = [:]
+    /// OBJ 原型缓存：参数滑杆重建场景时克隆（共享几何/材质），
+    /// 不重复解析 OBJ，避免拖动卡顿与内存膨胀。
+    private static var modelCache: [String: SCNNode] = [:]
+    private static let lock = NSLock()
+
+    /// 运行时解码上限（降档明说）：资产全量高清随包（4096/8192），
+    /// 均衡档解码封顶 2048 防多材质同屏爆内存/发烫；表盘 8192→2048
+    /// 仍远超屏幕像素。ImageIO 缩略解码避免全图瞬时峰值。
+    static let maxTextureDimension = 2048
+
+    static func texture(_ name: String) -> UIImage? {
+        lock.lock(); defer { lock.unlock() }
+        if let hit = textureCache[name] { return hit }
+        guard let url = Bundle.main.url(
+            forResource: name, withExtension: "png",
+            subdirectory: "PhysXAssets/Textures") else {
+            return nil
+        }
+        let img: UIImage?
+        if let src = CGImageSourceCreateWithURL(url as CFURL, nil) {
+            let opts: [CFString: Any] = [
+                kCGImageSourceCreateThumbnailFromImageAlways: true,
+                kCGImageSourceThumbnailMaxPixelSize: maxTextureDimension,
+                kCGImageSourceCreateThumbnailWithTransform: true,
+            ]
+            img = CGImageSourceCreateThumbnailAtIndex(src, 0, opts as CFDictionary)
+                .map { UIImage(cgImage: $0) }
+        } else {
+            img = UIImage(contentsOfFile: url.path)
+        }
+        guard let img else { return nil }
+        textureCache[name] = img
+        return img
+    }
+
+    private static func apply(_ image: UIImage?, to property: SCNMaterialProperty,
+                              repeatWrap: Bool = true) {
+        guard let image else { return }
+        property.contents = image
+        property.minificationFilter = .linear
+        property.magnificationFilter = .linear
+        property.mipFilter = .linear
+        if repeatWrap {
+            property.wrapS = .repeat
+            property.wrapT = .repeat
+        }
+    }
+
+    /// PBR 材质工厂：四图齐全；玻璃/透镜/量角器走透明特例（防白曝光）。
+    static func material(_ name: String) -> SCNMaterial {
+        lock.lock()
+        if let hit = materialCache[name] { lock.unlock(); return hit }
+        lock.unlock()
+
+        let m = SCNMaterial()
+        m.name = name
+        m.lightingModel = .physicallyBased
+        let isDialOrScale = name.hasPrefix("dial_") || name.hasSuffix("_scale")
+            || name == "protractor" || name == "magnet_poles"
+            || name == "paper_tape" || name == "scope_screen"
+        apply(texture(name + "_albedo"), to: m.diffuse,
+              repeatWrap: !isDialOrScale)
+        apply(texture(name + "_roughness"), to: m.roughness,
+              repeatWrap: !isDialOrScale)
+        apply(texture(name + "_normal"), to: m.normal,
+              repeatWrap: !isDialOrScale)
+        apply(texture(name + "_metalness"), to: m.metalness,
+              repeatWrap: !isDialOrScale)
+        if m.diffuse.contents == nil {
+            // 资产缺失时给中性灰，绝不白曝光、绝不崩；集成验收须查 missing 清单
+            m.diffuse.contents = UIColor(red: 0.55, green: 0.60,
+                                         blue: 0.68, alpha: 1)
+            m.roughness.contents = CGFloat(0.45)
+            m.metalness.contents = CGFloat(0.2)
+        }
+        switch name {
+        case "glass_clear":
+            m.diffuse.contents = UIColor(red: 0.72, green: 0.86,
+                                         blue: 0.92, alpha: 0.16)
+            m.roughness.contents = CGFloat(0.08)
+            m.metalness.contents = CGFloat(0)
+            m.fresnelExponent = 2.2
+            m.blendMode = .alpha
+            m.writesToDepthBuffer = false
+            m.isDoubleSided = false   // 单面剔除，防双面叠加发白
+        case "lens_glass":
+            m.diffuse.contents = UIColor(red: 0.55, green: 0.75,
+                                         blue: 0.92, alpha: 0.34)
+            m.roughness.contents = CGFloat(0.06)
+            m.metalness.contents = CGFloat(0)
+            m.fresnelExponent = 2.0
+            m.blendMode = .alpha
+            m.writesToDepthBuffer = false
+            m.isDoubleSided = false
+        case "protractor":
+            m.blendMode = .alpha
+            m.writesToDepthBuffer = false
+            m.isDoubleSided = true
+        case "scope_screen":
+            // 屏幕自发光但封顶，避免 Bloom 白爆
+            m.emission.contents = texture("scope_screen_albedo")
+            m.emission.intensity = 0.55
+        default:
+            break
+        }
+        lock.lock(); materialCache[name] = m; lock.unlock()
+        return m
+    }
+
+    /// 加载逐件建模 OBJ，材质按 MTL 名替换为高清 PBR 四图材质。
+    /// 返回根节点；动态件用 childNode(withName:recursively:) 按 group 名取。
+    static func modelNode(_ name: String) -> SCNNode? {
+        lock.lock()
+        if let proto = modelCache[name] {
+            lock.unlock()
+            return proto.clone()
+        }
+        lock.unlock()
+        guard let url = Bundle.main.url(
+            forResource: name, withExtension: "obj",
+            subdirectory: "PhysXAssets/Models") else { return nil }
+        let asset = MDLAsset(url: url)
+        asset.loadTextures()
+        let scene = SCNScene(mdlAsset: asset)
+        let root = SCNNode()
+        root.name = name
+        for child in scene.rootNode.childNodes {
+            root.addChildNode(child)
+        }
+        root.enumerateChildNodes { node, _ in
+            guard let geometry = node.geometry else { return }
+            geometry.materials = geometry.materials.map { old in
+                if let matName = old.name,
+                   materialNames.contains(matName)
+                    || texture(matName + "_albedo") != nil {
+                    return material(matName)
+                }
+                return old
+            }
+        }
+        lock.lock(); modelCache[name] = root; lock.unlock()
+        return root.clone()
+    }
+
+    /// 按 group 名取子节点（动态件：needle/bob/slider_block 等）。
+    static func group(_ root: SCNNode, _ name: String) -> SCNNode? {
+        root.childNode(withName: name, recursively: true)
+    }
+
+    /// 把若干 group 收进一个容器节点（平移动画：滑片/小车/包裹/极板）。
+    /// 容器原点为模型原点，改 container.position 即整体平移，几何不重建。
+    @discardableResult
+    static func groupContainer(in root: SCNNode,
+                               names: [String]) -> SCNNode? {
+        let found = names.compactMap { group(root, $0) }
+        guard !found.isEmpty else { return nil }
+        let container = SCNNode()
+        container.name = names.joined(separator: "+") + "_container"
+        root.addChildNode(container)
+        for node in found {
+            let pos = node.position
+            let rot = node.eulerAngles
+            let scale = node.scale
+            node.removeFromParentNode()
+            node.position = pos
+            node.eulerAngles = rot
+            node.scale = scale
+            container.addChildNode(node)
+        }
+        return container
+    }
+
+    /// 把若干 group 收进枢轴节点（旋转动画：指针/摆球/发电机线圈）。
+    /// OBJ 顶点在模型空间、节点原点在模型原点，直接旋转会甩飞，
+    /// 必须以真实枢轴（表盘中心/悬点/转轴）为原点重挂。
+    @discardableResult
+    static func pivotGroup(in root: SCNNode, names: [String],
+                           pivot: SCNVector3) -> SCNNode? {
+        let found = names.compactMap { group(root, $0) }
+        guard !found.isEmpty else { return nil }
+        let pivotNode = SCNNode()
+        pivotNode.name = names.joined(separator: "+") + "_pivot"
+        pivotNode.position = pivot
+        root.addChildNode(pivotNode)
+        for node in found {
+            let pos = node.position
+            node.removeFromParentNode()
+            node.position = SCNVector3(pos.x - pivot.x,
+                                       pos.y - pivot.y,
+                                       pos.z - pivot.z)
+            pivotNode.addChildNode(node)
+        }
+        return pivotNode
+    }
+
+    /// 隐藏指定 group（如 HD 单摆台的摆球与程序动画摆球二选一时）。
+    static func hideGroups(in root: SCNNode, names: [String]) {
+        for name in names {
+            group(root, name)?.isHidden = true
+        }
+    }
+
+    /// 舞台光影（对齐化境立体周期表展厅）：IBL + 背景 + 曝光封顶。
+    static func applyStage(to scene: SCNScene) {
+        if let bg = texture("stage_backdrop_albedo")
+            ?? texture("env_hall_blue_albedo") {
+            scene.background.contents = bg
+        }
+        if let ibl = texture("environment_ibl_albedo")
+            ?? texture("env_hall_blue_albedo") {
+            scene.lightingEnvironment.contents = ibl
+            scene.lightingEnvironment.intensity = 0.8
+        }
+        scene.fogColor = UIColor(red: 0.04, green: 0.12, blue: 0.23, alpha: 1)
+        scene.fogStartDistance = 18
+        scene.fogEndDistance = 42
+    }
+
+    /// 相机防白曝光（与 v1 Phys3D.swift 现行参数一致，不回退）。
+    static func applyExposureGuard(to camera: SCNCamera) {
+        camera.wantsHDR = true
+        camera.exposureOffset = -0.22
+        camera.minimumExposure = -0.7
+        camera.maximumExposure = 0.3    // 封顶防白曝光
+        camera.bloomIntensity = 0.32
+        camera.bloomThreshold = 0.85    // 只让自发光轨迹起辉
+        camera.bloomBlurRadius = 6
+        camera.vignettingIntensity = 0.38
+        camera.vignettingPower = 0.6
+    }
+
+    /// 运行时降档（明说）：两档均 60fps 封顶；资产不因降档缩水。
+    static func applyQuality(_ quality: PhysHDQuality, to view: SCNView) {
+        view.preferredFramesPerSecond = 60
+        view.antialiasingMode = quality.antialiasing
+    }
+
+    /// 集成自检：返回缺失资产名清单，空数组才算资产齐全（验收闸门用）。
+    static func missingAssets() -> [String] {
+        var missing: [String] = []
+        for name in modelNames {
+            if Bundle.main.url(forResource: name, withExtension: "obj",
+                               subdirectory: "PhysXAssets/Models") == nil {
+                missing.append("Models/\(name).obj")
+            }
+        }
+        for name in materialNames {
+            for suffix in ["_albedo", "_roughness", "_normal", "_metalness"] {
+                if texture(name + suffix) == nil {
+                    missing.append("Textures/\(name)\(suffix).png")
+                }
+            }
+        }
+        for name in ["starfield_albedo", "stage_backdrop_albedo",
+                     "environment_ibl_albedo"] where texture(name) == nil {
+            missing.append("Textures/\(name).png")
+        }
+        // 目录级核对：扩容新增资产也须真实进包（计数下限，非上限）
+        if let dir = Bundle.main.resourceURL?
+            .appendingPathComponent("PhysXAssets/Models"),
+           let files = try? FileManager.default
+            .contentsOfDirectory(atPath: dir.path) {
+            let objs = files.filter { $0.hasSuffix(".obj") }.count
+            if objs < modelNames.count {
+                missing.append("Models/*.obj count=\(objs)")
+            }
+        } else {
+            missing.append("PhysXAssets/Models directory")
+        }
+        if let dir = Bundle.main.resourceURL?
+            .appendingPathComponent("PhysXAssets/Textures"),
+           let files = try? FileManager.default
+            .contentsOfDirectory(atPath: dir.path) {
+            let pngs = files.filter { $0.hasSuffix(".png") }.count
+            if pngs < 119 {
+                missing.append("Textures/*.png count=\(pngs)")
+            }
+        } else {
+            missing.append("PhysXAssets/Textures directory")
+        }
+        return missing
+    }
+}

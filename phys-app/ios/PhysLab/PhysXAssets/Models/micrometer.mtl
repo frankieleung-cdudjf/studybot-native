@@ -1,0 +1,24 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl dark_anodized
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/dark_anodized_albedo.png
+map_Pr ../Textures/dark_anodized_roughness.png
+norm ../Textures/dark_anodized_normal.png
+
+newmtl ruler_scale
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/ruler_scale_albedo.png
+map_Pr ../Textures/ruler_scale_roughness.png
+norm ../Textures/ruler_scale_normal.png
+

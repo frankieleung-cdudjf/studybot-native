@@ -1,0 +1,756 @@
+[
+ {
+  "name": "ammeter",
+  "file": "ammeter.obj",
+  "vertices": 5630,
+  "triangles": 8410,
+  "parts": 25,
+  "groups": [
+   "case",
+   "case_screws",
+   "dial",
+   "faceplate",
+   "feet",
+   "glass",
+   "handle",
+   "needle",
+   "needle_hub",
+   "terminal_neg",
+   "terminal_pos"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dial_ammeter",
+   "glass_clear",
+   "red_enamel",
+   "rubber_mat",
+   "white_enamel"
+  ],
+  "bytes": 768522
+ },
+ {
+  "name": "voltmeter",
+  "file": "voltmeter.obj",
+  "vertices": 5630,
+  "triangles": 8410,
+  "parts": 25,
+  "groups": [
+   "case",
+   "case_screws",
+   "dial",
+   "faceplate",
+   "feet",
+   "glass",
+   "handle",
+   "needle",
+   "needle_hub",
+   "terminal_neg",
+   "terminal_pos"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dial_voltmeter",
+   "glass_clear",
+   "red_enamel",
+   "rubber_mat",
+   "white_enamel"
+  ],
+  "bytes": 768528
+ },
+ {
+  "name": "galvanometer",
+  "file": "galvanometer.obj",
+  "vertices": 5630,
+  "triangles": 8410,
+  "parts": 25,
+  "groups": [
+   "case",
+   "case_screws",
+   "dial",
+   "faceplate",
+   "feet",
+   "glass",
+   "handle",
+   "needle",
+   "needle_hub",
+   "terminal_neg",
+   "terminal_pos"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dark_anodized",
+   "dial_galvanometer",
+   "glass_clear",
+   "red_enamel",
+   "rubber_mat",
+   "white_enamel"
+  ],
+  "bytes": 768535
+ },
+ {
+  "name": "power_supply",
+  "file": "power_supply.obj",
+  "vertices": 7028,
+  "triangles": 9538,
+  "parts": 40,
+  "groups": [
+   "chassis",
+   "current_knob",
+   "display",
+   "display_bezel",
+   "feet",
+   "front_panel",
+   "indicator_led",
+   "panel_screws",
+   "power_switch",
+   "terminal_gnd",
+   "terminal_neg",
+   "terminal_pos",
+   "vents",
+   "voltage_knob"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "dark_anodized",
+   "red_enamel",
+   "rubber_mat",
+   "scope_screen",
+   "white_enamel"
+  ],
+  "bytes": 917473
+ },
+ {
+  "name": "resistance_box",
+  "file": "resistance_box.obj",
+  "vertices": 8158,
+  "triangles": 9240,
+  "parts": 72,
+  "groups": [
+   "case",
+   "decade_dial_ring",
+   "decade_knob_0",
+   "decade_knob_1",
+   "decade_knob_2",
+   "decade_knob_3",
+   "dial_ticks",
+   "feet",
+   "plate_screws",
+   "terminal_a",
+   "terminal_b",
+   "top_plate"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "rubber_mat",
+   "white_enamel",
+   "wood_bench"
+  ],
+  "bytes": 985395
+ },
+ {
+  "name": "oscilloscope",
+  "file": "oscilloscope.obj",
+  "vertices": 6118,
+  "triangles": 7622,
+  "parts": 35,
+  "groups": [
+   "bnc_hole",
+   "bnc_socket",
+   "chassis",
+   "control_knob_0",
+   "control_knob_1",
+   "control_knob_2",
+   "control_knob_3",
+   "control_knob_4",
+   "control_knob_5",
+   "feet",
+   "front_panel",
+   "handle",
+   "power_led",
+   "screen",
+   "screen_bezel",
+   "side_vents"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "cream_plastic",
+   "dark_anodized",
+   "red_enamel",
+   "rubber_mat",
+   "scope_screen",
+   "white_enamel"
+  ],
+  "bytes": 763935
+ },
+ {
+  "name": "sliding_rheostat",
+  "file": "sliding_rheostat.obj",
+  "vertices": 14957,
+  "triangles": 25016,
+  "parts": 23,
+  "groups": [
+   "base",
+   "ceramic_tube",
+   "end_support",
+   "feet",
+   "resistance_coil",
+   "slider_block",
+   "slider_contact",
+   "slider_grip",
+   "slider_rod",
+   "terminal_a",
+   "terminal_b",
+   "terminal_slider"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "copper",
+   "cream_plastic",
+   "dark_anodized",
+   "red_enamel",
+   "rubber_mat",
+   "white_enamel"
+  ],
+  "bytes": 2276976
+ },
+ {
+  "name": "pendulum_stand",
+  "file": "pendulum_stand.obj",
+  "vertices": 4075,
+  "triangles": 5862,
+  "parts": 17,
+  "groups": [
+   "base",
+   "bob",
+   "bob_hook",
+   "clamp",
+   "clamp_knob",
+   "crossbar",
+   "feet",
+   "level_knob",
+   "protractor",
+   "scale_plate",
+   "string",
+   "upright"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "dark_anodized",
+   "protractor",
+   "rubber_mat",
+   "ruler_scale",
+   "white_enamel"
+  ],
+  "bytes": 542882
+ },
+ {
+  "name": "double_slit_bench",
+  "file": "double_slit_bench.obj",
+  "vertices": 5473,
+  "triangles": 7254,
+  "parts": 26,
+  "groups": [
+   "feet",
+   "laser_aperture",
+   "laser_body",
+   "laser_carrier",
+   "laser_lens",
+   "laser_lock",
+   "laser_post",
+   "rail",
+   "rail_scale",
+   "screen_carrier",
+   "screen_frame",
+   "screen_lock",
+   "screen_post",
+   "screen_surface",
+   "slit_carrier",
+   "slit_lock",
+   "slit_plate",
+   "slit_post",
+   "slits"
+  ],
+  "materials": [
+   "bakelite_black",
+   "blue_enamel",
+   "brushed_steel",
+   "dark_anodized",
+   "rubber_mat",
+   "track_scale",
+   "white_enamel"
+  ],
+  "bytes": 704594
+ },
+ {
+  "name": "air_track_cart",
+  "file": "air_track_cart.obj",
+  "vertices": 11451,
+  "triangles": 15712,
+  "parts": 78,
+  "groups": [
+   "air_holes",
+   "bumper_spring",
+   "cart_body",
+   "cart_flag",
+   "cart_mass",
+   "cart_mass_post",
+   "end_stop",
+   "level_knob",
+   "photogate",
+   "photogate_arm",
+   "photogate_led",
+   "support_leg",
+   "track",
+   "track_scale"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dark_anodized",
+   "red_enamel",
+   "track_scale",
+   "white_enamel"
+  ],
+  "bytes": 1533204
+ },
+ {
+  "name": "optical_bench_lens",
+  "file": "optical_bench_lens.obj",
+  "vertices": 7751,
+  "triangles": 12112,
+  "parts": 21,
+  "groups": [
+   "candle",
+   "candle_carrier",
+   "candle_lock",
+   "candle_post",
+   "flame",
+   "lens_carrier",
+   "lens_glass",
+   "lens_lock",
+   "lens_post",
+   "lens_ring",
+   "rail",
+   "rail_scale",
+   "screen_board",
+   "screen_carrier",
+   "screen_frame",
+   "screen_lock",
+   "screen_post"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "cream_plastic",
+   "dark_anodized",
+   "lens_glass",
+   "red_enamel",
+   "track_scale",
+   "white_enamel",
+   "wood_bench"
+  ],
+  "bytes": 1091601
+ },
+ {
+  "name": "bar_magnet",
+  "file": "bar_magnet.obj",
+  "vertices": 984,
+  "triangles": 1560,
+  "parts": 2,
+  "groups": [
+   "centre_band",
+   "magnet_body"
+  ],
+  "materials": [
+   "magnet_poles",
+   "white_enamel"
+  ],
+  "bytes": 125584
+ },
+ {
+  "name": "solenoid_coil",
+  "file": "solenoid_coil.obj",
+  "vertices": 12097,
+  "triangles": 20612,
+  "parts": 15,
+  "groups": [
+   "base",
+   "end_flange",
+   "former",
+   "lead_wire_a",
+   "lead_wire_b",
+   "support",
+   "terminal_a",
+   "terminal_b",
+   "winding"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "copper",
+   "cream_plastic",
+   "dark_anodized",
+   "wood_bench"
+  ],
+  "bytes": 1834475
+ },
+ {
+  "name": "transformer_core",
+  "file": "transformer_core.obj",
+  "vertices": 14852,
+  "triangles": 25460,
+  "parts": 19,
+  "groups": [
+   "base",
+   "core_bottom",
+   "core_left",
+   "core_right",
+   "core_top",
+   "primary_a",
+   "primary_b",
+   "primary_coil",
+   "secondary_a",
+   "secondary_b",
+   "secondary_coil"
+  ],
+  "materials": [
+   "bakelite_black",
+   "blue_enamel",
+   "brass",
+   "copper",
+   "iron_core",
+   "red_enamel"
+  ],
+  "bytes": 2293288
+ },
+ {
+  "name": "capacitor_plates",
+  "file": "capacitor_plates.obj",
+  "vertices": 4250,
+  "triangles": 5920,
+  "parts": 16,
+  "groups": [
+   "base",
+   "dielectric_slab",
+   "distance_knob",
+   "fixed_plate",
+   "fixed_post",
+   "moving_plate",
+   "moving_post",
+   "ruler",
+   "slider",
+   "terminal_a",
+   "terminal_b"
+  ],
+  "materials": [
+   "bakelite_black",
+   "blue_enamel",
+   "brushed_steel",
+   "cream_plastic",
+   "dark_anodized",
+   "red_enamel",
+   "ruler_scale",
+   "white_enamel"
+  ],
+  "bytes": 558705
+ },
+ {
+  "name": "generator_model",
+  "file": "generator_model.obj",
+  "vertices": 4689,
+  "triangles": 6864,
+  "parts": 19,
+  "groups": [
+   "base",
+   "brush_a",
+   "brush_b",
+   "coil",
+   "coil2",
+   "crank",
+   "crank_grip",
+   "magnet_pole_n",
+   "magnet_pole_s",
+   "shaft",
+   "slip_ring_a",
+   "slip_ring_b",
+   "terminal_a",
+   "terminal_b",
+   "yoke"
+  ],
+  "materials": [
+   "bakelite_black",
+   "blue_enamel",
+   "brass",
+   "brushed_steel",
+   "copper",
+   "iron_core",
+   "red_enamel",
+   "wood_bench"
+  ],
+  "bytes": 629974
+ },
+ {
+  "name": "spring_oscillator",
+  "file": "spring_oscillator.obj",
+  "vertices": 6395,
+  "triangles": 10680,
+  "parts": 10,
+  "groups": [
+   "base",
+   "feet",
+   "mass_block",
+   "mass_hook",
+   "ruler",
+   "spring",
+   "wall"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dark_anodized",
+   "red_enamel",
+   "rubber_mat",
+   "ruler_scale"
+  ],
+  "bytes": 936186
+ },
+ {
+  "name": "incline_plane",
+  "file": "incline_plane.obj",
+  "vertices": 2374,
+  "triangles": 3374,
+  "parts": 9,
+  "groups": [
+   "angle_knob",
+   "base",
+   "block",
+   "board",
+   "hinge",
+   "protractor",
+   "ruler",
+   "support_rod"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "friction_surface",
+   "protractor",
+   "red_enamel",
+   "ruler_scale",
+   "white_enamel",
+   "wood_bench"
+  ],
+  "bytes": 307370
+ },
+ {
+  "name": "conveyor_belt",
+  "file": "conveyor_belt.obj",
+  "vertices": 2850,
+  "triangles": 3600,
+  "parts": 15,
+  "groups": [
+   "belt_top",
+   "frame",
+   "leg",
+   "motor",
+   "motor_shaft",
+   "parcel",
+   "roller",
+   "roller_axle",
+   "speed_knob"
+  ],
+  "materials": [
+   "bakelite_black",
+   "belt_rubber",
+   "blue_enamel",
+   "brass",
+   "brushed_steel",
+   "cream_plastic",
+   "dark_anodized",
+   "white_enamel"
+  ],
+  "bytes": 351687
+ },
+ {
+  "name": "ticker_timer",
+  "file": "ticker_timer.obj",
+  "vertices": 3810,
+  "triangles": 5708,
+  "parts": 13,
+  "groups": [
+   "base",
+   "body",
+   "coil",
+   "guide_plate",
+   "needle",
+   "paper_tape",
+   "terminal_a",
+   "terminal_b",
+   "vibrating_strip"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "copper",
+   "dark_anodized",
+   "paper_tape",
+   "red_enamel",
+   "wood_bench"
+  ],
+  "bytes": 518128
+ },
+ {
+  "name": "vernier_caliper",
+  "file": "vernier_caliper.obj",
+  "vertices": 3256,
+  "triangles": 4660,
+  "parts": 11,
+  "groups": [
+   "depth_rod",
+   "fixed_jaw_lower",
+   "fixed_jaw_upper",
+   "lock_screw",
+   "main_scale",
+   "moving_jaw_lower",
+   "moving_jaw_upper",
+   "slider",
+   "thumb_roller",
+   "vernier_plate"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "dark_anodized",
+   "ruler_scale",
+   "white_enamel"
+  ],
+  "bytes": 430144
+ },
+ {
+  "name": "micrometer",
+  "file": "micrometer.obj",
+  "vertices": 2117,
+  "triangles": 2952,
+  "parts": 8,
+  "groups": [
+   "anvil",
+   "frame",
+   "insulator",
+   "ratchet",
+   "sleeve",
+   "sleeve_scale",
+   "spindle",
+   "thimble"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dark_anodized",
+   "ruler_scale"
+  ],
+  "bytes": 270548
+ },
+ {
+  "name": "prism_spectrometer",
+  "file": "prism_spectrometer.obj",
+  "vertices": 3724,
+  "triangles": 3432,
+  "parts": 48,
+  "groups": [
+   "base_disc",
+   "collimator",
+   "degree_ring",
+   "degree_ticks",
+   "feet",
+   "fine_knob",
+   "prism",
+   "prism_table",
+   "telescope"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brushed_steel",
+   "dark_anodized",
+   "lens_glass",
+   "rubber_mat",
+   "white_enamel"
+  ],
+  "bytes": 411090
+ },
+ {
+  "name": "photoelectric_tube",
+  "file": "photoelectric_tube.obj",
+  "vertices": 6105,
+  "triangles": 9690,
+  "parts": 19,
+  "groups": [
+   "anode_loop",
+   "anode_rod",
+   "cathode_plate",
+   "feet",
+   "housing",
+   "meter_window",
+   "terminal_a",
+   "terminal_b",
+   "voltage_knob",
+   "window_glass",
+   "window_ring"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "brushed_steel",
+   "copper",
+   "dark_anodized",
+   "dial_galvanometer",
+   "glass_clear",
+   "red_enamel",
+   "rubber_mat",
+   "white_enamel"
+  ],
+  "bytes": 861432
+ },
+ {
+  "name": "ripple_tank",
+  "file": "ripple_tank.obj",
+  "vertices": 6751,
+  "triangles": 10492,
+  "parts": 30,
+  "groups": [
+   "barrier_a",
+   "barrier_b",
+   "dip_ball",
+   "dip_rod",
+   "freq_knob",
+   "leg",
+   "motor",
+   "tank_frame",
+   "vibrator_bar",
+   "water_surface"
+  ],
+  "materials": [
+   "bakelite_black",
+   "blue_enamel",
+   "brushed_steel",
+   "cream_plastic",
+   "dark_anodized",
+   "red_enamel",
+   "white_enamel"
+  ],
+  "bytes": 948588
+ }
+]

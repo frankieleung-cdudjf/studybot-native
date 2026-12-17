@@ -792,9 +792,9 @@ struct PhysSceneCanvas: UIViewRepresentable {
         let view = SCNView(frame: .zero)
         view.delegate = context.coordinator
         view.rendersContinuously = continuousRendering
-        // 降档明说：60fps 封顶 + MSAA 2x 封顶（防发烫，化境红线）
-        view.preferredFramesPerSecond = 60
-        view.antialiasingMode = .multisampling2X
+        // 降档明说：线A均衡档 60fps 封顶 + MSAA 2x（防发烫，化境红线）；
+        // 高清资产全量随包不缩水，降的只是运行时采样/阴影档位。
+        PhysHD.applyQuality(.balanced, to: view)
         view.isJitteringEnabled = false
         view.autoenablesDefaultLighting = false
         view.allowsCameraControl = false   // 自研相机，yaw 无钳制
@@ -1146,26 +1146,23 @@ final class PhysSceneCoordinator: NSObject,
     // MARK: 舞台（深蓝展厅 + 反射地面 + 机械键盘质感展台）
 
     private func buildStage() {
-        scene.background.contents = PhysTextures.stageBackground
-        scene.lightingEnvironment.contents = PhysTextures.environment
-        scene.lightingEnvironment.intensity = 0.8
-        scene.fogColor = physColor(0x0A1E3A)
-        scene.fogStartDistance = 18
-        scene.fogEndDistance = 42
+        // 线A舞台：高清展厅背景 + IBL（资产缺失才回退程序纹理，不白屏）
+        if PhysHD.texture("stage_backdrop_albedo") != nil {
+            PhysHD.applyStage(to: scene)
+        } else {
+            scene.background.contents = PhysTextures.stageBackground
+            scene.lightingEnvironment.contents = PhysTextures.environment
+            scene.lightingEnvironment.intensity = 0.8
+            scene.fogColor = physColor(0x0A1E3A)
+            scene.fogStartDistance = 18
+            scene.fogEndDistance = 42
+        }
 
         let camera = SCNCamera()
         camera.fieldOfView = 40
         camera.zNear = 0.1
         camera.zFar = 90
-        camera.wantsHDR = true
-        camera.exposureOffset = -0.22
-        camera.minimumExposure = -0.7
-        camera.maximumExposure = 0.3   // 封顶防白曝光（化境教训）
-        camera.bloomIntensity = 0.32
-        camera.bloomThreshold = 0.85   // 只让自发光轨迹起辉
-        camera.bloomBlurRadius = 6
-        camera.vignettingIntensity = 0.38
-        camera.vignettingPower = 0.6
+        PhysHD.applyExposureGuard(to: camera)   // 曝光封顶防白曝光
         cameraNode.camera = camera
         scene.rootNode.addChildNode(cameraNode)
 
@@ -1194,11 +1191,8 @@ final class PhysSceneCoordinator: NSObject,
         floor.reflectivity = 0.22
         floor.reflectionFalloffStart = 0
         floor.reflectionFalloffEnd = 6
-        let floorMat = SCNMaterial()
-        floorMat.lightingModel = .physicallyBased
-        floorMat.diffuse.contents = physColor(0x0B1D38)
-        floorMat.roughness.contents = CGFloat(0.32)
-        floorMat.metalness.contents = CGFloat(0.25)
+        let floorMat = PhysMat.hd("dark_anodized")
+            ?? PhysMat.pbr(0x0B1D38, roughness: 0.32, metalness: 0.25)
         floor.firstMaterial = floorMat
         let floorNode = SCNNode(geometry: floor)
         floorNode.position = SCNVector3(0, -2.22, 0)
@@ -1208,15 +1202,16 @@ final class PhysSceneCoordinator: NSObject,
         let stage = SCNNode()
         let topGeo = SCNBox(width: 10, height: 0.38, length: 6.8,
                             chamferRadius: 0.09)
-        topGeo.firstMaterial = PhysMat.pbr(
-            0x16345E, roughness: 0.36, metalness: 0.38)
+        // 展台台面走线A深蓝阳极氧化 PBR（对齐化境机械键盘质感）
+        topGeo.firstMaterial = PhysMat.hd("dark_anodized")
+            ?? PhysMat.pbr(0x16345E, roughness: 0.36, metalness: 0.38)
         let top = SCNNode(geometry: topGeo)
         top.position = SCNVector3(0, -2.03, 0)
         stage.addChildNode(top)
         let skirtGeo = SCNBox(width: 10.5, height: 0.22, length: 7.3,
                               chamferRadius: 0.08)
-        skirtGeo.firstMaterial = PhysMat.pbr(
-            0x0C2142, roughness: 0.45, metalness: 0.45)
+        skirtGeo.firstMaterial = PhysMat.hd("rubber_mat")
+            ?? PhysMat.pbr(0x0C2142, roughness: 0.45, metalness: 0.45)
         let skirt = SCNNode(geometry: skirtGeo)
         skirt.position = SCNVector3(0, -2.28, 0)
         stage.addChildNode(skirt)
@@ -1353,6 +1348,13 @@ func physOrientY(_ node: SCNNode, _ dir: SCNVector3) {
 enum PhysMat {
     private static var cache: [String: SCNMaterial] = [:]
 
+    /// 线A高清 PBR 材质（四图齐全）；资产缺失返回 nil 走程序回退，
+    /// 绝不以中性灰冒充高清材质（missingAssets 闸门另行核对）。
+    static func hd(_ name: String) -> SCNMaterial? {
+        guard PhysHD.texture(name + "_albedo") != nil else { return nil }
+        return PhysHD.material(name)
+    }
+
     static func pbr(_ hex: UInt32, roughness: CGFloat = 0.42,
                     metalness: CGFloat = 0.1,
                     alpha: CGFloat = 1) -> SCNMaterial {
@@ -1401,6 +1403,8 @@ enum PhysMat {
     /// 玻璃：低粗糙 + 半透明 + 单面剔除，避免双面叠加发白成实心柱
     static func glass(_ hex: UInt32 = 0xBFE6F5,
                       alpha: CGFloat = 0.20) -> SCNMaterial {
+        // 线A玻璃/透镜透明特例（单面剔除防发白）；带色玻璃仍走程序版
+        if hex == 0xBFE6F5, let m = hd("glass_clear") { return m }
         let key = "glass\(hex)-\(alpha)"
         if let m = cache[key] { return m }
         let m = SCNMaterial()
@@ -1417,6 +1421,7 @@ enum PhysMat {
     }
 
     static func wood() -> SCNMaterial {
+        if let m = hd("wood_bench") { return m }
         if let m = cache["wood"] { return m }
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
@@ -1433,21 +1438,48 @@ enum PhysMat {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
         m.diffuse.contents = physColor(hex)
-        m.roughness.contents = PhysTextures.brushedRoughness
-        m.metalness.contents = CGFloat(0.92)
+        // 线A拉丝钢粗糙度/法线/金属度图（色调仍按场景 hex）
+        m.roughness.contents = PhysHD.texture("brushed_steel_roughness")
+            ?? PhysTextures.brushedRoughness
+        if let n = PhysHD.texture("brushed_steel_normal") {
+            m.normal.contents = n
+        }
+        if let mt = PhysHD.texture("brushed_steel_metalness") {
+            m.metalness.contents = mt
+        } else {
+            m.metalness.contents = CGFloat(0.92)
+        }
         cache[key] = m
         return m
     }
 
-    // 常用器材材质
-    static var steel: SCNMaterial { brushed(0xC7D2DE) }
-    static var darkMetal: SCNMaterial { pbr(0x2B3648, roughness: 0.38, metalness: 0.85) }
-    static var copper: SCNMaterial { pbr(0xC47B4A, roughness: 0.30, metalness: 0.95) }
-    static var brass: SCNMaterial { pbr(0xD9A441, roughness: 0.28, metalness: 0.95) }
-    static var rubber: SCNMaterial { pbr(0x1C2129, roughness: 0.9, metalness: 0) }
-    static var whitePlastic: SCNMaterial { pbr(0xEEF2F6, roughness: 0.35, metalness: 0.05) }
-    static var redPlastic: SCNMaterial { pbr(0xD63A2F, roughness: 0.38, metalness: 0.05) }
-    static var bluePlastic: SCNMaterial { pbr(0x2563EB, roughness: 0.38, metalness: 0.05) }
+    // 常用器材材质（线A高清 PBR 优先，缺失回退程序标量 PBR）
+    static var steel: SCNMaterial {
+        hd("brushed_steel") ?? brushed(0xC7D2DE)
+    }
+    static var darkMetal: SCNMaterial {
+        hd("dark_anodized")
+            ?? pbr(0x2B3648, roughness: 0.38, metalness: 0.85)
+    }
+    static var copper: SCNMaterial {
+        hd("copper") ?? pbr(0xC47B4A, roughness: 0.30, metalness: 0.95)
+    }
+    static var brass: SCNMaterial {
+        hd("brass") ?? pbr(0xD9A441, roughness: 0.28, metalness: 0.95)
+    }
+    static var rubber: SCNMaterial {
+        hd("rubber_mat") ?? pbr(0x1C2129, roughness: 0.9, metalness: 0)
+    }
+    static var whitePlastic: SCNMaterial {
+        hd("white_enamel")
+            ?? pbr(0xEEF2F6, roughness: 0.35, metalness: 0.05)
+    }
+    static var redPlastic: SCNMaterial {
+        hd("red_enamel") ?? pbr(0xD63A2F, roughness: 0.38, metalness: 0.05)
+    }
+    static var bluePlastic: SCNMaterial {
+        hd("blue_enamel") ?? pbr(0x2563EB, roughness: 0.38, metalness: 0.05)
+    }
 }
 
 enum PhysTextures {
@@ -1463,8 +1495,11 @@ enum PhysTextures {
         return img
     }
 
-    /// 深海蓝渐变舞台背景
+    /// 深海蓝渐变舞台背景（线A高清展厅图优先）
     static var stageBackground: UIImage {
+        if let img = PhysHD.texture("stage_backdrop_albedo") {
+            return img
+        }
         make("bg", CGSize(width: 512, height: 512)) { cg, size in
             let colors = [physColor(0x0D2B52).cgColor,
                           physColor(0x071426).cgColor,
@@ -1477,8 +1512,11 @@ enum PhysTextures {
         }
     }
 
-    /// 程序 IBL 环境图：暗蓝天 + 暖色地平线 + 窗光条，金属反射有内容
+    /// IBL 环境图（线A等距柱状高清图优先，程序图回退）
     static var environment: UIImage {
+        if let img = PhysHD.texture("environment_ibl_albedo") {
+            return img
+        }
         make("env", CGSize(width: 512, height: 256)) { cg, size in
             let colors = [physColor(0x274B78).cgColor,
                           physColor(0x8FB6D9).cgColor,
@@ -1512,8 +1550,11 @@ enum PhysTextures {
         }
     }
 
-    /// 木纹：底色 + 正弦年轮条纹 + 噪点斑
+    /// 木纹（线A wood_bench 高清图优先，程序年轮回退）
     static var wood: UIImage {
+        if let img = PhysHD.texture("wood_bench_albedo") {
+            return img
+        }
         make("wood", CGSize(width: 256, height: 256)) { cg, size in
             cg.setFillColor(physColor(0x9A6B3F).cgColor)
             cg.fill(CGRect(origin: .zero, size: size))
@@ -1538,8 +1579,11 @@ enum PhysTextures {
         }
     }
 
-    /// 拉丝金属粗糙度图（灰度横纹）
+    /// 拉丝金属粗糙度图（线A高清图优先，程序横纹回退）
     static var brushedRoughness: UIImage {
+        if let img = PhysHD.texture("brushed_steel_roughness") {
+            return img
+        }
         make("brush", CGSize(width: 256, height: 256)) { cg, size in
             cg.setFillColor(UIColor(white: 0.34, alpha: 1).cgColor)
             cg.fill(CGRect(origin: .zero, size: size))
@@ -1613,8 +1657,12 @@ enum PhysTextures {
         return img
     }
 
-    /// 行星表面（程序大陆斑块）
+    /// 行星表面（地球走线A earth 高清四图之 albedo，风格化大陆如实标注；
+    /// 其它色行星走程序大陆斑块）
     static func planet(_ hex: UInt32) -> UIImage {
+        if hex == 0x1B5FA8, let img = PhysHD.texture("earth_albedo") {
+            return img
+        }
         make("planet\(hex)", CGSize(width: 512, height: 256)) { cg, size in
             cg.setFillColor(physColor(hex).cgColor)
             cg.fill(CGRect(origin: .zero, size: size))
@@ -1670,6 +1718,24 @@ final class PhysBuilder {
     @discardableResult
     func add(_ node: SCNNode, to parent: SCNNode? = nil) -> SCNNode {
         (parent ?? root).addChildNode(node)
+        return node
+    }
+
+    /// 线A逐件建模器材（OBJ 原型克隆，共享几何/高清 PBR 材质）。
+    /// 模型原点在底座中心、y=0 为底面；pos 为底座落点（展台面 y=-1.84）。
+    /// 资产缺失返回 nil，调用方保留程序器材兜底，不空屏不崩。
+    @discardableResult
+    func hdModel(_ name: String, at pos: SCNVector3,
+                 scale: Double = 0.6, rotY: Double = 0,
+                 hide: [String] = []) -> SCNNode? {
+        guard let node = PhysHD.modelNode(name) else { return nil }
+        node.position = pos
+        node.scale = SCNVector3(Float(scale), Float(scale), Float(scale))
+        node.eulerAngles = pv(0, rotY, 0)
+        if !hide.isEmpty {
+            PhysHD.hideGroups(in: node, names: hide)
+        }
+        add(node)
         return node
     }
 
@@ -1926,9 +1992,50 @@ final class PhysBuilder {
         }
     }
 
-    /// 圆形电表：表壳/表盘/刻度/指针（返回指针节点，tick 转 z 角）
+    /// 电表：线A逐件建模电流表/电压表/灵敏电流计优先（表盘刻度高清图、
+    /// 玻璃罩、接线柱、滚花提手俱全），指针按 group 名 needle 以表盘
+    /// 中心为枢轴驱动；资产缺失回退程序圆表。返回指针枢轴节点，
+    /// tick 转 z 角的既有约定不变（0=指向上，+z 逆时针）。
     func gauge(at pos: SCNVector3, radius: Double, unit: String,
                label: String) -> SCNNode {
+        let modelName = (unit.contains("μA") || unit.contains("µA")
+                         || label.contains("灵敏"))
+            ? "galvanometer"
+            : (unit.hasPrefix("V") ? "voltmeter" : "ammeter")
+        if let meter = PhysHD.modelNode(modelName) {
+            // 表盘直径 1.34 模型单位 → 缩放使表盘半径≈radius，
+            // 表盘中心 (0,1.18,0.49) 对齐 pos（导线/标签位置不变）
+            let scale = radius * 2 / 1.34
+            meter.scale = SCNVector3(Float(scale), Float(scale),
+                                     Float(scale))
+            meter.position = pv(Double(pos.x),
+                                Double(pos.y) - 1.18 * scale,
+                                Double(pos.z) - 0.49 * scale)
+            add(meter)
+            // 悬空表下加支柱落到展台面（实验室自动化叙事，无大手）
+            let baseY = Double(meter.position.y)
+            if baseY > -1.80 {
+                _ = rod(from: pv(Double(pos.x), baseY + 0.02,
+                                 Double(pos.z) - 0.25),
+                        to: pv(Double(pos.x), -1.84,
+                               Double(pos.z) - 0.25),
+                        r: 0.035, PhysMat.darkMetal)
+                _ = box(0.55, 0.07, 0.45, PhysMat.darkMetal,
+                        at: pv(Double(pos.x), -1.80,
+                               Double(pos.z) - 0.25))
+            }
+            lab(unit, at: pvAdd(pos, pv(0, -radius * 0.62, 0.30)),
+                hex: 0xFFE066, scale: 0.75)
+            lab(label, at: pvAdd(pos, pv(0, radius + 0.55, 0)),
+                hex: 0xE8F4FF, scale: 0.85)
+            if let needle = PhysHD.pivotGroup(
+                in: meter, names: ["needle"],
+                pivot: SCNVector3(0, 1.18, 0.52)) {
+                return needle
+            }
+            // needle group 缺失（资产异常）：静态表 + 隐形枢轴兜底不崩
+            return SCNNode()
+        }
         let group = SCNNode()
         group.position = pos
         _ = cyl(radius, 0.16, PhysMat.darkMetal, at: pv(0, 0, 0),
@@ -2284,6 +2391,9 @@ enum PhysScenes {
                     pos, pvScale(pvNorm(d), 1.55))
             }
         }
+        // 线A斜面器材（右后：量角器/摩擦面/滑块逐件建模）
+        b.hdModel("incline_plane", at: pv(3.55, -1.84, -2.0),
+                  scale: 0.55, rotY: -0.35)
         b.lab("m=\(physFmt(m, 1))kg  μ=\(physFmt(mu, 2))",
               at: pv(-3.4, 2.25, 0), hex: 0xA5D8FF)
         b.lab(slide ? "a=\(physFmt(a)) m/s² 加速下滑" : "静止：tanθ ≤ μ",
@@ -2431,6 +2541,10 @@ enum PhysScenes {
         func cartX(_ t: Double) -> Double {
             x0 + (v0 * t + 0.5 * a * t * t) * sx
         }
+        // 线A器材台（后排）：气垫导轨+小车+光电门 / 打点计时器
+        b.hdModel("air_track_cart", at: pv(0.4, -1.84, -2.1), scale: 0.62)
+        b.hdModel("ticker_timer", at: pv(-3.9, -1.84, -1.9),
+                  scale: 0.5, rotY: 0.3)
         // 轨道 + 打点计时器 + 纸带
         b.box(8.6, 0.14, 0.9, PhysMat.darkMetal, at: pv(0, trackY - 0.28, 0.7))
         for i in 0...16 {
@@ -2865,6 +2979,8 @@ enum PhysScenes {
         let v1p = ((m1 - e * m2) * v1 + (1 + e) * m2 * v2) / (m1 + m2)
         let v2p = ((m2 - e * m1) * v2 + (1 + e) * m1 * v1) / (m1 + m2)
         let trackY = -1.25
+        // 线A气垫导轨器材（后排：小车/挡光片/光电门逐件建模）
+        b.hdModel("air_track_cart", at: pv(0, -1.84, -2.15), scale: 0.64)
         b.box(9.2, 0.16, 1.0, PhysMat.darkMetal, at: pv(0, trackY - 0.35, 0))
         b.box(9.2, 0.05, 0.12, PhysMat.steel, at: pv(0, trackY - 0.24, 0.32))
         b.box(9.2, 0.05, 0.12, PhysMat.steel, at: pv(0, trackY - 0.24, -0.32))
@@ -3053,8 +3169,23 @@ enum PhysScenes {
                          title: b.micro ? "投影 x-t 图像" : "摆角 θ-t 图像",
                          xLabel: "t", yLabel: b.micro ? "x" : "θ",
                          curve: curve, hex: 0xFFD43B)
+        // 线A测量器材（前排两侧）：游标卡尺测摆球直径 / 螺旋测微器
+        b.hdModel("vernier_caliper", at: pv(-4.05, -1.84, 1.75),
+                  scale: 0.45, rotY: 0.55)
+        b.hdModel("micrometer", at: pv(4.25, -1.84, 1.65),
+                  scale: 0.45, rotY: -0.55)
+        // 线A单摆台器材（后排右侧）：摆球/摆线 group 绕悬点同步摆
+        var hdBob: SCNNode?
+        if let stand = b.hdModel("pendulum_stand",
+                                 at: pv(4.15, -1.84, -1.85),
+                                 scale: 0.6, rotY: -0.3) {
+            hdBob = PhysHD.pivotGroup(
+                in: stand, names: ["bob", "bob_hook", "string"],
+                pivot: SCNVector3(0.75, 3.48, 0))
+        }
         b.tick { t, _ in
             let theta = th0 * sin(omega * t)
+            hdBob?.eulerAngles.z = Float(theta)
             let pos = pv(pivotX + lv * sin(theta),
                          pivotY - lv * cos(theta), 0)
             bob.position = pos
@@ -3190,8 +3321,16 @@ extension PhysScenes {
             b.lab("微观：分子热振动（宏观振动叠加其上）",
                   at: pv(eqX, trackY + 1.35, 0.95), hex: 0xA5D8FF, scale: 0.9)
         }
+        // 线A弹簧振子器材（后排）：滑块 group 随振子位移同步
+        var hdMass: SCNNode?
+        if let osc = b.hdModel("spring_oscillator",
+                               at: pv(-0.4, -1.84, -2.15), scale: 0.62) {
+            hdMass = PhysHD.groupContainer(
+                in: osc, names: ["mass_block", "mass_hook"])
+        }
         b.tick { t, _ in
             let x = ampV * cos(omega * t * 0.8)
+            hdMass?.position.x = Float(x * 0.55)
             let bx = eqX + x
             block.position.x = Float(bx)
             springGroup.scale.x = Float((bx - 0.45 + 3.7) / restLen)
@@ -3225,6 +3364,9 @@ extension PhysScenes {
         let xStart = -4.2, dx = 8.4 / Double(n - 1)
         let baseY = 0.15
         let ampV = amp * 2.6
+        // 线A水波盘器材（右后）
+        b.hdModel("ripple_tank", at: pv(3.6, -1.84, -2.05),
+                  scale: 0.55, rotY: -0.35)
         // 波源振动器
         b.box(0.5, 1.6, 0.8, PhysMat.darkMetal, at: pv(xStart - 0.55, baseY, 0))
         let driver = b.sphere(0.2, PhysMat.glow(0xFFD43B),
@@ -3741,6 +3883,21 @@ extension PhysScenes {
                  PhysMat.glow(0x4DABF7, alpha: 0.85))
         b.dashed(from: pv(-3.3, -1.35, 0.2), to: pv(0.85, -1.15, 0.55),
                  PhysMat.glow(0x4DABF7, alpha: 0.85))
+        // 线A器材台（后排）：学生电源 + 滑动变阻器，滑片 group 随 R 移动
+        b.hdModel("power_supply", at: pv(-3.35, -1.84, -2.05),
+                  scale: 0.62, rotY: 0.18)
+        if let rheo = b.hdModel("sliding_rheostat",
+                                at: pv(0.1, -1.84, -2.15), scale: 0.58) {
+            if let slider = PhysHD.groupContainer(
+                in: rheo,
+                names: ["slider_block", "slider_contact",
+                        "slider_grip", "terminal_slider"]) {
+                slider.position.x = Float(
+                    -0.85 + sliderFrac * 1.7 - 0.35)
+            }
+        }
+        b.hdModel("resistance_box", at: pv(-1.15, -1.84, -2.2),
+                  scale: 0.5, rotY: -0.15)
         needleA.eulerAngles.z = Float(
             Double.pi * 0.75 - physClamp(current / 3, 0, 1) * Double.pi * 1.5)
         needleV.eulerAngles.z = Float(
@@ -3840,6 +3997,17 @@ extension PhysScenes {
                 pv(rightX, -1.45, 0), pv(3.15, -1.45, 0),
                 pv(3.15, -1.4, 0)],
                r: 0.04, PhysMat.copper, joints: false)
+        // 线A平行板电容器器材（后排左侧），动极板 group 随板距 d 移动
+        if let capModel = b.hdModel("capacitor_plates",
+                                    at: pv(-3.55, -1.84, -2.0),
+                                    scale: 0.58, rotY: 0.25) {
+            if let moving = PhysHD.groupContainer(
+                in: capModel,
+                names: ["moving_plate", "moving_post", "slider"]) {
+                moving.position.x = Float(
+                    physClamp((dist - 2) * 0.22, -0.35, 0.55))
+            }
+        }
         let needle = b.gauge(at: pv(1.65, 2.15, 0.3), radius: 0.42,
                              unit: "mA", label: "充电电流")
         // 充电 i-t 指数衰减图像同步
@@ -3910,6 +4078,11 @@ extension PhysScenes {
             return
         }
         let dV = 1.7 + dist * 1.5
+        // 线A器材台（后排）：平行板电容器 + 学生电源
+        b.hdModel("capacitor_plates", at: pv(-3.6, -1.84, -2.1),
+                  scale: 0.55, rotY: 0.3)
+        b.hdModel("power_supply", at: pv(3.6, -1.84, -2.1),
+                  scale: 0.55, rotY: -0.3)
         let charges: [(pos: SCNVector3, sign: Double)] = [
             (pv(-dV / 2, 0.15, 0), 1),
             (pv(dV / 2, 0.15, 0), mode == 0 ? -1 : 1),
@@ -4167,6 +4340,11 @@ extension PhysScenes {
         let pitch = b.p("pitch", 90) * Double.pi / 180
         let rPhys = v * 1e6 * sin(pitch) / (qm * 1e7 * B)
         let rv = physClamp(0.65 + rPhys * 2.4, 0.7, 2.0)
+        // 线A条形磁铁 + 螺线管器材（后排，N 红 S 蓝磁极贴图）
+        b.hdModel("bar_magnet", at: pv(-3.4, -1.84, -2.15),
+                  scale: 0.65, rotY: 0.35)
+        b.hdModel("solenoid_coil", at: pv(3.5, -1.84, -2.15),
+                  scale: 0.55, rotY: -0.3)
         // 匀强磁场区域（半透明体积 + 边框 + × 标记阵列，B 向里）
         b.box(6.4, 3.9, 3.4, PhysMat.glow(0x1D4ED8, alpha: 0.07),
               at: pv(0, 0.1, 0), chamfer: 0.05)
@@ -4236,11 +4414,15 @@ extension PhysScenes {
     }
 
     static func barMagnet(_ b: PhysBuilder) {
-        // 条形磁铁 + 磁感线（偶极子场数值积分）+ 小磁针
-        b.box(1.7, 0.62, 0.62, PhysMat.redPlastic, at: pv(0.85, 0.1, 0),
-              chamfer: 0.05)
-        b.box(1.7, 0.62, 0.62, PhysMat.bluePlastic, at: pv(-0.85, 0.1, 0),
-              chamfer: 0.05)
+        // 条形磁铁（线A逐件建模，磁极贴图左红 N 右蓝 S，rotY π 使
+        // N 极朝 +x 与磁感线/标签一致）+ 磁感线（偶极子场数值积分）
+        if b.hdModel("bar_magnet", at: pv(0, -0.37, 0), scale: 1.35,
+                     rotY: Double.pi) == nil {
+            b.box(1.7, 0.62, 0.62, PhysMat.redPlastic,
+                  at: pv(0.85, 0.1, 0), chamfer: 0.05)
+            b.box(1.7, 0.62, 0.62, PhysMat.bluePlastic,
+                  at: pv(-0.85, 0.1, 0), chamfer: 0.05)
+        }
         b.lab("N", at: pv(1.35, 0.1, 0.55), hex: 0xFFFFFF, scale: 1.2)
         b.lab("S", at: pv(-1.35, 0.1, 0.55), hex: 0xFFFFFF, scale: 1.2)
         b.lab("磁感线：外部 N → S，内部 S → N，闭合曲线",
@@ -4441,6 +4623,10 @@ extension PhysScenes {
                              r: 0.018, PhysMat.glow(0x22D3EE, alpha: 0.8))
             fieldLines.append(line)
         }
+        // 线A器材台（后排）：螺线管（26 匝铜绕组）+ 条形磁铁
+        b.hdModel("solenoid_coil", at: pv(1.35, -1.84, -2.1), scale: 0.62)
+        b.hdModel("bar_magnet", at: pv(-2.7, -1.84, -2.15),
+                  scale: 0.6, rotY: 0.3)
         // 灵敏电流计 + 导线
         let needle = b.gauge(at: pv(1.35, -1.05, 0.75), radius: 0.5,
                              unit: "μA", label: "灵敏电流计")
@@ -4626,9 +4812,21 @@ extension PhysScenes {
         }
         let coilLen = max(coilCum.last ?? 1, 0.1)
         let omega = 2 * Double.pi * freq * 0.8
+        // 线A手摇发电机器材（右前）：线圈/转轴/摇柄 group 绕转轴同步转
+        var hdGenCoil: SCNNode?
+        if let gen = b.hdModel("generator_model",
+                               at: pv(3.45, -1.84, 1.05),
+                               scale: 0.55, rotY: -0.55) {
+            hdGenCoil = PhysHD.pivotGroup(
+                in: gen,
+                names: ["coil", "coil2", "shaft", "slip_ring_a",
+                        "slip_ring_b", "crank", "crank_grip"],
+                pivot: SCNVector3(0, 1.12, 0))
+        }
         b.tick { t, _ in
             let theta = omega * t
             coilGroup.eulerAngles.y = Float(theta)
+            hdGenCoil?.eulerAngles.z = Float(theta)
             labNormal.position = pv(-1.0 + 1.55 * cos(theta), 0.35,
                                     -1.55 * sin(theta))
             let eNow = em * sin(theta)
@@ -4707,6 +4905,11 @@ extension PhysScenes {
         b.flow(path: fluxPath, count: b.micro ? 34 : 18, speed: 1.6,
                hex: 0x22D3EE, r: 0.065)
         b.lab("交变磁通 Φ", at: pv(0, 0.15, 0.85), hex: 0x22D3EE, scale: 0.95)
+        // 线A器材台（后排）：叠片铁芯变压器 + 示波器
+        b.hdModel("transformer_core", at: pv(0, -1.84, -2.25),
+                  scale: 0.66)
+        b.hdModel("oscilloscope", at: pv(-3.85, -1.84, -1.95),
+                  scale: 0.46, rotY: 0.35)
         // 输入交流源 + 输出灯泡 + 电压柱
         b.box(0.9, 0.9, 0.7, PhysMat.bluePlastic, at: pv(-3.7, -0.6, 0.6),
               chamfer: 0.08)
@@ -4757,6 +4960,11 @@ extension PhysScenes {
         let lensX = 0.4
         let objX = lensX - u * scale
         let axisY = -0.35
+        // 线A透镜光具座器材（后排：蜡烛/透镜环/光屏逐件建模）
+        b.hdModel("optical_bench_lens", at: pv(0, -1.84, -2.15),
+                  scale: 0.64)
+        b.hdModel("prism_spectrometer", at: pv(3.9, -1.84, -2.0),
+                  scale: 0.42, rotY: -0.4)
         // 光具座导轨 + 刻度
         b.box(9.2, 0.16, 0.9, PhysMat.darkMetal, at: pv(0, -1.68, 0))
         for i in 0...18 {
@@ -4866,6 +5074,9 @@ extension PhysScenes {
         let lambda = b.p("lambda", 550), d = b.p("d", 0.25)
         let L = b.p("L", 1)
         let dxMm = L * lambda / (d * 1000)
+        // 线A双缝光具座器材（后排：激光器/双缝板/光屏逐件建模）
+        b.hdModel("double_slit_bench", at: pv(0, -1.84, -2.15),
+                  scale: 0.64)
         // 激光器 + 光束
         let laserHex: UInt32 = lambda < 480 ? 0x4DABF7
             : (lambda < 580 ? 0x51CF66 : 0xFF6B6B)
@@ -5094,6 +5305,9 @@ extension PhysScenes {
                                lightHex: lightHex, emits: emits)
             return
         }
+        // 线A光电管器材（后排左侧）
+        b.hdModel("photoelectric_tube", at: pv(-3.3, -1.84, -2.0),
+                  scale: 0.6, rotY: 0.3)
         // 真空管 + 阴极板 + 阳极
         b.cyl(1.25, 4.6, PhysMat.glass(0xBFE6F5, alpha: 0.13),
               at: pv(-0.7, 0.35, 0), rot: pv(0, 0, Double.pi / 2))

@@ -1016,8 +1016,8 @@ struct PhysBenchSceneView: UIViewRepresentable {
         let view = SCNView(frame: .zero)
         view.delegate = context.coordinator
         view.rendersContinuously = true
-        view.preferredFramesPerSecond = 60   // 封顶防发烫（明说）
-        view.antialiasingMode = .multisampling4X
+        // 线A高清档：60fps 封顶 + MSAA 4X（DIY 台面近景，防发烫明说）
+        PhysHD.applyQuality(.high, to: view)
         view.autoenablesDefaultLighting = false
         view.allowsCameraControl = false     // 自研相机，yaw 无钳制
         view.backgroundColor = physColor(0x071426)
@@ -1154,26 +1154,23 @@ final class PhysBenchCoordinator: NSObject,
     }
 
     private func buildStage() {
-        scene.background.contents = PhysTextures.stageBackground
-        scene.lightingEnvironment.contents = PhysTextures.environment
-        scene.lightingEnvironment.intensity = 0.8
-        scene.fogColor = physColor(0x0A1E3A)
-        scene.fogStartDistance = 18
-        scene.fogEndDistance = 42
+        // 线A舞台：高清展厅背景 + IBL（缺失回退程序纹理）
+        if PhysHD.texture("stage_backdrop_albedo") != nil {
+            PhysHD.applyStage(to: scene)
+        } else {
+            scene.background.contents = PhysTextures.stageBackground
+            scene.lightingEnvironment.contents = PhysTextures.environment
+            scene.lightingEnvironment.intensity = 0.8
+            scene.fogColor = physColor(0x0A1E3A)
+            scene.fogStartDistance = 18
+            scene.fogEndDistance = 42
+        }
 
         let camera = SCNCamera()
         camera.fieldOfView = 40
         camera.zNear = 0.1
         camera.zFar = 90
-        camera.wantsHDR = true
-        camera.exposureOffset = -0.22
-        camera.minimumExposure = -0.7
-        camera.maximumExposure = 0.3   // 封顶防白曝光
-        camera.bloomIntensity = 0.32
-        camera.bloomThreshold = 0.85
-        camera.bloomBlurRadius = 6
-        camera.vignettingIntensity = 0.38
-        camera.vignettingPower = 0.6
+        PhysHD.applyExposureGuard(to: camera)
         cameraNode.camera = camera
         scene.rootNode.addChildNode(cameraNode)
 
@@ -1190,11 +1187,8 @@ final class PhysBenchCoordinator: NSObject,
         floor.reflectivity = 0.22
         floor.reflectionFalloffStart = 0
         floor.reflectionFalloffEnd = 6
-        let floorMat = SCNMaterial()
-        floorMat.lightingModel = .physicallyBased
-        floorMat.diffuse.contents = physColor(0x0B1D38)
-        floorMat.roughness.contents = CGFloat(0.32)
-        floorMat.metalness.contents = CGFloat(0.25)
+        let floorMat = PhysMat.hd("dark_anodized")
+            ?? PhysMat.pbr(0x0B1D38, roughness: 0.32, metalness: 0.25)
         floor.firstMaterial = floorMat
         let floorNode = SCNNode(geometry: floor)
         floorNode.position = SCNVector3(0, -2.22, 0)

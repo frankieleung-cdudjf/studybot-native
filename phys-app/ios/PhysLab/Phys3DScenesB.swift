@@ -765,6 +765,12 @@ extension PhysScenes {
         let rope = b.rod(from: pv(0.4, -1.54, 0), to: pv(4.1, -0.9, 0),
                          r: 0.025, PhysMat.steel)
         let arrowF = b.dynArrow(hex: 0xFFD43B)
+        // 线A传送带器材（后排）：包裹 group 与物块同步平移
+        var hdParcel: SCNNode?
+        if let belt = b.hdModel("conveyor_belt",
+                                at: pv(0, -1.84, -2.2), scale: 0.66) {
+            hdParcel = PhysHD.groupContainer(in: belt, names: ["parcel"])
+        }
         let arrowFric = b.dynArrow(hex: 0x51CF66)
         let labFric = b.lab("摩擦力（动力）", at: pv(0, 0, 0),
                             hex: 0x51CF66, scale: 0.85)
@@ -941,6 +947,8 @@ extension PhysScenes {
                 ? v0 * tt + 0.5 * (vb > v0 ? a : -a) * tt * tt
                 : (v0 + vb) / 2 * tSync + vb * (tt - tSync)
             block.position.x = Float(physClamp(-2.8 + dx * 0.55, -3.6, 3.4))
+            hdParcel?.position.x = Float(
+                physClamp(dx * 0.8, 0, 2.6))
             let synced = tt >= tSync
             b.setArrow(arrowFric,
                        from: pv(Double(block.position.x), -0.1, 0),
@@ -2030,6 +2038,21 @@ extension PhysScenes {
             }
             return
         }
+        // 线A器材台（后排）：学生电源 + 电阻箱 + 滑动变阻器
+        b.hdModel("power_supply", at: pv(-3.7, -1.84, -2.15),
+                  scale: 0.6, rotY: 0.2)
+        b.hdModel("resistance_box", at: pv(-1.15, -1.84, -2.25),
+                  scale: 0.55)
+        if let rheo = b.hdModel("sliding_rheostat",
+                                at: pv(1.15, -1.84, -2.25), scale: 0.52) {
+            if let slider = PhysHD.groupContainer(
+                in: rheo,
+                names: ["slider_block", "slider_contact",
+                        "slider_grip", "terminal_slider"]) {
+                slider.position.x = Float(
+                    -0.85 + physClamp(R / 50, 0, 1) * 1.7 - 0.35)
+            }
+        }
         // 宏观：电池组 + 滑变 + 双表 + U-I 描点图
         b.box(1.25, 0.95, 0.85, PhysMat.darkMetal, at: pv(-3.7, -1.25, 0))
         b.cyl(0.09, 0.3, PhysMat.copper, at: pv(-3.95, -0.65, 0))
@@ -2083,6 +2106,11 @@ extension PhysScenes {
         let x = isCap ? 1 / (2 * Double.pi * f * val * 1e-6)
                       : 2 * Double.pi * f * val * 1e-3
         let current = U / max(x, 0.01)
+        // 线A器材台（后排）：电容器极板 / 螺线管 + 示波器
+        b.hdModel(isCap ? "capacitor_plates" : "solenoid_coil",
+                  at: pv(-1.05, -1.84, -2.2), scale: 0.6)
+        b.hdModel("oscilloscope", at: pv(3.7, -1.84, -2.05),
+                  scale: 0.48, rotY: -0.35)
         // 交流电源 + 元件 + 灯泡串联回路
         b.box(1.15, 1.0, 0.85, PhysMat.darkMetal, at: pv(-3.8, -0.85, 0))
         b.lab("交流电源 ~", at: pv(-3.8, 0.05, 0), hex: 0xFFD43B)
@@ -2218,6 +2246,9 @@ extension PhysScenes {
         let driveLen = b.p("driveLen", 1), damping = b.p("damping", 0.5)
         let g = PhysSceneCatalog.g
         let fDrive = 1 / (2 * Double.pi * sqrt(driveLen / g))
+        // 线A单摆台器材（后排右侧）
+        b.hdModel("pendulum_stand", at: pv(4.2, -1.84, -1.95),
+                  scale: 0.55, rotY: -0.35)
         // 横梁 + 驱动摆（重）+ 五个不同摆长的受迫摆
         b.box(8.8, 0.16, 0.3, PhysMat.wood(), at: pv(0, 1.85, 0))
         b.stand(x: -4.3, z: 0, height: 3.7)
@@ -2285,6 +2316,11 @@ extension PhysScenes {
         let rSens = isLight ? 20000 / (1 + s / 5)
                             : 10000 * exp(-0.04 * (s - 25))
         let uOut = U * 10000 / (rSens + 10000)
+        // 线A器材台（后排）：示波器 + 学生电源
+        b.hdModel("oscilloscope", at: pv(3.65, -1.84, -2.05),
+                  scale: 0.5, rotY: -0.35)
+        b.hdModel("power_supply", at: pv(-3.9, -1.84, -2.15),
+                  scale: 0.55, rotY: 0.3)
         // 敏感元件 + 定值电阻 + 电源 + 电压表分压回路
         if isLight {
             b.cyl(0.42, 0.25, PhysMat.glass(0xFFE066, alpha: 0.55),
@@ -2624,6 +2660,9 @@ extension PhysScenes {
     static func sceneTickerTape(_ b: PhysBuilder) {
         let a = b.p("accel", 1.5), v0 = b.p("v0", 0.4)
         let countN = b.p("countN", 5)
+        // 线A打点计时器 + 气垫导轨器材（后排）
+        b.hdModel("ticker_timer", at: pv(-1.6, -1.84, -2.15), scale: 0.62)
+        b.hdModel("air_track_cart", at: pv(2.2, -1.84, -2.2), scale: 0.55)
         // 长木板 + 小车 + 打点计时器 + 纸带
         b.box(8.8, 0.16, 1.15, PhysMat.wood(), at: pv(0, -1.45, 0))
         b.box(0.85, 0.6, 0.8, PhysMat.darkMetal, at: pv(-3.85, -0.85, 0))

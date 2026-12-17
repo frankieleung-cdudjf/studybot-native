@@ -24,7 +24,8 @@ SWIFT_FILES = [
     "DataStore.swift", "SampleData.swift", "HomeView.swift",
     "ExperimentsView.swift", "ModelsView.swift", "TopicsView.swift",
     "SearchView.swift", "ToolsView.swift", "MineView.swift",
-    "Phys3D.swift", "Phys3DScenesB.swift", "PhysDiy.swift",
+    "Phys3D.swift", "PhysHDAssets.swift", "Phys3DScenesB.swift",
+    "PhysDiy.swift",
     "PhysStepStage.swift",
     "PhysIntegration.swift",
 ]
@@ -67,6 +68,10 @@ P_ASSETS = uid("ref:Assets.xcassets")
 P_ASSETS_BUILD = uid("build:Assets.xcassets")
 P_LAUNCH = uid("ref:LaunchScreen.storyboard")
 P_LAUNCH_BUILD = uid("build:LaunchScreen.storyboard")
+# 线A高清资产：PhysXAssets 文件夹引用（蓝色文件夹，保留 Textures/Models
+# 子目录进 bundle，PhysHD 按 PhysXAssets/Textures|Models 子路径加载）
+P_HD = uid("ref:PhysXAssets")
+P_HD_BUILD = uid("build:PhysXAssets")
 
 # sanity: every referenced file must exist on disk
 missing = []
@@ -81,6 +86,10 @@ for f in ["Info.plist", "LaunchScreen.storyboard"]:
         missing.append(f)
 if not os.path.isdir(os.path.join(APP, "Assets.xcassets")):
     missing.append("Assets.xcassets")
+if not os.path.isdir(os.path.join(APP, "PhysXAssets", "Textures")):
+    missing.append("PhysXAssets/Textures")
+if not os.path.isdir(os.path.join(APP, "PhysXAssets", "Models")):
+    missing.append("PhysXAssets/Models")
 if missing:
     print("MISSING:", missing)
     sys.exit(1)
@@ -106,6 +115,7 @@ for f in RESOURCE_FILES:
     out.append(buildfile(res_builds[f], res_refs[f]))
 out.append(buildfile(P_ASSETS_BUILD, P_ASSETS))
 out.append(buildfile(P_LAUNCH_BUILD, P_LAUNCH))
+out.append(buildfile(P_HD_BUILD, P_HD))
 
 # PBXFileReference
 for f in SWIFT_FILES:
@@ -118,6 +128,9 @@ out.append(fileref(P_LAUNCH, "LaunchScreen.storyboard",
 out.append(f"\t\t{P_ASSETS} = {{isa = PBXFileReference; "
            f"lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; "
            f"path = Assets.xcassets; sourceTree = \"<group>\"; }};\n")
+out.append(f"\t\t{P_HD} = {{isa = PBXFileReference; "
+           f"lastKnownFileType = folder; name = PhysXAssets; "
+           f"path = PhysXAssets; sourceTree = \"<group>\"; }};\n")
 out.append(f"\t\t{P_APP_REF} = {{isa = PBXFileReference; "
            f"explicitFileType = wrapper.application; includeInIndex = 0; "
            f"path = PhysLab.app; sourceTree = BUILT_PRODUCTS_DIR; }};\n")
@@ -136,7 +149,8 @@ out.append(f"""\t\t{P_FRAMEWORKS} = {{
 app_children = ",\n".join(
     [f"\t\t\t\t{swift_refs[f]}" for f in SWIFT_FILES]
     + [f"\t\t\t\t{P_INFO}", f"\t\t\t\t{P_LAUNCH}",
-       f"\t\t\t\t{P_ASSETS}", f"\t\t\t\t{P_RES_GROUP}"]
+       f"\t\t\t\t{P_ASSETS}", f"\t\t\t\t{P_HD}",
+       f"\t\t\t\t{P_RES_GROUP}"]
 )
 res_children = ",\n".join(f"\t\t\t\t{res_refs[f]}" for f in RESOURCE_FILES)
 if res_children:
@@ -231,6 +245,7 @@ out.append(f"""\t\t{P_PROJECT} = {{
 res_files = ",\n".join(
     [f"\t\t\t\t{res_builds[f]}" for f in RESOURCE_FILES]
     + [f"\t\t\t\t{P_ASSETS_BUILD}",
+       f"\t\t\t\t{P_HD_BUILD}",
        f"\t\t\t\t{P_LAUNCH_BUILD}"]
 )
 out.append(f"""\t\t{P_RESOURCES} = {{
@@ -276,12 +291,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "3",
+    "CURRENT_PROJECT_VERSION": "4",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "1.1.0",
+    "MARKETING_VERSION": "1.2.0",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.phys",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
@@ -303,8 +318,8 @@ tgt_common = {
     "INFOPLIST_FILE": "PhysLab/Info.plist",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
-    "MARKETING_VERSION": "1.1.0",
-    "CURRENT_PROJECT_VERSION": "3",
+    "MARKETING_VERSION": "1.2.0",
+    "CURRENT_PROJECT_VERSION": "4",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.phys",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",

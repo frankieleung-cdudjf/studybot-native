@@ -82,6 +82,11 @@ jobs:
           /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/PhysLab.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/PhysLab.app/Info.plist" || true
           ls -lh Payload/PhysLab.app/*.json
+          echo "--- PhysXAssets in bundle (线A) ---"
+          du -sh Payload/PhysLab.app/PhysXAssets
+          find Payload/PhysLab.app/PhysXAssets -type f | wc -l
+          ls Payload/PhysLab.app/PhysXAssets/Models/*.obj | wc -l
+          ls Payload/PhysLab.app/PhysXAssets/Textures/*.png | wc -l
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
@@ -143,7 +148,7 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP_PATH"
           mkdir -p screenshots
-          PAGES="home zone-electric zone-composite zone-orbit zone-wave experiments experiment-detail experiment-electric models model-detail topics checkpoint-detail search formulas constants tools mine diy examples step-pendulum step-emf step-wave diy-bench diy-bench-ok scene-cyclotron scene-velocitySelector scene-standingWave scene-powerSource scene-atomic scene-conveyorBelt"
+          PAGES="home zone-electric zone-composite zone-orbit zone-wave experiments experiment-detail experiment-electric models model-detail topics checkpoint-detail search formulas constants tools mine diy examples step-pendulum step-emf step-wave diy-bench diy-bench-ok scene-cyclotron scene-velocitySelector scene-standingWave scene-powerSource scene-atomic scene-conveyorBelt scene-circuit scene-transformer scene-opticsLens scene-interference scene-pendulum scene-incline scene-acGenerator scene-capacitor"
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance "$appearance"
             # 外观切换后先空启动一次再截图，否则首张仍是旧外观（化境实测）
@@ -156,7 +161,7 @@ jobs:
               xcrun simctl launch "$UDID" com.tifen.phys \
                 -physScreenshotPage "$page"
               case "$page" in
-                experiment-*|model-detail|zone-*|step-*|diy-bench*) sleep 9 ;;
+                experiment-*|model-detail|zone-*|step-*|diy-bench*|scene-*) sleep 9 ;;
                 *) sleep 6 ;;
               esac
               xcrun simctl io "$UDID" screenshot \
