@@ -154,6 +154,16 @@ struct ScreenshotRootView: View {
             if let zone = FocusZones.zone(String(page.dropFirst("zone-".count))) {
                 FocusZoneDetailView(zone: zone)
             } else { HomeView() }
+        case _ where page.hasPrefix("scene-"):
+            // 线B 专属场景截图页：按 sceneKind 直达模型/实验详情
+            let kind = String(page.dropFirst("scene-".count))
+            if let m = store.data.models.first(where: { $0.sceneKind == kind }) {
+                ModelDetailView(model: m)
+            } else if let e = store.data.experiments.first(where: {
+                $0.sceneKind == kind
+            }) {
+                ExperimentDetailView(experiment: e)
+            } else { HomeView() }
         default: HomeView()
         }
     }

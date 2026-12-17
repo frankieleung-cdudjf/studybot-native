@@ -1,0 +1,49 @@
+# 物境 PhysX BCD 三线集成报告（physx-integration-bcd-1217）
+
+基线 4803a64d。合入：线B physx-scenes-b-1217（b3f8b1e7，30 近似清零、
+51 sceneKind 全专属）、线C physx-step3d-1217（8c4396f7，91/91 步骤
+835 步 + DIY 后果台面）、线D physx-content-audit-1217（02572b8c，例题
+298、题图 192、正文横线分数、硬指标 0）。版本 1.1.0 (3)。不合 main。
+
+## 线A 未含（如实）
+
+线A 资产包（119 贴图 / 25 器材，~/workspace/physx-assets-lineA-1217/）
+未集成：需 Victoria 原话「同意在 physx 仓库建分支
+physx-assets-lineA-1217、拷入线A资产包并集成、提交并 push 该分支，
+不合 main、不出 IPA」放行，本轮未取得该原话，不假装已放行。
+故本包仍为程序化 PBR、无外部高清资产，包体量级同 v1（约 3.3MB），
+非缩水，是资产线未入包。降档明说：60fps 封顶、MSAA 2x（主舞台）/
+DIY 台面 MSAA 4X、阴影图 1024/8 采样、单投影光、粒子/场线节点预算、
+步骤台按需渲染。
+
+## 冲突解决
+
+- B→C：gen_pbxproj.py 一处，SWIFT_FILES 同时注册 Phys3DScenesB.swift
+  与 PhysStepStage.swift，重生成 pbxproj。
+- C→D：PhysDiy.swift 两处——后果卡合并线D PhysRichText 横线分数 +
+  线C「在台面上重演后果」按钮；旧文字步骤卡按线C 删除（已由
+  PhysStepStageView 3D 演出取代）。phys-steps.json 两副本取线C v2
+  （91/91、835 步）再跑线D physx_fraction_normalize 归一化
+  （97 字符串改写：斜线分数 18、俗分数 2、非分数斜线 77），
+  shared 与 Resources 双副本逐字节一致。
+- 自动合并核验：PhysIntegration implemented 55、approx 空表，
+  数据 51 sceneKind 缺失 0；ExperimentsView 同时含 PhysStepStageView
+  与 PhysRichText。
+
+## 本地审计（Linux，非编译）
+
+- scripts/physx_content_verify.py：errors=0（例题 298、题图 192 唯一
+  192、考点 372、公式 158、考场解析 300、可见字符串 27205）。
+- scripts/audit_physx_step3d.py：全过（91/91、DIY 69/69、835 步、
+  effect 13/13）。
+- 五份 JSON 双副本一致；冲突标记 0。
+
+## CI / IPA / 闸门
+
+（CI 后回填）
+
+## 缺什么
+
+- 线A 高清资产未含（见上）；thermal/energy 两场景为代表建模未逐条拆分。
+- Gate 1b 触摸整圈旋转/缩放两极/点选扫查未过（只有多机位静态截图）；
+  Gate 2b 未做 OCR 全量回读；真机帧率/发热未测，未真机不称验收。
