@@ -189,8 +189,6 @@ enum Math3D {
         view.defaultCameraController.interactionMode = .orbitTurntable
         view.defaultCameraController.minimumVerticalAngle = -89
         view.defaultCameraController.maximumVerticalAngle = 89
-        view.defaultCameraController.minimumDistance = 3.5
-        view.defaultCameraController.maximumDistance = 34
         view.defaultCameraController.inertiaEnabled = true
     }
 }

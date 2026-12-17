@@ -356,6 +356,10 @@ extension MathScenesB {
                  p.a > 1 ? "下凸（增长越来越快）" : (p.a > 0 ? "上凸（增长越来越慢）" : "以两轴为渐近线")]
             },
             plot: { p in { x in x <= 0 ? nil : pow(x, p.a) } })
+        return d
+    }
+    private static func functionSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["fn-exp"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -420,7 +424,7 @@ extension MathScenesB {
             })
         return d
     }
-    private static func functionSpecsPart1() -> [String: SceneSpec] {
+    private static func functionSpecsPart2() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["fn-tan"] = SceneSpec(
             build: { p, o in
@@ -444,7 +448,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["x = \(fmt(p.a))，tanx ≈ \(abs(cos(p.a)) < 0.05 ? "不存在" : fmt(tan(p.a)))",
-                 "周期 π，定义域 x ≠ \\frac{π}{2} + kπ，值域 R"]
+                 "周期 π，定义域 x ≠ \frac{π}{2} + kπ，值域 R"]
             },
             plot: { _ in { x in abs(cos(x)) < 0.05 ? nil : tan(x) } })
         d["fn-sinetype"] = SceneSpec(
@@ -461,8 +465,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["振幅 A = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.b, 0.01)))",
-                 "平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
+                ["振幅 A = \(fmt(p.a))，周期 T = \frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.b, 0.01)))",
+                 "平移量 -\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
             },
             plot: { p in { x in p.a * sin(p.b * x + p.c) } })
         d["fn-abs"] = SceneSpec(
@@ -509,6 +513,10 @@ extension MathScenesB {
                         "分段函数先看自变量落在哪一段，再代入该段解析式"]
             },
             plot: { _ in { x in x < 0 ? x + 1 : -x * x + 2 } })
+        return d
+    }
+    private static func functionSpecsPart3() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["fn-floor"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -610,7 +618,7 @@ extension MathScenesB {
             plot: { p in { x in x * x * x + p.a * x + p.b } })
         return d
     }
-    private static func functionSpecsPart2() -> [String: SceneSpec] {
+    private static func functionSpecsPart4() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["fn-hook"] = SceneSpec(
             build: { p, o in
@@ -710,6 +718,10 @@ extension MathScenesB {
                         "值域下界 2^\(fmt(minExp)) ≈ \(fmt(pow(2, minExp)))"]
             },
             plot: { p in { x in pow(2, x * x + p.a * x + p.b) } })
+        return d
+    }
+    private static func functionSpecsPart5() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["fn-log-composite"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -807,7 +819,7 @@ extension MathScenesB {
             plot: { p in { x in pow(max(p.a, 0.05), x) } })
         return d
     }
-    private static func functionSpecsPart3() -> [String: SceneSpec] {
+    private static func functionSpecsPart6() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["fn-concavity"] = SceneSpec(
             build: { p, o in
@@ -862,7 +874,7 @@ extension MathScenesB {
             plot: { p in { x in p.a * x + p.b } })
         return d
     }
-    static let functionSpecs: [String: SceneSpec] = functionSpecsPart0().merging(functionSpecsPart1()) { a, _ in a }.merging(functionSpecsPart2()) { a, _ in a }.merging(functionSpecsPart3()) { a, _ in a }
+    static let functionSpecs: [String: SceneSpec] = functionSpecsPart0().merging(functionSpecsPart1()) { a, _ in a }.merging(functionSpecsPart2()) { a, _ in a }.merging(functionSpecsPart3()) { a, _ in a }.merging(functionSpecsPart4()) { a, _ in a }.merging(functionSpecsPart5()) { a, _ in a }.merging(functionSpecsPart6()) { a, _ in a }
 
     /// 单位圆 + 同步正弦/余弦曲线（fn-sin / fn-cos 各自高亮不同函数线）
     static func unitCircleScene(angle: Double, o: SceneOptions,
@@ -952,7 +964,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["y = A f(ωx)：A 纵向伸缩，ω 横向伸缩（ω > 1 横缩）",
-                 "横向伸缩看周期 T = \\frac{2π}{ω}"]
+                 "横向伸缩看周期 T = \frac{2π}{ω}"]
             },
             plot: { p in { x in
                 let t = SB.clamp(p.a, 0, 1)
@@ -989,6 +1001,10 @@ extension MathScenesB {
                 let t = SB.clamp(p.a, 0, 1)
                 return pow(2, x * (1 - t) + abs(x) * t) * 0.4 - 1.4
             } })
+        return d
+    }
+    private static func transformSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["tf-symmetry"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1065,7 +1081,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["先平移后伸缩：平移量被 ω 放大/缩小",
-                 "稳妥做法：始终把 ωx + φ 整体看，平移量 = -\\frac{φ}{ω}"]
+                 "稳妥做法：始终把 ωx + φ 整体看，平移量 = -\frac{φ}{ω}"]
             },
             plot: { p in { x in sin(2 * (x - 0.8 * SB.clamp(p.a, 0, 1))) } })
         d["tf-symmetry-center"] = SceneSpec(
@@ -1097,7 +1113,7 @@ extension MathScenesB {
             } })
         return d
     }
-    private static func transformSpecsPart1() -> [String: SceneSpec] {
+    private static func transformSpecsPart2() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["tf-stretch-period"] = SceneSpec(
             build: { p, o in
@@ -1118,7 +1134,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let omega = 0.6 + 2.2 * SB.clamp(p.a, 0, 1)
-                return ["ω = \(fmt(omega))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / omega))",
+                return ["ω = \(fmt(omega))，周期 T = \frac{2π}{ω} ≈ \(fmt(2 * .pi / omega))",
                         "横向伸缩与周期联动：ω 翻倍，T 减半"]
             },
             plot: { p in { x in sin((0.6 + 2.2 * SB.clamp(p.a, 0, 1)) * x) } })
@@ -1140,7 +1156,7 @@ extension MathScenesB {
             } })
         return d
     }
-    static let transformSpecs: [String: SceneSpec] = transformSpecsPart0().merging(transformSpecsPart1()) { a, _ in a }
+    static let transformSpecs: [String: SceneSpec] = transformSpecsPart0().merging(transformSpecsPart1()) { a, _ in a }.merging(transformSpecsPart2()) { a, _ in a }
 }
 
 // MARK: - 导数专题 14（每专题自己的函数与临界结构）
@@ -1244,6 +1260,10 @@ extension MathScenesB {
                         "隐零点：不解方程，用零点满足的关系化简"]
             },
             plot: { p in { x in x <= 0 ? nil : log(x) + max(p.a, 0.05) / x } })
+        return d
+    }
+    private static func derivativeSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["dv-tangent-scale"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1341,7 +1361,7 @@ extension MathScenesB {
             } })
         return d
     }
-    private static func derivativeSpecsPart1() -> [String: SceneSpec] {
+    private static func derivativeSpecsPart2() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["dv-two-var"] = SceneSpec(
             build: { p, o in
@@ -1367,7 +1387,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["两变量之比 t = \(fmt(p.a))",
-                 "双变量化单变量：同除或换元 t = \\frac{x₂}{x₁} 后研究 φ(t)"]
+                 "双变量化单变量：同除或换元 t = \frac{x₂}{x₁} 后研究 φ(t)"]
             },
             plot: { _ in { u in u <= 0.05 || abs(u - 1) < 0.02 ? nil : log(u) / (u - 1) } })
         d["dv-common-tangent"] = SceneSpec(
@@ -1409,7 +1429,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let x = max(p.a, 0)
-                return ["x = \(fmt(x))：ln(1+x) ≈ \(fmt(log(x + 1))) ≥ \\frac{x}{1+x} ≈ \(fmt(x / (x + 1)))",
+                return ["x = \(fmt(x))：ln(1+x) ≈ \(fmt(log(x + 1))) ≥ \frac{x}{1+x} ≈ \(fmt(x / (x + 1)))",
                         "导数证不等式：作差构造函数，证最小值非负"]
             },
             plot: { _ in { x in x <= -1 ? nil : log(x + 1) - x / (x + 1) } })
@@ -1441,8 +1461,12 @@ extension MathScenesB {
                 var sum = 0.0
                 for k in 1...max(n, 1) { sum += 1.0 / Double(k * k) }
                 return ["n = \(n)，部分和 Sₙ ≈ \(fmt(sum))",
-                        "裂项放缩：\\frac{1}{k²} < \\frac{1}{k(k-1)}，和有上界"]
+                        "裂项放缩：\frac{1}{k²} < \frac{1}{k(k-1)}，和有上界"]
             })
+        return d
+    }
+    private static func derivativeSpecsPart3() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["dv-always-exists"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1503,7 +1527,7 @@ extension MathScenesB {
             plot: { p in { x in x * x * x - 3 * x + p.a } })
         return d
     }
-    static let derivativeSpecs: [String: SceneSpec] = derivativeSpecsPart0().merging(derivativeSpecsPart1()) { a, _ in a }
+    static let derivativeSpecs: [String: SceneSpec] = derivativeSpecsPart0().merging(derivativeSpecsPart1()) { a, _ in a }.merging(derivativeSpecsPart2()) { a, _ in a }.merging(derivativeSpecsPart3()) { a, _ in a }
 }
 
 // MARK: - 零点 8 + 函数性质 8
@@ -1597,10 +1621,14 @@ extension MathScenesB {
             },
             readouts: { p in
                 let steps = Int(SB.clamp(p.a, 0, 1) * 6)
-                return ["已二分 \(steps) 次，区间长度变为原来的 \\frac{1}{\(Int(pow(2, Double(steps))))}",
+                return ["已二分 \(steps) 次，区间长度变为原来的 \frac{1}{\(Int(pow(2, Double(steps))))}",
                         "二分法前提：端点函数值异号"]
             },
             plot: { _ in { x in x * x * x + x - 1 } })
+        return d
+    }
+    private static func zeroPropertySpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["zero-existence"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1706,7 +1734,7 @@ extension MathScenesB {
             plot: { _ in { x in x * x * 0.4 - 1.2 } })
         return d
     }
-    private static func zeroPropertySpecsPart1() -> [String: SceneSpec] {
+    private static func zeroPropertySpecsPart2() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["prop-domain"] = SceneSpec(
             build: { p, o in
@@ -1804,10 +1832,14 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["角频率 ω = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.a, 0.01)))",
+                ["角频率 ω = \(fmt(p.a))，周期 T = \frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.a, 0.01)))",
                  "周期性：f(x + T) = f(x)，图像每 T 重复"]
             },
             plot: { p in { x in sin(max(p.a, 0.1) * x) } })
+        return d
+    }
+    private static func zeroPropertySpecsPart3() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["prop-symmetry"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1905,5 +1937,5 @@ extension MathScenesB {
             plot: { p in { x in max(x * 0.7, (p.a - x) * 0.7) - 0.4 } })
         return d
     }
-    static let zeroPropertySpecs: [String: SceneSpec] = zeroPropertySpecsPart0().merging(zeroPropertySpecsPart1()) { a, _ in a }
+    static let zeroPropertySpecs: [String: SceneSpec] = zeroPropertySpecsPart0().merging(zeroPropertySpecsPart1()) { a, _ in a }.merging(zeroPropertySpecsPart2()) { a, _ in a }.merging(zeroPropertySpecsPart3()) { a, _ in a }
 }

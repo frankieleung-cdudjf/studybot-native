@@ -94,7 +94,7 @@ struct FunctionParam: Decodable, Hashable {
     }
     var safeStep: Double {
         guard step.isFinite, step > 0 else { return 0.1 }
-        return min(step, safeRange.upperBound - safeRange.lowerBound)
+        return Swift.min(step, safeRange.upperBound - safeRange.lowerBound)
     }
     var safeDefault: Double {
         guard defaultValue.isFinite else { return safeRange.lowerBound }
