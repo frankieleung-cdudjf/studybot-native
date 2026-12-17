@@ -1279,7 +1279,7 @@ final class PhysStepRig {
         }
         return { p in
             let frame = seg(p, 0.08, 0.45)
-            let signs = [(-1.0, 1.0), (1.0, 1.0), (-1.0, -1.0), (1.0, -1.0)]
+            let signs: [(Double, Double)] = [(-1, 1), (1, 1), (-1, -1), (1, -1)]
             for (i, corner) in corners.enumerated() {
                 let (sx, sy) = signs[i]
                 corner.position = pv(
@@ -1369,8 +1369,8 @@ final class PhysRobotArm {
         elbowBall.position = elbow
         wrist.position = target
         let gap = Float(0.10 + open * 0.20)
-        fingerL.position = pvAdd(target, pv(-gap, -0.24, 0))
-        fingerR.position = pvAdd(target, pv(gap, -0.24, 0))
+        fingerL.position = pvAdd(target, SCNVector3(-gap, -0.24, 0))
+        fingerR.position = pvAdd(target, SCNVector3(gap, -0.24, 0))
         fingerL.eulerAngles.z = Float(open * 0.18)
         fingerR.eulerAngles.z = Float(-open * 0.18)
     }
