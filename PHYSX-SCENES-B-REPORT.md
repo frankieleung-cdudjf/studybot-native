@@ -55,3 +55,10 @@ U-I 工作点沿直线移动、截距=E；velocitySelector 拖 v₀ 看三轨迹
 划痕；standingWave 切 n 看节点波腹；resonance 改驱动摆长看共振转移。
 4. 每场景整圈旋转+缩放两极+双视角切换，查遮挡/白曝光/标签乱码；
 持续运行几分钟看发热掉帧。
+
+## CI 验证
+
+- run 49955893052（f80cce36）：build-phys-ios 与 screenshots 双 job 全绿。
+  编译期修过三目运算符 `?`/`??` 空格与冒号空格三处（23db0415→f80cce36）。
+- 截图 artifact 已产出但本线未逐张看、未做标签像素回读，Gate 1/1b/2b
+  仍按未过标注，集成时补。
