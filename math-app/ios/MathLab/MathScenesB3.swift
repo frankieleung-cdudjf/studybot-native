@@ -53,7 +53,7 @@ extension MathScenesB {
         d["trig-triangle-solve"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let angleA = SB.clamp(p.a, 12, 150) * .pi / 180
+                let angleA = SB.clamp(p.a, 12, 150) * Double.pi / 180
                 let b = SB.clamp(p.b, 1, 8) * 0.55
                 let c = SB.clamp(p.c, 1, 8) * 0.55
                 let vertexA = Vec3(-2.2, -1.5, 0)
@@ -70,7 +70,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                let angleA = p.a * .pi / 180
+                let angleA = p.a * Double.pi / 180
                 let sideA = sqrt(p.b * p.b + p.c * p.c
                                  - 2 * p.b * p.c * cos(angleA))
                 return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，c = \(fmt(p.c))",
@@ -191,7 +191,7 @@ extension MathScenesB {
         d["vec-plane"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 0, 180) * .pi / 180
+                let theta = SB.clamp(p.a, 0, 180) * Double.pi / 180
                 let aEnd = Vec3(3.1, 0.5, 0)
                 let bEnd = Vec3(2.7 * cos(theta), 2.7 * sin(theta) + 0.5, 0)
                 root.addChildNode(NodeKit.arrow(from: Vec3(0, 0.5, 0), to: aEnd,
@@ -214,7 +214,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                let theta = p.a * .pi / 180
+                let theta = p.a * Double.pi / 180
                 return ["夹角 θ = \(fmt(p.a))°，a·b = |a||b|cosθ",
                         "投影长 = \\frac{a·b}{|b|}，\(p.a < 90 ? "锐角数量积为正" : (p.a > 90 ? "钝角数量积为负" : "垂直数量积为零"))"]
             })
@@ -225,7 +225,7 @@ extension MathScenesB {
         d["vec-space"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 0, 180) * .pi / 180
+                let theta = SB.clamp(p.a, 0, 180) * Double.pi / 180
                 let aEnd = Vec3(2.9, 0.7, 0.5)
                 let bDir = Vec3(cos(theta), sin(theta) * 0.8, sin(theta) * 0.55).normalized
                 let bEnd = bDir * 2.8
@@ -426,7 +426,7 @@ extension MathScenesB {
                 let radius = (a + b) / 2
                 var arc: [Vec3] = []
                 for i in 0...70 {
-                    let t = Double(i) / 70 * .pi
+                    let t = Double(i) / 70 * Double.pi
                     arc.append(Vec3(radius * cos(t) - 0.4, radius * sin(t) - 1.5, 0))
                 }
                 root.addChildNode(NodeKit.polyline(arc, radius: 0.045,
@@ -481,7 +481,7 @@ extension MathScenesB {
         d["mk-ineq-cauchy"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 0, .pi)
+                let theta = SB.clamp(p.a, 0, Double.pi)
                 let scale = SB.clamp(p.b, 0.3, 2.2)
                 let aEnd = Vec3(3.0, 0.4, 0)
                 let bEnd = Vec3(2.6 * scale * cos(theta),
@@ -714,7 +714,7 @@ extension MathScenesB {
                                                              height: 0.06))
                     disc.geometry?.materials = [Math3D.glassMaterial(hex, alpha: 0.18)]
                     disc.position = Vec3(x, 0.2, -0.1).scn
-                    disc.eulerAngles.x = .pi / 2
+                    disc.eulerAngles.x = Double.pi / 2
                     root.addChildNode(disc)
                 }
                 root.addChildNode(SB.label("A", Vec3(-distance / 2 - 1.1, 1.6, 0), o,
@@ -913,7 +913,7 @@ extension MathScenesB {
         d["mk-geo-slope"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let alpha = SB.clamp(p.a, 0.02, .pi - 0.02)
+                let alpha = SB.clamp(p.a, 0.02, Double.pi - 0.02)
                 let dir = Vec3(cos(alpha), sin(alpha), 0)
                 root.addChildNode(NodeKit.tube(from: dir * -3.6, to: dir * 3.6,
                                                radius: 0.05, hex: Math3D.cyanHex))
@@ -931,7 +931,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["倾斜角 α = \(fmt(p.a)) rad（\(fmt(p.a * 180 / .pi))°）",
+                ["倾斜角 α = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
                  abs(cos(p.a)) < 0.05 ? "α = 90° 斜率不存在"
                                       : "斜率 k = tanα ≈ \(fmt(tan(p.a)))"]
             })
@@ -1106,7 +1106,7 @@ extension MathScenesB {
                 let root = SCNNode()
                 var pts: [Vec3] = []
                 for i in 0...110 {
-                    let t = Double(i) / 110 * 2 * .pi
+                    let t = Double(i) / 110 * 2 * Double.pi
                     pts.append(Vec3(3.1 * cos(t), 1.9 * sin(t), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.045,
@@ -1160,7 +1160,7 @@ extension MathScenesB {
                 let f: (Double) -> Double = { amplitude * sin(omega * $0 + phi) }
                 root.addChildNode(SB.dualView(hex: Math3D.violetHex) { f($0) })
                 for k in 0..<5 {
-                    let x = (Double(k) * .pi / 2 - phi) / omega
+                    let x = (Double(k) * Double.pi / 2 - phi) / omega
                     if abs(x) <= 4.2 {
                         root.addChildNode(SB.mark(Vec3(x, f(x), 0), o,
                                                   name: "\(k + 1)",
@@ -1173,15 +1173,15 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["A = \(fmt(p.a))，ω = \(fmt(p.b))，φ = \(fmt(p.c))，周期 \(fmt(2 * .pi / max(p.b, 0.01)))",
+                ["A = \(fmt(p.a))，ω = \(fmt(p.b))，φ = \(fmt(p.c))，周期 \(fmt(2 * Double.pi / max(p.b, 0.01)))",
                  "五点：零、峰、零、谷、零，整体代入求 φ"]
             },
             plot: { p in { x in p.a * sin(p.b * x + p.c) } })
         d["mk-side-angle-conversion"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let angleB = SB.clamp(p.b, 12, 140) * .pi / 180
-                let angleC = SB.clamp(p.c, 12, 140) * .pi / 180
+                let angleB = SB.clamp(p.b, 12, 140) * Double.pi / 180
+                let angleC = SB.clamp(p.c, 12, 140) * Double.pi / 180
                 let sideA = SB.clamp(p.a, 2, 10) * 0.55
                 let vertexB = Vec3(-sideA / 2, -1.6, 0)
                 let vertexC = Vec3(sideA / 2, -1.6, 0)
@@ -1237,9 +1237,9 @@ extension MathScenesB {
         d["mk-triangle-area-extremum"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let angleA = SB.clamp(p.a, 20, 140) * .pi / 180
+                let angleA = SB.clamp(p.a, 20, 140) * Double.pi / 180
                 let sideA = SB.clamp(p.b, 2, 11) * 0.5
-                let theta = SB.clamp(p.c, 8, 160) * .pi / 180
+                let theta = SB.clamp(p.c, 8, 160) * Double.pi / 180
                 let vertexB = Vec3(-sideA / 2, -1.7, 0)
                 let vertexC = Vec3(sideA / 2, -1.7, 0)
                 // A 在外接圆弧上移动（定角定边）
@@ -1249,7 +1249,7 @@ extension MathScenesB {
                                    centerY + radius * sin(theta) * 0.75, 0)
                 var arc: [Vec3] = []
                 for i in 0...60 {
-                    let t = Double(i) / 60 * .pi
+                    let t = Double(i) / 60 * Double.pi
                     arc.append(Vec3(radius * cos(t),
                                     centerY + radius * sin(t) * 0.75, 0))
                 }
@@ -1267,7 +1267,7 @@ extension MathScenesB {
         d["mk-triangle-solutions-count"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let angleA = SB.clamp(p.a, 12, 140) * .pi / 180
+                let angleA = SB.clamp(p.a, 12, 140) * Double.pi / 180
                 let sideB = SB.clamp(p.b, 2, 11) * 0.48
                 let sideA = SB.clamp(p.c, 1, 12) * 0.48
                 let vertexA = Vec3(-2.7, -1.6, 0)
@@ -1287,7 +1287,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                let height = p.b * sin(p.a * .pi / 180)
+                let height = p.b * sin(p.a * Double.pi / 180)
                 let count = p.c < height - 0.02 ? 0
                     : (abs(p.c - height) < 0.05 ? 1 : (p.c < p.b ? 2 : 1))
                 return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，a = \(fmt(p.c))，高 h ≈ \(fmt(height))",
@@ -1500,7 +1500,7 @@ extension MathScenesB {
         d["mk-vec-polarization"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 10, 170) * .pi / 180
+                let theta = SB.clamp(p.a, 10, 170) * Double.pi / 180
                 let r = SB.clamp(p.b, 1, 4.5) * 0.72
                 let aEnd = Vec3(3.0, 0.3, 0)
                 let bEnd = Vec3(r * cos(theta), r * sin(theta) + 0.3, 0)
@@ -1523,7 +1523,7 @@ extension MathScenesB {
         d["mk-vec-projection-dot"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 0, 180) * .pi / 180
+                let theta = SB.clamp(p.a, 0, 180) * Double.pi / 180
                 let r = SB.clamp(p.b, 1, 5) * 0.68
                 let bEnd = Vec3(3.2, -0.6, 0)
                 let aEnd = Vec3(r * cos(theta), r * sin(theta) - 0.6, 0)
@@ -1547,7 +1547,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["θ = \(fmt(p.a))°，|a| = \(fmt(p.b))，投影长 ≈ \(fmt(p.b * cos(p.a * .pi / 180)))",
+                ["θ = \(fmt(p.a))°，|a| = \(fmt(p.b))，投影长 ≈ \(fmt(p.b * cos(p.a * Double.pi / 180)))",
                  "投影是数量可正可负，投影向量再乘单位向量"]
             })
         return d
@@ -1582,7 +1582,7 @@ extension MathScenesB {
         d["mk-vec-angle-modulus-range"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 5, 175) * .pi / 180
+                let theta = SB.clamp(p.a, 5, 175) * Double.pi / 180
                 let r = SB.clamp(p.b, 1, 5) * 0.66
                 let aEnd = Vec3(3.0, 0.2, 0)
                 let bEnd = Vec3(r * cos(theta), r * sin(theta) + 0.2, 0)

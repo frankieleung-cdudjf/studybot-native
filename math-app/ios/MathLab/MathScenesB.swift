@@ -231,7 +231,7 @@ enum SB {
                                              height: CGFloat(height)))
         node.geometry?.materials = [Math3D.glassMaterial(hex, alpha: alpha)]
         node.position = center.scn
-        if flipped { node.eulerAngles.x = .pi }
+        if flipped { node.eulerAngles.x = Double.pi }
         return node
     }
 
@@ -249,7 +249,7 @@ enum SB {
                      plane: Int = 0, tubeRadius: Double = 0.03) -> SCNNode {
         var pts: [Vec3] = []
         for i in 0...90 {
-            let t = Double(i) / 90 * 2 * .pi
+            let t = Double(i) / 90 * 2 * Double.pi
             let c = radius * cos(t)
             let s = radius * sin(t)
             switch plane {
@@ -411,14 +411,14 @@ extension MathScenesB {
         d["fn-sin"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: true) },
             readouts: { p in
-                ["θ = \(fmt(p.a)) rad（\(fmt(p.a * 180 / .pi))°）",
+                ["θ = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
                  "sinθ ≈ \(fmt(sin(p.a)))，cosθ ≈ \(fmt(cos(p.a)))",
                  "纵坐标即正弦值，右侧曲线同步描点"]
             })
         d["fn-cos"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: false) },
             readouts: { p in
-                ["θ = \(fmt(p.a)) rad（\(fmt(p.a * 180 / .pi))°）",
+                ["θ = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
                  "cosθ ≈ \(fmt(cos(p.a)))，sinθ ≈ \(fmt(sin(p.a)))",
                  "横坐标即余弦值，余弦曲线由正弦曲线左移得到"]
             })
@@ -434,7 +434,7 @@ extension MathScenesB {
                 }
                 root.addChildNode(SB.dualView(hex: Math3D.violetHex, f: f))
                 for k in [-1.0, 0.0, 1.0] {
-                    let x = .pi / 2 + k * .pi
+                    let x = Double.pi / 2 + k * Double.pi
                     root.addChildNode(SB.line(Vec3(x, -3.4, 0), Vec3(x, 3.4, 0),
                                               hex: Math3D.roseHex))
                 }
@@ -465,7 +465,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["振幅 A = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.b, 0.01)))",
+                ["振幅 A = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * Double.pi / max(p.b, 0.01)))",
                  "平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
             },
             plot: { p in { x in p.a * sin(p.b * x + p.c) } })
@@ -906,7 +906,7 @@ extension MathScenesB {
             let t = (x - 0.6) * 1.65
             return r * (highlightSin ? sin(t) : cos(t))
         })
-        let wrapped = angle.truncatingRemainder(dividingBy: 2 * .pi)
+        let wrapped = angle.truncatingRemainder(dividingBy: 2 * Double.pi)
         let cx = 0.6 + wrapped / 1.65
         let cy = r * (highlightSin ? sin(angle) : cos(angle))
         if cx <= 4.4 {
@@ -1122,7 +1122,7 @@ extension MathScenesB {
                 root.addChildNode(SB.dualView(hex: Math3D.violetHex) {
                     sin(omega * $0) * 1.6
                 })
-                let period = 2 * .pi / omega
+                let period = 2 * Double.pi / omega
                 root.addChildNode(SB.line(Vec3(-period / 2, -2.3, 0),
                                           Vec3(period / 2, -2.3, 0),
                                           hex: Math3D.amberHex, dashed: false,
@@ -1134,7 +1134,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let omega = 0.6 + 2.2 * SB.clamp(p.a, 0, 1)
-                return ["ω = \(fmt(omega))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / omega))",
+                return ["ω = \(fmt(omega))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * Double.pi / omega))",
                         "横向伸缩与周期联动：ω 翻倍，T 减半"]
             },
             plot: { p in { x in sin((0.6 + 2.2 * SB.clamp(p.a, 0, 1)) * x) } })
@@ -1821,7 +1821,7 @@ extension MathScenesB {
                 let root = SCNNode()
                 let w = max(p.a, 0.1)
                 root.addChildNode(SB.dualView(hex: Math3D.violetHex) { sin(w * $0) * 1.6 })
-                let period = 2 * .pi / w
+                let period = 2 * Double.pi / w
                 if period <= 8.4 {
                     root.addChildNode(SB.line(Vec3(-period / 2, -2.3, 0),
                                               Vec3(period / 2, -2.3, 0),
@@ -1832,7 +1832,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["角频率 ω = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.a, 0.01)))",
+                ["角频率 ω = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * Double.pi / max(p.a, 0.01)))",
                  "周期性：f(x + T) = f(x)，图像每 T 重复"]
             },
             plot: { p in { x in sin(max(p.a, 0.1) * x) } })

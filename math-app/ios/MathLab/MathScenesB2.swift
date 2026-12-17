@@ -12,8 +12,8 @@ extension MathScenesB {
         d["conic-double-cone"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let theta = SB.clamp(p.a, 2, 90) * .pi / 180
-                let alpha = SB.clamp(p.b, 12, 55) * .pi / 180
+                let theta = SB.clamp(p.a, 2, 90) * Double.pi / 180
+                let alpha = SB.clamp(p.b, 12, 55) * Double.pi / 180
                 let height = 3.1
                 let radius = height * tan(alpha)
                 for sign in [1.0, -1.0] {
@@ -22,7 +22,7 @@ extension MathScenesB {
                         height: height, hex: Math3D.indigoHex,
                         flipped: sign < 0, alpha: 0.2))
                     for k in 0..<10 {
-                        let t = Double(k) * .pi / 5
+                        let t = Double(k) * Double.pi / 5
                         root.addChildNode(NodeKit.tube(
                             from: Vec3(0, 0, 0),
                             to: Vec3(radius * cos(t), sign * height, radius * sin(t)),
@@ -37,7 +37,7 @@ extension MathScenesB {
                 root.addChildNode(SB.mark(Vec3(0, 0, 0), o, name: "顶点",
                                           hex: Math3D.whiteHex, radius: 0.09))
                 // 截平面：与轴夹角 θ，绕 z 轴倾斜 (90°-θ)
-                let tilt = .pi / 2 - theta
+                let tilt = Double.pi / 2 - theta
                 let planeNode = SCNNode()
                 planeNode.position = Vec3(0, 1.25, 0).scn
                 planeNode.eulerAngles.z = Float(tilt)
@@ -50,7 +50,7 @@ extension MathScenesB {
                     let aE = 1.25 / max(1 - e * e * 0.6, 0.3)
                     let bE = aE * sqrt(max(1 - e * e, 0.03))
                     for i in 0...100 {
-                        let t = Double(i) / 100 * 2 * .pi
+                        let t = Double(i) / 100 * 2 * Double.pi
                         pts.append(Vec3(aE * cos(t), 0.07, bE * sin(t)))
                     }
                     planeNode.addChildNode(NodeKit.polyline(pts, radius: 0.05,
@@ -87,8 +87,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                let theta = SB.clamp(p.a, 2, 90) * .pi / 180
-                let alpha = SB.clamp(p.b, 12, 55) * .pi / 180
+                let theta = SB.clamp(p.a, 2, 90) * Double.pi / 180
+                let alpha = SB.clamp(p.b, 12, 55) * Double.pi / 180
                 let e = cos(theta) / cos(alpha)
                 let name = e < 0.06 ? "圆" : (e < 0.985 ? "椭圆"
                     : (e < 1.04 ? "抛物线（截面与母线平行，临界）" : "双曲线"))
@@ -142,7 +142,7 @@ extension MathScenesB {
                 let b = sqrt(max(a * a - c * c, 0.05))
                 var pts: [Vec3] = []
                 for i in 0...120 {
-                    let t = Double(i) / 120 * 2 * .pi
+                    let t = Double(i) / 120 * 2 * Double.pi
                     pts.append(Vec3(a * cos(t), b * sin(t), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.05,
@@ -252,7 +252,7 @@ extension MathScenesB {
                 let b = 1.9
                 var pts: [Vec3] = []
                 for i in 0...110 {
-                    let t = Double(i) / 110 * 2 * .pi
+                    let t = Double(i) / 110 * 2 * Double.pi
                     pts.append(Vec3(a * cos(t), b * sin(t), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.045,
@@ -298,7 +298,7 @@ extension MathScenesB {
                 let b = 2.0
                 var pts: [Vec3] = []
                 for i in 0...110 {
-                    let t = Double(i) / 110 * 2 * .pi
+                    let t = Double(i) / 110 * 2 * Double.pi
                     pts.append(Vec3(a * cos(t), b * sin(t), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.045,
@@ -332,7 +332,7 @@ extension MathScenesB {
                 let root = SCNNode()
                 var pts: [Vec3] = []
                 for i in 0...110 {
-                    let t = Double(i) / 110 * 2 * .pi
+                    let t = Double(i) / 110 * 2 * Double.pi
                     pts.append(Vec3(3.1 * cos(t), 1.9 * sin(t), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.045,
@@ -387,7 +387,7 @@ extension MathScenesB {
                 let root = SCNNode()
                 var pts: [Vec3] = []
                 for i in 0...110 {
-                    let t = Double(i) / 110 * 2 * .pi
+                    let t = Double(i) / 110 * 2 * Double.pi
                     pts.append(Vec3(3.1 * cos(t), 1.9 * sin(t), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.045,
@@ -426,13 +426,13 @@ extension MathScenesB {
                 // 动点轨迹：椭圆参数方程描点
                 var pts: [Vec3] = []
                 for i in 0...110 {
-                    let u = Double(i) / 110 * 2 * .pi
+                    let u = Double(i) / 110 * 2 * Double.pi
                     pts.append(Vec3(3.0 * cos(u), 1.8 * sin(u), 0))
                 }
                 root.addChildNode(NodeKit.polyline(pts, radius: 0.03,
                                                    hex: Math3D.slateHex, emissive: 0.25))
-                let wrapped = t.truncatingRemainder(dividingBy: 2 * .pi)
-                let steps = Int(wrapped / (2 * .pi) * 40)
+                let wrapped = t.truncatingRemainder(dividingBy: 2 * Double.pi)
+                let steps = Int(wrapped / (2 * Double.pi) * 40)
                 var trail: [Vec3] = []
                 for i in 0...max(steps, 1) {
                     let u = wrapped * Double(i) / Double(max(steps, 1))
@@ -460,7 +460,7 @@ extension MathScenesB {
                     let b = sqrt(max(a * a - c * c, 0.04))
                     var pts: [Vec3] = []
                     for i in 0...110 {
-                        let t = Double(i) / 110 * 2 * .pi
+                        let t = Double(i) / 110 * 2 * Double.pi
                         pts.append(Vec3(a * cos(t), b * sin(t), 0))
                     }
                     root.addChildNode(NodeKit.polyline(pts, radius: 0.05,
@@ -662,7 +662,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["半径 r = \(fmt(p.a))，高 h = \(fmt(p.b))",
-                 "体积 V = πr²h ≈ \(fmt(.pi * p.a * p.a * p.b))，侧面积 2πrh"]
+                 "体积 V = πr²h ≈ \(fmt(Double.pi * p.a * p.a * p.b))，侧面积 2πrh"]
             })
         return d
     }
@@ -739,7 +739,7 @@ extension MathScenesB {
                                           tubeRadius: 0.04))
                 root.addChildNode(NodeKit.face(
                     (0...40).map { i in
-                        let t = Double(i) / 40 * 2 * .pi
+                        let t = Double(i) / 40 * 2 * Double.pi
                         return Vec3(sectionR * cos(t), d, sectionR * sin(t))
                     }, hex: Math3D.roseHex, alpha: 0.22))
                 root.addChildNode(SB.mark(Vec3(0, 0, 0), o, name: "球心 O",
@@ -836,7 +836,7 @@ extension MathScenesB {
                 root.addChildNode(SB.glassCylinder(center: Vec3(-2.1, 0, 0),
                                                    radius: r, height: h,
                                                    hex: Math3D.cyanHex, alpha: 0.28))
-                let theta = SB.clamp(p.a, 0, 360) * .pi / 180
+                let theta = SB.clamp(p.a, 0, 360) * Double.pi / 180
                 let start = Vec3(-2.1 + r, -h / 2 + 0.35, 0)
                 let end = Vec3(-2.1 + r * cos(theta), h / 2 - 0.35, r * sin(theta))
                 root.addChildNode(SB.mark(start, o, name: "A", hex: Math3D.roseHex))
@@ -889,7 +889,7 @@ extension MathScenesB {
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.8
                 let base = (0..<3).map { i -> Vec3 in
-                    let t = Double(i) * 2 * .pi / 3 + .pi / 2
+                    let t = Double(i) * 2 * Double.pi / 3 + Double.pi / 2
                     return Vec3(s * cos(t), -0.85, s * sin(t))
                 }
                 let v = base + [Vec3(0, 1.55, 0)]
