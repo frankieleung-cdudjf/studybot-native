@@ -112,7 +112,7 @@ struct FormulaDetailView: View {
                 if !formula.meaning.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: "物理含义", color: Theme.accent)
-                        Text(formula.meaning).font(.body)
+                        PhysRichText(formula.meaning, fontSize: 17)
                     }
                     .physCard()
                 }
@@ -123,7 +123,7 @@ struct FormulaDetailView: View {
                         ForEach(formula.variables, id: \.self) { v in
                             HStack(spacing: 10) {
                                 Circle().fill(Theme.accent).frame(width: 7, height: 7)
-                                Text(v).font(.subheadline)
+                                PhysRichText(v, fontSize: 15)
                                 Spacer(minLength: 0)
                             }
                         }
@@ -133,7 +133,7 @@ struct FormulaDetailView: View {
                 if !formula.conditions.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: "适用条件", color: Theme.amber)
-                        Text(formula.conditions).font(.body)
+                        PhysRichText(formula.conditions, fontSize: 17)
                     }
                     .physCard()
                 }
@@ -194,8 +194,7 @@ struct ConstantsView: View {
                                     .font(.subheadline.monospaced())
                                     .foregroundStyle(Theme.accent)
                                 if !c.note.isEmpty {
-                                    Text(c.note)
-                                        .font(.caption).foregroundStyle(.secondary)
+                                    PhysRichText(c.note, fontSize: 12, color: .secondary)
                                 }
                             }
                             Spacer(minLength: 0)
@@ -458,8 +457,7 @@ struct CalcToolDetailView: View {
                         .font(.largeTitle).foregroundStyle(Theme.accent)
                     VStack(alignment: .leading, spacing: 4) {
                         Text(tool.title).font(.title2.weight(.bold))
-                        Text(tool.note)
-                            .font(.subheadline).foregroundStyle(.secondary)
+                        PhysRichText(tool.note, fontSize: 15, color: .secondary)
                     }
                 }
                 VStack(alignment: .leading, spacing: 12) {

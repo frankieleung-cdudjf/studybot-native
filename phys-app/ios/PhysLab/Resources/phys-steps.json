@@ -10,7 +10,7 @@
    "name": "adjust",
    "duration": 3.8,
    "automation": "hoverTool",
-   "cameraHint": "侧面特写：调节机构自转/自滑",
+   "cameraHint": "侧面特写：调节机构自转、自滑",
    "usedSteps": 77
   },
   {
@@ -114,7 +114,7 @@
      "title": "游标自滑夹紧",
      "action": "adjust",
      "description": "游标沿主尺滑至轻触筒壁，锁紧螺钉自旋",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：游标沿主尺滑至轻触筒壁，锁紧螺钉自旋"
@@ -166,7 +166,7 @@
      "title": "棘轮打滑夹紧",
      "action": "adjust",
      "description": "棘轮自转发出打滑声，压力恒定",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：棘轮自转发出打滑声，压力恒定"
@@ -244,11 +244,11 @@
     {
      "title": "加速度读数定格",
      "action": "read",
-     "description": "a=Δx/T²代入，数值定格",
+     "description": "a=Δx⁄T²代入，数值定格",
      "cameraHint": "定格特写：读数与公式同框",
      "automation": "selfActing",
      "duration": 3.4,
-     "narration": "无手自动化：a=Δx/T²代入，数值定格"
+     "narration": "无手自动化：a=Δx⁄T²代入，数值定格"
     }
    ]
   },
@@ -348,11 +348,11 @@
     {
      "title": "逐差求g",
      "action": "measure",
-     "description": "点距差恒定高亮，g=Δh/T²",
+     "description": "点距差恒定高亮，g=Δh⁄T²",
      "cameraHint": "推近读数面：刻度与指针放大",
      "automation": "hoverTool",
      "duration": 4.0,
-     "narration": "无手自动化：点距差恒定高亮，g=Δh/T²"
+     "narration": "无手自动化：点距差恒定高亮，g=Δh⁄T²"
     },
     {
      "title": "与9.8对比",
@@ -383,7 +383,7 @@
      "title": "零点对齐校准",
      "action": "adjust",
      "description": "尺身微移，零刻线与端面对齐",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：尺身微移，零刻线与端面对齐"
@@ -461,11 +461,11 @@
     {
      "title": "体积差算密度",
      "action": "read",
-     "description": "两次读数相减，ρ=m/V定格",
+     "description": "两次读数相减，ρ=m⁄V定格",
      "cameraHint": "定格特写：读数与公式同框",
      "automation": "selfActing",
      "duration": 3.4,
-     "narration": "无手自动化：两次读数相减，ρ=m/V定格"
+     "narration": "无手自动化：两次读数相减，ρ=m⁄V定格"
     }
    ]
   },
@@ -513,11 +513,11 @@
     {
      "title": "速度计算显示",
      "action": "read",
-     "description": "v=d/Δt代入数值定格",
+     "description": "v=d⁄Δt代入数值定格",
      "cameraHint": "定格特写：读数与公式同框",
      "automation": "selfActing",
      "duration": 3.4,
-     "narration": "无手自动化：v=d/Δt代入数值定格"
+     "narration": "无手自动化：v=d⁄Δt代入数值定格"
     }
    ]
   },
@@ -557,7 +557,7 @@
      "title": "增减钩码重复",
      "action": "adjust",
      "description": "钩码自动增减，多组a-F数据生成",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：钩码自动增减，多组a-F数据生成"
@@ -618,7 +618,7 @@
      "title": "改变倾角重复",
      "action": "adjust",
      "description": "支架升降改倾角，多组数据生成",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：支架升降改倾角，多组数据生成"
@@ -704,7 +704,7 @@
      "title": "拉力缓慢增大",
      "action": "adjust",
      "description": "测力计自移拉力渐增，指针上爬",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：测力计自移拉力渐增，指针上爬"
@@ -756,7 +756,7 @@
      "title": "测力计水平匀速拉",
      "action": "adjust",
      "description": "测力计匀速自移，指针稳定",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：测力计匀速自移，指针稳定"
@@ -764,17 +764,17 @@
     {
      "title": "读数定格算μ",
      "action": "measure",
-     "description": "拉力与正压力并排，μ=f/N",
+     "description": "拉力与正压力并排，μ=f⁄N",
      "cameraHint": "推近读数面：刻度与指针放大",
      "automation": "hoverTool",
      "duration": 4.0,
-     "narration": "无手自动化：拉力与正压力并排，μ=f/N"
+     "narration": "无手自动化：拉力与正压力并排，μ=f⁄N"
     },
     {
      "title": "增减砝码重复",
      "action": "adjust",
      "description": "砝码增减，多组f-N数据",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：砝码增减，多组f-N数据"
@@ -817,7 +817,7 @@
      "title": "减速上升失重",
      "action": "adjust",
      "description": "升降台减速，读数跌破重力",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：升降台减速，读数跌破重力"
@@ -860,7 +860,7 @@
      "title": "缓慢对拉增大",
      "action": "adjust",
      "description": "两端自移拉开，读数同步爬升",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：两端自移拉开，读数同步爬升"
@@ -912,7 +912,7 @@
      "title": "双测力计拉至O点",
      "action": "adjust",
      "description": "两测力计成夹角拉结点到O，方向描点",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：两测力计成夹角拉结点到O，方向描点"
@@ -1033,11 +1033,11 @@
     {
      "title": "能量对比定格",
      "action": "read",
-     "description": "mgh与½mv²并排，差值标注阻力功",
+     "description": "mgh与(1⁄2)mv²并排，差值标注阻力功",
      "cameraHint": "定格特写：读数与公式同框",
      "automation": "selfActing",
      "duration": 3.4,
-     "narration": "无手自动化：mgh与½mv²并排，差值标注阻力功"
+     "narration": "无手自动化：mgh与(1⁄2)mv²并排，差值标注阻力功"
     }
    ]
   },
@@ -1086,7 +1086,7 @@
      "title": "增加橡皮筋条数",
      "action": "adjust",
      "description": "橡皮筋逐条增加，重复实验",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：橡皮筋逐条增加，重复实验"
@@ -1190,7 +1190,7 @@
      "title": "加配重重复",
      "action": "adjust",
      "description": "一车加配重，速度比改变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：一车加配重，速度比改变"
@@ -1242,7 +1242,7 @@
      "title": "改变斜面倾角",
      "action": "adjust",
      "description": "倾角改变时间变，末速度不变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：倾角改变时间变，末速度不变"
@@ -1302,11 +1302,11 @@
     {
      "title": "能量守恒验证",
      "action": "read",
-     "description": "mgh与½mv²并排接近相等",
+     "description": "mgh与(1⁄2)mv²并排接近相等",
      "cameraHint": "定格特写：读数与公式同框",
      "automation": "selfActing",
      "duration": 3.4,
-     "narration": "无手自动化：mgh与½mv²并排接近相等"
+     "narration": "无手自动化：mgh与(1⁄2)mv²并排接近相等"
     }
    ]
   },
@@ -1328,7 +1328,7 @@
      "title": "压缩弹簧至标记",
      "action": "adjust",
      "description": "推杆压缩弹簧，压缩量读数",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：推杆压缩弹簧，压缩量读数"
@@ -1355,7 +1355,7 @@
      "title": "改变压缩量重复",
      "action": "adjust",
      "description": "压缩量倍增，射程倍增",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：压缩量倍增，射程倍增"
@@ -1398,7 +1398,7 @@
      "title": "滑片置最大阻值",
      "action": "adjust",
      "description": "滑片自滑至阻值最大端",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：滑片自滑至阻值最大端"
@@ -1416,7 +1416,7 @@
      "title": "滑片移动多测几组",
      "action": "adjust",
      "description": "滑片滑动，U-I数据逐组生成",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：滑片滑动，U-I数据逐组生成"
@@ -1468,7 +1468,7 @@
      "title": "滑片移动改变电流",
      "action": "adjust",
      "description": "电流逐组增大，U逐组减小",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：电流逐组增大，U逐组减小"
@@ -1606,7 +1606,7 @@
      "title": "短接调零",
      "action": "adjust",
      "description": "表笔短接，指针调至零欧姆",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：表笔短接，指针调至零欧姆"
@@ -1667,7 +1667,7 @@
      "title": "改接并联电路",
      "action": "adjust",
      "description": "导线自重组为并联",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：导线自重组为并联"
@@ -1728,7 +1728,7 @@
      "title": "切换放电",
      "action": "adjust",
      "description": "开关拨向电阻，电流反向衰减",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：开关拨向电阻，电流反向衰减"
@@ -1850,7 +1850,7 @@
      "title": "接入桥式整流",
      "action": "adjust",
      "description": "四只二极管自接成桥，波形变脉动",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：四只二极管自接成桥，波形变脉动"
@@ -1859,7 +1859,7 @@
      "title": "并联电容滤波",
      "action": "adjust",
      "description": "电容并入，波形平滑",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：电容并入，波形平滑"
@@ -1893,7 +1893,7 @@
      "title": "匀速转动线圈",
      "action": "adjust",
      "description": "电机驱动线圈匀速旋转",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：电机驱动线圈匀速旋转"
@@ -1920,7 +1920,7 @@
      "title": "提高转速重复",
      "action": "adjust",
      "description": "转速提升，峰值与频率同步增大",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：转速提升，峰值与频率同步增大"
@@ -1972,7 +1972,7 @@
      "title": "电流反向再通电",
      "action": "adjust",
      "description": "换向开关拨动，偏转反向",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：换向开关拨动，偏转反向"
@@ -2024,7 +2024,7 @@
      "title": "磁铁靠近管颈",
      "action": "adjust",
      "description": "磁铁移近，光斑偏转",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：磁铁移近，光斑偏转"
@@ -2033,7 +2033,7 @@
      "title": "磁极翻转再测",
      "action": "adjust",
      "description": "磁极对调，偏转反向",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：磁极对调，偏转反向"
@@ -2076,7 +2076,7 @@
      "title": "磁铁插入线圈",
      "action": "adjust",
      "description": "磁铁自插入，指针偏转",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：磁铁自插入，指针偏转"
@@ -2085,7 +2085,7 @@
      "title": "磁铁拔出线圈",
      "action": "adjust",
      "description": "磁铁拔出，指针反偏",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：磁铁拔出，指针反偏"
@@ -2137,7 +2137,7 @@
      "title": "N极插入",
      "action": "adjust",
      "description": "指针偏转，感应磁场向上标注",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：指针偏转，感应磁场向上标注"
@@ -2146,7 +2146,7 @@
      "title": "N极拔出",
      "action": "adjust",
      "description": "指针反偏，感应磁场向下",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：指针反偏，感应磁场向下"
@@ -2189,7 +2189,7 @@
      "title": "插入铁芯重复",
      "action": "adjust",
      "description": "铁芯插入，灯A亮得更慢",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：铁芯插入，灯A亮得更慢"
@@ -2250,7 +2250,7 @@
      "title": "改变副线圈抽头",
      "action": "adjust",
      "description": "匝数改变，电压成比例变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：匝数改变，电压成比例变"
@@ -2293,7 +2293,7 @@
      "title": "电流反向转动反向",
      "action": "adjust",
      "description": "换向开关拨动，转动反向",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：换向开关拨动，转动反向"
@@ -2302,7 +2302,7 @@
      "title": "断电手摇发电",
      "action": "adjust",
      "description": "摇柄转动，小灯发亮",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：摇柄转动，小灯发亮"
@@ -2345,7 +2345,7 @@
      "title": "竖直偏转加压",
      "action": "adjust",
      "description": "光斑竖直移动",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：光斑竖直移动"
@@ -2354,7 +2354,7 @@
      "title": "水平扫描接入",
      "action": "adjust",
      "description": "光斑扫成水平线",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：光斑扫成水平线"
@@ -2397,7 +2397,7 @@
      "title": "电场磁场建立",
      "action": "adjust",
      "description": "极板加压，磁场开启",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：极板加压，磁场开启"
@@ -2424,7 +2424,7 @@
      "title": "改变入射速度",
      "action": "adjust",
      "description": "快慢粒子分别上下偏转",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：快慢粒子分别上下偏转"
@@ -2433,13 +2433,13 @@
      "title": "调节场强选速",
      "action": "adjust",
      "description": "E改变，直行速度随之改变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：E改变，直行速度随之改变"
     },
     {
-     "title": "v=E/B定格",
+     "title": "v=E⁄B定格",
      "action": "read",
      "description": "两力等大反向高亮",
      "cameraHint": "定格特写：读数与公式同框",
@@ -2485,7 +2485,7 @@
      "title": "改变流速测电压",
      "action": "adjust",
      "description": "流速改变，电压成比例变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：流速改变，电压成比例变"
@@ -2494,7 +2494,7 @@
      "title": "切换磁流体发电",
      "action": "adjust",
      "description": "等离子体喷入，两极接负载灯亮",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：等离子体喷入，两极接负载灯亮"
@@ -2528,7 +2528,7 @@
      "title": "入射侧插两针",
      "action": "adjust",
      "description": "大头针竖直插入定入射线",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：大头针竖直插入定入射线"
@@ -2552,7 +2552,7 @@
      "narration": "无手自动化：光路连线，入射折射角量取"
     },
     {
-     "title": "n=sinθ1/sinθ2",
+     "title": "n=sinθ1⁄sinθ2",
      "action": "read",
      "description": "正弦比定格",
      "cameraHint": "定格特写：读数与公式同框",
@@ -2580,7 +2580,7 @@
      "title": "调共轴平行",
      "action": "adjust",
      "description": "各元件中心等高，缝互相平行",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：各元件中心等高，缝互相平行"
@@ -2613,7 +2613,7 @@
      "narration": "无手自动化：双缝到屏距离量取"
     },
     {
-     "title": "λ=dΔx/L定格",
+     "title": "λ=dΔx⁄L定格",
      "action": "read",
      "description": "波长数值与颜色对应",
      "cameraHint": "定格特写：读数与公式同框",
@@ -2641,7 +2641,7 @@
      "title": "入射角渐增",
      "action": "adjust",
      "description": "转台自转，折射光渐偏向界面",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：转台自转，折射光渐偏向界面"
@@ -2656,7 +2656,7 @@
      "narration": "无手自动化：折射光贴界面消失，角度定格"
     },
     {
-     "title": "sinC=1/n验证",
+     "title": "sinC=1⁄n验证",
      "action": "read",
      "description": "临界角与折射率对应",
      "cameraHint": "定格特写：读数与公式同框",
@@ -2693,7 +2693,7 @@
      "title": "移动蜡烛改变物距",
      "action": "adjust",
      "description": "物距减小像距增大像变大",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：物距减小像距增大像变大"
@@ -2711,7 +2711,7 @@
      "title": "物距小于f看虚像",
      "action": "adjust",
      "description": "撤光屏，透过透镜看正立放大像",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：撤光屏，透过透镜看正立放大像"
@@ -2754,7 +2754,7 @@
      "title": "缝宽渐窄",
      "action": "adjust",
      "description": "中央亮纹变宽",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：中央亮纹变宽"
@@ -2763,7 +2763,7 @@
      "title": "换短波长光源",
      "action": "adjust",
      "description": "条纹变窄",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：条纹变窄"
@@ -2806,7 +2806,7 @@
      "title": "旋转检偏器",
      "action": "adjust",
      "description": "光斑渐暗至消失再变亮",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：光斑渐暗至消失再变亮"
@@ -2867,7 +2867,7 @@
      "title": "改变观察角度",
      "action": "adjust",
      "description": "条纹颜色改变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：条纹颜色改变"
@@ -2910,7 +2910,7 @@
      "title": "换钠灯光源",
      "action": "adjust",
      "description": "光谱变黄色亮线",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：光谱变黄色亮线"
@@ -2977,7 +2977,7 @@
      "narration": "无手自动化：格数统计面积生成"
     },
     {
-     "title": "d=V/S定格",
+     "title": "d=V⁄S定格",
      "action": "read",
      "description": "分子直径数量级标注",
      "cameraHint": "定格特写：读数与公式同框",
@@ -3005,7 +3005,7 @@
      "title": "活塞缓慢压缩",
      "action": "adjust",
      "description": "体积减小，压强读数上升",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：体积减小，压强读数上升"
@@ -3023,13 +3023,13 @@
      "title": "活塞拉伸膨胀",
      "action": "adjust",
      "description": "体积增大压强减小",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：体积增大压强减小"
     },
     {
-     "title": "p-1/V成正比",
+     "title": "p-1⁄V成正比",
      "action": "read",
      "description": "数据点排成直线",
      "cameraHint": "定格特写：读数与公式同框",
@@ -3075,7 +3075,7 @@
      "title": "冰水冷却降温",
      "action": "adjust",
      "description": "换冰水浴，压强减小",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：换冰水浴，压强减小"
@@ -3127,7 +3127,7 @@
      "title": "冷却降温收缩",
      "action": "adjust",
      "description": "活塞内移体积减小",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：活塞内移体积减小"
@@ -3213,7 +3213,7 @@
      "title": "显微镜调焦",
      "action": "adjust",
      "description": "低倍找颗粒高倍追踪",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：低倍找颗粒高倍追踪"
@@ -3231,7 +3231,7 @@
      "title": "加热样品再观察",
      "action": "adjust",
      "description": "温度升高运动加剧",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：温度升高运动加剧"
@@ -3265,7 +3265,7 @@
      "title": "刺破圈内膜",
      "action": "adjust",
      "description": "棉线被拉成圆形",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：棉线被拉成圆形"
@@ -3283,7 +3283,7 @@
      "title": "滴入洗涤剂",
      "action": "adjust",
      "description": "表面张力减小硬币下沉",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：表面张力减小硬币下沉"
@@ -3335,7 +3335,7 @@
      "title": "增大电流重复",
      "action": "adjust",
      "description": "升温明显加快",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：升温明显加快"
@@ -3405,7 +3405,7 @@
      "title": "改变摆长重复",
      "action": "adjust",
      "description": "摆长改变，周期随之变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：摆长改变，周期随之变"
@@ -3439,7 +3439,7 @@
      "title": "拉开滑块至标记",
      "action": "adjust",
      "description": "位移定格后锁定",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：位移定格后锁定"
@@ -3466,7 +3466,7 @@
      "title": "增加配重重复",
      "action": "adjust",
      "description": "质量增大周期变长",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：质量增大周期变长"
@@ -3509,7 +3509,7 @@
      "title": "改变摆长重复",
      "action": "adjust",
      "description": "周期随摆长变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：周期随摆长变"
@@ -3518,7 +3518,7 @@
      "title": "换重球重复",
      "action": "adjust",
      "description": "周期不变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：周期不变"
@@ -3527,7 +3527,7 @@
      "title": "改变摆角重复",
      "action": "adjust",
      "description": "小角度内周期不变",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：小角度内周期不变"
@@ -3579,7 +3579,7 @@
      "title": "换挡板小孔",
      "action": "adjust",
      "description": "波通过小孔衍射扩散",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：波通过小孔衍射扩散"
@@ -3622,7 +3622,7 @@
      "title": "换不同频音叉",
      "action": "adjust",
      "description": "不发生共振",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：不发生共振"
@@ -3631,7 +3631,7 @@
      "title": "弦线驻波驱动",
      "action": "adjust",
      "description": "振动器驱动弦线驻波形成",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：振动器驱动弦线驻波形成"
@@ -3683,7 +3683,7 @@
      "title": "小车远离",
      "action": "adjust",
      "description": "频率曲线下降",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：频率曲线下降"
@@ -3726,7 +3726,7 @@
      "title": "驱动频率扫描",
      "action": "adjust",
      "description": "频率渐增，振幅先增后减",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：频率渐增，振幅先增后减"
@@ -3778,7 +3778,7 @@
      "title": "水位缓慢下降",
      "action": "adjust",
      "description": "声音渐强至最响共鸣",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：声音渐强至最响共鸣"
@@ -3796,7 +3796,7 @@
      "title": "继续降水位找第二共鸣",
      "action": "adjust",
      "description": "相邻共鸣位置差量取",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：相邻共鸣位置差量取"
@@ -3857,7 +3857,7 @@
      "title": "改变频率观察",
      "action": "adjust",
      "description": "波长随频率反比变化",
-     "cameraHint": "侧面特写：调节机构自转/自滑",
+     "cameraHint": "侧面特写：调节机构自转、自滑",
      "automation": "hoverTool",
      "duration": 3.8,
      "narration": "无手自动化：波长随频率反比变化"

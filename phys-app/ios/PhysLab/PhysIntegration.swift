@@ -133,66 +133,363 @@ struct PhysFormulaText: View {
                                                             with: "分之"))
     }
 
-    /// 按 ⁄ 切分：分子向左扩到上一个顶层运算符/未配对左括号，
-    /// 分母向右扩到下一个顶层运算符/未配对右括号（括号配平感知）。
+    /// 按 ⁄ 切分（与正文 PhysRichText 共用解析器，横线只覆盖分子分母）。
     private var segments: [Segment] {
-        let chars = Array(expression)
-        let ops: Set<Character> = ["＝", "=", "＋", "+", "－", "-", "×", "·",
-                                   "，", ",", "；", ";", " "]
-        var result: [Segment] = []
-        var i = 0
-        var pendingStart = 0
-        while i < chars.count {
-            if chars[i] == "⁄" {
-                // 分子左界
-                var left = i - 1
-                var depth = 0
-                while left >= pendingStart {
-                    let c = chars[left]
-                    if c == "）" || c == ")" { depth += 1 }
-                    else if c == "（" || c == "(" {
-                        if depth == 0 { break }
-                        depth -= 1
-                    } else if depth == 0 && ops.contains(c) { break }
-                    left -= 1
-                }
-                let numStart = left + 1
-                // 分母右界
-                var right = i + 1
-                depth = 0
-                while right < chars.count {
-                    let c = chars[right]
-                    if c == "（" || c == "(" {
-                        // 分母后跟注释括号（如 Δt（Δt→0））不并入分母
-                        if depth == 0 && right > i + 1 { break }
-                        depth += 1
-                    }
-                    else if c == "）" || c == ")" {
-                        if depth == 0 { break }
-                        depth -= 1
-                    } else if depth == 0 && ops.contains(c) { break }
-                    right += 1
-                }
-                if numStart > pendingStart {
-                    result.append(.text(String(chars[pendingStart..<numStart])))
-                }
-                let num = String(chars[numStart..<i])
-                let den = String(chars[(i + 1)..<right])
-                if num.isEmpty || den.isEmpty {
-                    result.append(.text(String(chars[pendingStart..<right])))
-                } else {
-                    result.append(.fraction(num, den))
-                }
-                i = right
-                pendingStart = right
-            } else {
-                i += 1
+        PhysFractionParser.parse(expression).map { seg in
+            switch seg {
+            case .text(let t): return .text(t)
+            case .fraction(let num, let den): return .fraction(num, den)
             }
+        }
+    }
+}
+
+
+// MARK: - 正文行内横线分数（PhysRichText）
+//
+// 数据层分数统一用分数斜线 ⁄ 标记（分子⁄分母）。正文混排时把分数排为
+// 真横线分数：分子在上、分母在下、横线只覆盖分子分母宽度（手写规范），
+// 与中文正文同行流式换行、行内垂直居中。无分数文本走普通 Text。
+
+enum PhysFractionParser {
+    enum Segment: Equatable {
+        case text(String)
+        case fraction(String, String)
+    }
+
+    /// 分子/分母扩张的停止字符：运算符与中英文标点、空白。
+    private static let stops: Set<Character> = [
+        "＝", "=", "＋", "+", "－", "-", "−", "×", "·", "，", ",", "；", ";",
+        "：", ":", "、", "。", "！", "？", " ", "\n", "《", "》", "「", "」",
+        "“", "”", "‘", "’", "\"", "'", "<", ">", "＜", "＞", "≤", "≥",
+        "≈", "∝", "→", "←", "↔", "±", "∞", "⁄", "/", "…", "—", "~", "∼",
+    ]
+
+    private static func isCJK(_ c: Character) -> Bool {
+        c.unicodeScalars.allSatisfy { (0x4E00...0x9FFF).contains($0.value) }
+    }
+
+    /// 按 ⁄ 切分：分子向左、分母向右扩张到停止字符或未配对括号，
+    /// 中文只允许紧跟字母的下标式尾缀（如 E有用⁄E总），防止吞掉正文。
+    static func parse(_ s: String) -> [Segment] {
+        let chars = Array(s)
+        var result: [Segment] = []
+        var pendingStart = 0
+        var i = 0
+        while i < chars.count {
+            guard chars[i] == "⁄" else { i += 1; continue }
+            // 分子左界
+            var left = i - 1
+            var depth = 0
+            var cjkRun = 0
+            while left >= pendingStart {
+                let c = chars[left]
+                if c == "）" || c == ")" { depth += 1; cjkRun = 0 }
+                else if c == "（" || c == "(" {
+                    if depth == 0 { break }
+                    depth -= 1; cjkRun = 0
+                } else if depth == 0 && stops.contains(c) { break }
+                else if depth == 0 && isCJK(c) {
+                    cjkRun += 1
+                    if cjkRun > 2 { break }
+                } else { cjkRun = 0 }
+                left -= 1
+            }
+            var numStart = left + 1
+            // 分子以中文开头说明扩张过头，回退到首个非中文字符
+            while numStart < i && isCJK(chars[numStart]) { numStart += 1 }
+            // 分母右界
+            var right = i + 1
+            depth = 0
+            cjkRun = 0
+            var seenNonCJK = false
+            var allowCJKTail = false
+            while right < chars.count {
+                let c = chars[right]
+                if c == "（" || c == "(" {
+                    if depth == 0 && right > i + 1 { break }
+                    depth += 1; seenNonCJK = true; cjkRun = 0
+                } else if c == "）" || c == ")" {
+                    if depth == 0 { break }
+                    depth -= 1; cjkRun = 0
+                } else if depth == 0 && stops.contains(c) { break }
+                else if depth == 0 && isCJK(c) {
+                    if !seenNonCJK { break }
+                    cjkRun += 1
+                    if cjkRun > 2 { break }
+                } else { seenNonCJK = true; cjkRun = 0 }
+                right += 1
+            }
+            var num = String(chars[numStart..<i])
+            var den = String(chars[(i + 1)..<right])
+            // 去掉成对的外层括号：（1⁄2）mv²、gx²⁄（2v₀²）
+            var consumeLeftParen = false
+            var consumeRightParen = false
+            if numStart > pendingStart,
+               chars[numStart - 1] == "（" || chars[numStart - 1] == "(",
+               right < chars.count,
+               chars[right] == "）" || chars[right] == ")" {
+                consumeLeftParen = true
+                consumeRightParen = true
+            }
+            if num.hasPrefix("（") && num.hasSuffix("）") && num.count > 2 {
+                num = String(num.dropFirst().dropLast())
+            }
+            if den.hasPrefix("（") && den.hasSuffix("）") && den.count > 2 {
+                den = String(den.dropFirst().dropLast())
+            }
+            let textEnd = consumeLeftParen ? numStart - 1 : numStart
+            if num.isEmpty || den.isEmpty {
+                i += 1
+                continue
+            }
+            if textEnd > pendingStart {
+                result.append(.text(String(chars[pendingStart..<textEnd])))
+            }
+            result.append(.fraction(num, den))
+            i = consumeRightParen ? right + 1 : right
+            pendingStart = i
         }
         if pendingStart < chars.count {
             result.append(.text(String(chars[pendingStart...])))
         }
-        return result.isEmpty ? [.text(expression)] : result
+        return result.isEmpty ? [.text(s)] : result
+    }
+
+    static func accessibilityLabel(_ s: String) -> String {
+        parse(s).map { seg in
+            switch seg {
+            case .text(let t): return t
+            case .fraction(let num, let den): return "\(den)分之\(num)"
+            }
+        }.joined()
+    }
+}
+
+/// 正文混排文本：分数为横线上下结构，其余文字流式换行。
+struct PhysRichText: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    var text: String
+    var fontSize: CGFloat = 15
+    var weight: Font.Weight = .regular
+    var color: Color = .primary
+    var maxLines: Int? = nil
+
+    init(_ text: String, fontSize: CGFloat = 15,
+         weight: Font.Weight = .regular, color: Color = .primary,
+         maxLines: Int? = nil) {
+        self.text = text
+        self.fontSize = fontSize
+        self.weight = weight
+        self.color = color
+        self.maxLines = maxLines
+    }
+
+    private var scaled: CGFloat {
+        let factor: CGFloat
+        switch dynamicTypeSize {
+        case .xSmall: factor = 0.85
+        case .small: factor = 0.92
+        case .medium: factor = 0.97
+        case .large: factor = 1.0
+        case .xLarge: factor = 1.12
+        case .xxLarge: factor = 1.24
+        case .xxxLarge: factor = 1.36
+        default: factor = 1.6
+        }
+        return fontSize * factor
+    }
+
+    private enum Atom: Identifiable {
+        case text(Int, String)
+        case fraction(Int, String, String)
+        case lineBreak(Int)
+        var id: Int {
+            switch self {
+            case .text(let i, _), .fraction(let i, _, _),
+                 .lineBreak(let i): return i
+            }
+        }
+    }
+
+    private var atoms: [Atom] {
+        var out: [Atom] = []
+        var idx = 0
+        for seg in PhysFractionParser.parse(text) {
+            switch seg {
+            case .fraction(let num, let den):
+                out.append(.fraction(idx, num, den)); idx += 1
+            case .text(let t):
+                // 中文逐字成原子便于换行；拉丁/数字串整词成原子
+                var word = ""
+                func flush() {
+                    if !word.isEmpty {
+                        out.append(.text(idx, word)); idx += 1; word = ""
+                    }
+                }
+                for c in t {
+                    if c == "\n" {
+                        flush()
+                        out.append(.lineBreak(idx)); idx += 1
+                    } else if c.unicodeScalars.allSatisfy({
+                        (0x4E00...0x9FFF).contains($0.value)
+                            || (0x3000...0x303F).contains($0.value)
+                            || (0xFF00...0xFFEF).contains($0.value)
+                    }) {
+                        flush()
+                        out.append(.text(idx, String(c))); idx += 1
+                    } else {
+                        word.append(c)
+                    }
+                }
+                flush()
+            }
+        }
+        return out
+    }
+
+    var body: some View {
+        if !text.contains("⁄") {
+            Text(text)
+                .font(.system(size: scaled, weight: weight))
+                .foregroundStyle(color)
+                .lineLimit(maxLines)
+                .fixedSize(horizontal: false, vertical: true)
+        } else {
+            PhysFlowLayout(lineSpacing: max(3, scaled * 0.32),
+                           maxLines: maxLines) {
+                ForEach(atoms) { atom in
+                    atomView(atom)
+                        .layoutValue(key: PhysLineBreakKey.self,
+                                     value: isBreak(atom))
+                }
+            }
+            .clipped()
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(
+                PhysFractionParser.accessibilityLabel(text))
+        }
+    }
+
+    private func isBreak(_ atom: Atom) -> Bool {
+        if case .lineBreak = atom { return true }
+        return false
+    }
+
+    @ViewBuilder
+    private func atomView(_ atom: Atom) -> some View {
+        switch atom {
+        case .text(_, let s):
+            Text(s)
+                .font(.system(size: scaled, weight: weight))
+                .foregroundStyle(color)
+                .fixedSize(horizontal: true, vertical: false)
+        case .fraction(_, let num, let den):
+            VStack(spacing: 0.5) {
+                Text(num)
+                    .font(.system(size: scaled * 0.8, weight: weight))
+                    .foregroundStyle(color)
+                Rectangle()
+                    .fill(color)
+                    .frame(height: max(1, scaled * 0.06))
+                Text(den)
+                    .font(.system(size: scaled * 0.8, weight: weight))
+                    .foregroundStyle(color)
+            }
+            .fixedSize()
+            .padding(.horizontal, 1.5)
+        case .lineBreak:
+            Color.clear.frame(width: 0, height: 0)
+        }
+    }
+}
+
+private struct PhysLineBreakKey: LayoutValueKey {
+    static var defaultValue: Bool = false
+}
+
+/// 贪心流式换行：原子行内垂直居中（分数中心对齐正文行中心）。
+private struct PhysFlowLayout: Layout {
+    var lineSpacing: CGFloat
+    var maxLines: Int? = nil
+
+    private struct Item { var index: Int; var size: CGSize }
+    private struct Line {
+        var items: [Item] = []
+        var width: CGFloat = 0
+        var height: CGFloat = 0
+    }
+
+    private func computeLines(maxWidth: CGFloat,
+                              subviews: Subviews) -> [Line] {
+        var lines: [Line] = []
+        var current = Line()
+        for (index, subview) in subviews.enumerated() {
+            if subview[PhysLineBreakKey.self] {
+                lines.append(current)
+                current = Line()
+                continue
+            }
+            let size = subview.sizeThatFits(.unspecified)
+            if !current.items.isEmpty, maxWidth.isFinite,
+               current.width + size.width > maxWidth {
+                lines.append(current)
+                current = Line()
+            }
+            current.items.append(Item(index: index, size: size))
+            current.width += size.width
+            current.height = max(current.height, size.height)
+        }
+        if !current.items.isEmpty || lines.isEmpty {
+            lines.append(current)
+        }
+        if let maxLines, lines.count > maxLines {
+            lines = Array(lines.prefix(maxLines))
+        }
+        return lines
+    }
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews,
+                      cache: inout ()) -> CGSize {
+        var maxWidth = proposal.width ?? CGFloat.infinity
+        if maxWidth <= 1 { maxWidth = CGFloat.infinity }
+        let lines = computeLines(maxWidth: maxWidth, subviews: subviews)
+        var width: CGFloat = 0
+        var height: CGFloat = 0
+        for (idx, line) in lines.enumerated() {
+            width = max(width, line.width)
+            height += max(line.height, 1)
+            if idx > 0 { height += lineSpacing }
+        }
+        if maxWidth.isFinite { width = min(width, maxWidth) }
+        return CGSize(width: width, height: height)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize,
+                       subviews: Subviews, cache: inout ()) {
+        let maxWidth = bounds.width <= 1 ? CGFloat.infinity : bounds.width
+        let lines = computeLines(maxWidth: maxWidth, subviews: subviews)
+        var placed = Set<Int>()
+        var y = bounds.minY
+        for line in lines {
+            var x = bounds.minX
+            for item in line.items {
+                subviews[item.index].place(
+                    at: CGPoint(x: x,
+                                y: y + (line.height - item.size.height) / 2),
+                    proposal: ProposedViewSize(item.size))
+                placed.insert(item.index)
+                x += item.size.width
+            }
+            y += line.height + lineSpacing
+        }
+        // 超出 maxLines 的原子移到可视区外（外层 clipped）
+        for (index, subview) in subviews.enumerated()
+        where !placed.contains(index) {
+            subview.place(at: CGPoint(x: bounds.minX,
+                                      y: bounds.maxY + 1000),
+                          proposal: .unspecified)
+        }
     }
 }
 
@@ -491,7 +788,7 @@ struct PhysExampleSectionView: View {
                         color: Theme.amber)
                 Spacer(minLength: 0)
             }
-            Text(q.stem).font(.subheadline.weight(.medium))
+            PhysRichText(q.stem, fontSize: 15, weight: .medium)
             if let figure = q.figure, !figure.isEmpty {
                 PhysSVGFigureView(svg: figure)
             }
@@ -514,9 +811,9 @@ struct PhysExampleSectionView: View {
                             .foregroundStyle(correct ? Color.green : Color.red)
                     } else {
                         Text("参考答案").font(.subheadline.weight(.semibold))
-                        Text(q.answer).font(.subheadline)
+                        PhysRichText(q.answer, fontSize: 15)
                     }
-                    Text(q.analysis).font(.subheadline)
+                    PhysRichText(q.analysis, fontSize: 15)
                     if !q.source.isEmpty {
                         Text(q.source)
                             .font(.caption).foregroundStyle(.secondary)
@@ -565,10 +862,7 @@ struct PhysExampleSectionView: View {
                                 : (isPicked ? Theme.accent
                                    : Theme.accent.opacity(0.14)),
                                 in: Circle())
-                Text(text)
-                    .font(.subheadline)
-                    .foregroundStyle(Color.primary)
-                    .multilineTextAlignment(.leading)
+                PhysRichText(text, fontSize: 15)
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 12).padding(.vertical, 9)
@@ -610,7 +904,7 @@ struct PhysExamAnalysisSectionView: View {
                             .frame(width: 22, height: 22)
                             .background(Color(red: 0.85, green: 0.35,
                                               blue: 0.90), in: Circle())
-                        Text(point).font(.subheadline)
+                        PhysRichText(point, fontSize: 15)
                         Spacer(minLength: 0)
                     }
                 }
@@ -639,7 +933,7 @@ struct PhysExamAnalysisSectionView: View {
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.secondary)
             }
-            Text(entry.question).font(.subheadline.weight(.medium))
+            PhysRichText(entry.question, fontSize: 15, weight: .medium)
             if opened.contains(entry.id) {
                 VStack(alignment: .leading, spacing: 6) {
                     labeled("答", entry.answer)
@@ -675,7 +969,7 @@ struct PhysExamAnalysisSectionView: View {
                 .frame(width: 20, height: 20)
                 .background(Color(red: 0.85, green: 0.35, blue: 0.90),
                             in: Circle())
-            Text(text).font(.subheadline)
+            PhysRichText(text, fontSize: 15)
             Spacer(minLength: 0)
         }
     }

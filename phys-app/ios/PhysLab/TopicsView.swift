@@ -216,8 +216,7 @@ struct CheckpointRow: View {
                             .font(.caption).foregroundStyle(Theme.amber)
                     }
                 }
-                Text(checkpoint.core)
-                    .font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
+                PhysRichText(checkpoint.core, fontSize: 15, color: .secondary, maxLines: 2)
                 HStack(spacing: 6) {
                     if !checkpoint.bookTitle.isEmpty {
                         TagPill(text: checkpoint.bookTitle, color: Theme.accent)
@@ -258,14 +257,13 @@ struct CheckpointDetailView: View {
                     Text(checkpoint.title).font(.title2.weight(.bold))
                 }
                 section(number: "一", title: "核心结论", color: Theme.accent) {
-                    Text(checkpoint.core.isEmpty ? "本考点以概念辨析为主，结合下方公式理解。" : checkpoint.core)
-                        .font(.body)
+                    PhysRichText(checkpoint.core.isEmpty ? "本考点以概念辨析为主，结合下方公式理解。" : checkpoint.core, fontSize: 17)
                 }
                 section(number: "二", title: "推导过程",
                         color: Color(red: 0.05, green: 0.62, blue: 0.75)) {
-                    Text(checkpoint.derivation.isEmpty
-                         ? "推导见核心结论与下方公式。" : checkpoint.derivation)
-                        .font(.body)
+                    PhysRichText(checkpoint.derivation.isEmpty
+                         ? "推导见核心结论与下方公式。" : checkpoint.derivation,
+                         fontSize: 17)
                 }
                 section(number: "三", title: "公式",
                         color: Color(red: 0.45, green: 0.28, blue: 0.95)) {
@@ -289,7 +287,7 @@ struct CheckpointDetailView: View {
                         color: Color(red: 0.15, green: 0.72, blue: 0.40)) {
                     VStack(alignment: .leading, spacing: 8) {
                         if !checkpoint.exampleNote.isEmpty {
-                            Text(checkpoint.exampleNote).font(.subheadline)
+                            PhysRichText(checkpoint.exampleNote, fontSize: 15)
                         }
                         Text("下方例题点选作答，提交后揭晓解析。")
                             .font(.caption).foregroundStyle(.secondary)
@@ -310,7 +308,7 @@ struct CheckpointDetailView: View {
                                     Image(systemName: "exclamationmark.triangle.fill")
                                         .font(.caption).foregroundStyle(Theme.amber)
                                         .padding(.top, 3)
-                                    Text(item).font(.subheadline)
+                                    PhysRichText(item, fontSize: 15)
                                     Spacer(minLength: 0)
                                 }
                             }
