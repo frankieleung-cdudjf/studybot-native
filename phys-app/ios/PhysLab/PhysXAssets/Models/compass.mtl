@@ -1,0 +1,42 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl blue_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/blue_enamel_albedo.png
+map_Pr ../Textures/blue_enamel_roughness.png
+norm ../Textures/blue_enamel_normal.png
+
+newmtl brass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brass_albedo.png
+map_Pr ../Textures/brass_roughness.png
+norm ../Textures/brass_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl white_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/white_enamel_albedo.png
+map_Pr ../Textures/white_enamel_roughness.png
+norm ../Textures/white_enamel_normal.png
+
+newmtl wood_bench
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/wood_bench_albedo.png
+map_Pr ../Textures/wood_bench_roughness.png
+norm ../Textures/wood_bench_normal.png
+

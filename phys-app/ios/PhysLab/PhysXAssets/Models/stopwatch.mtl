@@ -1,0 +1,48 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl brass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brass_albedo.png
+map_Pr ../Textures/brass_roughness.png
+norm ../Textures/brass_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl dark_anodized
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/dark_anodized_albedo.png
+map_Pr ../Textures/dark_anodized_roughness.png
+norm ../Textures/dark_anodized_normal.png
+
+newmtl dial_stopwatch
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/dial_stopwatch_albedo.png
+map_Pr ../Textures/dial_stopwatch_roughness.png
+norm ../Textures/dial_stopwatch_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl stainless_dark
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/stainless_dark_albedo.png
+map_Pr ../Textures/stainless_dark_roughness.png
+norm ../Textures/stainless_dark_normal.png
+

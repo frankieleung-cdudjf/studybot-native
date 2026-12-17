@@ -1995,6 +1995,9 @@ extension PhysScenes {
     // MARK: 测电动势内阻（U-I 描点拟合 + 电源内部微观）
 
     static func scenePowerSource(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("dry_cell_battery", at: pv(3.9, -1.84, 1.55), scale: 0.55, rotY: -0.3)
+        b.hdModel("resistor_component", at: pv(-3.8, -1.84, 1.8), scale: 0.55, rotY: 0.3)
         let emf = b.p("emf", 6), r = b.p("r", 1.5), R = b.p("R", 8)
         let iNow = emf / (R + r), uNow = emf - iNow * r
         if b.micro {
@@ -2176,6 +2179,9 @@ extension PhysScenes {
     // MARK: 整流滤波（半波波形 + 电容平滑 + PN 结微观）
 
     static func sceneRectifier(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("diode_component", at: pv(-3.9, -1.84, 1.7), scale: 0.6, rotY: 0.35)
+        b.hdModel("light_bulb", at: pv(3.95, -1.84, 1.6), scale: 0.52, rotY: -0.3)
         let um = b.p("volt", 12), cap = b.p("filter", 1000)
         let f = b.p("freq", 50)
         // 变压器降压 + 二极管 + 负载电阻 + 滤波电容
@@ -2583,6 +2589,8 @@ extension PhysScenes {
     // MARK: 油膜法（单分子层铺展 + 分子直径）
 
     static func sceneThermal(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("water_tank", at: pv(-3.85, -1.84, -1.9), scale: 0.64, rotY: 0.3)
         let V = b.p("volume", 10), S = b.p("area", 100)
         let dNm = V * 1e-6 / S * 100
         // 浅水盘 + 痱子粉层 + 油膜（面积随 S）

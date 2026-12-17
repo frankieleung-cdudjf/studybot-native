@@ -1,0 +1,60 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl cable_black_pvc
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/cable_black_pvc_albedo.png
+map_Pr ../Textures/cable_black_pvc_roughness.png
+norm ../Textures/cable_black_pvc_normal.png
+
+newmtl dark_anodized
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/dark_anodized_albedo.png
+map_Pr ../Textures/dark_anodized_roughness.png
+norm ../Textures/dark_anodized_normal.png
+
+newmtl led_phosphor
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/led_phosphor_albedo.png
+map_Pr ../Textures/led_phosphor_roughness.png
+norm ../Textures/led_phosphor_normal.png
+
+newmtl lens_glass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/lens_glass_albedo.png
+map_Pr ../Textures/lens_glass_roughness.png
+norm ../Textures/lens_glass_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl rubber_mat
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/rubber_mat_albedo.png
+map_Pr ../Textures/rubber_mat_roughness.png
+norm ../Textures/rubber_mat_normal.png
+
+newmtl stainless_dark
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/stainless_dark_albedo.png
+map_Pr ../Textures/stainless_dark_roughness.png
+norm ../Textures/stainless_dark_normal.png
+
+newmtl white_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/white_enamel_albedo.png
+map_Pr ../Textures/white_enamel_roughness.png
+norm ../Textures/white_enamel_normal.png
+

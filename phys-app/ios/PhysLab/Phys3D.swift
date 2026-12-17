@@ -1191,7 +1191,8 @@ final class PhysSceneCoordinator: NSObject,
         floor.reflectivity = 0.22
         floor.reflectionFalloffStart = 0
         floor.reflectionFalloffEnd = 6
-        let floorMat = PhysMat.hd("dark_anodized")
+        let floorMat = PhysMat.hdTiled("marble_stage", repeat: 8)
+            ?? PhysMat.hdTiled("dark_anodized", repeat: 8)
             ?? PhysMat.pbr(0x0B1D38, roughness: 0.32, metalness: 0.25)
         floor.firstMaterial = floorMat
         let floorNode = SCNNode(geometry: floor)
@@ -1203,14 +1204,14 @@ final class PhysSceneCoordinator: NSObject,
         let topGeo = SCNBox(width: 10, height: 0.38, length: 6.8,
                             chamferRadius: 0.09)
         // 展台台面走线A深蓝阳极氧化 PBR（对齐化境机械键盘质感）
-        topGeo.firstMaterial = PhysMat.hd("dark_anodized")
+        topGeo.firstMaterial = PhysMat.hdTiled("dark_anodized", repeat: 5)
             ?? PhysMat.pbr(0x16345E, roughness: 0.36, metalness: 0.38)
         let top = SCNNode(geometry: topGeo)
         top.position = SCNVector3(0, -2.03, 0)
         stage.addChildNode(top)
         let skirtGeo = SCNBox(width: 10.5, height: 0.22, length: 7.3,
                               chamferRadius: 0.08)
-        skirtGeo.firstMaterial = PhysMat.hd("rubber_mat")
+        skirtGeo.firstMaterial = PhysMat.hdTiled("rubber_mat", repeat: 6)
             ?? PhysMat.pbr(0x0C2142, roughness: 0.45, metalness: 0.45)
         let skirt = SCNNode(geometry: skirtGeo)
         skirt.position = SCNVector3(0, -2.28, 0)
@@ -1353,6 +1354,20 @@ enum PhysMat {
     static func hd(_ name: String) -> SCNMaterial? {
         guard PhysHD.texture(name + "_albedo") != nil else { return nil }
         return PhysHD.material(name)
+    }
+
+    /// 平铺版 HD 材质（舞台/地面大面 UV 0-1 会拉长拉丝纹理，
+    /// 克隆材质并对四图统一 contentsTransform 平铺）
+    static func hdTiled(_ name: String, repeat r: Float) -> SCNMaterial? {
+        guard let base = hd(name),
+              let m = base.copy() as? SCNMaterial else { return nil }
+        let t = SCNMatrix4MakeScale(r, r, 1)
+        for prop in [m.diffuse, m.roughness, m.metalness, m.normal] {
+            prop.contentsTransform = t
+            prop.wrapS = .repeat
+            prop.wrapT = .repeat
+        }
+        return m
     }
 
     static func pbr(_ hex: UInt32, roughness: CGFloat = 0.42,
@@ -2303,6 +2318,8 @@ enum PhysScenes {
     // MARK: 斜面滑块受力
 
     static func incline(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("incline_cart", at: pv(-3.8, -1.84, -1.95), scale: 0.62, rotY: 0.25)
         let th = b.p("angle", 30) * Double.pi / 180
         let mu = b.p("mu", 0.2), m = b.p("mass", 2)
         let slide = tan(th) > mu
@@ -2392,8 +2409,8 @@ enum PhysScenes {
             }
         }
         // 线A斜面器材（右后：量角器/摩擦面/滑块逐件建模）
-        b.hdModel("incline_plane", at: pv(3.55, -1.84, -2.0),
-                  scale: 0.55, rotY: -0.35)
+        b.hdModel("incline_plane", at: pv(3.7, -1.84, 1.35),
+                  scale: 0.62, rotY: -0.5)
         b.lab("m=\(physFmt(m, 1))kg  μ=\(physFmt(mu, 2))",
               at: pv(-3.4, 2.25, 0), hex: 0xA5D8FF)
         b.lab(slide ? "a=\(physFmt(a)) m/s² 加速下滑" : "静止：tanθ ≤ μ",
@@ -2425,6 +2442,8 @@ enum PhysScenes {
     // MARK: 平抛 / 斜抛
 
     static func projectile(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("projectile_launcher", at: pv(-3.9, -1.84, -1.9), scale: 0.66, rotY: 0.3)
         let v0 = b.p("v0", 10), h = b.p("height", 5)
         let th = b.p("angle", 0) * Double.pi / 180
         let g = PhysSceneCatalog.g
@@ -2533,6 +2552,8 @@ enum PhysScenes {
     // MARK: 匀变速 + 打点纸带 + v-t 图像同步
 
     static func uniformAccel(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("stopwatch", at: pv(4.15, -1.84, 1.7), scale: 0.55, rotY: -0.3)
         let a = b.p("a", 1.2), v0 = b.p("v0", 0.5)
         let tEnd = 3.0
         let xEnd = v0 * tEnd + 0.5 * a * tEnd * tEnd
@@ -2660,6 +2681,8 @@ enum PhysScenes {
     // MARK: 圆周运动（水平面 / 竖直面双视角）
 
     static func circular(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("gyroscope", at: pv(4.05, -1.84, -1.85), scale: 0.58, rotY: -0.3)
         let r = b.p("r", 1.2), w = b.p("omega", 2.5), m = b.p("mass", 0.5)
         let g = PhysSceneCatalog.g
         if !b.micro {
@@ -2818,6 +2841,8 @@ enum PhysScenes {
     }
 
     static func orbit(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("satellite_model", at: pv(3.6, -1.84, 1.9), scale: 0.42, rotY: -0.5)
         let alt = b.p("altitude", 2000)
         let rv = 1.75 + 1.45 * log10((6371 + alt) / 6671)
             / log10(42371 / 6671)
@@ -2974,6 +2999,8 @@ enum PhysScenes {
     // MARK: 碰撞与动量守恒
 
     static func collision(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("newton_cradle", at: pv(-3.75, -1.84, -1.95), scale: 0.62, rotY: 0.25)
         let m1 = b.p("m1", 1), m2 = b.p("m2", 1.5)
         let v1 = b.p("v1", 3), v2 = b.p("v2", -1), e = b.p("e", 0.8)
         let v1p = ((m1 - e * m2) * v1 + (1 + e) * m2 * v2) / (m1 + m2)
@@ -3170,15 +3197,15 @@ enum PhysScenes {
                          xLabel: "t", yLabel: b.micro ? "x" : "θ",
                          curve: curve, hex: 0xFFD43B)
         // 线A测量器材（前排两侧）：游标卡尺测摆球直径 / 螺旋测微器
-        b.hdModel("vernier_caliper", at: pv(-4.05, -1.84, 1.75),
-                  scale: 0.45, rotY: 0.55)
-        b.hdModel("micrometer", at: pv(4.25, -1.84, 1.65),
-                  scale: 0.45, rotY: -0.55)
+        b.hdModel("vernier_caliper", at: pv(-3.7, -1.84, 1.9),
+                  scale: 0.5, rotY: 0.55)
+        b.hdModel("micrometer", at: pv(3.85, -1.84, 1.85),
+                  scale: 0.5, rotY: -0.55)
         // 线A单摆台器材（后排右侧）：摆球/摆线 group 绕悬点同步摆
         var hdBob: SCNNode?
         if let stand = b.hdModel("pendulum_stand",
-                                 at: pv(4.15, -1.84, -1.85),
-                                 scale: 0.6, rotY: -0.3) {
+                                 at: pv(-4.05, -1.84, -1.85),
+                                 scale: 0.62, rotY: 0.3) {
             hdBob = PhysHD.pivotGroup(
                 in: stand, names: ["bob", "bob_hook", "string"],
                 pivot: SCNVector3(0.75, 3.48, 0))
@@ -3255,6 +3282,8 @@ extension PhysBuilder {
 extension PhysScenes {
 
     static func spring(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("spring_balance", at: pv(4.15, -1.84, -1.7), scale: 0.62, rotY: -0.3)
         let k = b.p("k", 40), m = b.p("mass", 0.5), amp = b.p("amp", 0.3)
         let omega = sqrt(k / m)
         let trackY = -1.15
@@ -3355,6 +3384,8 @@ extension PhysScenes {
     // MARK: 机械波（质点振动与波传播分离）
 
     static func wave(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("tuning_fork", at: pv(-4.0, -1.84, -1.8), scale: 0.6, rotY: 0.3)
         let lambda = b.p("lambda", 1.6), f = b.p("freq", 1)
         let amp = b.p("amp", 0.28)
         let vWave = lambda * f
@@ -3511,6 +3542,9 @@ extension PhysScenes {
     // MARK: 传送带摩擦
 
     static func friction(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("balance_scale", at: pv(-3.85, -1.84, -1.9), scale: 0.62, rotY: 0.3)
+        b.hdModel("lever_beam", at: pv(3.8, -1.84, -2.0), scale: 0.6, rotY: -0.25)
         let beltV = b.p("beltV", 3), mu = b.p("mu", 0.3)
         let g = PhysSceneCatalog.g
         let a = mu * g
@@ -3625,6 +3659,8 @@ extension PhysScenes {
     // MARK: 连接体（阿特伍德机 + 隔离法双视角）
 
     static func atwood(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("pulley_system", at: pv(4.05, -1.84, -1.85), scale: 0.6, rotY: -0.3)
         let m1 = b.p("m1", 1.5), m2 = b.p("m2", 2.5)
         let g = PhysSceneCatalog.g
         let a = (m2 - m1) * g / (m1 + m2)
@@ -3817,6 +3853,10 @@ extension PhysScenes {
 extension PhysScenes {
 
     static func circuit(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("knife_switch", at: pv(-3.9, -1.84, 1.7), scale: 0.55, rotY: 0.4)
+        b.hdModel("connecting_wires", at: pv(0.6, -1.84, 2.15), scale: 0.55, rotY: 0)
+        b.hdModel("multimeter", at: pv(3.95, -1.84, -2.0), scale: 0.52, rotY: -0.35)
         let emf = b.p("emf", 6), rIn = b.p("r", 1), rOut = b.p("R", 9)
         let current = emf / (rOut + rIn)
         let uTerm = emf - current * rIn
@@ -3891,10 +3931,10 @@ extension PhysScenes {
         b.dashed(from: pv(-3.3, -1.35, 0.2), to: pv(0.85, -1.15, 0.55),
                  PhysMat.glow(0x4DABF7, alpha: 0.85))
         // 线A器材台（后排）：学生电源 + 滑动变阻器，滑片 group 随 R 移动
-        b.hdModel("power_supply", at: pv(-3.35, -1.84, -2.05),
-                  scale: 0.62, rotY: 0.18)
+        b.hdModel("power_supply", at: pv(-3.5, -1.84, -1.95),
+                  scale: 0.78, rotY: 0.18)
         if let rheo = b.hdModel("sliding_rheostat",
-                                at: pv(0.1, -1.84, -2.15), scale: 0.58) {
+                                at: pv(0.2, -1.84, -2.0), scale: 0.75) {
             if let slider = PhysHD.groupContainer(
                 in: rheo,
                 names: ["slider_block", "slider_contact",
@@ -3903,8 +3943,8 @@ extension PhysScenes {
                     -0.85 + sliderFrac * 1.7 - 0.35)
             }
         }
-        b.hdModel("resistance_box", at: pv(-1.15, -1.84, -2.2),
-                  scale: 0.5, rotY: -0.15)
+        b.hdModel("resistance_box", at: pv(-1.25, -1.84, -2.05),
+                  scale: 0.68, rotY: -0.15)
         needleA.eulerAngles.z = Float(
             Double.pi * 0.75 - physClamp(current / 3, 0, 1) * Double.pi * 1.5)
         needleV.eulerAngles.z = Float(
@@ -4078,6 +4118,8 @@ extension PhysScenes {
     // MARK: 电场线与等势面（数值积分场线 + marching squares 等势线）
 
     static func electricField(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("electroscope", at: pv(-4.0, -1.84, 1.5), scale: 0.55, rotY: 0.3)
         let mode = Int(b.p("mode", 0).rounded())
         let Q = b.p("Q", 5), dist = b.p("dist", 1)
         if mode == 2 {
@@ -4339,6 +4381,8 @@ extension PhysScenes {
 extension PhysScenes {
 
     static func magneticField(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("compass", at: pv(4.0, -1.84, 1.6), scale: 0.55, rotY: -0.3)
         if b.micro {
             barMagnet(b)
             return
@@ -4595,6 +4639,8 @@ extension PhysScenes {
     // MARK: 电磁感应（磁铁-螺线管-灵敏电流计-Φ/e 同步图像）
 
     static func induction(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("electromagnet", at: pv(-3.9, -1.84, 1.45), scale: 0.62, rotY: 0.35)
         let speed = b.p("speed", 1), turns = b.p("turns", 400)
         let bField = b.p("B", 0.3)
         let coilCenter = pv(1.35, 0.35, 0)
@@ -4728,6 +4774,8 @@ extension PhysScenes {
     // MARK: 交流发电机（线圈旋转 ↔ 正弦图像同步）
 
     static func acGenerator(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("electric_motor", at: pv(-3.9, -1.84, 1.5), scale: 0.62, rotY: 0.4)
         let bField = b.p("B", 0.5), area = b.p("area", 200)
         let turns = b.p("turns", 50), freq = b.p("freq", 1)
         let em = turns * bField * area * 1e-4 * 2 * Double.pi * freq
@@ -4822,8 +4870,8 @@ extension PhysScenes {
         // 线A手摇发电机器材（右前）：线圈/转轴/摇柄 group 绕转轴同步转
         var hdGenCoil: SCNNode?
         if let gen = b.hdModel("generator_model",
-                               at: pv(3.45, -1.84, 1.05),
-                               scale: 0.55, rotY: -0.55) {
+                               at: pv(3.15, -1.84, 1.15),
+                               scale: 0.68, rotY: -0.55) {
             hdGenCoil = PhysHD.pivotGroup(
                 in: gen,
                 names: ["coil", "coil2", "shaft", "slip_ring_a",
@@ -4913,10 +4961,10 @@ extension PhysScenes {
                hex: 0x22D3EE, r: 0.065)
         b.lab("交变磁通 Φ", at: pv(0, 0.15, 0.85), hex: 0x22D3EE, scale: 0.95)
         // 线A器材台（后排）：叠片铁芯变压器 + 示波器
-        b.hdModel("transformer_core", at: pv(0, -1.84, -2.25),
-                  scale: 0.66)
-        b.hdModel("oscilloscope", at: pv(-3.85, -1.84, -1.95),
-                  scale: 0.46, rotY: 0.35)
+        b.hdModel("transformer_core", at: pv(0, -1.84, -2.15),
+                  scale: 0.85)
+        b.hdModel("oscilloscope", at: pv(-3.95, -1.84, -1.75),
+                  scale: 0.58, rotY: 0.35)
         // 输入交流源 + 输出灯泡 + 电压柱
         b.box(0.9, 0.9, 0.7, PhysMat.bluePlastic, at: pv(-3.7, -0.6, 0.6),
               chamfer: 0.08)
@@ -4962,16 +5010,19 @@ extension PhysScenes {
 extension PhysScenes {
 
     static func opticsLens(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("convex_lens_set", at: pv(-3.75, -1.84, 1.65), scale: 0.62, rotY: 0.35)
+        b.hdModel("triangular_prism", at: pv(3.85, -1.84, 1.7), scale: 0.6, rotY: -0.4)
         let f = b.p("f", 10), u = b.p("u", 30), hObj = b.p("h", 3)
         let scale = 0.085
         let lensX = 0.4
         let objX = lensX - u * scale
         let axisY = -0.35
         // 线A透镜光具座器材（后排：蜡烛/透镜环/光屏逐件建模）
-        b.hdModel("optical_bench_lens", at: pv(0, -1.84, -2.15),
-                  scale: 0.64)
-        b.hdModel("prism_spectrometer", at: pv(3.9, -1.84, -2.0),
-                  scale: 0.42, rotY: -0.4)
+        b.hdModel("optical_bench_lens", at: pv(0, -1.84, -1.95),
+                  scale: 0.85)
+        b.hdModel("prism_spectrometer", at: pv(3.55, -1.84, -1.9),
+                  scale: 0.52, rotY: -0.4)
         // 光具座导轨 + 刻度
         b.box(9.2, 0.16, 0.9, PhysMat.darkMetal, at: pv(0, -1.68, 0))
         for i in 0...18 {
@@ -5078,12 +5129,14 @@ extension PhysScenes {
     }
 
     static func interference(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("light_source", at: pv(-4.0, -1.84, 1.6), scale: 0.62, rotY: 0.4)
         let lambda = b.p("lambda", 550), d = b.p("d", 0.25)
         let L = b.p("L", 1)
         let dxMm = L * lambda / (d * 1000)
         // 线A双缝光具座器材（后排：激光器/双缝板/光屏逐件建模）
-        b.hdModel("double_slit_bench", at: pv(0, -1.84, -2.15),
-                  scale: 0.64)
+        b.hdModel("double_slit_bench", at: pv(0, -1.84, -1.95),
+                  scale: 0.85)
         // 激光器 + 光束
         let laserHex: UInt32 = lambda < 480 ? 0x4DABF7
             : (lambda < 580 ? 0x51CF66 : 0xFF6B6B)
@@ -5182,6 +5235,10 @@ extension PhysScenes {
     // MARK: 气体分子热运动（分子碰撞模拟 + p-V 图像双视角）
 
     static func gas(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("thermometer", at: pv(-4.0, -1.84, -1.8), scale: 0.55, rotY: 0.3)
+        b.hdModel("barometer", at: pv(4.0, -1.84, -1.8), scale: 0.58, rotY: -0.3)
+        b.hdModel("graduated_cylinder", at: pv(4.05, -1.84, 1.55), scale: 0.5, rotY: 0)
         let temp = b.p("temp", 300), vol = b.p("vol", 2), nMol = b.p("n", 0.05)
         let boxW = 2.6 + vol * 0.75
         let boxH = 3.1, boxD = 2.6
@@ -5300,6 +5357,8 @@ extension PhysScenes {
     // MARK: 光电效应
 
     static func photoelectric(_ b: PhysBuilder) {
+        // 线A扩容器材（逐件建模，55件全量上台）
+        b.hdModel("led_component", at: pv(3.95, -1.84, 1.65), scale: 0.6, rotY: -0.35)
         let freq = b.p("freq", 8), intensity = b.p("intensity", 1)
         let work = b.p("work", 2.3)
         let ePhoton = 0.4136 * freq

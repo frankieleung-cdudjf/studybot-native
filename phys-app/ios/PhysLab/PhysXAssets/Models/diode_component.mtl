@@ -1,0 +1,54 @@
+newmtl acrylic_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/acrylic_clear_albedo.png
+map_Pr ../Textures/acrylic_clear_roughness.png
+norm ../Textures/acrylic_clear_normal.png
+
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl circuit_board
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/circuit_board_albedo.png
+map_Pr ../Textures/circuit_board_roughness.png
+norm ../Textures/circuit_board_normal.png
+
+newmtl diode_body
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/diode_body_albedo.png
+map_Pr ../Textures/diode_body_roughness.png
+norm ../Textures/diode_body_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl rubber_mat
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/rubber_mat_albedo.png
+map_Pr ../Textures/rubber_mat_roughness.png
+norm ../Textures/rubber_mat_normal.png
+
+newmtl silver_contact
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/silver_contact_albedo.png
+map_Pr ../Textures/silver_contact_roughness.png
+norm ../Textures/silver_contact_normal.png
+

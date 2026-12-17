@@ -1,0 +1,24 @@
+newmtl cylinder_scale
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/cylinder_scale_albedo.png
+map_Pr ../Textures/cylinder_scale_roughness.png
+norm ../Textures/cylinder_scale_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl rubber_mat
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/rubber_mat_albedo.png
+map_Pr ../Textures/rubber_mat_roughness.png
+norm ../Textures/rubber_mat_normal.png
+
+newmtl water_surface
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/water_surface_albedo.png
+map_Pr ../Textures/water_surface_roughness.png
+norm ../Textures/water_surface_normal.png
+

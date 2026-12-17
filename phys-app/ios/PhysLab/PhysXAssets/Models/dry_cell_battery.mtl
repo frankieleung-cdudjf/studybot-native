@@ -1,0 +1,42 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl battery_label
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/battery_label_albedo.png
+map_Pr ../Textures/battery_label_roughness.png
+norm ../Textures/battery_label_normal.png
+
+newmtl brass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brass_albedo.png
+map_Pr ../Textures/brass_roughness.png
+norm ../Textures/brass_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+norm ../Textures/copper_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl stainless_dark
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/stainless_dark_albedo.png
+map_Pr ../Textures/stainless_dark_roughness.png
+norm ../Textures/stainless_dark_normal.png
+
+newmtl zinc_plate
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/zinc_plate_albedo.png
+map_Pr ../Textures/zinc_plate_roughness.png
+norm ../Textures/zinc_plate_normal.png
+

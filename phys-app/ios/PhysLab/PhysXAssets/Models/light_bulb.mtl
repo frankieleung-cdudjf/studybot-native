@@ -1,0 +1,60 @@
+newmtl aluminium_plate
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/aluminium_plate_albedo.png
+map_Pr ../Textures/aluminium_plate_roughness.png
+norm ../Textures/aluminium_plate_normal.png
+
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl cable_black_pvc
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/cable_black_pvc_albedo.png
+map_Pr ../Textures/cable_black_pvc_roughness.png
+norm ../Textures/cable_black_pvc_normal.png
+
+newmtl cable_red_pvc
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/cable_red_pvc_albedo.png
+map_Pr ../Textures/cable_red_pvc_roughness.png
+norm ../Textures/cable_red_pvc_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl nichrome_wire
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/nichrome_wire_albedo.png
+map_Pr ../Textures/nichrome_wire_roughness.png
+norm ../Textures/nichrome_wire_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl rubber_mat
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/rubber_mat_albedo.png
+map_Pr ../Textures/rubber_mat_roughness.png
+norm ../Textures/rubber_mat_normal.png
+
+newmtl tungsten_filament
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/tungsten_filament_albedo.png
+map_Pr ../Textures/tungsten_filament_roughness.png
+norm ../Textures/tungsten_filament_normal.png
+

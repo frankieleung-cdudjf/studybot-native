@@ -35,29 +35,50 @@ enum PhysHDQuality {
 }
 
 enum PhysHD {
-    /// 25 件逐件建模器材（与 PhysXAssets/models-manifest.json 一一对应）
+    /// 55 件逐件建模器材（与 PhysXAssets/models-manifest.json 一一对应）
     static let modelNames: [String] = [
-        "ammeter", "voltmeter", "galvanometer", "power_supply",
-        "resistance_box", "oscilloscope", "sliding_rheostat",
-        "pendulum_stand", "double_slit_bench", "air_track_cart",
-        "optical_bench_lens", "bar_magnet", "solenoid_coil",
-        "transformer_core", "capacitor_plates", "generator_model",
-        "spring_oscillator", "incline_plane", "conveyor_belt",
-        "ticker_timer", "vernier_caliper", "micrometer",
-        "prism_spectrometer", "photoelectric_tube", "ripple_tank",
+        "air_track_cart", "ammeter", "balance_scale", "bar_magnet",
+        "barometer", "capacitor_plates", "compass", "connecting_wires",
+        "convex_lens_set", "conveyor_belt", "diode_component", "double_slit_bench",
+        "dry_cell_battery", "electric_motor", "electromagnet", "electroscope",
+        "galvanometer", "generator_model", "graduated_cylinder", "gyroscope",
+        "incline_cart", "incline_plane", "knife_switch", "led_component",
+        "lever_beam", "light_bulb", "light_source", "micrometer",
+        "multimeter", "newton_cradle", "optical_bench_lens", "oscilloscope",
+        "pendulum_stand", "photoelectric_tube", "power_supply", "prism_spectrometer",
+        "projectile_launcher", "pulley_system", "resistance_box", "resistor_component",
+        "ripple_tank", "satellite_model", "sliding_rheostat", "solenoid_coil",
+        "spring_balance", "spring_oscillator", "stopwatch", "thermometer",
+        "ticker_timer", "transformer_core", "triangular_prism", "tuning_fork",
+        "vernier_caliper", "voltmeter", "water_tank",
     ]
 
-    /// 31 套 PBR 材质（albedo/roughness/normal/metalness 四图齐全）；
-    /// 另有 starfield/stage_backdrop/environment_ibl 三张场景/IBL 单图
+    /// 88 套 PBR 材质（albedo/roughness/normal/metalness 四图齐全，
+    /// 4096 高清）；另有 starfield/stage_backdrop/environment_ibl/
+    /// env_* 等场景/IBL 单图（8192）
     static let materialNames: [String] = [
-        "brushed_steel", "dark_anodized", "copper", "brass", "iron_core",
-        "wood_bench", "rubber_mat", "belt_rubber", "friction_surface",
-        "bakelite_black", "white_enamel", "red_enamel", "blue_enamel",
-        "cream_plastic", "circuit_board", "solar_panel",
-        "dial_ammeter", "dial_voltmeter", "dial_galvanometer",
-        "scope_screen", "ruler_scale", "track_scale", "protractor",
-        "resistor_bands", "magnet_poles", "paper_tape", "earth",
-        "glass_clear", "lens_glass", "cable_red_pvc", "water_surface",
+        "acrylic_clear", "aluminium_plate", "asphalt_surface", "bakelite_black",
+        "balance_scale", "battery_label", "belt_rubber", "blue_enamel",
+        "brass", "brushed_steel", "cable_black_pvc", "cable_blue_pvc",
+        "cable_red_pvc", "cable_yellow_pvc", "ceramic_insulator", "circuit_board",
+        "concrete_floor", "copper", "cork_surface", "cream_plastic",
+        "cylinder_scale", "dark_anodized", "dial_ammeter", "dial_barometer",
+        "dial_galvanometer", "dial_multimeter", "dial_pressure_gauge", "dial_spring_scale",
+        "dial_stopwatch", "dial_voltmeter", "diffraction_grating", "diode_body",
+        "earth", "felt_surface", "ferrite_magnet", "flame_sprite",
+        "friction_surface", "frosted_glass", "gas_cloud", "glass_clear",
+        "gold_contact", "graphite_rod", "green_enamel", "hologram_foil",
+        "ice_surface", "insulation_rubber", "iron_core", "lead_plate",
+        "led_phosphor", "lens_glass", "lever_scale", "magnet_poles",
+        "marble_stage", "mars_surface", "mercury_surface", "mica_sheet",
+        "mirror_polished", "moon_surface", "neodymium_magnet", "nichrome_wire",
+        "oil_film", "optical_coating", "orange_enamel", "paper_card",
+        "paper_tape", "phosphor_screen", "plasma_arc", "polarizer_film",
+        "protractor", "purple_enamel", "red_enamel", "resistor_bands",
+        "rubber_mat", "ruler_scale", "sand_surface", "scope_screen",
+        "semiconductor_silicon", "silver_contact", "solar_panel", "stainless_dark",
+        "sun_surface", "thermometer_scale", "track_scale", "tungsten_filament",
+        "water_surface", "white_enamel", "wood_bench", "zinc_plate",
     ]
 
     private static var textureCache: [String: UIImage] = [:]
@@ -153,6 +174,16 @@ enum PhysHD {
             m.roughness.contents = CGFloat(0.06)
             m.metalness.contents = CGFloat(0)
             m.fresnelExponent = 2.0
+            m.blendMode = .alpha
+            m.writesToDepthBuffer = false
+            m.isDoubleSided = false
+        case "acrylic_clear", "frosted_glass":
+            m.diffuse.contents = UIColor(
+                red: 0.78, green: 0.88, blue: 0.94,
+                alpha: name == "acrylic_clear" ? 0.18 : 0.45)
+            m.roughness.contents = CGFloat(
+                name == "acrylic_clear" ? 0.08 : 0.42)
+            m.metalness.contents = CGFloat(0)
             m.blendMode = .alpha
             m.writesToDepthBuffer = false
             m.isDoubleSided = false
@@ -481,7 +512,7 @@ enum PhysHD {
            let files = try? FileManager.default
             .contentsOfDirectory(atPath: dir.path) {
             let pngs = files.filter { $0.hasSuffix(".png") }.count
-            if pngs < 119 {
+            if pngs < 361 {
                 missing.append("Textures/*.png count=\(pngs)")
             }
         } else {
