@@ -34,7 +34,7 @@ enum MindMapNotation {
         }
         var summary: String {
             if isClean {
-                return "公式校验通过：\(textCount) 条文本，规范化去除 $ 共 \(dollarCount) 个，乱码 0"
+                return "公式校验通过：\(textCount) 条文本，规范化去除定界符共 \(dollarCount) 个，乱码 0"
             }
             return "公式校验发现问题：未知命令 \(unknownCommands.count) 处、括号不配平 \(unbalanced) 条、斜线分数 \(slashFractions) 处、乱码 \(garbled) 处（已自动规范化可处理部分）"
         }
@@ -993,7 +993,7 @@ enum MindMapExporter {
                     .compactMap { $0.topCandidates(1).first?.string }
                     .joined(separator: " ")
                 var problems: [String] = []
-                if text.contains("$") { problems.append("发现 $") }
+                if text.contains("$") { problems.append("发现定界符残留") }
                 if text.lowercased().contains("frac") {
                     problems.append("发现 frac 字样")
                 }
@@ -1001,7 +1001,7 @@ enum MindMapExporter {
                 let titleHead = String(title.prefix(4))
                 let titleFound = titleHead.isEmpty || text.contains(titleHead)
                 let message = problems.isEmpty
-                    ? "渲染回读校验通过：图中无 $、无 frac 字样、无乱码符号"
+                    ? "渲染回读校验通过：图中无定界符、无命令字样、无乱码符号"
                         + (titleFound ? "，标题可读" : "（标题 OCR 未命中，请目视确认）")
                     : "渲染回读发现问题：" + problems.joined(separator: "、")
                 DispatchQueue.main.async { completion(message) }

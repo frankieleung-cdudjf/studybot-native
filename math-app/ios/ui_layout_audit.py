@@ -14,7 +14,11 @@ clearance = int(m.group(1)) if m else 0
 calls = all_src.count(".bottomTabClearance()")
 print(f"bottomTabClearance default={clearance}pt callSites={calls}")
 if clearance < 88: fails.append(f"clearance {clearance} < 88")
+# ParamControls 是贴舞台的参数 Dock 组件（内部限高滚动），
+# 底部避让由宿主页面负责，不在此列；其余页面文件全查。
 for name, src in files.items():
+    if name == "ParamControls.swift":
+        continue
     if "ScrollView {" in src and ".bottomTabClearance()" not in src:
         fails.append(f"{name}: ScrollView without bottomTabClearance")
 

@@ -136,6 +136,17 @@ def main():
                     i = j
                 else:
                     i += 1
+    garble = [
+        (r"\\frac\{[^{}]*\}\{\}", "空分母分数"),
+        (r"(?<![A-Za-z0-9\\])\d\{[^{}]+\}", "数字花括号分数"),
+        (r"[A-Za-z]\\frac\{[^{}]*\}\{[A-Za-z]\}\(",
+         "函数比乱码"),
+        (r"log\([abc]\)\s*[A-Za-z]", "对数底数括号"),
+        (r"s\([xy]\)", "方差下标括号"),
+    ]
+    for pat, label in garble:
+        check(f"公式乱码残余（{label}）",
+              [f"{k}: {t[:80]}" for f, k, t in vis if re.search(pat, t)])
     check("插值内数学减号运算符（Swift 编译错误）", interp_bad)
     jargon = re.compile(
         r"PBR|MSAA|\bfps\b|JSON|未注册|冒充|回退|真 ?3D|专属场景"

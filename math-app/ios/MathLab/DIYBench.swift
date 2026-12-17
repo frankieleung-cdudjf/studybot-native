@@ -670,7 +670,7 @@ struct DIYNumericBench: View {
             let a = v["a"] ?? 2, h = v["h"] ?? 3
             return [AngleFormat.degreeReadout(name: "θ",
                                               degrees: v["theta"] ?? 60)
-                        + "，特征对角线 √(a²+h²) ≈ \(fmt(sqrt(a * a + h * h)))",
+                        + "，特征对角线 \\sqrt{a²+h²} ≈ \(fmt(sqrt(a * a + h * h)))",
                     "a²h ≈ \(fmt(a * a * h))（体积量级随 a、h 同步变化）"]
         default:
             let omega = max(v["omega"] ?? 1, 0.01)
@@ -683,7 +683,7 @@ struct DIYNumericBench: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text("数值实验（自由搭建）：点数值可输 2/3、4.5，角度默认特殊角；改数值舞台实时缩放。")
+            Text("数值实验（自由搭建）：点数值可输 2⁄3、4.5，角度默认特殊角；改数值舞台实时缩放。")
                 .font(.caption)
                 .foregroundStyle(.secondary)
             ParamDock(

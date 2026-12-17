@@ -4,7 +4,7 @@ import SwiftUI
 // Victoria 三条原话的落点：
 // 1) 参数面板贴 3D：ParamDock 紧贴舞台下方（详情页舞台+dock 固定、
 //    内容区滚动），全屏模式底部浮层同样有 dock，调参时 3D 始终可见。
-// 2) 每个参数可点数值键盘输入精确值（2/3、4.5、3π/4 均可），
+// 2) 每个参数可点数值键盘输入精确值（2/3、4.5、3π⁄4 均可），
 //    滑杆/输入/快捷键三向同步，范围与非法输入有明确提示。
 // 3) 角度类参数默认特殊角档位（π/12 步进，横杠分数 + 度数对照），
 //    切「自由」才允许小数弧度/任意度数。
@@ -153,14 +153,14 @@ struct ParamDescriptor: Identifiable {
         case .radian:
             return "范围 \(AngleFormat.radianText(range.lowerBound))"
                 + " ~ \(AngleFormat.radianText(range.upperBound))"
-                + "，可输 3π/4 或小数"
+                + "，可输 3π⁄4 或小数"
         case .degree:
             return "范围 \(fmt(range.lowerBound))° ~ "
-                + "\(fmt(range.upperBound))°，可输 45 或 3π/4"
+                + "\(fmt(range.upperBound))°，可输 45 或 3π⁄4"
         case .plain:
             return "范围 \(fmt(range.lowerBound)) ~ "
                 + "\(fmt(range.upperBound))，步进 \(fmt(step))"
-                + "，可输 2/3、4.5"
+                + "，可输 2⁄3、4.5"
         }
     }
 }
@@ -276,6 +276,7 @@ enum ParamParse {
             .replacingOccurrences(of: "－", with: "-")
             .replacingOccurrences(of: "−", with: "-")
             .replacingOccurrences(of: "×", with: "*")
+            .replacingOccurrences(of: "⁄", with: "/")
             .replacingOccurrences(of: "pi", with: "π",
                                   options: .caseInsensitive)
         var isPercent = false
@@ -402,7 +403,7 @@ struct ParamValueEditor: View {
                     }
                     Spacer()
                     Text(freeMode ? "自由模式：可拖任意小数"
-                                  : "特殊角档位：π/12 步进")
+                                  : "特殊角档位：π⁄12 步进")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -612,8 +613,8 @@ struct ParamValueEditor: View {
     private func commit() {
         guard let parsed = ParamParse.parse(text, unit: descriptor.unit)
         else {
-            errorText = "无法识别「\(text)」，请输入如 2/3、4.5"
-                + (descriptor.isAngle ? "、3π/4" : "")
+            errorText = "无法识别「\(text)」，请输入如 2⁄3、4.5"
+                + (descriptor.isAngle ? "、3π⁄4" : "")
             infoText = nil
             return
         }

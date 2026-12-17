@@ -750,6 +750,18 @@ enum MathDataStore {
                     i = after
                     continue
                 }
+                // 向量箭头/上横线保留给 MathText 渲染（线B记号）
+                var preserved = false
+                for cmd in ["overrightarrow", "vec", "overline"]
+                where match(chars, i, "\\" + cmd + "{") {
+                    let (inner, after) = readGroup(
+                        chars, i + cmd.count + 2)
+                    out += "\\" + cmd + "{" + sanitize(inner) + "}"
+                    i = after
+                    preserved = true
+                    break
+                }
+                if preserved { continue }
                 if match(chars, i, "\\text{") {
                     let (inner, after) = readGroup(chars, i + 6)
                     out += sanitize(inner)

@@ -146,8 +146,12 @@ def latex_to_python(s):
             if i < len(s) and s[i] == "{":
                 inner, i = read_group(s, i)
                 inner = inner.strip()
-                suffix = re.sub(r"[^A-Za-z0-9]", "", inner)
-                out.append("_" + (suffix or "cn"))
+                if re.search(r"[ᵐⁿˣᶜᵇᵃ]", inner):
+                    # log_{aᵐ} 型复合底数保留括号供 normalize 还原
+                    out.append("_(" + latex_to_python(inner) + ")")
+                else:
+                    suffix = re.sub(r"[^A-Za-z0-9]", "", inner)
+                    out.append("_" + (suffix or "cn"))
             elif i < len(s):
                 out.append("_" + s[i])
                 i += 1
@@ -165,6 +169,7 @@ def normalize_expr(s):
     # 去中文前缀（组合数：...）与括号条件
     if "：" in s and "=" in s.split("：", 1)[1]:
         s = s.split("：", 1)[1]
+    s = re.sub(r"^[\u4e00-\u9fff]+\s*", "", s)
     s = re.sub(r"[（(][^（）()]*[<>≤≥≠][^（）()]*[）)]\s*$", "", s)
     s = re.sub(r"\\\s*\([^)]*\)\s*$", "", s)
     s = re.sub(r"\b([CA])_\{([^}]+)\}\^\{([^}]+)\}",
@@ -174,7 +179,21 @@ def normalize_expr(s):
     s = re.sub(r"\\log_\{([A-Za-z])\^([A-Za-z])\}\s*"
                r"([A-Za-z])\^([A-Za-z])",
                r"log(\3**\4,\1**\2)", s)
+    # sinαcosβ 型紧贴三角函数先加括号再换希腊字母
+    s = re.sub(r"\b(sin|cos|tan)([αβθφω])", r"\1(\2)", s)
     s = latex_to_python(s)
+    # Unicode 上标串：aᵐ⁺ⁿ -> a**(m+n)，aᵐⁿ -> a**(m*n)
+    sup_map = {"ᵐ": "m", "ⁿ": "n", "ˣ": "x", "ᶜ": "c", "ᵇ": "b",
+               "ᵃ": "a", "⁺": "+", "⁻": "-", "⁰": "0", "¹": "1",
+               "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6",
+               "⁷": "7", "⁸": "8", "⁹": "9"}
+
+    def _sup_repl(m):
+        inner = "".join(sup_map[c] for c in m.group(0))
+        inner = re.sub(r"([A-Za-z0-9])(?=[A-Za-z])", r"\1*", inner)
+        return f"**({inner})"
+
+    s = re.sub(r"[ᵐⁿˣᶜᵇᵃ⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+", _sup_repl, s)
     for zh, en in GREEK.items():
         s = s.replace(zh, en)
     s = (s.replace("−", "-").replace("·", "*").replace("×", "*")
@@ -183,7 +202,7 @@ def normalize_expr(s):
          .replace("₃", "_3").replace("₄", "_4").replace("₅", "_5")
          .replace("₆", "_6").replace("₇", "_7").replace("₈", "_8")
          .replace("₉", "_9").replace("ₙ", "_n").replace("ᵢ", "_i").replace("ₐ", "_a")
-         .replace("ⁿ", "**n").replace("ᵐ", "**m")
+         
          .replace("\u0304", "bar").replace("Ā", "Abar")
          .replace("≤", "<=").replace("≥", ">=").replace("≠", "!=")
          .replace("≈", "=").replace("∞", "oo").replace("′", "_prime")
@@ -213,6 +232,11 @@ def normalize_expr(s):
     s = re.sub(r"\b(sin|cos|tan)([A-Za-z])(?![A-Za-z(])", r"\1(\2)", s)
     s = re.sub(r"\b(sin|cos|tan)(alpha|beta|theta|phi|omega)\b",
                r"\1(\2)", s)
+    # log_(a**(m)) b**(n) 复合底数 -> log(b**n, a**m)
+    s = re.sub(r"\blog_\(([^()]+)\)\s*([A-Za-z])\*\*\(([^()]+)\)",
+               r"log(\2**(\3),\1)", s)
+    s = re.sub(r"\blog_\(([^()]+)\)\s+([A-Za-z])\b",
+               r"log(\2,\1)", s)
     # log_a x / log_2 -> log(x, a)
     s = re.sub(r"\blog_([A-Za-z0-9]+)\s*\(([^()]*)\)", r"log(\2,\1)", s)
     s = re.sub(r"\blog_([A-Za-z0-9]+)\s+([A-Za-z])\*\*\(?([A-Za-z0-9]+)\)?",
@@ -328,6 +352,8 @@ def verify_formula(raw):
 def verify_one(raw):
     s = raw.strip()
     if any(tok in s for tok in ("Σ", "Π", "∫", "lim", "∀", "∃", "…",
+                                "⋯", "\u20d7", "\u0304", "\u0305", "\u0302",
+                                "ȳ", "x̄",
                                 "∥", "⊥", "∠", "△", "∈", "∪", "∩",
                                 "⊆", "⊂", "∼", "∘", "⇒", "⇔", "′",
                                 "\\sum", "\\prod", "\\lim",
@@ -336,6 +362,7 @@ def verify_one(raw):
         return "statement", "集合/逻辑/极限/导数陈述，人工核对"
     if "：" in s and "=" in s.split("：", 1)[1]:
         s = s.split("：", 1)[1]
+    s = re.sub(r"^[\u4e00-\u9fff]+\s*", "", s)
     if re.search(r"[\u4e00-\u9fff]", re.sub(r"\\text\{[^}]*\}", "", s)):
         m = re.search(r"([A-Za-z0-9_|()+\-*/^·²³₁₂₀ \\\\fracsqrt{}]+"
                       r"=[^，。；：]+)", s)

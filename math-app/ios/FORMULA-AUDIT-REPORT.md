@@ -2,7 +2,7 @@
 
 ## 第一轮：数据逐条验算
 - 公式总数：914（数据 formulas/expression + 计算工具 + Swift 硬编码 formula）
-- 分类：{'definition': 299, 'verified': 19, 'parse-skip': 173, 'inequality': 80, 'statement': 343}
+- 分类：{'definition': 241, 'parse-skip': 186, 'verified': 19, 'inequality': 54, 'statement': 414}
 - verified：恒等式随机数值代入 5 组逐条验算通过；definition：定义式右端可算；inequality/statement/parse-skip：带条件或陈述式，列人工核对清单（见下）。
 - 验算失败：0
 
@@ -19,79 +19,79 @@
 - 参数为空：0
 
 ## 第二轮：渲染回读
-- 可见字符串回读：30378，$ / 反斜杠 / ^ / _ / √( 残留：0
+- 可见字符串回读：44720，$ / 反斜杠 / ^ / _ / √( 残留：0
 - 回读样本（⟨分子¦分母⟩ 为横杠分数，√后逐字上横线为根号全覆盖）：
-  - `k=\frac{y_2−y_1}{x_2−x_1}` → `k=⟨y[下标:2]−y[下标:1]¦x[下标:2]−x[下标:1]⟩`
-  - `x_0=-\frac{b}{k}` → `x[下标:0]=-⟨b¦k⟩`
-  - `对称轴 x=-\frac{b}{2a}，顶点纵坐标 \frac{4ac−b^2}{4a}` → `对称轴 x=-⟨b¦2a⟩，顶点纵坐标 ⟨4ac−b[上标:2]¦4a⟩`
-  - `y=a\left(x+\frac{b}{2a}\right)^2+\frac{4ac−b^2}{4a}` → `y=a(x+⟨b¦2a⟩)[上标:2]+⟨4ac−b[上标:2]¦4a⟩`
-  - `x_1+x_2=-\frac{b}{a},\ x_1x_2=\frac{c}{a}` → `x[下标:1]+x[下标:2]=-⟨b¦a⟩, x[下标:1]x[下标:2]=⟨c¦a⟩`
+  - `k=\frac{y₂−y₁}{x₂−x₁}` → `k=⟨y₂−y₁¦x₂−x₁⟩`
+  - `x₀=-\frac{b}{k}` → `x₀=-⟨b¦k⟩`
+  - `对称轴 x=-\frac{b}{2a}，顶点纵坐标 \frac{4ac−b²}{4a}` → `对称轴 x=-⟨b¦2a⟩，顶点纵坐标 ⟨4ac−b²¦4a⟩`
+  - `y=a(x+\frac{b}{2a})²+\frac{4ac−b²}{4a}` → `y=a(x+⟨b¦2a⟩)²+⟨4ac−b²¦4a⟩`
+  - `x₁+x₂=-\frac{b}{a}, x₁x₂=\frac{c}{a}` → `x₁+x₂=-⟨b¦a⟩, x₁x₂=⟨c¦a⟩`
   - `y=\frac{k}{x}：双曲线两支与渐近线` → `y=⟨k¦x⟩：双曲线两支与渐近线`
-  - `y=x^{\frac{1}{2}}=\sqrt{x}` → `y=x[上标:⟨1¦2⟩]=√x̅`
-  - `a<0\ \text{时极值点为}\ x=\pm\sqrt{-\frac{a}{3}}` → `a<0 时极值点为 x=±√-̅⟨̅a̅¦̅3̅⟩̅`
-  - `a 大于 0 时，在区间 (-\infty,-\sqrt{a}) 与 (\sqrt{a},+\infty) 上递增，在 (-\sqrt{a},0) 与 (0,\sqrt{a}) 上` → `a 大于 0 时，在区间 (-∞,-√a̅) 与 (√a̅,+∞) 上递增，在 (-√a̅,0) 与 (0,√a̅) 上递减`
+  - `y=x½=\sqrt{x}` → `y=x½=√x̅`
+  - `a<0 时极值点为 x=±\sqrt{-\frac{a}{3}}` → `a<0 时极值点为 x=±√-̅⟨̅a̅¦̅3̅⟩̅`
+  - `a 大于 0 时，在区间 (-∞,-\sqrt{a}) 与 (\sqrt{a},+∞) 上递增，在 (-\sqrt{a},0) 与 (0,\sqrt{a}) 上递减` → `a 大于 0 时，在区间 (-∞,-√a̅) 与 (√a̅,+∞) 上递增，在 (-√a̅,0) 与 (0,√a̅) 上递减`
   - `a 大于 0 时 x=\sqrt{a} 处取极小值 2\sqrt{a}，x=-\sqrt{a} 处取极大值 -2\sqrt{a}，值域避开开区间 (−2\sqrt{a},2\sqr` → `a 大于 0 时 x=√a̅ 处取极小值 2√a̅，x=-√a̅ 处取极大值 -2√a̅，值域避开开区间 (−2√a̅,2√a̅)`
-  - `\overrightarrow{AM}=\frac{\overrightarrow{AB}+\overrightarrow{AC}}{2}` → `AM⃗=⟨AB⃗+AC⃗¦2⟩`
-  - `\overrightarrow{OP}=x\overrightarrow{OA}+y\overrightarrow{OB},\ P\in\text{直线 }AB\iff x+y=1` → `OP⃗=xOA⃗+yOB⃗, P∈直线 ABiff x+y=1`
+  - `\overrightarrow{BA}·\overrightarrow{AD}=-\frac{3}{4}` → `BA⃗·AD⃗=-⟨3¦4⟩`
+  - `AB∥CD得∠BAC=∠ACD，cos∠BAC=\frac{3}{4}，sin∠BAC=\frac{\sqrt{7}}{4}；sin∠DAC=\frac{\sqrt{14}}{4}` → `AB∥CD得∠BAC=∠ACD，cos∠BAC=⟨3¦4⟩，sin∠BAC=⟨√7̅¦4⟩；sin∠DAC=⟨√1̅4̅¦4⟩。A：△ADC中由正弦定理⟨CD¦sin⟩∠DAC=⟨AD¦sin⟩∠ACD，⟨3¦(⟨√1̅`
 
-## 人工核对清单（596 条，前 60 条）
-- [parse-skip] [data] y=A\sin(\omega x+\varphi)（定义式右端不可算: unsupported operand type(s) for *: 'function' and 'sin'）
-- [inequality] [data] |x−a|+|x−b|\ge|a−b|（带条件不等式，人工核对方向与条件）
-- [statement] [data] f(x)=\begin{cases}x^2,&x\ge 0\\-x,&x<0\end{cases}（集合/逻辑/极限/导数陈述，人工核对）
+## 人工核对清单（654 条，前 60 条）
+- [parse-skip] [data] x₁+x₂=-\frac{b}{a}, x₁x₂=\frac{c}{a}（定义式右端不可算: 'tuple' object has no attribute 'free_symbols'）
+- [inequality] [data] |x−a|+|x−b|≥|a−b|（带条件不等式，人工核对方向与条件）
+- [inequality] [data] f(x)=x²,，x≥ 0；-x,，x<0（带条件不等式，人工核对方向与条件）
 - [parse-skip] [data] y=[x]（定义式右端不可算: 'list' object has no attribute 'free_symbols'）
-- [inequality] [data] x−1<[x]\le x（带条件不等式，人工核对方向与条件）
-- [statement] [data] \text{同增异减}（非等式陈述）
+- [inequality] [data] x−1<[x]≤ x（带条件不等式，人工核对方向与条件）
+- [statement] [data] 同增异减（非等式陈述）
 - [statement] [data] f′(x)=0（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] f′(x)=3x^{2}+a（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] a<0\ \text{时极值点为}\ x=\pm\sqrt{-\frac{a}{3}}（含 ±/阶乘，人工核对）
-- [statement] [data] y′=1-\frac{a}{x^{2}}（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] x>0\ \text{时}\ x+\frac{a}{x}\geq 2\sqrt{a}（带条件不等式，人工核对方向与条件）
-- [statement] [data] y′=-\frac{k}{(x−h)^{2}}（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] y=\sqrt{ax+b}\geq 0（带条件不等式，人工核对方向与条件）
-- [inequality] [data] ax+b\geq 0（带条件不等式，人工核对方向与条件）
-- [statement] [data] y′=\frac{a}{2\sqrt{ax+b}}\ \text{（定义域内部）}（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] y=a^{u(x)}>0\ (a>0,\ a\ne 1)（带条件不等式，人工核对方向与条件）
-- [statement] [data] y′=a^{u(x)}\ln a\cdot u'(x)（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] t=a^{x}>0（带条件不等式，人工核对方向与条件）
-- [inequality] [data] u(x)\geq m\ \text{且}\ a>1\ \text{时}\ a^{u(x)}\geq a^{m}（带条件不等式，人工核对方向与条件）
-- [inequality] [data] y=\log_{a}u(x),\ u(x)>0（带条件不等式，人工核对方向与条件）
-- [statement] [data] y′=\frac{u'(x)}{u(x)\ln a}（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] \log_{a}u(x)>\log_{a}v(x)\ \text{先验真数大于}\ 0（带条件不等式，人工核对方向与条件）
-- [statement] [data] f(x)\ \text{定义域为}\ [m,n]\ \text{时}\ f(x+h)\ \text{定义域为}\ [m−h,n−h]（非等式陈述）
-- [parse-skip] [data] f(x+y)=f(x)+f(y)\Rightarrow f(0)=0（定义式右端不可算: invalid syntax (<string>, line 1)）
-- [inequality] [data] f\ \text{递增且}\ f(u)<f(v)\Rightarrow u<v（带条件不等式，人工核对方向与条件）
-- [inequality] [data] f\left(\frac{x_1+x_2}{2}\right)\leq\frac{f(x_1)+f(x_2)}{2}（带条件不等式，人工核对方向与条件）
-- [inequality] [data] e^{x}\geq x+1（带条件不等式，人工核对方向与条件）
-- [inequality] [data] \ln\frac{x_1+x_2}{2}\geq\frac{\ln x_1+\ln x_2}{2}\ (x_1,x_2>0)（带条件不等式，人工核对方向与条件）
-- [statement] [data] y−f(x_0)=f′(x_0)(x−x_0)（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] f′(x)>0\Rightarrow f(x)\text{ 递增}（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] f′(x_0)=0\text{ 且两侧变号}（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] f′(x_0)=0\Rightarrow\text{关系式代入 }f(x_0)（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] e^x\ge x+1（带条件不等式，人工核对方向与条件）
-- [inequality] [data] \ln x\le x−1\ (x>0)（带条件不等式，人工核对方向与条件）
-- [parse-skip] [data] h(x)=f(x)−g(x),\ h'(x)\text{ 定单调}（定义式右端不可算: ('unterminated string literal (detected at line 1)', (1, 16))）
-- [statement] [data] f(x)=x^{3}-ax,\ f′(x)=3x^{2}-a（2 段: 集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] a\leq 0\ \text{时}\ f′(x)\geq 0,\ f\ \text{单调递增}（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] a>0\ \text{时零点为}\ x=\pm\sqrt{\frac{a}{3}}（含 ±/阶乘，人工核对）
-- [statement] [data] f\ \text{在区间上递增}\Rightarrow f′(x)\geq 0\ \text{在该区间恒成立}（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] x_1+x_2\ \text{与}\ 2x_0\ \text{的大小即偏移方向}（非等式陈述）
-- [inequality] [data] f(x_1)=f(x_2)=m,\ x_1<x_0<x_2（带条件不等式，人工核对方向与条件）
-- [statement] [data] g'(t)=f′(x_0+t)+f′(x_0−t)（集合/逻辑/极限/导数陈述，人工核对）
-- [inequality] [data] t=\frac{x_2}{x_1}>0（带条件不等式，人工核对方向与条件）
-- [inequality] [data] \frac{\ln x_2-\ln x_1}{x_2−x_1}<\frac{1}{\sqrt{x_1x_2}}\ (0<x_1<x_2)（带条件不等式，人工核对方向与条件）
-- [statement] [data] y−f(x_0)=f′(x_0)(x−x_0)（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] f′(x_1)=g'(x_2)（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] \frac{g(x_2)−f(x_1)}{x_2−x_1}=f′(x_1)（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] \text{切线条数}=\text{切点方程不同实根个数}（非等式陈述）
-- [inequality] [data] e^{x}\geq x+1（带条件不等式，人工核对方向与条件）
-- [inequality] [data] \ln x\leq x−1\ (x>0)（带条件不等式，人工核对方向与条件）
-- [inequality] [data] F(x_0)=0\ \text{且右侧}\ F'(x)\geq 0\Rightarrow F(x)\geq 0（带条件不等式，人工核对方向与条件）
-- [inequality] [data] \frac{1}{k^{2}}<\frac{1}{k−1}-\frac{1}{k}\ (k\geq 2)（带条件不等式，人工核对方向与条件）
-- [inequality] [data] \ln(1+x)\leq x\ (x>-1)（带条件不等式，人工核对方向与条件）
-- [inequality] [data] e^{x}\geq x+1（带条件不等式，人工核对方向与条件）
-- [statement] [data] \sum_{k=2}^{n}\left(\frac{1}{k−1}-\frac{1}{k}\right)=1-\frac{1}{n}（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] \forall x,\ f(x)\geq a\iff f_{\min}\geq a（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] \exists x,\ f(x)\geq a\iff f_{\max}\geq a（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] \forall x,\ f(x)\leq a\iff f_{\max}\leq a（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] \exists x,\ f(x)\leq a\iff f_{\min}\leq a（集合/逻辑/极限/导数陈述，人工核对）
-- [statement] [data] f′(x_0)=0\ \text{且}\ x_0\ \text{为极值点}（集合/逻辑/极限/导数陈述，人工核对）
+- [parse-skip] [data] c=0 时零点为全体实数（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [statement] [data] f′(x)=3x²+a（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] a<0 时极值点为 x=±\sqrt{-\frac{a}{3}}（含 ±/阶乘，人工核对）
+- [statement] [data] y′=1-\frac{a}{x²}（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] x>0 时 x+\frac{a}{x}≥ 2\sqrt{a}（中文说明式，人工核对）
+- [statement] [data] y′=-\frac{k}{(x−h)²}（集合/逻辑/极限/导数陈述，人工核对）
+- [inequality] [data] y=\sqrt{ax+b}≥ 0（带条件不等式，人工核对方向与条件）
+- [inequality] [data] ax+b≥ 0（带条件不等式，人工核对方向与条件）
+- [statement] [data] y′=\frac{a}{2\sqrt{ax+b}} （定义域内部）（集合/逻辑/极限/导数陈述，人工核对）
+- [inequality] [data] y=aᵘ⁽ˣ⁾>0 (a>0, a≠ 1)（带条件不等式，人工核对方向与条件）
+- [statement] [data] y′=aᵘ⁽ˣ⁾ln a· u'(x)（集合/逻辑/极限/导数陈述，人工核对）
+- [inequality] [data] t=aˣ>0（带条件不等式，人工核对方向与条件）
+- [statement] [data] u(x)≥ m 且 a>1 时 aᵘ⁽ˣ⁾≥ aᵐ（中文说明式，人工核对）
+- [inequality] [data] y=logₐu(x), u(x)>0（带条件不等式，人工核对方向与条件）
+- [statement] [data] y′=\frac{u'(x)}{u(x)ln a}（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] logₐu(x)>logₐv(x) 先验真数大于 0（中文说明式，人工核对）
+- [parse-skip] [data] x(轴)=-\frac{b}{2a} (a≠ 0)（求值失败: unmatched ')' (<string>, line 1)）
+- [parse-skip] [data] x₁+x₂=-\frac{b}{a}, x₁x₂=\frac{c}{a}（定义式右端不可算: 'tuple' object has no attribute 'free_symbols'）
+- [statement] [data] f(x) 定义域为 [m,n] 时 f(x+h) 定义域为 [m−h,n−h]（中文说明式，人工核对）
+- [statement] [data] f(x+y)=f(x)+f(y)⇒ f(0)=0（集合/逻辑/极限/导数陈述，人工核对）
+- [parse-skip] [data] f(−x)=−f(x) （定义域关于原点对称）（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [statement] [data] f 递增且 f(u)<f(v)⇒ u<v（集合/逻辑/极限/导数陈述，人工核对）
+- [parse-skip] [data] y=aˣ 的反函数为 y=logₐx（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [parse-skip] [data] f⁻¹(f(x))=x （x 在原定义域内）（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [parse-skip] [data] (p,q) 与 (q,p) 关于 y=x 对称（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [parse-skip] [data] f(f⁻¹(x))=x （x 在原值域内）（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [inequality] [data] f(\frac{x₁+x₂}{2})≤\frac{f(x₁)+f(x₂)}{2}（带条件不等式，人工核对方向与条件）
+- [parse-skip] [data] k(割)=\frac{f(x₂)−f(x₁)}{x₂−x₁}（求值失败: unmatched ')' (<string>, line 1)）
+- [inequality] [data] eˣ≥ x+1（带条件不等式，人工核对方向与条件）
+- [inequality] [data] ln\frac{x₁+x₂}{2}≥\frac{ln x₁+ln x₂}{2} (x₁,x₂>0)（带条件不等式，人工核对方向与条件）
+- [parse-skip] [data] f(x)=x 的解为不动点（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [statement] [data] y−f(x₀)=f′(x₀)(x−x₀)（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] f′(x)>0⇒ f(x)递增（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] f′(x₀)=0且两侧变号（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] f′(x₀)=0⇒关系式代入f(x₀)（集合/逻辑/极限/导数陈述，人工核对）
+- [inequality] [data] eˣ≥ x+1（带条件不等式，人工核对方向与条件）
+- [inequality] [data] ln x≤ x−1 (x>0)（带条件不等式，人工核对方向与条件）
+- [parse-skip] [data] h(x)=f(x)−g(x), h'(x)定单调（定义式右端不可算: ('unterminated string literal (detected at line 1)', (1, 17))）
+- [statement] [data] f(x)=x³−ax, f′(x)=3x²−a（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] a≤ 0 时 f′(x)≥ 0, f 单调递增（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] a>0 时零点为 x=±\sqrt{\frac{a}{3}}（含 ±/阶乘，人工核对）
+- [statement] [data] f 在区间上递增⇒ f′(x)≥ 0 在该区间恒成立（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] x₁+x₂ 与 2x₀ 的大小即偏移方向（中文说明式，人工核对）
+- [inequality] [data] f(x₁)=f(x₂)=m, x₁<x₀<x₂（带条件不等式，人工核对方向与条件）
+- [statement] [data] g'(t)=f′(x₀+t)+f′(x₀−t)（集合/逻辑/极限/导数陈述，人工核对）
+- [inequality] [data] t=\frac{x₂}{x₁}>0（带条件不等式，人工核对方向与条件）
+- [inequality] [data] \frac{ln x₂−ln x₁}{x₂−x₁}<\frac{1}{\sqrt{x₁x₂}} (0<x₁<x₂)（带条件不等式，人工核对方向与条件）
+- [parse-skip] [data] t=1 时取等号的极限情形（定义式右端不可算: invalid syntax (<string>, line 1)）
+- [statement] [data] y−f(x₀)=f′(x₀)(x−x₀)（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] f′(x₁)=g'(x₂)（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] \frac{g(x₂)−f(x₁)}{x₂−x₁}=f′(x₁)（集合/逻辑/极限/导数陈述，人工核对）
+- [statement] [data] 切线条数=切点方程不同实根个数（中文说明式，人工核对）
+- [inequality] [data] eˣ≥ x+1（带条件不等式，人工核对方向与条件）

@@ -54,16 +54,16 @@ def _frac_group(cx, y, fs, fill, num, den):
     bar_y = y - fs * 0.34
     return (
         f'<g fill="{fill}">'
-        f'<text x="{cx:.1f}" y="{bar_y - 1.5:.1f}" text-anchor="middle" '
+        f'<text x="{cx:.1f}" y="{bar_y - 2.5:.1f}" text-anchor="middle" '
         f'font-size="{ffs:.1f}">{num}</text>'
         f'<line x1="{cx - w / 2:.1f}" y1="{bar_y:.1f}" x2="{cx + w / 2:.1f}" '
         f'y2="{bar_y:.1f}" stroke="{fill}" stroke-width="1"/>'
-        f'<text x="{cx:.1f}" y="{bar_y + ffs + 1:.1f}" text-anchor="middle" '
+        f'<text x="{cx:.1f}" y="{bar_y + ffs + 2:.1f}" text-anchor="middle" '
         f'font-size="{ffs:.1f}">{den}</text></g>'
     ), w
 
 
-def _segments_svg(attrs, segments):
+def _segments_svg(attrs, segments, max_y=None):
     """segments: str 或 ('frac', num, den) 或 ('sub', base, sub)"""
     mx = re.search(r'x="([\d.]+)"', attrs)
     my = re.search(r'y="([\d.]+)"', attrs)
@@ -76,6 +76,16 @@ def _segments_svg(attrs, segments):
     fs = float(mfs.group(1)) if mfs else 11.0
     fill = mfill.group(1) if mfill else "#1a2333"
     anchor = manchor.group(1) if manchor else "start"
+    # 叠排分数上下不出画布：分子顶 >=1，分母基线 <= 画布高-2
+    if any(not isinstance(seg, str) and seg[0] == "frac"
+           for seg in segments):
+        ffs = fs * 0.8
+        num_top = y - fs * 0.34 - 2.5 - ffs
+        if num_top < 1:
+            y += 1 - num_top
+        den_base = y - fs * 0.34 + ffs + 2
+        if max_y and den_base > max_y - 2:
+            y -= den_base - (max_y - 2)
     widths = []
     for seg in segments:
         if isinstance(seg, str):
@@ -150,8 +160,7 @@ SVG_SEGMENTS = {
         ["椭圆 ", ("frac", "x²", "a²"), "+", ("frac", "y²", "b²"),
          "=1：|x|≤a，|y|≤b，e=", ("frac", "c", "a"), "∈(0,1)"],
     "超几何分布：不放回抽取，P(X=k)=C(M,k)C(N−M,n−k)/C(N,n)":
-        ["超几何分布：不放回抽取，P(X=k)=",
-         ("frac", "C(M,k)C(N−M,n−k)", "C(N,n)")],
+        ["P(X=k)=", ("frac", "C(M,k)C(N−M,n−k)", "C(N,n)")],
     "S原 = 2√2 · S直观":
         [("sub", "S", "原"), " = 2√" + _overline("2") + " · ",
          ("sub", "S", "直观")],
@@ -172,20 +181,68 @@ SVG_TEXT_REPLACE = {
     "成绩/分": "成绩（分）",
     "频率/组距": "频率/组距",  # 纵轴量/单位，教材惯例保留
     "t/h": "t/h",              # 轴单位保留
+    "抽签法 / 随机数法，红圈为入样个体": "抽签法、随机数法，红圈为入样个体",
+    "直线与椭圆：联立消元，Δ 判相交/相切/相离":
+        "直线与椭圆：联立消元，Δ 判相交、相切、相离",
+    "定点问题：含参直线/曲线恒过定点": "定点问题：含参直线与曲线恒过定点",
 }
 
 
+def _svg_height(svg):
+    m = re.search(r'viewBox="[\d.\s-]+\s([\d.]+)"', svg)
+    return float(m.group(1)) if m else None
+
+
+def _clamp_text_x(attrs, text, svg):
+    """替换后变长的图注（如 成绩/分→成绩（分））左移防越界。"""
+    vm = re.search(r'viewBox="[\d.]+ [\d.]+ ([\d.]+) [\d.]+"', svg)
+    mx = re.search(r'x="([\d.]+)"', attrs)
+    if not (vm and mx) or 'text-anchor="middle"' in attrs \
+            or 'text-anchor="end"' in attrs:
+        return attrs
+    vw, x = float(vm.group(1)), float(mx.group(1))
+    mfs = re.search(r'font-size="([\d.]+)"', attrs)
+    if not mfs:
+        mfs = re.search(r'<svg[^>]*font-size="([\d.]+)"', svg)
+    fs = float(mfs.group(1)) if mfs else 11.0
+    w = _w(text, fs)
+    if x + w > vw - 2:
+        attrs = attrs.replace(f'x="{mx.group(1)}"',
+                              f'x="{max(2.0, vw - 2 - w):.1f}"', 1)
+    return attrs
+
+
 def fix_svg_text(svg):
+    # 超几何图注叠排分数需额外高度：画布加高 14，图注下移，
+    # 避免与横轴刻度标签相撞（集成线E图 + 线B叠排）。
+    expand = 0.0
+    if "超几何分布：不放回抽取" in svg:
+        vm = re.search(r'viewBox="([\d.]+ [\d.]+ [\d.]+) ([\d.]+)"', svg)
+        if vm:
+            expand = 14.0
+            svg = svg.replace(
+                vm.group(0),
+                f'viewBox="{vm.group(1)} {float(vm.group(2)) + expand:.0f}"',
+                1)
+
     def repl(m):
         attrs, text = m.group(1), m.group(2)
         if text in SVG_SEGMENTS:
-            g = _segments_svg(attrs, SVG_SEGMENTS[text])
+            if expand and text.startswith("超几何分布"):
+                attrs = re.sub(
+                    r'y="([\d.]+)"',
+                    lambda mm: f'y="{float(mm.group(1)) + expand:.1f}"',
+                    attrs, count=1)
+            g = _segments_svg(attrs, SVG_SEGMENTS[text],
+                              max_y=_svg_height(svg))
             if g:
                 bump("svg-frac-stacked")
                 return g
         if text in SVG_TEXT_REPLACE:
             bump("svg-text-rewrite")
-            return f"<text{attrs}>{SVG_TEXT_REPLACE[text]}</text>"
+            new_text = SVG_TEXT_REPLACE[text]
+            attrs = _clamp_text_x(attrs, new_text, svg)
+            return f"<text{attrs}>{new_text}</text>"
         # 根号全覆盖：√(...) / √ab / √2 -> √ + 被开方数逐字上横线
         if "√" in text:
             def root_repl(rm):
@@ -215,6 +272,8 @@ def fix_text(s, key):
     s = s.replace("把反函数写成 $\\frac{1}{3}$^x 或 ($\\frac{1}{3}$)^x",
                   "把反函数写成以 \\frac{1}{3} 为底的指数式")
     s = s.replace("浓度=糖、糖水", "浓度=\\frac{糖}{糖水}")
+    s = s.replace("(Nᵢ、N)", "(\\frac{Nᵢ}{N})")
+    s = s.replace("(nᵢ、N)", "(\\frac{nᵢ}{N})")
     s = s.replace("=13、(1+$\\frac{1}{13}$)¹⁴",
                   "=\\frac{13}{(1+\\frac{1}{13})^{14}}")
     s = s.replace("=14、($\\frac{15}{14}$)¹³=14、(1+$\\frac{1}{14}$)¹³",
@@ -259,6 +318,54 @@ def fix_text(s, key):
 
     # 数字系数并入分子：5$\frac{π}{6}$ -> \frac{5π}{6}（平衡括号解析）
     s = _merge_digit_frac(s)
+
+    # 斜线分数转换残余乱码还原（集成线E数据逐类核对）：
+    # P(A)P\\frac{B|A}{P}(B) 型贝叶斯、X\\frac{..}{Y}(..) 函数比、
+    # \\frac{..}{}2 空分母、1{..} 数字花括号、log(c) b 底数括号、
+    # s(y) 方差下标、(12,..) 坐标二分之一。
+    s = s.replace("P(Aᵢ)P\\frac{B|Aᵢ}{P}(B)",
+                  "\\frac{P(Aᵢ)P(B|Aᵢ)}{P(B)}")
+    s = s.replace("P(A)P\\frac{B|A}{P}(B)",
+                  "\\frac{P(A)P(B|A)}{P(B)}")
+    s = s.replace("数列212，414，618，81{16}",
+                  "数列2\\frac{1}{2}，4\\frac{1}{4}，"
+                  "6\\frac{1}{8}，8\\frac{1}{16}")
+    s = s.replace("1{Sₙ}=2(1{n−1}-1n)",
+                  "\\frac{1}{Sₙ}=2(\\frac{1}{n−1}-\\frac{1}{n})")
+    s = s.replace("2(1−1n)", "2(1−\\frac{1}{n})")
+    s = s.replace("t+1t≥2", "t+\\frac{1}{t}≥2")
+    s = s.replace("1q", "\\frac{1}{q}")
+    s = s.replace("q=12，A 正确", "q=\\frac{1}{2}，A 正确")
+    s = s.replace("(12)ⁿ⁻¹", "(\\frac{1}{2})ⁿ⁻¹")
+    s = s.replace("(12)ⁿ⁻³", "(\\frac{1}{2})ⁿ⁻³")
+    s = s.replace("a₅=14", "a₅=\\frac{1}{4}")
+    s = s.replace("S₅=8−14", "S₅=8−\\frac{1}{4}")
+    s = s.replace("(12,1)", "(\\frac{1}{2},1)")
+    s = s.replace("(12,0)、(1,1)、(2,2)",
+                  "(\\frac{1}{2},0)、(1,1)、(2,2)")
+    s = s.replace("A(12,\\frac{√3}{2},0)",
+                  "A(\\frac{1}{2},\\frac{√3}{2},0)")
+    s = s.replace("F(12,\\frac{√3}{2},1)",
+                  "F(\\frac{1}{2},\\frac{√3}{2},1)")
+    s = s.replace("(12,23)", "(\\frac{1}{2},\\frac{2}{3})")
+    s = sub_count("frac-empty-den",
+                  r"\\frac\{([^{}]+)\}\{\}(\d+)",
+                  r"\\frac{\1}{\2}", s)
+    s = sub_count("fn-ratio-mangled",
+                  r"([A-Za-z])\\frac\{([^{}]+)\}"
+                  r"\{([A-Za-z])\}\(([^()]*)\)",
+                  r"\\frac{\1(\2)}{\3(\4)}", s)
+    s = sub_count("digit-brace-frac",
+                  r"(?<![A-Za-z0-9\\])(\d)\{([^{}]+)\}",
+                  r"\\frac{\1}{\2}", s)
+    s = sub_count("log-base-paren",
+                  r"log\(([abc])\)\s*([A-Za-z])",
+                  r"log_{\1} \2", s)
+    s = s.replace("log(aᵐ) bⁿ", "log_{aᵐ} bⁿ")
+    s = s.replace("log(c) \\frac{b}{log}(c) a",
+                  "\\frac{log_{c} b}{log_{c} a}")
+    s = s.replace("s(y)²", "s_{y}²").replace("s(y)", "s_{y}")
+    s = s.replace("s(x)²", "s_{x}²").replace("s(x)", "s_{x}")
 
     # 除法误转「、」还原横杠分数
     s = _fix_division_dunhao(s)
@@ -626,6 +733,31 @@ def fix_svg_layout(svg):
     return svg
 
 
+def dedupe_stacked_labels(svg):
+    """同一 x、相距 <14px 的重复叠排分数标签只保留一份
+    （正切图 π/2、3π/2 两行重复，叠排后上下相撞）。"""
+    seen = []
+
+    def repl(m):
+        g = m.group(0)
+        texts = re.findall(r"<text[^>]*>([^<]*)</text>", g)
+        xs = re.findall(r'x="([\d.]+)"', g)
+        ys = re.findall(r'y="([\d.]+)"', g)
+        if texts and xs and ys:
+            key = (tuple(texts), xs[0])
+            y = float(ys[0])
+            for k, yy in seen:
+                if k == key and abs(yy - y) < 14:
+                    bump("svg-dup-stacked-label")
+                    return ""
+            seen.append((key, y))
+        return g
+
+    return re.sub(
+        r'<g fill="[^"]*"><text[^>]*>[^<]*</text>'
+        r'<line[^/]*/><text[^>]*>[^<]*</text></g>', repl, svg)
+
+
 def walk(o, key=""):
     if isinstance(o, dict):
         return {k: walk(v, k) for k, v in o.items()}
@@ -633,7 +765,7 @@ def walk(o, key=""):
         return [walk(v, key) for v in o]
     if isinstance(o, str):
         if key in ("svg", "figureSvg"):
-            return fix_svg_layout(fix_svg_text(o))
+            return dedupe_stacked_labels(fix_svg_text(o))
         return fix_text(o, key)
     return o
 

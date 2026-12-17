@@ -26,8 +26,8 @@ slash = [(p, s[:100]) for p, s in strings(d)
                                          "/checkpointRef", "/topicRef", "/paperId", "/questionId"))]
 if slash:
     errors.append(f"斜线残留 {len(slash)} 处: {slash[:6]}")
-# 线E硬指标：用户可见 $ = 0，只许 \\frac / \\sqrt 两种渲染标记，
-# 上下标已转 Unicode，不许 ^ _ 残留
+# 线E×B集成硬指标：用户可见 $ = 0，只许 MathText 能渲染的
+# \\frac / \\sqrt / \\overrightarrow 三种标记；上下标转 Unicode。
 for p, s in strings(d):
     if p.endswith(("/svg", "/figureSvg")):
         continue
@@ -35,11 +35,14 @@ for p, s in strings(d):
         errors.append(f"$ 残留 {p}: {s[:80]}")
         break
     bad_cmd = [c for c in re.findall(r"\\([a-zA-Z]+)", s)
-               if c not in ("frac", "sqrt")]
+               if c not in ("frac", "sqrt", "overrightarrow")]
     if bad_cmd:
         errors.append(f"LaTeX 命令残留 {bad_cmd[:3]} {p}: {s[:80]}")
         break
-    if "^" in s or "_" in s:
+    # ^{..} / _{..} 由 MathText 小字升降排版（N^{*}、S_{直观}、
+    # log_c 等），裸 ^x / _x 才是残留
+    residue = re.sub(r"[\^_]\{[^{}]*\}", "", s)
+    if "^" in residue or "_" in residue:
         errors.append(f"上下标残留 {p}: {s[:80]}")
         break
 
@@ -194,10 +197,24 @@ def _boxes(svg):
             continue
         fsm = re.search(r'font-size="([\d.]+)"', m.group(1))
         fs = float(fsm.group(1)) if fsm else 12.0
-        txt = re.sub(r"<[^>]+>", "", m.group(2))
-        w = sum(fs if ord(c) >= 0x2E80 else fs * 0.55
-                if c in "₁₂₃₄₅₆₇₈₉₀" else fs * 0.32 if c == " "
-                else fs * 0.58 for c in txt)
+        # 宽度模型：组合上横线零宽；tspan 上下标按其字号计宽
+        w = 0.0
+        cur = fs
+        for part in re.split(r"(<tspan[^>]*>|</tspan>)", m.group(2)):
+            if part.startswith("<tspan"):
+                tm = re.search(r'font-size="([\d.]+)(%?)"', part)
+                cur = (fs * float(tm.group(1)) / 100
+                       if tm and tm.group(2) == "%"
+                       else float(tm.group(1)) if tm else fs)
+                continue
+            if part == "</tspan>":
+                cur = fs
+                continue
+            txt = re.sub(r"<[^>]+>", "", part)
+            w += sum(0 if ord(c) == 0x0305 else
+                     cur if ord(c) >= 0x2E80 else cur * 0.55
+                     if c in "₁₂₃₄₅₆₇₈₉₀" else cur * 0.32 if c == " "
+                     else cur * 0.58 for c in txt)
         x, y = float(xm.group(1)), float(ym.group(1))
         anchor = ("middle" if 'text-anchor="middle"' in m.group(1)
                   else "end" if 'text-anchor="end"' in m.group(1) else "start")

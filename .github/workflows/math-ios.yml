@@ -45,6 +45,9 @@ jobs:
           ls math-app/ios/MathLab/Resources/MathXAssets/Models | wc -l
           ls math-app/ios/MathLab/Resources/MathXAssets/Textures | wc -l
 
+      - name: UI layout audit gate (line A, hard fails=0)
+        run: python3 math-app/ios/ui_layout_audit.py
+
       - name: Param audit gate (fix-params line D)
         run: python3 math-app/ios/param_audit.py
       - name: Notation audit gate (line B, hard指标=0)
