@@ -1319,7 +1319,7 @@ struct MindMapViewer: View {
             Image(systemName: icon)
                 .font(.body.weight(.semibold))
                 .foregroundStyle(Theme.violet)
-                .frame(width: 44, height: 44)
+                .frame(width: 40, height: 40)
                 .contentShape(Rectangle())
         }
         .buttonStyle(PressableStyle(scale: 0.88))
@@ -1350,22 +1350,26 @@ struct MindMapViewer: View {
         }
     }
 
+    /// 适应宽度：整章图面很高，按高适应会缩成一条线；
+    /// 按宽适应并顶对齐，上下平移阅读，双击再放大。
     private func fitScale(in size: CGSize) -> CGFloat {
         let content = layout.size
         guard content.width > 0, content.height > 0,
               size.width > 10, size.height > 10 else { return 0.5 }
-        return min(size.width / content.width,
-                   size.height / content.height) * 0.98
+        return min(1, (size.width - 16) / content.width)
     }
 
     private func fit(in size: CGSize) {
         guard size.width > 10, size.height > 10 else { return }
-        let target = min(fitScale(in: size), 1)
+        let target = fitScale(in: size)
+        let renderedHeight = layout.size.height * target
+        let topInset: CGFloat = 76
+        let dy = topInset - (size.height - renderedHeight) / 2
         withAnimation(.spring(response: 0.45, dampingFraction: 0.88)) {
             scale = target
             lastScale = target
-            offset = .zero
-            lastOffset = .zero
+            offset = CGSize(width: 0, height: max(dy, 0))
+            lastOffset = offset
         }
         fitted = true
     }
