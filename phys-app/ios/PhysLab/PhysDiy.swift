@@ -1073,9 +1073,9 @@ final class PhysBenchCoordinator: NSObject,
     private var lastTick = -1
 
     private var yaw = 0.42
-    private var pitch = 0.46
-    private var distance = 9.6
-    private var target = SCNVector3(0, -0.55, 0)
+    private var pitch = 0.44
+    private var distance = 8.4
+    private var target = SCNVector3(0, -0.75, 0)
     private var yawVel = 0.0
     private var pitchVel = 0.0
     private var dragging = false
@@ -1163,8 +1163,8 @@ final class PhysBenchCoordinator: NSObject,
     }
 
     @objc private func handleDoubleTap(_ gr: UITapGestureRecognizer) {
-        yaw = 0.42; pitch = 0.46; distance = 9.6
-        target = SCNVector3(0, -0.55, 0)
+        yaw = 0.42; pitch = 0.44; distance = 8.4
+        target = SCNVector3(0, -0.75, 0)
         placeCamera()
     }
 
@@ -1360,25 +1360,26 @@ enum PhysBenchBuilder {
                            at: pv(0, 0.03, 0), rot: pv(Double.pi / 2, 0, 0),
                            to: group)
         let apparatus = buildApparatus(kind, b, to: group, base: base)
+        apparatus.scale = SCNVector3(1.12, 1.12, 1.12)
         if slot.state == .empty {
             apparatus.opacity = 0.38
         }
-        b.lab(slot.label, at: pvAdd(base, pv(0, -0.02, 1.05)),
-              hex: 0xE8F4FF, scale: 0.82)
+        b.lab(slot.label, at: pvAdd(base, pv(0, 0.12, 1.12)),
+              hex: 0xE8F4FF, scale: 0.98)
         switch slot.state {
         case .empty:
             b.lab("待选", at: pvAdd(base, pv(0, 1.55, 0)),
-                  hex: 0xA5D8FF, scale: 0.8)
+                  hex: 0xA5D8FF, scale: 0.95)
             b.tick { t, _ in
                 let s = Float(1 + 0.05 * sin(t * 2.4))
                 ring.scale = SCNVector3(s, s, 1)
             }
         case .correct:
             b.lab("✓ 正确", at: pvAdd(base, pv(0, 1.62, 0)),
-                  hex: 0x51CF66, scale: 0.9)
+                  hex: 0x51CF66, scale: 1.05)
             b.tick { t, ct in
-                let pop = ct < 0.45
-                    ? 1 + 0.16 * sin(ct / 0.45 * Double.pi) : 1
+                let pop = 1.12 * (ct < 0.45
+                    ? 1 + 0.16 * sin(ct / 0.45 * Double.pi) : 1)
                 apparatus.scale = SCNVector3(Float(pop), Float(pop),
                                              Float(pop))
                 let s = Float(1 + 0.06 * sin(t * 3))
@@ -1387,7 +1388,7 @@ enum PhysBenchBuilder {
         case .wrong(let effect):
             b.lab("✗ " + effectName(effect),
                   at: pvAdd(base, pv(0, 1.68, 0)),
-                  hex: 0xFF6B6B, scale: 0.9)
+                  hex: 0xFF6B6B, scale: 1.05)
             consequence(effect, group: group, apparatus: apparatus,
                         base: base, b)
         }

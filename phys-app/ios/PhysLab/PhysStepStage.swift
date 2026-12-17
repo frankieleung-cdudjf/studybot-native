@@ -175,16 +175,16 @@ enum PhysStepAction {
 
     static func cameraGoal(_ action: String) -> PhysCameraGoal {
         switch action {
-        case "connect": return .init(yaw: 0.90, pitch: 0.32, distance: 8.6)
-        case "adjust": return .init(yaw: -0.60, pitch: 0.50, distance: 8.8)
+        case "connect": return .init(yaw: 0.90, pitch: 0.34, distance: 10.0)
+        case "adjust": return .init(yaw: -0.60, pitch: 0.48, distance: 9.8)
         case "clampLift": return .init(yaw: 0.55, pitch: 0.50, distance: 10.2)
-        case "pour": return .init(yaw: 0.80, pitch: 0.45, distance: 9.2)
-        case "weigh": return .init(yaw: -0.70, pitch: 0.42, distance: 9.2)
+        case "pour": return .init(yaw: 0.80, pitch: 0.45, distance: 10.2)
+        case "weigh": return .init(yaw: -0.70, pitch: 0.42, distance: 10.2)
         case "release": return .init(yaw: 0.35, pitch: 0.38, distance: 11.2)
-        case "ignite": return .init(yaw: 0.70, pitch: 0.35, distance: 9.2)
+        case "ignite": return .init(yaw: 0.70, pitch: 0.36, distance: 10.2)
         case "swap": return .init(yaw: -0.90, pitch: 0.40, distance: 10.6)
-        case "measure": return .init(yaw: -0.45, pitch: 0.55, distance: 8.4)
-        case "read": return .init(yaw: 0.15, pitch: 0.30, distance: 8.8)
+        case "measure": return .init(yaw: -0.45, pitch: 0.52, distance: 9.8)
+        case "read": return .init(yaw: 0.15, pitch: 0.32, distance: 10.0)
         case "graph": return .init(yaw: 0.10, pitch: 0.32, distance: 9.6)
         default: return .init(yaw: 0.52, pitch: 0.40, distance: 11.5)
         }
@@ -428,37 +428,42 @@ struct PhysStepStageView: View {
     }
 
     private var controls: some View {
-        HStack(spacing: 8) {
-            controlButton("重播", icon: "arrow.counterclockwise") {
-                playhead = 0
-                playing = true
+        VStack(spacing: 8) {
+            HStack(spacing: 8) {
+                controlButton("上一步", icon: "backward.end.fill") {
+                    jumpToStep(cursor.index - 1)
+                }
+                Button {
+                    if playhead >= total { playhead = 0 }
+                    playing.toggle()
+                } label: {
+                    Label(playing ? "暂停" : "播放",
+                          systemImage: playing ? "pause.fill" : "play.fill")
+                        .font(.subheadline.bold())
+                        .frame(maxWidth: .infinity, minHeight: 40)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(Theme.accent)
+                controlButton("下一步", icon: "forward.end.fill") {
+                    jumpToStep(cursor.index + 1)
+                }
             }
-            controlButton("上一步", icon: "backward.end.fill") {
-                jumpToStep(cursor.index - 1)
+            HStack(spacing: 8) {
+                controlButton("重播", icon: "arrow.counterclockwise") {
+                    playhead = 0
+                    playing = true
+                }
+                Spacer(minLength: 0)
+                Text("速度").font(.caption).foregroundStyle(.secondary)
+                Picker("速度", selection: $speed) {
+                    Text("0.5×").tag(0.5)
+                    Text("1×").tag(1.0)
+                    Text("2×").tag(2.0)
+                }
+                .pickerStyle(.segmented)
+                .frame(width: 150)
+                .accessibilityLabel("播放速度")
             }
-            Button {
-                if playhead >= total { playhead = 0 }
-                playing.toggle()
-            } label: {
-                Label(playing ? "暂停" : "播放",
-                      systemImage: playing ? "pause.fill" : "play.fill")
-                    .font(.subheadline.bold())
-                    .frame(minWidth: 76, minHeight: 40)
-            }
-            .buttonStyle(.borderedProminent)
-            .tint(Theme.accent)
-            controlButton("下一步", icon: "forward.end.fill") {
-                jumpToStep(cursor.index + 1)
-            }
-            Spacer(minLength: 0)
-            Picker("速度", selection: $speed) {
-                Text("0.5×").tag(0.5)
-                Text("1×").tag(1.0)
-                Text("2×").tag(2.0)
-            }
-            .pickerStyle(.segmented)
-            .frame(width: 132)
-            .accessibilityLabel("播放速度")
         }
         .dynamicTypeSize(...DynamicTypeSize.large)
     }
