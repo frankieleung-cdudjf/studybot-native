@@ -1,0 +1,305 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		ADEC206367052512BFEB928B = {isa = PBXBuildFile; fileRef = 9AE255F1A685B90AF412E50A; };
+		5E391C7ED403ADF89D36AB81 = {isa = PBXBuildFile; fileRef = 8CFA269468731FB9E2EEAA5F; };
+		8314B0983A2ED6C4E2F30B11 = {isa = PBXBuildFile; fileRef = 7B4A961E8E8B42589EFE93B6; };
+		A664AD35D1B6C41E9A78F20D = {isa = PBXBuildFile; fileRef = 586D1C410331ECB4834035D6; };
+		AC9DFC0EB4A99FF649C42A85 = {isa = PBXBuildFile; fileRef = 5DA7C2156E98F328CD0A8946; };
+		8507BFC9C5410520B1B943D8 = {isa = PBXBuildFile; fileRef = D4A858E67F95E55FAB626E9F; };
+		EFCE6A72D6668D2080642479 = {isa = PBXBuildFile; fileRef = 990B7FD351C9B11EEF15F7AD; };
+		96E87AA37CA0379320F044A0 = {isa = PBXBuildFile; fileRef = 21201B7A6947B839D50DA175; };
+		2B8BFF891DD88E2C5959F64A = {isa = PBXBuildFile; fileRef = 785599172464E307F0A88B2D; };
+		543809FF0F85AB706643B8D7 = {isa = PBXBuildFile; fileRef = 27D80479BE3ACBD6E359F802; };
+		0D1F2DBA1EABE1EFE9F6E819 = {isa = PBXBuildFile; fileRef = 102DBFD3A80C060C2A3392FD; };
+		CFE0EA6AE19689ECD1E8590B = {isa = PBXBuildFile; fileRef = 1FE85D40F82BE3BAFA8EEB8E; };
+		94B85A4711DF666F41BD4BC8 = {isa = PBXBuildFile; fileRef = 8F979E2E82493467E009E0BF; };
+		0B75F18E65BD0311E37C3A86 = {isa = PBXBuildFile; fileRef = F6D53965BD295E84C9D18EC5; };
+		52277C584DE25DCDD9217620 = {isa = PBXBuildFile; fileRef = 881BE4DE43B90BE0DA1A6CA5; };
+		84A30CAAC4E318477927D064 = {isa = PBXBuildFile; fileRef = 0A9A4B9428B3ECC13E785101; };
+		682971176FC1752A341F0D35 = {isa = PBXBuildFile; fileRef = 7CE475A1E8C5FE92426DB047; };
+		6F81460489147A14376497AC = {isa = PBXBuildFile; fileRef = 3BB900E2F688BC4C905B88EA; };
+		DEC74508A6ECB1B13C5D602E = {isa = PBXBuildFile; fileRef = 1FEBF45C9F5B3DFC53F41CC9; };
+		D1D9E82CE393591D2DED7C40 = {isa = PBXBuildFile; fileRef = C4B312C7989454A190756905; };
+		1180F2DF030BEAB40D9B3077 = {isa = PBXBuildFile; fileRef = BE7C98F6F8DB7F69C5C4A341; };
+		9AE255F1A685B90AF412E50A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathLabApp.swift; path = MathLabApp.swift; sourceTree = "<group>"; };
+		8CFA269468731FB9E2EEAA5F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = RootView.swift; sourceTree = "<group>"; };
+		7B4A961E8E8B42589EFE93B6 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = Theme.swift; sourceTree = "<group>"; };
+		586D1C410331ECB4834035D6 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathText.swift; path = MathText.swift; sourceTree = "<group>"; };
+		5DA7C2156E98F328CD0A8946 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
+		D4A858E67F95E55FAB626E9F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentData.swift; path = ContentData.swift; sourceTree = "<group>"; };
+		990B7FD351C9B11EEF15F7AD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataStore.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		21201B7A6947B839D50DA175 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathData.swift; path = MathData.swift; sourceTree = "<group>"; };
+		785599172464E307F0A88B2D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FunctionLabView.swift; path = FunctionLabView.swift; sourceTree = "<group>"; };
+		27D80479BE3ACBD6E359F802 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = True3DEngine.swift; path = True3DEngine.swift; sourceTree = "<group>"; };
+		102DBFD3A80C060C2A3392FD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathScene3D.swift; path = MathScene3D.swift; sourceTree = "<group>"; };
+		1FE85D40F82BE3BAFA8EEB8E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		8F979E2E82493467E009E0BF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ModelsView.swift; path = ModelsView.swift; sourceTree = "<group>"; };
+		F6D53965BD295E84C9D18EC5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CheckpointsView.swift; path = CheckpointsView.swift; sourceTree = "<group>"; };
+		881BE4DE43B90BE0DA1A6CA5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = QuestionsView.swift; path = QuestionsView.swift; sourceTree = "<group>"; };
+		0A9A4B9428B3ECC13E785101 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileView.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		7CE475A1E8C5FE92426DB047 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StepPerformance.swift; path = StepPerformance.swift; sourceTree = "<group>"; };
+		3BB900E2F688BC4C905B88EA = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DIYBench.swift; path = DIYBench.swift; sourceTree = "<group>"; };
+		1FEBF45C9F5B3DFC53F41CC9 = {isa = PBXFileReference; lastKnownFileType = text.json; name = math-data.json; path = math-data.json; sourceTree = "<group>"; };
+		9165285C1F1223F4A0497A41 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
+		BE7C98F6F8DB7F69C5C4A341 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C4B312C7989454A190756905 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		A8EFF68DF0C5E7E3AF660264 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MathLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49AB0BBA235D6A05A7965D61 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E15B201593F720744AD01622 = {
+			isa = PBXGroup;
+			children = (
+				4E31F9968CA285FA8114A1C9,
+				340E78568B76F2548C33FC8F,
+			);
+			sourceTree = "<group>";
+		};
+		340E78568B76F2548C33FC8F = {
+			isa = PBXGroup;
+			children = (
+				A8EFF68DF0C5E7E3AF660264,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4E31F9968CA285FA8114A1C9 = {
+			isa = PBXGroup;
+			children = (
+				9AE255F1A685B90AF412E50A,
+				8CFA269468731FB9E2EEAA5F,
+				7B4A961E8E8B42589EFE93B6,
+				586D1C410331ECB4834035D6,
+				5DA7C2156E98F328CD0A8946,
+				D4A858E67F95E55FAB626E9F,
+				990B7FD351C9B11EEF15F7AD,
+				21201B7A6947B839D50DA175,
+				785599172464E307F0A88B2D,
+				27D80479BE3ACBD6E359F802,
+				102DBFD3A80C060C2A3392FD,
+				1FE85D40F82BE3BAFA8EEB8E,
+				8F979E2E82493467E009E0BF,
+				F6D53965BD295E84C9D18EC5,
+				881BE4DE43B90BE0DA1A6CA5,
+				0A9A4B9428B3ECC13E785101,
+				7CE475A1E8C5FE92426DB047,
+				3BB900E2F688BC4C905B88EA,
+				9165285C1F1223F4A0497A41,
+				BE7C98F6F8DB7F69C5C4A341,
+				C4B312C7989454A190756905,
+				B65C34FC43D500495B240A3E,
+			);
+			name = MathLab;
+			path = MathLab;
+			sourceTree = "<group>";
+		};
+		B65C34FC43D500495B240A3E = {
+			isa = PBXGroup;
+			children = (
+				1FEBF45C9F5B3DFC53F41CC9,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E31DBE5DA0BA73B5D63DA3A1 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0D3F83C3D6C3CCAD0F3941D1;
+			buildPhases = (
+				D34F88A0DD5C4EF13163DFEC,
+				49AB0BBA235D6A05A7965D61,
+				E406BA3390A4104797178C90,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MathLab;
+			productName = MathLab;
+			productReference = A8EFF68DF0C5E7E3AF660264;
+			productType = "com.apple.product-type.application";
+		};
+		2A8FABAF8B7C19095387F039 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E31DBE5DA0BA73B5D63DA3A1 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 13FE1FF876C074D6F0EECCC0;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh-Hans,
+				Base,
+			);
+			mainGroup = E15B201593F720744AD01622;
+			productRefGroup = 340E78568B76F2548C33FC8F;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E31DBE5DA0BA73B5D63DA3A1,
+			);
+		};
+		E406BA3390A4104797178C90 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEC74508A6ECB1B13C5D602E,
+				D1D9E82CE393591D2DED7C40,
+				1180F2DF030BEAB40D9B3077,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34F88A0DD5C4EF13163DFEC = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADEC206367052512BFEB928B,
+				5E391C7ED403ADF89D36AB81,
+				8314B0983A2ED6C4E2F30B11,
+				A664AD35D1B6C41E9A78F20D,
+				AC9DFC0EB4A99FF649C42A85,
+				8507BFC9C5410520B1B943D8,
+				EFCE6A72D6668D2080642479,
+				96E87AA37CA0379320F044A0,
+				2B8BFF891DD88E2C5959F64A,
+				543809FF0F85AB706643B8D7,
+				0D1F2DBA1EABE1EFE9F6E819,
+				CFE0EA6AE19689ECD1E8590B,
+				94B85A4711DF666F41BD4BC8,
+				0B75F18E65BD0311E37C3A86,
+				52277C584DE25DCDD9217620,
+				84A30CAAC4E318477927D064,
+				682971176FC1752A341F0D35,
+				6F81460489147A14376497AC,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACA6AF8603CD5D5F4068C4DF = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		B4B91C811EB768B05F7CD658 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			};
+			name = Release;
+		};
+		E8AE2B6215412B6D3F51F372 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = MathLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		C72D98CC21A81A466BE5BA5F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = MathLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		13FE1FF876C074D6F0EECCC0 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACA6AF8603CD5D5F4068C4DF,
+				B4B91C811EB768B05F7CD658,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0D3F83C3D6C3CCAD0F3941D1 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8AE2B6215412B6D3F51F372,
+				C72D98CC21A81A466BE5BA5F,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 2A8FABAF8B7C19095387F039;
+}
