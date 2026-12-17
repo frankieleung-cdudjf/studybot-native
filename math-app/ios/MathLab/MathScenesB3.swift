@@ -50,7 +50,7 @@ extension MathScenesB {
         d["trig-unit-circle"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: true) },
             readouts: { p in
-                ["α = \(fmt(p.a)) rad，sinα ≈ \(fmt(sin(p.a)))，cosα ≈ \(fmt(cos(p.a)))",
+                ["α = \(fmtAngleRad(p.a))，sinα ≈ \(fmt(sin(p.a)))，cosα ≈ \(fmt(cos(p.a)))",
                  "符号：一全正、二正弦、三正切、四余弦"]
             })
         d["trig-identity"] = SceneSpec(
@@ -136,7 +136,7 @@ extension MathScenesB {
                 let an = p.a * pow(p.b, Double(n - 1))
                 return ["a₁ = \(fmt(p.a))，q = \(fmt(p.b))，a\(n) ≈ \(fmt(an))",
                         abs(p.b - 1) < 0.01 ? "q = 1：Sₙ = na₁"
-                            : "Sₙ = \\frac{a₁(1-qⁿ)}{1-q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
+                            : "Sₙ = \\frac{a₁(1−qⁿ)}{1−q} ≈ \(fmt(p.a * (1 − pow(p.b, Double(n))) / (1 − p.b)))"]
             })
         d["seq-sum-methods"] = SceneSpec(
             build: { p, o in
@@ -317,7 +317,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["P(A) = \(fmt(SB.clamp(p.a, 0, 1)))，P(对立) = \(fmt(1 - SB.clamp(p.a, 0, 1)))",
+                ["P(A) = \(fmt(SB.clamp(p.a, 0, 1)))，P(对立) = \(fmt(1 − SB.clamp(p.a, 0, 1)))",
                  "古典概型 P = \\frac{有利结果数}{总结果数}"]
             })
         d["prob-distribution"] = SceneSpec(
@@ -359,7 +359,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let n = Int(SB.clamp(p.a.rounded(), 1, 30))
-                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 - p.b)))",
+                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 − p.b)))",
                         "二项放回独立，超几何不放回"]
             })
         d["prob-normal"] = SceneSpec(
@@ -444,9 +444,9 @@ extension MathScenesB {
                                           Vec3(splitX, -1.5 + halfChord, 0),
                                           hex: Math3D.roseHex, dashed: false,
                                           radius: 0.045))
-                root.addChildNode(SB.label("√(ab)", Vec3(splitX + 0.75, -1.5 + halfChord / 2, 0),
+                root.addChildNode(SB.label("\\sqrt{ab}", Vec3(splitX + 0.75, -1.5 + halfChord / 2, 0),
                                            o, hex: Math3D.roseHex))
-                root.addChildNode(SB.label("半径 (a+b)/2", Vec3(-0.4, radius - 0.9, 0),
+                root.addChildNode(SB.label("半径 ½(a+b)", Vec3(-0.4, radius - 0.9, 0),
                                            o, hex: Math3D.cyanHex))
                 if abs(a - b) < 0.15 {
                     root.addChildNode(SB.label("a=b 取等", Vec3(-0.4, -2.5, 0), o,
@@ -455,7 +455,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["a = \(fmt(p.a))，b = \(fmt(p.b))，\\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ √(ab) = \(fmt(sqrt(max(p.a * p.b, 0))))",
+                ["a = \(fmt(p.a))，b = \(fmt(p.b))，\\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ \\sqrt{ab} = \(fmt(sqrt(max(p.a * p.b, 0))))",
                  "一正二定三相等，a = b 时取等"]
             })
         d["mk-ineq-one-substitution"] = SceneSpec(
@@ -479,7 +479,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let x = SB.clamp(p.a, 0.05, 0.95)
-                return ["x = \(fmt(x))，y = \(fmt(1 - x))，x + y = 1",
+                return ["x = \(fmt(x))，y = \(fmt(1 − x))，x + y = 1",
                         "1 的代换：把 1 换成条件式再展开用基本不等式"]
             })
         d["mk-ineq-cauchy"] = SceneSpec(
@@ -503,7 +503,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["夹角 θ = \(fmt(p.a)) rad，伸缩 t = \(fmt(p.b))",
+                ["夹角 θ = \(fmtAngleRad(p.a))，伸缩 t = \(fmt(p.b))",
                  "柯西：(a·b)² ≤ |a|²|b|²，向量共线同向取等"]
             })
         d["mk-ineq-mean-chain"] = SceneSpec(
@@ -617,7 +617,7 @@ extension MathScenesB {
                                           hex: Math3D.roseHex))
                 root.addChildNode(SB.line(Vec3(x, 0.85, 0), Vec3(1, 0, 0),
                                           hex: Math3D.amberHex))
-                root.addChildNode(SB.value("距离和=\(fmt(abs(x + 2) + abs(x - 1)))",
+                root.addChildNode(SB.value("距离和=\(fmt(abs(x + 2) + abs(x − 1)))",
                                            Vec3(0, 2.4, 0), o))
                 _ = c
                 return root
@@ -730,7 +730,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["|A| = \(fmt(p.a))，|B| = \(fmt(p.b))，|A∩B| = \(fmt(p.c))",
-                 "容斥 |A∪B| = \(fmt(p.a + p.b - p.c))"]
+                 "容斥 |A∪B| = \(fmt(p.a + p.b − p.c))"]
             })
         d["mk-set-sufficient"] = SceneSpec(
             build: { p, o in
@@ -873,7 +873,7 @@ extension MathScenesB {
                 root.addChildNode(SB.line(Vec3(-4.4, -2.9, 0), Vec3(4.4, -2.9, 0),
                                           hex: Math3D.mintHex, dashed: false,
                                           radius: 0.035))
-                root.addChildNode(SB.label("|z-z₀|=r 是圆", Vec3(0, 3.15, 0), o,
+                root.addChildNode(SB.label("|z−z₀|=r 是圆", Vec3(0, 3.15, 0), o,
                                            hex: Math3D.violetHex))
                 root.addChildNode(SB.label("等距轨迹是中垂线", Vec3(0, -3.45, 0), o,
                                            hex: Math3D.mintHex))
@@ -881,7 +881,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["轨迹圆半径 r = \(fmt(p.a))，圆心实部 \(fmt(p.b))",
-                 "|z - z₀| = r 圆；|z - z₁| = |z - z₂| 中垂线"]
+                 "|z − z₀| = r 圆；|z − z₁| = |z − z₂| 中垂线"]
             })
         d["mk-complex-equation"] = SceneSpec(
             build: { p, o in
@@ -935,7 +935,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["倾斜角 α = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
+                ["倾斜角 α = \(fmtAngleRad(p.a))",
                  abs(cos(p.a)) < 0.05 ? "α = 90° 斜率不存在"
                                       : "斜率 k = tanα ≈ \(fmt(tan(p.a)))"]
             })
@@ -1047,7 +1047,7 @@ extension MathScenesB {
                 let rel = p.a > sum ? "外离" : (abs(p.a - sum) < 0.05 ? "外切"
                     : (p.a > diff ? "相交" : (abs(p.a - diff) < 0.05 ? "内切" : "内含")))
                 return ["圆心距 d = \(fmt(p.a))，r = \(fmt(p.b))，R = \(fmt(p.c))：\(rel)",
-                        "比较 d 与 R + r、|R - r|"]
+                        "比较 d 与 R + r、|R − r|"]
             })
         d["mk-geo-symmetry-shortest"] = SceneSpec(
             build: { p, o in
@@ -1316,7 +1316,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["递推系数 p = \(fmt(p.a))，常数 q = \(fmt(p.b))，项数 \(Int(SB.clamp(p.c.rounded(), 1, 12)))",
-                 "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \\frac{q}{p-1}"]
+                 "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \\frac{q}{p−1}"]
             })
         d["mk-seq-staggered-subtraction"] = SceneSpec(
             build: { p, o in
@@ -1342,7 +1342,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["公比 q = \(fmt(p.a))，项数 \(Int(SB.clamp(p.b.rounded(), 1, 10)))，公差 d = \(fmt(p.c))",
-                 "错位相减：S - qS 化为等比求和"]
+                 "错位相减：S − qS 化为等比求和"]
             })
         return d
     }
@@ -1522,7 +1522,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["夹角 θ = \(fmt(p.a))°，|b| = \(fmt(p.b))",
-                 "a·b = \\frac{1}{4}(|a+b|² - |a-b|²)，数量积化模长"]
+                 "a·b = \\frac{1}{4}(|a+b|² - |a−b|²)，数量积化模长"]
             })
         d["mk-vec-projection-dot"] = SceneSpec(
             build: { p, o in
@@ -1712,7 +1712,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let n = Int(SB.clamp(p.a.rounded(), 1, 20))
-                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 - p.b)))",
+                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 − p.b)))",
                         "二项分布：独立重复、每次概率不变"]
             })
         d["mk-hypergeometric"] = SceneSpec(

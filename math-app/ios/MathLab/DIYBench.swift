@@ -54,15 +54,15 @@ enum DIYCatalog {
         task("diy-solid-2", "墙角三棱锥的外接球", "立体几何拼搭",
              "三条侧棱两两垂直、长 3、4、5 的三棱锥，拼外接球半径。", viz: "sphere",
              options: [
-                opt("补成长方体，2R = √(3²+4²+5²)", true, "球心落在长方体中心，球面过四个顶点。", shape: "sphere-ok"),
+                opt("补成长方体，2R = \\sqrt{3²+4²+5²}", true, "球心落在长方体中心，球面过四个顶点。", shape: "sphere-ok"),
                 opt("以最长棱 5 为直径", false, "球面只过两个顶点，另外两点跑到球外。", "墙角型先补长方体，体对角线才是直径。", shape: "sphere-small"),
                 opt("以底面外接圆半径为 R", false, "球太小，顶点在球外，球心位置也不对。", "球心是长方体中心，不在底面内。", shape: "sphere-small"),
-                opt("R = 3+4+5 再除以 2", false, "球大得过分，顶点都在球内不沾球面。", "直径是体对角线 √(a²+b²+c²)，不是棱长和。", shape: "sphere-big"),
+                opt("R = 3+4+5 再除以 2", false, "球大得过分，顶点都在球内不沾球面。", "直径是体对角线 \\sqrt{a²+b²+c²}，不是棱长和。", shape: "sphere-big"),
              ], takeaway: "墙角型：补形，体对角线即直径。"),
         task("diy-solid-3", "正四面体的内切球", "立体几何拼搭",
              "棱长 a 的正四面体，内切球半径怎样拼？", viz: "sphere",
              options: [
-                opt("等体积法：V = \\frac{1}{3}r·S表", true, "球心到四个面等距，四个小棱锥体积拼回原体积。", shape: "sphere-ok"),
+                opt("等体积法：V = \\frac{1}{3}r·S_{表}", true, "球心到四个面等距，四个小棱锥体积拼回原体积。", shape: "sphere-ok"),
                 opt("内切球半径等于外接球半径一半再多一点，随便估", false, "球面与面不相切，要么穿出要么留缝。", "用等体积法精确求：r = \\frac{√6}{12}a。", shape: "sphere-big"),
                 opt("以高为直径", false, "球穿出三个侧面，根本放不进去。", "球心在高线上距底面 r 处，先等体积求 r。", shape: "sphere-big"),
                 opt("长方体也有内切球，照搬", false, "长宽高不等时球无法同时切六个面。", "只有正方体这类等距几何体才有内切球。", shape: "sphere-small"),
@@ -94,8 +94,8 @@ enum DIYCatalog {
         task("diy-solid-7", "球截面圆半径", "立体几何拼搭",
              "球半径 5，截面距球心 3，拼截面圆半径。", viz: "sphere",
              options: [
-                opt("r = √(5²-3²) = 4", true, "勾股关系成立，截面圆恰好贴合。", shape: "sphere-ok"),
-                opt("r = 5-3 = 2", false, "截面圆太小，与球面之间留一圈空隙。", "三量是勾股关系 r²+d²=R²，不是相减。", shape: "sphere-small"),
+                opt("r = \\sqrt{5²−3²} = 4", true, "勾股关系成立，截面圆恰好贴合。", shape: "sphere-ok"),
+                opt("r = 5−3 = 2", false, "截面圆太小，与球面之间留一圈空隙。", "三量是勾股关系 r²+d²=R²，不是相减。", shape: "sphere-small"),
                 opt("r = 5+3 = 8", false, "截面圆比球还大，穿出球外。", "截面半径不可能超过球半径。", shape: "sphere-big"),
                 opt("r = 5（截面圆都一样大）", false, "只有过球心时才等于 5，现在偏了 3。", "d 越大 r 越小，用勾股算。", shape: "sphere-big"),
              ], takeaway: "球截面：r² + d² = R²。"),
@@ -132,9 +132,9 @@ enum DIYCatalog {
                 opt("向左平移 \\frac{π}{3}", false, "平移过头，图像与目标错开半个相位。", "平移量是 \\frac{φ}{ω}，先把 ω 提出来。", shape: "shift-over"),
                 opt("向右平移 \\frac{π}{6}", false, "方向反了，图像跑到另一边。", "括号内加正数是左移。", shape: "shift-back"),
                 opt("向左平移 \\frac{2π}{3}", false, "错得更远，峰值位置全不对。", "平移量 = \\frac{π}{6}。", shape: "shift-over"),
-             ], takeaway: "平移量看 φ/ω，不看 φ。"),
+             ], takeaway: "平移量看 \\frac{φ}{ω}，不看 φ。"),
         task("diy-func-2", "二次函数最值与定义域", "函数参数拼搭",
-             "f(x) = x² - 2x 在 [2, 4] 上拼最小值。", viz: "curve",
+             "f(x) = x² − 2x 在 [2, 4] 上拼最小值。", viz: "curve",
              options: [
                 opt("对称轴 x=1 不在区间，最小值 f(2)=0", true, "区间在对称轴右侧递增，左端点最小。", shape: "vertex-out"),
                 opt("顶点处最小值 -1", false, "顶点 x=1 不在定义域内，取不到。", "先查顶点横坐标是否在区间内。", shape: "vertex-in"),
@@ -142,7 +142,7 @@ enum DIYCatalog {
                 opt("最小值 0 在 x=0 或 2 都行", false, "x=0 不在区间内，写上就扣分。", "只保留区间内的点。", shape: "vertex-in"),
              ], takeaway: "求最值先看定义域含不含顶点。"),
         task("diy-func-3", "对数函数定义域", "函数参数拼搭",
-             "f(x) = ln(x-1) + √(3-x) 拼定义域。", viz: "curve",
+             "f(x) = ln(x−1) + \\sqrt{3−x} 拼定义域。", viz: "curve",
              options: [
                 opt("1 < x ≤ 3", true, "真数大于 0 且被开方非负，交集正确。", shape: "domain-ok"),
                 opt("1 ≤ x ≤ 3", false, "x=1 时真数为 0，对数无意义。", "对数真数严格大于 0。", shape: "domain-edge"),
@@ -166,9 +166,9 @@ enum DIYCatalog {
                 opt("是偶函数，因为有 x² 项", false, "式中没有 x²，图像也不关于 y 轴对称。", "逐项看：奇次幂和是奇函数。", shape: "even"),
              ], takeaway: "奇偶判定：先定义域对称，再看 f(-x)。"),
         task("diy-func-6", "导数极值判定", "函数参数拼搭",
-             "f'(x₀)=0 后怎样拼极值结论？", viz: "curve",
+             "f′(x₀)=0 后怎样拼极值结论？", viz: "curve",
              options: [
-                opt("看 f' 在 x₀ 两侧是否变号", true, "左正右负极大，左负右正极小，不变号不是极值。", shape: "extremum"),
+                opt("看 f′ 在 x₀ 两侧是否变号", true, "左正右负极大，左负右正极小，不变号不是极值。", shape: "extremum"),
                 opt("导数为零就是极值", false, "y=x³ 在 0 处导数为零却不是极值。", "必须验变号。", shape: "inflection"),
                 opt("看 f(x₀) 是否为零", false, "函数值与极值判定无关。", "极值看导数符号变化。", shape: "unknown"),
                 opt("看二阶导数课本外方法", false, "超出课本工具，高考解答不认可。", "用单调区间与变号判定。", shape: "unknown"),
@@ -187,10 +187,10 @@ enum DIYCatalog {
                 opt("f 连续且 f(1)·f(2) < 0", true, "图像穿过 x 轴，零点存在。", shape: "cross-zero"),
                 opt("f(1)·f(2) > 0", false, "两端同号，可能没有零点或有两个。", "异号才保证至少一个零点。", shape: "no-cross"),
                 opt("f(1) = f(2)", false, "端点相等说明不了穿轴。", "用零点存在定理：连续 + 异号。", shape: "no-cross"),
-                opt("f' 在区间内为正", false, "单调递增也可能全在轴上方。", "还要端点异号。", shape: "no-cross"),
+                opt("f′ 在区间内为正", false, "单调递增也可能全在轴上方。", "还要端点异号。", shape: "no-cross"),
              ], takeaway: "零点存在：连续 + 端点异号。"),
         task("diy-func-9", "复合函数单调", "函数参数拼搭",
-             "y = ln(x² - 2x) 的递增区间怎样拼？", viz: "curve",
+             "y = ln(x² − 2x) 的递增区间怎样拼？", viz: "curve",
              options: [
                 opt("先定义域 x<0 或 x>2，再内层递增段 x>2", true, "同增异减且不超定义域，递增区间 (2, +∞)。", shape: "domain-ok"),
                 opt("直接内层递增 x>1", false, "x=1.5 时真数为负，函数无定义。", "复合函数先定义域，后单调。", shape: "domain-wide"),
@@ -250,11 +250,11 @@ enum DIYCatalog {
         task("diy-conic-7", "弦长公式拼装", "圆锥截面拼搭",
              "直线 y = kx + m 与圆锥曲线交于两点，弦长怎样拼？", viz: "conic",
              options: [
-                opt("|AB| = √(1+k²)·|x₁-x₂|，|x₁-x₂| 用韦达定理", true, "弦长算出，根与系数关系齐全。", shape: "chord"),
-                opt("|AB| = |x₁-x₂|", false, "漏了斜率因子，弦长偏短。", "斜线弦长要乘 √(1+k²)。", shape: "chord-short"),
-                opt("|AB| = √(1-k²)·|x₁-x₂|", false, "根号内符号错，k 大时无意义。", "是 1+k² 不是 1-k²。", shape: "broken"),
+                opt("|AB| = \\sqrt{1+k²}·|x₁−x₂|，|x₁−x₂| 用韦达定理", true, "弦长算出，根与系数关系齐全。", shape: "chord"),
+                opt("|AB| = |x₁−x₂|", false, "漏了斜率因子，弦长偏短。", "斜线弦长要乘 \\sqrt{1+k²}。", shape: "chord-short"),
+                opt("|AB| = \\sqrt{1−k²}·|x₁−x₂|", false, "根号内符号错，k 大时无意义。", "是 1+k² 不是 1−k²。", shape: "broken"),
                 opt("直接量两交点坐标硬算", false, "交点坐标带根号，算到崩溃。", "设而不求，用韦达定理。", shape: "unknown"),
-             ], takeaway: "弦长：√(1+k²)|x₁-x₂| + 韦达定理。"),
+             ], takeaway: "弦长：\\sqrt{1+k²}|x₁−x₂| + 韦达定理。"),
         task("diy-conic-8", "中点弦点差法", "圆锥截面拼搭",
              "椭圆弦中点已知，求弦所在直线斜率拼哪法？", viz: "conic",
              options: [
@@ -292,7 +292,7 @@ enum DIYCatalog {
         task("diy-prob-3", "条件概率拼装", "概率模型拼搭",
              "已知抽到红球，求它是次品的概率，拼公式。", viz: "probability",
              options: [
-                opt("P(次品|红球) = P(红球且次品) / P(红球)", true, "样本空间缩小到红球，条件概率正确。", shape: "conditional"),
+                opt("P(次品|红球) = \\frac{P(红球且次品)}{P(红球)}", true, "样本空间缩小到红球，条件概率正确。", shape: "conditional"),
                 opt("直接用 P(次品)", false, "没用上已知条件，概率偏低。", "条件概率分母换成条件事件概率。", shape: "unconditional"),
                 opt("\\frac{P(红球)}{P(次品)}", false, "分子分母全错位。", "P(B|A) = \\frac{P(AB)}{P(A)}。", shape: "broken"),
                 opt("两概率相加", false, "相加可能超过 1，明显错误。", "条件概率是比值不是和。", shape: "broken"),
@@ -352,9 +352,9 @@ enum DIYCatalog {
              options: [
                 opt("2 sin(x + \\frac{π}{3})", true, "振幅 2，相位 \\frac{π}{3}，图像吻合。", shape: "sine-ok"),
                 opt("2 sin(x + \\frac{π}{6})", false, "相位错，峰值位置偏移。", "tan φ = √3，φ=\\frac{π}{3}。", shape: "shift-over"),
-                opt("√2 sin(x + \\frac{π}{4})", false, "振幅算错，峰值高度不够。", "振幅 = √(1+3) = 2。", shape: "sine-low"),
+                opt("√2 sin(x + \\frac{π}{4})", false, "振幅算错，峰值高度不够。", "振幅 = \\sqrt{1+3} = 2。", shape: "sine-low"),
                 opt("2 cos(x + \\frac{π}{3})", false, "函数名换错，图像对不上。", "辅助角保持 sin 型拼。", shape: "shift-back"),
-             ], takeaway: "辅助角：振幅 √(a²+b²)，相位看 tan φ。"),
+             ], takeaway: "辅助角：振幅 \\sqrt{a²+b²}，相位看 tan φ。"),
         task("diy-seq-1", "裂项相消拼装", "三角数列向量",
              "求 Σ \\frac{1}{n(n+1)} 拼裂项。", viz: "sequence",
              options: [
@@ -366,7 +366,7 @@ enum DIYCatalog {
         task("diy-seq-2", "错位相减拼装", "三角数列向量",
              "求 Σ n·2ⁿ 拼求和方法。", viz: "sequence",
              options: [
-                opt("错位相减：S - 2S 化为等比求和", true, "等差乘等比标准解法，结果正确。", shape: "telescope"),
+                opt("错位相减：S − 2S 化为等比求和", true, "等差乘等比标准解法，结果正确。", shape: "telescope"),
                 opt("裂项相消", false, "通项不是分式差，裂不开。", "等差×等比用错位相减。", shape: "broken"),
                 opt("倒序相加", false, "那是等差数列求和法。", "认清结构：n 是等差，2ⁿ 是等比。", shape: "unknown"),
                 opt("分组求和", false, "分不开组，结构不对。", "错位相减专治等差乘等比。", shape: "unknown"),
@@ -377,14 +377,14 @@ enum DIYCatalog {
                 opt("数量积：cosθ = \\frac{a·b}{|a||b|}", true, "夹角算出，范围 [0, π]。", shape: "angle-ok"),
                 opt("用课本外公式求夹角", false, "课本没有这个工具，高考不认可。", "夹角只用数量积。", shape: "unknown"),
                 opt("只看坐标符号猜锐钝", false, "猜不出具体角度。", "数量积公式一步到位。", shape: "angle-random"),
-                opt("a·b 为正就是 45 度", false, "正只说明锐角，不是固定角度。", "还要除以模长乘积。", shape: "angle-random"),
+                opt("a·b 为正就是 45°", false, "正只说明锐角，不是固定角度。", "还要除以模长乘积。", shape: "angle-random"),
              ], takeaway: "向量夹角只用数量积与模长。"),
         task("diy-vec-2", "投影拼装", "三角数列向量",
              "求 a 在 b 方向上的投影数量。", viz: "vector",
              options: [
                 opt("\\frac{a·b}{|b|}，带符号", true, "投影落点与符号都对。", shape: "projection"),
                 opt("|a|·cosθ 永远取正", false, "夹角钝时投影为负，符号丢了。", "投影数量带符号。", shape: "projection-pos"),
-                opt("a·b 直接交", false, "少除 |b|，数值差一个因子。", "投影 = 数量积除以 b 的模。", shape: "unknown"),
+                opt("直接把 a·b 当投影", false, "少除 |b|，数值差一个因子。", "投影 = 数量积除以 b 的模。", shape: "unknown"),
                 opt("|a| - |b|", false, "与投影毫无关系。", "投影看数量积与方向。", shape: "broken"),
              ], takeaway: "投影数量 = \\frac{a·b}{|b|}，带符号。"),
         task("diy-ineq-1", "基本不等式拼装", "三角数列向量",
@@ -393,16 +393,16 @@ enum DIYCatalog {
                 opt("一正二定三相等：x=2 时最小值 4", true, "三条件齐全，等号取得到。", shape: "extremum"),
                 opt("直接套公式不查等号", false, "等号取不到时最小值是假的。", "基本不等式三查：正、定、等。", shape: "inflection"),
                 opt("x 可为负也套", false, "负数时不等式方向出问题。", "先确认各项为正。", shape: "broken"),
-                opt("最小值 2√(x·\\frac{4}{x}) 写完不求 x", false, "没验等号成立条件，扣分。", "写出 x=2 取等。", shape: "unknown"),
+                opt("最小值 2\\sqrt{x·\\frac{4}{x}} 写完不求 x", false, "没验等号成立条件，扣分。", "写出 x=2 取等。", shape: "unknown"),
              ], takeaway: "基本不等式：一正二定三相等。"),
         task("diy-complex-1", "复数模拼装", "三角数列向量",
              "z = 3 + 4i 拼模与共轭。", viz: "vector",
              options: [
-                opt("|z| = 5，共轭 3 - 4i", true, "模是到原点距离，共轭虚部变号。", shape: "projection"),
-                opt("|z| = 7", false, "模不是实虚部相加。", "模 = √(a²+b²)。", shape: "unknown"),
+                opt("|z| = 5，共轭 3 − 4i", true, "模是到原点距离，共轭虚部变号。", shape: "projection"),
+                opt("|z| = 7", false, "模不是实虚部相加。", "模 = \\sqrt{a²+b²}。", shape: "unknown"),
                 opt("共轭 -3 + 4i", false, "共轭只变虚部符号。", "实部不变，虚部变号。", shape: "angle-random"),
                 opt("|z| = 25", false, "忘了开方，那是模的平方。", "模要开平方。", shape: "sphere-big"),
-             ], takeaway: "复数模 √(a²+b²)，共轭虚部变号。"),
+             ], takeaway: "复数模 \\sqrt{a²+b²}，共轭虚部变号。"),
     ]
 
     static func tasks(of category: String) -> [DIYTask] {
@@ -449,8 +449,8 @@ struct DIYBenchListView: View {
                                     .frame(width: 44, height: 44)
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(task.title).font(.headline)
-                                    Text(task.goal).font(.subheadline)
-                                        .foregroundStyle(.secondary).lineLimit(2)
+                                    MathText(text: task.goal, size: 15,
+                                             color: .secondary)
                                 }
                                 Spacer()
                                 Image(systemName: "chevron.right")
@@ -806,7 +806,7 @@ enum DIYPainter {
             StepPainter.dot(&ctx, p1, color: color)
             StepPainter.dot(&ctx, p2, color: color)
             if shape == "chord-short" {
-                StepPainter.label(&ctx, "漏乘 √(1+k²)：弦长偏短",
+                StepPainter.label(&ctx, "漏乘 \\sqrt{1+k²}：弦长偏短",
                                   at: CGPoint(x: c.x, y: c.y + u * 0.40), color: color)
             }
         default: // ellipse 系

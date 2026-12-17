@@ -73,26 +73,26 @@ enum StepCatalog {
                 beat("认清结构", "三棱柱两底是全等三角形，侧棱互相平行。"),
                 beat("侧面摊平", "三个侧面都是矩形，摊平排成一列。", "侧面积 = 底面周长 × 侧棱长"),
                 beat("底面翻开", "两个三角形底面翻到中间矩形的两侧。"),
-                beat("表面积合成", "侧面积加两底面积，棱长逐条对齐。", "S = S侧 + 2S底"),
+                beat("表面积合成", "侧面积加两底面积，棱长逐条对齐。", "S = S_{侧} + 2S_{底}"),
             ], takeaway: "直棱柱侧面积 = 底面周长乘高，一步到位。"),
         StepPerformance(id: "unfold-pyramid", title: "正四棱锥展开图", subtitle: "四个全等三角形围底面",
             kind: .unfold, variant: "pyramid", beats: [
                 beat("顶点居中", "正四棱锥顶点投影落在底面中心，四条侧棱相等。"),
-                beat("侧面翻下", "四个全等三角形绕底边翻下，斜高是三角形的高。", "S侧 = \\frac{1}{2} × 底面周长 × 斜高"),
+                beat("侧面翻下", "四个全等三角形绕底边翻下，斜高是三角形的高。", "S_{侧} = \\frac{1}{2} × 底面周长 × 斜高"),
                 beat("斜高辨认", "斜高、侧棱、高构成直角三角形，别混用。", "斜高² = 高² + (\\frac{a}{2})²"),
                 beat("折回验证", "四个三角形顶点重合于一点，验证展开无误。"),
             ], takeaway: "正棱锥侧面积用斜高，不用侧棱。"),
         StepPerformance(id: "unfold-cylinder", title: "圆柱侧面展开", subtitle: "曲面摊成矩形 · 长是底面周长",
             kind: .unfold, variant: "cylinder", beats: [
                 beat("沿母线剪开", "沿一条母线剪开侧面，曲面开始摊平。"),
-                beat("摊成矩形", "侧面恰好是矩形：宽为高 h，长为底面周长。", "S侧 = 2πrh"),
+                beat("摊成矩形", "侧面恰好是矩形：宽为高 h，长为底面周长。", "S_{侧} = 2πrh"),
                 beat("底面圆就位", "上下两个圆翻到矩形上下，半径同为 r。", "S = 2πrh + 2πr²"),
                 beat("卷回验证", "矩形长边卷回恰好围满一圈，没有重叠没有缺口。"),
             ], takeaway: "圆柱展开矩形的长永远是 2πr，不是直径。"),
         StepPerformance(id: "unfold-cone", title: "圆锥侧面展开", subtitle: "扇形半径是母线 l",
             kind: .unfold, variant: "cone", beats: [
                 beat("沿母线剪开", "沿一条母线剪开，侧面摊成扇形。"),
-                beat("扇形半径", "扇形半径等于母线长 l，不是底面半径 r。", "S侧 = πrl"),
+                beat("扇形半径", "扇形半径等于母线长 l，不是底面半径 r。", "S_{侧} = πrl"),
                 beat("弧长对齐", "扇形弧长恰等于底面圆周长，圆心角由此定。", "弧长 = 2πr"),
                 beat("卷回验证", "扇形两直边重合卷回圆锥，底面圆严丝合缝。"),
             ], takeaway: "圆锥展开是扇形：半径 l、弧长 2πr。"),
@@ -103,7 +103,7 @@ enum StepCatalog {
                 beat("识别墙角", "三条侧棱两两垂直，像墙角的三条棱，长 a、b、c。"),
                 beat("补成长方体", "缺失的面与棱逐个补齐，三棱锥的顶点都是长方体顶点。"),
                 beat("球心定位", "外接球球心就是长方体中心，到各顶点等距。"),
-                beat("半径读数", "直径等于体对角线，一步出半径。", "2R = √(a²+b²+c²)"),
+                beat("半径读数", "直径等于体对角线，一步出半径。", "2R = \\sqrt{a²+b²+c²}"),
                 beat("回代检查", "球面过四个顶点，补形没有改变原三棱锥。"),
             ], takeaway: "墙角型外接球：补长方体，体对角线即直径。"),
         StepPerformance(id: "comp-opposite", title: "对棱相等补长方体", subtitle: "三组对棱分别相等",
@@ -142,7 +142,7 @@ enum StepCatalog {
                 beat("平面切球", "平面截球，截面永远是圆面。"),
                 beat("过球心最大", "平面过球心时截面圆最大，半径等于球半径 R。"),
                 beat("偏离球心", "平面离球心距离 d 越大，截面圆越小。", "r² + d² = R²"),
-                beat("勾股关系", "球半径、截面半径、球心距构成直角三角形。", "r = √(R²-d²)"),
+                beat("勾股关系", "球半径、截面半径、球心距构成直角三角形。", "r = \\sqrt{R²−d²}"),
             ], takeaway: "球截面三量勾股：r² + d² = R²。"),
         StepPerformance(id: "sec-cylinder", title: "圆柱斜截面", subtitle: "斜切得椭圆 · 直切得圆",
             kind: .section, variant: "cylinder", beats: [
@@ -155,7 +155,7 @@ enum StepCatalog {
             kind: .section, variant: "pyramid", beats: [
                 beat("平行底面切", "平面平行于底面截棱锥，截面与底面相似。"),
                 beat("相似比", "相似比等于截得小棱锥高与原高之比。", "k = \\frac{h小}{h}"),
-                beat("面积比平方", "截面面积与底面积之比是相似比的平方。", "\\frac{S截}{S底} = k²"),
+                beat("面积比平方", "截面面积与底面积之比是相似比的平方。", "\\frac{S_{截}}{S_{底}} = k²"),
                 beat("台体出现", "截去小棱锥，剩下的是棱台，体积用大减小。"),
             ], takeaway: "平行截面：线比 k、面比 k²、体比 k³。"),
 
@@ -170,7 +170,7 @@ enum StepCatalog {
         StepPerformance(id: "locus-hyperbola", title: "双曲线：拉链模型", subtitle: "到两焦点距离之差的绝对值为常数",
             kind: .locus, variant: "hyperbola", beats: [
                 beat("拉链两端", "拉链两端固定在两焦点，拉开时差保持不变。"),
-                beat("描一支", "笔尖描出靠近一侧焦点的一支。", "|PF₁ - PF₂| = 2a"),
+                beat("描一支", "笔尖描出靠近一侧焦点的一支。", "|PF₁ − PF₂| = 2a"),
                 beat("描另一支", "交换长短，描出另一支，两支关于中心对称。"),
                 beat("临界条件", "必须 2a < 2c，否则轨迹是射线或不存在。", "a < c"),
             ], takeaway: "双曲线定义带绝对值，漏了就只剩一支。"),
@@ -200,8 +200,8 @@ enum StepCatalog {
         StepPerformance(id: "tan-derivative", title: "导数切线滑动", subtitle: "切点移动 · 斜率变号定极值",
             kind: .tangent, variant: "cubic", beats: [
                 beat("切点出发", "切点沿曲线滑动，切线始终贴着曲线方向。"),
-                beat("斜率读数", "切线斜率就是该点导数值，上升段为正。", "k = f'(x₀)"),
-                beat("斜率归零", "切线变水平处导数为零，是极值候选点。", "f'(x₀) = 0"),
+                beat("斜率读数", "切线斜率就是该点导数值，上升段为正。", "k = f′(x₀)"),
+                beat("斜率归零", "切线变水平处导数为零，是极值候选点。", "f′(x₀) = 0"),
                 beat("变号判定", "斜率由正变负是极大值，由负变正是极小值。"),
                 beat("单调色带", "斜率为正区间递增，为负递减，色带同步标注。"),
             ], takeaway: "极值看导数变号，不只看导数为零。"),
@@ -707,7 +707,7 @@ enum StepPainter {
                 line(&ctx, pt(f, 0), p, color: warm, width: 1.8)
             }
             dot(&ctx, p, r: 5.5, color: warm)
-            label(&ctx, "|PF₁ - PF₂| = 2a", at: CGPoint(x: c.x, y: c.y + u * 0.44),
+            label(&ctx, "|PF₁ − PF₂| = 2a", at: CGPoint(x: c.x, y: c.y + u * 0.44),
                   color: ink.opacity(0.9))
         case "parabola":
             let p0 = 1.1

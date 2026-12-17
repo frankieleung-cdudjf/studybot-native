@@ -74,7 +74,7 @@ struct FunctionLabView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                CapsuleSearchField(placeholder: "搜函数专题：单调性 / 零点 / 切线放缩",
+                CapsuleSearchField(placeholder: "搜函数专题：单调性、零点、切线放缩",
                                    text: $query)
                 FunctionLabSections(query: query)
             }
@@ -127,8 +127,8 @@ struct FunctionLabSections: View {
 
     var body: some View {
         if !MathDataStore.isLoaded {
-            EmptyStateView(icon: "function", title: "函数数据未接入",
-                           message: "math-data.json 未能加载，已回退内置模型目录。")
+            EmptyStateView(icon: "function", title: "函数专题暂时打不开",
+                           message: "内容未能加载，先去模型实验室看立体模型。")
         } else if isEmpty {
             EmptyStateView(icon: "magnifyingglass", title: "没有找到专题",
                            message: "换个关键词试试，如「单调」「零点」「平移」。")
@@ -275,15 +275,9 @@ struct FunctionTopicDetailView: View {
                 ?? param.safeDefault
             dict[Self.key(index: index, param: param)] = value
             if index < slots.count {
-                // 单位圆场景以角度计，JSON θ 为弧度（范围约 0...2π 时换算）
-                if index == 0,
-                   sceneKind(forTopicID: topic.id,
-                             modelKind: topic.model?.kind ?? "") == .unitCircle,
-                   param.max <= 6.5, param.min >= 0 {
-                    dict[slots[index]] = value * 180 / Double.pi
-                } else {
-                    dict[slots[index]] = value
-                }
+                // 角度参数与 JSON 一致以弧度计（α/θ 范围 0...2π），
+                // 场景与读数都按弧度，读数再化 π 倍数显示
+                dict[slots[index]] = value
             }
         }
         if topic.params.isEmpty { dict = ["a": 1, "b": 0, "c": 0, "d": 0] }
@@ -344,9 +338,13 @@ struct FunctionTopicDetailView: View {
                                     Text(param.label)
                                         .font(.subheadline.weight(.medium))
                                     Spacer()
-                                    Text(fmt(values[Self.key(index: index,
-                                                              param: param)]
-                                             ?? param.safeDefault))
+                                    MathText(text: Self.paramValueText(
+                                        param: param,
+                                        value: values[Self.key(index: index,
+                                                                param: param)]
+                                            ?? param.safeDefault),
+                                             size: 15, weight: .semibold,
+                                             color: Theme.cyan)
                                         .font(.subheadline.monospacedDigit()
                                             .weight(.semibold))
                                         .foregroundStyle(Theme.cyan)
@@ -433,6 +431,24 @@ struct FunctionTopicDetailView: View {
                 .mathCard()
             }
         }
+    }
+
+    /// 滑杆数值（教材规范）：弧度角用 π 倍数横杠分数，角度带 °，
+    /// 其余数值照常；绝不显示 0.79 rad 这类小数弧度
+    private static func paramValueText(param: FunctionParam,
+                                       value: Double) -> String {
+        let angleNames = ["α", "β", "θ", "φ"]
+        if param.meaning.contains("弧度")
+            || (angleNames.contains(param.name) && param.max <= 6.5
+                && !param.meaning.contains("指数")
+                && !param.meaning.contains("角频率")) {
+            return fmtAngleRad(value)
+        }
+        if param.meaning.contains("（度）")
+            || param.meaning.contains("度数") {
+            return "\(fmt(value))°"
+        }
+        return fmt(value)
     }
 
     private func binding(index: Int, param: FunctionParam) -> Binding<Double> {

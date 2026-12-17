@@ -125,10 +125,10 @@
               },
               {
                 "name": "φ",
-                "min": -3.14,
-                "max": 3.14,
+                "min": -3.1416,
+                "max": 3.1416,
                 "step": 0.01,
-                "default": 1.05,
+                "default": 1.0472,
                 "meaning": "初相，决定左右平移"
               }
             ],
@@ -237,8 +237,8 @@
             ],
             "formulas": [
               "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R",
-              "a^2=b^2+c^2-2bc\\cos A",
-              "\\cos A=\\frac{b^2+c^2-a^2}{2bc}",
+              "a^2=b^2+c^2−2bc\\cos A",
+              "\\cos A=\\frac{b^2+c^2−a^2}{2bc}",
               "a=b\\cos C+c\\cos B"
             ],
             "pitfalls": [
@@ -320,7 +320,7 @@
             ],
             "formulas": [
               "\\overrightarrow{AM}=\\frac{\\overrightarrow{AB}+\\overrightarrow{AC}}{2}",
-              "m_a^2=\\frac{2b^2+2c^2-a^2}{4}",
+              "m_a^2=\\frac{2b^2+2c^2−a^2}{4}",
               "\\frac{BD}{DC}=\\frac{AB}{AC}",
               "S_{\\triangle ABD}:S_{\\triangle ADC}=AB:AC=BD:DC"
             ],
@@ -404,7 +404,7 @@
             "formulas": [
               "S=\\frac{1}{2}bc\\sin A",
               "bc\\le\\left(\\frac{b+c}{2}\\right)^2",
-              "a^2=b^2+c^2-2bc\\cos A\\ge 2bc(1-\\cos A)",
+              "a^2=b^2+c^2−2bc\\cos A\\ge 2bc(1-\\cos A)",
               "S_{\\max}=\\frac{a^2\\sin A}{4(1-\\cos A)}"
             ],
             "pitfalls": [
@@ -574,10 +574,10 @@
               "含 n 的递推如 a 的 n 加 1 项等于 p 倍 a 的 n 项加 r 的 n 次方，可两边同除以 r 的 n 加 1 次方化为累加型"
             ],
             "formulas": [
-              "a_n=a_1+\\sum_{k=1}^{n-1}f(k)",
-              "a_n=a_1\\cdot\\prod_{k=1}^{n-1}f(k)",
-              "a_{n+1}+\\lambda=p(a_n+\\lambda),\\ \\lambda=\\frac{q}{p-1}",
-              "a_n+\\lambda=(a_1+\\lambda)p^{\\,n-1}"
+              "a_n=a_1+\\sum_{k=1}^{n−1}f(k)",
+              "a_n=a_1\\cdot\\prod_{k=1}^{n−1}f(k)",
+              "a_{n+1}+\\lambda=p(a_n+\\lambda),\\ \\lambda=\\frac{q}{p−1}",
+              "a_n+\\lambda=(a_1+\\lambda)p^{\\,n−1}"
             ],
             "pitfalls": [
               "累加时求和上限是 n 减 1 不是 n，项数数错通项整体错位",
@@ -655,9 +655,9 @@
               "公比 q 等于 1 时错位相减失效，此时通项退化为等差数列直接用求和公式，需单独讨论"
             ],
             "formulas": [
-              "S_n=\\sum_{k=1}^{n}k\\cdot q^{k-1}",
-              "(1-q)S_n=\\frac{1-q^n}{1-q}-nq^n",
-              "S_n=\\frac{1-(n+1)q^n+nq^{n+1}}{(1-q)^2}\\ (q\\ne 1)"
+              "S_n=\\sum_{k=1}^{n}k\\cdot q^{k−1}",
+              "(1−q)S_n=\\frac{1−q^n}{1−q}-nq^n",
+              "S_n=\\frac{1−(n+1)q^n+nq^{n+1}}{(1−q)^2}\\ (q\\ne 1)"
             ],
             "pitfalls": [
               "错位对齐时指数与系数要同时错一格，只错一边整行对不齐",
@@ -800,8 +800,8 @@
               "符号交替且绝对值成等差时，并项后每组等于公差的相反数或正数，符号由第一组决定"
             ],
             "formulas": [
-              "S_{2m}=\\sum_{k=1}^{m}(a_{2k-1}+a_{2k})",
-              "\\sum_{k=1}^{2m}(-1)^{k-1}(2k-1)=-2m",
+              "S_{2m}=\\sum_{k=1}^{m}(a_{2k−1}+a_{2k})",
+              "\\sum_{k=1}^{2m}(−1)^{k−1}(2k−1)=−2m",
               "S_n=S_n^{(\\text{等差})}+S_n^{(\\text{等比})}"
             ],
             "pitfalls": [
@@ -875,7 +875,7 @@
             "formulas": [
               "a_{n+1}-a_n>0\\Rightarrow\\text{递增}",
               "\\frac{a_{n+1}}{a_n}>1\\ (a_n>0)\\Rightarrow\\text{递增}",
-              "a_n\\ge a_{n-1}\\ \\text{且}\\ a_n\\ge a_{n+1}\\Rightarrow a_n\\text{ 为最大项}"
+              "a_n\\ge a_{n−1}\\ \\text{且}\\ a_n\\ge a_{n+1}\\Rightarrow a_n\\text{ 为最大项}"
             ],
             "pitfalls": [
               "数列自变量是正整数，对称轴取整时不能直接四舍五入，要比较相邻两项",
@@ -946,9 +946,9 @@
               "放缩方向必须与要证不等式一致：证和小于常数就逐项放大，证和大于常数就逐项缩小"
             ],
             "formulas": [
-              "\\frac{1}{n^2}<\\frac{1}{n(n-1)}=\\frac{1}{n-1}-\\frac{1}{n}\\ (n\\ge 2)",
+              "\\frac{1}{n^2}<\\frac{1}{n(n−1)}=\\frac{1}{n−1}-\\frac{1}{n}\\ (n\\ge 2)",
               "\\sum_{k=1}^{n}\\frac{1}{k^2}<2-\\frac{1}{n}<2",
-              "\\frac{1}{2^n-1}\\le\\frac{1}{2^{n-1}}\\ (n\\ge 2)"
+              "\\frac{1}{2^n−1}\\le\\frac{1}{2^{n−1}}\\ (n\\ge 2)"
             ],
             "pitfalls": [
               "第一项也套放缩式会导致分母为零或上界过松，从哪一项开始放缩要写清",
@@ -1027,7 +1027,7 @@
             ],
             "formulas": [
               "\\overrightarrow{OP}=x\\overrightarrow{OA}+y\\overrightarrow{OB},\\ P\\in\\text{直线 }AB\\iff x+y=1",
-              "\\overrightarrow{OP}=(1-t)\\overrightarrow{OA}+t\\overrightarrow{OB}"
+              "\\overrightarrow{OP}=(1−t)\\overrightarrow{OA}+t\\overrightarrow{OB}"
             ],
             "pitfalls": [
               "定理前提是 O 不在直线 AB 上且 OA 与 OB 不共线，缺一不可",
@@ -1469,9 +1469,9 @@
               "每组至少 k 个时先预分 k 减 1 个给每组，转化为每组至少一个再用隔板；允许为空时先借 m 个再隔板"
             ],
             "formulas": [
-              "\\text{捆绑：}A_{n-k+1}^{\\,n-k+1}\\cdot A_k^{\\,k}",
+              "\\text{捆绑：}A_{n−k+1}^{\\,n−k+1}\\cdot A_k^{\\,k}",
               "\\text{插空：}A_m^{\\,m}\\cdot A_{m+1}^{\\,k}",
-              "\\text{隔板：}C_{\\,n-1}^{\\,m-1}"
+              "\\text{隔板：}C_{\\,n−1}^{\\,m−1}"
             ],
             "pitfalls": [
               "捆绑后忘记乘内部排列数，相邻元素内部顺序不能丢",
@@ -1541,7 +1541,7 @@
               "求指定幂次的系数先由通项指数列方程解 r，再代回算系数，r 必须是 0 到 n 的整数"
             ],
             "formulas": [
-              "T_{r+1}=C_n^{\\,r}a^{\\,n-r}b^{\\,r}",
+              "T_{r+1}=C_n^{\\,r}a^{\\,n−r}b^{\\,r}",
               "\\frac{\\text{第 }r+1\\text{ 项系数}}{\\text{第 }r\\text{ 项系数}}\\ge 1\\Rightarrow\\text{系数递增}",
               "(1+x)^n\\text{ 系数和}=2^n"
             ],
@@ -1692,9 +1692,9 @@
               "与超几何分布的区别在放回与否：有放回抽取且 p 不变才是二项分布"
             ],
             "formulas": [
-              "P(X=k)=C_n^{\\,k}p^k(1-p)^{n-k}",
+              "P(X=k)=C_n^{\\,k}p^k(1−p)^{n−k}",
               "E(X)=np",
-              "D(X)=np(1-p)"
+              "D(X)=np(1−p)"
             ],
             "pitfalls": [
               "不放回抽取误用二项分布，应改用超几何分布",
@@ -1771,7 +1771,7 @@
               "取值范围先定：k 至少是 n 减正品数与 0 的较大者，至多是 n 与 M 的较小者"
             ],
             "formulas": [
-              "P(X=k)=\\frac{C_M^{\\,k}C_{\\,N-M}^{\\,n-k}}{C_N^{\\,n}}",
+              "P(X=k)=\\frac{C_M^{\\,k}C_{\\,N−M}^{\\,n−k}}{C_N^{\\,n}}",
               "E(X)=n\\cdot\\frac{M}{N}"
             ],
             "pitfalls": [
@@ -1925,8 +1925,8 @@
             "formulas": [
               "X\\sim N(\\mu,\\sigma^2)",
               "P(\\mu-\\sigma<X<\\mu+\\sigma)\\approx 0.6827",
-              "P(\\mu-2\\sigma<X<\\mu+2\\sigma)\\approx 0.9545",
-              "P(\\mu-3\\sigma<X<\\mu+3\\sigma)\\approx 0.9973"
+              "P(\\mu−2\\sigma<X<\\mu+2\\sigma)\\approx 0.9545",
+              "P(\\mu−3\\sigma<X<\\mu+3\\sigma)\\approx 0.9973"
             ],
             "pitfalls": [
               "记号 N(μ, σ²) 中第二个数是方差，σ 要开方后才是标准差",
@@ -2000,7 +2000,7 @@
             ],
             "formulas": [
               "\\hat{y}=\\hat{b}x+\\hat{a},\\ \\hat{a}=\\bar{y}-\\hat{b}\\bar{x}",
-              "\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}",
+              "\\chi^2=\\frac{n(ad−bc)^2}{(a+b)(c+d)(a+c)(b+d)}",
               "\\chi^2>6.635\\Rightarrow\\text{有 }99\\%\\text{ 的把握认为两变量有关}"
             ],
             "pitfalls": [
@@ -2061,7 +2061,7 @@
         "\\(120^\\circ\\)"
       ],
       "answerIndex": 1,
-      "explanation": "由正弦定理边化角的逆过程，条件等价于 \\(a^2=b^2+c^2-bc\\)。由余弦定理 \\(\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{bc}{2bc}=\\frac{1}{2}\\)，又 \\(A\\) 为三角形内角，故 \\(A=60^\\circ\\)。易错点：\\(\\sin B\\sin C\\) 项对应 \\(bc\\)，与余弦定理中的 \\(2bc\\cos A\\) 比较时系数不要漏。",
+      "explanation": "由正弦定理边化角的逆过程，条件等价于 \\(a^2=b^2+c^2−bc\\)。由余弦定理 \\(\\cos A=\\frac{b^2+c^2−a^2}{2bc}=\\frac{bc}{2bc}=\\frac{1}{2}\\)，又 \\(A\\) 为三角形内角，故 \\(A=60^\\circ\\)。易错点：\\(\\sin B\\sin C\\) 项对应 \\(bc\\)，与余弦定理中的 \\(2bc\\cos A\\) 比较时系数不要漏。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2076,7 +2076,7 @@
         "\\(3\\sqrt{2}\\)"
       ],
       "answerIndex": 1,
-      "explanation": "设中线长为 \\(m\\)，由中线长公式 \\(m^2=\\frac{2\\cdot 7^2+2\\cdot 5^2-6^2}{4}=\\frac{98+50-36}{4}=28\\)，故 \\(m=2\\sqrt{7}\\)。易错点：公式中被减去的是中线所对边 \\(BC\\) 的平方，\\(b\\) 与 \\(c\\) 不能代反位置。",
+      "explanation": "设中线长为 \\(m\\)，由中线长公式 \\(m^2=\\frac{2\\cdot 7^2+2\\cdot 5^2−6^2}{4}=\\frac{98+50−36}{4}=28\\)，故 \\(m=2\\sqrt{7}\\)。易错点：公式中被减去的是中线所对边 \\(BC\\) 的平方，\\(b\\) 与 \\(c\\) 不能代反位置。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2121,14 +2121,14 @@
         "\\(63\\)"
       ],
       "answerIndex": 1,
-      "explanation": "构造法：\\(a_{n+1}+1=2(a_n+1)\\)，故 \\(\\{a_n+1\\}\\) 是首项为 \\(2\\)、公比为 \\(2\\) 的等比数列，\\(a_n+1=2^n\\)，\\(a_n=2^n-1\\)，\\(a_5=2^5-1=31\\)。易错点：构造时两边同加的常数由 \\(\\lambda=2\\lambda+1\\) 解得 \\(\\lambda=-1\\) 对应的形式是 \\(a_n+1\\)，符号不要添反。",
+      "explanation": "构造法：\\(a_{n+1}+1=2(a_n+1)\\)，故 \\(\\{a_n+1\\}\\) 是首项为 \\(2\\)、公比为 \\(2\\) 的等比数列，\\(a_n+1=2^n\\)，\\(a_n=2^n−1\\)，\\(a_5=2^5−1=31\\)。易错点：构造时两边同加的常数由 \\(\\lambda=2\\lambda+1\\) 解得 \\(\\lambda=−1\\) 对应的形式是 \\(a_n+1\\)，符号不要添反。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-b-08",
       "type": "choice",
       "moduleRef": "mk-seq-staggered-subtraction",
-      "stem": "设 \\(S_n=1+2\\cdot 2+3\\cdot 2^2+\\cdots+n\\cdot 2^{n-1}\\)，则 \\(S_{10}\\) 等于",
+      "stem": "设 \\(S_n=1+2\\cdot 2+3\\cdot 2^2+\\cdots+n\\cdot 2^{n−1}\\)，则 \\(S_{10}\\) 等于",
       "options": [
         "\\(8193\\)",
         "\\(9217\\)",
@@ -2136,7 +2136,7 @@
         "\\(11265\\)"
       ],
       "answerIndex": 1,
-      "explanation": "错位相减得 \\(S_n=(n-1)\\cdot 2^n+1\\)。代入 \\(n=10\\)：\\(S_{10}=9\\cdot 2^{10}+1=9\\cdot 1024+1=9217\\)。可用 \\(n=1\\) 验算公式：\\(0\\cdot 2+1=1\\) 正确。易错点：相减后末项是 \\(-n\\cdot 2^n\\)，符号与系数都不能写错。",
+      "explanation": "错位相减得 \\(S_n=(n−1)\\cdot 2^n+1\\)。代入 \\(n=10\\)：\\(S_{10}=9\\cdot 2^{10}+1=9\\cdot 1024+1=9217\\)。可用 \\(n=1\\) 验算公式：\\(0\\cdot 2+1=1\\) 正确。易错点：相减后末项是 \\(−n\\cdot 2^n\\)，符号与系数都不能写错。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2158,30 +2158,30 @@
       "id": "mkex-b-10",
       "type": "choice",
       "moduleRef": "mk-seq-grouping-pairing",
-      "stem": "数列 \\(1,-3,5,-7,9,-11,\\cdots\\) 的前 \\(100\\) 项和是",
+      "stem": "数列 \\(1,−3,5,−7,9,−11,\\cdots\\) 的前 \\(100\\) 项和是",
       "options": [
-        "\\(-200\\)",
-        "\\(-100\\)",
+        "\\(−200\\)",
+        "\\(−100\\)",
         "\\(100\\)",
         "\\(200\\)"
       ],
       "answerIndex": 1,
-      "explanation": "并项求和：相邻两项一组，\\(1-3=-2\\)，\\(5-7=-2\\)，每组都是 \\(-2\\)，共 \\(50\\) 组，故前 \\(100\\) 项和为 \\(50\\cdot(-2)=-100\\)。易错点：组数是项数的一半即 \\(50\\) 组，不是 \\(100\\) 组。",
+      "explanation": "并项求和：相邻两项一组，\\(1−3=−2\\)，\\(5−7=−2\\)，每组都是 \\(−2\\)，共 \\(50\\) 组，故前 \\(100\\) 项和为 \\(50\\cdot(−2)=−100\\)。易错点：组数是项数的一半即 \\(50\\) 组，不是 \\(100\\) 组。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-b-11",
       "type": "choice",
       "moduleRef": "mk-seq-monotonic-extremum",
-      "stem": "数列 \\(\\{a_n\\}\\) 的通项为 \\(a_n=n^2-11n\\)，则它的最小项的值是",
+      "stem": "数列 \\(\\{a_n\\}\\) 的通项为 \\(a_n=n^2−11n\\)，则它的最小项的值是",
       "options": [
-        "\\(-25\\)",
-        "\\(-30\\)",
-        "\\(-36\\)",
-        "\\(-20\\)"
+        "\\(−25\\)",
+        "\\(−30\\)",
+        "\\(−36\\)",
+        "\\(−20\\)"
       ],
       "answerIndex": 1,
-      "explanation": "把 \\(a_n\\) 看成关于 \\(n\\) 的二次函数，对称轴为 \\(n=\\frac{11}{2}\\)，离对称轴最近的正整数是 \\(5\\) 与 \\(6\\)，\\(a_5=25-55=-30\\)，\\(a_6=36-66=-30\\)，故最小项的值是 \\(-30\\)。易错点：对称轴为半整数时相邻两项并列最小，不能只取一项。",
+      "explanation": "把 \\(a_n\\) 看成关于 \\(n\\) 的二次函数，对称轴为 \\(n=\\frac{11}{2}\\)，离对称轴最近的正整数是 \\(5\\) 与 \\(6\\)，\\(a_5=25−55=−30\\)，\\(a_6=36−66=−30\\)，故最小项的值是 \\(−30\\)。易错点：对称轴为半整数时相邻两项并列最小，不能只取一项。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2196,7 +2196,7 @@
         "\\(S_n<3\\)"
       ],
       "answerIndex": 2,
-      "explanation": "当 \\(k\\ge 2\\) 时 \\(\\frac{1}{k^2}<\\frac{1}{k(k-1)}=\\frac{1}{k-1}-\\frac{1}{k}\\)，裂项相消得 \\(S_n<1+\\left(1-\\frac{1}{n}\\right)=2-\\frac{1}{n}<2\\)。而 \\(n=7\\) 时 \\(S_7\\) 已大于 \\(\\frac{3}{2}\\)，故最小的成立上界是 \\(2\\)。易错点：第一项单独保留，从第二项起才放缩，否则分母出现零。",
+      "explanation": "当 \\(k\\ge 2\\) 时 \\(\\frac{1}{k^2}<\\frac{1}{k(k−1)}=\\frac{1}{k−1}-\\frac{1}{k}\\)，裂项相消得 \\(S_n<1+\\left(1-\\frac{1}{n}\\right)=2-\\frac{1}{n}<2\\)。而 \\(n=7\\) 时 \\(S_7\\) 已大于 \\(\\frac{3}{2}\\)，故最小的成立上界是 \\(2\\)。易错点：第一项单独保留，从第二项起才放缩，否则分母出现零。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2241,14 +2241,14 @@
         "\\(2\\)"
       ],
       "answerIndex": 0,
-      "explanation": "由极化恒等式 \\(\\mathbf{a}\\cdot\\mathbf{b}=\\frac{1}{4}\\left(|\\mathbf{a}+\\mathbf{b}|^2-|\\mathbf{a}-\\mathbf{b}|^2\\right)=\\frac{1}{4}(36-16)=5\\)。易错点：和模平方减差模平方后必须除以 \\(4\\)。",
+      "explanation": "由极化恒等式 \\(\\mathbf{a}\\cdot\\mathbf{b}=\\frac{1}{4}\\left(|\\mathbf{a}+\\mathbf{b}|^2-|\\mathbf{a}-\\mathbf{b}|^2\\right)=\\frac{1}{4}(36−16)=5\\)。易错点：和模平方减差模平方后必须除以 \\(4\\)。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-b-16",
       "type": "choice",
       "moduleRef": "mk-vec-projection-dot",
-      "stem": "已知 \\(\\mathbf{a}=(2,3)\\)，\\(\\mathbf{b}=(4,-1)\\)，则 \\(\\mathbf{a}\\) 在 \\(\\mathbf{b}\\) 方向上的投影数量是",
+      "stem": "已知 \\(\\mathbf{a}=(2,3)\\)，\\(\\mathbf{b}=(4,−1)\\)，则 \\(\\mathbf{a}\\) 在 \\(\\mathbf{b}\\) 方向上的投影数量是",
       "options": [
         "\\(\\frac{5\\sqrt{17}}{17}\\)",
         "\\(\\frac{5}{\\sqrt{13}}\\)",
@@ -2256,29 +2256,29 @@
         "\\(\\frac{\\sqrt{17}}{5}\\)"
       ],
       "answerIndex": 0,
-      "explanation": "\\(\\mathbf{a}\\cdot\\mathbf{b}=2\\cdot 4+3\\cdot(-1)=5\\)，\\(|\\mathbf{b}|=\\sqrt{17}\\)，投影数量 \\(=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{b}|}=\\frac{5}{\\sqrt{17}}=\\frac{5\\sqrt{17}}{17}\\)。易错点：分母是被投影方向向量 \\(\\mathbf{b}\\) 的模，不是 \\(\\mathbf{a}\\) 的模；投影数量是带符号的数。",
+      "explanation": "\\(\\mathbf{a}\\cdot\\mathbf{b}=2\\cdot 4+3\\cdot(−1)=5\\)，\\(|\\mathbf{b}|=\\sqrt{17}\\)，投影数量 \\(=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{b}|}=\\frac{5}{\\sqrt{17}}=\\frac{5\\sqrt{17}}{17}\\)。易错点：分母是被投影方向向量 \\(\\mathbf{b}\\) 的模，不是 \\(\\mathbf{a}\\) 的模；投影数量是带符号的数。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-b-17",
       "type": "choice",
       "moduleRef": "mk-vec-centroid-median",
-      "stem": "点 \\(G\\) 为 \\(\\triangle ABC\\) 的重心，\\(\\overrightarrow{GA}=(1,2)\\)，\\(\\overrightarrow{GB}=(-3,1)\\)，则 \\(\\overrightarrow{GC}\\) 等于",
+      "stem": "点 \\(G\\) 为 \\(\\triangle ABC\\) 的重心，\\(\\overrightarrow{GA}=(1,2)\\)，\\(\\overrightarrow{GB}=(−3,1)\\)，则 \\(\\overrightarrow{GC}\\) 等于",
       "options": [
-        "\\((2,-3)\\)",
-        "\\((-2,3)\\)",
+        "\\((2,−3)\\)",
+        "\\((−2,3)\\)",
         "\\((4,1)\\)",
-        "\\((-4,-1)\\)"
+        "\\((−4,−1)\\)"
       ],
       "answerIndex": 0,
-      "explanation": "重心满足 \\(\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\mathbf{0}\\)，故 \\(\\overrightarrow{GC}=-(\\overrightarrow{GA}+\\overrightarrow{GB})=-(-2,3)=(2,-3)\\)。易错点：三向量都从重心 \\(G\\) 出发时和才为零向量。",
+      "explanation": "重心满足 \\(\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\mathbf{0}\\)，故 \\(\\overrightarrow{GC}=-(\\overrightarrow{GA}+\\overrightarrow{GB})=-(−2,3)=(2,−3)\\)。易错点：三向量都从重心 \\(G\\) 出发时和才为零向量。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-b-18",
       "type": "choice",
       "moduleRef": "mk-vec-angle-modulus-range",
-      "stem": "已知 \\(|\\mathbf{a}|=2\\)，\\(|\\mathbf{b}|=3\\)，\\(\\mathbf{a}\\cdot\\mathbf{b}=-3\\)，则 \\(\\mathbf{a}\\) 与 \\(\\mathbf{b}\\) 的夹角是",
+      "stem": "已知 \\(|\\mathbf{a}|=2\\)，\\(|\\mathbf{b}|=3\\)，\\(\\mathbf{a}\\cdot\\mathbf{b}=−3\\)，则 \\(\\mathbf{a}\\) 与 \\(\\mathbf{b}\\) 的夹角是",
       "options": [
         "\\(60^\\circ\\)",
         "\\(90^\\circ\\)",
@@ -2286,7 +2286,7 @@
         "\\(150^\\circ\\)"
       ],
       "answerIndex": 2,
-      "explanation": "\\(\\cos\\theta=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}=\\frac{-3}{2\\cdot 3}=-\\frac{1}{2}\\)，夹角范围为 \\(0\\) 到 \\(\\pi\\)，故 \\(\\theta=120^\\circ\\)。易错点：数量积为负说明夹角为钝角，求出余弦后结合夹角范围写唯一值。",
+      "explanation": "\\(\\cos\\theta=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}=\\frac{−3}{2\\cdot 3}=-\\frac{1}{2}\\)，夹角范围为 \\(0\\) 到 \\(\\pi\\)，故 \\(\\theta=120^\\circ\\)。易错点：数量积为负说明夹角为钝角，求出余弦后结合夹角范围写唯一值。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2346,7 +2346,7 @@
         "\\(7\\) 与 \\(2.1\\)"
       ],
       "answerIndex": 0,
-      "explanation": "\\(E(X)=np=10\\cdot 0.3=3\\)，\\(D(X)=np(1-p)=10\\cdot 0.3\\cdot 0.7=2.1\\)。易错点：方差要乘 \\(1-p\\)，只写 \\(np\\) 得到的是期望。",
+      "explanation": "\\(E(X)=np=10\\cdot 0.3=3\\)，\\(D(X)=np(1−p)=10\\cdot 0.3\\cdot 0.7=2.1\\)。易错点：方差要乘 \\(1−p\\)，只写 \\(np\\) 得到的是期望。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
@@ -2368,7 +2368,7 @@
       "id": "mkex-b-24",
       "type": "choice",
       "moduleRef": "mk-expectation-variance",
-      "stem": "随机变量 \\(X\\) 的期望 \\(E(X)=2\\)，方差 \\(D(X)=3\\)，令 \\(Y=2X-1\\)，则 \\(E(Y)\\) 与 \\(D(Y)\\) 分别是",
+      "stem": "随机变量 \\(X\\) 的期望 \\(E(X)=2\\)，方差 \\(D(X)=3\\)，令 \\(Y=2X−1\\)，则 \\(E(Y)\\) 与 \\(D(Y)\\) 分别是",
       "options": [
         "\\(3\\) 与 \\(6\\)",
         "\\(3\\) 与 \\(12\\)",
@@ -2376,7 +2376,7 @@
         "\\(3\\) 与 \\(11\\)"
       ],
       "answerIndex": 1,
-      "explanation": "\\(E(Y)=2E(X)-1=3\\)，\\(D(Y)=2^2D(X)=4\\cdot 3=12\\)。易错点：方差变换中系数要平方，常数 \\(-1\\) 不影响方差。",
+      "explanation": "\\(E(Y)=2E(X)−1=3\\)，\\(D(Y)=2^2D(X)=4\\cdot 3=12\\)。易错点：方差变换中系数要平方，常数 \\(−1\\) 不影响方差。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {

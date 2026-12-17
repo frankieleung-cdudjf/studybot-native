@@ -12,6 +12,66 @@ import UIKit
 // MSAA 4x + 阴影 2048，仍 60fps 封顶防发热；贴图按需加载、
 // 系统按显示尺寸降采样解码（资产文件不缩水）。
 
+/// 展厅显示名：模型与环境一律中文名，不把英文资产名给用户看
+enum MathHDDisplayName {
+    static func model(_ name: String) -> String {
+        models[name] ?? "立体模型"
+    }
+    static func environment(_ name: String) -> String {
+        environments[name] ?? "环境"
+    }
+    private static let models: [String: String] = [
+        "abacus": "算盘", "calculator": "计算器",
+        "catenoid": "悬链面", "chalk_and_board": "黑板与粉笔",
+        "circumscribed_sphere_tetrahedron": "四面体外接球", "coin_stack": "硬币叠",
+        "compass_instrument": "圆规", "cone": "圆锥",
+        "cone_frustum": "圆台", "cone_net": "圆锥展开图",
+        "conic_section_ellipse": "圆锥截面 · 椭圆", "conic_section_hyperbola": "圆锥截面 · 双曲线",
+        "conic_section_parabola": "圆锥截面 · 抛物线", "coordinate_axes_3d": "空间坐标轴",
+        "coordinate_stage": "坐标舞台", "cube": "正方体",
+        "cube_inscribed_sphere": "正方体内切球", "cube_net": "正方体展开图",
+        "cube_section_hexagon": "正方体六边形截面", "cuboctahedron": "立方八面体",
+        "cuboid": "长方体", "cuboid_circumscribed_sphere": "长方体外接球",
+        "cylinder": "圆柱", "cylinder_net": "圆柱展开图",
+        "cylinder_oblique_section": "圆柱斜截面", "dice_pair": "骰子",
+        "dihedral_angle_rig": "二面角演示架", "dodecahedron": "正十二面体",
+        "double_cone": "双圆锥", "ellipse_string_rig": "椭圆细绳画法架",
+        "ellipsoid": "椭球", "exhibition_hall": "数学展厅",
+        "exponential_surface": "指数曲面", "function_plotter_stage": "函数绘图台",
+        "galton_board": "高尔顿板", "gaussian_surface": "正态分布曲面",
+        "geoboard_rig": "钉板", "helix_curve": "螺旋线",
+        "hemisphere": "半球", "hexagonal_prism": "六棱柱",
+        "hyperbola_zipper_rig": "双曲线拉链画法架", "hyperboloid": "双曲面",
+        "icosahedron": "正二十面体", "inscribed_sphere_tetrahedron": "四面体内切球",
+        "line_plane_angle_rig": "线面角演示架", "material_sample_wall": "材质样品墙",
+        "mobius_strip": "莫比乌斯带", "monkey_saddle": "猴鞍面",
+        "oblique_prism": "斜棱柱", "octahedron": "正八面体",
+        "opposite_edges_tetrahedron": "对棱四面体", "parabola_focus_rig": "抛物线焦点演示架",
+        "paraboloid": "抛物面", "pentagonal_prism": "五棱柱",
+        "prism_circumscribed_sphere": "棱柱外接球", "protractor_instrument": "量角器",
+        "pyramid_circumscribed_sphere": "棱锥外接球", "pyramid_net": "棱锥展开图",
+        "regular_tetrahedron": "正四面体", "right_angle_tetrahedron": "墙角四面体",
+        "ripple_surface": "波纹曲面", "ruler_instrument": "直尺",
+        "saddle_surface": "鞍面", "set_square_pair": "三角板",
+        "sin_surface": "正弦曲面", "skew_lines_rig": "异面直线演示架",
+        "sphere": "球", "sphere_section": "球的截面",
+        "sphere_tangent_plane": "球的切平面", "spinner_wheel": "转盘",
+        "square_frustum": "四棱台", "square_pyramid": "四棱锥",
+        "tangram_set": "七巧板", "three_perpendiculars_rig": "三垂线演示架",
+        "torus": "圆环面", "triangular_bipyramid": "三角双锥",
+        "triangular_frustum": "三棱台", "triangular_prism": "三棱柱",
+        "triangular_pyramid": "三棱锥", "unit_circle": "单位圆",
+        "vector_arrows_set": "向量箭头组",
+    ]
+    private static let environments: [String: String] = [
+        "env_aurora": "极光夜", "env_chalk_classroom": "黑板教室",
+        "env_dark_theatre": "暗剧场", "env_daylight_studio": "日光工作室",
+        "env_hall_blue": "蓝展厅", "env_library_warm": "暖色书房",
+        "env_sunset_hall": "落日展厅", "stage_backdrop": "舞台背景",
+        "starfield_math": "星空星座",
+    ]
+}
+
 enum MathHDMapping {
     /// 专题/目录 id → HD 模型名（逐型映射，计数见集成报告）
     static let byTopicID: [String: String] = [
@@ -164,7 +224,7 @@ struct MathHDStageView: UIViewRepresentable {
                 stage.content.addChildNode(holder)
                 context.coordinator.modelRoot = holder
             } else {
-                let label = LabelKit.label("高清模型缺失：\(assetName)",
+                let label = LabelKit.label("模型暂时加载不出来",
                                            at: Vec3(0, 0, 0),
                                            hex: Math3D.roseHex)
                 stage.content.addChildNode(label)
@@ -202,7 +262,7 @@ struct MathHDPanel: View {
     var body: some View {
         if let asset = MathHDMapping.asset(forTopicID: topicID) {
             VStack(alignment: .leading, spacing: 12) {
-                Label("高清模型 · \(asset)", systemImage: "cube.transparent.fill")
+                Label("立体模型 · \(MathHDDisplayName.model(asset))", systemImage: "cube.transparent.fill")
                     .font(.headline)
                     .foregroundStyle(Theme.violet)
                 MathHDStageView(assetName: asset, scale: scale,
@@ -236,7 +296,7 @@ struct MathHDPanel: View {
                         }
                     }
                 }
-                Text("逐件建模实体 + PBR 四图材质，拖动 360° 旋转、双指缩放；均衡档 60fps 封顶、MSAA 2x、阴影 1024，高清档 MSAA 4x、阴影 2048 仍封顶 60fps。")
+                Text("拖动可 360° 旋转，双指缩放；画质与流畅度可在「我的」里调整。")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -254,15 +314,18 @@ struct MathHDHallView: View {
             $0 != "exhibition_hall"
         }
         let q = query.trimmingCharacters(in: .whitespaces).lowercased()
-        return q.isEmpty ? all : all.filter { $0.contains(q) }
+        return q.isEmpty ? all : all.filter {
+            MathHDDisplayName.model($0).contains(query)
+                || $0.contains(q)
+        }
     }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                CapsuleSearchField(placeholder: "搜高清模型：sphere / cone / 展厅",
+                CapsuleSearchField(placeholder: "搜模型：球、圆锥、展厅",
                                    text: $query)
-                Text("共 \(MathHD.modelNames.count) 件逐件建模模型 · \(MathHD.materialNames.count) 套 PBR 材质 · \(MathHD.environmentNames.count) 套环境，全部随包、按场景加载。")
+                Text("共 \(MathHD.modelNames.count) 件立体模型 · \(MathHD.materialNames.count) 套材质 · \(MathHD.environmentNames.count) 套环境，点开任意一件即可旋转查看。")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                 LazyVStack(spacing: 12) {
@@ -282,11 +345,12 @@ struct MathHDHallView: View {
                                             cornerRadius: 16,
                                             style: .continuous))
                                 VStack(alignment: .leading, spacing: 4) {
-                                    Text(name).font(.headline)
+                                    Text(MathHDDisplayName.model(name))
+                                        .font(.headline)
                                         .foregroundStyle(.primary)
                                     Text(name == "exhibition_hall"
-                                         ? "数学展厅本体 · 8 图版墙"
-                                         : "逐件建模 · PBR 四图")
+                                         ? "数学展厅 · 8 面图版墙"
+                                         : "立体模型 · 可旋转缩放")
                                         .font(.subheadline)
                                         .foregroundStyle(.secondary)
                                 }
@@ -337,11 +401,12 @@ struct MathHDDetailView: View {
                     }
                     Picker("环境", selection: $environment) {
                         ForEach(MathHD.environmentNames, id: \.self) { env in
-                            Text(env).tag(env)
+                            Text(MathHDDisplayName.environment(env))
+                                .tag(env)
                         }
                     }
                     .pickerStyle(.menu)
-                    Text("拖动 360° 旋转、双指缩放。均衡档 60fps 封顶、MSAA 2x、阴影 1024；高清档 MSAA 4x、阴影 2048，仍封顶 60fps 防发热。")
+                    Text("拖动可 360° 旋转，双指缩放；手机发热时可在「我的」里切到省电档。")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -351,7 +416,7 @@ struct MathHDDetailView: View {
         }
         .pageBackground()
         .bottomTabClearance()
-        .navigationTitle(assetName)
+        .navigationTitle(MathHDDisplayName.model(assetName))
         .navigationBarTitleDisplayMode(.inline)
     }
 }

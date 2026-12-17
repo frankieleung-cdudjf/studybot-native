@@ -45,6 +45,9 @@ jobs:
           ls math-app/ios/MathLab/Resources/MathXAssets/Models | wc -l
           ls math-app/ios/MathLab/Resources/MathXAssets/Textures | wc -l
 
+      - name: Notation audit gate (line B, hard指标=0)
+        run: python3 math-app/ios/notation_audit.py
+
       - name: Scene audit gate (line B)
         run: python3 math-app/ios/scene_audit.py
 

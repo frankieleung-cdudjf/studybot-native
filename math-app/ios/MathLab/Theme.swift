@@ -319,3 +319,51 @@ func fmt(_ value: Double) -> String {
     if abs(value - value.rounded()) < 0.005 { return String(format: "%.0f", value) }
     return String(format: "%.2f", value)
 }
+
+/// 弧度读数（教材规范）：用 π 的倍数表示，特殊角写横杠分数
+/// （\frac{π}{6}、\frac{π}{4}、\frac{π}{3}、\frac{π}{2}、
+/// \frac{3π}{4}…），并附角度；绝不写 44.98 rad 这类无意义小数弧度。
+/// 返回 MathText 可排版的记号串。
+func fmtAngleRad(_ radians: Double) -> String {
+    if !radians.isFinite { return "—" }
+    let (piPart, exactDegrees) = piMultiple(radians)
+    let degrees = exactDegrees ?? radians * 180 / Double.pi
+    return "\(piPart)（\(fmt(degrees))°）"
+}
+
+/// 角度读数（滑杆以度计）：度数 + π 横杠分数对照
+func fmtAngleDeg(_ degrees: Double) -> String {
+    if !degrees.isFinite { return "—" }
+    let (piPart, _) = piMultiple(degrees * Double.pi / 180)
+    return "\(fmt(degrees))°（\(piPart)）"
+}
+
+/// π 倍数部分：特殊角给最简横杠分数与精确度数，
+/// 非特殊角给 π 的小数倍数（仍不用 rad 小数）
+private func piMultiple(_ radians: Double) -> (String, Double?) {
+    if abs(radians) < 0.005 { return ("0", 0) }
+    let ratio = radians / Double.pi
+    // 找分母 ≤ 12 的最简 π 分数（滑杆步长 0.01，容差取半步）
+    for den in 1...12 {
+        let num = (ratio * Double(den)).rounded()
+        if num == 0 { continue }
+        if abs(ratio - num / Double(den)) * Double.pi < 0.006 {
+            let g = gcd(abs(Int(num)), den)
+            let n = Int(num) / g
+            let d = den / g
+            let sign = n < 0 ? "-" : ""
+            let mag = abs(n)
+            let exact = Double(n) / Double(d) * 180
+            if d == 1 {
+                return (sign + (mag == 1 ? "π" : "\(mag)π"), exact)
+            }
+            if mag == 1 { return ("\(sign)\\frac{π}{\(d)}", exact) }
+            return ("\(sign)\\frac{\(mag)π}{\(d)}", exact)
+        }
+    }
+    return ("≈\(fmt(ratio))π", nil)
+}
+
+private func gcd(_ a: Int, _ b: Int) -> Int {
+    b == 0 ? a : gcd(b, a % b)
+}

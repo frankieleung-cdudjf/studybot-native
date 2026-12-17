@@ -101,7 +101,7 @@ enum MathSceneBuilder {
         let frame = NodeKit.box(center: Vec3(0, 0, 0), size: Vec3(3.4, 3.4, 3.4),
                                 hex: Math3D.slateHex, alpha: 0.12)
         root.addChildNode(frame)
-        root.addChildNode(label("暂无专属场景", Vec3(0, 0.4, 0), o,
+        root.addChildNode(label("暂无立体演示", Vec3(0, 0.4, 0), o,
                                 hex: Math3D.amberHex))
         root.addChildNode(label(model.title, Vec3(0, -0.45, 0), o,
                                 hex: Math3D.slateHex))
@@ -788,7 +788,7 @@ enum MathSceneBuilder {
                     "高 h = \(fmt(p.c))"]
         case .pyramid:
             return ["底面积 \(fmt(p.a * p.a))",
-                    "体积 V = \\frac{1}{3}S底h ≈ \(fmt(p.a * p.a * p.b / 3))",
+                    "体积 V = \\frac{1}{3}S_{底}h ≈ \(fmt(p.a * p.a * p.b / 3))",
                     "斜高 ≈ \(fmt(sqrt(p.b * p.b + p.a * p.a / 4)))"]
         case .tetrahedron:
             let diag = sqrt(p.a * p.a + p.b * p.b + p.c * p.c)
@@ -807,13 +807,13 @@ enum MathSceneBuilder {
             let slant = sqrt(p.b * p.b + s * s)
             let r = s * p.b / (slant + s)
             return ["内切球半径 r ≈ \(fmt(r))", "斜高 ≈ \(fmt(slant))",
-                    "等体积法 r = \\frac{3V}{S表}"]
+                    "等体积法 r = \\frac{3V}{S_{表}}"]
         case .dihedral:
             return ["建系：O 为原点，三轴沿棱", "法向量由 n·a = 0、n·b = 0 解出",
                     "点面距离 d = \\frac{|AP·n|}{|n|}"]
         case .unitCircle:
             let t = p.a * .pi / 180
-            return ["α = \(fmt(p.a))°", "sinα ≈ \(fmt(sin(t)))",
+            return ["α = \(fmtAngleDeg(p.a))", "sinα ≈ \(fmt(sin(t)))",
                     "cosα ≈ \(fmt(cos(t)))",
                     abs(cos(t)) < 0.01 ? "tanα 不存在" : "tanα ≈ \(fmt(tan(t)))"]
         case .vector3D:
@@ -828,7 +828,7 @@ enum MathSceneBuilder {
         case .genericCurve:
             var lines = model.paramSpecs.map { "\($0.label) = \(fmt(p[$0.key]))" }
             if lines.isEmpty { lines = ["拖动滑杆观察曲线变化"] }
-            lines.append("暂无专属 3D 场景（未注册，不以通用曲线冒充）")
+            lines.append("这个专题暂时没有立体演示，先看下方讲解与例题")
             return lines
         }
     }

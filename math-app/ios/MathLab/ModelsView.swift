@@ -19,7 +19,7 @@ struct ModelsView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                CapsuleSearchField(placeholder: "搜模型：外接球 / 离心率 / 二面角", text: $query)
+                CapsuleSearchField(placeholder: "搜模型：外接球、离心率、二面角", text: $query)
                 StepDIYCompactEntry()
                 ChipRow(options: Catalog.categories, selection: $category)
                 if category == "全部" && query.isEmpty
@@ -40,8 +40,8 @@ struct ModelsView: View {
                     // 函数实验室数据驱动：families/性质/导数分组 +
                     // 图像变换/零点入口（math-data.json）
                     FunctionLabSections(query: query)
-                    SectionTitle(title: "经典 3D 模型",
-                                 subtitle: "专属场景 · 参数滑杆实时变形")
+                    SectionTitle(title: "经典立体模型",
+                                 subtitle: "拖动滑杆，模型实时变形")
                     LazyVStack(spacing: 12) {
                         ForEach(Array(filtered.enumerated()), id: \.element.id) { index, model in
                             NavigationLink(value: model) {
@@ -144,7 +144,11 @@ struct ModelDetailView: View {
                             HStack {
                                 Text(spec.label).font(.subheadline.weight(.medium))
                                 Spacer()
-                                Text(fmt(params[spec.key]))
+                                MathText(text: spec.label.contains("（度）")
+                                         ? fmtAngleDeg(params[spec.key])
+                                         : fmt(params[spec.key]),
+                                         size: 15, weight: .semibold,
+                                         color: Theme.cyan)
                                     .font(.subheadline.monospacedDigit().weight(.semibold))
                                     .foregroundStyle(Theme.cyan)
                                     .padding(.horizontal, 10)
@@ -335,13 +339,12 @@ struct MustKnowView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 CapsuleSearchField(
-                    placeholder: "搜必考点：基本不等式 / 复数 / 解三角形",
+                    placeholder: "搜必考点：基本不等式、复数、解三角形",
                     text: $query)
                 if MathDataStore.mustKnowCount == 0 {
                     EmptyStateView(
-                        icon: "target", title: "必考点模型待接入",
-                        message: "math-data.json 的 mustKnowModels 合入后，"
-                            + "这里按组显示全部必考点模型。")
+                        icon: "target", title: "必考点模型暂时打不开",
+                        message: "内容未能加载，先去模型实验室看立体模型。")
                 } else if visibleGroups.isEmpty {
                     EmptyStateView(
                         icon: "magnifyingglass", title: "没有找到必考点",
@@ -464,7 +467,7 @@ struct HDHallEntryCard: View {
                                                      style: .continuous))
                 VStack(alignment: .leading, spacing: 4) {
                     Text("高清展厅").font(.headline).foregroundStyle(.white)
-                    Text("\(MathHD.modelNames.count) 件逐件建模 · \(MathHD.materialNames.count) 套 PBR · \(MathHD.environmentNames.count) 套环境")
+                    Text("\(MathHD.modelNames.count) 件立体模型 · \(MathHD.materialNames.count) 套材质 · \(MathHD.environmentNames.count) 套环境")
                         .font(.subheadline)
                         .foregroundStyle(.white.opacity(0.85))
                 }

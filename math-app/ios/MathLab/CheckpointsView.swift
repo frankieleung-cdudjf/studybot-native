@@ -14,15 +14,15 @@ struct CheckpointsView: View {
                 ChipRow(options: ["考点地图", "公式库", "考场解析", "计算工具", "全局搜索"],
                         selection: $segment)
                 if segment == "考点地图" {
-                    CapsuleSearchField(placeholder: "搜考点：外接球 / 隐零点 / 二面角", text: $query)
+                    CapsuleSearchField(placeholder: "搜考点：外接球、隐零点、二面角", text: $query)
                     checkpointList
                 } else if segment == "公式库" {
-                    CapsuleSearchField(placeholder: "搜公式：弦长 / 辅助角 / 裂项", text: $query)
+                    CapsuleSearchField(placeholder: "搜公式：弦长、辅助角、裂项", text: $query)
                     formulaList
                 } else if segment == "考场解析" {
                     NavigationLink { ExamAnalysisView() } label: {
                         entryRow(icon: "target", title: "考场解析",
-                                 subtitle: "\(MathContentStore.examAnalysis.count) 条 · 问题到回答到原理到易错到变式")
+                                 subtitle: "\(MathContentStore.examAnalysis.count) 条 · 问法、回答、原理、易错、变式")
                     }
                     .buttonStyle(PressableStyle())
                 } else if segment == "计算工具" {
@@ -34,7 +34,7 @@ struct CheckpointsView: View {
                 } else {
                     NavigationLink { GlobalSearchView() } label: {
                         entryRow(icon: "magnifyingglass", title: "全局搜索",
-                                 subtitle: "\(MathContentStore.searchIndex.count) 条索引 · 分组直达")
+                                 subtitle: "共 \(MathContentStore.searchIndex.count) 条 · 输入关键词直达")
                     }
                     .buttonStyle(PressableStyle())
                 }
@@ -80,7 +80,7 @@ struct CheckpointsView: View {
                 }
             }
         } else {
-            Text("五册 \(MathContentStore.modules.count) 个模块 · \(MathContentStore.subPoints.count) 个二级考点，五段式逐个齐全")
+            Text("五册 \(MathContentStore.modules.count) 个模块 · \(MathContentStore.subPoints.count) 个二级考点，核心结论、推导、图示、例题、易错逐个齐全")
                 .font(.caption).foregroundStyle(.secondary)
             ForEach(Array(Set(MathContentStore.modules.map { $0.book })).sorted(), id: \.self) { book in
                 let mods = MathContentStore.modules.filter { $0.book == book }
@@ -154,7 +154,7 @@ struct CheckpointsView: View {
         if items.isEmpty {
             EmptyStateView(icon: "function", title: "没有找到公式", message: "换个关键词试试。")
         } else {
-            Text("共 \(items.count) 条公式 · 横线分数排版，含适用条件")
+            Text("共 \(items.count) 条公式 · 含适用条件与易错提醒")
                 .font(.caption).foregroundStyle(.secondary)
             LazyVStack(spacing: 12) {
                 ForEach(items) { item in
