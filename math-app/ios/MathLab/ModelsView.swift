@@ -337,35 +337,7 @@ struct MustKnowView: View {
                         icon: "magnifyingglass", title: "没有找到必考点",
                         message: "换个关键词试试，如「不等式」「复数」「数列」。")
                 } else {
-                    ForEach(Array(visibleGroups.enumerated()),
-                            id: \.element.group.id) { groupIndex, entry in
-                        VStack(alignment: .leading, spacing: 12) {
-                            SectionTitle(
-                                title: entry.group.title,
-                                subtitle: entry.group.subtitle.isEmpty
-                                    ? "\(entry.topics.count) 个模型"
-                                    : entry.group.subtitle)
-                            ForEach(Array(entry.topics.enumerated()),
-                                    id: \.element.id) { index, topic in
-                                NavigationLink {
-                                    FunctionTopicDetailView(
-                                        topic: topic,
-                                        tag: entry.group.title)
-                                } label: {
-                                    TopicRow(
-                                        icon: mustKnowIcon(
-                                            forGroupTitle: entry.group.title),
-                                        gradientIndex: groupIndex + index,
-                                        title: topic.title,
-                                        subtitle: MathDataStore.display(
-                                            topic.subtitle),
-                                        tag: entry.group.title)
-                                }
-                                .buttonStyle(PressableStyle())
-                                .staggered(index)
-                            }
-                        }
-                    }
+                    groupsSection
                 }
             }
             .padding(16)
@@ -376,5 +348,39 @@ struct MustKnowView: View {
         .navigationBarTitleDisplayMode(.inline)
         .animation(.spring(response: 0.45, dampingFraction: 0.85),
                    value: query)
+    }
+
+    private var groupsSection: some View {
+        VStack(alignment: .leading, spacing: 20) {
+                ForEach(Array(visibleGroups.enumerated()),
+                        id: \.element.group.id) { groupIndex, entry in
+                    VStack(alignment: .leading, spacing: 12) {
+                        SectionTitle(
+                            title: entry.group.title,
+                            subtitle: entry.group.subtitle.isEmpty
+                                ? "\(entry.topics.count) 个模型"
+                                : entry.group.subtitle)
+                        ForEach(Array(entry.topics.enumerated()),
+                                id: \.element.id) { index, topic in
+                            NavigationLink {
+                                FunctionTopicDetailView(
+                                    topic: topic,
+                                    tag: entry.group.title)
+                            } label: {
+                                TopicRow(
+                                    icon: mustKnowIcon(
+                                        forGroupTitle: entry.group.title),
+                                    gradientIndex: groupIndex + index,
+                                    title: topic.title,
+                                    subtitle: MathDataStore.display(
+                                        topic.subtitle),
+                                    tag: entry.group.title)
+                            }
+                            .buttonStyle(PressableStyle())
+                            .staggered(index)
+                        }
+                    }
+                }
+        }
     }
 }

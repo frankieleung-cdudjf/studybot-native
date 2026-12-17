@@ -244,8 +244,9 @@ struct FunctionTopicDetailView: View {
     @State private var values: [String: Double]
     @EnvironmentObject private var store: DataStore
 
-    init(topic: FunctionTopic) {
+    init(topic: FunctionTopic, tag: String = "") {
         self.topic = topic
+        self.tag = tag
         var initial: [String: Double] = [:]
         for (index, param) in topic.params.enumerated() {
             initial[Self.key(index: index, param: param)] = param.safeDefault

@@ -26,44 +26,7 @@ struct HomeView: View {
                                    text: $query)
                 if !searchResults.isEmpty || !topicResults.isEmpty
                     || !mustKnowResults.isEmpty {
-                    VStack(spacing: 10) {
-                        ForEach(Array(topicResults.enumerated()),
-                                id: \.element.id) { index, topic in
-                            NavigationLink {
-                                FunctionTopicDetailView(topic: topic)
-                            } label: {
-                                TopicRow(icon: topicIcon(forTopicID: topic.id),
-                                         gradientIndex: index,
-                                         title: topic.title,
-                                         subtitle: MathDataStore.display(topic.subtitle),
-                                         tag: "函数实验室")
-                            }
-                            .buttonStyle(PressableStyle())
-                        }
-                        ForEach(Array(mustKnowResults.enumerated()),
-                                id: \.element.id) { index, hit in
-                            NavigationLink {
-                                FunctionTopicDetailView(topic: hit.topic,
-                                                        tag: hit.groupTitle)
-                            } label: {
-                                TopicRow(icon: topicIcon(
-                                             forTopicID: hit.topic.id),
-                                         gradientIndex: index + 2,
-                                         title: hit.topic.title,
-                                         subtitle: MathDataStore.display(
-                                             hit.topic.subtitle),
-                                         tag: "必考点 · \(hit.groupTitle)")
-                            }
-                            .buttonStyle(PressableStyle())
-                        }
-                        ForEach(searchResults) { model in
-                            NavigationLink(value: model) {
-                                ModelCard(model: model,
-                                          isFavorite: store.favoriteModels.contains(model.id))
-                            }
-                            .buttonStyle(PressableStyle())
-                        }
-                    }
+                    searchSection
                 } else {
                     grid
                     weakSpots
@@ -77,6 +40,47 @@ struct HomeView: View {
         .bottomTabClearance()
         .navigationTitle("数境MathX")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var searchSection: some View {
+                VStack(spacing: 10) {
+                    ForEach(Array(topicResults.enumerated()),
+                            id: \.element.id) { index, topic in
+                        NavigationLink {
+                            FunctionTopicDetailView(topic: topic)
+                        } label: {
+                            TopicRow(icon: topicIcon(forTopicID: topic.id),
+                                     gradientIndex: index,
+                                     title: topic.title,
+                                     subtitle: MathDataStore.display(topic.subtitle),
+                                     tag: "函数实验室")
+                        }
+                        .buttonStyle(PressableStyle())
+                    }
+                    ForEach(Array(mustKnowResults.enumerated()),
+                            id: \.element.id) { index, hit in
+                        NavigationLink {
+                            FunctionTopicDetailView(topic: hit.topic,
+                                                    tag: hit.groupTitle)
+                        } label: {
+                            TopicRow(icon: topicIcon(
+                                         forTopicID: hit.topic.id),
+                                     gradientIndex: index + 2,
+                                     title: hit.topic.title,
+                                     subtitle: MathDataStore.display(
+                                         hit.topic.subtitle),
+                                     tag: "必考点 · \(hit.groupTitle)")
+                        }
+                        .buttonStyle(PressableStyle())
+                    }
+                    ForEach(searchResults) { model in
+                        NavigationLink(value: model) {
+                            ModelCard(model: model,
+                                      isFavorite: store.favoriteModels.contains(model.id))
+                        }
+                        .buttonStyle(PressableStyle())
+                    }
+                }
     }
 
     private var hero: some View {
