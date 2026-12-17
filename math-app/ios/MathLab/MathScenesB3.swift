@@ -17,6 +17,34 @@ extension MathScenesB {
         return probs
     }
 
+
+    private static func trigTriangleBuild(_ p: SceneParams, _ o: SceneOptions) -> SCNNode {
+        let root = SCNNode()
+        let angleA: Double = SB.clamp(p.a, 12, 150) * Double.pi / 180
+        let b: Double = SB.clamp(p.b, 1, 8) * 0.55
+        let c: Double = SB.clamp(p.c, 1, 8) * 0.55
+        let vertexA: Vec3 = Vec3(-2.2, -1.5, 0)
+        let vertexB: Vec3 = vertexA + Vec3(c, 0, 0)
+        let vertexC: Vec3 = vertexA + Vec3(b * cos(angleA), b * sin(angleA), 0)
+        root.addChildNode(SB.triangle(vertexA, vertexB, vertexC, o))
+        let sideA: Double = (vertexB - vertexC).length / 0.55
+        let midBC: Vec3 = (vertexB + vertexC) * 0.5 + Vec3(0.6, 0.2, 0)
+        root.addChildNode(SB.value("a\u{2248}\(fmt(sideA))", midBC, o))
+        let midAB: Vec3 = (vertexA + vertexB) * 0.5 + Vec3(0, -0.55, 0)
+        root.addChildNode(SB.label("\u{8FB9} c", midAB, o, hex: Math3D.cyanHex))
+        let midAC: Vec3 = (vertexA + vertexC) * 0.5 + Vec3(-0.55, 0.2, 0)
+        root.addChildNode(SB.label("\u{8FB9} b", midAC, o, hex: Math3D.cyanHex))
+        return root
+    }
+
+    private static func trigTriangleReadouts(_ p: SceneParams) -> [String] {
+        let angleA: Double = p.a * Double.pi / 180
+        let sideA: Double = sqrt(p.b * p.b + p.c * p.c - 2 * p.b * p.c * cos(angleA))
+        let area: Double = 0.5 * p.b * p.c * sin(angleA)
+        return ["A = \(fmt(p.a))\u{00B0}\u{FF0C}b = \(fmt(p.b))\u{FF0C}c = \(fmt(p.c))",
+                "\u{4F59}\u{5F26}\u{5B9A}\u{7406} a \u{2248} \(fmt(sideA))\u{FF0C}\u{9762}\u{79EF} S = \\frac{1}{2}bc\u{00B7}sinA \u{2248} \(fmt(area))"]
+    }
+
     private static func trigSeqProbSpecsPart0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["trig-unit-circle"] = SceneSpec(
@@ -50,32 +78,8 @@ extension MathScenesB {
                 ["α = \(fmt(p.a))，β = \(fmt(p.b))，sin(α+β) ≈ \(fmt(sin(p.a + p.b)))",
                  "sin(α+β) = sinαcosβ + cosαsinβ，余弦同理变号"]
             })
-        d["trig-triangle-solve"] = SceneSpec(
-            build: { p, o in
-                let root = SCNNode()
-                let angleA: Double = SB.clamp(p.a, 12, 150) * Double.pi / 180
-                let b: Double = SB.clamp(p.b, 1, 8) * 0.55
-                let c: Double = SB.clamp(p.c, 1, 8) * 0.55
-                let vertexA: Vec3 = Vec3(-2.2, -1.5, 0)
-                let vertexB: Vec3 = vertexA + Vec3(c, 0, 0)
-                let vertexC: Vec3 = vertexA + Vec3(b * cos(angleA), b * sin(angleA), 0)
-                root.addChildNode(SB.triangle(vertexA, vertexB, vertexC, o))
-                let sideA: Double = (vertexB - vertexC).length / 0.55
-                root.addChildNode(SB.value("a≈\(fmt(sideA))",
-                                           (vertexB + vertexC) * 0.5 + Vec3(0.6, 0.2, 0), o))
-                root.addChildNode(SB.label("边 c", (vertexA + vertexB) * 0.5
-                                           + Vec3(0, -0.55, 0), o, hex: Math3D.cyanHex))
-                root.addChildNode(SB.label("边 b", (vertexA + vertexC) * 0.5
-                                           + Vec3(-0.55, 0.2, 0), o, hex: Math3D.cyanHex))
-                return root
-            },
-            readouts: { p in
-                let angleA: Double = p.a * Double.pi / 180
-                let sideA = sqrt(p.b * p.b + p.c * p.c
-                                 - 2 * p.b * p.c * cos(angleA))
-                return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，c = \(fmt(p.c))",
-                        "余弦定理 a ≈ \(fmt(sideA))，面积 S = \\frac{1}{2}bc·sinA ≈ \(fmt(0.5 * p.b * p.c * sin(angleA)))"]
-            })
+        d["trig-triangle-solve"] = SceneSpec(build: trigTriangleBuild,
+                                             readouts: trigTriangleReadouts)
         d["seq-arithmetic"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
