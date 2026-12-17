@@ -436,6 +436,8 @@ struct MMNode: Identifiable {
     var title: String
     var subtitle: String = ""
     var depth: Int
+    /// 宽度档位：单册/单章省层级后 depth 变小，宽度仍按原层级
+    var widthDepth: Int? = nil
     var detail: [MMDetailLine] = []
     var children: [MMNode] = []
     var descendantCount: Int {
@@ -593,10 +595,11 @@ enum MindMapLayoutEngine {
     }
 
     static func nodeHeight(_ node: MMNode) -> CGFloat {
-        let width = nodeWidth(depth: node.depth) - 24
+        let widthDepth = node.widthDepth ?? node.depth
+        let width = nodeWidth(depth: widthDepth) - 24
         var height: CGFloat = 28
         height += MMTextMeasure.height(node.title,
-                                       size: titleSize(depth: node.depth),
+                                       size: titleSize(depth: widthDepth),
                                        width: width)
         if !node.subtitle.isEmpty { height += 20 }
         for line in node.detail {
@@ -613,11 +616,20 @@ enum MindMapLayoutEngine {
         let gapX: CGFloat = kind == .brace ? 72 : 58
         let gapY: CGFloat = 14
         let maxDepth = maxDepthOf(root, collapsed: collapsed)
+        var levelWidths: [Int: CGFloat] = [:]
+        func collectWidths(_ node: MMNode) {
+            let w = nodeWidth(depth: node.widthDepth ?? node.depth)
+            levelWidths[node.depth] = max(levelWidths[node.depth] ?? 0, w)
+            if !collapsed.contains(node.id) {
+                node.children.forEach(collectWidths)
+            }
+        }
+        collectWidths(root)
         var columnX: [CGFloat] = []
         var x: CGFloat = 28
         for depth in 0...maxDepth {
             columnX.append(x)
-            x += nodeWidth(depth: depth) + gapX
+            x += (levelWidths[depth] ?? nodeWidth(depth: depth)) + gapX
         }
         let totalWidth = x - gapX + 28
 
@@ -638,7 +650,8 @@ enum MindMapLayoutEngine {
             let centerY = top + height / 2
             let frame = CGRect(x: columnX[min(node.depth, maxDepth)],
                                y: centerY - own / 2,
-                               width: nodeWidth(depth: node.depth),
+                               width: nodeWidth(depth: node.widthDepth
+                                                ?? node.depth),
                                height: own)
             result.frames[node.id] = frame
             result.visibleIDs.append(node.id)
@@ -821,7 +834,8 @@ struct MMNodeCard: View {
         VStack(alignment: .leading, spacing: 5) {
             MindMapText(
                 text: node.title,
-                size: MindMapLayoutEngine.titleSize(depth: node.depth),
+                size: MindMapLayoutEngine.titleSize(
+                    depth: node.widthDepth ?? node.depth),
                 weight: node.depth <= 2 ? .bold : .semibold,
                 color: node.depth == 0 ? .white : .primary)
             if !node.subtitle.isEmpty {
