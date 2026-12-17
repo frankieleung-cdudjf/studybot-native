@@ -678,7 +678,7 @@ extension PhysScenes {
         // 宏观：原子核 + 轨道环（半径 ∝ n² 压缩显示）+ 电子
         b.sphere(0.34, PhysMat.glow(0xFF6B6B), at: pv(-1.2, 0.1, 0))
         b.lab("原子核 +e", at: pv(-1.2, -0.55, 0), hex: 0xFF8787)
-        var electron: SCNNode ?
+        var electron: SCNNode?
         for n in 1...6 {
             let r = 0.55 + Double(n) * 0.34
             let hot = (n == n1 || n == n2)
