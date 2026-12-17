@@ -1500,7 +1500,7 @@ enum PhysTextures {
         if let img = PhysHD.texture("stage_backdrop_albedo") {
             return img
         }
-        make("bg", CGSize(width: 512, height: 512)) { cg, size in
+        return make("bg", CGSize(width: 512, height: 512)) { cg, size in
             let colors = [physColor(0x0D2B52).cgColor,
                           physColor(0x071426).cgColor,
                           physColor(0x030A18).cgColor] as CFArray
@@ -1517,7 +1517,7 @@ enum PhysTextures {
         if let img = PhysHD.texture("environment_ibl_albedo") {
             return img
         }
-        make("env", CGSize(width: 512, height: 256)) { cg, size in
+        return make("env", CGSize(width: 512, height: 256)) { cg, size in
             let colors = [physColor(0x274B78).cgColor,
                           physColor(0x8FB6D9).cgColor,
                           physColor(0x3A2E22).cgColor,
@@ -1555,7 +1555,7 @@ enum PhysTextures {
         if let img = PhysHD.texture("wood_bench_albedo") {
             return img
         }
-        make("wood", CGSize(width: 256, height: 256)) { cg, size in
+        return make("wood", CGSize(width: 256, height: 256)) { cg, size in
             cg.setFillColor(physColor(0x9A6B3F).cgColor)
             cg.fill(CGRect(origin: .zero, size: size))
             for i in 0..<64 {
@@ -1584,7 +1584,7 @@ enum PhysTextures {
         if let img = PhysHD.texture("brushed_steel_roughness") {
             return img
         }
-        make("brush", CGSize(width: 256, height: 256)) { cg, size in
+        return make("brush", CGSize(width: 256, height: 256)) { cg, size in
             cg.setFillColor(UIColor(white: 0.34, alpha: 1).cgColor)
             cg.fill(CGRect(origin: .zero, size: size))
             var seed: UInt64 = 7
@@ -1663,7 +1663,7 @@ enum PhysTextures {
         if hex == 0x1B5FA8, let img = PhysHD.texture("earth_albedo") {
             return img
         }
-        make("planet\(hex)", CGSize(width: 512, height: 256)) { cg, size in
+        return make("planet\(hex)", CGSize(width: 512, height: 256)) { cg, size in
             cg.setFillColor(physColor(hex).cgColor)
             cg.fill(CGRect(origin: .zero, size: size))
             var seed: UInt64 = 99
@@ -3364,9 +3364,13 @@ extension PhysScenes {
         let xStart = -4.2, dx = 8.4 / Double(n - 1)
         let baseY = 0.15
         let ampV = amp * 2.6
-        // 线A水波盘器材（右后）
+        // 线A水波盘器材（右后）+ 水面 PBR 平面（后排）
         b.hdModel("ripple_tank", at: pv(3.6, -1.84, -2.05),
                   scale: 0.55, rotY: -0.35)
+        if let water = PhysMat.hd("water_surface") {
+            b.plane(8.6, 1.6, water, at: pv(0, -1.55, -1.55),
+                    rot: pv(-Double.pi / 2, 0, 0))
+        }
         // 波源振动器
         b.box(0.5, 1.6, 0.8, PhysMat.darkMetal, at: pv(xStart - 0.55, baseY, 0))
         let driver = b.sphere(0.2, PhysMat.glow(0xFFD43B),
@@ -3827,7 +3831,10 @@ extension PhysScenes {
             pv(3.6, 1.55, 0), pv(3.6, -0.75, 0), pv(3.6, -1.35, 0),
             pv(-3.3, -1.35, 0), pv(-3.3, -0.55, 0),
         ]
-        b.tube(loop, r: 0.045, PhysMat.copper, joints: false)
+        // 导线走线A红色 PVC 电缆 PBR（缺失回退铜）
+        b.tube(loop, r: 0.045,
+               PhysMat.hd("cable_red_pvc") ?? PhysMat.copper,
+               joints: false)
         b.arrow(from: pv(-1.6, 1.78, 0), dir: pv(1, 0, 0), length: 0.85,
                 hex: 0xFFD43B, label: "电流 I")
         b.arrow(from: pv(1.2, -1.58, 0), dir: pv(-1, 0, 0), length: 0.85,

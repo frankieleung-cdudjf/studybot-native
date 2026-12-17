@@ -765,12 +765,6 @@ extension PhysScenes {
         let rope = b.rod(from: pv(0.4, -1.54, 0), to: pv(4.1, -0.9, 0),
                          r: 0.025, PhysMat.steel)
         let arrowF = b.dynArrow(hex: 0xFFD43B)
-        // 线A传送带器材（后排）：包裹 group 与物块同步平移
-        var hdParcel: SCNNode?
-        if let belt = b.hdModel("conveyor_belt",
-                                at: pv(0, -1.84, -2.2), scale: 0.66) {
-            hdParcel = PhysHD.groupContainer(in: belt, names: ["parcel"])
-        }
         let arrowFric = b.dynArrow(hex: 0x51CF66)
         let labFric = b.lab("摩擦力（动力）", at: pv(0, 0, 0),
                             hex: 0x51CF66, scale: 0.85)
@@ -921,6 +915,12 @@ extension PhysScenes {
               at: pv(-2.8 + scratchLen / 2, -0.965, 0))
         b.lab("划痕 Δx相对", at: pv(-2.8 + scratchLen / 2, -0.55, 0.95),
               hex: 0xFF6B6B, scale: 0.85)
+        // 线A传送带器材（后排）：包裹 group 与物块同步平移
+        var hdParcel: SCNNode?
+        if let belt = b.hdModel("conveyor_belt",
+                                at: pv(0, -1.84, -2.2), scale: 0.66) {
+            hdParcel = PhysHD.groupContainer(in: belt, names: ["parcel"])
+        }
         let arrowFric = b.dynArrow(hex: 0x51CF66)
         if b.micro {
             b.lattice(center: pv(-1.2, -0.95, 1.1),

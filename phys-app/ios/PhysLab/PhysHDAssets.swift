@@ -48,7 +48,7 @@ enum PhysHD {
         "prism_spectrometer", "photoelectric_tube", "ripple_tank",
     ]
 
-    /// 29 套 PBR 材质（albedo/roughness/normal/metalness 四图齐全）；
+    /// 31 套 PBR 材质（albedo/roughness/normal/metalness 四图齐全）；
     /// 另有 starfield/stage_backdrop/environment_ibl 三张场景/IBL 单图
     static let materialNames: [String] = [
         "brushed_steel", "dark_anodized", "copper", "brass", "iron_core",
@@ -58,7 +58,7 @@ enum PhysHD {
         "dial_ammeter", "dial_voltmeter", "dial_galvanometer",
         "scope_screen", "ruler_scale", "track_scale", "protractor",
         "resistor_bands", "magnet_poles", "paper_tape", "earth",
-        "glass_clear", "lens_glass",
+        "glass_clear", "lens_glass", "cable_red_pvc", "water_surface",
     ]
 
     private static var textureCache: [String: UIImage] = [:]
@@ -186,11 +186,13 @@ enum PhysHD {
             subdirectory: "PhysXAssets/Models") else { return nil }
         let asset = MDLAsset(url: url)
         asset.loadTextures()
-        let scene = SCNScene(mdlAsset: asset)
+        guard asset.count > 0 else { return nil }
         let root = SCNNode()
         root.name = name
-        for child in scene.rootNode.childNodes {
-            root.addChildNode(child)
+        // 逐 MDLObject 转 SCNNode（group 名保留在节点名上，动态件按名取）
+        for i in 0..<asset.count {
+            let node = SCNNode(mdlObject: asset.object(at: i))
+            root.addChildNode(node)
         }
         root.enumerateChildNodes { node, _ in
             guard let geometry = node.geometry else { return }
