@@ -211,14 +211,11 @@ struct MathHDPanel: View {
                     .frame(height: 320)
                     .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                                 style: .continuous))
-                HStack(spacing: 10) {
-                    Text("缩放").font(.subheadline)
-                    Slider(value: $scale, in: 0.6...1.4, step: 0.05)
-                        .tint(Theme.violet)
-                    Text(fmt(scale))
-                        .font(.subheadline.monospacedDigit().weight(.semibold))
-                        .foregroundStyle(Theme.cyan)
-                }
+                ParamValueEditor(
+                    descriptor: ParamDescriptor(
+                        key: "scale", label: "缩放", range: 0.6...1.4,
+                        step: 0.05, defaultValue: 1, unit: .plain),
+                    value: $scale, compact: true)
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {
                         ForEach(Self.environments, id: \.0) { env in
@@ -326,15 +323,11 @@ struct MathHDDetailView: View {
                     .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                                 style: .continuous))
                 VStack(alignment: .leading, spacing: 12) {
-                    HStack(spacing: 10) {
-                        Text("缩放").font(.subheadline)
-                        Slider(value: $scale, in: 0.6...1.4, step: 0.05)
-                            .tint(Theme.violet)
-                        Text(fmt(scale))
-                            .font(.subheadline.monospacedDigit()
-                                .weight(.semibold))
-                            .foregroundStyle(Theme.cyan)
-                    }
+                    ParamValueEditor(
+                        descriptor: ParamDescriptor(
+                            key: "scale", label: "缩放", range: 0.6...1.4,
+                            step: 0.05, defaultValue: 1, unit: .plain),
+                        value: $scale, compact: true)
                     Picker("环境", selection: $environment) {
                         ForEach(MathHD.environmentNames, id: \.self) { env in
                             Text(env).tag(env)

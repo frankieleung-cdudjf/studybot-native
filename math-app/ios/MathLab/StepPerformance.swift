@@ -956,11 +956,13 @@ struct StepPlayerView: View {
 
     private var controls: some View {
         VStack(spacing: 10) {
-            Slider(value: Binding(get: { progress },
-                                  set: { progress = $0; playing = false }),
-                   in: 0...1)
-                .tint(Theme.violet)
-                .accessibilityLabel("演出进度")
+            ParamValueEditor(
+                descriptor: ParamDescriptor(
+                    key: "progress", label: "演出进度", range: 0...1,
+                    step: 0.01, defaultValue: 0, unit: .plain),
+                value: Binding(get: { progress },
+                               set: { progress = $0; playing = false }),
+                compact: true)
             HStack(spacing: 18) {
                 controlButton(icon: "arrow.counterclockwise", label: "重播") {
                     progress = 0; playing = true

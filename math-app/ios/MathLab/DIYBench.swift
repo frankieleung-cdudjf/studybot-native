@@ -479,14 +479,19 @@ struct DIYTaskView: View {
     @AppStorage("diyCompleted") private var completedRaw: String = ""
     @State private var selected: DIYOption?
     @State private var attempts = 0
+    @State private var stageScale: Double = 1
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 TagChip(text: task.category)
                 MathText(text: task.goal, size: 18, weight: .semibold)
-                DIYStageView(task: task, selected: selected)
+                DIYStageView(task: task, selected: selected,
+                             scale: stageScale)
                     .frame(height: 280)
+                // 数值实验台紧贴舞台：滑杆/键盘输入/快捷键，
+                // 改数值舞台实时缩放、读数同步（不影响选项判定）
+                DIYNumericBench(task: task, stageScale: $stageScale)
                 if let selected {
                     consequenceCard(selected)
                 }
@@ -572,16 +577,153 @@ struct DIYTaskView: View {
     }
 }
 
+
+// MARK: - DIY 数值实验台（整改线D：DIY 同样支持数值输入）
+
+struct DIYNumericBench: View {
+    var task: DIYTask
+    @Binding var stageScale: Double
+    @State private var values: [String: Double] = [:]
+
+    private func desc(_ key: String, _ label: String,
+                      _ lo: Double, _ hi: Double, _ step: Double,
+                      _ def: Double,
+                      _ unit: ParamUnit = .plain) -> ParamDescriptor {
+        ParamDescriptor(key: key, label: label, range: lo...hi,
+                        step: step, defaultValue: def, unit: unit)
+    }
+
+    private var descriptors: [ParamDescriptor] {
+        switch task.viz {
+        case "conic":
+            return [desc("a", "a（半轴）", 0.5, 5, 0.1, 3),
+                    desc("b", "b（半轴）", 0.5, 5, 0.1, 2),
+                    desc("e", "e（离心率试探）", 0, 2, 0.05, 0.6)]
+        case "probability":
+            return [desc("n", "n（试验次数）", 1, 30, 1, 10),
+                    desc("p", "p（成功概率）", 0.05, 0.95, 0.05, 0.5)]
+        case "triangle":
+            return [desc("A", "A（角·度）", 10, 150, 1, 60, .degree),
+                    desc("b", "b（边）", 1, 8, 0.1, 4),
+                    desc("c", "c（边）", 1, 8, 0.1, 5)]
+        case "sequence":
+            return [desc("a1", "a₁（首项）", -5, 5, 0.1, 1),
+                    desc("d", "d（公差）", -3, 3, 0.1, 2),
+                    desc("n", "n（项数）", 1, 20, 1, 10)]
+        case "vector":
+            return [desc("a", "|a|（模长）", 1, 6, 0.1, 3),
+                    desc("b", "|b|（模长）", 1, 6, 0.1, 4),
+                    desc("theta", "θ（夹角·度）", 0, 180, 1, 60,
+                         .degree)]
+        case "section", "solid", "dihedral", "sphere", "unfold":
+            return [desc("a", "a（特征边长）", 0.5, 5, 0.1, 2),
+                    desc("h", "h（高）", 0.5, 5, 0.1, 3),
+                    desc("theta", "θ（夹角·度）", 0, 180, 1, 60,
+                         .degree)]
+        default: // curve 等函数类
+            return [desc("A", "A（振幅）", 0.2, 3, 0.1, 1),
+                    desc("omega", "ω（角频率）", 0.2, 4, 0.1, 1),
+                    desc("phi", "φ（初相）", -3.14, 3.14, 0.01,
+                         Double.pi / 6, .radian)]
+        }
+    }
+
+    private func value(_ descriptor: ParamDescriptor) -> Double {
+        values[descriptor.key] ?? descriptor.defaultValue
+    }
+
+    private var readoutLines: [String] {
+        let v = Dictionary(uniqueKeysWithValues:
+            descriptors.map { ($0.key, value($0)) })
+        switch task.viz {
+        case "conic":
+            let a = v["a"] ?? 3, b = v["b"] ?? 2
+            let c = sqrt(abs(a * a - b * b))
+            return ["c = √|a²-b²| ≈ \(fmt(c))，\\frac{c}{a} ≈ \(fmt(c / max(a, 0.01)))",
+                    "e<1 椭圆 · e=1 抛物线 · e>1 双曲线（当前试探 e=\(fmt(v["e"] ?? 0.6)))"]
+        case "probability":
+            let n = v["n"] ?? 10, p = v["p"] ?? 0.5
+            return ["期望 E = np = \(fmt(n * p))",
+                    "方差 D = np(1-p) ≈ \(fmt(n * p * (1 - p)))"]
+        case "triangle":
+            let angle = (v["A"] ?? 60) * Double.pi / 180
+            let b = v["b"] ?? 4, c = v["c"] ?? 5
+            let a = sqrt(b * b + c * c - 2 * b * c * cos(angle))
+            return [AngleFormat.degreeReadout(name: "A",
+                                              degrees: v["A"] ?? 60)
+                        + "，余弦定理 a ≈ \(fmt(a))",
+                    "面积 S = \\frac{1}{2}bc·sinA ≈ \(fmt(0.5 * b * c * sin(angle)))"]
+        case "sequence":
+            let a1 = v["a1"] ?? 1, d = v["d"] ?? 2, n = v["n"] ?? 10
+            let an = a1 + (n - 1) * d
+            return ["a\(Int(n)) = \(fmt(an))",
+                    "S\(Int(n)) = \\frac{n(a₁+aₙ)}{2} = \(fmt(n * (a1 + an) / 2))"]
+        case "vector":
+            let a = v["a"] ?? 3, b = v["b"] ?? 4
+            let theta = (v["theta"] ?? 60) * Double.pi / 180
+            return [AngleFormat.degreeReadout(name: "θ",
+                                              degrees: v["theta"] ?? 60)
+                        + "，a·b ≈ \(fmt(a * b * cos(theta)))",
+                    "投影长 \\frac{a·b}{|b|} ≈ \(fmt(a * cos(theta)))"]
+        case "section", "solid", "dihedral", "sphere", "unfold":
+            let a = v["a"] ?? 2, h = v["h"] ?? 3
+            return [AngleFormat.degreeReadout(name: "θ",
+                                              degrees: v["theta"] ?? 60)
+                        + "，特征对角线 √(a²+h²) ≈ \(fmt(sqrt(a * a + h * h)))",
+                    "a²h ≈ \(fmt(a * a * h))（体积量级随 a、h 同步变化）"]
+        default:
+            let omega = max(v["omega"] ?? 1, 0.01)
+            return ["振幅 A = \(fmt(v["A"] ?? 1))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * Double.pi / omega))",
+                    AngleFormat.readout(name: "φ",
+                                        radians: v["phi"] ?? 0)
+                        + "，平移量 -\\frac{φ}{ω} ≈ \(fmt(-(v["phi"] ?? 0) / omega))"]
+        }
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("数值实验（自由搭建）：点数值可输 2/3、4.5，角度默认特殊角；改数值舞台实时缩放。")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+            ParamDock(
+                descriptors: descriptors,
+                bindingFor: { descriptor in
+                    Binding(
+                        get: { value(descriptor) },
+                        set: { newValue in
+                            values[descriptor.key] = newValue
+                            updateScale()
+                        })
+                },
+                onReset: {
+                    values = [:]
+                    stageScale = 1
+                },
+                readoutLines: readoutLines)
+        }
+    }
+
+    private func updateScale() {
+        guard let first = descriptors.first else { return }
+        let ratio = value(first) / max(first.defaultValue, 0.01)
+        stageScale = min(max(0.75 + 0.25 * ratio, 0.7), 1.3)
+    }
+}
+
 // MARK: - DIY 舞台（选错后果可视化）
 
 struct DIYStageView: View {
     var task: DIYTask
     var selected: DIYOption?
+    var scale: Double = 1
 
     var body: some View {
         Canvas { ctx, size in
             DIYPainter.paint(ctx: &ctx, size: size, task: task, selected: selected)
         }
+        .scaleEffect(scale)
+        .animation(.spring(response: 0.4, dampingFraction: 0.8),
+                   value: scale)
         .background(
             LinearGradient(colors: [Color(red: 0.08, green: 0.12, blue: 0.30),
                                     Color(red: 0.20, green: 0.10, blue: 0.40)],

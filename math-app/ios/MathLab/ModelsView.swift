@@ -125,71 +125,65 @@ struct ModelDetailView: View {
         _params = State(initialValue: model.defaults)
     }
 
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                // 3D 模型区（四开关/纯模型/复位/全屏 + 函数双视图同步图）
-                ScenePanel(model: model, params: params,
-                           fpsCap: min(store.fpsCap, 60),
-                           highQuality: store.highQuality)
-                MathHDPanel(topicID: model.id)
-
-                // 参数滑杆
-                VStack(alignment: .leading, spacing: 14) {
-                    Label("参数调节", systemImage: "slider.horizontal.3")
-                        .font(.headline)
-                        .foregroundStyle(Theme.violet)
-                    ForEach(model.paramSpecs) { spec in
-                        VStack(spacing: 4) {
-                            HStack {
-                                Text(spec.label).font(.subheadline.weight(.medium))
-                                Spacer()
-                                Text(fmt(params[spec.key]))
-                                    .font(.subheadline.monospacedDigit().weight(.semibold))
-                                    .foregroundStyle(Theme.cyan)
-                                    .padding(.horizontal, 10)
-                                    .padding(.vertical, 3)
-                                    .background(Theme.cyan.opacity(0.14), in: Capsule())
-                            }
-                            Slider(value: binding(for: spec),
-                                   in: spec.range, step: spec.step)
-                                .tint(Theme.violet)
-                        }
-                    }
-                    Button {
-                        withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) {
-                            params = model.defaults
-                        }
-                    } label: {
-                        Label("恢复默认参数", systemImage: "arrow.counterclockwise")
-                            .font(.subheadline.weight(.semibold))
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                    }
-                    .buttonStyle(PressableStyle())
-                    .background(Theme.violet.opacity(0.12), in: Capsule())
-                    .foregroundStyle(Theme.violet)
-                }
-                .mathCard()
-
-                // 实时读数
-                VStack(alignment: .leading, spacing: 8) {
-                    Label("实时读数", systemImage: "gauge.with.dots.needle.50percent")
-                        .font(.headline)
-                        .foregroundStyle(Theme.violet)
-                    ForEach(MathSceneBuilder.readouts(model: model, params: params),
-                            id: \.self) { line in
-                        MathText(text: line, size: 16)
-                    }
-                }
-                .mathCard()
-
-                DetailSection(title: "核心公式", icon: "function", text: model.formula)
-                BulletSection(title: "要点", icon: "lightbulb", items: model.points)
-                BulletSection(title: "易错提醒", icon: "exclamationmark.triangle",
-                              items: model.pitfalls)
-            }
-            .padding(16)
+    private var descriptors: [ParamDescriptor] {
+        model.paramSpecs.map {
+            $0.descriptor(defaultValue: model.defaults[$0.key])
         }
+    }
+
+    var body: some View {
+        // 舞台 + 参数 Dock 固定在滚动区外：调参时 3D 与实时读数
+        // 始终可见，不再下滑调、上滑看；其余内容在下方滚动。
+        GeometryReader { geo in
+        VStack(spacing: 0) {
+            ScenePanel(model: model, params: params,
+                       fpsCap: min(store.fpsCap, 60),
+                       highQuality: store.highQuality,
+                       height: geo.size.height < 720 ? 220 : 300,
+                       descriptors: descriptors,
+                       paramBinding: { descriptor in
+                           binding(for: descriptor)
+                       },
+                       onResetParams: { params = model.defaults },
+                       readoutLines: MathSceneBuilder.readouts(
+                           model: model, params: params),
+                       showPlot: false,
+                       compactDock: geo.size.height < 720)
+                .padding(.horizontal, 16)
+                .padding(.top, 8)
+                .padding(.bottom, 4)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    ScenePlotSection(model: model, params: params)
+                    MathHDPanel(topicID: model.id)
+
+                    // 实时读数（Dock 内已同步显示前两行，此处全量）
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("实时读数",
+                              systemImage: "gauge.with.dots.needle.50percent")
+                            .font(.headline)
+                            .foregroundStyle(Theme.violet)
+                        ForEach(MathSceneBuilder.readouts(
+                                    model: model, params: params),
+                                id: \.self) { line in
+                            MathText(text: line, size: 16)
+                        }
+                    }
+                    .mathCard()
+
+                    DetailSection(title: "核心公式", icon: "function",
+                                  text: model.formula)
+                    BulletSection(title: "要点", icon: "lightbulb",
+                                  items: model.points)
+                    BulletSection(title: "易错提醒",
+                                  icon: "exclamationmark.triangle",
+                                  items: model.pitfalls)
+                }
+                .padding(16)
+            }
+        }
+        }
+        .ignoresSafeArea(.keyboard, edges: .bottom)
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle(model.title)
@@ -206,9 +200,9 @@ struct ModelDetailView: View {
         }
     }
 
-    private func binding(for spec: ParamSpec) -> Binding<Double> {
-        Binding(get: { params[spec.key] },
-                set: { params[spec.key] = $0 })
+    private func binding(for descriptor: ParamDescriptor) -> Binding<Double> {
+        Binding(get: { params[descriptor.key] },
+                set: { params[descriptor.key] = $0 })
     }
 
 }

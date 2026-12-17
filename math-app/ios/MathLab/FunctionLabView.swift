@@ -275,15 +275,14 @@ struct FunctionTopicDetailView: View {
                 ?? param.safeDefault
             dict[Self.key(index: index, param: param)] = value
             if index < slots.count {
-                // 单位圆场景以角度计，JSON θ 为弧度（范围约 0...2π 时换算）
-                if index == 0,
-                   sceneKind(forTopicID: topic.id,
-                             modelKind: topic.model?.kind ?? "") == .unitCircle,
-                   param.max <= 6.5, param.min >= 0 {
-                    dict[slots[index]] = value * 180 / Double.pi
-                } else {
-                    dict[slots[index]] = value
-                }
+                // 单位约定（整改线D根因修复）：JSON 参数原样进槽位，
+                // 不做任何弧度/度数换算。fn-sin/fn-cos/trig-unit-circle
+                // 的 θ/α 本就是弧度，线B场景 unitCircleScene(angle:)
+                // 与读数也按弧度消费；旧代码在此把弧度乘 180/π 变成
+                // 度数再喂给按弧度解读的场景，θ=π/4 时读数遂变成
+                // 「44.98 rad」。目录经典 unit-circle 模型（度数制）
+                // 不走此路径，其 paramSpecs 标签已标（度）。
+                dict[slots[index]] = value
             }
         }
         if topic.params.isEmpty { dict = ["a": 1, "b": 0, "c": 0, "d": 0] }
@@ -309,100 +308,93 @@ struct FunctionTopicDetailView: View {
             })
     }
 
+    private var descriptors: [ParamDescriptor] {
+        topic.params.enumerated().map { index, param in
+            param.descriptor(key: Self.key(index: index, param: param))
+        }
+    }
+
+    private var readoutLines: [String] {
+        MathSceneBuilder.readouts(model: sceneModel, params: sceneParams)
+    }
+
     private var relatedQuestions: [QuizQuestion] {
         MathDataStore.questions(forModuleRef: topic.id)
     }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                if !tag.isEmpty {
-                    TagChip(text: "必考点 · \(tag)")
-                        .padding(.horizontal, 4)
-                }
-                if !topic.subtitle.isEmpty {
-                    MathText(text: MathDataStore.display(topic.subtitle), size: 17,
-                             weight: .medium)
-                        .padding(.horizontal, 4)
-                }
-
-                // 3D 模型区（线B专属场景：四开关/纯模型/复位/全屏/双视图）
-                ScenePanel(model: sceneModel, params: sceneParams,
-                           fpsCap: min(store.fpsCap, 60), highQuality: store.highQuality,
-                           height: 360)
-                MathHDPanel(topicID: topic.id)
-
-                if !topic.params.isEmpty {
-                    VStack(alignment: .leading, spacing: 14) {
-                        Label("参数调节", systemImage: "slider.horizontal.3")
-                            .font(.headline)
-                            .foregroundStyle(Theme.violet)
-                        ForEach(Array(topic.params.enumerated()),
-                                id: \.offset) { index, param in
-                            VStack(spacing: 4) {
-                                HStack {
-                                    Text(param.label)
-                                        .font(.subheadline.weight(.medium))
-                                    Spacer()
-                                    Text(fmt(values[Self.key(index: index,
-                                                              param: param)]
-                                             ?? param.safeDefault))
-                                        .font(.subheadline.monospacedDigit()
-                                            .weight(.semibold))
-                                        .foregroundStyle(Theme.cyan)
-                                        .padding(.horizontal, 10)
-                                        .padding(.vertical, 3)
-                                        .background(Theme.cyan.opacity(0.14),
-                                                    in: Capsule())
-                                }
-                                Slider(value: binding(index: index, param: param),
-                                       in: param.safeRange, step: param.safeStep)
-                                    .tint(Theme.violet)
-                            }
-                        }
-                        Button {
-                            withAnimation(.spring(response: 0.45,
-                                                  dampingFraction: 0.8)) {
-                                for (index, param) in topic.params.enumerated() {
-                                    values[Self.key(index: index, param: param)]
-                                        = param.safeDefault
-                                }
-                            }
-                        } label: {
-                            Label("恢复默认参数", systemImage: "arrow.counterclockwise")
-                                .font(.subheadline.weight(.semibold))
-                                .frame(maxWidth: .infinity, minHeight: 44)
-                        }
-                        .buttonStyle(PressableStyle())
-                        .background(Theme.violet.opacity(0.12), in: Capsule())
-                        .foregroundStyle(Theme.violet)
+        // 舞台 + 参数 Dock 固定在滚动区外：调参时 3D 与实时读数
+        // 始终可见；副标题/详情/例题在下方滚动。
+        GeometryReader { geo in
+        VStack(spacing: 0) {
+            ScenePanel(model: sceneModel, params: sceneParams,
+                       fpsCap: min(store.fpsCap, 60),
+                       highQuality: store.highQuality,
+                       height: geo.size.height < 720 ? 220 : 300,
+                       descriptors: descriptors,
+                       paramBinding: { descriptor in
+                           binding(for: descriptor)
+                       },
+                       onResetParams: {
+                           for (index, param)
+                               in topic.params.enumerated() {
+                               values[Self.key(index: index,
+                                               param: param)]
+                                   = param.safeDefault
+                           }
+                       },
+                       readoutLines: readoutLines,
+                       showPlot: false,
+                       compactDock: geo.size.height < 720)
+                .padding(.horizontal, 16)
+                .padding(.top, 8)
+                .padding(.bottom, 4)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    if !tag.isEmpty {
+                        TagChip(text: "必考点 · \(tag)")
+                            .padding(.horizontal, 4)
                     }
-                    .mathCard()
-                }
+                    if !topic.subtitle.isEmpty {
+                        MathText(
+                            text: MathDataStore.display(topic.subtitle),
+                            size: 17, weight: .medium)
+                            .padding(.horizontal, 4)
+                    }
+                    ScenePlotSection(model: sceneModel,
+                                     params: sceneParams)
+                    MathHDPanel(topicID: topic.id)
+                    readoutsSection
+                    detailSections(detail: topic.detail,
+                                   fallbackCore: [],
+                                   fallbackPitfalls: [],
+                                   fallbackExamAsks: [])
 
-                readoutsSection
-                detailSections(detail: topic.detail,
-                               fallbackCore: [],
-                               fallbackPitfalls: [],
-                               fallbackExamAsks: [])
+                    if let steps = topic.model?.animationSteps,
+                       !steps.isEmpty {
+                        BulletSection(
+                            title: "演示步骤", icon: "play.circle",
+                            items: steps.map {
+                                MathDataStore.display($0)
+                            })
+                    }
 
-                if let steps = topic.model?.animationSteps, !steps.isEmpty {
-                    BulletSection(title: "演示步骤", icon: "play.circle",
-                                  items: steps.map { MathDataStore.display($0) })
-                }
-
-                if !relatedQuestions.isEmpty {
-                    VStack(alignment: .leading, spacing: 12) {
-                        SectionTitle(title: "配套例题",
-                                     subtitle: "点选作答，提交后才显示答案与解析")
-                        ForEach(relatedQuestions) { question in
-                            QuestionCard(question: question)
+                    if !relatedQuestions.isEmpty {
+                        VStack(alignment: .leading, spacing: 12) {
+                            SectionTitle(
+                                title: "配套例题",
+                                subtitle: "点选作答，提交后才显示答案与解析")
+                            ForEach(relatedQuestions) { question in
+                                QuestionCard(question: question)
+                            }
                         }
                     }
                 }
+                .padding(16)
             }
-            .padding(16)
         }
+        }
+        .ignoresSafeArea(.keyboard, edges: .bottom)
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle(topic.title)
@@ -435,10 +427,11 @@ struct FunctionTopicDetailView: View {
         }
     }
 
-    private func binding(index: Int, param: FunctionParam) -> Binding<Double> {
-        let key = Self.key(index: index, param: param)
-        return Binding(get: { values[key] ?? param.safeDefault },
-                       set: { values[key] = $0 })
+    private func binding(for descriptor: ParamDescriptor)
+        -> Binding<Double> {
+        Binding(get: { values[descriptor.key]
+                       ?? descriptor.defaultValue },
+                set: { values[descriptor.key] = $0 })
     }
 
 }
@@ -481,10 +474,12 @@ func detailSections(detail: FunctionDetail?,
 // MARK: - transforms / zeroTopics 详情
 
 
-/// 变换/零点专题场景区：进度滑杆 a（0→1）驱动专属场景变形与读数
-struct ProgressSceneSection: View {
+/// 变换/零点专题：舞台+进度 Dock 固定，内容区滚动（同详情页标准）。
+/// 进度参数同样支持数值输入（0.65 / 2/3 / 65%）与快捷键。
+struct ProgressSceneSection<Content: View>: View {
     var topicID: String
     var title: String
+    @ViewBuilder var content: () -> Content
     @State private var progress = 0.65
     @EnvironmentObject private var store: DataStore
 
@@ -493,41 +488,61 @@ struct ProgressSceneSection: View {
                   kind: .genericCurve, icon: "function", gradientIndex: 0,
                   formula: "", keywords: "", points: [], pitfalls: [],
                   defaults: ModelParams(a: progress),
-                  paramSpecs: [ParamSpec(key: "a", label: "进度",
+                  paramSpecs: [ParamSpec(key: "a", label: "演示进度",
                                          range: 0...1, step: 0.01)])
     }
 
+    private var descriptor: ParamDescriptor {
+        ParamDescriptor(key: "a", label: "演示进度", range: 0...1,
+                        step: 0.01, defaultValue: 0.65, unit: .plain)
+    }
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            ScenePanel(model: sceneModel,
-                       params: ModelParams(a: progress, b: 0, c: 0, d: 0),
-                       fpsCap: min(store.fpsCap, 60), highQuality: store.highQuality,
-                       height: 340)
-            VStack(alignment: .leading, spacing: 8) {
-                HStack {
-                    Text("演示进度").font(.subheadline.weight(.medium))
-                    Spacer()
-                    Text(fmt(progress))
-                        .font(.subheadline.monospacedDigit().weight(.semibold))
-                        .foregroundStyle(Theme.cyan)
-                }
-                Slider(value: $progress, in: 0...1, step: 0.01)
-                    .tint(Theme.violet)
-            }
-            .mathCard()
-            VStack(alignment: .leading, spacing: 8) {
-                Label("实时读数", systemImage: "gauge.with.dots.needle.50percent")
-                    .font(.headline)
-                    .foregroundStyle(Theme.violet)
-                ForEach(MathSceneBuilder.readouts(
+        GeometryReader { geo in
+        VStack(spacing: 0) {
+            ScenePanel(
+                model: sceneModel,
+                params: ModelParams(a: progress, b: 0, c: 0, d: 0),
+                fpsCap: min(store.fpsCap, 60),
+                highQuality: store.highQuality,
+                height: geo.size.height < 720 ? 220 : 300,
+                descriptors: [descriptor],
+                paramBinding: { _ in $progress },
+                onResetParams: { progress = 0.65 },
+                readoutLines: MathSceneBuilder.readouts(
                     model: sceneModel,
                     params: ModelParams(a: progress, b: 0, c: 0, d: 0)),
-                        id: \.self) { line in
-                    MathText(text: line, size: 16)
+                showPlot: false,
+                compactDock: geo.size.height < 720)
+                .padding(.horizontal, 16)
+                .padding(.top, 8)
+                .padding(.bottom, 4)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    ScenePlotSection(
+                        model: sceneModel,
+                        params: ModelParams(a: progress, b: 0, c: 0, d: 0))
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("实时读数",
+                              systemImage: "gauge.with.dots.needle.50percent")
+                            .font(.headline)
+                            .foregroundStyle(Theme.violet)
+                        ForEach(MathSceneBuilder.readouts(
+                                    model: sceneModel,
+                                    params: ModelParams(
+                                        a: progress, b: 0, c: 0, d: 0)),
+                                id: \.self) { line in
+                            MathText(text: line, size: 16)
+                        }
+                    }
+                    .mathCard()
+                    content()
                 }
+                .padding(16)
             }
-            .mathCard()
         }
+        }
+        .ignoresSafeArea(.keyboard, edges: .bottom)
     }
 }
 
@@ -535,29 +550,28 @@ struct TransformTopicDetailView: View {
     var topic: TransformTopic
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                if !topic.subtitle.isEmpty {
-                    MathText(text: MathDataStore.display(topic.subtitle), size: 17,
-                             weight: .medium)
-                        .padding(.horizontal, 4)
-                }
-                ProgressSceneSection(topicID: topic.id, title: topic.title)
-                DetailSection(title: "变换规律", icon: "arrow.left.arrow.right",
-                              text: MathDataStore.display(topic.rule))
-                if !topic.steps.isEmpty {
-                    BulletSection(title: "操作步骤", icon: "list.number",
-                                  items: topic.steps.map {
-                                      MathDataStore.display($0)
-                                  })
-                }
-                detailSections(
-                    detail: topic.detail, fallbackCore: [],
-                    fallbackPitfalls: topic.pitfall.isEmpty ? [] : [topic.pitfall],
-                    fallbackExamAsks: topic.examAsk.isEmpty ? [] : [topic.examAsk])
-                relatedExamples(moduleRef: topic.id)
+        ProgressSceneSection(topicID: topic.id, title: topic.title) {
+            if !topic.subtitle.isEmpty {
+                MathText(text: MathDataStore.display(topic.subtitle),
+                         size: 17, weight: .medium)
+                    .padding(.horizontal, 4)
             }
-            .padding(16)
+            DetailSection(title: "变换规律",
+                          icon: "arrow.left.arrow.right",
+                          text: MathDataStore.display(topic.rule))
+            if !topic.steps.isEmpty {
+                BulletSection(title: "操作步骤", icon: "list.number",
+                              items: topic.steps.map {
+                                  MathDataStore.display($0)
+                              })
+            }
+            detailSections(
+                detail: topic.detail, fallbackCore: [],
+                fallbackPitfalls: topic.pitfall.isEmpty
+                    ? [] : [topic.pitfall],
+                fallbackExamAsks: topic.examAsk.isEmpty
+                    ? [] : [topic.examAsk])
+            relatedExamples(moduleRef: topic.id)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -570,21 +584,19 @@ struct ZeroTopicDetailView: View {
     var topic: ZeroTopic
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                if !topic.subtitle.isEmpty {
-                    MathText(text: MathDataStore.display(topic.subtitle), size: 17,
-                             weight: .medium)
-                        .padding(.horizontal, 4)
-                }
-                ProgressSceneSection(topicID: topic.id, title: topic.title)
-                detailSections(
-                    detail: topic.detail, fallbackCore: topic.core,
-                    fallbackPitfalls: topic.pitfall.isEmpty ? [] : [topic.pitfall],
-                    fallbackExamAsks: topic.examAsk.isEmpty ? [] : [topic.examAsk])
-                relatedExamples(moduleRef: topic.id)
+        ProgressSceneSection(topicID: topic.id, title: topic.title) {
+            if !topic.subtitle.isEmpty {
+                MathText(text: MathDataStore.display(topic.subtitle),
+                         size: 17, weight: .medium)
+                    .padding(.horizontal, 4)
             }
-            .padding(16)
+            detailSections(
+                detail: topic.detail, fallbackCore: topic.core,
+                fallbackPitfalls: topic.pitfall.isEmpty
+                    ? [] : [topic.pitfall],
+                fallbackExamAsks: topic.examAsk.isEmpty
+                    ? [] : [topic.examAsk])
+            relatedExamples(moduleRef: topic.id)
         }
         .pageBackground()
         .bottomTabClearance()

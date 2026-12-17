@@ -50,7 +50,8 @@ extension MathScenesB {
         d["trig-unit-circle"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: true) },
             readouts: { p in
-                ["α = \(fmt(p.a)) rad，sinα ≈ \(fmt(sin(p.a)))，cosα ≈ \(fmt(cos(p.a)))",
+                [AngleFormat.readout(name: "α", radians: p.a)
+                    + "，sinα ≈ \(fmt(sin(p.a)))，cosα ≈ \(fmt(cos(p.a)))",
                  "符号：一全正、二正弦、三正切、四余弦"]
             })
         d["trig-identity"] = SceneSpec(
@@ -75,7 +76,9 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["α = \(fmt(p.a))，β = \(fmt(p.b))，sin(α+β) ≈ \(fmt(sin(p.a + p.b)))",
+                [AngleFormat.readout(name: "α", radians: p.a) + "，" 
+                    + AngleFormat.readout(name: "β", radians: p.b)
+                    + "，sin(α+β) ≈ \(fmt(sin(p.a + p.b)))",
                  "sin(α+β) = sinαcosβ + cosαsinβ，余弦同理变号"]
             })
         d["trig-triangle-solve"] = SceneSpec(build: trigTriangleBuild,
@@ -219,7 +222,8 @@ extension MathScenesB {
             },
             readouts: { p in
                 let theta = p.a * Double.pi / 180
-                return ["夹角 θ = \(fmt(p.a))°，a·b = |a||b|cosθ",
+                return ["夹角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a)
+                        + "，a·b = |a||b|cosθ",
                         "投影长 = \\frac{a·b}{|b|}，\(p.a < 90 ? "锐角数量积为正" : (p.a > 90 ? "钝角数量积为负" : "垂直数量积为零"))"]
             })
         return d
@@ -252,7 +256,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["空间向量夹角 θ = \(fmt(p.a))°",
+                ["空间向量夹角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a),
                  "数量积坐标式 a·b = x₁x₂ + y₁y₂ + z₁z₂，只用点积与投影"]
             })
         d["prob-counting"] = SceneSpec(
@@ -503,7 +507,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["夹角 θ = \(fmt(p.a)) rad，伸缩 t = \(fmt(p.b))",
+                ["夹角 " + AngleFormat.readout(name: "θ", radians: p.a)
+                    + "，伸缩 t = \(fmt(p.b))",
                  "柯西：(a·b)² ≤ |a|²|b|²，向量共线同向取等"]
             })
         d["mk-ineq-mean-chain"] = SceneSpec(
@@ -935,7 +940,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["倾斜角 α = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
+                ["倾斜角 " + AngleFormat.readout(name: "α", radians: p.a),
                  abs(cos(p.a)) < 0.05 ? "α = 90° 斜率不存在"
                                       : "斜率 k = tanα ≈ \(fmt(tan(p.a)))"]
             })
@@ -1205,7 +1210,10 @@ extension MathScenesB {
             },
             readouts: { p in
                 let angleA = 180 - p.b - p.c
-                return ["a = \(fmt(p.a))，B = \(fmt(p.b))°，C = \(fmt(p.c))°，A = \(fmt(angleA))°",
+                return ["a = \(fmt(p.a))，"
+                        + AngleFormat.degreeReadout(name: "B", degrees: p.b) + "，"
+                        + AngleFormat.degreeReadout(name: "C", degrees: p.c) + "，"
+                        + AngleFormat.degreeReadout(name: "A", degrees: angleA),
                         "边角互化：正弦定理边化角、余弦定理角化边"]
             })
         d["mk-median-angle-bisector"] = SceneSpec(
@@ -1265,7 +1273,9 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["A = \(fmt(p.a))°，a = \(fmt(p.b))，位置参数 θ = \(fmt(p.c))°",
+                [AngleFormat.degreeReadout(name: "A", degrees: p.a)
+                    + "，a = \(fmt(p.b))，位置参数 "
+                    + AngleFormat.degreeReadout(name: "θ", degrees: p.c),
                  "面积最值：余弦定理 + 基本不等式，b = c 时取等"]
             })
         d["mk-triangle-solutions-count"] = SceneSpec(
@@ -1294,7 +1304,8 @@ extension MathScenesB {
                 let height = p.b * sin(p.a * Double.pi / 180)
                 let count = p.c < height - 0.02 ? 0
                     : (abs(p.c - height) < 0.05 ? 1 : (p.c < p.b ? 2 : 1))
-                return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，a = \(fmt(p.c))，高 h ≈ \(fmt(height))",
+                return [AngleFormat.degreeReadout(name: "A", degrees: p.a)
+                        + "，b = \(fmt(p.b))，a = \(fmt(p.c))，高 h ≈ \(fmt(height))",
                         "解的个数 \(count)：比较 a 与 h、b"]
             })
         d["mk-seq-recurrence-methods"] = SceneSpec(
@@ -1521,7 +1532,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["夹角 θ = \(fmt(p.a))°，|b| = \(fmt(p.b))",
+                ["夹角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a)
+                    + "，|b| = \(fmt(p.b))",
                  "a·b = \\frac{1}{4}(|a+b|² - |a-b|²)，数量积化模长"]
             })
         d["mk-vec-projection-dot"] = SceneSpec(
@@ -1551,7 +1563,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["θ = \(fmt(p.a))°，|a| = \(fmt(p.b))，投影长 ≈ \(fmt(p.b * cos(p.a * Double.pi / 180)))",
+                [AngleFormat.degreeReadout(name: "θ", degrees: p.a)
+                    + "，|a| = \(fmt(p.b))，投影长 ≈ \(fmt(p.b * cos(p.a * Double.pi / 180)))",
                  "投影是数量可正可负，投影向量再乘单位向量"]
             })
         return d
@@ -1601,7 +1614,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["θ = \(fmt(p.a))°，|b| = \(fmt(p.b))",
+                [AngleFormat.degreeReadout(name: "θ", degrees: p.a)
+                    + "，|b| = \(fmt(p.b))",
                  "夹角范围先看数量积符号，模长范围用三角不等式"]
             })
         d["mk-count-bundle-insert-partition"] = SceneSpec(
