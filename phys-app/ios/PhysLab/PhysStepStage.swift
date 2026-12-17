@@ -1259,8 +1259,12 @@ final class PhysStepRig {
                                 hover: PhysHoverTool, hex: UInt32)
         -> (Double) -> Void {
         // 取景框四角收拢 + 现象箭头脉冲，机械臂退到一旁
+        let signX: [Double] = [-1, 1, -1, 1]
+        let signY: [Double] = [1, 1, -1, -1]
         var corners: [SCNNode] = []
-        for (sx, sy) in [(-1.0, 1.0), (1.0, 1.0), (-1.0, -1.0), (1.0, -1.0)] {
+        for i in 0..<4 {
+            let sx: Double = signX[i]
+            let sy: Double = signY[i]
             let corner = SCNNode()
             _ = b.box(0.55, 0.07, 0.07, PhysMat.glow(hex),
                       at: pv(-sx * 0.24, 0, 0), to: corner)
@@ -1277,9 +1281,7 @@ final class PhysStepRig {
             b.vectors.addChildNode(arrow)
             arrows.append(arrow)
         }
-        let signX: [Double] = [-1, 1, -1, 1]
-        let signY: [Double] = [1, 1, -1, -1]
-        return { p in
+        let update: (Double) -> Void = { (p: Double) in
             let frame: Double = seg(p, 0.08, 0.45)
             let halfW: Double = lerp(3.4, 2.55, frame)
             let halfH: Double = lerp(1.9, 1.45, frame)
@@ -1288,17 +1290,16 @@ final class PhysStepRig {
                 let cy: Double = 0.15 + signY[i] * halfH
                 corners[i].position = pv(cx, cy, 1.9)
             }
-            for (i, arrow) in arrows.enumerated() {
-                let pulse = 0.75 + 0.45
-                    * (0.5 + 0.5 * sin(p * Double.pi * 5
-                                       + Double(i) * 1.1))
-                arrow.scale = SCNVector3(1, Float(pulse), 1)
-                arrow.position.y = Float(-1.55 + 0.12
-                    * sin(p * Double.pi * 5 + Double(i) * 1.1))
+            for i in arrows.indices {
+                let phase: Double = p * Double.pi * 5 + Double(i) * 1.1
+                let pulse: Double = 0.75 + 0.45 * (0.5 + 0.5 * sin(phase))
+                arrows[i].scale = SCNVector3(1, Float(pulse), 1)
+                arrows[i].position.y = Float(-1.55 + 0.12 * sin(phase))
             }
             arm.park(p)
             hover.move(to: pv(0, 2.15, 1.2), p: p)
         }
+        return update
     }
 }
 
