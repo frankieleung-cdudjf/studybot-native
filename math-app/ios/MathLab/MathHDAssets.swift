@@ -207,11 +207,10 @@ enum MathHD {
             subdirectory: "MathXAssets/Models") else { return nil }
         let asset = MDLAsset(url: url)
         asset.loadTextures()
-        let scene = SCNScene(mdlAsset: asset)
         let root = SCNNode()
         root.name = name
-        for child in scene.rootNode.childNodes {
-            root.addChildNode(child)
+        for index in 0..<asset.count {
+            root.addChildNode(SCNNode(mdlObject: asset.object(at: index)))
         }
         root.enumerateChildNodes { node, _ in
             guard let geometry = node.geometry else { return }
