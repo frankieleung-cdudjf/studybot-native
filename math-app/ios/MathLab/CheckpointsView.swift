@@ -50,11 +50,18 @@ struct CheckpointsView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                ChipRow(options: ["考点地图", "公式库", "考场解析", "计算工具", "全局搜索"],
+                ChipRow(options: ["考点地图", "思维导图", "公式库", "考场解析", "计算工具", "全局搜索"],
                         selection: $segment)
                 if segment == "考点地图" {
                     CapsuleSearchField(placeholder: "搜考点：外接球 / 隐零点 / 二面角", text: $query)
                     checkpointList
+                } else if segment == "思维导图" {
+                    NavigationLink { MindMapHomeView() } label: {
+                        entryRow(icon: "point.3.connected.trianglepath.dotted",
+                                 title: "思维导图",
+                                 subtitle: "册 → 章 → 节 → 考点多选 · 大括号式/树状式 · 导出 PDF/图片")
+                    }
+                    .buttonStyle(PressableStyle())
                 } else if segment == "公式库" {
                     CapsuleSearchField(placeholder: "搜公式：弦长 / 辅助角 / 裂项", text: $query)
                     formulaList

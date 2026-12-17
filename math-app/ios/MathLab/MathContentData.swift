@@ -63,8 +63,10 @@ struct ContentModule: Decodable, Identifiable {
     var chapter: String = ""
     var frequency: String = ""
     var keywords: String = ""
+    /// 节（模块）公式清单（思维导图公式节点用，349 条）
+    var formulas: [String] = []
     var subPoints: [ContentSubPoint] = []
-    enum CodingKeys: String, CodingKey { case id, name, book, chapter, frequency, keywords, subPoints }
+    enum CodingKeys: String, CodingKey { case id, name, book, chapter, frequency, keywords, formulas, subPoints }
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         id = try c.decode(String.self, forKey: .id)
@@ -73,6 +75,7 @@ struct ContentModule: Decodable, Identifiable {
         chapter = (try? c.decodeIfPresent(String.self, forKey: .chapter)) ?? nil ?? ""
         frequency = (try? c.decodeIfPresent(String.self, forKey: .frequency)) ?? nil ?? ""
         keywords = (try? c.decodeIfPresent(String.self, forKey: .keywords)) ?? nil ?? ""
+        formulas = ((try? c.decodeIfPresent([String].self, forKey: .formulas)) ?? nil) ?? []
         subPoints = ((try? c.decodeIfPresent(LossyArray<ContentSubPoint>.self, forKey: .subPoints)) ?? nil)?.elements ?? []
     }
 }

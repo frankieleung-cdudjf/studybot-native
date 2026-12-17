@@ -53,6 +53,9 @@ jobs:
           python3 math-app/ios/integration_audit.py
           python3 math-app/shared/validate_math_data.py
 
+      - name: Mind map audit gate (line G)
+        run: python3 math-app/ios/mindmap_audit.py
+
       - name: List project (xcodebuild -list)
         run: |
           cd math-app/ios
@@ -134,6 +137,20 @@ jobs:
               xcrun simctl io "$UDID" screenshot "screenshots/home-$appearance-$size.png" || true
             done
           done
+          # 思维导图截图（线G，模拟器代理）：主页选择树 + 大括号画布
+          xcrun simctl ui "$UDID" appearance light || true
+          xcrun simctl ui "$UDID" content_size large || true
+          xcrun simctl terminate "$UDID" com.tifen.math || true
+          xcrun simctl launch "$UDID" com.tifen.math -mindmap-demo || true
+          sleep 6
+          xcrun simctl io "$UDID" screenshot "screenshots/mindmap-home-light.png" || true
+          xcrun simctl terminate "$UDID" com.tifen.math || true
+          xcrun simctl launch "$UDID" com.tifen.math -mindmap-canvas-demo || true
+          sleep 6
+          xcrun simctl io "$UDID" screenshot "screenshots/mindmap-canvas-brace-light.png" || true
+          xcrun simctl ui "$UDID" appearance dark || true
+          sleep 2
+          xcrun simctl io "$UDID" screenshot "screenshots/mindmap-canvas-brace-dark.png" || true
           ls -lh screenshots/
 
       - name: Upload screenshots artifact

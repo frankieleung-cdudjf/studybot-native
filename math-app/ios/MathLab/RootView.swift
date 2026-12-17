@@ -5,6 +5,14 @@ import SwiftUI
 /// navigationDestination 只在每个栈根部注册一次，避免重复注册。
 struct RootView: View {
     @State private var tab = 0
+    /// CI 截图演示：-mindmap-demo 打开导图主页，
+    /// -mindmap-canvas-demo 直接打开示例导图画布（模拟器代理）
+    @State private var demoMindMapHome =
+        ProcessInfo.processInfo.arguments.contains("-mindmap-demo")
+    @State private var demoMindMapCanvas =
+        ProcessInfo.processInfo.arguments.contains("-mindmap-canvas-demo")
+    @State private var demoLayout: MMLayoutKind = .brace
+    @State private var demoCollapsed: Set<String> = []
 
     var body: some View {
         TabView(selection: $tab) {
@@ -67,6 +75,16 @@ struct RootView: View {
             }
             .tabItem { Label("我的", systemImage: "person.crop.circle.fill") }
             .tag(4)
+        }
+        .fullScreenCover(isPresented: $demoMindMapHome) {
+            NavigationStack { MindMapHomeView() }
+        }
+        .fullScreenCover(isPresented: $demoMindMapCanvas) {
+            NavigationStack {
+                MindMapViewer(root: MindMapSample.root(),
+                              layoutKind: $demoLayout,
+                              collapsed: $demoCollapsed)
+            }
         }
         .tint(Theme.violet)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
