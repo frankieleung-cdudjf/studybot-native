@@ -1191,8 +1191,7 @@ final class PhysSceneCoordinator: NSObject,
         floor.reflectivity = 0.22
         floor.reflectionFalloffStart = 0
         floor.reflectionFalloffEnd = 6
-        let floorMat = PhysMat.hdTiled("marble_stage", repeat: 8)
-            ?? PhysMat.hdTiled("dark_anodized", repeat: 8)
+        let floorMat = PhysMat.hdTiled("dark_anodized", repeat: 8)
             ?? PhysMat.pbr(0x0B1D38, roughness: 0.32, metalness: 0.25)
         floor.firstMaterial = floorMat
         let floorNode = SCNNode(geometry: floor)

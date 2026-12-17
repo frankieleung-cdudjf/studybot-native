@@ -89,9 +89,9 @@ enum PhysHD {
     private static let lock = NSLock()
 
     /// 运行时解码上限（降档明说）：资产全量高清随包（4096/8192），
-    /// 均衡档解码封顶 2048 防多材质同屏爆内存/发烫；表盘 8192→2048
+    /// 均衡档解码封顶 1024 防多材质同屏爆内存/发烫与首开卡顿；表盘 8192→1024
     /// 仍远超屏幕像素。ImageIO 缩略解码避免全图瞬时峰值。
-    static let maxTextureDimension = 2048
+    static let maxTextureDimension = 1024
 
     static func texture(_ name: String) -> UIImage? {
         lock.lock(); defer { lock.unlock() }
@@ -301,12 +301,18 @@ enum PhysHD {
         }
     }
 
+    /// 字节级快速 OBJ 解析（避免 String split/Float 分配，
+    /// 大模型 9 万面在模拟器 Debug 亦可秒级完成）
     private static func parseOBJ(url: URL, name: String) -> SCNNode? {
-        guard let text = try? String(contentsOf: url, encoding: .utf8)
-        else { return nil }
+        guard let data = try? Data(contentsOf: url) else { return nil }
+        let bytes = [UInt8](data)
+        let n = bytes.count
         var pos: [Float] = []
         var uv: [Float] = []
         var nor: [Float] = []
+        pos.reserveCapacity(n / 24)
+        uv.reserveCapacity(n / 36)
+        nor.reserveCapacity(n / 24)
         var group = "default"
         var material = "brushed_steel"
         var order: [String] = []
@@ -318,55 +324,128 @@ enum PhysHD {
             order.append(group)
             return b
         }
-        for rawLine in text.split(separator: "\n",
-                                  omittingEmptySubsequences: true) {
-            let line = rawLine.trimmingCharacters(in: .whitespaces)
-            if line.hasPrefix("v ") {
-                let p = line.split(separator: " ")
-                if p.count >= 4, let x = Float(p[1]), let y = Float(p[2]),
-                   let z = Float(p[3]) {
-                    pos.append(contentsOf: [x, y, z])
+        func skipSpaces(_ idx: inout Int, _ end: Int) {
+            while idx < end && (bytes[idx] == 32 || bytes[idx] == 9) {
+                idx += 1
+            }
+        }
+        func parseFloat(_ idx: inout Int, _ end: Int) -> Float {
+            skipSpaces(&idx, end)
+            var sign = 1.0
+            if idx < end && bytes[idx] == 45 { sign = -1.0; idx += 1 }
+            else if idx < end && bytes[idx] == 43 { idx += 1 }
+            var value = 0.0
+            while idx < end && bytes[idx] >= 48 && bytes[idx] <= 57 {
+                value = value * 10 + Double(bytes[idx] - 48)
+                idx += 1
+            }
+            if idx < end && bytes[idx] == 46 {
+                idx += 1
+                var divisor = 10.0
+                while idx < end && bytes[idx] >= 48 && bytes[idx] <= 57 {
+                    value += Double(bytes[idx] - 48) / divisor
+                    divisor *= 10
+                    idx += 1
                 }
-            } else if line.hasPrefix("vt ") {
-                let p = line.split(separator: " ")
-                if p.count >= 3, let u = Float(p[1]), let v = Float(p[2]) {
-                    uv.append(contentsOf: [u, v])
+            }
+            if idx < end && (bytes[idx] == 101 || bytes[idx] == 69) {
+                idx += 1
+                var expSign = 1
+                if idx < end && bytes[idx] == 45 { expSign = -1; idx += 1 }
+                else if idx < end && bytes[idx] == 43 { idx += 1 }
+                var exp = 0
+                while idx < end && bytes[idx] >= 48 && bytes[idx] <= 57 {
+                    exp = exp * 10 + Int(bytes[idx] - 48)
+                    idx += 1
                 }
-            } else if line.hasPrefix("vn ") {
-                let p = line.split(separator: " ")
-                if p.count >= 4, let x = Float(p[1]), let y = Float(p[2]),
-                   let z = Float(p[3]) {
-                    nor.append(contentsOf: [x, y, z])
-                }
-            } else if line.hasPrefix("g ") {
-                group = String(line.dropFirst(2))
-                    .trimmingCharacters(in: .whitespaces)
-            } else if line.hasPrefix("usemtl ") {
-                material = String(line.dropFirst(7))
-                    .trimmingCharacters(in: .whitespaces)
-            } else if line.hasPrefix("f ") {
-                let p = line.split(separator: " ")
+                var scale = 1.0
+                for _ in 0..<exp { scale *= 10 }
+                value = expSign > 0 ? value * scale : value / scale
+            }
+            return Float(sign * value)
+        }
+        func parseInt(_ idx: inout Int, _ end: Int) -> Int {
+            skipSpaces(&idx, end)
+            var sign = 1
+            if idx < end && bytes[idx] == 45 { sign = -1; idx += 1 }
+            var value = 0
+            while idx < end && bytes[idx] >= 48 && bytes[idx] <= 57 {
+                value = value * 10 + Int(bytes[idx] - 48)
+                idx += 1
+            }
+            return sign * value
+        }
+        func resolve(_ v: Int, _ count: Int) -> Int {
+            if v > 0 { return v - 1 }
+            if v < 0 { return count + v }
+            return -1
+        }
+        var i = 0
+        while i < n {
+            let lineStart = i
+            while i < n && bytes[i] != 10 { i += 1 }
+            let lineEnd = i
+            i += 1
+            guard lineEnd - lineStart >= 2 else { continue }
+            let c0 = bytes[lineStart]
+            let c1 = bytes[lineStart + 1]
+            if c0 == 118 && c1 == 32 {           // v
+                var idx = lineStart + 2
+                let x = parseFloat(&idx, lineEnd)
+                let y = parseFloat(&idx, lineEnd)
+                let z = parseFloat(&idx, lineEnd)
+                pos.append(x); pos.append(y); pos.append(z)
+            } else if c0 == 118 && c1 == 116 {   // vt
+                var idx = lineStart + 3
+                let u = parseFloat(&idx, lineEnd)
+                let v = parseFloat(&idx, lineEnd)
+                uv.append(u); uv.append(v)
+            } else if c0 == 118 && c1 == 110 {   // vn
+                var idx = lineStart + 3
+                let x = parseFloat(&idx, lineEnd)
+                let y = parseFloat(&idx, lineEnd)
+                let z = parseFloat(&idx, lineEnd)
+                nor.append(x); nor.append(y); nor.append(z)
+            } else if c0 == 103 && c1 == 32 {    // g
+                group = String(
+                    decoding: bytes[(lineStart + 2)..<lineEnd],
+                    as: UTF8.self).trimmingCharacters(in: .whitespaces)
+            } else if c0 == 117 && c1 == 115 {   // usemtl
+                material = String(
+                    decoding: bytes[(lineStart + 7)..<lineEnd],
+                    as: UTF8.self).trimmingCharacters(in: .whitespaces)
+            } else if c0 == 102 && c1 == 32 {    // f
+                var idx = lineStart + 2
                 var corners: [(Int, Int, Int)] = []
-                for token in p.dropFirst() {
-                    let seg = token.split(
-                        separator: "/", omittingEmptySubsequences: false)
-                    func idx(_ i: Int, _ count: Int) -> Int {
-                        guard i < seg.count, let n = Int(seg[i]), n != 0
-                        else { return -1 }
-                        return n > 0 ? n - 1 : count + n
+                while idx < lineEnd {
+                    skipSpaces(&idx, lineEnd)
+                    if idx >= lineEnd { break }
+                    let vi = parseInt(&idx, lineEnd)
+                    var ti = 0
+                    var ni = 0
+                    if idx < lineEnd && bytes[idx] == 47 {
+                        idx += 1
+                        if idx < lineEnd && bytes[idx] != 47 {
+                            ti = parseInt(&idx, lineEnd)
+                        }
+                        if idx < lineEnd && bytes[idx] == 47 {
+                            idx += 1
+                            ni = parseInt(&idx, lineEnd)
+                        }
                     }
-                    corners.append((idx(0, pos.count / 3),
-                                    idx(1, uv.count / 2),
-                                    idx(2, nor.count / 3)))
+                    corners.append((resolve(vi, pos.count / 3),
+                                    resolve(ti, uv.count / 2),
+                                    resolve(ni, nor.count / 3)))
                 }
                 guard corners.count >= 3 else { continue }
                 let b = builder()
-                // 扇形三角化（资产为三角面，兼容多边形）
-                for i in 1..<(corners.count - 1) {
-                    for c in [corners[0], corners[i], corners[i + 1]] {
-                        b.addCorner(c, material: material,
-                                    pos: pos, uv: uv, nor: nor)
-                    }
+                for k in 1..<(corners.count - 1) {
+                    b.addCorner(corners[0], material: material,
+                                pos: pos, uv: uv, nor: nor)
+                    b.addCorner(corners[k], material: material,
+                                pos: pos, uv: uv, nor: nor)
+                    b.addCorner(corners[k + 1], material: material,
+                                pos: pos, uv: uv, nor: nor)
                 }
             }
         }
@@ -442,8 +521,8 @@ enum PhysHD {
 
     /// 舞台光影（对齐化境立体周期表展厅）：IBL + 背景 + 曝光封顶。
     static func applyStage(to scene: SCNScene) {
-        if let bg = texture("stage_backdrop_albedo")
-            ?? texture("env_hall_blue_albedo") {
+        if let bg = texture("env_hall_blue_albedo")
+            ?? texture("stage_backdrop_albedo") {
             scene.background.contents = bg
         }
         if let ibl = texture("environment_ibl_albedo")
