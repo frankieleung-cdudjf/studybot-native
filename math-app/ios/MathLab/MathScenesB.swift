@@ -868,7 +868,7 @@ extension MathScenesB {
             readouts: { p in
                 [abs(p.a) < 1 ? "|a| < 1：迭代收敛到不动点" : "|a| ≥ 1：迭代发散或震荡",
                  abs(1 - p.a) > 0.05
-                    ? "不动点 x = \(fmt(p.b / (1 − p.a)))"
+                    ? "不动点 x = \(fmt(p.b / (1 - p.a)))"
                     : "a = 1 时无不动点或处处不动"]
             },
             plot: { p in { x in p.a * x + p.b } })
@@ -1174,7 +1174,7 @@ extension MathScenesB {
                 root.addChildNode(SB.tangent(x0: x0, f: f, slope: slope))
                 root.addChildNode(SB.mark(Vec3(x0, f(x0), 0), o, name: "切点",
                                           hex: Math3D.roseHex))
-                root.addChildNode(SB.value("f′(x₀)=\(fmt(3 * x0 * x0 − 3))",
+                root.addChildNode(SB.value("f′(x₀)=\(fmt(3 * x0 * x0 - 3))",
                                            Vec3(2.9, 3.0, 0), o))
                 return root
             },

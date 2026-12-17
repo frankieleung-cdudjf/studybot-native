@@ -136,7 +136,7 @@ extension MathScenesB {
                 let an = p.a * pow(p.b, Double(n - 1))
                 return ["a₁ = \(fmt(p.a))，q = \(fmt(p.b))，a\(n) ≈ \(fmt(an))",
                         abs(p.b - 1) < 0.01 ? "q = 1：Sₙ = na₁"
-                            : "Sₙ = \\frac{a₁(1−qⁿ)}{1−q} ≈ \(fmt(p.a * (1 − pow(p.b, Double(n))) / (1 − p.b)))"]
+                            : "Sₙ = \\frac{a₁(1−qⁿ)}{1−q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
             })
         d["seq-sum-methods"] = SceneSpec(
             build: { p, o in
@@ -317,7 +317,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["P(A) = \(fmt(SB.clamp(p.a, 0, 1)))，P(对立) = \(fmt(1 − SB.clamp(p.a, 0, 1)))",
+                ["P(A) = \(fmt(SB.clamp(p.a, 0, 1)))，P(对立) = \(fmt(1 - SB.clamp(p.a, 0, 1)))",
                  "古典概型 P = \\frac{有利结果数}{总结果数}"]
             })
         d["prob-distribution"] = SceneSpec(
@@ -479,7 +479,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let x = SB.clamp(p.a, 0.05, 0.95)
-                return ["x = \(fmt(x))，y = \(fmt(1 − x))，x + y = 1",
+                return ["x = \(fmt(x))，y = \(fmt(1 - x))，x + y = 1",
                         "1 的代换：把 1 换成条件式再展开用基本不等式"]
             })
         d["mk-ineq-cauchy"] = SceneSpec(
@@ -730,7 +730,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["|A| = \(fmt(p.a))，|B| = \(fmt(p.b))，|A∩B| = \(fmt(p.c))",
-                 "容斥 |A∪B| = \(fmt(p.a + p.b − p.c))"]
+                 "容斥 |A∪B| = \(fmt(p.a + p.b - p.c))"]
             })
         d["mk-set-sufficient"] = SceneSpec(
             build: { p, o in
