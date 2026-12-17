@@ -13,7 +13,6 @@
 // Bloom 阈值 0.85 只让自发光轨迹起辉，玻璃单面剔除防发白成实心柱。
 
 import SceneKit
-import ModelIO
 import UIKit
 import ImageIO
 
@@ -172,8 +171,11 @@ enum PhysHD {
         return m
     }
 
-    /// 加载逐件建模 OBJ，材质按 MTL 名替换为高清 PBR 四图材质。
-    /// 返回根节点；动态件用 childNode(withName:recursively:) 按 group 名取。
+    /// 加载逐件建模 OBJ（自写解析器：iOS 无 SCNScene(mdlAsset:) /
+    /// SCNNode(mdlObject:) 桥接初始化器，化境实测同结论）。
+    /// 一 group 一节点（多材质走多 element），动态件按 group 名取唯一
+    /// 节点；材质按 usemtl 名替换为高清 PBR 四图材质。原型缓存克隆，
+    /// 参数滑杆重建场景不重复解析。
     static func modelNode(_ name: String) -> SCNNode? {
         lock.lock()
         if let proto = modelCache[name] {
@@ -183,30 +185,170 @@ enum PhysHD {
         lock.unlock()
         guard let url = Bundle.main.url(
             forResource: name, withExtension: "obj",
-            subdirectory: "PhysXAssets/Models") else { return nil }
-        let asset = MDLAsset(url: url)
-        asset.loadTextures()
-        guard asset.count > 0 else { return nil }
-        let root = SCNNode()
-        root.name = name
-        // 逐 MDLObject 转 SCNNode（group 名保留在节点名上，动态件按名取）
-        for i in 0..<asset.count {
-            let node = SCNNode(mdlObject: asset.object(at: i))
-            root.addChildNode(node)
-        }
-        root.enumerateChildNodes { node, _ in
-            guard let geometry = node.geometry else { return }
-            geometry.materials = geometry.materials.map { old in
-                if let matName = old.name,
-                   materialNames.contains(matName)
-                    || texture(matName + "_albedo") != nil {
-                    return material(matName)
-                }
-                return old
-            }
+            subdirectory: "PhysXAssets/Models"),
+              let root = parseOBJ(url: url, name: name) else {
+            return nil
         }
         lock.lock(); modelCache[name] = root; lock.unlock()
         return root.clone()
+    }
+
+    private final class ObjGroupBuilder {
+        let group: String
+        var vertices: [SCNVector3] = []
+        var normals: [SCNVector3] = []
+        var uvs: [CGPoint] = []
+        var materialOrder: [String] = []
+        var indicesByMaterial: [String: [UInt32]] = [:]
+        private var dedup: [Int64: UInt32] = [:]
+
+        init(group: String) { self.group = group }
+
+        func addCorner(_ c: (Int, Int, Int), material: String,
+                       pos: [Float], uv: [Float], nor: [Float]) {
+            let (vi, ti, ni) = c
+            guard vi >= 0, vi * 3 + 2 < pos.count else { return }
+            if indicesByMaterial[material] == nil {
+                indicesByMaterial[material] = []
+                materialOrder.append(material)
+            }
+            let key = (Int64(vi) << 42) | (Int64(ti + 1) << 21)
+                | Int64(ni + 1)
+            if let existing = dedup[key] {
+                indicesByMaterial[material]?.append(existing)
+                return
+            }
+            let id = UInt32(vertices.count)
+            vertices.append(SCNVector3(pos[vi * 3], pos[vi * 3 + 1],
+                                       pos[vi * 3 + 2]))
+            if ni >= 0, ni * 3 + 2 < nor.count {
+                normals.append(SCNVector3(nor[ni * 3], nor[ni * 3 + 1],
+                                          nor[ni * 3 + 2]))
+            } else {
+                normals.append(SCNVector3(0, 1, 0))
+            }
+            if ti >= 0, ti * 2 + 1 < uv.count {
+                uvs.append(CGPoint(x: CGFloat(uv[ti * 2]),
+                                   y: CGFloat(uv[ti * 2 + 1])))
+            } else {
+                uvs.append(.zero)
+            }
+            dedup[key] = id
+            indicesByMaterial[material]?.append(id)
+        }
+
+        func buildNode() -> SCNNode? {
+            let mats = materialOrder.filter {
+                (indicesByMaterial[$0]?.count ?? 0) >= 3
+            }
+            guard !mats.isEmpty else { return nil }
+            let elements = mats.map {
+                SCNGeometryElement(indices: indicesByMaterial[$0] ?? [],
+                                   primitiveType: .triangles)
+            }
+            let geo = SCNGeometry(
+                sources: [SCNGeometrySource(vertices: vertices),
+                          SCNGeometrySource(normals: normals),
+                          SCNGeometrySource(textureCoordinates: uvs)],
+                elements: elements)
+            geo.materials = mats.map { matName in
+                if materialNames.contains(matName)
+                    || PhysHD.texture(matName + "_albedo") != nil {
+                    return PhysHD.material(matName)
+                }
+                let fallback = SCNMaterial()
+                fallback.name = matName
+                fallback.lightingModel = .physicallyBased
+                fallback.diffuse.contents = UIColor(
+                    red: 0.55, green: 0.60, blue: 0.68, alpha: 1)
+                fallback.roughness.contents = CGFloat(0.45)
+                return fallback
+            }
+            let node = SCNNode(geometry: geo)
+            node.name = group
+            return node
+        }
+    }
+
+    private static func parseOBJ(url: URL, name: String) -> SCNNode? {
+        guard let text = try? String(contentsOf: url, encoding: .utf8)
+        else { return nil }
+        var pos: [Float] = []
+        var uv: [Float] = []
+        var nor: [Float] = []
+        var group = "default"
+        var material = "brushed_steel"
+        var order: [String] = []
+        var builders: [String: ObjGroupBuilder] = [:]
+        func builder() -> ObjGroupBuilder {
+            if let b = builders[group] { return b }
+            let b = ObjGroupBuilder(group: group)
+            builders[group] = b
+            order.append(group)
+            return b
+        }
+        for rawLine in text.split(separator: "\n",
+                                  omittingEmptySubsequences: true) {
+            let line = rawLine.trimmingCharacters(in: .whitespaces)
+            if line.hasPrefix("v ") {
+                let p = line.split(separator: " ")
+                if p.count >= 4, let x = Float(p[1]), let y = Float(p[2]),
+                   let z = Float(p[3]) {
+                    pos.append(contentsOf: [x, y, z])
+                }
+            } else if line.hasPrefix("vt ") {
+                let p = line.split(separator: " ")
+                if p.count >= 3, let u = Float(p[1]), let v = Float(p[2]) {
+                    uv.append(contentsOf: [u, v])
+                }
+            } else if line.hasPrefix("vn ") {
+                let p = line.split(separator: " ")
+                if p.count >= 4, let x = Float(p[1]), let y = Float(p[2]),
+                   let z = Float(p[3]) {
+                    nor.append(contentsOf: [x, y, z])
+                }
+            } else if line.hasPrefix("g ") {
+                group = String(line.dropFirst(2))
+                    .trimmingCharacters(in: .whitespaces)
+            } else if line.hasPrefix("usemtl ") {
+                material = String(line.dropFirst(7))
+                    .trimmingCharacters(in: .whitespaces)
+            } else if line.hasPrefix("f ") {
+                let p = line.split(separator: " ")
+                var corners: [(Int, Int, Int)] = []
+                for token in p.dropFirst() {
+                    let seg = token.split(
+                        separator: "/", omittingEmptySubsequences: false)
+                    func idx(_ i: Int, _ count: Int) -> Int {
+                        guard i < seg.count, let n = Int(seg[i]), n != 0
+                        else { return -1 }
+                        return n > 0 ? n - 1 : count + n
+                    }
+                    corners.append((idx(0, pos.count / 3),
+                                    idx(1, uv.count / 2),
+                                    idx(2, nor.count / 3)))
+                }
+                guard corners.count >= 3 else { continue }
+                let b = builder()
+                // 扇形三角化（资产为三角面，兼容多边形）
+                for i in 1..<(corners.count - 1) {
+                    for c in [corners[0], corners[i], corners[i + 1]] {
+                        b.addCorner(c, material: material,
+                                    pos: pos, uv: uv, nor: nor)
+                    }
+                }
+            }
+        }
+        let root = SCNNode()
+        root.name = name
+        var built = 0
+        for g in order {
+            if let node = builders[g]?.buildNode() {
+                root.addChildNode(node)
+                built += 1
+            }
+        }
+        return built > 0 ? root : nil
     }
 
     /// 按 group 名取子节点（动态件：needle/bob/slider_block 等）。
