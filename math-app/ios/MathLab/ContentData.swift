@@ -37,6 +37,16 @@ var explanation: String
 var moduleTitle: String = ""
 var figureSvg: String = ""
 var sourceKind: String = ""
+/// 来源标注：高考真题/原创/模拟题 + 年份省份
+var sourceLabel: String = ""
+/// 多选题全部正确下标（单选时只有一个）；旧数据回退 answerIndex
+var answerIndices: [Int] = []
+/// 搜索文本：题干+全部考点标签+模块名+同义词（导数/隐零点等可搜）
+var searchText: String = ""
+var isMulti: Bool { answerIndices.count > 1 }
+var answerSet: Set<Int> {
+    answerIndices.isEmpty ? [answerIndex] : Set(answerIndices)
+}
 }
 
 enum ContentData {

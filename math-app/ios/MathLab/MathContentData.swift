@@ -36,9 +36,13 @@ struct ContentSubPoint: Decodable, Identifiable, Hashable {
     var moduleName: String = ""
     var keywords: String = ""
     var fivePart: ContentFivePart = ContentFivePart()
+    /// 本考点练习题（真题优先、原创次之、模拟最后排序）
+    var practiceExampleIds: [String] = []
+    var practiceSourceSummary: String = ""
 
     enum CodingKeys: String, CodingKey {
         case id, moduleId, name, note, book, chapter, moduleName, keywords, fivePart
+        case practiceExampleIds, practiceSourceSummary
     }
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -51,6 +55,8 @@ struct ContentSubPoint: Decodable, Identifiable, Hashable {
         moduleName = (try? c.decodeIfPresent(String.self, forKey: .moduleName)) ?? nil ?? ""
         keywords = (try? c.decodeIfPresent(String.self, forKey: .keywords)) ?? nil ?? ""
         fivePart = (try? c.decodeIfPresent(ContentFivePart.self, forKey: .fivePart)) ?? nil ?? ContentFivePart()
+        practiceExampleIds = ((try? c.decodeIfPresent([String].self, forKey: .practiceExampleIds)) ?? nil) ?? []
+        practiceSourceSummary = (try? c.decodeIfPresent(String.self, forKey: .practiceSourceSummary)) ?? nil ?? ""
     }
     static func == (lhs: ContentSubPoint, rhs: ContentSubPoint) -> Bool { lhs.id == rhs.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
@@ -148,6 +154,47 @@ private struct ContentRoot: Decodable {
     }
 }
 
+/// 搜索同义词：导数体系互通（导数/导函数/切线/单调性/极值/隐零点），
+/// 其余高频词同理。数据侧关键词已注入同义词，此处再做查询侧展开，
+/// 双保险保证任一入口搜导数都有结果。
+enum MathSearch {
+    static let groups: [[String]] = [
+        ["导数", "导函数", "求导", "切线", "单调性", "极值", "隐零点",
+         "切线放缩", "极值点偏移"],
+        ["圆锥曲线", "圆锥", "椭圆", "双曲线", "抛物线", "离心率"],
+        ["外接球", "球心", "补形"],
+        ["内切球", "等体积法"],
+        ["二面角", "线面角", "异面直线", "法向量"],
+        ["数列", "等差数列", "等比数列", "裂项", "错位相减", "通项"],
+        ["概率", "条件概率", "贝叶斯", "二项分布", "正态分布"],
+        ["向量", "数量积", "投影"],
+        ["三角函数", "三角", "正弦", "余弦", "辅助角", "解三角形"],
+        ["不等式", "基本不等式"],
+        ["复数", "共轭复数"],
+        ["集合", "充分条件", "必要条件", "充要条件"],
+        ["统计", "回归方程", "独立性检验", "相关系数"],
+        ["立体几何", "三棱锥", "外接球", "内切球", "二面角"],
+        ["函数", "单调性", "奇偶性", "零点", "定义域", "值域"],
+    ]
+
+    static func expand(_ query: String) -> [String] {
+        let q = query.trimmingCharacters(in: .whitespaces).lowercased()
+        guard !q.isEmpty else { return [] }
+        var terms = [q]
+        for group in groups where group.contains(q) {
+            for w in group where !terms.contains(w) { terms.append(w) }
+        }
+        return terms
+    }
+
+    static func matches(_ text: String, query: String) -> Bool {
+        let terms = expand(query)
+        if terms.isEmpty { return true }
+        let hay = text.lowercased()
+        return terms.contains { hay.contains($0) }
+    }
+}
+
 enum MathContentStore {
     private static let root: ContentRoot? = load()
     private static func load() -> ContentRoot? {
@@ -171,7 +218,7 @@ enum MathContentStore {
         let q = query.trimmingCharacters(in: .whitespaces)
         guard !q.isEmpty else { return [] }
         return searchIndex.filter {
-            $0.title.contains(q) || $0.keywords.contains(q)
+            MathSearch.matches($0.title + " " + $0.keywords, query: q)
                 || $0.aliases.split(separator: " ").contains { String($0) == q }
         }
     }
@@ -203,7 +250,7 @@ struct CalculatorsView: View {
             VStack(alignment: .leading, spacing: 14) {
                 CapsuleSearchField(placeholder: "搜工具：外接球、离心率、裂项", text: $query)
                 let items = MathContentStore.calculators.filter {
-                    query.isEmpty || $0.title.contains(query) || $0.keywords.contains(query)
+                    MathSearch.matches($0.title + " " + $0.keywords, query: query)
                 }
                 Text("共 \(items.count) 个工具 · 公式、代入过程与结果一起看")
                     .font(.caption).foregroundStyle(.secondary)
@@ -243,8 +290,8 @@ struct ExamAnalysisView: View {
             VStack(alignment: .leading, spacing: 14) {
                 CapsuleSearchField(placeholder: "搜考场问法：隐零点、定点、二面角", text: $query)
                 let items = MathContentStore.examAnalysis.filter {
-                    query.isEmpty || $0.question.contains(query)
-                        || $0.topicTitle.contains(query) || $0.keywords.contains(query)
+                    MathSearch.matches($0.question + " " + $0.topicTitle
+                                       + " " + $0.keywords, query: query)
                 }
                 Text("共 \(items.count) 条考场解析 · 问法、回答、原理、易错、变式")
                     .font(.caption).foregroundStyle(.secondary)

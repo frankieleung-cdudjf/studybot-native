@@ -93,10 +93,8 @@ struct FunctionLabSections: View {
 
     private func matches(_ title: String, _ subtitle: String,
                          _ keywords: String = "") -> Bool {
-        let q = query.trimmingCharacters(in: .whitespaces).lowercased()
-        if q.isEmpty { return true }
-        return title.lowercased().contains(q) || subtitle.contains(q)
-            || keywords.contains(q)
+        return MathSearch.matches(title + " " + subtitle + " " + keywords,
+                                  query: query)
     }
 
     private var families: [FunctionTopic] {

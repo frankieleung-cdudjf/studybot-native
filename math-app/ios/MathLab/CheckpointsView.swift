@@ -114,9 +114,9 @@ struct CheckpointsView: View {
         if !q.isEmpty {
             let results = MathContentStore.subPoints.enumerated()
                 .filter {
-                    $0.element.name.contains(q)
-                        || $0.element.keywords.contains(q)
-                        || $0.element.moduleName.contains(q)
+                    MathSearch.matches($0.element.name + " "
+                                       + $0.element.keywords + " "
+                                       + $0.element.moduleName, query: q)
                 }
                 .sorted { (Self.bookRank($0.element.book),
                            Self.chapterRank($0.element.chapter), $0.offset)
@@ -206,7 +206,8 @@ struct CheckpointsView: View {
     private var formulaList: some View {
         let q = query.trimmingCharacters(in: .whitespaces)
         let items = MathContentStore.formulas.filter {
-            q.isEmpty || $0.name.contains(q) || $0.category.contains(q) || $0.keywords.contains(q)
+            MathSearch.matches($0.name + " " + $0.category + " "
+                               + $0.keywords, query: q)
         }
         if items.isEmpty {
             EmptyStateView(icon: "function", title: "没有找到公式", message: "换个关键词试试。")
@@ -259,8 +260,10 @@ struct CheckpointDetailView: View {
                     .padding(.vertical, 2)
                 }
                 .scrollClipDisabled()
-                section(title: "核心结论", icon: "target", lines: checkpoint.fivePart.core)
-                section(title: "推导过程", icon: "list.number", lines: checkpoint.fivePart.derivation)
+                section(title: "详细讲解 · 核心结论", icon: "target",
+                        lines: checkpoint.fivePart.core)
+                section(title: "详细讲解 · 推导过程", icon: "list.number",
+                        lines: checkpoint.fivePart.derivation)
                 VStack(alignment: .leading, spacing: 10) {
                     Label("形象图示", systemImage: "photo.on.rectangle.angled")
                         .font(.headline).foregroundStyle(Theme.violet)
@@ -274,13 +277,19 @@ struct CheckpointDetailView: View {
                 }
                 .mathCard()
                 VStack(alignment: .leading, spacing: 10) {
-                    Label("对应例题", systemImage: "pencil.and.list.clipboard")
+                    Label("例题主导 · 原创讲解例题",
+                          systemImage: "pencil.and.list.clipboard")
                         .font(.headline).foregroundStyle(Theme.violet)
                     MathText(text: MathDataStore.display(checkpoint.fivePart.example.question), size: 17)
                     if showAnswer {
                         Divider()
-                        ForEach(Array(checkpoint.fivePart.example.solution.enumerated()), id: \.offset) { _, line in
-                            MathText(text: MathDataStore.display(line), size: 16, color: Theme.mint)
+                        Text("详细解答（按做题习惯分步）")
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(Theme.violet)
+                        ForEach(Array(checkpoint.fivePart.example.solution.enumerated()), id: \.offset) { idx, line in
+                            MathText(text: "第\(idx + 1)步："
+                                     + MathDataStore.display(line),
+                                     size: 16, color: Theme.mint)
                         }
                         if !checkpoint.fivePart.example.comment.isEmpty {
                             MathText(text: MathDataStore.display(checkpoint.fivePart.example.comment),
@@ -303,6 +312,7 @@ struct CheckpointDetailView: View {
                 .mathCard()
                 section(title: "易错提醒", icon: "exclamationmark.triangle",
                         lines: checkpoint.fivePart.pitfalls)
+                practiceSection
             }
             .padding(16)
         }
@@ -314,6 +324,36 @@ struct CheckpointDetailView: View {
             ToolbarItem(placement: .topBarTrailing) {
                 StarButton(isFavorite: store.favoriteCheckpoints.contains(checkpoint.id)) {
                     store.toggleCheckpointFavorite(checkpoint.id)
+                }
+            }
+        }
+    }
+
+    /// 练习题：真题优先、原创次之、模拟最后；逐题标注来源，
+    /// 提交作答后展开答案与解析（QuestionCard 内置揭晓）。
+    @ViewBuilder
+    private var practiceSection: some View {
+        let ids = checkpoint.practiceExampleIds
+        let shown = ids.prefix(6).compactMap {
+            MathDataStore.questionsById[$0]
+        }
+        if !shown.isEmpty {
+            VStack(alignment: .leading, spacing: 12) {
+                Label("练习题 · 提交后展开答案",
+                      systemImage: "checkmark.seal")
+                    .font(.headline).foregroundStyle(Theme.violet)
+                if !checkpoint.practiceSourceSummary.isEmpty {
+                    Text(checkpoint.practiceSourceSummary)
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                ForEach(shown) { question in
+                    QuestionCard(question: question)
+                }
+                if ids.count > shown.count {
+                    Text("本考点共 \(ids.count) 道练习题，已按真题优先展示前 "
+                         + "\(shown.count) 道；其余在题库 Tab 搜「"
+                         + checkpoint.name + "」继续练。")
+                        .font(.caption).foregroundStyle(.secondary)
                 }
             }
         }

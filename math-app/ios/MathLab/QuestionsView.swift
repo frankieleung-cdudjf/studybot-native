@@ -25,8 +25,9 @@ struct QuestionsView: View {
         let q = query.trimmingCharacters(in: .whitespaces)
         return allQuestions.filter {
             (category == "全部" || $0.category == category)
-                && (q.isEmpty || $0.stem.contains(q)
-                    || $0.moduleTitle.contains(q) || $0.category.contains(q))
+                && MathSearch.matches($0.searchText + " " + $0.stem + " "
+                                      + $0.moduleTitle + " " + $0.category,
+                                      query: q)
         }
     }
 
@@ -42,7 +43,7 @@ struct QuestionsView: View {
                     statCard(title: "答对", value: "\(store.correctCount)", gradient: 5)
                     statCard(title: "错题本", value: "\(store.wrongQuestions.count)", gradient: 4)
                 }
-                CapsuleSearchField(placeholder: "搜题目：零点、切线、离心率",
+                CapsuleSearchField(placeholder: "搜题目：导数、隐零点、外接球",
                                    text: $query)
                 ChipRow(options: categories, selection: $category)
                 Text("共 \(filtered.count) 题 · 提交后才显示答案与解析")
@@ -83,7 +84,8 @@ struct QuestionsView: View {
 
 struct QuestionCard: View {
     var question: QuizQuestion
-    @State private var selected: Int? = nil
+    @State private var selected: Set<Int> = []
+    private var isCorrect: Bool { selected == question.answerSet }
     @State private var submitted = false
     @EnvironmentObject private var store: DataStore
 
@@ -93,6 +95,9 @@ struct QuestionCard: View {
                 TagChip(text: question.category)
                 if !question.moduleTitle.isEmpty {
                     TagChip(text: question.moduleTitle, tint: Theme.cyan)
+                }
+                if question.isMulti {
+                    TagChip(text: "多选题 · 选全才得分", tint: Theme.violet)
                 }
                 if store.wrongQuestions.contains(question.id) {
                     TagChip(text: "错题本", tint: Theme.amber)
@@ -104,14 +109,24 @@ struct QuestionCard: View {
                     .frame(height: 190)
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
             }
-            if !question.sourceKind.isEmpty {
+            if !question.sourceLabel.isEmpty {
+                TagChip(text: question.sourceLabel, tint: Theme.mint)
+            } else if !question.sourceKind.isEmpty {
                 TagChip(text: question.sourceKind, tint: Theme.mint)
             }
             ForEach(Array(question.options.enumerated()), id: \.offset) { index, option in
                 Button {
                     if !submitted {
                         withAnimation(.spring(response: 0.35, dampingFraction: 0.72)) {
-                            selected = index
+                            if question.isMulti {
+                                if selected.contains(index) {
+                                    selected.remove(index)
+                                } else {
+                                    selected.insert(index)
+                                }
+                            } else {
+                                selected = [index]
+                            }
                         }
                     }
                 } label: {
@@ -123,10 +138,10 @@ struct QuestionCard: View {
                             .foregroundStyle(.white)
                         MathText(text: option, size: 16)
                         Spacer()
-                        if submitted && index == question.answerIndex {
+                        if submitted && question.answerSet.contains(index) {
                             Image(systemName: "checkmark.circle.fill")
                                 .foregroundStyle(Theme.mint)
-                        } else if submitted && index == selected {
+                        } else if submitted && selected.contains(index) {
                             Image(systemName: "xmark.circle.fill")
                                 .foregroundStyle(Color.red)
                         }
@@ -136,18 +151,17 @@ struct QuestionCard: View {
                     .background(optionBackground(index),
                                 in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                     .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
-                        .stroke(selected == index ? Theme.violet : Theme.cardStroke,
-                                lineWidth: selected == index ? 2 : 1))
+                        .stroke(selected.contains(index) ? Theme.violet : Theme.cardStroke,
+                                lineWidth: selected.contains(index) ? 2 : 1))
                 }
                 .buttonStyle(PressableStyle(scale: 0.98))
                 .disabled(submitted)
             }
             if submitted {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(selected == question.answerIndex ? "答对了" : "答错了，已加入错题本")
+                    Text(isCorrect ? "答对了" : "答错了，已加入错题本")
                         .font(.subheadline.weight(.bold))
-                        .foregroundStyle(selected == question.answerIndex
-                                         ? Theme.mint : Color.red)
+                        .foregroundStyle(isCorrect ? Theme.mint : Color.red)
                     MathText(text: question.explanation, size: 15)
                 }
                 .padding(12)
@@ -156,7 +170,7 @@ struct QuestionCard: View {
                             in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                 Button {
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-                        selected = nil
+                        selected = []
                         submitted = false
                     }
                 } label: {
@@ -169,24 +183,24 @@ struct QuestionCard: View {
                 .foregroundStyle(Theme.violet)
             } else {
                 Button {
-                    guard let selected else { return }
+                    guard !selected.isEmpty else { return }
                     withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
                         submitted = true
                     }
                     store.recordAnswer(questionID: question.id,
-                                       correct: selected == question.answerIndex)
+                                       correct: isCorrect)
                 } label: {
-                    Text("提交")
+                    Text(question.isMulti ? "提交（多选选全才得分）" : "提交")
                         .font(.headline)
                         .foregroundStyle(.white)
                         .frame(maxWidth: .infinity, minHeight: 48)
-                        .background(selected == nil
+                        .background(selected.isEmpty
                                     ? AnyShapeStyle(Color.gray.opacity(0.5))
                                     : AnyShapeStyle(Theme.heroGradient),
                                     in: Capsule())
                 }
                 .buttonStyle(PressableStyle())
-                .disabled(selected == nil)
+                .disabled(selected.isEmpty)
             }
         }
         .mathCard()
@@ -202,14 +216,14 @@ struct QuestionCard: View {
     }
 
     private func optionBadgeColor(_ index: Int) -> Color {
-        if submitted && index == question.answerIndex { return Theme.mint }
-        if submitted && index == selected { return Color.red }
-        return selected == index ? Theme.violet : Color.gray.opacity(0.55)
+        if submitted && question.answerSet.contains(index) { return Theme.mint }
+        if submitted && selected.contains(index) { return Color.red }
+        return selected.contains(index) ? Theme.violet : Color.gray.opacity(0.55)
     }
 
     private func optionBackground(_ index: Int) -> Color {
-        if submitted && index == question.answerIndex { return Theme.mint.opacity(0.12) }
-        if submitted && index == selected { return Color.red.opacity(0.10) }
-        return selected == index ? Theme.violet.opacity(0.10) : Theme.card
+        if submitted && question.answerSet.contains(index) { return Theme.mint.opacity(0.12) }
+        if submitted && selected.contains(index) { return Color.red.opacity(0.10) }
+        return selected.contains(index) ? Theme.violet.opacity(0.10) : Theme.card
     }
 }

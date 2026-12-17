@@ -418,12 +418,19 @@ struct MathExample: Decodable, Identifiable, Hashable {
     var checkpointTags: [String] = []
     var figureSvg: String = ""
     var sourceKind: String = ""
+    var answerIndices: [Int] = []
 
     enum CodingKeys: String, CodingKey {
         case id, type, moduleRef, stem, options, answerIndex, explanation
-        case checkpointTags, figureSvg, source
+        case checkpointTags, figureSvg, source, answerIndices
     }
-    struct Source: Decodable { var kind: String = "" }
+    struct Source: Decodable {
+        var kind: String = ""
+        var year: Int?
+        var province: String = ""
+    }
+    var sourceLabel: String = ""
+
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -437,12 +444,23 @@ struct MathExample: Decodable, Identifiable, Hashable {
         checkpointTags = decodeFlexStrings(c, .checkpointTags)
         figureSvg = (try? c.decodeIfPresent(String.self, forKey: .figureSvg)) ?? nil ?? ""
         sourceKind = ((try? c.decodeIfPresent(Source.self, forKey: .source)) ?? nil)?.kind ?? ""
+        if let src = (try? c.decodeIfPresent(Source.self, forKey: .source)) ?? nil {
+            let parts = [src.kind,
+                         src.year.map { String($0) } ?? "",
+                         src.province].filter { !$0.isEmpty }
+            sourceLabel = parts.joined(separator: " · ")
+        }
+        answerIndices = (try? c.decodeIfPresent([Int].self, forKey: .answerIndices)) ?? nil ?? []
+        if answerIndices.isEmpty && answerIndex >= 0 {
+            answerIndices = [answerIndex]
+        }
     }
 
     /// 可安全点选判分的题：题干非空、选项>=2、答案下标在范围内
     var isUsableChoice: Bool {
         !id.isEmpty && !stem.isEmpty && options.count >= 2
-            && answerIndex >= 0 && answerIndex < options.count
+            && !answerIndices.isEmpty
+            && answerIndices.allSatisfy { $0 >= 0 && $0 < options.count }
     }
 }
 
@@ -581,8 +599,8 @@ enum MathDataStore {
         let q = query.trimmingCharacters(in: .whitespaces).lowercased()
         guard !q.isEmpty else { return [] }
         return ((lab?.allTopics ?? []) + extraTopics).filter {
-            $0.title.lowercased().contains(q) || $0.subtitle.contains(q)
-                || $0.keywords.contains(q)
+            MathSearch.matches($0.title + " " + $0.subtitle + " "
+                               + $0.keywords, query: q)
         }
     }
 
@@ -593,10 +611,9 @@ enum MathDataStore {
         return mustKnowGroups.flatMap { group in
             group.topics
                 .filter {
-                    $0.title.lowercased().contains(q)
-                        || $0.subtitle.contains(q)
-                        || $0.keywords.contains(q)
-                        || group.title.contains(q)
+                    MathSearch.matches($0.title + " " + $0.subtitle + " "
+                                       + $0.keywords + " " + group.title,
+                                       query: q)
                 }
                 .map { MustKnowHit(groupTitle: group.title, topic: $0) }
         }
@@ -615,10 +632,21 @@ enum MathDataStore {
                 moduleTitle: topic(id: example.moduleRef)?.title
                     ?? MathContentStore.subPoint(id: example.moduleRef)?.moduleName ?? "",
                 figureSvg: example.figureSvg,
-                sourceKind: example.sourceKind)
+                sourceKind: example.sourceKind,
+                sourceLabel: example.sourceLabel,
+                answerIndices: example.answerIndices,
+                searchText: example.stem + " "
+                    + example.checkpointTags.joined(separator: " ") + " "
+                    + (MathContentStore.subPoint(id: example.moduleRef)
+                        .map { $0.moduleName + " " + $0.keywords } ?? ""))
         }
         return converted.isEmpty ? ContentData.questions : converted
     }
+
+    /// 考点详情练习题按 id 取题（缓存，避免逐卡重转全题库）
+    static let questionsById: [String: QuizQuestion] =
+        Dictionary(questions.map { ($0.id, $0) },
+                   uniquingKeysWith: { first, _ in first })
 
     static func questions(forModuleRef ref: String) -> [QuizQuestion] {
         let refs = exampleModuleRef
@@ -665,13 +693,145 @@ enum MathDataStore {
 
     // MARK: 公式文本安全显示
     /// 数据文本交给 MathText 做教材规范排版（横杠分数、根号全覆盖、
-    /// 上下标、向量箭头、希腊字母）；这里只剥 $ 定界符并规范
-    /// 全角不等号与导数撇号，保证 $ 乱码永不外露。
+    /// 上下标、向量箭头、希腊字母）；集成线B×E：E 的 sanitize
+    /// 全量净化 LaTeX 残留，B 的全角不等号与导数撇号规范叠加，
+    /// 保证 $ 乱码永不外露、根号横线覆盖被开方数。
     static func display(_ raw: String) -> String {
-        raw.replacingOccurrences(of: "$", with: "")
+        sanitize(Array(raw))
             .replacingOccurrences(of: "＜", with: "<")
             .replacingOccurrences(of: "＞", with: ">")
             .replacingOccurrences(of: "f'", with: "f′")
             .replacingOccurrences(of: "y'", with: "y′")
+    }
+
+    private static let commandMap: [String: String] = [
+        "ne": "≠", "neq": "≠", "le": "≤", "leq": "≤", "ge": "≥", "geq": "≥",
+        "pi": "π", "alpha": "α", "beta": "β", "omega": "ω", "varphi": "φ",
+        "phi": "φ", "theta": "θ", "Delta": "Δ", "delta": "δ",
+        "sin": "sin", "cos": "cos", "tan": "tan", "log": "log", "ln": "ln",
+        "cdot": "·", "times": "·", "pm": "±", "mp": "∓",
+        "infty": "∞", "Rightarrow": "⇒", "rightarrow": "→", "to": "→",
+        "sum": "Σ", "in": "∈", "notin": "∉", "cup": "∪", "cap": "∩",
+        "subset": "⊂", "subseteq": "⊆", "perp": "⊥", "parallel": "∥",
+        "angle": "∠", "triangle": "△", "approx": "≈", "equiv": "≡",
+        "left": "", "right": "", "displaystyle": "", "quad": " ",
+        "qquad": "  ", "limits": "", "iff": "⇔", "forall": "∀",
+        "exists": "∃", "min": "min", "max": "max",
+        "emptyset": "∅", "varnothing": "∅", "mid": "|",
+        "overline": "", "bar": "", "vec": "", "hat": "", "widehat": "",
+        "sqrt": "√", "log2": "log₂",
+    ]
+
+    private static func sanitize(_ chars: [Character]) -> String {
+        var out = ""
+        var i = 0
+        while i < chars.count {
+            let ch = chars[i]
+            if ch == "$" { i += 1; continue }  // $ 残留永不外露
+            if ch == "\\" {
+                // \frac{..}{..} 保留给 MathText（组内继续净化）
+                if match(chars, i, "\\frac{") || match(chars, i, "\\dfrac{") {
+                    out += "\\frac{"
+                    i += match(chars, i, "\\dfrac{") ? 7 : 6
+                    let (num, afterNum) = readGroup(chars, i)
+                    out += sanitize(num) + "}{"
+                    i = afterNum
+                    if i < chars.count, chars[i] == "{" {
+                        let (den, afterDen) = readGroup(chars, i + 1)
+                        out += sanitize(den)
+                        i = afterDen
+                    }
+                    out += "}"
+                    continue
+                }
+                if match(chars, i, "\\sqrt{") {
+                    let (inner, after) = readGroup(chars, i + 6)
+                    out += "\\sqrt{" + sanitize(inner) + "}"
+                    i = after
+                    continue
+                }
+                if match(chars, i, "\\text{") {
+                    let (inner, after) = readGroup(chars, i + 6)
+                    out += sanitize(inner)
+                    i = after
+                    continue
+                }
+                if match(chars, i, "\\begin{") || match(chars, i, "\\end{") {
+                    let start = match(chars, i, "\\begin{") ? i + 7 : i + 5
+                    let (_, after) = readGroup(chars, start)
+                    i = after
+                    continue
+                }
+                // 普通命令 \word
+                var j = i + 1
+                var word = ""
+                while j < chars.count, chars[j].isLetter {
+                    word.append(chars[j]); j += 1
+                }
+                if word.isEmpty {
+                    // "\ "、"\\" 等：转空格
+                    out += " "
+                    i = min(j + 1, chars.count)
+                } else {
+                    out += commandMap[word] ?? word
+                    i = j
+                }
+                continue
+            }
+            if ch == "^" || ch == "_" {
+                // x^{..} / x_{..}：去掉花括号保留内容；单字上标原样保留
+                if i + 1 < chars.count, chars[i + 1] == "{" {
+                    let (inner, after) = readGroup(chars, i + 2)
+                    out.append(ch)
+                    out += sanitize(inner)
+                    i = after
+                    continue
+                }
+                out.append(ch); i += 1; continue
+            }
+            if ch == "{" {
+                // 集合记号 {1，2}、{x | p(x)} 须上屏：转全宽花括号；
+                // 空组/单符号组是公式残余分组，剥离不显示。
+                let (inner, after) = readGroup(chars, i + 1)
+                let innerText = String(inner)
+                if innerText.isEmpty || innerText.count == 1
+                    && "+-−".contains(innerText) {
+                    i = after; continue
+                }
+                out += "｛" + sanitize(inner) + "｝"
+                i = after; continue
+            }
+            if ch == "}" {
+                i += 1; continue   // 残余右花括号不显示
+            }
+            out.append(ch); i += 1
+        }
+        return out
+    }
+
+    private static func match(_ chars: [Character], _ i: Int, _ pat: String) -> Bool {
+        let p = Array(pat)
+        guard i + p.count <= chars.count else { return false }
+        for k in 0..<p.count where chars[i + k] != p[k] { return false }
+        return true
+    }
+
+    /// 从 start（"{" 之后）读到配对 "}"，返回组内字符与 "}" 之后下标
+    private static func readGroup(_ chars: [Character],
+                                  _ start: Int) -> ([Character], Int) {
+        var depth = 1
+        var i = start
+        var inner: [Character] = []
+        while i < chars.count {
+            let ch = chars[i]
+            if ch == "{" { depth += 1 }
+            if ch == "}" {
+                depth -= 1
+                if depth == 0 { return (inner, i + 1) }
+            }
+            inner.append(ch)
+            i += 1
+        }
+        return (inner, i)
     }
 }
