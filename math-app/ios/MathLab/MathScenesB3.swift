@@ -139,7 +139,7 @@ extension MathScenesB {
                 let an = p.a * pow(p.b, Double(n - 1))
                 return ["a₁ = \(fmt(p.a))，q = \(fmt(p.b))，a\(n) ≈ \(fmt(an))",
                         abs(p.b - 1) < 0.01 ? "q = 1：Sₙ = na₁"
-                            : "Sₙ = \\frac{a₁(1-qⁿ)}{1-q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
+                            : "Sₙ = \\frac{a₁(1−qⁿ)}{1−q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
             })
         d["seq-sum-methods"] = SceneSpec(
             build: { p, o in
@@ -448,9 +448,9 @@ extension MathScenesB {
                                           Vec3(splitX, -1.5 + halfChord, 0),
                                           hex: Math3D.roseHex, dashed: false,
                                           radius: 0.045))
-                root.addChildNode(SB.label("√(ab)", Vec3(splitX + 0.75, -1.5 + halfChord / 2, 0),
+                root.addChildNode(SB.label("\\sqrt{ab}", Vec3(splitX + 0.75, -1.5 + halfChord / 2, 0),
                                            o, hex: Math3D.roseHex))
-                root.addChildNode(SB.label("半径 (a+b)/2", Vec3(-0.4, radius - 0.9, 0),
+                root.addChildNode(SB.label("半径 ½(a+b)", Vec3(-0.4, radius - 0.9, 0),
                                            o, hex: Math3D.cyanHex))
                 if abs(a - b) < 0.15 {
                     root.addChildNode(SB.label("a=b 取等", Vec3(-0.4, -2.5, 0), o,
@@ -459,7 +459,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["a = \(fmt(p.a))，b = \(fmt(p.b))，\\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ √(ab) = \(fmt(sqrt(max(p.a * p.b, 0))))",
+                ["a = \(fmt(p.a))，b = \(fmt(p.b))，\\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ \\sqrt{ab} = \(fmt(sqrt(max(p.a * p.b, 0))))",
                  "一正二定三相等，a = b 时取等"]
             })
         d["mk-ineq-one-substitution"] = SceneSpec(
@@ -878,7 +878,7 @@ extension MathScenesB {
                 root.addChildNode(SB.line(Vec3(-4.4, -2.9, 0), Vec3(4.4, -2.9, 0),
                                           hex: Math3D.mintHex, dashed: false,
                                           radius: 0.035))
-                root.addChildNode(SB.label("|z-z₀|=r 是圆", Vec3(0, 3.15, 0), o,
+                root.addChildNode(SB.label("|z−z₀|=r 是圆", Vec3(0, 3.15, 0), o,
                                            hex: Math3D.violetHex))
                 root.addChildNode(SB.label("等距轨迹是中垂线", Vec3(0, -3.45, 0), o,
                                            hex: Math3D.mintHex))
@@ -886,7 +886,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["轨迹圆半径 r = \(fmt(p.a))，圆心实部 \(fmt(p.b))",
-                 "|z - z₀| = r 圆；|z - z₁| = |z - z₂| 中垂线"]
+                 "|z − z₀| = r 圆；|z − z₁| = |z − z₂| 中垂线"]
             })
         d["mk-complex-equation"] = SceneSpec(
             build: { p, o in
@@ -1052,7 +1052,7 @@ extension MathScenesB {
                 let rel = p.a > sum ? "外离" : (abs(p.a - sum) < 0.05 ? "外切"
                     : (p.a > diff ? "相交" : (abs(p.a - diff) < 0.05 ? "内切" : "内含")))
                 return ["圆心距 d = \(fmt(p.a))，r = \(fmt(p.b))，R = \(fmt(p.c))：\(rel)",
-                        "比较 d 与 R + r、|R - r|"]
+                        "比较 d 与 R + r、|R − r|"]
             })
         d["mk-geo-symmetry-shortest"] = SceneSpec(
             build: { p, o in
@@ -1327,7 +1327,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["递推系数 p = \(fmt(p.a))，常数 q = \(fmt(p.b))，项数 \(Int(SB.clamp(p.c.rounded(), 1, 12)))",
-                 "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \\frac{q}{p-1}"]
+                 "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \\frac{q}{p−1}"]
             })
         d["mk-seq-staggered-subtraction"] = SceneSpec(
             build: { p, o in
@@ -1353,7 +1353,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["公比 q = \(fmt(p.a))，项数 \(Int(SB.clamp(p.b.rounded(), 1, 10)))，公差 d = \(fmt(p.c))",
-                 "错位相减：S - qS 化为等比求和"]
+                 "错位相减：S − qS 化为等比求和"]
             })
         return d
     }
@@ -1534,7 +1534,7 @@ extension MathScenesB {
             readouts: { p in
                 ["夹角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a)
                     + "，|b| = \(fmt(p.b))",
-                 "a·b = \\frac{1}{4}(|a+b|² - |a-b|²)，数量积化模长"]
+                 "a·b = \\frac{1}{4}(|a+b|² − |a−b|²)，数量积化模长"]
             })
         d["mk-vec-projection-dot"] = SceneSpec(
             build: { p, o in

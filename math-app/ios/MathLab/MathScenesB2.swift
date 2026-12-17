@@ -449,7 +449,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["动点参数 t = \(fmt(p.a))，P(\(fmt(3 * cos(p.a))), \(fmt(1.8 * sin(p.a))))",
-                 "轨迹方程：直接法/定义法/相关点法/参数法，消参得方程"]
+                 "轨迹方程：直接法、定义法、相关点法、参数法，消参得方程"]
             })
         d["conic-eccentricity"] = SceneSpec(
             build: { p, o in
@@ -582,7 +582,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["直三棱柱：高 h = \(fmt(p.a))，底边 \(fmt(p.b))",
-                 "体积 V = S底·h，侧棱垂直底面、侧面为矩形"]
+                 "体积 V = S_{底}·h，侧棱垂直底面、侧面为矩形"]
             })
         d["solid-pyramid"] = SceneSpec(
             build: { p, o in
@@ -607,7 +607,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["正四棱锥：高 h = \(fmt(p.a))，底边 \(fmt(p.b))",
-                 "体积 V = \\frac{1}{3}S底h，斜高与高、边心距成直角三角形"]
+                 "体积 V = \\frac{1}{3}S_{底}h，斜高与高、边心距成直角三角形"]
             })
         d["solid-frustum"] = SceneSpec(
             build: { p, o in
@@ -632,7 +632,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["棱台高 h = \(fmt(p.a))，上下底面相似",
-                 "体积 V = \\frac{1}{3}h(S上 + S下 + √(S上S下))，还原成棱锥是常用法"]
+                 "体积 V = \\frac{1}{3}h(S上 + S下 + \\sqrt{S上S下})，还原成棱锥是常用法"]
             })
         d["solid-cylinder"] = SceneSpec(
             build: { p, o in
@@ -759,7 +759,7 @@ extension MathScenesB {
             readouts: { p in
                 let sectionR = sqrt(max(p.a * p.a - p.b * p.b, 0))
                 return ["球半径 R = \(fmt(p.a))，截面距 d = \(fmt(p.b))",
-                        "截面圆半径 r = √(R²-d²) ≈ \(fmt(sectionR))",
+                        "截面圆半径 r = \\sqrt{R²−d²} ≈ \(fmt(sectionR))",
                         "表面积 4πR²，体积 \\frac{4}{3}πR³"]
             })
         d["solid-composite"] = SceneSpec(
@@ -1004,7 +1004,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["侧棱垂直底面型，特征边长 a = \(fmt(p.a))",
-                 "PA 为高，体积 = \\frac{1}{3}S底·PA，可补直三棱柱求外接球"]
+                 "PA 为高，体积 = \\frac{1}{3}S_{底}·PA，可补直三棱柱求外接球"]
             })
         return d
     }
@@ -1242,7 +1242,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["正棱锥型：设球心在高线上，列 R² = r底² + (h - R)²",
+                ["正棱锥型：设球心在高线上，列 R² = r底² + (h − R)²",
                  "球心定位法：到顶点与底面顶点等距列方程"]
             })
         d["circ-corner"] = SceneSpec(
@@ -1264,7 +1264,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["墙角型：2R = √(a² + b² + c²)（补形体对角线）",
+                ["墙角型：2R = \\sqrt{a² + b² + c²}（补形体对角线）",
                  "三侧棱两两垂直是补形信号"]
             })
         return d
@@ -1365,7 +1365,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["圆锥/圆柱型：球心在轴线上，轴截面里定位",
+                ["圆锥、圆柱型：球心在轴线上，轴截面里定位",
                  "圆柱 R² = r² + (\\frac{h}{2})²"]
             })
         return d
@@ -1393,7 +1393,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["等体积法：V = \\frac{1}{3}r·S表，r = \\frac{3V}{S表}",
+                ["等体积法：V = \\frac{1}{3}r·S_{表}，r = \\frac{3V}{S_{表}}",
                  "球心到各面距离都等于 r"]
             })
         d["insc-regular-tetra"] = SceneSpec(
@@ -1438,7 +1438,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["正棱锥内切球：轴截面三角形内切圆半径即 r",
-                 "或用等体积法 r = \\frac{3V}{S表}"]
+                 "或用等体积法 r = \\frac{3V}{S_{表}}"]
             })
         d["insc-cone"] = SceneSpec(
             build: { p, o in
@@ -1704,7 +1704,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["点线距离只用投影：d = √(|AP|² - (AP·e)²)，e 为单位方向向量",
+                ["点线距离只用投影：d = \\sqrt{|AP|² − (AP·e)²}，e 为单位方向向量",
                  "先投影再勾股，课本工具足够"]
             })
         d["coord-skew"] = SceneSpec(

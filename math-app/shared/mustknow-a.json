@@ -160,7 +160,7 @@
               {
                 "name": "θ",
                 "min": 0,
-                "max": 3.142,
+                "max": 3.1416,
                 "step": 0.01,
                 "default": 0,
                 "meaning": "两个向量的夹角（弧度）"
@@ -335,7 +335,7 @@
             ],
             "formulas": [
               "0<b<a,\\ m>0\\Rightarrow\\frac{b}{a}<\\frac{b+m}{a+m}<1",
-              "\\frac{b+m}{a+m}-\\frac{b}{a}=\\frac{m(a-b)}{a(a+m)}"
+              "\\frac{b+m}{a+m}-\\frac{b}{a}=\\frac{m(a−b)}{a(a+m)}"
             ],
             "pitfalls": [
               "只记得加糖更甜，遇到假分数仍判变大",
@@ -467,8 +467,8 @@
               "三角不等式给出下界或上界，取等条件决定最值点位置"
             ],
             "formulas": [
-              "|x-a|+|x-b|\\geq|a-b|",
-              "\\big||x-a|-|x-b|\\big|\\leq|a-b|"
+              "|x−a|+|x−b|\\geq|a−b|",
+              "\\big||x−a|-|x−b|\\big|\\leq|a−b|"
             ],
             "pitfalls": [
               "分段时区间端点重复或遗漏，解集端点开闭写错",
@@ -657,7 +657,7 @@
               "参数等于临界值的情形必须单独交代，常常对应空集或单点集"
             ],
             "formulas": [
-              "(x-1)(x-a)<0",
+              "(x−1)(x−a)<0",
               "ax^{2}+bx+c>0\\quad(a\\neq0)"
             ],
             "pitfalls": [
@@ -1071,9 +1071,9 @@
               "共轭复数实部相同、虚部互为相反数，和为两倍实部，积为模的平方"
             ],
             "formulas": [
-              "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
-              "\\frac{a+bi}{c+di}=\\frac{(a+bi)(c-di)}{c^{2}+d^{2}}",
-              "i^{2}=-1"
+              "(a+bi)(c+di)=(ac−bd)+(ad+bc)i",
+              "\\frac{a+bi}{c+di}=\\frac{(a+bi)(c−di)}{c^{2}+d^{2}}",
+              "i^{2}=−1"
             ],
             "pitfalls": [
               "展开乘法时忘记虚数单位平方变负一，符号出错",
@@ -1139,8 +1139,8 @@
               "设复数为实部加虚部的形式代入，可把模方程化为直角坐标方程"
             ],
             "formulas": [
-              "|z-z_{0}|=r\\Rightarrow\\text{以}\\ z_{0}\\ \\text{对应点为圆心、}\\ r\\ \\text{为半径的圆}",
-              "|z-z_{1}|=|z-z_{2}|\\Rightarrow z\\ \\text{的轨迹是两定点连线的垂直平分线}"
+              "|z−z_{0}|=r\\Rightarrow\\text{以}\\ z_{0}\\ \\text{对应点为圆心、}\\ r\\ \\text{为半径的圆}",
+              "|z−z_{1}|=|z−z_{2}|\\Rightarrow z\\ \\text{的轨迹是两定点连线的垂直平分线}"
             ],
             "pitfalls": [
               "圆心坐标的虚部符号写反，差式中减号要整体对应",
@@ -1207,7 +1207,7 @@
             ],
             "formulas": [
               "a+bi=c+di\\Leftrightarrow a=c\\ \\text{且}\\ b=d\\quad(a,b,c,d\\in\\mathbb{R})",
-              "z^{2}=-1\\Rightarrow z=i\\ \\text{或}\\ z=-i"
+              "z^{2}=−1\\Rightarrow z=i\\ \\text{或}\\ z=−i"
             ],
             "pitfalls": [
               "设元后把实部虚部当作复数处理，未声明为实数",
@@ -1247,9 +1247,9 @@
               {
                 "name": "α",
                 "min": 0,
-                "max": 3.142,
+                "max": 3.1416,
                 "step": 0.01,
-                "default": 0.785,
+                "default": 0.7854,
                 "meaning": "倾斜角（弧度）"
               }
             ],
@@ -1274,7 +1274,7 @@
             "formulas": [
               "k=\\tan\\alpha\\quad\\left(\\alpha\\neq\\frac{\\pi}{2}\\right)",
               "k=\\frac{y_{2}-y_{1}}{x_{2}-x_{1}}\\quad(x_{1}\\neq x_{2})",
-              "y-y_{0}=k(x-x_{0})"
+              "y−y_{0}=k(x−x_{0})"
             ],
             "pitfalls": [
               "设直线方程时漏掉斜率不存在的竖直情形",
@@ -1340,7 +1340,7 @@
             ],
             "formulas": [
               "l_{1}\\parallel l_{2}\\Leftrightarrow k_{1}=k_{2}\\ \\text{且}\\ b_{1}\\neq b_{2}",
-              "l_{1}\\perp l_{2}\\Leftrightarrow k_{1}k_{2}=-1",
+              "l_{1}\\perp l_{2}\\Leftrightarrow k_{1}k_{2}=−1",
               "d=\\frac{|Ax_{0}+By_{0}+C|}{\\sqrt{A^{2}+B^{2}}}"
             ],
             "pitfalls": [
@@ -1546,8 +1546,8 @@
             ],
             "formulas": [
               "d>R+r\\Rightarrow\\text{外离},\\quad d=R+r\\Rightarrow\\text{外切}",
-              "|R-r|<d<R+r\\Rightarrow\\text{相交}",
-              "d=|R-r|\\Rightarrow\\text{内切},\\quad d<|R-r|\\Rightarrow\\text{内含}"
+              "|R−r|<d<R+r\\Rightarrow\\text{相交}",
+              "d=|R−r|\\Rightarrow\\text{内切},\\quad d<|R−r|\\Rightarrow\\text{内含}"
             ],
             "pitfalls": [
               "只比较圆心距与半径和，忘记内切与内含的半径差",
@@ -1662,8 +1662,8 @@
               "求轨迹方程最后要检查范围，挖去或补上特殊点并注明"
             ],
             "formulas": [
-              "\\sqrt{(x-a)^{2}+y^{2}}=|x+a|\\Rightarrow y^{2}=4ax\\quad(a>0)",
-              "(x-a)^{2}+(y-b)^{2}=r^{2}"
+              "\\sqrt{(x−a)^{2}+y^{2}}=|x+a|\\Rightarrow y^{2}=4ax\\quad(a>0)",
+              "(x−a)^{2}+(y−b)^{2}=r^{2}"
             ],
             "pitfalls": [
               "化简后忘记检验轨迹的范围，多出或少了点",
@@ -1720,7 +1720,7 @@
               "涉及弦长与中点坐标的综合题，联立方程用韦达定理整体代入"
             ],
             "formulas": [
-              "y=k(x-x_{0})+y_{0}\\Rightarrow\\text{恒过定点}\\ (x_{0},y_{0})",
+              "y=k(x−x_{0})+y_{0}\\Rightarrow\\text{恒过定点}\\ (x_{0},y_{0})",
               "k_{AB}=-\\frac{b^{2}x_{0}}{a^{2}y_{0}}\\quad\\text{（椭圆弦中点为}\\ (x_{0},y_{0})\\text{）}"
             ],
             "pitfalls": [
@@ -1741,172 +1741,172 @@
       "id": "mkex-a-01",
       "type": "choice",
       "moduleRef": "mk-ineq-amgm",
-      "stem": "已知 $x>0$，则 $x+\\frac{4}{x}$ 的最小值是",
+      "stem": "已知 x>0，则 x+\\frac{4}{x} 的最小值是",
       "options": [
-        "$2$",
-        "$4$",
-        "$5$",
-        "$8$"
+        "2",
+        "4",
+        "5",
+        "8"
       ],
       "answerIndex": 1,
-      "explanation": "由基本不等式 $x+\\frac{4}{x}\\geq2\\sqrt{x\\cdot\\frac{4}{x}}=4$，当 $x=2$ 时取等号，最小值是 $4$。",
+      "explanation": "由基本不等式 x+\\frac{4}{x}\\geq2\\sqrt{x\\cdot\\frac{4}{x}}=4，当 x=2 时取等号，最小值是 4。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-02",
       "type": "choice",
       "moduleRef": "mk-ineq-one-substitution",
-      "stem": "已知 $x>0$，$y>0$，且 $x+y=1$，则 $\\frac{1}{x}+\\frac{1}{y}$ 的最小值是",
+      "stem": "已知 x>0，y>0，且 x+y=1，则 \\frac{1}{x}+\\frac{1}{y} 的最小值是",
       "options": [
-        "$2$",
-        "$3$",
-        "$4$",
-        "$5$"
+        "2",
+        "3",
+        "4",
+        "5"
       ],
       "answerIndex": 2,
-      "explanation": "乘以条件中的 $1$ 得 $\\left(\\frac{1}{x}+\\frac{1}{y}\\right)(x+y)=2+\\frac{y}{x}+\\frac{x}{y}\\geq2+2=4$，当 $x=y=\\frac{1}{2}$ 时取等号。",
+      "explanation": "乘以条件中的 1 得 \\left(\\frac{1}{x}+\\frac{1}{y}\\right)(x+y)=2+\\frac{y}{x}+\\frac{x}{y}\\geq2+2=4，当 x=y=\\frac{1}{2} 时取等号。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-03",
       "type": "choice",
       "moduleRef": "mk-ineq-cauchy",
-      "stem": "已知 $x^{2}+y^{2}=5$，则 $x+2y$ 的最大值是",
+      "stem": "已知 x^{2}+y^{2}=5，则 x+2y 的最大值是",
       "options": [
-        "$3$",
-        "$4$",
-        "$5$",
-        "$\\sqrt{5}$"
+        "3",
+        "4",
+        "5",
+        "\\sqrt{5}"
       ],
       "answerIndex": 2,
-      "explanation": "由柯西不等式 $(x+2y)^{2}\\leq(x^{2}+y^{2})(1+4)=25$，故 $x+2y\\leq5$，当 $x=1$，$y=2$ 时取等号。",
+      "explanation": "由柯西不等式 (x+2y)^{2}\\leq(x^{2}+y^{2})(1+4)=25，故 x+2y\\leq5，当 x=1，y=2 时取等号。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-04",
       "type": "choice",
       "moduleRef": "mk-ineq-mean-chain",
-      "stem": "设 $a=1$，$b=9$，记调和平均数为 $H$，几何平均数为 $G$，算术平均数为 $A$，平方平均数为 $Q$，则大小顺序正确的是",
+      "stem": "设 a=1，b=9，记调和平均数为 H，几何平均数为 G，算术平均数为 A，平方平均数为 Q，则大小顺序正确的是",
       "options": [
-        "$H<G<A<Q$",
-        "$G<H<A<Q$",
-        "$H<A<G<Q$",
-        "$H<G<Q<A$"
+        "H<G<A<Q",
+        "G<H<A<Q",
+        "H<A<G<Q",
+        "H<G<Q<A"
       ],
       "answerIndex": 0,
-      "explanation": "计算得 $H=\\frac{9}{5}$，$G=3$，$A=5$，$Q=\\sqrt{41}$，由均值链 $H<G<A<Q$。",
+      "explanation": "计算得 H=\\frac{9}{5}，G=3，A=5，Q=\\sqrt{41}，由均值链 H<G<A<Q。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-05",
       "type": "choice",
       "moduleRef": "mk-ineq-sugar",
-      "stem": "已知 $0<b<a$，$m>0$，则 $\\frac{b}{a}$ 与 $\\frac{b+m}{a+m}$ 的大小关系是",
+      "stem": "已知 0<b<a，m>0，则 \\frac{b}{a} 与 \\frac{b+m}{a+m} 的大小关系是",
       "options": [
-        "$\\frac{b}{a}>\\frac{b+m}{a+m}$",
+        "\\frac{b}{a}>\\frac{b+m}{a+m}",
         "大小关系不确定",
-        "$\\frac{b}{a}=\\frac{b+m}{a+m}$",
-        "$\\frac{b}{a}<\\frac{b+m}{a+m}$"
+        "\\frac{b}{a}=\\frac{b+m}{a+m}",
+        "\\frac{b}{a}<\\frac{b+m}{a+m}"
       ],
       "answerIndex": 3,
-      "explanation": "作差得 $\\frac{b+m}{a+m}-\\frac{b}{a}=\\frac{m(a-b)}{a(a+m)}>0$，故 $\\frac{b}{a}<\\frac{b+m}{a+m}$，即糖水加糖更甜。",
+      "explanation": "作差得 \\frac{b+m}{a+m}-\\frac{b}{a}=\\frac{m(a−b)}{a(a+m)}>0，故 \\frac{b}{a}<\\frac{b+m}{a+m}，即糖水加糖更甜。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-06",
       "type": "choice",
       "moduleRef": "mk-ineq-quadratic-always",
-      "stem": "若不等式 $x^{2}-2x+a>0$ 对一切实数 $x$ 恒成立，则 $a$ 的取值范围是",
+      "stem": "若不等式 x^{2}-2x+a>0 对一切实数 x 恒成立，则 a 的取值范围是",
       "options": [
-        "$a\\geq1$",
-        "$a<1$",
-        "$a>1$",
-        "$a\\geq0$"
+        "a\\geq1",
+        "a<1",
+        "a>1",
+        "a\\geq0"
       ],
       "answerIndex": 2,
-      "explanation": "开口向上，恒成立需判别式 $4-4a<0$，解得 $a>1$；当 $a=1$ 时左边在 $x=1$ 处等于零，不满足严格大于零。",
+      "explanation": "开口向上，恒成立需判别式 4−4a<0，解得 a>1；当 a=1 时左边在 x=1 处等于零，不满足严格大于零。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-07",
       "type": "choice",
       "moduleRef": "mk-ineq-abs",
-      "stem": "不等式 $|x-1|+|x+2|<5$ 的解集是",
+      "stem": "不等式 |x−1|+|x+2|<5 的解集是",
       "options": [
-        "$-3<x<2$",
-        "$-2<x<1$",
-        "$-3\\leq x\\leq2$",
-        "$x<-3$ 或 $x>2$"
+        "-3<x<2",
+        "-2<x<1",
+        "-3\\leq x\\leq2",
+        "x<-3 或 x>2"
       ],
       "answerIndex": 0,
-      "explanation": "零点分段或距离意义求解：两定点为 $-2$ 与 $1$，距离和等于 $5$ 的点是 $x=-3$ 与 $x=2$，距离和小于 $5$ 的点位于两者之间，故 $-3<x<2$。",
+      "explanation": "零点分段或距离意义求解：两定点为 -2 与 1，距离和等于 5 的点是 x=−3 与 x=2，距离和小于 5 的点位于两者之间，故 -3<x<2。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-08",
       "type": "choice",
       "moduleRef": "mk-ineq-fractional",
-      "stem": "不等式 $\\frac{x-1}{x+2}\\leq0$ 的解集是",
+      "stem": "不等式 \\frac{x−1}{x+2}\\leq0 的解集是",
       "options": [
-        "$-2\\leq x\\leq1$",
-        "$-2<x<1$",
-        "$x<-2$ 或 $x\\geq1$",
-        "$-2<x\\leq1$"
+        "-2\\leq x\\leq1",
+        "-2<x<1",
+        "x<-2 或 x\\geq1",
+        "-2<x\\leq1"
       ],
       "answerIndex": 3,
-      "explanation": "等价于 $(x-1)(x+2)\\leq0$ 且 $x+2\\neq0$，解得 $-2<x\\leq1$，分母零点 $-2$ 取不到。",
+      "explanation": "等价于 (x−1)(x+2)\\leq0 且 x+2\\neq0，解得 -2<x\\leq1，分母零点 -2 取不到。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-09",
       "type": "choice",
       "moduleRef": "mk-ineq-linear-region",
-      "stem": "已知 $x\\geq0$，$y\\geq0$，且 $x+y\\leq4$，则 $z=x+2y$ 的最大值是",
+      "stem": "已知 x\\geq0，y\\geq0，且 x+y\\leq4，则 z=x+2y 的最大值是",
       "options": [
-        "$4$",
-        "$6$",
-        "$8$",
-        "$10$"
+        "4",
+        "6",
+        "8",
+        "10"
       ],
       "answerIndex": 2,
-      "explanation": "可行域顶点为 $(0,0)$，$(4,0)$，$(0,4)$，代入 $z=x+2y$ 得 $0$，$4$，$8$，最大值是 $8$。",
+      "explanation": "可行域顶点为 (0,0)，(4,0)，(0,4)，代入 z=x+2y 得 0，4，8，最大值是 8。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-10",
       "type": "choice",
       "moduleRef": "mk-ineq-param",
-      "stem": "已知 $a>1$，则不等式 $(x-1)(x-a)<0$ 的解集是",
+      "stem": "已知 a>1，则不等式 (x−1)(x−a)<0 的解集是",
       "options": [
-        "$a<x<1$",
-        "$x<a$ 或 $x>1$",
-        "$x<1$ 或 $x>a$",
-        "$1<x<a$"
+        "a<x<1",
+        "x<a 或 x>1",
+        "x<1 或 x>a",
+        "1<x<a"
       ],
       "answerIndex": 3,
-      "explanation": "两根为 $1$ 与 $a$ 且 $a>1$，开口向上的二次式小于零时 $x$ 位于两根之间，故 $1<x<a$。",
+      "explanation": "两根为 1 与 a 且 a>1，开口向上的二次式小于零时 x 位于两根之间，故 1<x<a。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-11",
       "type": "choice",
       "moduleRef": "mk-set-venn",
-      "stem": "某班有 $40$ 人，参加数学小组的有 $25$ 人，参加英语小组的有 $20$ 人，两个小组都参加的有 $10$ 人，则两个小组都不参加的有",
+      "stem": "某班有 40 人，参加数学小组的有 25 人，参加英语小组的有 20 人，两个小组都参加的有 10 人，则两个小组都不参加的有",
       "options": [
-        "$0$ 人",
-        "$5$ 人",
-        "$10$ 人",
-        "$15$ 人"
+        "0 人",
+        "5 人",
+        "10 人",
+        "15 人"
       ],
       "answerIndex": 1,
-      "explanation": "至少参加一个小组的人数为 $25+20-10=35$，都不参加的人数为 $40-35=5$。",
+      "explanation": "至少参加一个小组的人数为 25+20−10=35，都不参加的人数为 40−35=5。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-12",
       "type": "choice",
       "moduleRef": "mk-set-sufficient",
-      "stem": "设 $p$：$x>2$，$q$：$x>1$，则 $p$ 是 $q$ 的",
+      "stem": "设 p：x>2，q：x>1，则 p 是 q 的",
       "options": [
         "充分不必要条件",
         "必要不充分条件",
@@ -1914,19 +1914,19 @@
         "既不充分也不必要条件"
       ],
       "answerIndex": 0,
-      "explanation": "$x>2$ 能推出 $x>1$，但 $x>1$ 不能推出 $x>2$，小集合推出大集合，故 $p$ 是 $q$ 的充分不必要条件。",
+      "explanation": "x>2 能推出 x>1，但 x>1 不能推出 x>2，小集合推出大集合，故 p 是 q 的充分不必要条件。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-13",
       "type": "choice",
       "moduleRef": "mk-set-quantifier",
-      "stem": "命题“对任意实数 $x$，都有 $x^{2}+1>0$”的否定是",
+      "stem": "命题“对任意实数 x，都有 x^{2}+1>0”的否定是",
       "options": [
-        "对任意实数 $x$，都有 $x^{2}+1\\leq0$",
-        "对任意实数 $x$，都有 $x^{2}+1<0$",
-        "存在实数 $x$，使得 $x^{2}+1>0$",
-        "存在实数 $x$，使得 $x^{2}+1\\leq0$"
+        "对任意实数 x，都有 x^{2}+1\\leq0",
+        "对任意实数 x，都有 x^{2}+1<0",
+        "存在实数 x，使得 x^{2}+1>0",
+        "存在实数 x，使得 x^{2}+1\\leq0"
       ],
       "answerIndex": 3,
       "explanation": "全称量词改为存在量词，结论取否定：大于零的否定是小于等于零。",
@@ -1936,127 +1936,127 @@
       "id": "mkex-a-14",
       "type": "choice",
       "moduleRef": "mk-set-param-endpoint",
-      "stem": "已知集合 $A=\\{x\\mid1\\leq x\\leq3\\}$，$B=\\{x\\mid x<a\\}$，若 $A\\subseteq B$，则 $a$ 的取值范围是",
+      "stem": "已知集合 A=\\{x\\mid1\\leq x\\leq3\\}，B=\\{x\\mid x<a\\}，若 A\\subseteq B，则 a 的取值范围是",
       "options": [
-        "$a\\geq3$",
-        "$a>3$",
-        "$a\\leq3$",
-        "$a<3$"
+        "a\\geq3",
+        "a>3",
+        "a\\leq3",
+        "a<3"
       ],
       "answerIndex": 1,
-      "explanation": "$A$ 中最大元素 $3$ 必须属于 $B$，即 $3<a$；当 $a=3$ 时 $3\\notin B$，包含关系不成立，故 $a>3$。",
+      "explanation": "A 中最大元素 3 必须属于 B，即 3<a；当 a=3 时 3\\notin B，包含关系不成立，故 a>3。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-15",
       "type": "choice",
       "moduleRef": "mk-complex-plane-modulus",
-      "stem": "复数 $z=3-4i$ 的模是",
+      "stem": "复数 z=3−4i 的模是",
       "options": [
-        "$1$",
-        "$5$",
-        "$7$",
-        "$25$"
+        "1",
+        "5",
+        "7",
+        "25"
       ],
       "answerIndex": 1,
-      "explanation": "$|z|=\\sqrt{3^{2}+(-4)^{2}}=\\sqrt{25}=5$。",
+      "explanation": "|z|=\\sqrt{3^{2}+(−4)^{2}}=\\sqrt{25}=5。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-16",
       "type": "choice",
       "moduleRef": "mk-complex-arithmetic",
-      "stem": "复数 $(1+i)(2-i)$ 等于",
+      "stem": "复数 (1+i)(2−i) 等于",
       "options": [
-        "$3+i$",
-        "$3-i$",
-        "$1+i$",
-        "$1-i$"
+        "3+i",
+        "3−i",
+        "1+i",
+        "1−i"
       ],
       "answerIndex": 0,
-      "explanation": "展开得 $2-i+2i-i^{2}=2+i+1=3+i$。",
+      "explanation": "展开得 2−i+2i−i^{2}=2+i+1=3+i。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-17",
       "type": "choice",
       "moduleRef": "mk-complex-locus",
-      "stem": "在复平面内，满足 $|z-1|=|z+1|$ 的复数 $z$ 的轨迹是",
+      "stem": "在复平面内，满足 |z−1|=|z+1| 的复数 z 的轨迹是",
       "options": [
         "实轴",
-        "直线 $y=x$",
+        "直线 y=x",
         "圆",
         "虚轴"
       ],
       "answerIndex": 3,
-      "explanation": "动点到定点 $(1,0)$ 与 $(-1,0)$ 距离相等，轨迹是两定点连线的垂直平分线，即虚轴。",
+      "explanation": "动点到定点 (1,0) 与 (−1,0) 距离相等，轨迹是两定点连线的垂直平分线，即虚轴。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-18",
       "type": "choice",
       "moduleRef": "mk-complex-equation",
-      "stem": "若复数 $z$ 满足 $(1+i)z=2$，则 $z$ 等于",
+      "stem": "若复数 z 满足 (1+i)z=2，则 z 等于",
       "options": [
-        "$1+i$",
-        "$-1-i$",
-        "$-1+i$",
-        "$1-i$"
+        "1+i",
+        "-1−i",
+        "-1+i",
+        "1−i"
       ],
       "answerIndex": 3,
-      "explanation": "$z=\\frac{2}{1+i}=\\frac{2(1-i)}{(1+i)(1-i)}=\\frac{2(1-i)}{2}=1-i$。",
+      "explanation": "z=\\frac{2}{1+i}=\\frac{2(1−i)}{(1+i)(1−i)}=\\frac{2(1−i)}{2}=1−i。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-19",
       "type": "choice",
       "moduleRef": "mk-geo-slope",
-      "stem": "经过点 $(0,1)$ 与 $(1,3)$ 的直线的斜率是",
+      "stem": "经过点 (0,1) 与 (1,3) 的直线的斜率是",
       "options": [
-        "$2$",
-        "$\\frac{1}{2}$",
-        "$-2$",
-        "$3$"
+        "2",
+        "\\frac{1}{2}",
+        "-2",
+        "3"
       ],
       "answerIndex": 0,
-      "explanation": "斜率 $k=\\frac{3-1}{1-0}=2$。",
+      "explanation": "斜率 k=\\frac{3−1}{1−0}=2。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-20",
       "type": "choice",
       "moduleRef": "mk-geo-parallel-distance",
-      "stem": "点 $(0,0)$ 到直线 $3x+4y-10=0$ 的距离是",
+      "stem": "点 (0,0) 到直线 3x+4y−10=0 的距离是",
       "options": [
-        "$1$",
-        "$2$",
-        "$3$",
-        "$5$"
+        "1",
+        "2",
+        "3",
+        "5"
       ],
       "answerIndex": 1,
-      "explanation": "由点到直线距离公式 $d=\\frac{|3\\cdot0+4\\cdot0-10|}{\\sqrt{3^{2}+4^{2}}}=\\frac{10}{5}=2$。",
+      "explanation": "由点到直线距离公式 d=\\frac{|3\\cdot0+4\\cdot0−10|}{\\sqrt{3^{2}+4^{2}}}=\\frac{10}{5}=2。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-21",
       "type": "choice",
       "moduleRef": "mk-geo-circle-chord-tangent",
-      "stem": "直线 $x=3$ 被圆 $x^{2}+y^{2}=25$ 截得的弦长是",
+      "stem": "直线 x=3 被圆 x^{2}+y^{2}=25 截得的弦长是",
       "options": [
-        "$6$",
-        "$8$",
-        "$10$",
-        "$4$"
+        "6",
+        "8",
+        "10",
+        "4"
       ],
       "answerIndex": 1,
-      "explanation": "弦心距为 $3$，半径为 $5$，半弦长为 $\\sqrt{25-9}=4$，弦长为 $8$。",
+      "explanation": "弦心距为 3，半径为 5，半弦长为 \\sqrt{25−9}=4，弦长为 8。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-22",
       "type": "choice",
       "moduleRef": "mk-geo-line-circle",
-      "stem": "直线 $x+y=2$ 与圆 $x^{2}+y^{2}=4$ 的位置关系是",
+      "stem": "直线 x+y=2 与圆 x^{2}+y^{2}=4 的位置关系是",
       "options": [
         "相离",
         "相切",
@@ -2064,14 +2064,14 @@
         "无法确定"
       ],
       "answerIndex": 2,
-      "explanation": "圆心 $(0,0)$ 到直线的距离 $d=\\frac{|0+0-2|}{\\sqrt{1^{2}+1^{2}}}=\\sqrt{2}$，半径为 $2$，因 $d<2$，直线与圆相交。",
+      "explanation": "圆心 (0,0) 到直线的距离 d=\\frac{|0+0−2|}{\\sqrt{1^{2}+1^{2}}}=\\sqrt{2}，半径为 2，因 d<2，直线与圆相交。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-23",
       "type": "choice",
       "moduleRef": "mk-geo-two-circles",
-      "stem": "圆 $C_{1}$ 的半径为 $2$，圆 $C_{2}$ 的半径为 $3$，两圆圆心距为 $4$，则两圆的位置关系是",
+      "stem": "圆 C_{1} 的半径为 2，圆 C_{2} 的半径为 3，两圆圆心距为 4，则两圆的位置关系是",
       "options": [
         "外离",
         "外切",
@@ -2079,52 +2079,52 @@
         "内含"
       ],
       "answerIndex": 2,
-      "explanation": "半径差的绝对值为 $1$，半径和为 $5$，圆心距 $4$ 介于两者之间，两圆相交。",
+      "explanation": "半径差的绝对值为 1，半径和为 5，圆心距 4 介于两者之间，两圆相交。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-24",
       "type": "choice",
       "moduleRef": "mk-geo-symmetry-shortest",
-      "stem": "点 $A(0,1)$，$B(3,2)$，点 $P$ 在 $x$ 轴上运动，则 $PA+PB$ 的最小值是",
+      "stem": "点 A(0,1)，B(3,2)，点 P 在 x 轴上运动，则 PA+PB 的最小值是",
       "options": [
-        "$\\sqrt{10}$",
-        "$5$",
-        "$3\\sqrt{2}$",
-        "$3$"
+        "\\sqrt{10}",
+        "5",
+        "3\\sqrt{2}",
+        "3"
       ],
       "answerIndex": 2,
-      "explanation": "作 $A$ 关于 $x$ 轴的对称点 $A^{\\prime}(0,-1)$，则 $PA+PB=PA^{\\prime}+PB\\geq A^{\\prime}B=\\sqrt{3^{2}+3^{2}}=3\\sqrt{2}$，等号在 $P$ 为 $A^{\\prime}B$ 与 $x$ 轴交点时成立。",
+      "explanation": "作 A 关于 x 轴的对称点 A^{\\prime}(0,−1)，则 PA+PB=PA^{\\prime}+PB\\geq A^{\\prime}B=\\sqrt{3^{2}+3^{2}}=3\\sqrt{2}，等号在 P 为 A^{\\prime}B 与 x 轴交点时成立。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-25",
       "type": "choice",
       "moduleRef": "mk-geo-locus-equation",
-      "stem": "动点 $P$ 到定点 $(1,0)$ 的距离等于它到直线 $x=-1$ 的距离，则点 $P$ 的轨迹方程是",
+      "stem": "动点 P 到定点 (1,0) 的距离等于它到直线 x=−1 的距离，则点 P 的轨迹方程是",
       "options": [
-        "$y^{2}=4x$",
-        "$y^{2}=2x$",
-        "$x^{2}=4y$",
-        "$y^{2}=-4x$"
+        "y^{2}=4x",
+        "y^{2}=2x",
+        "x^{2}=4y",
+        "y^{2}=−4x"
       ],
       "answerIndex": 0,
-      "explanation": "由抛物线定义，焦点为 $(1,0)$，准线为 $x=-1$，故 $2p=4$，轨迹方程为 $y^{2}=4x$。",
+      "explanation": "由抛物线定义，焦点为 (1,0)，准线为 x=−1，故 2p=4，轨迹方程为 y^{2}=4x。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     },
     {
       "id": "mkex-a-26",
       "type": "choice",
       "moduleRef": "mk-geo-fixed-midpoint",
-      "stem": "圆 $x^{2}+y^{2}=25$ 的一条弦的中点为 $M(1,2)$，则该弦所在直线的斜率是",
+      "stem": "圆 x^{2}+y^{2}=25 的一条弦的中点为 M(1,2)，则该弦所在直线的斜率是",
       "options": [
-        "$2$",
-        "$\\frac{1}{2}$",
-        "$-\\frac{1}{2}$",
-        "$-2$"
+        "2",
+        "\\frac{1}{2}",
+        "-\\frac{1}{2}",
+        "-2"
       ],
       "answerIndex": 2,
-      "explanation": "圆心为原点，$OM$ 的斜率为 $2$，弦与 $OM$ 垂直，故弦所在直线斜率为 $-\\frac{1}{2}$。",
+      "explanation": "圆心为原点，OM 的斜率为 2，弦与 OM 垂直，故弦所在直线斜率为 -\\frac{1}{2}。",
       "revealPolicy": "提交作答后才显示正确答案与解析，题面不夹带答案"
     }
   ]

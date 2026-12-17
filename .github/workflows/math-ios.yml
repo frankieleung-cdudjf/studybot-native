@@ -47,6 +47,8 @@ jobs:
 
       - name: Param audit gate (fix-params line D)
         run: python3 math-app/ios/param_audit.py
+      - name: Notation audit gate (line B, hard指标=0)
+        run: python3 math-app/ios/notation_audit.py
 
       - name: Scene audit gate (line B)
         run: python3 math-app/ios/scene_audit.py

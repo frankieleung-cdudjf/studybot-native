@@ -188,7 +188,7 @@ struct FigureSVGView: UIViewRepresentable {
         return view
     }
     func updateUIView(_ view: WKWebView, context: Context) {
-        let html = "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        let html = "<meta name='viewport' content='width=device−width,initial−scale=1'>"
             + "<style>body{margin:0;background:transparent}svg{width:100%;height:auto}</style>" + svg
         view.loadHTMLString(html, baseURL: nil)
     }
@@ -201,16 +201,17 @@ struct CalculatorsView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                CapsuleSearchField(placeholder: "搜工具：外接球 / 离心率 / 裂项", text: $query)
+                CapsuleSearchField(placeholder: "搜工具：外接球、离心率、裂项", text: $query)
                 let items = MathContentStore.calculators.filter {
                     query.isEmpty || $0.title.contains(query) || $0.keywords.contains(query)
                 }
-                Text("共 \(items.count) 个工具 · 给公式与代入过程，不只给结果")
+                Text("共 \(items.count) 个工具 · 公式、代入过程与结果一起看")
                     .font(.caption).foregroundStyle(.secondary)
                 ForEach(items) { calc in
                     VStack(alignment: .leading, spacing: 8) {
                         Text(calc.title).font(.headline)
-                        Text(calc.subtitle).font(.subheadline).foregroundStyle(.secondary)
+                        MathText(text: MathDataStore.display(calc.subtitle), size: 15,
+                             color: .secondary)
                         MathText(text: MathDataStore.display(calc.formula), size: 17)
                         Text("输入：" + calc.inputs.joined(separator: "、"))
                             .font(.caption).foregroundStyle(.secondary)
@@ -219,7 +220,8 @@ struct CalculatorsView: View {
                         }
                         MathText(text: "例：" + MathDataStore.display(calc.example), size: 15, color: Theme.mint)
                         if !calc.validation.isEmpty {
-                            Text(calc.validation).font(.caption).foregroundStyle(Theme.amber)
+                            MathText(text: MathDataStore.display(calc.validation), size: 13,
+                             color: Theme.amber)
                         }
                     }
                     .mathCard()
@@ -239,12 +241,12 @@ struct ExamAnalysisView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                CapsuleSearchField(placeholder: "搜考场问法：隐零点 / 定点 / 二面角", text: $query)
+                CapsuleSearchField(placeholder: "搜考场问法：隐零点、定点、二面角", text: $query)
                 let items = MathContentStore.examAnalysis.filter {
                     query.isEmpty || $0.question.contains(query)
                         || $0.topicTitle.contains(query) || $0.keywords.contains(query)
                 }
-                Text("共 \(items.count) 条考场解析 · 问题到回答到原理到易错到变式")
+                Text("共 \(items.count) 条考场解析 · 问法、回答、原理、易错、变式")
                     .font(.caption).foregroundStyle(.secondary)
                 LazyVStack(spacing: 12) {
                     ForEach(items) { exam in
@@ -278,7 +280,7 @@ struct GlobalSearchView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                CapsuleSearchField(placeholder: "搜：外接球 / 离心率 / 隐零点 / sin", text: $query)
+                CapsuleSearchField(placeholder: "搜：外接球、离心率、隐零点、sin", text: $query)
                 let hits = MathContentStore.search(query)
                 if query.isEmpty {
                     EmptyStateView(icon: "magnifyingglass", title: "全局搜索",

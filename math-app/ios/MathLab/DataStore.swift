@@ -126,10 +126,10 @@ final class DataStore: ObservableObject {
     func importJSON(_ text: String) -> String? {
         guard let data = text.data(using: .utf8),
               let backup = try? JSONDecoder().decode(Backup.self, from: data) else {
-            return "JSON 格式不正确，未做任何改动。"
+            return "备份文本格式不正确，未做任何改动。"
         }
         guard backup.version == 1 else {
-            return "备份版本不兼容（version = \(backup.version)），未做任何改动。"
+            return "这份备份来自不兼容的版本，未做任何改动。"
         }
         favoriteModels.formUnion(backup.favoriteModels)
         favoriteCheckpoints.formUnion(backup.favoriteCheckpoints)

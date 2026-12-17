@@ -664,128 +664,14 @@ enum MathDataStore {
     }
 
     // MARK: 公式文本安全显示
-    /// 把 JSON 里的 LaTeX 记号转成可读文本；\frac{..}{..} 原样保留
-    /// 交给 MathText 做横杠分数排版，其余命令转 Unicode/剥除，
-    /// 保证任何扩充文本都不会把反斜杠原样糊在界面上、更不会崩溃。
+    /// 数据文本交给 MathText 做教材规范排版（横杠分数、根号全覆盖、
+    /// 上下标、向量箭头、希腊字母）；这里只剥 $ 定界符并规范
+    /// 全角不等号与导数撇号，保证 $ 乱码永不外露。
     static func display(_ raw: String) -> String {
-        sanitize(Array(raw))
-    }
-
-    private static let commandMap: [String: String] = [
-        "ne": "≠", "neq": "≠", "le": "≤", "leq": "≤", "ge": "≥", "geq": "≥",
-        "pi": "π", "alpha": "α", "beta": "β", "omega": "ω", "varphi": "φ",
-        "phi": "φ", "theta": "θ", "Delta": "Δ", "delta": "δ",
-        "sin": "sin", "cos": "cos", "tan": "tan", "log": "log", "ln": "ln",
-        "cdot": "·", "times": "·", "pm": "±", "mp": "∓",
-        "infty": "∞", "Rightarrow": "⇒", "rightarrow": "→", "to": "→",
-        "sum": "Σ", "in": "∈", "notin": "∉", "cup": "∪", "cap": "∩",
-        "subset": "⊂", "subseteq": "⊆", "perp": "⊥", "parallel": "∥",
-        "angle": "∠", "triangle": "△", "approx": "≈", "equiv": "≡",
-        "left": "", "right": "", "displaystyle": "", "quad": " ",
-        "qquad": "  ", "limits": "", "iff": "⇔", "forall": "∀",
-        "exists": "∃", "min": "min", "max": "max",
-        "emptyset": "∅", "varnothing": "∅", "mid": "|",
-        "overline": "", "bar": "", "vec": "", "hat": "", "widehat": "",
-        "sqrt": "√", "log2": "log₂",
-    ]
-
-    private static func sanitize(_ chars: [Character]) -> String {
-        var out = ""
-        var i = 0
-        while i < chars.count {
-            let ch = chars[i]
-            if ch == "\\" {
-                // \frac{..}{..} 保留给 MathText（组内继续净化）
-                if match(chars, i, "\\frac{") {
-                    out += "\\frac{"
-                    i += 6
-                    let (num, afterNum) = readGroup(chars, i)
-                    out += sanitize(num) + "}{"
-                    i = afterNum
-                    if i < chars.count, chars[i] == "{" {
-                        let (den, afterDen) = readGroup(chars, i + 1)
-                        out += sanitize(den)
-                        i = afterDen
-                    }
-                    out += "}"
-                    continue
-                }
-                if match(chars, i, "\\sqrt{") {
-                    let (inner, after) = readGroup(chars, i + 6)
-                    out += "√(" + sanitize(inner) + ")"
-                    i = after
-                    continue
-                }
-                if match(chars, i, "\\text{") {
-                    let (inner, after) = readGroup(chars, i + 6)
-                    out += sanitize(inner)
-                    i = after
-                    continue
-                }
-                if match(chars, i, "\\begin{") || match(chars, i, "\\end{") {
-                    let start = match(chars, i, "\\begin{") ? i + 7 : i + 5
-                    let (_, after) = readGroup(chars, start)
-                    i = after
-                    continue
-                }
-                // 普通命令 \word
-                var j = i + 1
-                var word = ""
-                while j < chars.count, chars[j].isLetter {
-                    word.append(chars[j]); j += 1
-                }
-                if word.isEmpty {
-                    // "\ "、"\\" 等：转空格
-                    out += " "
-                    i = min(j + 1, chars.count)
-                } else {
-                    out += commandMap[word] ?? word
-                    i = j
-                }
-                continue
-            }
-            if ch == "^" || ch == "_" {
-                // x^{..} / x_{..}：去掉花括号保留内容；单字上标原样保留
-                if i + 1 < chars.count, chars[i + 1] == "{" {
-                    let (inner, after) = readGroup(chars, i + 2)
-                    out.append(ch)
-                    out += sanitize(inner)
-                    i = after
-                    continue
-                }
-                out.append(ch); i += 1; continue
-            }
-            if ch == "{" || ch == "}" {
-                i += 1; continue   // 残余花括号不显示
-            }
-            out.append(ch); i += 1
-        }
-        return out
-    }
-
-    private static func match(_ chars: [Character], _ i: Int, _ pat: String) -> Bool {
-        let p = Array(pat)
-        guard i + p.count <= chars.count else { return false }
-        for k in 0..<p.count where chars[i + k] != p[k] { return false }
-        return true
-    }
-
-    /// 从 start（"{" 之后）读到配对 "}"，返回组内字符与 "}" 之后下标
-    private static func readGroup(_ chars: [Character],
-                                  _ start: Int) -> ([Character], Int) {
-        var depth = 1
-        var i = start
-        var inner: [Character] = []
-        while i < chars.count {
-            let ch = chars[i]
-            if ch == "{" { depth += 1 }
-            if ch == "}" {
-                depth -= 1
-                if depth == 0 { return (inner, i + 1) }
-            }
-            inner.append(ch)
-            i += 1
-        }
-        return (inner, i)
+        raw.replacingOccurrences(of: "$", with: "")
+            .replacingOccurrences(of: "＜", with: "<")
+            .replacingOccurrences(of: "＞", with: ">")
+            .replacingOccurrences(of: "f'", with: "f′")
+            .replacingOccurrences(of: "y'", with: "y′")
     }
 }

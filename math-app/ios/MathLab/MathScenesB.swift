@@ -716,7 +716,7 @@ extension MathScenesB {
                 let minExp = p.b - p.a * p.a / 4
                 return ["内层二次式在 x = \(fmt(-p.a / 2)) 取最小值 \(fmt(minExp))",
                         "外层指数递增，复合函数同增同减（同增异减）",
-                        "值域下界 2^\(fmt(minExp)) ≈ \(fmt(pow(2, minExp)))"]
+                        "值域下界 2^{\(fmt(minExp))} ≈ \(fmt(pow(2, minExp)))"]
             },
             plot: { p in { x in pow(2, x * x + p.a * x + p.b) } })
         return d
@@ -950,7 +950,7 @@ extension MathScenesB {
                                note: "右移+上移")
             },
             readouts: { p in
-                ["进度 \(fmt(SB.clamp(p.a, 0, 1)))：y = f(x - h) + k",
+                ["进度 \(fmt(SB.clamp(p.a, 0, 1)))：y = f(x − h) + k",
                  "左加右减（括号内），上加下减（括号外）"]
             },
             plot: { p in { x in sin(x - 1.4 * SB.clamp(p.a, 0, 1))
@@ -1081,7 +1081,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["先平移后伸缩：平移量被 ω 放大/缩小",
+                ["先平移后伸缩：平移量被 ω 放大、缩小",
                  "稳妥做法：始终把 ωx + φ 整体看，平移量 = -\\frac{φ}{ω}"]
             },
             plot: { p in { x in sin(2 * (x - 0.8 * SB.clamp(p.a, 0, 1))) } })
@@ -1106,7 +1106,7 @@ extension MathScenesB {
             readouts: { p in
                 let h = -1.2 + 2.4 * SB.clamp(p.a, 0, 1)
                 return ["对称中心 (\(fmt(h)), 0.6) 随进度移动",
-                        "中心对称：f(h + x) + f(h - x) = 2k"]
+                        "中心对称：f(h + x) + f(h − x) = 2k"]
             },
             plot: { p in { x in
                 let h = -1.2 + 2.4 * SB.clamp(p.a, 0, 1)
@@ -1207,7 +1207,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                [p.a > 0 ? "a > 0：f′ = x² - a 两根 ±\(fmt(sqrt(p.a)))，中间递减"
+                [p.a > 0 ? "a > 0：f′ = x² − a 两根 ±\(fmt(sqrt(p.a)))，中间递减"
                          : "a ≤ 0：f′ ≥ 0 恒成立，全程递增",
                  "单调性由导数符号决定，色带与图像同步"]
             },
@@ -1302,7 +1302,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["构造参数 a = \(fmt(p.a))：g(x) = f(x) - ax",
+                ["构造参数 a = \(fmt(p.a))：g(x) = f(x) − ax",
                  "构造目的：把不等式变成 g 的单调性问题"]
             },
             plot: { p in { x in log(max(x + 2.2, 0.05)) - p.a * x * 0.35 } })
@@ -1462,7 +1462,7 @@ extension MathScenesB {
                 var sum = 0.0
                 for k in 1...max(n, 1) { sum += 1.0 / Double(k * k) }
                 return ["n = \(n)，部分和 Sₙ ≈ \(fmt(sum))",
-                        "裂项放缩：\\frac{1}{k²} < \\frac{1}{k(k-1)}，和有上界"]
+                        "裂项放缩：\\frac{1}{k²} < \\frac{1}{k(k−1)}，和有上界"]
             })
         return d
     }
@@ -1593,7 +1593,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["函数模型：先选型（指数/对数/幂），再定参，最后检验",
+                ["函数模型：先选型（指数、对数、幂），再定参，最后检验",
                  "指数增长最终超过任何线性增长"]
             },
             plot: { _ in { x in pow(1.7, x) * 0.35 - 1.6 } })
@@ -1864,7 +1864,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["对称轴 x = \(fmt(p.a))，中心纵坐标 k = \(fmt(p.b))",
-                 "轴对称 f(h + x) = f(h - x)；中心对称 f(h + x) + f(h - x) = 2k"]
+                 "轴对称 f(h + x) = f(h − x)；中心对称 f(h + x) + f(h − x) = 2k"]
             },
             plot: { p in { x in (x - p.a) * (x - p.a) * 0.4 + p.b * 0.6 - 1 } })
         d["prop-monotone-judge"] = SceneSpec(

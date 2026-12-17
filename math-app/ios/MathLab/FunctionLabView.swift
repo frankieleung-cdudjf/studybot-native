@@ -74,7 +74,7 @@ struct FunctionLabView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                CapsuleSearchField(placeholder: "搜函数专题：单调性 / 零点 / 切线放缩",
+                CapsuleSearchField(placeholder: "搜函数专题：单调性、零点、切线放缩",
                                    text: $query)
                 FunctionLabSections(query: query)
             }
@@ -127,8 +127,8 @@ struct FunctionLabSections: View {
 
     var body: some View {
         if !MathDataStore.isLoaded {
-            EmptyStateView(icon: "function", title: "函数数据未接入",
-                           message: "math-data.json 未能加载，已回退内置模型目录。")
+            EmptyStateView(icon: "function", title: "函数专题暂时打不开",
+                           message: "内容未能加载，先去模型实验室看立体模型。")
         } else if isEmpty {
             EmptyStateView(icon: "magnifyingglass", title: "没有找到专题",
                            message: "换个关键词试试，如「单调」「零点」「平移」。")
@@ -432,6 +432,28 @@ struct FunctionTopicDetailView: View {
         Binding(get: { values[descriptor.key]
                        ?? descriptor.defaultValue },
                 set: { values[descriptor.key] = $0 })
+    /// 滑杆数值（教材规范）：弧度角用 π 倍数横杠分数，角度带 °，
+    /// 其余数值照常；绝不显示 0.79 rad 这类小数弧度
+    private static func paramValueText(param: FunctionParam,
+                                       value: Double) -> String {
+        let angleNames = ["α", "β", "θ", "φ"]
+        if param.meaning.contains("弧度")
+            || (angleNames.contains(param.name) && param.max <= 6.5
+                && !param.meaning.contains("指数")
+                && !param.meaning.contains("角频率")) {
+            return fmtAngleRad(value)
+        }
+        if param.meaning.contains("（度）")
+            || param.meaning.contains("度数") {
+            return "\(fmt(value))°"
+        }
+        return fmt(value)
+    }
+
+    private func binding(index: Int, param: FunctionParam) -> Binding<Double> {
+        let key = Self.key(index: index, param: param)
+        return Binding(get: { values[key] ?? param.safeDefault },
+                       set: { values[key] = $0 })
     }
 
 }

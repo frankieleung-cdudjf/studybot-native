@@ -211,25 +211,22 @@ enum AngleFormat {
             ? k : nil
     }
 
-    /// 弧度显示：特殊角给横杠分数+度数，自由值给小数弧度+度数
+    /// 弧度显示（集成线B×D统一）：特殊角横杠分数+度数，
+    /// 自由值给 π 的小数倍数+度数，绝不显示小数弧度读数。
     static func radianText(_ radians: Double) -> String {
-        let degrees = radians * 180 / Double.pi
         if let k = specialK(radians: radians) {
             return "\(piFraction(k: k))（\(k * 15)°）"
         }
-        return "\(String(format: "%.3f", radians)) rad"
-            + "（\(fmt(degrees))°）"
+        return fmtAngleRad(radians)
     }
 
-    /// 度数显示：15° 倍数给度数+π 分数，其余给度数+小数弧度
+    /// 度数显示：15° 倍数给度数+π 分数，其余给度数+π 小数倍数
     static func degreeText(_ degrees: Double) -> String {
         let k = Int((degrees / 15).rounded())
         if abs(Double(k) * 15 - degrees) < 0.01 {
             return "\(k * 15)°（\(piFraction(k: k))）"
         }
-        let radians = degrees * Double.pi / 180
-        return "\(fmt(degrees))°"
-            + "（\(String(format: "%.3f", radians)) rad）"
+        return fmtAngleDeg(degrees)
     }
 
     static func chipLabel(value: Double, unit: ParamUnit) -> String {

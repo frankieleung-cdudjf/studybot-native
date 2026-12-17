@@ -25,7 +25,7 @@ struct HomeView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 hero
-                CapsuleSearchField(placeholder: "搜考点/公式/模型：外接球、基本不等式…",
+                CapsuleSearchField(placeholder: "搜考点、公式、模型：外接球、基本不等式…",
                                    text: $query)
                 if !searchResults.isEmpty || !topicResults.isEmpty
                     || !mustKnowResults.isEmpty {
@@ -128,7 +128,7 @@ struct HomeView: View {
             ("三角·向量·概率", "ruler", "三角·向量·概率", 3),
         ]
         return VStack(alignment: .leading, spacing: 12) {
-            SectionTitle(title: "模型实验室", subtitle: "真 3D · 参数滑杆实时变形")
+            SectionTitle(title: "模型实验室", subtitle: "立体模型 · 拖动滑杆实时变形")
             LazyVGrid(columns: isAccessibilitySize
                         ? [GridItem(.flexible())]
                         : [GridItem(.flexible()), GridItem(.flexible())],

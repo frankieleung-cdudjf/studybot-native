@@ -42,7 +42,7 @@ struct QuestionsView: View {
                     statCard(title: "答对", value: "\(store.correctCount)", gradient: 5)
                     statCard(title: "错题本", value: "\(store.wrongQuestions.count)", gradient: 4)
                 }
-                CapsuleSearchField(placeholder: "搜题目：零点 / 切线 / 离心率",
+                CapsuleSearchField(placeholder: "搜题目：零点、切线、离心率",
                                    text: $query)
                 ChipRow(options: categories, selection: $category)
                 Text("共 \(filtered.count) 题 · 提交后才显示答案与解析")
