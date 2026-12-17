@@ -51,6 +51,14 @@ func topicIcon(forTopicID id: String) -> String {
         || id.hasPrefix("analytic-") || id.hasPrefix("plane-") {
         return "chart.xyaxis.line"
     }
+    if id.hasPrefix("conic-") { return "oval" }
+    if id.hasPrefix("solid-") || id.hasPrefix("tet-") { return "cube" }
+    if id.hasPrefix("circ-") || id.hasPrefix("insc-") {
+        return "circle.dashed"
+    }
+    if id.hasPrefix("coord-") || id.hasPrefix("rel-") {
+        return "rotate.3d"
+    }
     if id.hasPrefix("trig-") { return "triangle" }
     if id.hasPrefix("seq-") { return "list.number" }
     if id.hasPrefix("vec-") { return "arrow.up.right" }
@@ -320,8 +328,9 @@ struct FunctionTopicDetailView: View {
 
                 // 3D 模型区（线B专属场景：四开关/纯模型/复位/全屏/双视图）
                 ScenePanel(model: sceneModel, params: sceneParams,
-                           fpsCap: store.fpsCap, highQuality: store.highQuality,
+                           fpsCap: min(store.fpsCap, 60), highQuality: store.highQuality,
                            height: 360)
+                MathHDPanel(topicID: topic.id)
 
                 if !topic.params.isEmpty {
                     VStack(alignment: .leading, spacing: 14) {
@@ -492,7 +501,7 @@ struct ProgressSceneSection: View {
         VStack(alignment: .leading, spacing: 14) {
             ScenePanel(model: sceneModel,
                        params: ModelParams(a: progress, b: 0, c: 0, d: 0),
-                       fpsCap: store.fpsCap, highQuality: store.highQuality,
+                       fpsCap: min(store.fpsCap, 60), highQuality: store.highQuality,
                        height: 340)
             VStack(alignment: .leading, spacing: 8) {
                 HStack {

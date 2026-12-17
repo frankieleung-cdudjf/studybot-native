@@ -1,0 +1,28 @@
+newmtl abacus_bead
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/abacus_bead_albedo.png
+map_Pr ../Textures/abacus_bead_roughness.png
+map_Pm ../Textures/abacus_bead_metalness.png
+norm ../Textures/abacus_bead_normal.png
+
+newmtl bamboo
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bamboo_albedo.png
+map_Pr ../Textures/bamboo_roughness.png
+map_Pm ../Textures/bamboo_metalness.png
+norm ../Textures/bamboo_normal.png
+
+newmtl wood_bench
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/wood_bench_albedo.png
+map_Pr ../Textures/wood_bench_roughness.png
+map_Pm ../Textures/wood_bench_metalness.png
+norm ../Textures/wood_bench_normal.png
+
+newmtl wood_walnut
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/wood_walnut_albedo.png
+map_Pr ../Textures/wood_walnut_roughness.png
+map_Pm ../Textures/wood_walnut_metalness.png
+norm ../Textures/wood_walnut_normal.png
+

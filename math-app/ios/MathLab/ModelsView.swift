@@ -20,6 +20,7 @@ struct ModelsView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 CapsuleSearchField(placeholder: "搜模型：外接球 / 离心率 / 二面角", text: $query)
+                StepDIYCompactEntry()
                 ChipRow(options: Catalog.categories, selection: $category)
                 if category == "全部" && query.isEmpty
                     && MathDataStore.mustKnowCount > 0 {
@@ -27,6 +28,13 @@ struct ModelsView: View {
                 }
                 if !query.isEmpty {
                     MustKnowSearchHits(query: query)
+                }
+                if category == "全部" || category == "圆锥曲线"
+                    || category == "立体几何" || category == "三角·向量·概率" {
+                    ExtraTopicSections(query: query, category: category)
+                }
+                if category == "全部" && query.isEmpty {
+                    HDHallEntryCard()
                 }
                 if category == "函数" && MathDataStore.isLoaded {
                     // 函数实验室数据驱动：families/性质/导数分组 +
@@ -122,7 +130,9 @@ struct ModelDetailView: View {
             VStack(alignment: .leading, spacing: 16) {
                 // 3D 模型区（四开关/纯模型/复位/全屏 + 函数双视图同步图）
                 ScenePanel(model: model, params: params,
-                           fpsCap: store.fpsCap, highQuality: store.highQuality)
+                           fpsCap: min(store.fpsCap, 60),
+                           highQuality: store.highQuality)
+                MathHDPanel(topicID: model.id)
 
                 // 参数滑杆
                 VStack(alignment: .leading, spacing: 14) {
@@ -381,6 +391,148 @@ struct MustKnowView: View {
                         }
                     }
                 }
+        }
+    }
+}
+
+/// 步骤演出 + DIY 搭建台紧凑入口（线C，模型页一行双按钮）
+struct StepDIYCompactEntry: View {
+    var body: some View {
+        HStack(spacing: 12) {
+            NavigationLink {
+                StepPerformanceListView()
+            } label: {
+                entryLabel(icon: "play.rectangle.on.rectangle.fill",
+                           title: "步骤演出",
+                           subtitle: "\(StepCatalog.all.count) 场 · 可暂停拖进度",
+                           gradientIndex: 1)
+            }
+            .buttonStyle(PressableStyle())
+            NavigationLink {
+                DIYBenchListView()
+            } label: {
+                entryLabel(icon: "wrench.and.screwdriver.fill",
+                           title: "DIY 搭建台",
+                           subtitle: "\(DIYCatalog.all.count) 任务 · 选错看后果",
+                           gradientIndex: 3)
+            }
+            .buttonStyle(PressableStyle())
+        }
+    }
+
+    private func entryLabel(icon: String, title: String, subtitle: String,
+                            gradientIndex: Int) -> some View {
+        HStack(spacing: 10) {
+            Image(systemName: icon)
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(.white)
+                .frame(width: 42, height: 42)
+                .background(Theme.tileGradient(gradientIndex),
+                            in: RoundedRectangle(cornerRadius: 12,
+                                                 style: .continuous))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.subheadline.weight(.bold))
+                    .foregroundStyle(.primary)
+                Text(subtitle).font(.caption).foregroundStyle(.secondary)
+                    .lineLimit(1)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Theme.card,
+                    in: RoundedRectangle(cornerRadius: 16,
+                                         style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
+            .stroke(Theme.cardStroke, lineWidth: 1))
+    }
+}
+
+/// 高清展厅入口（线A 81 件逐件建模）
+struct HDHallEntryCard: View {
+    var body: some View {
+        NavigationLink {
+            MathHDHallView()
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "building.columns.fill")
+                    .font(.title2.weight(.semibold))
+                    .foregroundStyle(.white)
+                    .frame(width: 56, height: 56)
+                    .background(.white.opacity(0.22),
+                                in: RoundedRectangle(cornerRadius: 16,
+                                                     style: .continuous))
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("高清展厅").font(.headline).foregroundStyle(.white)
+                    Text("\(MathHD.modelNames.count) 件逐件建模 · \(MathHD.materialNames.count) 套 PBR · \(MathHD.environmentNames.count) 套环境")
+                        .font(.subheadline)
+                        .foregroundStyle(.white.opacity(0.85))
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.white.opacity(0.85))
+            }
+            .padding(16)
+            .background(Theme.heroGradient,
+                        in: RoundedRectangle(cornerRadius: Theme.corner,
+                                             style: .continuous))
+        }
+        .buttonStyle(PressableStyle())
+    }
+}
+
+/// 圆锥/立体/三角数列向量概率 79 专题分组（集成接线，专属场景+滑杆）
+struct ExtraTopicSections: View {
+    var query: String
+    var category: String
+
+    private func groupVisible(_ title: String) -> Bool {
+        switch category {
+        case "全部": return true
+        case "圆锥曲线": return title == "圆锥曲线"
+        case "立体几何":
+            return ["立体几何", "外接球与内切球", "空间向量与位置关系"]
+                .contains(title)
+        case "三角·向量·概率": return title.hasPrefix("三角")
+        default: return false
+        }
+    }
+
+    private func matches(_ topic: FunctionTopic) -> Bool {
+        let q = query.trimmingCharacters(in: .whitespaces).lowercased()
+        if q.isEmpty { return true }
+        return topic.title.lowercased().contains(q)
+            || topic.subtitle.contains(q) || topic.keywords.contains(q)
+            || topic.id.contains(q)
+    }
+
+    var body: some View {
+        ForEach(Array(MathDataStore.topicGroups.enumerated()),
+                id: \.offset) { groupIndex, group in
+            let topics = group.topics.filter { matches($0) }
+            if groupVisible(group.title) && !topics.isEmpty {
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle(title: group.title,
+                                 subtitle: "\(topics.count) 个专题 · \(group.subtitle)")
+                    ForEach(Array(topics.enumerated()), id: \.element.id) {
+                        index, topic in
+                        NavigationLink {
+                            FunctionTopicDetailView(topic: topic,
+                                                    tag: group.title)
+                        } label: {
+                            TopicRow(
+                                icon: topicIcon(forTopicID: topic.id),
+                                gradientIndex: groupIndex + index,
+                                title: topic.title,
+                                subtitle: MathDataStore.display(
+                                    topic.subtitle),
+                                tag: group.title)
+                        }
+                        .buttonStyle(PressableStyle())
+                    }
+                }
+            }
         }
     }
 }

@@ -1,0 +1,56 @@
+newmtl ball_blue
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/ball_blue_albedo.png
+map_Pr ../Textures/ball_blue_roughness.png
+map_Pm ../Textures/ball_blue_metalness.png
+norm ../Textures/ball_blue_normal.png
+
+newmtl ball_red
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/ball_red_albedo.png
+map_Pr ../Textures/ball_red_roughness.png
+map_Pm ../Textures/ball_red_metalness.png
+norm ../Textures/ball_red_normal.png
+
+newmtl ball_yellow
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/ball_yellow_albedo.png
+map_Pr ../Textures/ball_yellow_roughness.png
+map_Pm ../Textures/ball_yellow_metalness.png
+norm ../Textures/ball_yellow_normal.png
+
+newmtl brass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brass_albedo.png
+map_Pr ../Textures/brass_roughness.png
+map_Pm ../Textures/brass_metalness.png
+norm ../Textures/brass_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+map_Pm ../Textures/brushed_steel_metalness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+map_Pm ../Textures/copper_metalness.png
+norm ../Textures/copper_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+map_Pm ../Textures/glass_clear_metalness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl wood_walnut
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/wood_walnut_albedo.png
+map_Pr ../Textures/wood_walnut_roughness.png
+map_Pm ../Textures/wood_walnut_metalness.png
+norm ../Textures/wood_walnut_normal.png
+

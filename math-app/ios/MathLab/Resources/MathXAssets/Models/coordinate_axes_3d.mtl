@@ -1,0 +1,56 @@
+newmtl amber_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/amber_plastic_albedo.png
+map_Pr ../Textures/amber_plastic_roughness.png
+map_Pm ../Textures/amber_plastic_metalness.png
+norm ../Textures/amber_plastic_normal.png
+
+newmtl coordinate_floor
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coordinate_floor_albedo.png
+map_Pr ../Textures/coordinate_floor_roughness.png
+map_Pm ../Textures/coordinate_floor_metalness.png
+norm ../Textures/coordinate_floor_normal.png
+
+newmtl coral_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coral_plastic_albedo.png
+map_Pr ../Textures/coral_plastic_roughness.png
+map_Pm ../Textures/coral_plastic_metalness.png
+norm ../Textures/coral_plastic_normal.png
+
+newmtl orange_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/orange_enamel_albedo.png
+map_Pr ../Textures/orange_enamel_roughness.png
+map_Pm ../Textures/orange_enamel_metalness.png
+norm ../Textures/orange_enamel_normal.png
+
+newmtl purple_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/purple_enamel_albedo.png
+map_Pr ../Textures/purple_enamel_roughness.png
+map_Pm ../Textures/purple_enamel_metalness.png
+norm ../Textures/purple_enamel_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+map_Pm ../Textures/red_enamel_metalness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl silver_trim
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/silver_trim_albedo.png
+map_Pr ../Textures/silver_trim_roughness.png
+map_Pm ../Textures/silver_trim_metalness.png
+norm ../Textures/silver_trim_normal.png
+
+newmtl white_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/white_enamel_albedo.png
+map_Pr ../Textures/white_enamel_roughness.png
+map_Pm ../Textures/white_enamel_metalness.png
+norm ../Textures/white_enamel_normal.png
+

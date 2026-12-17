@@ -1,0 +1,42 @@
+newmtl amber_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/amber_plastic_albedo.png
+map_Pr ../Textures/amber_plastic_roughness.png
+map_Pm ../Textures/amber_plastic_metalness.png
+norm ../Textures/amber_plastic_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+map_Pm ../Textures/copper_metalness.png
+norm ../Textures/copper_normal.png
+
+newmtl frosted_glass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/frosted_glass_albedo.png
+map_Pr ../Textures/frosted_glass_roughness.png
+map_Pm ../Textures/frosted_glass_metalness.png
+norm ../Textures/frosted_glass_normal.png
+
+newmtl gold_trim
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/gold_trim_albedo.png
+map_Pr ../Textures/gold_trim_roughness.png
+map_Pm ../Textures/gold_trim_metalness.png
+norm ../Textures/gold_trim_normal.png
+
+newmtl red_enamel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/red_enamel_albedo.png
+map_Pr ../Textures/red_enamel_roughness.png
+map_Pm ../Textures/red_enamel_metalness.png
+norm ../Textures/red_enamel_normal.png
+
+newmtl teal_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/teal_plastic_albedo.png
+map_Pr ../Textures/teal_plastic_roughness.png
+map_Pm ../Textures/teal_plastic_metalness.png
+norm ../Textures/teal_plastic_normal.png
+

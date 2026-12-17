@@ -25,11 +25,14 @@ SWIFT_FILES = [
     "MathScenesB2.swift", "MathScenesB3.swift", "MathPlot2D.swift",
     "HomeView.swift", "ModelsView.swift", "CheckpointsView.swift",
     "QuestionsView.swift", "ProfileView.swift",
+    "StepPerformance.swift", "DIYBench.swift", "MathContentData.swift",
+    "MathHDAssets.swift", "MathHDStage.swift",
 ]
 RESOURCE_FILES = ["math-data.json"]  # MathLab/Resources/ 下，进 Resources 打包阶段
-# 真 3D 资产目录（并行 lane 产出，存在时以文件夹引用打包，缺失不阻断）：
-# MathLab/Resources/Textures3D（PBR 贴图）、Models3D（OBJ 模型）
-ASSET_DIRS = [d for d in ("Textures3D", "Models3D")
+# 线A 高清资产：MathLab/Resources/MathXAssets 以 folder reference 入包
+# （81 OBJ + 409 贴图 + manifest）；旧 Models3D/Textures3D 已移除，
+# 不再双份/死资产凑包体。缺失时集成审计闸门直接失败（见 CI）。
+ASSET_DIRS = [d for d in ("MathXAssets",)
               if os.path.isdir(os.path.join(APP, "Resources", d))]
 
 

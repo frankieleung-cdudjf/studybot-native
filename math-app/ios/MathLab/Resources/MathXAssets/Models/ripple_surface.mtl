@@ -1,0 +1,7 @@
+newmtl water_surface
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/water_surface_albedo.png
+map_Pr ../Textures/water_surface_roughness.png
+map_Pm ../Textures/water_surface_metalness.png
+norm ../Textures/water_surface_normal.png
+

@@ -1,0 +1,1778 @@
+{
+ "abacus": {
+  "bytes": 5205576,
+  "chinese": "算盘",
+  "faces": 55688,
+  "groups": [
+   "abacus_beads_lower",
+   "abacus_beads_upper",
+   "abacus_beam",
+   "abacus_frame_bottom",
+   "abacus_frame_sides",
+   "abacus_frame_top",
+   "abacus_rods"
+  ],
+  "materials": [
+   "abacus_bead",
+   "bamboo",
+   "wood_bench",
+   "wood_walnut"
+  ],
+  "parts": 109,
+  "use": "计数教具",
+  "vertices": 32020
+ },
+ "calculator": {
+  "bytes": 127095,
+  "chinese": "计算器",
+  "faces": 1462,
+  "groups": [
+   "calculator_body",
+   "calculator_keypad",
+   "calculator_screen"
+  ],
+  "materials": [
+   "bakelite_black",
+   "calculator_keys",
+   "whiteboard"
+  ],
+  "parts": 3,
+  "use": "计算工具",
+  "vertices": 1038
+ },
+ "catenoid": {
+  "bytes": 3167519,
+  "chinese": "悬链面",
+  "faces": 36520,
+  "groups": [
+   "catenoid_body",
+   "catenoid_waist"
+  ],
+  "materials": [
+   "gold_trim",
+   "satin_blue"
+  ],
+  "parts": 2,
+  "use": "极小曲面",
+  "vertices": 18764
+ },
+ "chalk_and_board": {
+  "bytes": 235687,
+  "chinese": "黑板粉笔",
+  "faces": 2250,
+  "groups": [
+   "board_eraser",
+   "board_face",
+   "board_frame",
+   "board_legs",
+   "board_tray",
+   "chalks"
+  ],
+  "materials": [
+   "cast_iron",
+   "chalk_white",
+   "chalkboard_green",
+   "coral_plastic",
+   "felt_blue",
+   "wood_bench",
+   "wood_walnut"
+  ],
+  "parts": 9,
+  "use": "课堂场景",
+  "vertices": 2049
+ },
+ "circumscribed_sphere_tetrahedron": {
+  "bytes": 3655630,
+  "chinese": "正四面体外接球",
+  "faces": 41728,
+  "groups": [
+   "circ_center",
+   "circ_radii",
+   "circ_sphere",
+   "circ_tetra_body",
+   "circ_tetra_edges",
+   "circ_tetra_vertices"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "glass_clear",
+   "gold_trim",
+   "teal_plastic"
+  ],
+  "parts": 17,
+  "use": "外接球分型",
+  "vertices": 21604
+ },
+ "coin_stack": {
+  "bytes": 1227524,
+  "chinese": "硬币摞",
+  "faces": 10440,
+  "groups": [
+   "coin_single",
+   "coin_stack_0",
+   "coin_stack_1",
+   "coin_stack_2"
+  ],
+  "materials": [
+   "coin_metal"
+  ],
+  "parts": 29,
+  "use": "概率教具",
+  "vertices": 10614
+ },
+ "compass_instrument": {
+  "bytes": 679008,
+  "chinese": "圆规",
+  "faces": 7782,
+  "groups": [
+   "compass_handle",
+   "compass_hinge",
+   "compass_joints",
+   "compass_legs",
+   "compass_needle",
+   "compass_pencil",
+   "drawn_circle"
+  ],
+  "materials": [
+   "bakelite_black",
+   "brass",
+   "cast_iron",
+   "compass_steel",
+   "marker_body",
+   "silver_trim"
+  ],
+  "parts": 11,
+  "use": "作图工具",
+  "vertices": 4602
+ },
+ "cone": {
+  "bytes": 710663,
+  "chinese": "圆锥",
+  "faces": 8108,
+  "groups": [
+   "cone_apex",
+   "cone_axis",
+   "cone_body",
+   "cone_generatrix",
+   "cone_rim"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "gold_trim"
+  ],
+  "parts": 5,
+  "use": "旋转体/侧面展开",
+  "vertices": 4790
+ },
+ "cone_frustum": {
+  "bytes": 1214153,
+  "chinese": "圆台",
+  "faces": 14078,
+  "groups": [
+   "cone_frustum_axis",
+   "cone_frustum_body",
+   "cone_frustum_rims"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "coral_plastic"
+  ],
+  "parts": 4,
+  "use": "旋转体",
+  "vertices": 7958
+ },
+ "cone_net": {
+  "bytes": 342232,
+  "chinese": "圆锥展开图",
+  "faces": 4180,
+  "groups": [
+   "cone_net_base",
+   "cone_net_sector"
+  ],
+  "materials": [
+   "amber_plastic",
+   "teal_plastic"
+  ],
+  "parts": 2,
+  "use": "侧面扇形",
+  "vertices": 2439
+ },
+ "conic_section_ellipse": {
+  "bytes": 2225923,
+  "chinese": "圆锥截面·椭圆",
+  "faces": 24956,
+  "groups": [
+   "conic_axis",
+   "conic_cone_lower",
+   "conic_cone_upper",
+   "section_curve",
+   "section_plane"
+  ],
+  "materials": [
+   "copper",
+   "coral_plastic",
+   "frosted_glass",
+   "glass_clear"
+  ],
+  "parts": 5,
+  "use": "双圆锥截平面",
+  "vertices": 14053
+ },
+ "conic_section_hyperbola": {
+  "bytes": 1907556,
+  "chinese": "圆锥截面·双曲线",
+  "faces": 21566,
+  "groups": [
+   "conic_axis",
+   "conic_cone_lower",
+   "conic_cone_upper",
+   "section_curve",
+   "section_plane"
+  ],
+  "materials": [
+   "coral_plastic",
+   "frosted_glass",
+   "glass_clear"
+  ],
+  "parts": 5,
+  "use": "双圆锥截平面",
+  "vertices": 12245
+ },
+ "conic_section_parabola": {
+  "bytes": 2223337,
+  "chinese": "圆锥截面·抛物线",
+  "faces": 24926,
+  "groups": [
+   "conic_axis",
+   "conic_cone_lower",
+   "conic_cone_upper",
+   "section_curve",
+   "section_plane"
+  ],
+  "materials": [
+   "amber_plastic",
+   "coral_plastic",
+   "frosted_glass",
+   "glass_clear"
+  ],
+  "parts": 5,
+  "use": "双圆锥截平面",
+  "vertices": 14037
+ },
+ "coordinate_axes_3d": {
+  "bytes": 541003,
+  "chinese": "空间直角坐标系",
+  "faces": 6122,
+  "groups": [
+   "axes_grid_plane",
+   "axes_origin",
+   "axis_ticks",
+   "axis_x",
+   "axis_y",
+   "axis_z",
+   "point_p",
+   "point_projection_dashed"
+  ],
+  "materials": [
+   "amber_plastic",
+   "coordinate_floor",
+   "coral_plastic",
+   "orange_enamel",
+   "purple_enamel",
+   "red_enamel",
+   "silver_trim",
+   "white_enamel"
+  ],
+  "parts": 33,
+  "use": "建系法底模",
+  "vertices": 3855
+ },
+ "coordinate_stage": {
+  "bytes": 902129,
+  "chinese": "坐标舞台",
+  "faces": 10260,
+  "groups": [
+   "stage_axis_x",
+   "stage_axis_z",
+   "stage_backdrop",
+   "stage_floor",
+   "stage_lights",
+   "stage_pillars",
+   "stage_ring"
+  ],
+  "materials": [
+   "coordinate_floor",
+   "dark_anodized",
+   "hologram_foil",
+   "panel_functions",
+   "purple_enamel",
+   "red_enamel",
+   "white_enamel"
+  ],
+  "parts": 11,
+  "use": "模型页舞台",
+  "vertices": 6139
+ },
+ "cube": {
+  "bytes": 817255,
+  "chinese": "正方体",
+  "faces": 9462,
+  "groups": [
+   "cube_body",
+   "cube_diagonal",
+   "cube_edges",
+   "cube_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper",
+   "gold_trim"
+  ],
+  "parts": 22,
+  "use": "立体几何基础/截面",
+  "vertices": 5600
+ },
+ "cube_inscribed_sphere": {
+  "bytes": 4332843,
+  "chinese": "正方体内切球",
+  "faces": 48552,
+  "groups": [
+   "cube_outer_body",
+   "cube_outer_edges",
+   "cube_outer_vertices",
+   "inscribed_sphere",
+   "tangent_points",
+   "tangent_radii"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "gold_trim"
+  ],
+  "parts": 34,
+  "use": "内切球分型",
+  "vertices": 25652
+ },
+ "cube_net": {
+  "bytes": 177093,
+  "chinese": "正方体展开图",
+  "faces": 1296,
+  "groups": [
+   "net_face_-1_0",
+   "net_face_0_-1",
+   "net_face_0_0",
+   "net_face_0_1",
+   "net_face_0_2",
+   "net_face_1_0"
+  ],
+  "materials": [
+   "amber_plastic",
+   "blue_enamel",
+   "coral_plastic",
+   "green_enamel",
+   "teal_plastic",
+   "violet_plastic"
+  ],
+  "parts": 6,
+  "use": "表面积/展开折叠",
+  "vertices": 1764
+ },
+ "cube_section_hexagon": {
+  "bytes": 1079477,
+  "chinese": "正方体截面·正六边形",
+  "faces": 12346,
+  "groups": [
+   "cube_section_body",
+   "cube_section_edges",
+   "cube_section_vertices",
+   "section_hexagon",
+   "section_hexagon_edges",
+   "section_normal",
+   "section_points"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "gold_trim",
+   "violet_plastic"
+  ],
+  "parts": 35,
+  "use": "截面形状",
+  "vertices": 7388
+ },
+ "cuboctahedron": {
+  "bytes": 851235,
+  "chinese": "截半立方体",
+  "faces": 9536,
+  "groups": [
+   "cuboctahedron_body",
+   "cuboctahedron_edges",
+   "cuboctahedron_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "coral_plastic"
+  ],
+  "parts": 37,
+  "use": "阿基米德多面体",
+  "vertices": 5976
+ },
+ "cuboid": {
+  "bytes": 817297,
+  "chinese": "长方体",
+  "faces": 9462,
+  "groups": [
+   "cuboid_body",
+   "cuboid_diagonal",
+   "cuboid_edges",
+   "cuboid_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "gold_trim",
+   "teal_plastic"
+  ],
+  "parts": 22,
+  "use": "补形法/外接球基础",
+  "vertices": 5600
+ },
+ "cuboid_circumscribed_sphere": {
+  "bytes": 4098767,
+  "chinese": "长方体外接球",
+  "faces": 46314,
+  "groups": [
+   "cuboid_center",
+   "cuboid_diagonal",
+   "cuboid_inner_body",
+   "cuboid_inner_edges",
+   "cuboid_inner_vertices",
+   "cuboid_sphere"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "glass_clear",
+   "gold_trim",
+   "teal_plastic"
+  ],
+  "parts": 24,
+  "use": "补形法核心",
+  "vertices": 24304
+ },
+ "cylinder": {
+  "bytes": 1205539,
+  "chinese": "圆柱",
+  "faces": 14008,
+  "groups": [
+   "cylinder_axis",
+   "cylinder_body",
+   "cylinder_radius",
+   "cylinder_rims"
+  ],
+  "materials": [
+   "brushed_steel",
+   "coral_plastic",
+   "gold_trim",
+   "grid_paper"
+  ],
+  "parts": 5,
+  "use": "旋转体/侧面积",
+  "vertices": 7890
+ },
+ "cylinder_net": {
+  "bytes": 136852,
+  "chinese": "圆柱展开图",
+  "faces": 1184,
+  "groups": [
+   "cyl_net_caps",
+   "cyl_net_side"
+  ],
+  "materials": [
+   "grid_paper",
+   "teal_plastic"
+  ],
+  "parts": 3,
+  "use": "侧面积",
+  "vertices": 1298
+ },
+ "cylinder_oblique_section": {
+  "bytes": 1114726,
+  "chinese": "圆柱斜截面·椭圆",
+  "faces": 12952,
+  "groups": [
+   "cyl_body",
+   "section_ellipse",
+   "section_plane"
+  ],
+  "materials": [
+   "coral_plastic",
+   "frosted_glass",
+   "glass_clear"
+  ],
+  "parts": 3,
+  "use": "截面形状",
+  "vertices": 7311
+ },
+ "dice_pair": {
+  "bytes": 1598941,
+  "chinese": "骰子一对",
+  "faces": 17904,
+  "groups": [
+   "die_0_body",
+   "die_0_pips",
+   "die_1_body",
+   "die_1_pips"
+  ],
+  "materials": [
+   "bakelite_black",
+   "coral_plastic",
+   "dice_ivory"
+  ],
+  "parts": 44,
+  "use": "概率教具",
+  "vertices": 10800
+ },
+ "dihedral_angle_rig": {
+  "bytes": 302375,
+  "chinese": "二面角铰链架",
+  "faces": 3594,
+  "groups": [
+   "dihedral_edge",
+   "face_alpha",
+   "face_beta",
+   "hinge_knuckles",
+   "plane_angle_arc",
+   "plane_angle_rays"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "cast_iron",
+   "coral_plastic",
+   "gold_trim",
+   "teal_plastic"
+  ],
+  "parts": 8,
+  "use": "二面角平面角",
+  "vertices": 2160
+ },
+ "dodecahedron": {
+  "bytes": 1439038,
+  "chinese": "正十二面体",
+  "faces": 16116,
+  "groups": [
+   "dodecahedron_body",
+   "dodecahedron_edges",
+   "dodecahedron_vertices"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 51,
+  "use": "正多面体",
+  "vertices": 9960
+ },
+ "double_cone": {
+  "bytes": 1342808,
+  "chinese": "双圆锥",
+  "faces": 15326,
+  "groups": [
+   "double_cone_apex",
+   "double_cone_axis",
+   "double_cone_lower",
+   "double_cone_rims",
+   "double_cone_upper"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "glass_clear"
+  ],
+  "parts": 6,
+  "use": "圆锥曲线截面母体",
+  "vertices": 8948
+ },
+ "ellipse_string_rig": {
+  "bytes": 1235598,
+  "chinese": "椭圆两钉一线仪",
+  "faces": 14410,
+  "groups": [
+   "ellipse_curve",
+   "focus_pin_heads",
+   "focus_pins",
+   "moving_point",
+   "pencil",
+   "rig_board",
+   "rig_paper",
+   "string_segments"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brass",
+   "copper",
+   "coral_plastic",
+   "graph_paper_blue",
+   "marker_body",
+   "string_cord",
+   "wood_walnut"
+  ],
+  "parts": 11,
+  "use": "椭圆定义",
+  "vertices": 8133
+ },
+ "ellipsoid": {
+  "bytes": 4455740,
+  "chinese": "椭球",
+  "faces": 50460,
+  "groups": [
+   "ellipsoid_body",
+   "ellipsoid_sections"
+  ],
+  "materials": [
+   "gold_trim",
+   "satin_blue"
+  ],
+  "parts": 3,
+  "use": "椭圆旋转体对照",
+  "vertices": 25980
+ },
+ "exhibition_hall": {
+  "bytes": 4897899,
+  "chinese": "数学展厅",
+  "faces": 51044,
+  "groups": [
+   "hall_case_0",
+   "hall_case_1",
+   "hall_case_2",
+   "hall_case_3",
+   "hall_case_4",
+   "hall_case_5",
+   "hall_case_6",
+   "hall_case_7",
+   "hall_case_face_0",
+   "hall_case_face_1",
+   "hall_case_face_2",
+   "hall_case_face_3",
+   "hall_case_face_4",
+   "hall_case_face_5",
+   "hall_case_face_6",
+   "hall_case_face_7",
+   "hall_ceiling_ring",
+   "hall_center_stage",
+   "hall_floor",
+   "hall_floor_ring",
+   "hall_light_ring",
+   "hall_lights",
+   "hall_panel_0",
+   "hall_panel_1",
+   "hall_panel_2",
+   "hall_panel_3",
+   "hall_panel_4",
+   "hall_panel_5",
+   "hall_panel_6",
+   "hall_panel_7",
+   "hall_panel_frame_0",
+   "hall_panel_frame_1",
+   "hall_panel_frame_2",
+   "hall_panel_frame_3",
+   "hall_panel_frame_4",
+   "hall_panel_frame_5",
+   "hall_panel_frame_6",
+   "hall_panel_frame_7",
+   "hall_pillar_caps",
+   "hall_pillars",
+   "hall_stage_ring"
+  ],
+  "materials": [
+   "dark_anodized",
+   "formula_wall",
+   "gold_trim",
+   "golden_spiral",
+   "hologram_foil",
+   "honeycomb",
+   "julia_set",
+   "mandelbrot",
+   "marble_dark",
+   "marble_stage",
+   "number_tiles",
+   "obsidian",
+   "panel_conic",
+   "panel_derivative",
+   "panel_functions",
+   "panel_probability",
+   "panel_sequences",
+   "panel_solid",
+   "panel_unit_circle",
+   "panel_vectors",
+   "pi_digits",
+   "prime_spiral",
+   "white_enamel"
+  ],
+  "parts": 62,
+  "use": "展厅场景/图版墙",
+  "vertices": 31632
+ },
+ "exponential_surface": {
+  "bytes": 6401717,
+  "chinese": "指数曲面",
+  "faces": 72200,
+  "groups": [
+   "exp_body"
+  ],
+  "materials": [
+   "gradient_heat"
+  ],
+  "parts": 1,
+  "use": "函数曲面",
+  "vertices": 36481
+ },
+ "function_plotter_stage": {
+  "bytes": 1821785,
+  "chinese": "函数绘图台",
+  "faces": 20706,
+  "groups": [
+   "plotter_axis_x",
+   "plotter_axis_y",
+   "plotter_board",
+   "plotter_curve_parabola",
+   "plotter_curve_sin",
+   "plotter_desk",
+   "plotter_grid",
+   "plotter_legs",
+   "plotter_marker"
+  ],
+  "materials": [
+   "cast_iron",
+   "coral_plastic",
+   "graph_paper_blue",
+   "marker_body",
+   "teal_plastic",
+   "whiteboard",
+   "wood_bench"
+  ],
+  "parts": 12,
+  "use": "函数图像舞台",
+  "vertices": 11879
+ },
+ "galton_board": {
+  "bytes": 4892271,
+  "chinese": "高尔顿板",
+  "faces": 48814,
+  "groups": [
+   "galton_back",
+   "galton_balls",
+   "galton_dividers",
+   "galton_funnel",
+   "galton_glass",
+   "galton_pegs"
+  ],
+  "materials": [
+   "ball_blue",
+   "ball_red",
+   "ball_yellow",
+   "brass",
+   "brushed_steel",
+   "copper",
+   "glass_clear",
+   "wood_walnut"
+  ],
+  "parts": 194,
+  "use": "二项分布/正态近似",
+  "vertices": 32277
+ },
+ "gaussian_surface": {
+  "bytes": 6522973,
+  "chinese": "高斯曲面",
+  "faces": 73552,
+  "groups": [
+   "gaussian_base",
+   "gaussian_body"
+  ],
+  "materials": [
+   "contour_map",
+   "coordinate_floor"
+  ],
+  "parts": 2,
+  "use": "正态分布曲面",
+  "vertices": 37210
+ },
+ "geoboard_rig": {
+  "bytes": 2750319,
+  "chinese": "钉板",
+  "faces": 26994,
+  "groups": [
+   "elastic_quad",
+   "elastic_triangle",
+   "geoboard_board",
+   "geoboard_peg_heads",
+   "geoboard_pegs"
+  ],
+  "materials": [
+   "brass",
+   "copper",
+   "elastic_band",
+   "geoboard_peg",
+   "teal_plastic"
+  ],
+  "parts": 170,
+  "use": "面积/勾股教具",
+  "vertices": 19715
+ },
+ "helix_curve": {
+  "bytes": 2316407,
+  "chinese": "螺旋线",
+  "faces": 26498,
+  "groups": [
+   "helix_axis",
+   "helix_body",
+   "helix_cylinder"
+  ],
+  "materials": [
+   "copper",
+   "coral_plastic",
+   "glass_clear"
+  ],
+  "parts": 3,
+  "use": "参数方程",
+  "vertices": 14285
+ },
+ "hemisphere": {
+  "bytes": 2483433,
+  "chinese": "半球",
+  "faces": 29080,
+  "groups": [
+   "hemisphere_base",
+   "hemisphere_body",
+   "hemisphere_rim"
+  ],
+  "materials": [
+   "brushed_steel",
+   "frosted_glass",
+   "glass_clear"
+  ],
+  "parts": 3,
+  "use": "球的截面/体积",
+  "vertices": 15080
+ },
+ "hexagonal_prism": {
+  "bytes": 1045314,
+  "chinese": "正六棱柱",
+  "faces": 11916,
+  "groups": [
+   "hexagonal_prism_body",
+   "hexagonal_prism_edges",
+   "hexagonal_prism_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "violet_plastic"
+  ],
+  "parts": 31,
+  "use": "棱柱全家",
+  "vertices": 7184
+ },
+ "hyperbola_zipper_rig": {
+  "bytes": 1478051,
+  "chinese": "双曲线拉链仪",
+  "faces": 17110,
+  "groups": [
+   "asymptotes_dashed",
+   "focus_pin_heads",
+   "focus_pins",
+   "hyperbola_branches",
+   "moving_point",
+   "rig_board",
+   "rig_paper",
+   "zipper_segments"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brass",
+   "copper",
+   "coral_plastic",
+   "grid_paper",
+   "silver_trim",
+   "string_cord",
+   "wood_bench"
+  ],
+  "parts": 35,
+  "use": "双曲线定义",
+  "vertices": 9799
+ },
+ "hyperboloid": {
+  "bytes": 3232471,
+  "chinese": "单叶双曲面",
+  "faces": 37000,
+  "groups": [
+   "hyperboloid_body",
+   "hyperboloid_rulings",
+   "hyperboloid_waist"
+  ],
+  "materials": [
+   "copper",
+   "glass_clear",
+   "gold_trim"
+  ],
+  "parts": 26,
+  "use": "双曲线旋转",
+  "vertices": 19292
+ },
+ "icosahedron": {
+  "bytes": 975567,
+  "chinese": "正二十面体",
+  "faces": 10916,
+  "groups": [
+   "icosahedron_body",
+   "icosahedron_edges",
+   "icosahedron_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "teal_plastic"
+  ],
+  "parts": 43,
+  "use": "正多面体",
+  "vertices": 6828
+ },
+ "inscribed_sphere_tetrahedron": {
+  "bytes": 3364732,
+  "chinese": "正四面体内切球",
+  "faces": 38368,
+  "groups": [
+   "insc_center",
+   "insc_sphere",
+   "insc_tangent_points",
+   "insc_tangent_radii",
+   "insc_tetra_body",
+   "insc_tetra_edges",
+   "insc_tetra_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "gold_trim"
+  ],
+  "parts": 21,
+  "use": "内切球/等体积法",
+  "vertices": 20046
+ },
+ "line_plane_angle_rig": {
+  "bytes": 365503,
+  "chinese": "线面角架",
+  "faces": 4376,
+  "groups": [
+   "angle_arc",
+   "base_plane",
+   "oblique_line",
+   "perpendicular",
+   "projection_line",
+   "rig_points"
+  ],
+  "materials": [
+   "amber_plastic",
+   "copper",
+   "frosted_glass",
+   "gold_trim",
+   "red_enamel",
+   "teal_plastic"
+  ],
+  "parts": 9,
+  "use": "线面角定义",
+  "vertices": 2519
+ },
+ "material_sample_wall": {
+  "bytes": 2760064,
+  "chinese": "材质样本墙",
+  "faces": 28188,
+  "groups": [
+   "sample_aluminium_plate",
+   "sample_carbon_fiber",
+   "sample_ceramic_white",
+   "sample_chalkboard_black",
+   "sample_chrome_mirror",
+   "sample_coin_metal",
+   "sample_concrete_stage",
+   "sample_cork_board",
+   "sample_cream_plastic",
+   "sample_diffraction_grating",
+   "sample_ice_surface",
+   "sample_iron_core",
+   "sample_leather_case",
+   "sample_linen_canvas",
+   "sample_paper_card",
+   "sample_parchment",
+   "sample_pearl_white",
+   "sample_rubber_mat",
+   "sample_sand_surface",
+   "sample_satin_blue",
+   "sample_slate_blue",
+   "sample_terracotta",
+   "sample_tessellation",
+   "sample_velvet_dark",
+   "sample_wall_back",
+   "sample_zinc_plate"
+  ],
+  "materials": [
+   "aluminium_plate",
+   "carbon_fiber",
+   "ceramic_white",
+   "chalkboard_black",
+   "chrome_mirror",
+   "coin_metal",
+   "concrete_stage",
+   "cork_board",
+   "cream_plastic",
+   "dark_anodized",
+   "diffraction_grating",
+   "ice_surface",
+   "iron_core",
+   "leather_case",
+   "linen_canvas",
+   "paper_card",
+   "parchment",
+   "pearl_white",
+   "rubber_mat",
+   "sand_surface",
+   "satin_blue",
+   "slate_blue",
+   "terracotta",
+   "tessellation",
+   "velvet_dark",
+   "zinc_plate"
+  ],
+  "parts": 26,
+  "use": "展厅材质样本/未用材质上台",
+  "vertices": 18888
+ },
+ "mobius_strip": {
+  "bytes": 1944704,
+  "chinese": "莫比乌斯带",
+  "faces": 22880,
+  "groups": [
+   "mobius_body",
+   "mobius_centerline"
+  ],
+  "materials": [
+   "gold_trim",
+   "satin_red"
+  ],
+  "parts": 2,
+  "use": "拓扑拓展",
+  "vertices": 12101
+ },
+ "monkey_saddle": {
+  "bytes": 6384394,
+  "chinese": "猴鞍面",
+  "faces": 72200,
+  "groups": [
+   "monkey_body"
+  ],
+  "materials": [
+   "violet_plastic"
+  ],
+  "parts": 1,
+  "use": "函数曲面",
+  "vertices": 36481
+ },
+ "oblique_prism": {
+  "bytes": 730968,
+  "chinese": "斜四棱柱",
+  "faces": 8424,
+  "groups": [
+   "oblique_prism_body",
+   "oblique_prism_edges",
+   "oblique_prism_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 21,
+  "use": "斜棱柱对照",
+  "vertices": 5028
+ },
+ "octahedron": {
+  "bytes": 639265,
+  "chinese": "正八面体",
+  "faces": 7416,
+  "groups": [
+   "octahedron_body",
+   "octahedron_edges",
+   "octahedron_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "violet_plastic"
+  ],
+  "parts": 19,
+  "use": "正多面体",
+  "vertices": 4388
+ },
+ "opposite_edges_tetrahedron": {
+  "bytes": 498385,
+  "chinese": "对棱相等三棱锥",
+  "faces": 5316,
+  "groups": [
+   "completion_box_dashed",
+   "opposite_edges_tetrahedron_body",
+   "opposite_edges_tetrahedron_edges",
+   "opposite_edges_tetrahedron_vertices"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "silver_trim"
+  ],
+  "parts": 71,
+  "use": "补长方体分型",
+  "vertices": 3748
+ },
+ "parabola_focus_rig": {
+  "bytes": 902939,
+  "chinese": "抛物线焦点准线仪",
+  "faces": 10582,
+  "groups": [
+   "directrix",
+   "equal_segments",
+   "focus_head",
+   "focus_pin",
+   "moving_point",
+   "parabola_curve",
+   "rig_board",
+   "rig_paper"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brass",
+   "copper",
+   "coral_plastic",
+   "graph_paper_blue",
+   "string_cord",
+   "violet_plastic",
+   "wood_walnut"
+  ],
+  "parts": 9,
+  "use": "抛物线定义",
+  "vertices": 5957
+ },
+ "paraboloid": {
+  "bytes": 3230773,
+  "chinese": "旋转抛物面",
+  "faces": 37120,
+  "groups": [
+   "paraboloid_body",
+   "paraboloid_focus",
+   "paraboloid_rim"
+  ],
+  "materials": [
+   "amber_plastic",
+   "gold_trim",
+   "satin_blue"
+  ],
+  "parts": 3,
+  "use": "抛物线旋转/焦点",
+  "vertices": 19100
+ },
+ "pentagonal_prism": {
+  "bytes": 849170,
+  "chinese": "正五棱柱",
+  "faces": 9714,
+  "groups": [
+   "pentagonal_prism_body",
+   "pentagonal_prism_edges",
+   "pentagonal_prism_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "green_enamel"
+  ],
+  "parts": 26,
+  "use": "棱柱全家",
+  "vertices": 5860
+ },
+ "prism_circumscribed_sphere": {
+  "bytes": 3816137,
+  "chinese": "直三棱柱外接球",
+  "faces": 43320,
+  "groups": [
+   "prism_axis",
+   "prism_center",
+   "prism_inner_body",
+   "prism_inner_edges",
+   "prism_inner_vertices",
+   "prism_radii",
+   "prism_sphere"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "glass_clear",
+   "gold_trim",
+   "teal_plastic"
+  ],
+  "parts": 25,
+  "use": "外接球分型:球心定位",
+  "vertices": 22620
+ },
+ "protractor_instrument": {
+  "bytes": 956794,
+  "chinese": "量角器",
+  "faces": 11530,
+  "groups": [
+   "protractor_base",
+   "protractor_center",
+   "protractor_face",
+   "protractor_rim"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "coral_plastic",
+   "protractor_dial"
+  ],
+  "parts": 4,
+  "use": "作图工具",
+  "vertices": 6299
+ },
+ "pyramid_circumscribed_sphere": {
+  "bytes": 3747437,
+  "chinese": "正四棱锥外接球",
+  "faces": 42630,
+  "groups": [
+   "pyr_center",
+   "pyr_height",
+   "pyr_inner_body",
+   "pyr_inner_edges",
+   "pyr_inner_vertices",
+   "pyr_radii",
+   "pyr_sphere"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "coral_plastic",
+   "glass_clear",
+   "gold_trim",
+   "teal_plastic"
+  ],
+  "parts": 19,
+  "use": "外接球分型",
+  "vertices": 22152
+ },
+ "pyramid_net": {
+  "bytes": 115707,
+  "chinese": "四棱锥展开图",
+  "faces": 1200,
+  "groups": [
+   "pyr_net_base",
+   "pyr_net_face_0",
+   "pyr_net_face_1",
+   "pyr_net_face_2",
+   "pyr_net_face_3"
+  ],
+  "materials": [
+   "amber_plastic",
+   "coral_plastic",
+   "green_enamel",
+   "teal_plastic",
+   "violet_plastic"
+  ],
+  "parts": 5,
+  "use": "展开折叠",
+  "vertices": 998
+ },
+ "regular_tetrahedron": {
+  "bytes": 380476,
+  "chinese": "正四面体",
+  "faces": 4516,
+  "groups": [
+   "regular_tetrahedron_body",
+   "regular_tetrahedron_edges",
+   "regular_tetrahedron_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 11,
+  "use": "外接/内切球核心",
+  "vertices": 2640
+ },
+ "right_angle_tetrahedron": {
+  "bytes": 359170,
+  "chinese": "墙角三棱锥",
+  "faces": 4206,
+  "groups": [
+   "right_angle_marks",
+   "right_angle_tetrahedron_body",
+   "right_angle_tetrahedron_edges",
+   "right_angle_tetrahedron_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper",
+   "coral_plastic"
+  ],
+  "parts": 14,
+  "use": "三侧棱两两垂直/补形法",
+  "vertices": 2524
+ },
+ "ripple_surface": {
+  "bytes": 7458873,
+  "chinese": "涟漪曲面",
+  "faces": 84050,
+  "groups": [
+   "ripple_body"
+  ],
+  "materials": [
+   "water_surface"
+  ],
+  "parts": 1,
+  "use": "函数曲面",
+  "vertices": 42436
+ },
+ "ruler_instrument": {
+  "bytes": 49209,
+  "chinese": "直尺",
+  "faces": 366,
+  "groups": [
+   "ruler_body",
+   "ruler_edge"
+  ],
+  "materials": [
+   "brushed_steel",
+   "ruler_scale"
+  ],
+  "parts": 2,
+  "use": "作图工具",
+  "vertices": 510
+ },
+ "saddle_surface": {
+  "bytes": 6384167,
+  "chinese": "马鞍面",
+  "faces": 72200,
+  "groups": [
+   "saddle_body"
+  ],
+  "materials": [
+   "gradient_cool"
+  ],
+  "parts": 1,
+  "use": "双曲抛物面/函数曲面",
+  "vertices": 36481
+ },
+ "set_square_pair": {
+  "bytes": 297635,
+  "chinese": "三角板一副",
+  "faces": 2880,
+  "groups": [
+   "set_square_30",
+   "set_square_30_corners",
+   "set_square_45",
+   "set_square_45_corners"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "set_square_scale"
+  ],
+  "parts": 12,
+  "use": "作图工具",
+  "vertices": 2448
+ },
+ "sin_surface": {
+  "bytes": 7093655,
+  "chinese": "正弦曲面",
+  "faces": 80000,
+  "groups": [
+   "sin_body"
+  ],
+  "materials": [
+   "gradient_heat"
+  ],
+  "parts": 1,
+  "use": "DIY函数曲面底模",
+  "vertices": 40401
+ },
+ "skew_lines_rig": {
+  "bytes": 242639,
+  "chinese": "异面直线架",
+  "faces": 2802,
+  "groups": [
+   "common_perpendicular",
+   "line_a",
+   "line_b",
+   "skew_base_plane",
+   "skew_feet",
+   "translated_line_dashed"
+  ],
+  "materials": [
+   "copper",
+   "frosted_glass",
+   "gold_trim",
+   "purple_enamel",
+   "red_enamel",
+   "silver_trim"
+  ],
+  "parts": 14,
+  "use": "异面直线所成角/距离",
+  "vertices": 1777
+ },
+ "sphere": {
+  "bytes": 6208221,
+  "chinese": "球",
+  "faces": 69424,
+  "groups": [
+   "sphere_body",
+   "sphere_center",
+   "sphere_great_circles",
+   "sphere_radius"
+  ],
+  "materials": [
+   "amber_plastic",
+   "copper",
+   "glass_clear",
+   "gold_trim"
+  ],
+  "parts": 6,
+  "use": "球面/大圆",
+  "vertices": 35792
+ },
+ "sphere_section": {
+  "bytes": 4219214,
+  "chinese": "球的截面",
+  "faces": 47970,
+  "groups": [
+   "section_center",
+   "section_circle",
+   "section_disc",
+   "section_sphere",
+   "section_triangle"
+  ],
+  "materials": [
+   "amber_plastic",
+   "copper",
+   "coral_plastic",
+   "glass_clear",
+   "gold_trim"
+  ],
+  "parts": 7,
+  "use": "截面圆勾股关系",
+  "vertices": 24677
+ },
+ "sphere_tangent_plane": {
+  "bytes": 3442487,
+  "chinese": "球的切平面",
+  "faces": 39642,
+  "groups": [
+   "tangent_center",
+   "tangent_plane",
+   "tangent_point",
+   "tangent_radius",
+   "tangent_sphere"
+  ],
+  "materials": [
+   "amber_plastic",
+   "coral_plastic",
+   "frosted_glass",
+   "glass_clear",
+   "gold_trim"
+  ],
+  "parts": 5,
+  "use": "切线/切平面",
+  "vertices": 20237
+ },
+ "spinner_wheel": {
+  "bytes": 746062,
+  "chinese": "概率转盘",
+  "faces": 8350,
+  "groups": [
+   "spinner_base",
+   "spinner_disc",
+   "spinner_hub",
+   "spinner_needle",
+   "spinner_rim",
+   "spinner_stand"
+  ],
+  "materials": [
+   "brass",
+   "brushed_steel",
+   "cast_iron",
+   "coral_plastic",
+   "spinner_disc",
+   "wood_walnut"
+  ],
+  "parts": 7,
+  "use": "概率教具",
+  "vertices": 5168
+ },
+ "square_frustum": {
+  "bytes": 732640,
+  "chinese": "正四棱台",
+  "faces": 8424,
+  "groups": [
+   "square_frustum_body",
+   "square_frustum_edges",
+   "square_frustum_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 21,
+  "use": "棱台",
+  "vertices": 5028
+ },
+ "square_pyramid": {
+  "bytes": 500117,
+  "chinese": "正四棱锥",
+  "faces": 5814,
+  "groups": [
+   "square_pyramid_body",
+   "square_pyramid_edges",
+   "square_pyramid_foot",
+   "square_pyramid_height",
+   "square_pyramid_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "amber_plastic",
+   "brushed_steel",
+   "copper",
+   "coral_plastic"
+  ],
+  "parts": 16,
+  "use": "外接/内切球分型",
+  "vertices": 3450
+ },
+ "tangram_set": {
+  "bytes": 173756,
+  "chinese": "七巧板",
+  "faces": 1830,
+  "groups": [
+   "tangram_piece_0",
+   "tangram_piece_1",
+   "tangram_piece_2",
+   "tangram_piece_3",
+   "tangram_piece_4",
+   "tangram_piece_5",
+   "tangram_piece_6",
+   "tangram_tray"
+  ],
+  "materials": [
+   "blue_enamel",
+   "coral_plastic",
+   "green_enamel",
+   "tangram_amber",
+   "tangram_red",
+   "tangram_teal",
+   "violet_plastic",
+   "wood_walnut"
+  ],
+  "parts": 8,
+  "use": "平面几何教具",
+  "vertices": 1430
+ },
+ "three_perpendiculars_rig": {
+  "bytes": 283503,
+  "chinese": "三垂线定理架",
+  "faces": 3392,
+  "groups": [
+   "base_plane",
+   "oblique_pa",
+   "perpendicular_po",
+   "plane_line_l",
+   "projection_oa",
+   "rig_points"
+  ],
+  "materials": [
+   "amber_plastic",
+   "coordinate_floor",
+   "copper",
+   "coral_plastic",
+   "red_enamel",
+   "teal_plastic",
+   "violet_plastic"
+  ],
+  "parts": 9,
+  "use": "线面垂直",
+  "vertices": 1991
+ },
+ "torus": {
+  "bytes": 2545962,
+  "chinese": "圆环面",
+  "faces": 29920,
+  "groups": [
+   "torus_body"
+  ],
+  "materials": [
+   "ceramic_blue"
+  ],
+  "parts": 1,
+  "use": "旋转体拓展",
+  "vertices": 15228
+ },
+ "triangular_bipyramid": {
+  "bytes": 446235,
+  "chinese": "三棱双锥",
+  "faces": 5214,
+  "groups": [
+   "triangular_bipyramid_body",
+   "triangular_bipyramid_edges",
+   "triangular_bipyramid_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 15,
+  "use": "组合体",
+  "vertices": 3114
+ },
+ "triangular_frustum": {
+  "bytes": 510955,
+  "chinese": "正三棱台",
+  "faces": 5918,
+  "groups": [
+   "triangular_frustum_body",
+   "triangular_frustum_edges",
+   "triangular_frustum_vertices"
+  ],
+  "materials": [
+   "brushed_steel",
+   "copper",
+   "teal_plastic"
+  ],
+  "parts": 16,
+  "use": "棱台",
+  "vertices": 3540
+ },
+ "triangular_prism": {
+  "bytes": 509717,
+  "chinese": "直三棱柱",
+  "faces": 5918,
+  "groups": [
+   "triangular_prism_body",
+   "triangular_prism_edges",
+   "triangular_prism_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 16,
+  "use": "外接球分型",
+  "vertices": 3540
+ },
+ "triangular_pyramid": {
+  "bytes": 347740,
+  "chinese": "三棱锥",
+  "faces": 4116,
+  "groups": [
+   "triangular_pyramid_body",
+   "triangular_pyramid_edges",
+   "triangular_pyramid_vertices"
+  ],
+  "materials": [
+   "acrylic_clear",
+   "brushed_steel",
+   "copper"
+  ],
+  "parts": 11,
+  "use": "三棱锥12型母体",
+  "vertices": 2428
+ },
+ "unit_circle": {
+  "bytes": 1616339,
+  "chinese": "单位圆",
+  "faces": 19020,
+  "groups": [
+   "unit_angle_arc",
+   "unit_axes",
+   "unit_circle_ring",
+   "unit_cos",
+   "unit_disc",
+   "unit_point",
+   "unit_radius",
+   "unit_sin",
+   "unit_tan",
+   "unit_ticks"
+  ],
+  "materials": [
+   "amber_plastic",
+   "brushed_steel",
+   "cast_iron",
+   "copper",
+   "coral_plastic",
+   "gold_trim",
+   "graph_paper_blue",
+   "teal_plastic",
+   "violet_plastic",
+   "white_enamel"
+  ],
+  "parts": 24,
+  "use": "三角函数定义",
+  "vertices": 10527
+ },
+ "vector_arrows_set": {
+  "bytes": 238524,
+  "chinese": "空间向量箭头组",
+  "faces": 2662,
+  "groups": [
+   "parallelogram_dashed",
+   "projection_drop",
+   "projection_segment",
+   "vector_a",
+   "vector_b",
+   "vector_floor",
+   "vector_origin",
+   "vector_sum"
+  ],
+  "materials": [
+   "amber_plastic",
+   "coordinate_floor",
+   "copper",
+   "gold_trim",
+   "red_enamel",
+   "silver_trim",
+   "teal_plastic",
+   "violet_plastic"
+  ],
+  "parts": 20,
+  "use": "向量加法/数量积投影",
+  "vertices": 1823
+ }
+}

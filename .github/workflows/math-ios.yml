@@ -1,9 +1,8 @@
 name: MathLab iOS Build
 
-# 数境MathX 独立数学 App iOS 原生端。
-# 线B（mathx-scenes-b-1217）：只做场景审计 + 编译校验，不打包 IPA、
-# 不发布 release、不合 main；出包由集成线在资产/内容/步骤合入后统一做。
-# 注意：不要碰 StudyBot 的 latest-v9 与化境ChemX 的 chem-latest 标签。
+# 数境MathX 独立数学 App：四线集成（资产/场景/步骤DIY/内容）后
+# archive 未签名 IPA 并上传 artifact（MathLab-ipa），不合 main、
+# 不发布 release。注意：不要碰 StudyBot latest-v9 与化境 chem-latest。
 
 on:
   push:
@@ -43,25 +42,106 @@ jobs:
             echo "synced math-data.json from math-app/shared/"
           fi
           python3 math-app/ios/gen_pbxproj.py
+          ls math-app/ios/MathLab/Resources/MathXAssets/Models | wc -l
+          ls math-app/ios/MathLab/Resources/MathXAssets/Textures | wc -l
 
-      # 线B 场景审计闸门：197 数据专题逐个专属、向量不超纲、四开关接线
       - name: Scene audit gate (line B)
         run: python3 math-app/ios/scene_audit.py
+
+      - name: Integration audit gate (four lanes)
+        run: |
+          python3 math-app/ios/integration_audit.py
+          python3 math-app/shared/validate_math_data.py
 
       - name: List project (xcodebuild -list)
         run: |
           cd math-app/ios
           xcodebuild -list -project MathLab.xcodeproj
 
-      # 只编译校验（generic iOS，未签名），不 archive、不打包 IPA
-      - name: Compile check (unsigned, no IPA)
+      - name: Archive (unsigned)
         run: |
           cd math-app/ios
           xcodebuild -project MathLab.xcodeproj \
             -scheme MathLab \
             -configuration Release \
             -destination 'generic/platform=iOS' \
-            build \
+            -archivePath build/MathLab.xcarchive \
+            archive \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO
+
+      - name: Package unsigned IPA + verify assets inside
+        run: |
+          cd math-app/ios
+          APP_PATH=$(ls -d build/MathLab.xcarchive/Products/Applications/*.app | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          rm -rf Payload MathLab.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          echo "--- HD assets inside app ---"
+          ls Payload/MathLab.app/MathXAssets/Models/*.obj | wc -l
+          ls Payload/MathLab.app/MathXAssets/Textures/*.png | wc -l
+          test $(ls Payload/MathLab.app/MathXAssets/Models/*.obj | wc -l) -eq 81
+          test $(ls Payload/MathLab.app/MathXAssets/Textures/*.png | wc -l) -eq 409
+          ls -lh Payload/MathLab.app/math-data.json
+          /usr/bin/zip -r -q MathLab.ipa Payload
+          echo "--- IPA info ---"
+          ls -lh MathLab.ipa
+          stat -f%z MathLab.ipa
+          shasum -a 256 MathLab.ipa
+          echo "--- Bundle info ---"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "Payload/MathLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "Payload/MathLab.app/Info.plist" || true
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "Payload/MathLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/MathLab.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/MathLab.app/Info.plist" || true
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MathLab-ipa
+          path: math-app/ios/MathLab.ipa
+          retention-days: 30
+
+      # Gate1 截图矩阵（模拟器代理，明说非真机）：深/浅 × Large/AX3
+      - name: Simulator screenshot matrix (Gate1 proxy)
+        continue-on-error: true
+        run: |
+          cd math-app/ios
+          xcodebuild -project MathLab.xcodeproj \
+            -scheme MathLab \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/sim \
+            build CODE_SIGNING_ALLOWED=NO
+          APP=$(ls -d build/sim/Build/Products/Debug-iphonesimulator/*.app | head -n 1)
+          echo "SIM_APP=$APP"
+          xcrun simctl list devices available | head -n 30
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[6-9]" | head -n 1 | grep -oE "[0-9A-F-]{36}")
+          echo "UDID=$UDID"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b || true
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p screenshots
+          for appearance in light dark; do
+            xcrun simctl ui "$UDID" appearance $appearance || true
+            for size in large accessibility-extra-extra-extra-large; do
+              xcrun simctl ui "$UDID" content_size $size || true
+              xcrun simctl terminate "$UDID" com.tifen.math || true
+              xcrun simctl launch "$UDID" com.tifen.math || true
+              sleep 6
+              xcrun simctl io "$UDID" screenshot "screenshots/home-$appearance-$size.png" || true
+            done
+          done
+          ls -lh screenshots/
+
+      - name: Upload screenshots artifact
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: MathLab-screenshots
+          path: math-app/ios/screenshots/
+          retention-days: 30
+          if-no-files-found: ignore

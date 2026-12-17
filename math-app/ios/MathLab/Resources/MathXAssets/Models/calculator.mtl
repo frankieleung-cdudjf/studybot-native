@@ -1,0 +1,21 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+map_Pm ../Textures/bakelite_black_metalness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl calculator_keys
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/calculator_keys_albedo.png
+map_Pr ../Textures/calculator_keys_roughness.png
+map_Pm ../Textures/calculator_keys_metalness.png
+norm ../Textures/calculator_keys_normal.png
+
+newmtl whiteboard
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/whiteboard_albedo.png
+map_Pr ../Textures/whiteboard_roughness.png
+map_Pm ../Textures/whiteboard_metalness.png
+norm ../Textures/whiteboard_normal.png
+

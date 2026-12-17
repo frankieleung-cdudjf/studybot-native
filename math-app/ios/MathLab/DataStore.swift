@@ -15,7 +15,18 @@ final class DataStore: ObservableObject {
     @AppStorage("showLabels") var showLabels: Bool = true
     @AppStorage("showAxes") var showAxes: Bool = true
     @AppStorage("fpsCap") var fpsCap: Int = 60
-    @AppStorage("highQuality") var highQuality: Bool = true
+    @AppStorage("highQuality") var highQuality: Bool = false
+    /// 外观三档：system 跟随系统 / light 浅色 / dark 深色（不锁暗色）
+    @AppStorage("appearance") var appearance: String = "system"
+    var colorScheme: ColorScheme? {
+        switch appearance {
+        case "light": return .light
+        case "dark": return .dark
+        default: return nil
+        }
+    }
+    /// 60fps 封顶防发热（均衡档默认）
+    var cappedFPS: Int { min(max(fpsCap, 30), 60) }
 
     private let defaults = UserDefaults.standard
     private enum Key {

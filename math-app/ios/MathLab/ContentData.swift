@@ -35,6 +35,8 @@ var options: [String]
 var answerIndex: Int
 var explanation: String
 var moduleTitle: String = ""
+var figureSvg: String = ""
+var sourceKind: String = ""
 }
 
 enum ContentData {

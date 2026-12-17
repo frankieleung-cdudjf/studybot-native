@@ -865,7 +865,7 @@ struct MathScene3DView: UIViewRepresentable {
     }
 
     func updateUIView(_ view: SCNView, context: Context) {
-        view.preferredFramesPerSecond = fpsCap
+        view.preferredFramesPerSecond = min(fpsCap, 60)
         if resetToken != context.coordinator.lastResetToken {
             context.coordinator.lastResetToken = resetToken
             if let stage = context.coordinator.stage,

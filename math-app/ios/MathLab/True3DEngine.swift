@@ -181,7 +181,14 @@ enum Math3D {
         view.allowsCameraControl = interactive
         view.autoenablesDefaultLighting = false
         view.antialiasingMode = highQuality ? .multisampling4X : .multisampling2X
-        view.preferredFramesPerSecond = fpsCap
+        // 阴影降档明说：均衡 1024 / 高清 2048
+        stage.scene.rootNode.enumerateChildNodes { node, _ in
+            if let light = node.light, light.castsShadow {
+                let side: CGFloat = highQuality ? 2048 : 1024
+                light.shadowMapSize = CGSize(width: side, height: side)
+            }
+        }
+        view.preferredFramesPerSecond = min(fpsCap, 60)
         view.rendersContinuously = true
         view.backgroundColor = uiColor(0x0B0E26)
         // 360° 旋转无受阻：竖直角放满近整圈（避开正上/正下奇点各 1°），

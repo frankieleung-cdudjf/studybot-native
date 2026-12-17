@@ -77,6 +77,13 @@ struct FunctionParam: Decodable, Hashable {
         case defaultValue = "default"
     }
 
+    init(name: String, min: Double, max: Double, step: Double,
+         defaultValue: Double, meaning: String) {
+        self.name = name; self.min = min; self.max = max
+        self.step = step; self.defaultValue = defaultValue
+        self.meaning = meaning
+    }
+
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         name = (try? c.decodeIfPresent(String.self, forKey: .name)) ?? nil ?? "参数"
@@ -94,7 +101,7 @@ struct FunctionParam: Decodable, Hashable {
     }
     var safeStep: Double {
         guard step.isFinite, step > 0 else { return 0.1 }
-        return Swift.min(step, safeRange.upperBound - safeRange.lowerBound)
+        return min(step, safeRange.upperBound - safeRange.lowerBound)
     }
     var safeDefault: Double {
         guard defaultValue.isFinite else { return safeRange.lowerBound }
@@ -118,6 +125,15 @@ struct FunctionModelInfo: Decodable, Hashable {
         case figureStandard
     }
 
+    init(kind: String, view: String, toggles: [String],
+         params: [FunctionParam], readouts: [String],
+         animationSteps: [String], figureStandard: String) {
+        self.kind = kind; self.view = view; self.toggles = toggles
+        self.params = params; self.readouts = readouts
+        self.animationSteps = animationSteps
+        self.figureStandard = figureStandard
+    }
+
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         kind = (try? c.decodeIfPresent(String.self, forKey: .kind)) ?? nil ?? ""
@@ -138,6 +154,12 @@ struct FunctionDetail: Decodable, Hashable {
     var examAsks: [String]
 
     enum CodingKeys: String, CodingKey { case core, formulas, pitfalls, examAsks }
+
+    init(core: [String], formulas: [String], pitfalls: [String],
+         examAsks: [String]) {
+        self.core = core; self.formulas = formulas
+        self.pitfalls = pitfalls; self.examAsks = examAsks
+    }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -160,21 +182,65 @@ struct FunctionTopic: Decodable, Identifiable, Hashable {
 
     enum CodingKeys: String, CodingKey {
         case id, title, subtitle, keywords, checkpointRefs, model, detail
+        case recognition, formula, steps, example, pitfall, core, examAsk
     }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         id = (try? c.decodeIfPresent(String.self, forKey: .id)) ?? nil ?? ""
         title = (try? c.decodeIfPresent(String.self, forKey: .title)) ?? nil ?? "未命名专题"
-        subtitle = (try? c.decodeIfPresent(String.self, forKey: .subtitle)) ?? nil ?? ""
+        let recognition = (try? c.decodeIfPresent(String.self,
+                                                  forKey: .recognition)) ?? nil ?? ""
+        let coreLines = decodeFlexStrings(c, .core)
+        subtitle = (try? c.decodeIfPresent(String.self, forKey: .subtitle)) ?? nil
+            ?? (recognition.isEmpty ? (coreLines.first ?? "") : recognition)
         keywords = decodeFlexString(c, .keywords)
         checkpointRefs = (try? c.decodeIfPresent([Int].self,
                                                  forKey: .checkpointRefs)) ?? nil
             ?? ((try? c.decodeIfPresent([String].self,
                                         forKey: .checkpointRefs)) ?? nil)?
                 .compactMap { Int($0) } ?? []
-        model = (try? c.decodeIfPresent(FunctionModelInfo.self, forKey: .model)) ?? nil
-        detail = (try? c.decodeIfPresent(FunctionDetail.self, forKey: .detail)) ?? nil
+        let decodedModel = (try? c.decodeIfPresent(FunctionModelInfo.self,
+                                                   forKey: .model)) ?? nil
+        let steps = decodeFlexStrings(c, .steps)
+        if let decodedModel, !decodedModel.params.isEmpty {
+            model = decodedModel
+        } else {
+            // 集成接线：circ/insc/coord/rel 共 29 专题数据无 params，
+            // 给缩放滑杆 a（场景以 a 为缩放/进度，读数随之联动），
+            // 不再是无滑杆的静态页。
+            model = FunctionModelInfo(
+                kind: decodedModel?.kind ?? id, view: decodedModel?.view ?? "",
+                toggles: decodedModel?.toggles ?? [],
+                params: [FunctionParam(name: "a", min: 0.6, max: 1.4,
+                                       step: 0.05, defaultValue: 1,
+                                       meaning: "几何体缩放")],
+                readouts: decodedModel?.readouts ?? [],
+                animationSteps: decodedModel?.animationSteps ?? steps,
+                figureStandard: decodedModel?.figureStandard ?? "")
+        }
+        if let decodedDetail = (try? c.decodeIfPresent(FunctionDetail.self,
+                                                       forKey: .detail)) ?? nil {
+            detail = decodedDetail
+        } else {
+            let formula = (try? c.decodeIfPresent(String.self,
+                                                  forKey: .formula)) ?? nil ?? ""
+            let example = (try? c.decodeIfPresent(String.self,
+                                                  forKey: .example)) ?? nil ?? ""
+            let pitfall = (try? c.decodeIfPresent(String.self,
+                                                  forKey: .pitfall)) ?? nil ?? ""
+            let examAsk = (try? c.decodeIfPresent(String.self,
+                                                  forKey: .examAsk)) ?? nil ?? ""
+            var core = coreLines
+            if !recognition.isEmpty { core.insert(recognition, at: 0) }
+            core += steps
+            if !example.isEmpty { core.append("例：" + example) }
+            detail = core.isEmpty && formula.isEmpty ? nil : FunctionDetail(
+                core: core,
+                formulas: formula.isEmpty ? [] : [formula],
+                pitfalls: pitfall.isEmpty ? [] : [pitfall],
+                examAsks: examAsk.isEmpty ? [] : [examAsk])
+        }
     }
 
     var params: [FunctionParam] { model?.params ?? [] }
@@ -349,10 +415,15 @@ struct MathExample: Decodable, Identifiable, Hashable {
     var options: [String]
     var answerIndex: Int
     var explanation: String
+    var checkpointTags: [String] = []
+    var figureSvg: String = ""
+    var sourceKind: String = ""
 
     enum CodingKeys: String, CodingKey {
         case id, type, moduleRef, stem, options, answerIndex, explanation
+        case checkpointTags, figureSvg, source
     }
+    struct Source: Decodable { var kind: String = "" }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -363,6 +434,9 @@ struct MathExample: Decodable, Identifiable, Hashable {
         options = (try? c.decodeIfPresent([String].self, forKey: .options)) ?? nil ?? []
         answerIndex = (try? c.decodeIfPresent(Int.self, forKey: .answerIndex)) ?? nil ?? -1
         explanation = (try? c.decodeIfPresent(String.self, forKey: .explanation)) ?? nil ?? ""
+        checkpointTags = decodeFlexStrings(c, .checkpointTags)
+        figureSvg = (try? c.decodeIfPresent(String.self, forKey: .figureSvg)) ?? nil ?? ""
+        sourceKind = ((try? c.decodeIfPresent(Source.self, forKey: .source)) ?? nil)?.kind ?? ""
     }
 
     /// 可安全点选判分的题：题干非空、选项>=2、答案下标在范围内
@@ -372,24 +446,78 @@ struct MathExample: Decodable, Identifiable, Hashable {
     }
 }
 
+/// 集成接线：圆锥 13 / 立体 51 / 三角数列向量概率 15 共 79 专题
+/// 与函数、必考点同用 FunctionTopic 宽容解码（29 个无 params 者
+/// 在解码时补缩放滑杆），场景注册表按 id 专属渲染。
+struct TopicGroupData: Decodable {
+    var title: String
+    var subtitle: String
+    var topics: [FunctionTopic]
+}
+
 private struct MathDataRoot: Decodable {
     var functionLab: FunctionLabData?
     var mustKnowModels: MustKnowData?
     var examples: [MathExample]
+    var topicGroups: [TopicGroupData]
 
     enum CodingKeys: String, CodingKey {
         case functionLab, mustKnowModels, examples
+        case conicSections, solidGeometry, trigSeqVectorProb
+    }
+    enum ConicKeys: String, CodingKey { case doubleCone, curves, topics }
+    enum SolidKeys: String, CodingKey {
+        case solids, tetrahedronTypes, circumscribed, inscribed
+        case coordinateMethods, relations
     }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         functionLab = (try? c.decodeIfPresent(FunctionLabData.self,
                                               forKey: .functionLab)) ?? nil
-        // 必考点模型整组缺失/损坏时为 nil，界面按空数组处理
         mustKnowModels = (try? c.decodeIfPresent(MustKnowData.self,
                                                  forKey: .mustKnowModels)) ?? nil
         examples = ((try? c.decodeIfPresent(LossyArray<MathExample>.self,
                                             forKey: .examples)) ?? nil)?.elements ?? []
+        var groups: [TopicGroupData] = []
+        func topics<K: CodingKey>(_ box: KeyedDecodingContainer<K>,
+                                  _ key: K) -> [FunctionTopic] {
+            (((try? box.decodeIfPresent(LossyArray<FunctionTopic>.self,
+                                        forKey: key)) ?? nil)?.elements ?? [])
+                .filter { $0.isValid }
+        }
+        if let conic = try? c.nestedContainer(keyedBy: ConicKeys.self,
+                                              forKey: .conicSections) {
+            var list: [FunctionTopic] = []
+            if let dc = (try? conic.decodeIfPresent(FunctionTopic.self,
+                                                    forKey: .doubleCone)) ?? nil,
+               dc.isValid { list.append(dc) }
+            list += topics(conic, .curves) + topics(conic, .topics)
+            groups.append(TopicGroupData(
+                title: "圆锥曲线", subtitle: "双圆锥截面 · 曲线 · 焦点弦与定点定值",
+                topics: list))
+        }
+        if let solid = try? c.nestedContainer(keyedBy: SolidKeys.self,
+                                              forKey: .solidGeometry) {
+            groups.append(TopicGroupData(
+                title: "立体几何", subtitle: "几何体 · 三棱锥分型 · 外接球内切球",
+                topics: topics(solid, .solids) + topics(solid, .tetrahedronTypes)))
+            groups.append(TopicGroupData(
+                title: "外接球与内切球", subtitle: "补形 · 球心定位 · 等体积法",
+                topics: topics(solid, .circumscribed) + topics(solid, .inscribed)))
+            groups.append(TopicGroupData(
+                title: "空间向量与位置关系",
+                subtitle: "建系 · 法向量列方程 · 线面位置关系",
+                topics: topics(solid, .coordinateMethods) + topics(solid, .relations)))
+        }
+        let trig = topics(c, .trigSeqVectorProb)
+        if !trig.isEmpty {
+            groups.append(TopicGroupData(
+                title: "三角 · 数列 · 向量 · 概率",
+                subtitle: "单位圆 · 数列求和 · 分布与统计",
+                topics: trig))
+        }
+        topicGroups = groups.filter { !$0.topics.isEmpty }
     }
 }
 
@@ -400,6 +528,7 @@ enum MathDataStore {
         var lab: FunctionLabData?
         var mustKnowGroups: [MustKnowGroup]
         var examples: [MathExample]
+        var topicGroups: [TopicGroupData]
     }
 
     private static let loaded: Loaded? = load()
@@ -413,7 +542,8 @@ enum MathDataStore {
         else { return nil }
         return Loaded(lab: root.functionLab,
                       mustKnowGroups: root.mustKnowModels?.groups ?? [],
-                      examples: root.examples)
+                      examples: root.examples,
+                      topicGroups: root.topicGroups)
     }
 
     /// 数据包是否成功接入（false 时界面走硬编码回退）
@@ -431,6 +561,12 @@ enum MathDataStore {
         mustKnowGroups.flatMap { $0.topics }
     }
     static var mustKnowCount: Int { mustKnowTopics.count }
+    /// 圆锥/立体/三角数列向量概率 79 专题分组（集成接线）
+    static var topicGroups: [TopicGroupData] { loaded?.topicGroups ?? [] }
+    static var extraTopics: [FunctionTopic] {
+        topicGroups.flatMap { $0.topics }
+    }
+    static var extraTopicCount: Int { extraTopics.count }
     static var examples: [MathExample] {
         (loaded?.examples ?? []).filter { $0.isUsableChoice }
     }
@@ -438,12 +574,13 @@ enum MathDataStore {
     static func topic(id: String) -> FunctionTopic? {
         lab?.allTopics.first { $0.id == id }
             ?? mustKnowTopics.first { $0.id == id }
+            ?? extraTopics.first { $0.id == id }
     }
 
     static func searchTopics(_ query: String) -> [FunctionTopic] {
         let q = query.trimmingCharacters(in: .whitespaces).lowercased()
         guard !q.isEmpty else { return [] }
-        return (lab?.allTopics ?? []).filter {
+        return ((lab?.allTopics ?? []) + extraTopics).filter {
             $0.title.lowercased().contains(q) || $0.subtitle.contains(q)
                 || $0.keywords.contains(q)
         }
@@ -470,12 +607,15 @@ enum MathDataStore {
         let converted = examples.map { example in
             QuizQuestion(
                 id: example.id,
-                category: category(forModuleRef: example.moduleRef),
+                category: example.checkpointTags.first ?? category(forModuleRef: example.moduleRef),
                 stem: display(example.stem),
                 options: example.options.map { display($0) },
                 answerIndex: example.answerIndex,
                 explanation: display(example.explanation),
-                moduleTitle: topic(id: example.moduleRef)?.title ?? "")
+                moduleTitle: topic(id: example.moduleRef)?.title
+                    ?? MathContentStore.subPoint(id: example.moduleRef)?.moduleName ?? "",
+                figureSvg: example.figureSvg,
+                sourceKind: example.sourceKind)
         }
         return converted.isEmpty ? ContentData.questions : converted
     }
@@ -519,6 +659,7 @@ enum MathDataStore {
         if ref.hasPrefix("count-") { return "计数原理" }
         if ref.hasPrefix("stat-") { return "统计" }
         if ref.hasPrefix("mk-") { return "必考点" }
+        if ref.hasPrefix("cp-") || ref.hasPrefix("checkpoint-") { return "考点例题" }
         return "综合"
     }
 
@@ -535,7 +676,7 @@ enum MathDataStore {
         "pi": "π", "alpha": "α", "beta": "β", "omega": "ω", "varphi": "φ",
         "phi": "φ", "theta": "θ", "Delta": "Δ", "delta": "δ",
         "sin": "sin", "cos": "cos", "tan": "tan", "log": "log", "ln": "ln",
-        "cdot": "·", "times": "×", "pm": "±", "mp": "∓",
+        "cdot": "·", "times": "·", "pm": "±", "mp": "∓",
         "infty": "∞", "Rightarrow": "⇒", "rightarrow": "→", "to": "→",
         "sum": "Σ", "in": "∈", "notin": "∉", "cup": "∪", "cap": "∩",
         "subset": "⊂", "subseteq": "⊆", "perp": "⊥", "parallel": "∥",

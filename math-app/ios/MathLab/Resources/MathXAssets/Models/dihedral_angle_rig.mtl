@@ -1,0 +1,42 @@
+newmtl amber_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/amber_plastic_albedo.png
+map_Pr ../Textures/amber_plastic_roughness.png
+map_Pm ../Textures/amber_plastic_metalness.png
+norm ../Textures/amber_plastic_normal.png
+
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+map_Pm ../Textures/brushed_steel_metalness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl cast_iron
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/cast_iron_albedo.png
+map_Pr ../Textures/cast_iron_roughness.png
+map_Pm ../Textures/cast_iron_metalness.png
+norm ../Textures/cast_iron_normal.png
+
+newmtl coral_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coral_plastic_albedo.png
+map_Pr ../Textures/coral_plastic_roughness.png
+map_Pm ../Textures/coral_plastic_metalness.png
+norm ../Textures/coral_plastic_normal.png
+
+newmtl gold_trim
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/gold_trim_albedo.png
+map_Pr ../Textures/gold_trim_roughness.png
+map_Pm ../Textures/gold_trim_metalness.png
+norm ../Textures/gold_trim_normal.png
+
+newmtl teal_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/teal_plastic_albedo.png
+map_Pr ../Textures/teal_plastic_roughness.png
+map_Pm ../Textures/teal_plastic_metalness.png
+norm ../Textures/teal_plastic_normal.png
+

@@ -1,0 +1,21 @@
+newmtl brushed_steel
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brushed_steel_albedo.png
+map_Pr ../Textures/brushed_steel_roughness.png
+map_Pm ../Textures/brushed_steel_metalness.png
+norm ../Textures/brushed_steel_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+map_Pm ../Textures/copper_metalness.png
+norm ../Textures/copper_normal.png
+
+newmtl coral_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coral_plastic_albedo.png
+map_Pr ../Textures/coral_plastic_roughness.png
+map_Pm ../Textures/coral_plastic_metalness.png
+norm ../Textures/coral_plastic_normal.png
+

@@ -13,7 +13,7 @@ struct RootView: View {
                     .navigationDestination(for: MathModel.self) {
                         ModelDetailView(model: $0)
                     }
-                    .navigationDestination(for: Checkpoint.self) {
+                    .navigationDestination(for: ContentSubPoint.self) {
                         CheckpointDetailView(checkpoint: $0)
                     }
             }
@@ -25,7 +25,7 @@ struct RootView: View {
                     .navigationDestination(for: MathModel.self) {
                         ModelDetailView(model: $0)
                     }
-                    .navigationDestination(for: Checkpoint.self) {
+                    .navigationDestination(for: ContentSubPoint.self) {
                         CheckpointDetailView(checkpoint: $0)
                     }
             }
@@ -37,7 +37,7 @@ struct RootView: View {
                     .navigationDestination(for: MathModel.self) {
                         ModelDetailView(model: $0)
                     }
-                    .navigationDestination(for: Checkpoint.self) {
+                    .navigationDestination(for: ContentSubPoint.self) {
                         CheckpointDetailView(checkpoint: $0)
                     }
             }
@@ -49,7 +49,7 @@ struct RootView: View {
                     .navigationDestination(for: MathModel.self) {
                         ModelDetailView(model: $0)
                     }
-                    .navigationDestination(for: Checkpoint.self) {
+                    .navigationDestination(for: ContentSubPoint.self) {
                         CheckpointDetailView(checkpoint: $0)
                     }
             }
@@ -61,7 +61,7 @@ struct RootView: View {
                     .navigationDestination(for: MathModel.self) {
                         ModelDetailView(model: $0)
                     }
-                    .navigationDestination(for: Checkpoint.self) {
+                    .navigationDestination(for: ContentSubPoint.self) {
                         CheckpointDetailView(checkpoint: $0)
                     }
             }

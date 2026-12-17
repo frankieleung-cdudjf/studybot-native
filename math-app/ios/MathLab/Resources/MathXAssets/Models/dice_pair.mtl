@@ -1,0 +1,21 @@
+newmtl bakelite_black
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/bakelite_black_albedo.png
+map_Pr ../Textures/bakelite_black_roughness.png
+map_Pm ../Textures/bakelite_black_metalness.png
+norm ../Textures/bakelite_black_normal.png
+
+newmtl coral_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coral_plastic_albedo.png
+map_Pr ../Textures/coral_plastic_roughness.png
+map_Pm ../Textures/coral_plastic_metalness.png
+norm ../Textures/coral_plastic_normal.png
+
+newmtl dice_ivory
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/dice_ivory_albedo.png
+map_Pr ../Textures/dice_ivory_roughness.png
+map_Pm ../Textures/dice_ivory_metalness.png
+norm ../Textures/dice_ivory_normal.png
+

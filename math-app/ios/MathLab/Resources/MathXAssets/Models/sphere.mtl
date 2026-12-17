@@ -1,0 +1,28 @@
+newmtl amber_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/amber_plastic_albedo.png
+map_Pr ../Textures/amber_plastic_roughness.png
+map_Pm ../Textures/amber_plastic_metalness.png
+norm ../Textures/amber_plastic_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+map_Pm ../Textures/copper_metalness.png
+norm ../Textures/copper_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+map_Pm ../Textures/glass_clear_metalness.png
+norm ../Textures/glass_clear_normal.png
+
+newmtl gold_trim
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/gold_trim_albedo.png
+map_Pr ../Textures/gold_trim_roughness.png
+map_Pm ../Textures/gold_trim_metalness.png
+norm ../Textures/gold_trim_normal.png
+

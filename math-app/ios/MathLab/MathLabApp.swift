@@ -10,6 +10,7 @@ struct MathLabApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(store)
+                .preferredColorScheme(store.colorScheme)
         }
     }
 }

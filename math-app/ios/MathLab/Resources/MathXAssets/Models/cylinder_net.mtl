@@ -1,0 +1,14 @@
+newmtl grid_paper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/grid_paper_albedo.png
+map_Pr ../Textures/grid_paper_roughness.png
+map_Pm ../Textures/grid_paper_metalness.png
+norm ../Textures/grid_paper_normal.png
+
+newmtl teal_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/teal_plastic_albedo.png
+map_Pr ../Textures/teal_plastic_roughness.png
+map_Pm ../Textures/teal_plastic_metalness.png
+norm ../Textures/teal_plastic_normal.png
+

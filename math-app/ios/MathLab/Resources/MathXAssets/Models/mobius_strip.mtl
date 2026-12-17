@@ -1,0 +1,14 @@
+newmtl gold_trim
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/gold_trim_albedo.png
+map_Pr ../Textures/gold_trim_roughness.png
+map_Pm ../Textures/gold_trim_metalness.png
+norm ../Textures/gold_trim_normal.png
+
+newmtl satin_red
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/satin_red_albedo.png
+map_Pr ../Textures/satin_red_roughness.png
+map_Pm ../Textures/satin_red_metalness.png
+norm ../Textures/satin_red_normal.png
+

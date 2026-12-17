@@ -1,0 +1,35 @@
+newmtl brass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brass_albedo.png
+map_Pr ../Textures/brass_roughness.png
+map_Pm ../Textures/brass_metalness.png
+norm ../Textures/brass_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+map_Pm ../Textures/copper_metalness.png
+norm ../Textures/copper_normal.png
+
+newmtl elastic_band
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/elastic_band_albedo.png
+map_Pr ../Textures/elastic_band_roughness.png
+map_Pm ../Textures/elastic_band_metalness.png
+norm ../Textures/elastic_band_normal.png
+
+newmtl geoboard_peg
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/geoboard_peg_albedo.png
+map_Pr ../Textures/geoboard_peg_roughness.png
+map_Pm ../Textures/geoboard_peg_metalness.png
+norm ../Textures/geoboard_peg_normal.png
+
+newmtl teal_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/teal_plastic_albedo.png
+map_Pr ../Textures/teal_plastic_roughness.png
+map_Pm ../Textures/teal_plastic_metalness.png
+norm ../Textures/teal_plastic_normal.png
+

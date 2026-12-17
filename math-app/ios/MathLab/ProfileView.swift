@@ -95,7 +95,18 @@ struct ProfileView: View {
                 .tint(Theme.violet)
             Toggle("默认显示坐标轴", isOn: $store.showAxes)
                 .tint(Theme.violet)
-            Toggle("高画质（4X 抗锯齿）", isOn: $store.highQuality)
+            HStack {
+                Text("外观")
+                Spacer()
+                Picker("外观", selection: $store.appearance) {
+                    Text("跟随系统").tag("system")
+                    Text("浅色").tag("light")
+                    Text("深色").tag("dark")
+                }
+                .pickerStyle(.segmented)
+                .frame(width: 240)
+            }
+            Toggle("高画质（MSAA 4x · 阴影 2048）", isOn: $store.highQuality)
                 .tint(Theme.violet)
             HStack {
                 Text("帧率上限")
@@ -103,12 +114,11 @@ struct ProfileView: View {
                 Picker("帧率上限", selection: $store.fpsCap) {
                     Text("30 fps").tag(30)
                     Text("60 fps").tag(60)
-                    Text("120 fps").tag(120)
                 }
                 .pickerStyle(.segmented)
                 .frame(width: 220)
             }
-            Text("全屏看模型发热时，可降到 30 fps 并关高画质。")
+            Text("均衡档默认：60fps 封顶、MSAA 2x、阴影 1024；高画质 MSAA 4x、阴影 2048，仍封顶 60fps 防发热。全屏发热时可降到 30 fps。")
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }

@@ -1,0 +1,357 @@
+import SceneKit
+import SwiftUI
+import UIKit
+
+// MARK: - 线A 高清资产上台（集成接线）
+// 81 件逐件建模 OBJ + 100 套 PBR 四图 + 9 环境随包入 MathXAssets，
+// 经 MathHD.modelNode 真正加载进 SceneKit 舞台（不是只拷入凑包体）：
+//  · 模型/专题详情页下方「高清模型」面板按 id 映射加载对应 HD 件；
+//  · 模型页「高清展厅」可逐件打开全部 81 件；
+//  · 按场景只加载当前模型与其材质，离屏释放缓存。
+// 降档明说：均衡档 60fps 封顶 + MSAA 2x + 阴影 1024；高清档
+// MSAA 4x + 阴影 2048，仍 60fps 封顶防发热；贴图按需加载、
+// 系统按显示尺寸降采样解码（资产文件不缩水）。
+
+enum MathHDMapping {
+    /// 专题/目录 id → HD 模型名（逐型映射，计数见集成报告）
+    static let byTopicID: [String: String] = [
+        // 目录经典 22
+        "quadratic": "paraboloid", "sine": "sin_surface",
+        "exponential": "exponential_surface",
+        "logarithm": "function_plotter_stage", "power": "saddle_surface",
+        "absolute": "monkey_saddle", "derivative": "ripple_surface",
+        "conic-section": "double_cone", "circle": "sphere_section",
+        "ellipse": "conic_section_ellipse",
+        "hyperbola": "conic_section_hyperbola",
+        "parabola": "conic_section_parabola", "prism": "triangular_prism",
+        "pyramid": "square_pyramid", "tetrahedron": "regular_tetrahedron",
+        "cylinder-cone": "cone",
+        "sphere-circum": "cuboid_circumscribed_sphere",
+        "sphere-in": "cube_inscribed_sphere",
+        "dihedral": "dihedral_angle_rig", "unit-circle": "unit_circle",
+        "vector3d": "vector_arrows_set", "normal-curve": "gaussian_surface",
+        // 圆锥 13
+        "conic-double-cone": "double_cone", "conic-circle": "sphere_section",
+        "conic-ellipse": "ellipse_string_rig",
+        "conic-hyperbola": "hyperbola_zipper_rig",
+        "conic-parabola": "parabola_focus_rig",
+        "conic-line": "conic_section_ellipse",
+        "conic-midchord": "conic_section_ellipse",
+        "conic-fixed-point": "parabola_focus_rig",
+        "conic-fixed-value": "ellipse_string_rig",
+        "conic-area": "conic_section_parabola",
+        "conic-locus": "ellipse_string_rig",
+        "conic-eccentricity": "double_cone",
+        "conic-focal": "parabola_focus_rig",
+        // 立体 22（几何体 + 三棱锥分型）
+        "solid-prism": "triangular_prism", "solid-pyramid": "square_pyramid",
+        "solid-frustum": "square_frustum", "solid-cylinder": "cylinder",
+        "solid-cone": "cone", "solid-cone-frustum": "cone_frustum",
+        "solid-sphere": "sphere", "solid-composite": "cuboid",
+        "solid-section": "cube_section_hexagon", "solid-unfold": "cube_net",
+        "tet-regular": "regular_tetrahedron",
+        "tet-regular-pyramid": "triangular_pyramid",
+        "tet-corner": "right_angle_tetrahedron",
+        "tet-opposite-equal": "opposite_edges_tetrahedron",
+        "tet-opposite-perp": "opposite_edges_tetrahedron",
+        "tet-side-perp-base": "right_angle_tetrahedron",
+        "tet-right-base": "triangular_pyramid",
+        "tet-isosceles": "triangular_pyramid",
+        "tet-faces-perp": "right_angle_tetrahedron",
+        "tet-equal-side": "regular_tetrahedron",
+        "tet-midline": "opposite_edges_tetrahedron",
+        "tet-prism-cut": "triangular_prism",
+        // 外接/内切 14
+        "circ-cuboid": "cuboid_circumscribed_sphere",
+        "circ-prism": "prism_circumscribed_sphere",
+        "circ-regular-pyramid": "pyramid_circumscribed_sphere",
+        "circ-corner": "circumscribed_sphere_tetrahedron",
+        "circ-opposite-equal": "circumscribed_sphere_tetrahedron",
+        "circ-center-locate": "sphere_tangent_plane",
+        "circ-section": "sphere_section",
+        "circ-cone-cylinder": "cone",
+        "insc-volume": "inscribed_sphere_tetrahedron",
+        "insc-regular-tetra": "inscribed_sphere_tetrahedron",
+        "insc-regular-pyramid": "square_pyramid",
+        "insc-cone": "cone", "insc-cylinder": "cylinder",
+        "insc-cuboid": "cube_inscribed_sphere",
+        // 建系/关系 15
+        "coord-build": "coordinate_stage", "coord-points": "coordinate_axes_3d",
+        "coord-normal": "vector_arrows_set",
+        "coord-line-plane-angle": "line_plane_angle_rig",
+        "coord-dihedral": "dihedral_angle_rig",
+        "coord-point-plane-dist": "sphere_tangent_plane",
+        "coord-point-line-dist": "skew_lines_rig",
+        "coord-skew": "skew_lines_rig",
+        "coord-vs-geometry": "coordinate_stage",
+        "rel-line-line": "skew_lines_rig",
+        "rel-line-plane-parallel": "line_plane_angle_rig",
+        "rel-plane-plane-parallel": "coordinate_stage",
+        "rel-line-plane-perp": "three_perpendiculars_rig",
+        "rel-plane-plane-perp": "dihedral_angle_rig",
+        "rel-angle-dist": "dihedral_angle_rig",
+        // 三角数列向量概率 15
+        "trig-unit-circle": "unit_circle", "trig-identity": "unit_circle",
+        "trig-triangle-solve": "protractor_instrument",
+        "seq-arithmetic": "abacus", "seq-geometric": "coin_stack",
+        "seq-sum-methods": "geoboard_rig", "seq-recurrence": "helix_curve",
+        "vec-plane": "vector_arrows_set", "vec-space": "vector_arrows_set",
+        "prob-counting": "dice_pair", "prob-classical": "spinner_wheel",
+        "prob-distribution": "galton_board", "prob-binomial": "galton_board",
+        "prob-normal": "gaussian_surface", "prob-stats": "galton_board",
+    ]
+
+    static func asset(forTopicID id: String) -> String? { byTopicID[id] }
+    static var mappedTopicCount: Int { byTopicID.count }
+}
+
+/// HD 舞台：加载单件 OBJ（只加载当前模型材质），360° 旋转缩放，
+/// 环境 IBL 可切换，缩放滑杆联动。
+struct MathHDStageView: UIViewRepresentable {
+    var assetName: String
+    var scale: Double = 1
+    var environment: String = "env_hall_blue"
+    var highQuality: Bool = false
+
+    final class Coordinator {
+        var stage: Math3D.Stage?
+        var loadedKey: String = ""
+        var modelRoot: SCNNode?
+    }
+
+    func makeCoordinator() -> Coordinator { Coordinator() }
+
+    func makeUIView(context: Context) -> SCNView {
+        let view = SCNView()
+        let stage = Math3D.makeStage(cameraDistance: 10.5)
+        context.coordinator.stage = stage
+        Math3D.configure(view, stage: stage, interactive: true,
+                         fpsCap: 60, highQuality: highQuality)
+        // 均衡档降档明说：MSAA 2x（高清档 4x），60fps 封顶
+        MathHD.applyQuality(highQuality ? .high : .balanced, to: view)
+        if let camera = stage.cameraNode.camera {
+            MathHD.applyExposureGuard(to: camera)
+        }
+        rebuild(context: context)
+        return view
+    }
+
+    func updateUIView(_ view: SCNView, context: Context) {
+        view.preferredFramesPerSecond = 60
+        rebuild(context: context)
+    }
+
+    private func rebuild(context: Context) {
+        guard let stage = context.coordinator.stage else { return }
+        let key = "\(assetName)|\(environment)"
+        if key != context.coordinator.loadedKey {
+            context.coordinator.loadedKey = key
+            stage.content.childNodes.forEach { $0.removeFromParentNode() }
+            MathHD.applyStage(to: stage.scene, environment: environment)
+            if let node = MathHD.modelNode(assetName) {
+                let (minB, maxB) = node.boundingBox
+                let size = SCNVector3(maxB.x - minB.x, maxB.y - minB.y,
+                                      maxB.z - minB.z)
+                let maxDim = max(size.x, max(size.y, size.z), 0.001)
+                let fit = Float(5.2) / maxDim
+                node.scale = SCNVector3(fit, fit, fit)
+                node.position = SCNVector3(
+                    -(minB.x + maxB.x) / 2 * fit,
+                    -(minB.y + maxB.y) / 2 * fit,
+                    -(minB.z + maxB.z) / 2 * fit)
+                let holder = SCNNode()
+                holder.addChildNode(node)
+                stage.content.addChildNode(holder)
+                context.coordinator.modelRoot = holder
+            } else {
+                let label = LabelKit.label("高清模型缺失：\(assetName)",
+                                           at: Vec3(0, 0, 0),
+                                           hex: Math3D.roseHex)
+                stage.content.addChildNode(label)
+                context.coordinator.modelRoot = nil
+            }
+        }
+        let s = Float(min(max(scale, 0.5), 1.6))
+        context.coordinator.modelRoot?.scale = SCNVector3(s, s, s)
+    }
+
+    static func dismantleUIView(_ view: SCNView, coordinator: Coordinator) {
+        view.isPlaying = false
+        view.scene = nil
+        coordinator.stage = nil
+        // 按场景释放贴图/材质缓存，不全量常驻
+        MathHD.clearCaches()
+    }
+}
+
+/// 详情页 HD 面板（有映射才显示）：舞台 + 环境切换 + 缩放滑杆
+struct MathHDPanel: View {
+    var topicID: String
+    @State private var scale: Double = 1
+    @State private var environment: String = "env_hall_blue"
+    @EnvironmentObject private var store: DataStore
+
+    private static let environments: [(String, String)] = [
+        ("env_hall_blue", "蓝展厅"), ("env_chalk_classroom", "黑板教室"),
+        ("env_daylight_studio", "日光工作室"), ("env_dark_theatre", "暗剧场"),
+        ("env_sunset_hall", "落日展厅"), ("env_aurora", "极光夜"),
+        ("env_library_warm", "暖色书房"), ("stage_backdrop", "舞台背景"),
+        ("starfield_math", "星空星座"),
+    ]
+
+    var body: some View {
+        if let asset = MathHDMapping.asset(forTopicID: topicID) {
+            VStack(alignment: .leading, spacing: 12) {
+                Label("高清模型 · \(asset)", systemImage: "cube.transparent.fill")
+                    .font(.headline)
+                    .foregroundStyle(Theme.violet)
+                MathHDStageView(assetName: asset, scale: scale,
+                                environment: environment,
+                                highQuality: store.highQuality)
+                    .frame(height: 320)
+                    .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
+                                                style: .continuous))
+                HStack(spacing: 10) {
+                    Text("缩放").font(.subheadline)
+                    Slider(value: $scale, in: 0.6...1.4, step: 0.05)
+                        .tint(Theme.violet)
+                    Text(fmt(scale))
+                        .font(.subheadline.monospacedDigit().weight(.semibold))
+                        .foregroundStyle(Theme.cyan)
+                }
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(Self.environments, id: \.0) { env in
+                            Button(env.1) { environment = env.0 }
+                                .font(.caption.weight(.semibold))
+                                .padding(.horizontal, 12)
+                                .frame(minHeight: 36)
+                                .background(
+                                    environment == env.0
+                                        ? AnyShapeStyle(Theme.heroGradient)
+                                        : AnyShapeStyle(.ultraThinMaterial),
+                                    in: Capsule())
+                                .foregroundStyle(environment == env.0
+                                                 ? Color.white : Color.primary)
+                        }
+                    }
+                }
+                Text("逐件建模实体 + PBR 四图材质，拖动 360° 旋转、双指缩放；均衡档 60fps 封顶、MSAA 2x、阴影 1024，高清档 MSAA 4x、阴影 2048 仍封顶 60fps。")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            .mathCard()
+        }
+    }
+}
+
+/// 高清展厅：全部 81 件逐件可打开（展厅本体为首件）
+struct MathHDHallView: View {
+    @State private var query = ""
+
+    private var names: [String] {
+        let all = ["exhibition_hall"] + MathHD.modelNames.filter {
+            $0 != "exhibition_hall"
+        }
+        let q = query.trimmingCharacters(in: .whitespaces).lowercased()
+        return q.isEmpty ? all : all.filter { $0.contains(q) }
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                CapsuleSearchField(placeholder: "搜高清模型：sphere / cone / 展厅",
+                                   text: $query)
+                Text("共 \(MathHD.modelNames.count) 件逐件建模模型 · \(MathHD.materialNames.count) 套 PBR 材质 · \(MathHD.environmentNames.count) 套环境，全部随包、按场景加载。")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                LazyVStack(spacing: 12) {
+                    ForEach(Array(names.enumerated()), id: \.element) {
+                        index, name in
+                        NavigationLink {
+                            MathHDDetailView(assetName: name)
+                        } label: {
+                            HStack(spacing: 14) {
+                                Image(systemName: "cube.transparent.fill")
+                                    .font(.title2.weight(.semibold))
+                                    .foregroundStyle(.white)
+                                    .frame(width: 56, height: 56)
+                                    .background(
+                                        Theme.tileGradient(index),
+                                        in: RoundedRectangle(
+                                            cornerRadius: 16,
+                                            style: .continuous))
+                                VStack(alignment: .leading, spacing: 4) {
+                                    Text(name).font(.headline)
+                                        .foregroundStyle(.primary)
+                                    Text(name == "exhibition_hall"
+                                         ? "数学展厅本体 · 8 图版墙"
+                                         : "逐件建模 · PBR 四图")
+                                        .font(.subheadline)
+                                        .foregroundStyle(.secondary)
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                                    .font(.footnote.weight(.semibold))
+                                    .foregroundStyle(.secondary)
+                            }
+                            .mathCard(padding: 14)
+                        }
+                        .buttonStyle(PressableStyle())
+                    }
+                }
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle("高清展厅")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+struct MathHDDetailView: View {
+    var assetName: String
+    @State private var scale: Double = 1
+    @State private var environment: String = "env_hall_blue"
+    @EnvironmentObject private var store: DataStore
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                MathHDStageView(assetName: assetName, scale: scale,
+                                environment: environment,
+                                highQuality: store.highQuality)
+                    .frame(height: 420)
+                    .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
+                                                style: .continuous))
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(spacing: 10) {
+                        Text("缩放").font(.subheadline)
+                        Slider(value: $scale, in: 0.6...1.4, step: 0.05)
+                            .tint(Theme.violet)
+                        Text(fmt(scale))
+                            .font(.subheadline.monospacedDigit()
+                                .weight(.semibold))
+                            .foregroundStyle(Theme.cyan)
+                    }
+                    Picker("环境", selection: $environment) {
+                        ForEach(MathHD.environmentNames, id: \.self) { env in
+                            Text(env).tag(env)
+                        }
+                    }
+                    .pickerStyle(.menu)
+                    Text("拖动 360° 旋转、双指缩放。均衡档 60fps 封顶、MSAA 2x、阴影 1024；高清档 MSAA 4x、阴影 2048，仍封顶 60fps 防发热。")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                .mathCard()
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle(assetName)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}

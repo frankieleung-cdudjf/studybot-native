@@ -88,6 +88,14 @@ struct QuestionCard: View {
                 }
             }
             MathText(text: question.stem, size: 17, weight: .medium)
+            if !question.figureSvg.isEmpty {
+                FigureSVGView(svg: question.figureSvg)
+                    .frame(height: 190)
+                    .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+            }
+            if !question.sourceKind.isEmpty {
+                TagChip(text: question.sourceKind, tint: Theme.mint)
+            }
             ForEach(Array(question.options.enumerated()), id: \.offset) { index, option in
                 Button {
                     if !submitted {

@@ -1,0 +1,56 @@
+newmtl amber_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/amber_plastic_albedo.png
+map_Pr ../Textures/amber_plastic_roughness.png
+map_Pm ../Textures/amber_plastic_metalness.png
+norm ../Textures/amber_plastic_normal.png
+
+newmtl brass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/brass_albedo.png
+map_Pr ../Textures/brass_roughness.png
+map_Pm ../Textures/brass_metalness.png
+norm ../Textures/brass_normal.png
+
+newmtl copper
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/copper_albedo.png
+map_Pr ../Textures/copper_roughness.png
+map_Pm ../Textures/copper_metalness.png
+norm ../Textures/copper_normal.png
+
+newmtl coral_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coral_plastic_albedo.png
+map_Pr ../Textures/coral_plastic_roughness.png
+map_Pm ../Textures/coral_plastic_metalness.png
+norm ../Textures/coral_plastic_normal.png
+
+newmtl graph_paper_blue
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/graph_paper_blue_albedo.png
+map_Pr ../Textures/graph_paper_blue_roughness.png
+map_Pm ../Textures/graph_paper_blue_metalness.png
+norm ../Textures/graph_paper_blue_normal.png
+
+newmtl marker_body
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/marker_body_albedo.png
+map_Pr ../Textures/marker_body_roughness.png
+map_Pm ../Textures/marker_body_metalness.png
+norm ../Textures/marker_body_normal.png
+
+newmtl string_cord
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/string_cord_albedo.png
+map_Pr ../Textures/string_cord_roughness.png
+map_Pm ../Textures/string_cord_metalness.png
+norm ../Textures/string_cord_normal.png
+
+newmtl wood_walnut
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/wood_walnut_albedo.png
+map_Pr ../Textures/wood_walnut_roughness.png
+map_Pm ../Textures/wood_walnut_metalness.png
+norm ../Textures/wood_walnut_normal.png
+

@@ -1,0 +1,28 @@
+newmtl amber_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/amber_plastic_albedo.png
+map_Pr ../Textures/amber_plastic_roughness.png
+map_Pm ../Textures/amber_plastic_metalness.png
+norm ../Textures/amber_plastic_normal.png
+
+newmtl coral_plastic
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/coral_plastic_albedo.png
+map_Pr ../Textures/coral_plastic_roughness.png
+map_Pm ../Textures/coral_plastic_metalness.png
+norm ../Textures/coral_plastic_normal.png
+
+newmtl frosted_glass
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/frosted_glass_albedo.png
+map_Pr ../Textures/frosted_glass_roughness.png
+map_Pm ../Textures/frosted_glass_metalness.png
+norm ../Textures/frosted_glass_normal.png
+
+newmtl glass_clear
+Kd 0.85 0.85 0.85
+map_Kd ../Textures/glass_clear_albedo.png
+map_Pr ../Textures/glass_clear_roughness.png
+map_Pm ../Textures/glass_clear_metalness.png
+norm ../Textures/glass_clear_normal.png
+
