@@ -22,6 +22,7 @@ struct ProfileView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("我的")
+        .navigationBarTitleDisplayMode(.inline)
         .alert("提示", isPresented: Binding(
             get: { message != nil },
             set: { if !$0 { message = nil } })) {

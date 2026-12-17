@@ -75,7 +75,13 @@ extension View {
             .toolbarBackground(.visible, for: .navigationBar)
     }
 
-    func bottomTabClearance(_ height: CGFloat = 30) -> some View {
+    /// 底部 Tab 避让（线A整改 2026-12-18）：iOS 26+ 悬浮液态玻璃
+    /// Tab 胶囊高约 56–64pt 且浮在内容之上，系统 safe area 不保证
+    /// 给足内边距，旧值 30pt 时末卡/详情核心结论会被 Tab 盖住且
+    /// 滚不到完全露出。92pt = 胶囊高 + 底部悬浮边距 + 16pt 呼吸，
+    /// 作为 ScrollView 底部 content inset 后，任何页面最后一张卡
+    /// 都能完整滚到 Tab 上方。全 App 21 处调用共用此默认值。
+    func bottomTabClearance(_ height: CGFloat = 92) -> some View {
         self.safeAreaInset(edge: .bottom, spacing: 0) {
             Color.clear.frame(height: height)
         }

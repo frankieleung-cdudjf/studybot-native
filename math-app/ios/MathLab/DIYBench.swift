@@ -468,6 +468,7 @@ struct DIYBenchListView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("DIY 搭建台")
+        .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(for: DIYTask.self) { DIYTaskView(task: $0) }
     }
 }

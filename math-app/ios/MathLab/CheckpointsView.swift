@@ -8,6 +8,45 @@ struct CheckpointsView: View {
     @State private var expandedBooks: Set<String> = []
     @EnvironmentObject private var store: DataStore
 
+    /// 册序规范（线A整改）：绝不能用中文字符串 sorted()——字典序会把
+    /// 「选择性必修第三册」排到「第二册」前面（三 < 二）。按教材顺序
+    /// 显式排：必修一、二册 → 选择性必修一、二、三册；数据里出现
+    /// 规范外册名时按首次出现顺序排在规范册之后，不丢不乱。
+    static let bookOrder = ["必修第一册", "必修第二册",
+                            "选择性必修第一册", "选择性必修第二册",
+                            "选择性必修第三册"]
+    static func bookRank(_ book: String) -> Int {
+        bookOrder.firstIndex(of: book) ?? bookOrder.count
+    }
+    /// 章序同理：「第十章」字典序会跑到「第二章」前面，显式排。
+    static let chapterOrder = ["第一章", "第二章", "第三章", "第四章",
+                               "第五章", "第六章", "第七章", "第八章",
+                               "第九章", "第十章"]
+    static func chapterRank(_ chapter: String) -> Int {
+        chapterOrder.firstIndex(of: chapter) ?? chapterOrder.count
+    }
+
+    /// 实际出现的册，按规范册序（未知册按首次出现序殿后）
+    private var orderedBooks: [String] {
+        var seen: [String] = []
+        for module in MathContentStore.modules where !seen.contains(module.book) {
+            seen.append(module.book)
+        }
+        return seen.enumerated()
+            .sorted { (Self.bookRank($0.element), $0.offset)
+                    < (Self.bookRank($1.element), $1.offset) }
+            .map { $0.element }
+    }
+
+    /// 某册模块：章序优先，同章保持数据原序（稳定排序）
+    private func orderedModules(book: String) -> [ContentModule] {
+        MathContentStore.modules.enumerated()
+            .filter { $0.element.book == book }
+            .sorted { (Self.chapterRank($0.element.chapter), $0.offset)
+                    < (Self.chapterRank($1.element.chapter), $1.offset) }
+            .map { $0.element }
+    }
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
@@ -44,6 +83,7 @@ struct CheckpointsView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("考点")
+        .navigationBarTitleDisplayMode(.inline)
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: segment)
     }
 
@@ -65,9 +105,17 @@ struct CheckpointsView: View {
     private var checkpointList: some View {
         let q = query.trimmingCharacters(in: .whitespaces)
         if !q.isEmpty {
-            let results = MathContentStore.subPoints.filter {
-                $0.name.contains(q) || $0.keywords.contains(q) || $0.moduleName.contains(q)
-            }
+            let results = MathContentStore.subPoints.enumerated()
+                .filter {
+                    $0.element.name.contains(q)
+                        || $0.element.keywords.contains(q)
+                        || $0.element.moduleName.contains(q)
+                }
+                .sorted { (Self.bookRank($0.element.book),
+                           Self.chapterRank($0.element.chapter), $0.offset)
+                        < (Self.bookRank($1.element.book),
+                           Self.chapterRank($1.element.chapter), $1.offset) }
+                .map { $0.element }
             if results.isEmpty {
                 EmptyStateView(icon: "map", title: "没有找到考点", message: "换个关键词试试。")
             } else {
@@ -82,8 +130,8 @@ struct CheckpointsView: View {
         } else {
             Text("五册 \(MathContentStore.modules.count) 个模块 · \(MathContentStore.subPoints.count) 个二级考点，五段式逐个齐全")
                 .font(.caption).foregroundStyle(.secondary)
-            ForEach(Array(Set(MathContentStore.modules.map { $0.book })).sorted(), id: \.self) { book in
-                let mods = MathContentStore.modules.filter { $0.book == book }
+            ForEach(orderedBooks, id: \.self) { book in
+                let mods = orderedModules(book: book)
                 VStack(alignment: .leading, spacing: 10) {
                     Button {
                         withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
@@ -93,7 +141,9 @@ struct CheckpointsView: View {
                     } label: {
                         HStack {
                             Text(book).font(.headline)
+                                .fixedSize(horizontal: false, vertical: true)
                             TagChip(text: "\(mods.reduce(0) { $0 + $1.subPoints.count }) 个考点")
+                                .fixedSize()
                             Spacer()
                             Image(systemName: expandedBooks.contains(book)
                                   ? "chevron.up" : "chevron.down")
@@ -193,11 +243,15 @@ struct CheckpointDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                HStack(spacing: 8) {
-                    TagChip(text: checkpoint.book)
-                    TagChip(text: checkpoint.chapter, tint: Theme.cyan)
-                    TagChip(text: checkpoint.moduleName, tint: Theme.amber)
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        TagChip(text: checkpoint.book)
+                        TagChip(text: checkpoint.chapter, tint: Theme.cyan)
+                        TagChip(text: checkpoint.moduleName, tint: Theme.amber)
+                    }
+                    .padding(.vertical, 2)
                 }
+                .scrollClipDisabled()
                 section(title: "核心结论", icon: "target", lines: checkpoint.fivePart.core)
                 section(title: "推导过程", icon: "list.number", lines: checkpoint.fivePart.derivation)
                 VStack(alignment: .leading, spacing: 10) {

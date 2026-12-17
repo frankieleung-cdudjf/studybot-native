@@ -4,6 +4,9 @@ import SwiftUI
 struct HomeView: View {
     @State private var query = ""
     @EnvironmentObject private var store: DataStore
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    /// AX 大字体（AX1–AX5）下改纵向排布，防 hero/宫格横向溢出截断
+    private var isAccessibilitySize: Bool { dynamicTypeSize.isAccessibilitySize }
 
     private var searchResults: [MathModel] {
         query.trimmingCharacters(in: .whitespaces).isEmpty
@@ -85,7 +88,12 @@ struct HomeView: View {
 
     private var hero: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 10) {
+            // AX3 等大字体：图标与标题改纵向堆叠，标题/副题允许换行
+            // 完整显示，不横向挤压截断（线A整改）
+            let layout = isAccessibilitySize
+                ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10))
+                : AnyLayout(HStackLayout(spacing: 10))
+            layout {
                 Image(systemName: "function")
                     .font(.title.weight(.bold))
                     .foregroundStyle(.white)
@@ -94,13 +102,16 @@ struct HomeView: View {
                                 in: RoundedRectangle(cornerRadius: 15, style: .continuous))
                 VStack(alignment: .leading, spacing: 2) {
                     Text("数境MathX").font(.title2.bold()).foregroundStyle(.white)
+                        .fixedSize(horizontal: false, vertical: true)
                     Text("高中数学 · 看 · 调 · 悟")
                         .font(.subheadline).foregroundStyle(.white.opacity(0.85))
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             }
             Text("今天先攻：外接球补形法——拖动滑杆看球心与半径怎么变。")
                 .font(.subheadline.weight(.medium))
                 .foregroundStyle(.white.opacity(0.95))
+                .fixedSize(horizontal: false, vertical: true)
         }
         .padding(18)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -118,7 +129,9 @@ struct HomeView: View {
         ]
         return VStack(alignment: .leading, spacing: 12) {
             SectionTitle(title: "模型实验室", subtitle: "真 3D · 参数滑杆实时变形")
-            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())],
+            LazyVGrid(columns: isAccessibilitySize
+                        ? [GridItem(.flexible())]
+                        : [GridItem(.flexible()), GridItem(.flexible())],
                       spacing: 12) {
                 ForEach(Array(entries.enumerated()), id: \.offset) { index, entry in
                     NavigationLink {
@@ -135,6 +148,7 @@ struct HomeView: View {
                             Text(entry.0)
                                 .font(.headline)
                                 .foregroundStyle(.white)
+                                .fixedSize(horizontal: false, vertical: true)
                             Text(entry.2 == "函数" && MathDataStore.isLoaded
                              ? "\(MathDataStore.lab?.totalCount ?? 0) 个专题"
                              : "\(Catalog.models.filter { $0.category == entry.2 }.count) 个模型")
@@ -151,7 +165,10 @@ struct HomeView: View {
                     .staggered(index)
                 }
             }
-            HStack(spacing: 12) {
+            let entryLayout = isAccessibilitySize
+                ? AnyLayout(VStackLayout(spacing: 12))
+                : AnyLayout(HStackLayout(spacing: 12))
+            entryLayout {
                 NavigationLink {
                     CheckpointsView()
                 } label: {
@@ -203,10 +220,12 @@ struct HomeView: View {
                                     Text(model.subtitle)
                                         .font(.caption)
                                         .foregroundStyle(.secondary)
-                                        .lineLimit(2)
+                                        .lineLimit(isAccessibilitySize ? 4 : 2)
+                                        .fixedSize(horizontal: false, vertical: true)
                                 }
                                 .padding(14)
-                                .frame(width: 150, alignment: .leading)
+                                .frame(width: isAccessibilitySize ? 210 : 150,
+                                       alignment: .leading)
                                 .background(Theme.card,
                                             in: RoundedRectangle(cornerRadius: Theme.corner,
                                                                  style: .continuous))
@@ -249,7 +268,8 @@ struct HomeView: View {
                             MathText(text: item.formula, size: 15)
                         }
                         .padding(14)
-                        .frame(width: 230, alignment: .leading)
+                        .frame(width: isAccessibilitySize ? 290 : 230,
+                               alignment: .leading)
                         .background(Theme.card,
                                     in: RoundedRectangle(cornerRadius: Theme.corner,
                                                          style: .continuous))

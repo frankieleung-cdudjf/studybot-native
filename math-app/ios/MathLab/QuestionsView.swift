@@ -6,13 +6,19 @@ struct QuestionsView: View {
     @State private var category = "全部"
     @State private var query = ""
     @EnvironmentObject private var store: DataStore
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     /// 题库数据源：math-data.json examples（扩充后 100+），
     /// 加载失败回退硬编码精选题（MathDataStore.questions 内部处理）
     private var allQuestions: [QuizQuestion] { MathDataStore.questions }
 
     private var categories: [String] {
-        ["全部"] + Array(Set(allQuestions.map { $0.category })).sorted()
+        // 按数据首次出现序（即教材推进序），不用中文字典序乱排分类
+        var seen: [String] = []
+        for question in allQuestions where !seen.contains(question.category) {
+            seen.append(question.category)
+        }
+        return ["全部"] + seen
     }
 
     private var filtered: [QuizQuestion] {
@@ -27,7 +33,11 @@ struct QuestionsView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                HStack(spacing: 12) {
+                // AX 大字体三卡改纵向，防数字/标签横向挤压截断
+                let statLayout = dynamicTypeSize.isAccessibilitySize
+                    ? AnyLayout(VStackLayout(spacing: 12))
+                    : AnyLayout(HStackLayout(spacing: 12))
+                statLayout {
                     statCard(title: "已答", value: "\(store.answeredCount)", gradient: 0)
                     statCard(title: "答对", value: "\(store.correctCount)", gradient: 5)
                     statCard(title: "错题本", value: "\(store.wrongQuestions.count)", gradient: 4)
@@ -55,6 +65,7 @@ struct QuestionsView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("题库")
+        .navigationBarTitleDisplayMode(.inline)
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: category)
     }
 

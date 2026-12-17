@@ -911,6 +911,7 @@ struct StepPerformanceListView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("步骤演出")
+        .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(for: StepPerformance.self) { StepPlayerView(performance: $0) }
     }
 }
