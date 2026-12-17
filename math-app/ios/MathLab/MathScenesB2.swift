@@ -864,7 +864,7 @@ extension MathScenesB {
             readouts: { p in
                 ["两点绕轴夹角 θ = \(fmt(p.a))°",
                  "表面最短路径：展开成平面后两点连线段"]
-            }),
+            })
 
         // MARK: 三棱锥 12 型
         d["tet-regular"] = SceneSpec(
@@ -1496,7 +1496,7 @@ extension MathScenesB {
             readouts: { _ in
                 ["一般长方体没有内切球：三组对面距离须全相等",
                  "只有正方体有内切球，r = \\frac{a}{2}"]
-            }),
+            })
 
         // MARK: 建系 9
         d["coord-build"] = SceneSpec(
@@ -1770,7 +1770,7 @@ extension MathScenesB {
             readouts: { _ in
                 ["同题对照：有现成垂线用几何法，坐标好写用建系法",
                  "二面角几何法作平面角，建系法用法向量"]
-            }),
+            })
 
         // MARK: 线面关系 6
         d["rel-line-line"] = SceneSpec(
