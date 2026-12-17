@@ -25,6 +25,7 @@ SWIFT_FILES = [
     "ExperimentsView.swift", "ModelsView.swift", "TopicsView.swift",
     "SearchView.swift", "ToolsView.swift", "MineView.swift",
     "Phys3D.swift", "Phys3DScenesB.swift", "PhysDiy.swift",
+    "PhysStepStage.swift",
     "PhysIntegration.swift",
 ]
 # phys-data.json 由数据/集成线产出：放入 Resources 后重跑本脚本即自动注册打包；
