@@ -1,0 +1,598 @@
+import SwiftUI
+
+// MARK: - 函数实验室（math-data.json 数据驱动）
+// families / propertiesTopics / derivativeTopics 分组展示，
+// transforms / zeroTopics 独立列表+详情；数据未接入时回退硬编码模型。
+// 详情：subtitle/core/formulas/pitfalls/examAsks 全量显示（公式走
+// MathText 横杠排版），3D 按专题 id 走线B注册表专属场景（197 个全覆盖），
+// 滑杆按 model.params 数据驱动（字典存储，超过 4 个互不覆盖）。
+
+/// 专题 id → 目录经典场景 kind（注册表按 id 优先，未注册明说暂无专属）
+func sceneKind(forTopicID id: String) -> ModelKind {
+    sceneKind(forTopicID: id, modelKind: "")
+}
+
+/// 线B 注册表按 id 逐个专属（MathScenesB），kind 仅作目录模型回退；
+/// 滑杆与实时读数按 model.params 数据驱动并与场景联动。
+func sceneKind(forTopicID id: String, modelKind: String) -> ModelKind {
+    switch id {
+    case "fn-quadratic": return .quadratic
+    case "fn-sinetype": return .sine
+    case "fn-exp": return .exponential
+    case "fn-log": return .logarithm
+    case "fn-power": return .power
+    case "fn-abs": return .absolute
+    case "fn-sin", "fn-cos": return .unitCircle
+    default:
+        if id.hasPrefix("dv-") { return .derivative }
+        switch modelKind {
+        case "unitCircle", "unitCircleCurve": return .unitCircle
+        case "normalCurve": return .normalCurve
+        case "vector3d", "vector3D": return .vector3D
+        default:
+            return ModelKind(rawValue: modelKind) ?? .genericCurve
+        }
+    }
+}
+
+func topicIcon(forTopicID id: String) -> String {
+    if id.hasPrefix("dv-") { return "pencil.and.ruler" }
+    if id.hasPrefix("tf-") { return "arrow.left.arrow.right" }
+    if id.hasPrefix("zero-") { return "scope" }
+    if id.hasPrefix("prop") { return "list.bullet.rectangle" }
+    if id.hasPrefix("ineq-") { return "greaterthan.circle" }
+    if id.hasPrefix("set-") || id.hasPrefix("logic-") {
+        return "circle.grid.2x2"
+    }
+    if id.hasPrefix("complex-") || id.hasPrefix("cplx-") {
+        return "number.circle"
+    }
+    if id.hasPrefix("line-") || id.hasPrefix("circle-")
+        || id.hasPrefix("analytic-") || id.hasPrefix("plane-") {
+        return "chart.xyaxis.line"
+    }
+    if id.hasPrefix("trig-") { return "triangle" }
+    if id.hasPrefix("seq-") { return "list.number" }
+    if id.hasPrefix("vec-") { return "arrow.up.right" }
+    if id.hasPrefix("count-") || id.hasPrefix("prob-")
+        || id.hasPrefix("stat-") { return "chart.bar" }
+    return "chart.line.uptrend.xyaxis"
+}
+
+/// 独立函数实验室页（首页「函数实验室」入口）
+struct FunctionLabView: View {
+    @State private var query = ""
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                CapsuleSearchField(placeholder: "搜函数专题：单调性 / 零点 / 切线放缩",
+                                   text: $query)
+                FunctionLabSections(query: query)
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle("函数实验室")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// 数据驱动分组列表（函数实验室页与模型页「函数」分类共用）
+struct FunctionLabSections: View {
+    var query: String = ""
+
+    private func matches(_ title: String, _ subtitle: String,
+                         _ keywords: String = "") -> Bool {
+        let q = query.trimmingCharacters(in: .whitespaces).lowercased()
+        if q.isEmpty { return true }
+        return title.lowercased().contains(q) || subtitle.contains(q)
+            || keywords.contains(q)
+    }
+
+    private var families: [FunctionTopic] {
+        MathDataStore.families.filter { matches($0.title, $0.subtitle, $0.keywords) }
+    }
+    private var properties: [FunctionTopic] {
+        MathDataStore.propertiesTopics.filter {
+            matches($0.title, $0.subtitle, $0.keywords)
+        }
+    }
+    private var derivatives: [FunctionTopic] {
+        MathDataStore.derivativeTopics.filter {
+            matches($0.title, $0.subtitle, $0.keywords)
+        }
+    }
+    private var transforms: [TransformTopic] {
+        MathDataStore.transforms.filter { matches($0.title, $0.rule) }
+    }
+    private var zeros: [ZeroTopic] {
+        MathDataStore.zeroTopics.filter {
+            matches($0.title, $0.core.joined(separator: " "))
+        }
+    }
+    private var isEmpty: Bool {
+        families.isEmpty && properties.isEmpty && derivatives.isEmpty
+            && transforms.isEmpty && zeros.isEmpty
+    }
+
+    var body: some View {
+        if !MathDataStore.isLoaded {
+            EmptyStateView(icon: "function", title: "函数数据未接入",
+                           message: "math-data.json 未能加载，已回退内置模型目录。")
+        } else if isEmpty {
+            EmptyStateView(icon: "magnifyingglass", title: "没有找到专题",
+                           message: "换个关键词试试，如「单调」「零点」「平移」。")
+        } else {
+            VStack(alignment: .leading, spacing: 20) {
+                topicGroup(title: "函数族", subtitle: "图像 · 性质 · 参数滑杆",
+                           topics: families, gradientBase: 0)
+                topicGroup(title: "函数性质", subtitle: "定义域 · 单调 · 奇偶 · 周期",
+                           topics: properties, gradientBase: 2)
+                topicGroup(title: "导数专题", subtitle: "切线 · 单调 · 极值 · 构造",
+                           topics: derivatives, gradientBase: 4)
+                if !transforms.isEmpty {
+                    VStack(alignment: .leading, spacing: 12) {
+                        SectionTitle(title: "图像变换",
+                                     subtitle: "平移 · 伸缩 · 翻折 · 对称")
+                        ForEach(Array(transforms.enumerated()), id: \.element.id) {
+                            index, topic in
+                            NavigationLink {
+                                TransformTopicDetailView(topic: topic)
+                            } label: {
+                                TopicRow(icon: topicIcon(forTopicID: topic.id),
+                                         gradientIndex: index + 1,
+                                         title: topic.title,
+                                         subtitle: MathDataStore.display(topic.rule),
+                                         tag: "图像变换")
+                            }
+                            .buttonStyle(PressableStyle())
+                        }
+                    }
+                }
+                if !zeros.isEmpty {
+                    VStack(alignment: .leading, spacing: 12) {
+                        SectionTitle(title: "零点与方程",
+                                     subtitle: "零点个数 · 交点 · 函数模型")
+                        ForEach(Array(zeros.enumerated()), id: \.element.id) {
+                            index, topic in
+                            NavigationLink {
+                                ZeroTopicDetailView(topic: topic)
+                            } label: {
+                                TopicRow(icon: topicIcon(forTopicID: topic.id),
+                                         gradientIndex: index + 3,
+                                         title: topic.title,
+                                         subtitle: topic.core.first.map {
+                                             MathDataStore.display($0)
+                                         } ?? topic.subtitle,
+                                         tag: "零点与方程")
+                            }
+                            .buttonStyle(PressableStyle())
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func topicGroup(title: String, subtitle: String,
+                            topics: [FunctionTopic],
+                            gradientBase: Int) -> some View {
+        if !topics.isEmpty {
+            VStack(alignment: .leading, spacing: 12) {
+                SectionTitle(title: title, subtitle: subtitle)
+                ForEach(Array(topics.enumerated()), id: \.element.id) { index, topic in
+                    NavigationLink {
+                        FunctionTopicDetailView(topic: topic)
+                    } label: {
+                        TopicRow(icon: topicIcon(forTopicID: topic.id),
+                                 gradientIndex: gradientBase + index,
+                                 title: topic.title,
+                                 subtitle: MathDataStore.display(topic.subtitle),
+                                 tag: title)
+                    }
+                    .buttonStyle(PressableStyle())
+                }
+            }
+        }
+    }
+}
+
+struct TopicRow: View {
+    var icon: String
+    var gradientIndex: Int
+    var title: String
+    var subtitle: String
+    var tag: String
+
+    var body: some View {
+        HStack(spacing: 14) {
+            Image(systemName: icon)
+                .font(.title2.weight(.semibold))
+                .foregroundStyle(.white)
+                .frame(width: 56, height: 56)
+                .background(Theme.tileGradient(gradientIndex),
+                            in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            VStack(alignment: .leading, spacing: 4) {
+                Text(title).font(.headline)
+                    .foregroundStyle(.primary)
+                if !subtitle.isEmpty {
+                    Text(subtitle)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(2)
+                }
+                TagChip(text: tag)
+            }
+            Spacer()
+            Image(systemName: "chevron.right")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(.secondary)
+        }
+        .mathCard(padding: 14)
+    }
+}
+
+// MARK: - 专题详情（families / propertiesTopics / derivativeTopics）
+
+struct FunctionTopicDetailView: View {
+    var topic: FunctionTopic
+    /// 所属分组标签（必考点模型传分组名，函数实验室为空不显示）
+    var tag: String = ""
+    @State private var values: [String: Double]
+    @EnvironmentObject private var store: DataStore
+
+    init(topic: FunctionTopic) {
+        self.topic = topic
+        var initial: [String: Double] = [:]
+        for (index, param) in topic.params.enumerated() {
+            initial[Self.key(index: index, param: param)] = param.safeDefault
+        }
+        _values = State(initialValue: initial)
+    }
+
+    private static func key(index: Int, param: FunctionParam) -> String {
+        "\(index):\(param.name)"
+    }
+
+    /// 场景参数：全部命名参数进字典（不覆盖），前 4 个按顺序映射 a/b/c/d 槽位
+    private var sceneParams: ModelParams {
+        var dict: [String: Double] = [:]
+        let slots = ["a", "b", "c", "d"]
+        for (index, param) in topic.params.enumerated() {
+            let value = values[Self.key(index: index, param: param)]
+                ?? param.safeDefault
+            dict[Self.key(index: index, param: param)] = value
+            if index < slots.count {
+                // 单位圆场景以角度计，JSON θ 为弧度（范围约 0...2π 时换算）
+                if index == 0,
+                   sceneKind(forTopicID: topic.id,
+                             modelKind: topic.model?.kind ?? "") == .unitCircle,
+                   param.max <= 6.5, param.min >= 0 {
+                    dict[slots[index]] = value * 180 / Double.pi
+                } else {
+                    dict[slots[index]] = value
+                }
+            }
+        }
+        if topic.params.isEmpty { dict = ["a": 1, "b": 0, "c": 0, "d": 0] }
+        return ModelParams(values: dict)
+    }
+
+    private var sceneModel: MathModel {
+        MathModel(
+            id: topic.id, title: topic.title, subtitle: topic.subtitle,
+            category: tag.isEmpty ? "函数" : tag,
+            kind: sceneKind(forTopicID: topic.id,
+                            modelKind: topic.model?.kind ?? ""),
+            icon: topicIcon(forTopicID: topic.id), gradientIndex: 0,
+            formula: topic.detail?.formulas.first ?? "",
+            keywords: topic.keywords,
+            points: topic.detail?.core ?? [],
+            pitfalls: topic.detail?.pitfalls ?? [],
+            defaults: sceneParams,
+            paramSpecs: topic.params.enumerated().map { index, param in
+                ParamSpec(key: Self.key(index: index, param: param),
+                          label: param.label, range: param.safeRange,
+                          step: param.safeStep)
+            })
+    }
+
+    private var relatedQuestions: [QuizQuestion] {
+        MathDataStore.questions(forModuleRef: topic.id)
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                if !tag.isEmpty {
+                    TagChip(text: "必考点 · \(tag)")
+                        .padding(.horizontal, 4)
+                }
+                if !topic.subtitle.isEmpty {
+                    MathText(text: MathDataStore.display(topic.subtitle), size: 17,
+                             weight: .medium)
+                        .padding(.horizontal, 4)
+                }
+
+                // 3D 模型区（线B专属场景：四开关/纯模型/复位/全屏/双视图）
+                ScenePanel(model: sceneModel, params: sceneParams,
+                           fpsCap: store.fpsCap, highQuality: store.highQuality,
+                           height: 360)
+
+                if !topic.params.isEmpty {
+                    VStack(alignment: .leading, spacing: 14) {
+                        Label("参数调节", systemImage: "slider.horizontal.3")
+                            .font(.headline)
+                            .foregroundStyle(Theme.violet)
+                        ForEach(Array(topic.params.enumerated()),
+                                id: \.offset) { index, param in
+                            VStack(spacing: 4) {
+                                HStack {
+                                    Text(param.label)
+                                        .font(.subheadline.weight(.medium))
+                                    Spacer()
+                                    Text(fmt(values[Self.key(index: index,
+                                                              param: param)]
+                                             ?? param.safeDefault))
+                                        .font(.subheadline.monospacedDigit()
+                                            .weight(.semibold))
+                                        .foregroundStyle(Theme.cyan)
+                                        .padding(.horizontal, 10)
+                                        .padding(.vertical, 3)
+                                        .background(Theme.cyan.opacity(0.14),
+                                                    in: Capsule())
+                                }
+                                Slider(value: binding(index: index, param: param),
+                                       in: param.safeRange, step: param.safeStep)
+                                    .tint(Theme.violet)
+                            }
+                        }
+                        Button {
+                            withAnimation(.spring(response: 0.45,
+                                                  dampingFraction: 0.8)) {
+                                for (index, param) in topic.params.enumerated() {
+                                    values[Self.key(index: index, param: param)]
+                                        = param.safeDefault
+                                }
+                            }
+                        } label: {
+                            Label("恢复默认参数", systemImage: "arrow.counterclockwise")
+                                .font(.subheadline.weight(.semibold))
+                                .frame(maxWidth: .infinity, minHeight: 44)
+                        }
+                        .buttonStyle(PressableStyle())
+                        .background(Theme.violet.opacity(0.12), in: Capsule())
+                        .foregroundStyle(Theme.violet)
+                    }
+                    .mathCard()
+                }
+
+                readoutsSection
+                detailSections(detail: topic.detail,
+                               fallbackCore: [],
+                               fallbackPitfalls: [],
+                               fallbackExamAsks: [])
+
+                if let steps = topic.model?.animationSteps, !steps.isEmpty {
+                    BulletSection(title: "演示步骤", icon: "play.circle",
+                                  items: steps.map { MathDataStore.display($0) })
+                }
+
+                if !relatedQuestions.isEmpty {
+                    VStack(alignment: .leading, spacing: 12) {
+                        SectionTitle(title: "配套例题",
+                                     subtitle: "点选作答，提交后才显示答案与解析")
+                        ForEach(relatedQuestions) { question in
+                            QuestionCard(question: question)
+                        }
+                    }
+                }
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle(topic.title)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var readoutsSection: some View {
+        // 场景读数随滑杆实时变化；model.readouts 是关注量名称，
+        // 合成一行提示，不冒充实时数值
+        var lines = MathSceneBuilder.readouts(model: sceneModel,
+                                              params: sceneParams)
+        let watch = (topic.model?.readouts ?? [])
+            .map { MathDataStore.display($0) }
+            .filter { !$0.isEmpty }
+        if !watch.isEmpty {
+            lines.append("关注读数：" + watch.joined(separator: "、"))
+        }
+        return Group {
+            if !lines.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    Label("实时读数", systemImage: "gauge.with.dots.needle.50percent")
+                        .font(.headline)
+                        .foregroundStyle(Theme.violet)
+                    ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
+                        MathText(text: line, size: 16)
+                    }
+                }
+                .mathCard()
+            }
+        }
+    }
+
+    private func binding(index: Int, param: FunctionParam) -> Binding<Double> {
+        let key = Self.key(index: index, param: param)
+        return Binding(get: { values[key] ?? param.safeDefault },
+                       set: { values[key] = $0 })
+    }
+
+}
+
+/// core/formulas/pitfalls/examAsks 四段（公式横杠排版，文本先净化）
+@ViewBuilder
+func detailSections(detail: FunctionDetail?,
+                    fallbackCore: [String],
+                    fallbackPitfalls: [String],
+                    fallbackExamAsks: [String]) -> some View {
+    let core = (detail?.core ?? []) + fallbackCore
+    let formulas = detail?.formulas ?? []
+    let pitfalls = (detail?.pitfalls ?? []) + fallbackPitfalls
+    let examAsks = (detail?.examAsks ?? []) + fallbackExamAsks
+    if !core.isEmpty {
+        BulletSection(title: "核心结论", icon: "lightbulb",
+                      items: core.map { MathDataStore.display($0) })
+    }
+    if !formulas.isEmpty {
+        VStack(alignment: .leading, spacing: 10) {
+            Label("核心公式", systemImage: "function")
+                .font(.headline)
+                .foregroundStyle(Theme.violet)
+            ForEach(Array(formulas.enumerated()), id: \.offset) { _, formula in
+                MathText(text: MathDataStore.display(formula), size: 17)
+            }
+        }
+        .mathCard()
+    }
+    if !pitfalls.isEmpty {
+        BulletSection(title: "易错提醒", icon: "exclamationmark.triangle",
+                      items: pitfalls.map { MathDataStore.display($0) })
+    }
+    if !examAsks.isEmpty {
+        BulletSection(title: "高考怎么考", icon: "target",
+                      items: examAsks.map { MathDataStore.display($0) })
+    }
+}
+
+// MARK: - transforms / zeroTopics 详情
+
+
+/// 变换/零点专题场景区：进度滑杆 a（0→1）驱动专属场景变形与读数
+struct ProgressSceneSection: View {
+    var topicID: String
+    var title: String
+    @State private var progress = 0.65
+    @EnvironmentObject private var store: DataStore
+
+    private var sceneModel: MathModel {
+        MathModel(id: topicID, title: title, subtitle: "", category: "函数",
+                  kind: .genericCurve, icon: "function", gradientIndex: 0,
+                  formula: "", keywords: "", points: [], pitfalls: [],
+                  defaults: ModelParams(a: progress),
+                  paramSpecs: [ParamSpec(key: "a", label: "进度",
+                                         range: 0...1, step: 0.01)])
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            ScenePanel(model: sceneModel,
+                       params: ModelParams(a: progress, b: 0, c: 0, d: 0),
+                       fpsCap: store.fpsCap, highQuality: store.highQuality,
+                       height: 340)
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    Text("演示进度").font(.subheadline.weight(.medium))
+                    Spacer()
+                    Text(fmt(progress))
+                        .font(.subheadline.monospacedDigit().weight(.semibold))
+                        .foregroundStyle(Theme.cyan)
+                }
+                Slider(value: $progress, in: 0...1, step: 0.01)
+                    .tint(Theme.violet)
+            }
+            .mathCard()
+            VStack(alignment: .leading, spacing: 8) {
+                Label("实时读数", systemImage: "gauge.with.dots.needle.50percent")
+                    .font(.headline)
+                    .foregroundStyle(Theme.violet)
+                ForEach(MathSceneBuilder.readouts(
+                    model: sceneModel,
+                    params: ModelParams(a: progress, b: 0, c: 0, d: 0)),
+                        id: \.self) { line in
+                    MathText(text: line, size: 16)
+                }
+            }
+            .mathCard()
+        }
+    }
+}
+
+struct TransformTopicDetailView: View {
+    var topic: TransformTopic
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                if !topic.subtitle.isEmpty {
+                    MathText(text: MathDataStore.display(topic.subtitle), size: 17,
+                             weight: .medium)
+                        .padding(.horizontal, 4)
+                }
+                ProgressSceneSection(topicID: topic.id, title: topic.title)
+                DetailSection(title: "变换规律", icon: "arrow.left.arrow.right",
+                              text: MathDataStore.display(topic.rule))
+                if !topic.steps.isEmpty {
+                    BulletSection(title: "操作步骤", icon: "list.number",
+                                  items: topic.steps.map {
+                                      MathDataStore.display($0)
+                                  })
+                }
+                detailSections(
+                    detail: topic.detail, fallbackCore: [],
+                    fallbackPitfalls: topic.pitfall.isEmpty ? [] : [topic.pitfall],
+                    fallbackExamAsks: topic.examAsk.isEmpty ? [] : [topic.examAsk])
+                relatedExamples(moduleRef: topic.id)
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle(topic.title)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+struct ZeroTopicDetailView: View {
+    var topic: ZeroTopic
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                if !topic.subtitle.isEmpty {
+                    MathText(text: MathDataStore.display(topic.subtitle), size: 17,
+                             weight: .medium)
+                        .padding(.horizontal, 4)
+                }
+                ProgressSceneSection(topicID: topic.id, title: topic.title)
+                detailSections(
+                    detail: topic.detail, fallbackCore: topic.core,
+                    fallbackPitfalls: topic.pitfall.isEmpty ? [] : [topic.pitfall],
+                    fallbackExamAsks: topic.examAsk.isEmpty ? [] : [topic.examAsk])
+                relatedExamples(moduleRef: topic.id)
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle(topic.title)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+@ViewBuilder
+func relatedExamples(moduleRef: String) -> some View {
+    let questions = MathDataStore.questions(forModuleRef: moduleRef)
+    if !questions.isEmpty {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionTitle(title: "配套例题",
+                         subtitle: "点选作答，提交后才显示答案与解析")
+            ForEach(questions) { question in
+                QuestionCard(question: question)
+            }
+        }
+    }
+}

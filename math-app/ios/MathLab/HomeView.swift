@@ -1,0 +1,262 @@
+import SwiftUI
+
+/// 首页：品牌渐变头 + 胶囊搜索直达 + 六宫格入口 + 弱项横滑 + 公式速查
+struct HomeView: View {
+    @State private var query = ""
+    @EnvironmentObject private var store: DataStore
+
+    private var searchResults: [MathModel] {
+        query.trimmingCharacters(in: .whitespaces).isEmpty
+            ? [] : Catalog.search(query)
+    }
+
+    private var topicResults: [FunctionTopic] {
+        MathDataStore.searchTopics(query)
+    }
+
+    private var mustKnowResults: [MustKnowHit] {
+        MathDataStore.searchMustKnow(query)
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                hero
+                CapsuleSearchField(placeholder: "搜考点/公式/模型：外接球、基本不等式…",
+                                   text: $query)
+                if !searchResults.isEmpty || !topicResults.isEmpty
+                    || !mustKnowResults.isEmpty {
+                    VStack(spacing: 10) {
+                        ForEach(Array(topicResults.enumerated()),
+                                id: \.element.id) { index, topic in
+                            NavigationLink {
+                                FunctionTopicDetailView(topic: topic)
+                            } label: {
+                                TopicRow(icon: topicIcon(forTopicID: topic.id),
+                                         gradientIndex: index,
+                                         title: topic.title,
+                                         subtitle: MathDataStore.display(topic.subtitle),
+                                         tag: "函数实验室")
+                            }
+                            .buttonStyle(PressableStyle())
+                        }
+                        ForEach(Array(mustKnowResults.enumerated()),
+                                id: \.element.id) { index, hit in
+                            NavigationLink {
+                                FunctionTopicDetailView(topic: hit.topic,
+                                                        tag: hit.groupTitle)
+                            } label: {
+                                TopicRow(icon: topicIcon(
+                                             forTopicID: hit.topic.id),
+                                         gradientIndex: index + 2,
+                                         title: hit.topic.title,
+                                         subtitle: MathDataStore.display(
+                                             hit.topic.subtitle),
+                                         tag: "必考点 · \(hit.groupTitle)")
+                            }
+                            .buttonStyle(PressableStyle())
+                        }
+                        ForEach(searchResults) { model in
+                            NavigationLink(value: model) {
+                                ModelCard(model: model,
+                                          isFavorite: store.favoriteModels.contains(model.id))
+                            }
+                            .buttonStyle(PressableStyle())
+                        }
+                    }
+                } else {
+                    grid
+                    weakSpots
+                    continueLearning
+                    formulaStrip
+                }
+            }
+            .padding(16)
+        }
+        .pageBackground()
+        .bottomTabClearance()
+        .navigationTitle("数境MathX")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var hero: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 10) {
+                Image(systemName: "function")
+                    .font(.title.weight(.bold))
+                    .foregroundStyle(.white)
+                    .frame(width: 52, height: 52)
+                    .background(.white.opacity(0.22),
+                                in: RoundedRectangle(cornerRadius: 15, style: .continuous))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("数境MathX").font(.title2.bold()).foregroundStyle(.white)
+                    Text("高中数学 · 看 · 调 · 悟")
+                        .font(.subheadline).foregroundStyle(.white.opacity(0.85))
+                }
+            }
+            Text("今天先攻：外接球补形法——拖动滑杆看球心与半径怎么变。")
+                .font(.subheadline.weight(.medium))
+                .foregroundStyle(.white.opacity(0.95))
+        }
+        .padding(18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Theme.heroGradient,
+                    in: RoundedRectangle(cornerRadius: 24, style: .continuous))
+        .shadow(color: Theme.violet.opacity(0.35), radius: 16, x: 0, y: 8)
+    }
+
+    private var grid: some View {
+        let entries: [(String, String, String, Int)] = [
+            ("函数实验室", "chart.line.uptrend.xyaxis", "函数", 0),
+            ("圆锥曲线", "cone", "圆锥曲线", 1),
+            ("立体几何", "cube", "立体几何", 2),
+            ("三角·向量·概率", "ruler", "三角·向量·概率", 3),
+        ]
+        return VStack(alignment: .leading, spacing: 12) {
+            SectionTitle(title: "模型实验室", subtitle: "真 3D · 参数滑杆实时变形")
+            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())],
+                      spacing: 12) {
+                ForEach(Array(entries.enumerated()), id: \.offset) { index, entry in
+                    NavigationLink {
+                        if entry.2 == "函数" && MathDataStore.isLoaded {
+                            FunctionLabView()
+                        } else {
+                            ModelsView(initialCategory: entry.2)
+                        }
+                    } label: {
+                        VStack(alignment: .leading, spacing: 10) {
+                            Image(systemName: entry.1)
+                                .font(.title2.weight(.semibold))
+                                .foregroundStyle(.white)
+                            Text(entry.0)
+                                .font(.headline)
+                                .foregroundStyle(.white)
+                            Text(entry.2 == "函数" && MathDataStore.isLoaded
+                             ? "\(MathDataStore.lab?.totalCount ?? 0) 个专题"
+                             : "\(Catalog.models.filter { $0.category == entry.2 }.count) 个模型")
+                                .font(.caption)
+                                .foregroundStyle(.white.opacity(0.85))
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(Theme.tileGradient(entry.3),
+                                    in: RoundedRectangle(cornerRadius: Theme.corner,
+                                                         style: .continuous))
+                    }
+                    .buttonStyle(PressableStyle())
+                    .staggered(index)
+                }
+            }
+            HStack(spacing: 12) {
+                NavigationLink {
+                    CheckpointsView()
+                } label: {
+                    entryCard(icon: "map", title: "考点地图", gradient: 4)
+                }
+                .buttonStyle(PressableStyle())
+                NavigationLink {
+                    QuestionsView()
+                } label: {
+                    entryCard(icon: "pencil.and.list.clipboard", title: "精选演练", gradient: 5)
+                }
+                .buttonStyle(PressableStyle())
+            }
+            if MathDataStore.mustKnowCount > 0 {
+                MustKnowEntryCard()
+            }
+        }
+    }
+
+    private func entryCard(icon: String, title: String, gradient: Int) -> some View {
+        HStack(spacing: 10) {
+            Image(systemName: icon).font(.title3.weight(.semibold))
+            Text(title).font(.headline)
+        }
+        .foregroundStyle(.white)
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Theme.tileGradient(gradient),
+                    in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+    }
+
+    private var weakSpots: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionTitle(title: "高频弱项", subtitle: "立体几何优先，直达专题模型")
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 10) {
+                    ForEach(Catalog.weakSpotIDs, id: \.self) { id in
+                        if let model = Catalog.model(id: id) {
+                            NavigationLink(value: model) {
+                                VStack(alignment: .leading, spacing: 8) {
+                                    Image(systemName: model.icon)
+                                        .font(.title3.weight(.semibold))
+                                        .foregroundStyle(.white)
+                                        .frame(width: 44, height: 44)
+                                        .background(Theme.tileGradient(model.gradientIndex),
+                                                    in: RoundedRectangle(cornerRadius: 13,
+                                                                         style: .continuous))
+                                    Text(model.title).font(.subheadline.weight(.semibold))
+                                    Text(model.subtitle)
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                        .lineLimit(2)
+                                }
+                                .padding(14)
+                                .frame(width: 150, alignment: .leading)
+                                .background(Theme.card,
+                                            in: RoundedRectangle(cornerRadius: Theme.corner,
+                                                                 style: .continuous))
+                                .overlay(RoundedRectangle(cornerRadius: Theme.corner,
+                                                          style: .continuous)
+                                    .stroke(Theme.cardStroke, lineWidth: 1))
+                            }
+                            .buttonStyle(PressableStyle())
+                        }
+                    }
+                }
+                .padding(.vertical, 2)
+            }
+            .scrollClipDisabled()
+        }
+    }
+
+    @ViewBuilder
+    private var continueLearning: some View {
+        if let model = Catalog.model(id: store.lastModelID) {
+            VStack(alignment: .leading, spacing: 12) {
+                SectionTitle(title: "继续学习")
+                NavigationLink(value: model) {
+                    ModelCard(model: model,
+                              isFavorite: store.favoriteModels.contains(model.id))
+                }
+                .buttonStyle(PressableStyle())
+            }
+        }
+    }
+
+    private var formulaStrip: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionTitle(title: "公式速查", subtitle: "横杠分数 · 手写式排版")
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 10) {
+                    ForEach(ContentData.formulas.prefix(6)) { item in
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text(item.name).font(.subheadline.weight(.semibold))
+                            MathText(text: item.formula, size: 15)
+                        }
+                        .padding(14)
+                        .frame(width: 230, alignment: .leading)
+                        .background(Theme.card,
+                                    in: RoundedRectangle(cornerRadius: Theme.corner,
+                                                         style: .continuous))
+                        .overlay(RoundedRectangle(cornerRadius: Theme.corner,
+                                                  style: .continuous)
+                            .stroke(Theme.cardStroke, lineWidth: 1))
+                    }
+                }
+                .padding(.vertical, 2)
+            }
+            .scrollClipDisabled()
+        }
+    }
+}

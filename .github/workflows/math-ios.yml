@@ -1,0 +1,67 @@
+name: MathLab iOS Build
+
+# 数境MathX 独立数学 App iOS 原生端。
+# 线B（mathx-scenes-b-1217）：只做场景审计 + 编译校验，不打包 IPA、
+# 不发布 release、不合 main；出包由集成线在资产/内容/步骤合入后统一做。
+# 注意：不要碰 StudyBot 的 latest-v9 与化境ChemX 的 chem-latest 标签。
+
+on:
+  push:
+    branches: ["mathx-**"]
+    paths:
+      - "math-app/ios/**"
+      - "math-app/shared/**"
+      - ".github/workflows/math-ios.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-math-ios:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        run: |
+          ls /Applications | grep -i xcode || true
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_$v.app" ]; then
+              sudo xcode-select -s "/Applications/Xcode_$v.app"; break
+            fi
+          done
+          xcodebuild -version
+          swift --version
+
+      - name: Sync math-data.json from shared (if present)
+        run: |
+          if [ -f math-app/shared/math-data.json ]; then
+            mkdir -p math-app/ios/MathLab/Resources
+            cp math-app/shared/math-data.json math-app/ios/MathLab/Resources/math-data.json
+            echo "synced math-data.json from math-app/shared/"
+          fi
+          python3 math-app/ios/gen_pbxproj.py
+
+      # 线B 场景审计闸门：197 数据专题逐个专属、向量不超纲、四开关接线
+      - name: Scene audit gate (line B)
+        run: python3 math-app/ios/scene_audit.py
+
+      - name: List project (xcodebuild -list)
+        run: |
+          cd math-app/ios
+          xcodebuild -list -project MathLab.xcodeproj
+
+      # 只编译校验（generic iOS，未签名），不 archive、不打包 IPA
+      - name: Compile check (unsigned, no IPA)
+        run: |
+          cd math-app/ios
+          xcodebuild -project MathLab.xcodeproj \
+            -scheme MathLab \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
