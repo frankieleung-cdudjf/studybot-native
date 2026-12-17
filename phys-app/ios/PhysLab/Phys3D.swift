@@ -771,6 +771,16 @@ struct PhysSceneCanvas: UIViewRepresentable {
     let speed: Double
     let resetToken: Int
     let cameraToken: Int
+    /// 步骤演出（线C）：非 nil 时 simTime 由外部时间轴驱动（可拖进度
+    /// scrub，含 dt 积分场景的子步进积分），playing 不再生效。
+    var scrubTime: Double? = nil
+    /// 步骤自动化 rig 状态（机械臂/夹具/悬浮工具，见 PhysStepStage.swift）
+    var stepOverlay: PhysStepOverlayState? = nil
+    /// 步骤镜头编排目标（token 变化时平滑飞过去，用户拖动即取消）
+    var cameraGoal: PhysCameraGoal? = nil
+    var cameraGoalToken: Int = 0
+    /// false=按需渲染（步骤台与主舞台同屏时省电防发热，scrub/手势触发重绘）
+    var continuousRendering: Bool = true
 
     func makeCoordinator() -> PhysSceneCoordinator {
         PhysSceneCoordinator()
@@ -779,7 +789,7 @@ struct PhysSceneCanvas: UIViewRepresentable {
     func makeUIView(context: Context) -> SCNView {
         let view = SCNView(frame: .zero)
         view.delegate = context.coordinator
-        view.rendersContinuously = true
+        view.rendersContinuously = continuousRendering
         // 降档明说：60fps 封顶 + MSAA 2x 封顶（防发烫，化境红线）
         view.preferredFramesPerSecond = 60
         view.antialiasingMode = .multisampling2X
@@ -818,6 +828,16 @@ final class PhysSceneCoordinator: NSObject,
     private var simTime = 0.0
     private var lastWall: TimeInterval = 0
 
+    // 步骤演出（线C）：scrub 时间轴 / 自动化 rig / 镜头目标 / 按需渲染
+    private weak var hostView: SCNView?
+    private var continuousRendering = true
+    private var scrubMode = false
+    private var overlayNode = SCNNode()
+    private var stepRig: PhysStepRig?
+    private var lastOverlayKey = ""
+    private var cameraGoal: PhysCameraGoal?
+    private var lastCameraGoalToken = -1
+
     // 轨道相机状态：yaw 无钳制（360° 自由），pitch ±80°，距离捏合
     private var yaw = 0.52
     private var pitch = 0.40
@@ -828,7 +848,9 @@ final class PhysSceneCoordinator: NSObject,
     private var dragging = false
 
     func attach(_ view: SCNView) {
+        hostView = view
         buildStage()
+        scene.rootNode.addChildNode(overlayNode)
         view.scene = scene
         view.pointOfView = cameraNode
         let pan = UIPanGestureRecognizer(
@@ -862,6 +884,16 @@ final class PhysSceneCoordinator: NSObject,
     func apply(_ cfg: PhysSceneCanvas, force: Bool) {
         playing = cfg.playing
         speed = cfg.speed
+        continuousRendering = cfg.continuousRendering
+        scrubMode = cfg.scrubTime != nil
+        if cfg.cameraGoalToken != lastCameraGoalToken {
+            lastCameraGoalToken = cfg.cameraGoalToken
+            if !force, let goal = cfg.cameraGoal {
+                cameraGoal = goal
+                hostView?.rendersContinuously = true
+            }
+        }
+        applyStepOverlay(cfg.stepOverlay)
         if cfg.cameraToken != lastCameraToken {
             lastCameraToken = cfg.cameraToken
             if !force { resetCamera(animated: true) }
@@ -879,6 +911,10 @@ final class PhysSceneCoordinator: NSObject,
         }
         vectorsNode?.isHidden = !cfg.showVectors
         labelsNode?.isHidden = !cfg.showLabels
+        if !rebuild, let scrub = cfg.scrubTime {
+            integrateTicks(to: scrub)
+        }
+        if !continuousRendering { hostView?.setNeedsDisplay() }
         guard rebuild else { return }
         pendingConfig = cfg
         let elapsed = Date().timeIntervalSince(lastBuildAt)
@@ -916,7 +952,55 @@ final class PhysSceneCoordinator: NSObject,
         builder.vectors.isHidden = !cfg.showVectors
         builder.labels.isHidden = !cfg.showLabels
         ticks = builder.ticks
-        runTicks(dt: 0)
+        if let scrub = cfg.scrubTime {
+            simTime = 0
+            integrateTicks(to: scrub)
+        } else {
+            runTicks(dt: 0)
+        }
+        if !continuousRendering { hostView?.setNeedsDisplay() }
+    }
+
+    /// scrub 子步进积分：dt 积分场景（竖直圆周 ODE / 气体分子）拖进度
+    /// 时按 1/60 子步从当前时刻积到目标时刻，前后拖都成立。
+    private func integrateTicks(to target: Double) {
+        let delta = target - simTime
+        if abs(delta) < 1e-6 {
+            simTime = target
+            runTicks(dt: 0)
+            return
+        }
+        let steps = min(max(Int(abs(delta) * 60), 1), 1200)
+        let h = delta / Double(steps)
+        for _ in 0..<steps {
+            simTime += h
+            runTicks(dt: h)
+        }
+        simTime = target
+    }
+
+    private func applyStepOverlay(_ state: PhysStepOverlayState?) {
+        guard let state else {
+            if stepRig != nil {
+                stepRig = nil
+                lastOverlayKey = ""
+                for child in overlayNode.childNodes {
+                    child.removeFromParentNode()
+                }
+            }
+            return
+        }
+        let key = "\(state.action)|\(state.focus)|\(state.stepIndex)"
+        if key != lastOverlayKey || stepRig == nil {
+            lastOverlayKey = key
+            for child in overlayNode.childNodes {
+                child.removeFromParentNode()
+            }
+            let rig = PhysStepRig(state: state)
+            overlayNode.addChildNode(rig.root)
+            stepRig = rig
+        }
+        stepRig?.update(progress: state.progress)
     }
 
     // MARK: 动画时钟（渲染线程；只移动节点，不建几何）
@@ -925,9 +1009,29 @@ final class PhysSceneCoordinator: NSObject,
                   updateAtTime time: TimeInterval) {
         let dt = lastWall == 0 ? 0 : min(time - lastWall, 0.05)
         lastWall = time
-        if playing {
+        if playing && !scrubMode {
             simTime += dt * speed
             runTicks(dt: dt * speed)
+        }
+        if let goal = cameraGoal, !dragging {
+            // 步骤镜头编排：指数趋近目标机位（yaw 走最短弧）
+            let k = 1 - exp(-3.4 * max(dt, 0.001))
+            var dyaw = goal.yaw - yaw
+            while dyaw > Double.pi { dyaw -= 2 * Double.pi }
+            while dyaw < -Double.pi { dyaw += 2 * Double.pi }
+            yaw += dyaw * k
+            pitch += (goal.pitch - pitch) * k
+            distance += (goal.distance - distance) * k
+            placeCamera()
+            if abs(dyaw) < 0.004
+                && abs(goal.pitch - pitch) < 0.004
+                && abs(goal.distance - distance) < 0.03 {
+                cameraGoal = nil
+                if !continuousRendering {
+                    hostView?.rendersContinuously = false
+                    hostView?.setNeedsDisplay()
+                }
+            }
         }
         if !dragging && (abs(yawVel) > 0.001 || abs(pitchVel) > 0.001) {
             yaw += yawVel * dt
@@ -936,6 +1040,11 @@ final class PhysSceneCoordinator: NSObject,
             yawVel *= decay
             pitchVel *= decay
             placeCamera()
+            if abs(yawVel) <= 0.001 && abs(pitchVel) <= 0.001
+                && !continuousRendering && cameraGoal == nil {
+                hostView?.rendersContinuously = false
+                hostView?.setNeedsDisplay()
+            }
         }
     }
 
@@ -952,7 +1061,9 @@ final class PhysSceneCoordinator: NSObject,
         switch gr.state {
         case .began:
             dragging = true
+            cameraGoal = nil
             yawVel = 0; pitchVel = 0
+            hostView?.rendersContinuously = true
         case .changed:
             yaw -= Double(t.x) * 0.006
             pitch = physClamp(pitch + Double(t.y) * 0.006,
@@ -962,6 +1073,11 @@ final class PhysSceneCoordinator: NSObject,
             dragging = false
             yawVel = -Double(v.x) * 0.006    // 惯性
             pitchVel = Double(v.y) * 0.006
+            if !continuousRendering
+                && abs(yawVel) <= 0.001 && abs(pitchVel) <= 0.001 {
+                hostView?.rendersContinuously = false
+                hostView?.setNeedsDisplay()
+            }
         default: break
         }
         gr.setTranslation(.zero, in: gr.view)
@@ -979,14 +1095,17 @@ final class PhysSceneCoordinator: NSObject,
             target.y = physClamp(target.y, -2, 3)
             target.z = physClamp(target.z, -3.5, 3.5)
             placeCamera()
+            if !continuousRendering { hostView?.setNeedsDisplay() }
         }
         gr.setTranslation(.zero, in: gr.view)
     }
 
     @objc private func handlePinch(_ gr: UIPinchGestureRecognizer) {
         if gr.state == .changed {
+            cameraGoal = nil
             distance = physClamp(distance / Double(gr.scale), 4.5, 22)
             placeCamera()
+            if !continuousRendering { hostView?.setNeedsDisplay() }
         }
         gr.scale = 1
     }

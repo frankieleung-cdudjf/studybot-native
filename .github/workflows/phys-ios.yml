@@ -143,7 +143,7 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP_PATH"
           mkdir -p screenshots
-          PAGES="home zone-electric zone-composite zone-orbit zone-wave experiments experiment-detail experiment-electric models model-detail topics checkpoint-detail search formulas constants tools mine diy examples"
+          PAGES="home zone-electric zone-composite zone-orbit zone-wave experiments experiment-detail experiment-electric models model-detail topics checkpoint-detail search formulas constants tools mine diy examples step-pendulum step-emf step-wave diy-bench diy-bench-ok"
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance "$appearance"
             # 外观切换后先空启动一次再截图，否则首张仍是旧外观（化境实测）
@@ -156,7 +156,7 @@ jobs:
               xcrun simctl launch "$UDID" com.tifen.phys \
                 -physScreenshotPage "$page"
               case "$page" in
-                experiment-*|model-detail|zone-*) sleep 9 ;;
+                experiment-*|model-detail|zone-*|step-*|diy-bench*) sleep 9 ;;
                 *) sleep 6 ;;
               esac
               xcrun simctl io "$UDID" screenshot \

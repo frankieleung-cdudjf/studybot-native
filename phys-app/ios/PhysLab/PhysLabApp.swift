@@ -103,6 +103,39 @@ struct ScreenshotRootView: View {
             } else { TopicsView() }
         case "mine": MineView()
         case "diy": PhysDiyView()
+        case "step-pendulum", "step-emf", "step-wave":
+            // 线C 步骤 3D 演出截图页：不同实验/不同步/不同机位
+            let target: (String, Double) = page == "step-pendulum"
+                ? ("exp-036", 0.62)
+                : (page == "step-emf" ? ("exp-021", 0.30)
+                                       : ("exp-043", 0.55))
+            if let e = store.data.experiments.first(where: {
+                $0.id == target.0
+            }) ?? store.data.experiments.first {
+                ScrollView {
+                    PhysStepStageView(experimentId: e.id, title: e.title,
+                                      sceneKind: e.sceneKind,
+                                      apparatus: e.apparatus,
+                                      textSteps: e.steps,
+                                      initialFraction: target.1)
+                        .padding(16)
+                }
+                .pageBackground()
+                .navigationTitle(e.title)
+                .navigationBarTitleDisplayMode(.inline)
+            } else { HomeView() }
+        case "diy-bench", "diy-bench-ok":
+            // 线C DIY 台面截图页：选错后果演出 / 全部选对
+            let diyData = PhysDiyStore.load()
+            if let exp = diyData.experiments.first(where: {
+                $0.id == "circ-acdc-build"
+            }) ?? diyData.experiments.first {
+                PhysDiyBenchView(
+                    experiment: exp,
+                    steps: PhysDiyStore.loadSteps()[exp.id] ?? [],
+                    presetWrong: page == "diy-bench",
+                    presetAllCorrect: page == "diy-bench-ok")
+            } else { PhysDiyView() }
         case "examples":
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {

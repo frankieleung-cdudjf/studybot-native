@@ -20,6 +20,7 @@
 		45BD5EC35FFA2798E589AA56 = {isa = PBXBuildFile; fileRef = 72F5B6E224B36852ADBE12AD; };
 		94DF5BF34F48F49225EEAAA7 = {isa = PBXBuildFile; fileRef = 1384D1724AE05D6E2C612668; };
 		A985E2A3AB163D71707EB5D4 = {isa = PBXBuildFile; fileRef = 73C6D56232DB3EE66581B142; };
+		A5111875F8076DAB8318D117 = {isa = PBXBuildFile; fileRef = C9C5FF404F8BA3D224D8045F; };
 		38FD32CF59B788F1F0C02775 = {isa = PBXBuildFile; fileRef = 04D5BD5E5916C5C0BEA4CF8F; };
 		42091F23DCDCA651F0D0BA60 = {isa = PBXBuildFile; fileRef = F73F9CD8611874089F4A167D; };
 		7DFF0782FCCAE138C3F13927 = {isa = PBXBuildFile; fileRef = 6473AE815C86DE5946E2B973; };
@@ -43,6 +44,7 @@
 		72F5B6E224B36852ADBE12AD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MineView.swift; path = MineView.swift; sourceTree = "<group>"; };
 		1384D1724AE05D6E2C612668 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Phys3D.swift; path = Phys3D.swift; sourceTree = "<group>"; };
 		73C6D56232DB3EE66581B142 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysDiy.swift; path = PhysDiy.swift; sourceTree = "<group>"; };
+		C9C5FF404F8BA3D224D8045F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysStepStage.swift; path = PhysStepStage.swift; sourceTree = "<group>"; };
 		04D5BD5E5916C5C0BEA4CF8F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysIntegration.swift; path = PhysIntegration.swift; sourceTree = "<group>"; };
 		F73F9CD8611874089F4A167D = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-data.json; path = phys-data.json; sourceTree = "<group>"; };
 		6473AE815C86DE5946E2B973 = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-examples.json; path = phys-examples.json; sourceTree = "<group>"; };
@@ -94,6 +96,7 @@
 				72F5B6E224B36852ADBE12AD,
 				1384D1724AE05D6E2C612668,
 				73C6D56232DB3EE66581B142,
+				C9C5FF404F8BA3D224D8045F,
 				04D5BD5E5916C5C0BEA4CF8F,
 				6FE47013AFCAC9669279B0C5,
 				007C84A0C7F9AFD3FCC35235,
@@ -194,6 +197,7 @@
 				45BD5EC35FFA2798E589AA56,
 				94DF5BF34F48F49225EEAAA7,
 				A985E2A3AB163D71707EB5D4,
+				A5111875F8076DAB8318D117,
 				38FD32CF59B788F1F0C02775,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

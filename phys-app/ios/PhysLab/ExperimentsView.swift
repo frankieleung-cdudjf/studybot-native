@@ -122,7 +122,11 @@ struct ExperimentDetailView: View {
                              color: Color(red: 0.05, green: 0.62, blue: 0.75),
                              items: experiment.steps, numbered: true)
                 }
-                PhysStepsSectionView(experimentTitle: experiment.title)
+                PhysStepStageView(experimentId: experiment.id,
+                                  title: experiment.title,
+                                  sceneKind: experiment.sceneKind,
+                                  apparatus: experiment.apparatus,
+                                  textSteps: experiment.steps)
                 if !experiment.phenomena.isEmpty {
                     listCard(title: "现象观察", icon: "eye.fill",
                              color: Color(red: 0.15, green: 0.72, blue: 0.40),
