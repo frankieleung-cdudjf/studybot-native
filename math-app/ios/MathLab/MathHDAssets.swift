@@ -209,8 +209,8 @@ enum MathHD {
         asset.loadTextures()
         let root = SCNNode()
         root.name = name
-        for index in 0..<asset.count {
-            root.addChildNode(SCNNode(mdlObject: asset.object(at: index)))
+        for mesh in asset.childObjects(of: MDLMesh.self) as? [MDLMesh] ?? [] {
+            root.addChildNode(SCNNode(geometry: SCNGeometry(mdlMesh: mesh)))
         }
         root.enumerateChildNodes { node, _ in
             guard let geometry = node.geometry else { return }
