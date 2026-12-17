@@ -199,29 +199,149 @@ enum MathHD {
         return m
     }
 
-    /// 加载逐件建模 OBJ，材质按 MTL 名替换为高清 PBR 四图材质。
-    /// 返回根节点；教学部件用 childNode(withName:recursively:) 按 group 名取。
+    /// 加载逐件建模 OBJ（自写解析器：iOS 无 SCNScene(mdlAsset:) /
+    /// SCNGeometry(mdlMesh:) 初始化器，化境已验证此路径）。
+    /// 按 (group, usemtl) 切分部件，材质按名换高清 PBR 四图；
+    /// 教学部件按 group 名取子节点。
     static func modelNode(_ name: String) -> SCNNode? {
         guard let url = Bundle.main.url(
             forResource: name, withExtension: "obj",
-            subdirectory: "MathXAssets/Models") else { return nil }
-        let asset = MDLAsset(url: url)
-        asset.loadTextures()
-        let root = SCNNode()
-        root.name = name
-        for mesh in asset.childObjects(of: MDLMesh.self) as? [MDLMesh] ?? [] {
-            root.addChildNode(SCNNode(geometry: SCNGeometry(mdlMesh: mesh)))
+            subdirectory: "MathXAssets/Models"),
+              let text = try? String(contentsOf: url, encoding: .utf8)
+        else { return nil }
+        var pos: [Float] = []
+        var uv: [Float] = []
+        var nor: [Float] = []
+        var group = "default"
+        var matName = ""
+        var order: [String] = []
+        var parts: [String: HDPartBuilder] = [:]
+        func builder() -> HDPartBuilder {
+            let k = group + "\u{1}" + matName
+            if let b = parts[k] { return b }
+            let b = HDPartBuilder(group: group, material: matName)
+            parts[k] = b
+            order.append(k)
+            return b
         }
-        root.enumerateChildNodes { node, _ in
-            guard let geometry = node.geometry else { return }
-            geometry.materials = geometry.materials.map { old in
-                if let matName = old.name, materialNames.contains(matName) {
-                    return material(matName)
+        for rawLine in text.split(separator: "\n",
+                                  omittingEmptySubsequences: true) {
+            let line = rawLine.trimmingCharacters(in: .whitespaces)
+            if line.hasPrefix("v ") {
+                let q = line.split(separator: " ")
+                if q.count >= 4, let x = Float(q[1]), let y = Float(q[2]),
+                   let z = Float(q[3]) { pos.append(contentsOf: [x, y, z]) }
+            } else if line.hasPrefix("vt ") {
+                let q = line.split(separator: " ")
+                if q.count >= 3, let u = Float(q[1]), let v = Float(q[2]) {
+                    uv.append(contentsOf: [u, v])
                 }
-                return old
+            } else if line.hasPrefix("vn ") {
+                let q = line.split(separator: " ")
+                if q.count >= 4, let x = Float(q[1]), let y = Float(q[2]),
+                   let z = Float(q[3]) { nor.append(contentsOf: [x, y, z]) }
+            } else if line.hasPrefix("g ") || line.hasPrefix("o ") {
+                group = String(line.dropFirst(2))
+                    .trimmingCharacters(in: .whitespaces)
+            } else if line.hasPrefix("usemtl ") {
+                matName = String(line.dropFirst(7))
+                    .trimmingCharacters(in: .whitespaces)
+            } else if line.hasPrefix("f ") {
+                let q = line.split(separator: " ")
+                var corners: [(Int, Int, Int)] = []
+                for token in q.dropFirst() {
+                    let seg = token.split(separator: "/",
+                                          omittingEmptySubsequences: false)
+                    func idx(_ i: Int, _ count: Int) -> Int {
+                        guard i < seg.count, let n = Int(seg[i]), n != 0
+                        else { return -1 }
+                        return n > 0 ? n - 1 : count + n
+                    }
+                    corners.append((idx(0, pos.count / 3),
+                                    idx(1, uv.count / 2),
+                                    idx(2, nor.count / 3)))
+                }
+                if corners.count >= 3 {
+                    let b = builder()
+                    for i in 1..<(corners.count - 1) {
+                        for c in [corners[0], corners[i], corners[i + 1]] {
+                            b.addCorner(c, pos: pos, uv: uv, nor: nor)
+                        }
+                    }
+                }
             }
         }
-        return root
+        let root = SCNNode()
+        root.name = name
+        var faces = 0
+        for k in order {
+            guard let part = parts[k],
+                  let node = part.buildNode() else { continue }
+            root.addChildNode(node)
+            faces += part.faceCount
+        }
+        return faces > 0 ? root : nil
+    }
+
+    private final class HDPartBuilder {
+        let group: String
+        let material: String
+        private var vertices: [SCNVector3] = []
+        private var normals: [SCNVector3] = []
+        private var uvs: [CGPoint] = []
+        private var indices: [UInt32] = []
+        private var dedup: [Int64: UInt32] = [:]
+        var faceCount: Int { indices.count / 3 }
+
+        init(group: String, material: String) {
+            self.group = group
+            self.material = material
+        }
+
+        func addCorner(_ c: (Int, Int, Int), pos: [Float],
+                       uv: [Float], nor: [Float]) {
+            let (vi, ti, ni) = c
+            guard vi >= 0, vi * 3 + 2 < pos.count else { return }
+            let key = (Int64(vi) << 42) | (Int64(ti + 1) << 21)
+                | Int64(ni + 1)
+            if let existing = dedup[key] {
+                indices.append(existing)
+                return
+            }
+            let id = UInt32(vertices.count)
+            vertices.append(SCNVector3(pos[vi * 3], pos[vi * 3 + 1],
+                                       pos[vi * 3 + 2]))
+            if ni >= 0, ni * 3 + 2 < nor.count {
+                normals.append(SCNVector3(nor[ni * 3], nor[ni * 3 + 1],
+                                          nor[ni * 3 + 2]))
+            } else {
+                normals.append(SCNVector3(0, 1, 0))
+            }
+            if ti >= 0, ti * 2 + 1 < uv.count {
+                uvs.append(CGPoint(x: CGFloat(uv[ti * 2]),
+                                   y: CGFloat(uv[ti * 2 + 1])))
+            } else {
+                uvs.append(.zero)
+            }
+            dedup[key] = id
+            indices.append(id)
+        }
+
+        func buildNode() -> SCNNode? {
+            guard indices.count >= 3 else { return nil }
+            let geo = SCNGeometry(
+                sources: [SCNGeometrySource(vertices: vertices),
+                          SCNGeometrySource(normals: normals),
+                          SCNGeometrySource(textureCoordinates: uvs)],
+                elements: [SCNGeometryElement(indices: indices,
+                                              primitiveType: .triangles)])
+            geo.materials = [MathHD.materialNames.contains(material)
+                             ? MathHD.material(material)
+                             : MathHD.material("ceramic_white")]
+            let node = SCNNode(geometry: geo)
+            node.name = group
+            return node
+        }
     }
 
     /// 舞台光影：多套展厅 IBL 可切换（env_hall_blue / env_chalk_classroom /
