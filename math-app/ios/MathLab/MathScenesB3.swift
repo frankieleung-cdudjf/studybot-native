@@ -18,7 +18,7 @@ extension MathScenesB {
     }
 
 
-    private static func trigTriangleBuild(_ p: SceneParams, _ o: SceneOptions) -> SCNNode {
+    private static func trigTriangleBuild(_ p: ModelParams, _ o: SceneOptions) -> SCNNode {
         let root = SCNNode()
         let angleA: Double = SB.clamp(p.a, 12, 150) * Double.pi / 180
         let b: Double = SB.clamp(p.b, 1, 8) * 0.55
@@ -37,7 +37,7 @@ extension MathScenesB {
         return root
     }
 
-    private static func trigTriangleReadouts(_ p: SceneParams) -> [String] {
+    private static func trigTriangleReadouts(_ p: ModelParams) -> [String] {
         let angleA: Double = p.a * Double.pi / 180
         let sideA: Double = sqrt(p.b * p.b + p.c * p.c - 2 * p.b * p.c * cos(angleA))
         let area: Double = 0.5 * p.b * p.c * sin(angleA)
