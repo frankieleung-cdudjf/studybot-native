@@ -279,8 +279,8 @@ let n1 = max(Int(p("nFrom", 3).rounded()), 1)
 let n2 = max(Int(p("nTo", 2).rounded()), 1)
 let e1 = -13.6 / Double(n1 * n1), e2 = -13.6 / Double(n2 * n2)
 let dE = e1 - e2
-let series = n2 == 1? "莱曼系（紫外）"
-: (n2 == 2? "巴耳末系（可见光）": "帕邢系（红外）")
+let series = n2 == 1 ? "莱曼系（紫外）"
+: (n2 == 2 ? "巴耳末系（可见光）": "帕邢系（红外）")
 if dE <= 0 {
 return [("跃迁", "n=\(n1) → n=\(n2)"),
 ("状态", "需吸收能量（光子/碰撞）"),
@@ -305,7 +305,7 @@ return [("状态", "板块相对滑动"),
 ("木板 a", physFmt(aBoard) + " m/s²"),
 ("块-板摩擦", physFmt(fBlockMax) + " N（动力）")]
 }
-return [("状态", F <= fGround? "静止（拉力不足）": "一起加速（不打滑）"),
+return [("状态", F <= fGround ? "静止（拉力不足）": "一起加速（不打滑）"),
 ("共同 a", physFmt(aTogether) + " m/s²"),
 ("滑块所需摩擦", physFmt(m * aTogether) + " N"),
 ("最大静摩擦", physFmt(fBlockMax) + " N")]
@@ -405,8 +405,8 @@ let n = 1e22, q = 1.602e-19
 let uh = I * B / (n * q * d) * 1000
 let hole = Int(p("carrier", 0).rounded()) == 1
 return [("霍尔电压 UH", physFmt(uh) + " mV"),
-("上表面电势", hole? "高（空穴偏转）": "低（电子偏转）"),
-("载流子", hole? "空穴（P 型）": "电子（N 型）"),
+("上表面电势", hole ? "高（空穴偏转）": "低（电子偏转）"),
+("载流子", hole ? "空穴（P 型）": "电子（N 型）"),
 ("应用", "测 B、判半导体类型")]
 case "lcOscillation":
 let L = p("induct", 10) * 1e-3, C = p("cap", 10) * 1e-6
@@ -424,7 +424,7 @@ let ratio = min(d / r, 1)
 let deflect = asin(ratio) * 180 / pi
 return [("轨道半径 r", physFmt(r * 100, 0) + " cm"),
 ("磁场宽 d", physFmt(d * 100, 0) + " cm"),
-("状态", d >= r? "偏转 90°+（可能返回）"
+("状态", d >= r ? "偏转 90°+（可能返回）"
 : "穿出，偏转 " + physFmt(deflect, 0) + "°"),
 ("周期 T", physFmt(2 * pi / (qm * B) * 1e6) + " μs")]
 case "massSpectrometer":
@@ -448,8 +448,8 @@ case "polarization":
 let th = p("angle", 45) * pi / 180, i0 = p("intensity", 1)
 let i = i0 * pow(cos(th), 2)
 return [("透射光强 I", physFmt(i) + "（相对）"),
-("状态", abs(cos(th)) < 0.02? "完全消光（正交）"
-: (abs(sin(th)) < 0.02? "最亮（平行）": "部分透过")),
+("状态", abs(cos(th)) < 0.02 ? "完全消光（正交）"
+: (abs(sin(th)) < 0.02 ? "最亮（平行）": "部分透过")),
 ("规律", "I = I₀cos²θ")]
 case "powerSource":
 let emf = p("emf", 6), r = p("r", 1.5), R = p("R", 8)
@@ -462,17 +462,17 @@ return [("电流 I", physFmt(i) + " A"),
 case "reactance":
 let f = p("freq", 50), val = p("value", 50), U = p("volt", 12)
 let isCap = Int(p("mode", 0).rounded()) == 1
-let x = isCap? 1 / (2 * pi * f * val * 1e-6)
+let x = isCap ? 1 / (2 * pi * f * val * 1e-6)
 : 2 * pi * f * val * 1e-3
-return [(isCap? "容抗 XC": "感抗 XL"), physFmt(x, 0) + " Ω"),
+return [(isCap ? "容抗 XC": "感抗 XL"), physFmt(x, 0) + " Ω"),
 ("电流 I=U/X", physFmt(U / max(x, 0.01)) + " A"),
-("相位", isCap? "电流超前电压 90°": "电流滞后电压 90°"),
-("口诀", isCap? "通交流、隔直流": "通直流、阻交流")]
+("相位", isCap ? "电流超前电压 90°": "电流滞后电压 90°"),
+("口诀", isCap ? "通交流、隔直流": "通直流、阻交流")]
 case "rectifier":
 let um = p("volt", 12), cap = p("filter", 1000)
-let avg = cap > 0? um * 0.9: um / pi
+let avg = cap > 0 ? um * 0.9: um / pi
 return [("输出平均电压", physFmt(avg) + " V"),
-("波形", cap > 0? "电容滤波后较平滑": "半波脉动直流"),
+("波形", cap > 0 ? "电容滤波后较平滑": "半波脉动直流"),
 ("二极管作用", "单向导电")]
 case "resonance":
 let L = p("driveLen", 1)
@@ -484,12 +484,12 @@ return [("驱动频率 f", physFmt(f0) + " Hz"),
 case "sensor":
 let isLight = Int(p("mode", 0).rounded()) == 1
 let s = p("stimulus", 25), U = p("volt", 5)
-let rSens = isLight? 20000 / (1 + s / 5)
+let rSens = isLight ? 20000 / (1 + s / 5)
 : 10000 * exp(-0.04 * (s - 25))
 let uOut = U * 10000 / (rSens + 10000)
 return [("敏感电阻 R", physFmt(rSens / 1000) + " kΩ"),
 ("输出电压", physFmt(uOut) + " V"),
-("类型", isLight? "光敏电阻（光强↑ R↓）"
+("类型", isLight ? "光敏电阻（光强↑ R↓）"
 : "热敏电阻 NTC（温度↑ R↓）")]
 case "shielding":
 let mode = Int(p("mode", 0).rounded())
@@ -530,7 +530,7 @@ let refr = i < crit
 ? physFmt(asin(min(n * sin(i * pi / 180), 1)) * 180 / pi, 0) + "°"
 : "无折射光"
 return [("临界角 C", physFmt(crit, 1) + "°"),
-("状态", i >= crit? "全反射！": "折射 + 反射"),
+("状态", i >= crit ? "全反射！": "折射 + 反射"),
 ("折射角", refr),
 ("条件", "光密→光疏 且 i ≥ C")]
 case "velocitySelector":
@@ -538,8 +538,8 @@ let E = p("E", 2), B = p("B", 0.2), v0 = p("v0", 1)
 let vSel = E * 1e4 / B / 1e5
 return [("选择速度 E/B", physFmt(vSel) + " ×10⁵m/s"),
 ("入射 v₀", physFmt(v0) + " ×10⁵m/s"),
-("轨迹", abs(v0 - vSel) < 0.03? "直线通过狭缝"
-: (v0 > vSel? "磁力占优偏转": "电力占优偏转")),
+("轨迹", abs(v0 - vSel) < 0.03 ? "直线通过狭缝"
+: (v0 > vSel ? "磁力占优偏转": "电力占优偏转")),
 ("与 q、m", "无关")]
 default: return nil
 }
@@ -678,7 +678,7 @@ extension PhysScenes {
         // 宏观：原子核 + 轨道环（半径 ∝ n² 压缩显示）+ 电子
         b.sphere(0.34, PhysMat.glow(0xFF6B6B), at: pv(-1.2, 0.1, 0))
         b.lab("原子核 +e", at: pv(-1.2, -0.55, 0), hex: 0xFF8787)
-        var electron: SCNNode?
+        var electron: SCNNode ?
         for n in 1...6 {
             let r = 0.55 + Double(n) * 0.34
             let hot = (n == n1 || n == n2)
