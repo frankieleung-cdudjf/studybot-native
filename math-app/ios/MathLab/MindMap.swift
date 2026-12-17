@@ -515,9 +515,13 @@ enum MindMapBuilder {
             children = bookNodes[0].children[0].children
             children = children.map { node in
                 var copy = node
+                copy.widthDepth = node.depth
                 copy.depth = 1
                 copy.children = node.children.map { sub in
-                    var s = sub; s.depth = 2; return s
+                    var s = sub
+                    s.widthDepth = sub.depth
+                    s.depth = 2
+                    return s
                 }
                 return copy
             }
@@ -525,12 +529,17 @@ enum MindMapBuilder {
             children = bookNodes[0].children
             children = children.map { node in
                 var copy = node
+                copy.widthDepth = node.depth
                 copy.depth = 1
                 copy.children = node.children.map { mod in
                     var m = mod
+                    m.widthDepth = mod.depth
                     m.depth = 2
                     m.children = mod.children.map { sub in
-                        var s = sub; s.depth = 3; return s
+                        var s = sub
+                        s.widthDepth = sub.depth
+                        s.depth = 3
+                        return s
                     }
                     return m
                 }
