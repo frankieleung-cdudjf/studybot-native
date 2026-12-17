@@ -223,8 +223,13 @@ struct CheckpointDetailView: View {
                     MathText(text: MathDataStore.display(checkpoint.fivePart.example.question), size: 17)
                     if showAnswer {
                         Divider()
-                        ForEach(Array(checkpoint.fivePart.example.solution.enumerated()), id: \.offset) { _, line in
-                            MathText(text: MathDataStore.display(line), size: 16, color: Theme.mint)
+                        Text("详细解答（按做题习惯分步）")
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(Theme.violet)
+                        ForEach(Array(checkpoint.fivePart.example.solution.enumerated()), id: \.offset) { idx, line in
+                            MathText(text: "第\(idx + 1)步："
+                                     + MathDataStore.display(line),
+                                     size: 16, color: Theme.mint)
                         }
                         if !checkpoint.fivePart.example.comment.isEmpty {
                             MathText(text: MathDataStore.display(checkpoint.fivePart.example.comment),

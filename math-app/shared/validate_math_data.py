@@ -178,6 +178,47 @@ for sp in subs:
             + cnt.get("模拟题", 0) != len(ids):
         errors.append(f"考点练习来源计数不自洽 {sp['id']}")
         break
+# 作图闸门：无占位图、463 图互不重复、标签不重叠不越界
+import hashlib as _hl
+_svgs = [sp["fivePart"]["diagram"]["svg"] for sp in subs]
+if any("统计图</text>" in x and len(x) < 200 for x in _svgs):
+    errors.append("统计占位图残留")
+if len({_hl.md5(x.encode()).hexdigest() for x in _svgs}) != 463:
+    errors.append("考点图示有重复图")
+def _boxes(svg):
+    out = []
+    for m in re.finditer(r"<text([^>]*)>(.*?)</text>", svg, re.S):
+        xm = re.search(r'x="([\d.-]+)"', m.group(1))
+        ym = re.search(r'y="([\d.-]+)"', m.group(1))
+        if not xm or not ym:
+            continue
+        fsm = re.search(r'font-size="([\d.]+)"', m.group(1))
+        fs = float(fsm.group(1)) if fsm else 12.0
+        txt = re.sub(r"<[^>]+>", "", m.group(2))
+        w = sum(fs if ord(c) >= 0x2E80 else fs * 0.55
+                if c in "₁₂₃₄₅₆₇₈₉₀" else fs * 0.32 if c == " "
+                else fs * 0.58 for c in txt)
+        x, y = float(xm.group(1)), float(ym.group(1))
+        anchor = ("middle" if 'text-anchor="middle"' in m.group(1)
+                  else "end" if 'text-anchor="end"' in m.group(1) else "start")
+        x0 = x - w / 2 if anchor == "middle" else x - w if anchor == "end" else x
+        out.append((x0, y - fs, x0 + w, y))
+    return out
+_fig_bad = 0
+for _svg in _svgs + [e["figureSvg"] for e in d["examples"] if e["figureSvg"]]:
+    _vm = re.search(r'viewBox="([\d.\s-]+)"', _svg)
+    _vx, _vy, _vw, _vh = [float(v) for v in _vm.group(1).split()]
+    _bs = _boxes(_svg)
+    for _i, _b in enumerate(_bs):
+        if _b[0] < _vx or _b[1] < _vy or _b[2] > _vx + _vw or _b[3] > _vy + _vh:
+            _fig_bad += 1
+        for _a in _bs[:_i]:
+            if min(_a[2], _b[2]) - max(_a[0], _b[0]) > 1 and \
+                    min(_a[3], _b[3]) - max(_a[1], _b[1]) > 1:
+                _fig_bad += 1
+if _fig_bad:
+    errors.append(f"图示标签重叠/越界 {_fig_bad} 处")
+print("figure gate: distinct 463, label bad", _fig_bad)
 print("source kinds:", {k: sum(1 for e in d["examples"]
                                if e["source"]["kind"] == k)
                         for k in ["高考真题", "原创", "模拟题"]})
