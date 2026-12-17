@@ -74,7 +74,7 @@ extension MathScenesB {
                 let sideA = sqrt(p.b * p.b + p.c * p.c
                                  - 2 * p.b * p.c * cos(angleA))
                 return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，c = \(fmt(p.c))",
-                        "余弦定理 a ≈ \(fmt(sideA))，面积 S = \frac{1}{2}bc·sinA ≈ \(fmt(0.5 * p.b * p.c * sin(angleA)))"]
+                        "余弦定理 a ≈ \(fmt(sideA))，面积 S = \\frac{1}{2}bc·sinA ≈ \(fmt(0.5 * p.b * p.c * sin(angleA)))"]
             })
         d["seq-arithmetic"] = SceneSpec(
             build: { p, o in
@@ -102,7 +102,7 @@ extension MathScenesB {
                 let n = Int(SB.clamp(p.c.rounded(), 1, 20))
                 let an = p.a + Double(n - 1) * p.b
                 return ["a₁ = \(fmt(p.a))，d = \(fmt(p.b))，a\(n) = \(fmt(an))",
-                        "Sₙ = \frac{n(a₁+aₙ)}{2} = \(fmt(Double(n) * (p.a + an) / 2))"]
+                        "Sₙ = \\frac{n(a₁+aₙ)}{2} = \(fmt(Double(n) * (p.a + an) / 2))"]
             })
         return d
     }
@@ -132,7 +132,7 @@ extension MathScenesB {
                 let an = p.a * pow(p.b, Double(n - 1))
                 return ["a₁ = \(fmt(p.a))，q = \(fmt(p.b))，a\(n) ≈ \(fmt(an))",
                         abs(p.b - 1) < 0.01 ? "q = 1：Sₙ = na₁"
-                            : "Sₙ = \frac{a₁(1-qⁿ)}{1-q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
+                            : "Sₙ = \\frac{a₁(1-qⁿ)}{1-q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
             })
         d["seq-sum-methods"] = SceneSpec(
             build: { p, o in
@@ -216,7 +216,7 @@ extension MathScenesB {
             readouts: { p in
                 let theta = p.a * .pi / 180
                 return ["夹角 θ = \(fmt(p.a))°，a·b = |a||b|cosθ",
-                        "投影长 = \frac{a·b}{|b|}，\(p.a < 90 ? "锐角数量积为正" : (p.a > 90 ? "钝角数量积为负" : "垂直数量积为零"))"]
+                        "投影长 = \\frac{a·b}{|b|}，\(p.a < 90 ? "锐角数量积为正" : (p.a > 90 ? "钝角数量积为负" : "垂直数量积为零"))"]
             })
         return d
     }
@@ -314,7 +314,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["P(A) = \(fmt(SB.clamp(p.a, 0, 1)))，P(对立) = \(fmt(1 - SB.clamp(p.a, 0, 1)))",
-                 "古典概型 P = \frac{有利结果数}{总结果数}"]
+                 "古典概型 P = \\frac{有利结果数}{总结果数}"]
             })
         d["prob-distribution"] = SceneSpec(
             build: { p, o in
@@ -451,7 +451,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["a = \(fmt(p.a))，b = \(fmt(p.b))，\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ √(ab) = \(fmt(sqrt(max(p.a * p.b, 0))))",
+                ["a = \(fmt(p.a))，b = \(fmt(p.b))，\\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ √(ab) = \(fmt(sqrt(max(p.a * p.b, 0))))",
                  "一正二定三相等，a = b 时取等"]
             })
         d["mk-ineq-one-substitution"] = SceneSpec(
@@ -564,7 +564,7 @@ extension MathScenesB {
                 let before = p.a / max(p.b, 0.1)
                 let after = (p.a + p.c) / max(p.b + p.c, 0.1)
                 return ["浓度 \(fmt(before * 100))% → \(fmt(after * 100))%",
-                        "糖水不等式：b < a 时 \frac{b}{a} < \frac{b+m}{a+m}"]
+                        "糖水不等式：b < a 时 \\frac{b}{a} < \\frac{b+m}{a+m}"]
             })
         d["mk-ineq-quadratic-always"] = SceneSpec(
             build: { p, o in
@@ -1312,7 +1312,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["递推系数 p = \(fmt(p.a))，常数 q = \(fmt(p.b))，项数 \(Int(SB.clamp(p.c.rounded(), 1, 12)))",
-                 "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \frac{q}{p-1}"]
+                 "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \\frac{q}{p-1}"]
             })
         d["mk-seq-staggered-subtraction"] = SceneSpec(
             build: { p, o in
@@ -1368,7 +1368,7 @@ extension MathScenesB {
                     sum += 1.0 / (Double(k) * (Double(k) + gap))
                 }
                 return ["n = \(n)，间隔 k = \(fmt(p.b))，和 ≈ \(fmt(sum))",
-                        "裂项 \frac{1}{n(n+k)} = \frac{1}{k}(\frac{1}{n} - \frac{1}{n+k})"]
+                        "裂项 \\frac{1}{n(n+k)} = \\frac{1}{k}(\\frac{1}{n} - \\frac{1}{n+k})"]
             })
         d["mk-seq-grouping-pairing"] = SceneSpec(
             build: { p, o in
@@ -1518,7 +1518,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["夹角 θ = \(fmt(p.a))°，|b| = \(fmt(p.b))",
-                 "a·b = \frac{1}{4}(|a+b|² - |a-b|²)，数量积化模长"]
+                 "a·b = \\frac{1}{4}(|a+b|² - |a-b|²)，数量积化模长"]
             })
         d["mk-vec-projection-dot"] = SceneSpec(
             build: { p, o in
@@ -1576,8 +1576,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["位置参数 t = \(fmt(p.a))（重心处为 \frac{2}{3}）",
-                 "重心向量 OG = \frac{1}{3}(OA + OB + OC)"]
+                ["位置参数 t = \(fmt(p.a))（重心处为 \\frac{2}{3}）",
+                 "重心向量 OG = \\frac{1}{3}(OA + OB + OC)"]
             })
         d["mk-vec-angle-modulus-range"] = SceneSpec(
             build: { p, o in
@@ -1730,7 +1730,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["总体 N = \(fmt(p.a))，次品 M = \(fmt(p.b))，抽 n = \(fmt(p.c))",
-                 "超几何不放回，期望 E = n·\frac{M}{N} = \(fmt(p.c * p.b / max(p.a, 1)))"]
+                 "超几何不放回，期望 E = n·\\frac{M}{N} = \(fmt(p.c * p.b / max(p.a, 1)))"]
             })
         d["mk-expectation-variance"] = SceneSpec(
             build: { p, o in

@@ -448,7 +448,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["x = \(fmt(p.a))，tanx ≈ \(abs(cos(p.a)) < 0.05 ? "不存在" : fmt(tan(p.a)))",
-                 "周期 π，定义域 x ≠ \frac{π}{2} + kπ，值域 R"]
+                 "周期 π，定义域 x ≠ \\frac{π}{2} + kπ，值域 R"]
             },
             plot: { _ in { x in abs(cos(x)) < 0.05 ? nil : tan(x) } })
         d["fn-sinetype"] = SceneSpec(
@@ -465,8 +465,8 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["振幅 A = \(fmt(p.a))，周期 T = \frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.b, 0.01)))",
-                 "平移量 -\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
+                ["振幅 A = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.b, 0.01)))",
+                 "平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
             },
             plot: { p in { x in p.a * sin(p.b * x + p.c) } })
         d["fn-abs"] = SceneSpec(
@@ -964,7 +964,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["y = A f(ωx)：A 纵向伸缩，ω 横向伸缩（ω > 1 横缩）",
-                 "横向伸缩看周期 T = \frac{2π}{ω}"]
+                 "横向伸缩看周期 T = \\frac{2π}{ω}"]
             },
             plot: { p in { x in
                 let t = SB.clamp(p.a, 0, 1)
@@ -1081,7 +1081,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["先平移后伸缩：平移量被 ω 放大/缩小",
-                 "稳妥做法：始终把 ωx + φ 整体看，平移量 = -\frac{φ}{ω}"]
+                 "稳妥做法：始终把 ωx + φ 整体看，平移量 = -\\frac{φ}{ω}"]
             },
             plot: { p in { x in sin(2 * (x - 0.8 * SB.clamp(p.a, 0, 1))) } })
         d["tf-symmetry-center"] = SceneSpec(
@@ -1134,7 +1134,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let omega = 0.6 + 2.2 * SB.clamp(p.a, 0, 1)
-                return ["ω = \(fmt(omega))，周期 T = \frac{2π}{ω} ≈ \(fmt(2 * .pi / omega))",
+                return ["ω = \(fmt(omega))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / omega))",
                         "横向伸缩与周期联动：ω 翻倍，T 减半"]
             },
             plot: { p in { x in sin((0.6 + 2.2 * SB.clamp(p.a, 0, 1)) * x) } })
@@ -1387,7 +1387,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["两变量之比 t = \(fmt(p.a))",
-                 "双变量化单变量：同除或换元 t = \frac{x₂}{x₁} 后研究 φ(t)"]
+                 "双变量化单变量：同除或换元 t = \\frac{x₂}{x₁} 后研究 φ(t)"]
             },
             plot: { _ in { u in u <= 0.05 || abs(u - 1) < 0.02 ? nil : log(u) / (u - 1) } })
         d["dv-common-tangent"] = SceneSpec(
@@ -1429,7 +1429,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let x = max(p.a, 0)
-                return ["x = \(fmt(x))：ln(1+x) ≈ \(fmt(log(x + 1))) ≥ \frac{x}{1+x} ≈ \(fmt(x / (x + 1)))",
+                return ["x = \(fmt(x))：ln(1+x) ≈ \(fmt(log(x + 1))) ≥ \\frac{x}{1+x} ≈ \(fmt(x / (x + 1)))",
                         "导数证不等式：作差构造函数，证最小值非负"]
             },
             plot: { _ in { x in x <= -1 ? nil : log(x + 1) - x / (x + 1) } })
@@ -1461,7 +1461,7 @@ extension MathScenesB {
                 var sum = 0.0
                 for k in 1...max(n, 1) { sum += 1.0 / Double(k * k) }
                 return ["n = \(n)，部分和 Sₙ ≈ \(fmt(sum))",
-                        "裂项放缩：\frac{1}{k²} < \frac{1}{k(k-1)}，和有上界"]
+                        "裂项放缩：\\frac{1}{k²} < \\frac{1}{k(k-1)}，和有上界"]
             })
         return d
     }
@@ -1621,7 +1621,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let steps = Int(SB.clamp(p.a, 0, 1) * 6)
-                return ["已二分 \(steps) 次，区间长度变为原来的 \frac{1}{\(Int(pow(2, Double(steps))))}",
+                return ["已二分 \(steps) 次，区间长度变为原来的 \\frac{1}{\(Int(pow(2, Double(steps))))}",
                         "二分法前提：端点函数值异号"]
             },
             plot: { _ in { x in x * x * x + x - 1 } })
@@ -1832,7 +1832,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["角频率 ω = \(fmt(p.a))，周期 T = \frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.a, 0.01)))",
+                ["角频率 ω = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.a, 0.01)))",
                  "周期性：f(x + T) = f(x)，图像每 T 重复"]
             },
             plot: { p in { x in sin(max(p.a, 0.1) * x) } })

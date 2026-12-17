@@ -93,7 +93,7 @@ extension MathScenesB {
                 let name = e < 0.06 ? "圆" : (e < 0.985 ? "椭圆"
                     : (e < 1.04 ? "抛物线（截面与母线平行，临界）" : "双曲线"))
                 return ["截面与轴夹角 θ = \(fmt(p.a))°，半顶角 α = \(fmt(p.b))°",
-                        "截线：\(name)，离心率 e = \frac{cosθ}{cosα} ≈ \(fmt(e))",
+                        "截线：\(name)，离心率 e = \\frac{cosθ}{cosα} ≈ \(fmt(e))",
                         "θ = α 是抛物线临界，θ 更小截到双锥成双曲线"]
             })
         d["conic-circle"] = SceneSpec(
@@ -243,7 +243,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["p = \(fmt(p.a))，焦点 (\(fmt(p.a / 2)), 0)，准线 x = \(fmt(-p.a / 2))",
-                 "焦半径 |PF| = x₀ + \frac{p}{2}，通径长 2p = \(fmt(2 * p.a))"]
+                 "焦半径 |PF| = x₀ + \\frac{p}{2}，通径长 2p = \(fmt(2 * p.a))"]
             })
         d["conic-line"] = SceneSpec(
             build: { p, o in
@@ -325,7 +325,7 @@ extension MathScenesB {
                 return ["中点 M(\(fmt(p.a)), \(fmt(p.b)))",
                         k.isFinite ? "点差法得弦斜率 k ≈ \(fmt(k))"
                                    : "中点在 x 轴上，弦垂直于 x 轴",
-                        "k弦 · kOM = -\frac{b²}{a²}（定值）"]
+                        "k弦 · kOM = -\\frac{b²}{a²}（定值）"]
             })
         d["conic-fixed-point"] = SceneSpec(
             build: { p, o in
@@ -417,7 +417,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["弦斜率 k = \(fmt(p.a))，三角形 OAB 面积随 k 变化",
-                 "面积最值：S = \frac{1}{2}·弦长·点到直线距离，化为单变量求最值"]
+                 "面积最值：S = \\frac{1}{2}·弦长·点到直线距离，化为单变量求最值"]
             })
         d["conic-locus"] = SceneSpec(
             build: { p, o in
@@ -540,7 +540,7 @@ extension MathScenesB {
             readouts: { p in
                 let k = abs(p.a) < 0.18 ? 0.18 : p.a
                 return ["焦点弦斜率 k = \(fmt(p.a))，弦长 |AB| = x₁ + x₂ + p ≈ \(fmt(2 + 4 / (k * k) + 2))",
-                        "焦半径 |AF| = x₁ + \frac{p}{2}，焦点弦长公式省联立"]
+                        "焦半径 |AF| = x₁ + \\frac{p}{2}，焦点弦长公式省联立"]
             })
         return d
     }
@@ -606,7 +606,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["正四棱锥：高 h = \(fmt(p.a))，底边 \(fmt(p.b))",
-                 "体积 V = \frac{1}{3}S底h，斜高与高、边心距成直角三角形"]
+                 "体积 V = \\frac{1}{3}S底h，斜高与高、边心距成直角三角形"]
             })
         d["solid-frustum"] = SceneSpec(
             build: { p, o in
@@ -631,7 +631,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["棱台高 h = \(fmt(p.a))，上下底面相似",
-                 "体积 V = \frac{1}{3}h(S上 + S下 + √(S上S下))，还原成棱锥是常用法"]
+                 "体积 V = \\frac{1}{3}h(S上 + S下 + √(S上S下))，还原成棱锥是常用法"]
             })
         d["solid-cylinder"] = SceneSpec(
             build: { p, o in
@@ -694,7 +694,7 @@ extension MathScenesB {
             readouts: { p in
                 let l = sqrt(p.a * p.a + p.b * p.b)
                 return ["半径 r = \(fmt(p.a))，高 h = \(fmt(p.b))，母线 l ≈ \(fmt(l))",
-                        "体积 V = \frac{1}{3}πr²h，侧面积 πrl（用母线不用高）"]
+                        "体积 V = \\frac{1}{3}πr²h，侧面积 πrl（用母线不用高）"]
             })
         d["solid-cone-frustum"] = SceneSpec(
             build: { p, o in
@@ -759,7 +759,7 @@ extension MathScenesB {
                 let sectionR = sqrt(max(p.a * p.a - p.b * p.b, 0))
                 return ["球半径 R = \(fmt(p.a))，截面距 d = \(fmt(p.b))",
                         "截面圆半径 r = √(R²-d²) ≈ \(fmt(sectionR))",
-                        "表面积 4πR²，体积 \frac{4}{3}πR³"]
+                        "表面积 4πR²，体积 \\frac{4}{3}πR³"]
             })
         d["solid-composite"] = SceneSpec(
             build: { p, o in
@@ -883,7 +883,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["正四面体棱长 a = \(fmt(p.a))，六条棱全相等",
-                 "高 = \frac{√6}{3}a，外接球 R = \frac{√6}{4}a，内切球 r = \frac{√6}{12}a"]
+                 "高 = \\frac{√6}{3}a，外接球 R = \\frac{√6}{4}a，内切球 r = \\frac{√6}{12}a"]
             })
         d["tet-regular-pyramid"] = SceneSpec(
             build: { p, o in
@@ -1003,7 +1003,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["侧棱垂直底面型，特征边长 a = \(fmt(p.a))",
-                 "PA 为高，体积 = \frac{1}{3}S底·PA，可补直三棱柱求外接球"]
+                 "PA 为高，体积 = \\frac{1}{3}S底·PA，可补直三棱柱求外接球"]
             })
         return d
     }
@@ -1216,7 +1216,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["直三棱柱型：R² = r底² + (\frac{h}{2})²",
+                ["直三棱柱型：R² = r底² + (\\frac{h}{2})²",
                  "球心在上下底面外心连线的中点"]
             })
         d["circ-regular-pyramid"] = SceneSpec(
@@ -1365,7 +1365,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["圆锥/圆柱型：球心在轴线上，轴截面里定位",
-                 "圆柱 R² = r² + (\frac{h}{2})²"]
+                 "圆柱 R² = r² + (\\frac{h}{2})²"]
             })
         return d
     }
@@ -1392,7 +1392,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["等体积法：V = \frac{1}{3}r·S表，r = \frac{3V}{S表}",
+                ["等体积法：V = \\frac{1}{3}r·S表，r = \\frac{3V}{S表}",
                  "球心到各面距离都等于 r"]
             })
         d["insc-regular-tetra"] = SceneSpec(
@@ -1413,7 +1413,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["正四面体内切球 r = \frac{√6}{12}a，外接球 R = 3r",
+                ["正四面体内切球 r = \\frac{√6}{12}a，外接球 R = 3r",
                  "球心即重心，到面与到顶点距离比 1:3"]
             })
         d["insc-regular-pyramid"] = SceneSpec(
@@ -1437,7 +1437,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["正棱锥内切球：轴截面三角形内切圆半径即 r",
-                 "或用等体积法 r = \frac{3V}{S表}"]
+                 "或用等体积法 r = \\frac{3V}{S表}"]
             })
         d["insc-cone"] = SceneSpec(
             build: { p, o in
@@ -1458,7 +1458,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["圆锥内切球：轴截面等腰三角形内切圆半径",
-                 "r = \frac{r底·h}{l + r底}（等面积法）"]
+                 "r = \\frac{r底·h}{l + r底}（等面积法）"]
             })
         return d
     }
@@ -1496,7 +1496,7 @@ extension MathScenesB {
             },
             readouts: { _ in
                 ["一般长方体没有内切球：三组对面距离须全相等",
-                 "只有正方体有内切球，r = \frac{a}{2}"]
+                 "只有正方体有内切球，r = \\frac{a}{2}"]
             })
 
         // MARK: 建系 9
@@ -1616,7 +1616,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["线面角是线与投影的角，sinθ = \frac{|方向向量·n|}{|方向向量||n|}",
+                ["线面角是线与投影的角，sinθ = \\frac{|方向向量·n|}{|方向向量||n|}",
                  "投影法：先找垂足再连投影"]
             })
         d["coord-dihedral"] = SceneSpec(
@@ -1671,7 +1671,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { _ in
-                ["点面距离 d = \frac{|AP·n|}{|n|}（投影法）",
+                ["点面距离 d = \\frac{|AP·n|}{|n|}（投影法）",
                  "A 为平面内任意一点，n 为法向量"]
             })
         return d
