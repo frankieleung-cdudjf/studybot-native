@@ -1277,14 +1277,16 @@ final class PhysStepRig {
             b.vectors.addChildNode(arrow)
             arrows.append(arrow)
         }
+        let signX: [Double] = [-1, 1, -1, 1]
+        let signY: [Double] = [1, 1, -1, -1]
         return { p in
-            let frame = seg(p, 0.08, 0.45)
-            let signs: [(Double, Double)] = [(-1, 1), (1, 1), (-1, -1), (1, -1)]
-            for (i, corner) in corners.enumerated() {
-                let (sx, sy) = signs[i]
-                corner.position = pv(
-                    sx * lerp(3.4, 2.55, frame),
-                    0.15 + sy * lerp(1.9, 1.45, frame), 1.9)
+            let frame: Double = seg(p, 0.08, 0.45)
+            let halfW: Double = lerp(3.4, 2.55, frame)
+            let halfH: Double = lerp(1.9, 1.45, frame)
+            for i in corners.indices {
+                let cx: Double = signX[i] * halfW
+                let cy: Double = 0.15 + signY[i] * halfH
+                corners[i].position = pv(cx, cy, 1.9)
             }
             for (i, arrow) in arrows.enumerated() {
                 let pulse = 0.75 + 0.45
