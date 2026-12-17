@@ -40,7 +40,27 @@ DIY 台面 MSAA 4X、阴影图 1024/8 采样、单投影光、粒子/场线节�
 
 ## CI / IPA / 闸门
 
-（CI 后回填）
+- CI run 49966890655（722305cb，physx-integration-bcd-1217）：
+  build-phys-ios + screenshots 双 job 全绿。
+- IPA：PhysX-v1.1.0-722305cb.ipa，3,527,298 字节，
+  SHA256 3565daa3f429c1a4de909ecff472d3dfdde76150a217ed2232c91bb8b4161f19；
+  com.tifen.phys / 物境PhysX / 1.1.0 (3) / 最低 iOS 18.0，未签名
+  SideStore 自签。包内 5 份 JSON 与审计字节一致。较 v1.0.0
+  3,302,082 字节增 225,216 字节（BCD 代码+数据），非缩水；
+  线A 资产未含故仍约 3.5MB 程序化 PBR 量级。
+- 截图 72 张（30 页深浅 Large + 6 页深浅 AX3）逐张看：
+  Large 深浅全部可读、无白曝光、无乱码、横线分数与题图正常、
+  3D 场景/步骤演出/DIY 台面均有实体画面。
+  AX3 缺陷如实：diy-bench 标题顶部裁切、experiment-detail 与
+  scene-cyclotron 标签行右侧溢出裁切、step-pendulum 标题竖排
+  占高、home 搜索框变巨大椭圆（可读）。
+- Gate 1：Large 过 / AX3 未全过（上列裁切）。
+  Gate 1b：未过（无触摸整圈/缩放两极/点选扫查，只有静态多机位）。
+  Gate 2：过（content_verify errors=0、step3d 审计全过，
+  可见字符串 27,205、硬指标 0）。
+  Gate 2b：未全过（截图人工回读无镜像乱码，但无 OCR 全量回读）。
+  Gate 3：过（题图 192 唯一 192，线D逐图复看）。
+  Gate 4：本节如实标注。未真机，不称验收。
 
 ## 缺什么
 
