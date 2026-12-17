@@ -1182,9 +1182,25 @@ struct MindMapViewer: View {
                 .gesture(dragGesture)
                 .simultaneousGesture(magnifyGesture)
                 .onTapGesture(count: 2) { toggleZoom(in: geo.size) }
+                VStack {
+                    Picker("布局", selection: $layoutKind) {
+                        ForEach(MMLayoutKind.allCases) { kind in
+                            Text(kind.rawValue).tag(kind)
+                        }
+                    }
+                    .pickerStyle(.segmented)
+                    .frame(width: 200)
+                    .padding(4)
+                    .background(.ultraThinMaterial, in: Capsule())
+                    Spacer()
+                }
+                .padding(.top, 10)
                 controls(in: geo.size)
             }
             .onAppear { fit(in: geo.size) }
+            .onChange(of: geo.size) { _, newSize in
+                if !fitted { fit(in: newSize) }
+            }
             .onChange(of: layoutKind) { _, _ in fit(in: geo.size) }
         }
         .navigationTitle(root.title)
@@ -1225,15 +1241,6 @@ struct MindMapViewer: View {
             ToolbarItem(placement: .topBarLeading) {
                 Button("关闭") { onClose?() }
             }
-        }
-        ToolbarItem(placement: .topBarTrailing) {
-            Picker("布局", selection: $layoutKind) {
-                ForEach(MMLayoutKind.allCases) { kind in
-                    Text(kind.rawValue).tag(kind)
-                }
-            }
-            .pickerStyle(.segmented)
-            .frame(width: 168)
         }
         ToolbarItem(placement: .topBarTrailing) {
             Menu {
@@ -1345,12 +1352,14 @@ struct MindMapViewer: View {
 
     private func fitScale(in size: CGSize) -> CGFloat {
         let content = layout.size
-        guard content.width > 0, content.height > 0 else { return 0.5 }
+        guard content.width > 0, content.height > 0,
+              size.width > 10, size.height > 10 else { return 0.5 }
         return min(size.width / content.width,
                    size.height / content.height) * 0.98
     }
 
     private func fit(in size: CGSize) {
+        guard size.width > 10, size.height > 10 else { return }
         let target = min(fitScale(in: size), 1)
         withAnimation(.spring(response: 0.45, dampingFraction: 0.88)) {
             scale = target
@@ -1550,10 +1559,11 @@ struct MindMapBuilderView: View {
                 .pickerStyle(.segmented)
                 .frame(width: 190)
             }
-            HStack(spacing: 14) {
-                Toggle("核心结论", isOn: $options.showCore)
-                Toggle("公式", isOn: $options.showFormulas)
-                Toggle("易错点", isOn: $options.showPitfalls)
+            HStack(spacing: 12) {
+                Toggle("核心", isOn: $options.showCore).fixedSize()
+                Toggle("公式", isOn: $options.showFormulas).fixedSize()
+                Toggle("易错", isOn: $options.showPitfalls).fixedSize()
+                Spacer()
             }
             .font(.subheadline)
             .toggleStyle(.switch)
