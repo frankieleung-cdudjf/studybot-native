@@ -4,15 +4,17 @@ import WebKit
 // MARK: - 五线集成适配层
 //
 // 数据线 phys-data.json（51 个 sceneKind 枚举）→ 3D 线 Phys3D.swift
-// （25 个真 3D 场景）在此映射；例题/考场解析按 topicKey 关键词映射到
+// （55 个真 3D 场景：v1 的 25 + 线 B 专属 30）在此映射；例题/考场解析按 topicKey 关键词映射到
 // 实验/模型/专区/考点/公式详情；DIY 入口与步骤编排在此接线。
 // 骨架线 Phys3DPlaceholder.swift 已由本文件 + Phys3D.swift +
 // PhysDiy.swift 整体替换。
 
-// MARK: - sceneKind 映射（数据 51 枚举 → 3D 25 场景）
+// MARK: - sceneKind 映射（数据 51 枚举 → 51 专属场景，近似映射 0）
 
 enum PhysSceneMap {
     /// 3D 线已实现的 25 个场景
+    /// v1 的 25 场景 + 线 B 新增 30 个专属场景（Phys3DScenesB.swift）：
+    /// 数据 51 枚举全部直达专属场景，近似映射清零。
     static let implemented: Set<String> = [
         "incline", "projectile", "uniformAccel", "circular", "orbit",
         "orbitTransfer", "collision", "pendulum", "spring", "wave",
@@ -20,41 +22,19 @@ enum PhysSceneMap {
         "electricField", "magneticField", "compositeField", "induction",
         "acGenerator", "transformer", "opticsLens", "interference",
         "gas", "photoelectric",
+        // 线 B 专属（原 30 个近似映射）
+        "atomic", "boardBlock", "connectedBodies", "conveyorBelt",
+        "cyclotron", "doppler", "doubleRod", "electronDrift", "emWave",
+        "energy", "forceSynthesis", "frameField", "freeFall",
+        "hallEffect", "lcOscillation", "magneticCircle",
+        "massSpectrometer", "nuclear", "polarization", "powerSource",
+        "reactance", "rectifier", "resonance", "sensor", "shielding",
+        "standingWave", "thermal", "tickerTape", "totalReflection",
+        "velocitySelector",
     ]
 
-    /// 未直接实现的枚举 → 物理上最接近的已实现场景（不崩、不空台）
-    static let approx: [String: String] = [
-        "atomic": "photoelectric",        // 原子结构 → 光子/能级微观台
-        "boardBlock": "friction",         // 板块相对滑动 → 传送带摩擦台
-        "connectedBodies": "atwood",      // 连接体 → 阿特伍德机
-        "conveyorBelt": "friction",       // 传送带 → 摩擦台
-        "cyclotron": "magneticField",     // 回旋加速 → 磁场圆周
-        "doppler": "wave",                // 多普勒 → 机械波
-        "doubleRod": "induction",         // 双棒 → 电磁感应
-        "electronDrift": "circuit",       // 电子漂移 → 电路微观视角
-        "emWave": "wave",                 // 电磁波 → 波传播台
-        "energy": "spring",               // 能量转化 → 弹簧能量柱台
-        "forceSynthesis": "incline",      // 力的合成 → 斜面受力台
-        "frameField": "compositeField",   // 等效重力/参考系场 → 复合场
-        "freeFall": "uniformAccel",       // 自由落体 → 匀变速纸带台
-        "hallEffect": "compositeField",   // 霍尔效应 → 复合场电荷分离
-        "lcOscillation": "spring",        // LC 振荡 → 振子能量交换类比
-        "magneticCircle": "magneticField",// 磁聚焦圆 → 磁场圆周
-        "massSpectrometer": "compositeField", // 质谱仪 → 速度选择+磁偏转
-        "nuclear": "photoelectric",       // 原子核 → 微观粒子台
-        "polarization": "interference",   // 偏振 → 光波动台
-        "powerSource": "circuit",         // 电源电动势 → 直流电路台
-        "reactance": "acGenerator",       // 感抗容抗 → 交流台
-        "rectifier": "acGenerator",       // 整流 → 交流台
-        "resonance": "damped",            // 共振 → 阻尼共振台
-        "sensor": "circuit",              // 传感器 → 电路台
-        "shielding": "electricField",     // 静电屏蔽 → 电场台
-        "standingWave": "wave",           // 驻波 → 机械波
-        "thermal": "gas",                 // 热学 → 气体分子台
-        "tickerTape": "uniformAccel",     // 打点纸带 → 匀变速台
-        "totalReflection": "opticsLens",  // 全反射 → 几何光学台
-        "velocitySelector": "compositeField", // 速度选择器 → 复合场
-    ]
+    /// 近似映射已清零（线 B 30/30 专属）；保留空表兼容旧调用
+    static let approx: [String: String] = [:]
 
     static func mapped(_ raw: String, title: String = "") -> String {
         // 标题细化：变轨/双星用霍曼转移台，竖直圆周用圆周台双视角

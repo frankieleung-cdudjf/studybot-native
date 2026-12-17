@@ -55,10 +55,10 @@ struct PhysSceneView: View {
         PhysSceneCatalog.specs(for: sceneKind)
     }
     private var title: String {
-        PhysSceneCatalog.titles[sceneKind] ?? "物理实验展台"
+        PhysSceneCatalog.titles[sceneKind] ?? PhysCatalogB.titles[sceneKind] ?? "物理实验展台"
     }
     private var microName: String {
-        PhysSceneCatalog.microNames[sceneKind] ?? "微观视角"
+        PhysSceneCatalog.microNames[sceneKind] ?? PhysCatalogB.microNames[sceneKind] ?? "微观视角"
     }
 
     var body: some View {
@@ -190,7 +190,7 @@ struct PhysSceneView: View {
                     .frame(width: 150)
                 }
                 .font(.caption)
-                if let formula = PhysSceneCatalog.formulas[sceneKind] {
+                if let formula = PhysSceneCatalog.formulas[sceneKind] ?? PhysCatalogB.formulas[sceneKind] {
                     Text(formula)
                         .font(.caption)
                         .foregroundStyle(.secondary)
@@ -505,7 +505,7 @@ enum PhysSceneCatalog {
             .init("intensity", "光强（相对）", "×", 0.2, 3, 1, step: 0.1),
             .init("work", "逸出功 W₀", "eV", 1.5, 5, 2.3, step: 0.1),
         ]
-        default: return [
+        default: return PhysCatalogB.specs(for: kind) ?? [
             .init("speed", "演示速度", "×", 0.2, 3, 1, step: 0.1),
         ]
         }
@@ -753,7 +753,9 @@ enum PhysSceneCatalog {
                     ("遏止电压 Uc", ek > 0 ? physFmt(ek) + " V" : "—"),
                     ("光强作用", "只影响光电子数目")]
         default:
-            return [("场景", kind),
+            return PhysCatalogB.readouts(kind: kind, values: values,
+                                         micro: micro)
+                ?? [("场景", kind),
                     ("说明", "通用展台（未知 sceneKind 不崩）")]
         }
     }
@@ -2042,7 +2044,7 @@ enum PhysScenes {
         case "interference": interference(b)
         case "gas": gas(b)
         case "photoelectric": photoelectric(b)
-        default: generic(b, kind: kind)
+        default: if !buildB(kind: kind, b) { generic(b, kind: kind) }
         }
     }
 

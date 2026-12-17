@@ -19,6 +19,7 @@
 		E22454BEC9C8DF1861B476DF = {isa = PBXBuildFile; fileRef = 54D9FF6D144367B7C19A234C; };
 		45BD5EC35FFA2798E589AA56 = {isa = PBXBuildFile; fileRef = 72F5B6E224B36852ADBE12AD; };
 		94DF5BF34F48F49225EEAAA7 = {isa = PBXBuildFile; fileRef = 1384D1724AE05D6E2C612668; };
+		2BEAF22E88C3374FC21114F7 = {isa = PBXBuildFile; fileRef = D2693242035A18E172733187; };
 		A985E2A3AB163D71707EB5D4 = {isa = PBXBuildFile; fileRef = 73C6D56232DB3EE66581B142; };
 		38FD32CF59B788F1F0C02775 = {isa = PBXBuildFile; fileRef = 04D5BD5E5916C5C0BEA4CF8F; };
 		42091F23DCDCA651F0D0BA60 = {isa = PBXBuildFile; fileRef = F73F9CD8611874089F4A167D; };
@@ -42,6 +43,7 @@
 		54D9FF6D144367B7C19A234C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ToolsView.swift; path = ToolsView.swift; sourceTree = "<group>"; };
 		72F5B6E224B36852ADBE12AD = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MineView.swift; path = MineView.swift; sourceTree = "<group>"; };
 		1384D1724AE05D6E2C612668 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Phys3D.swift; path = Phys3D.swift; sourceTree = "<group>"; };
+		D2693242035A18E172733187 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Phys3DScenesB.swift; path = Phys3DScenesB.swift; sourceTree = "<group>"; };
 		73C6D56232DB3EE66581B142 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysDiy.swift; path = PhysDiy.swift; sourceTree = "<group>"; };
 		04D5BD5E5916C5C0BEA4CF8F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysIntegration.swift; path = PhysIntegration.swift; sourceTree = "<group>"; };
 		F73F9CD8611874089F4A167D = {isa = PBXFileReference; lastKnownFileType = text.json; name = phys-data.json; path = phys-data.json; sourceTree = "<group>"; };
@@ -93,6 +95,7 @@
 				54D9FF6D144367B7C19A234C,
 				72F5B6E224B36852ADBE12AD,
 				1384D1724AE05D6E2C612668,
+				D2693242035A18E172733187,
 				73C6D56232DB3EE66581B142,
 				04D5BD5E5916C5C0BEA4CF8F,
 				6FE47013AFCAC9669279B0C5,
@@ -193,6 +196,7 @@
 				E22454BEC9C8DF1861B476DF,
 				45BD5EC35FFA2798E589AA56,
 				94DF5BF34F48F49225EEAAA7,
+				2BEAF22E88C3374FC21114F7,
 				A985E2A3AB163D71707EB5D4,
 				38FD32CF59B788F1F0C02775,
 			);
