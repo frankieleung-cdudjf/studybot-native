@@ -30,6 +30,8 @@
 		4B829CCFF1F5121189968248 = {isa = PBXBuildFile; fileRef = 99EEBB1396C501603D046D4E; };
 		42B903883FF16743D00FB1A7 = {isa = PBXBuildFile; fileRef = 7C5E49878CF324DF06574FD0; };
 		091EE95E7A4784228835213A = {isa = PBXBuildFile; fileRef = F4F007CD060614B8F96C9FAE; };
+		DA75FA98CAB859073483FBF2 = {isa = PBXBuildFile; fileRef = EB7ADC7AC333EB812B4205A9; };
+		4845E23ECAECA35E39CC21D3 = {isa = PBXBuildFile; fileRef = 717D150B2190B7786C5F2B5A; };
 		DEC74508A6ECB1B13C5D602E = {isa = PBXBuildFile; fileRef = 1FEBF45C9F5B3DFC53F41CC9; };
 		E4771E14EE13173F65C5BA4E = {isa = PBXBuildFile; fileRef = 7C73B1166C2DFF9D09973B0D; };
 		D1D9E82CE393591D2DED7C40 = {isa = PBXBuildFile; fileRef = C4B312C7989454A190756905; };
@@ -59,6 +61,8 @@
 		99EEBB1396C501603D046D4E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathContentData.swift; path = MathContentData.swift; sourceTree = "<group>"; };
 		7C5E49878CF324DF06574FD0 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathHDAssets.swift; path = MathHDAssets.swift; sourceTree = "<group>"; };
 		F4F007CD060614B8F96C9FAE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathHDStage.swift; path = MathHDStage.swift; sourceTree = "<group>"; };
+		EB7ADC7AC333EB812B4205A9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MindMap.swift; path = MindMap.swift; sourceTree = "<group>"; };
+		717D150B2190B7786C5F2B5A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ParamControls.swift; path = ParamControls.swift; sourceTree = "<group>"; };
 		1FEBF45C9F5B3DFC53F41CC9 = {isa = PBXFileReference; lastKnownFileType = text.json; name = math-data.json; path = math-data.json; sourceTree = "<group>"; };
 		9165285C1F1223F4A0497A41 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
 		BE7C98F6F8DB7F69C5C4A341 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -116,6 +120,8 @@
 				99EEBB1396C501603D046D4E,
 				7C5E49878CF324DF06574FD0,
 				F4F007CD060614B8F96C9FAE,
+				EB7ADC7AC333EB812B4205A9,
+				717D150B2190B7786C5F2B5A,
 				9165285C1F1223F4A0497A41,
 				BE7C98F6F8DB7F69C5C4A341,
 				C4B312C7989454A190756905,
@@ -219,6 +225,8 @@
 				4B829CCFF1F5121189968248,
 				42B903883FF16743D00FB1A7,
 				091EE95E7A4784228835213A,
+				DA75FA98CAB859073483FBF2,
+				4845E23ECAECA35E39CC21D3,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

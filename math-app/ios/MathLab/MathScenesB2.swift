@@ -92,7 +92,8 @@ extension MathScenesB {
                 let e = cos(theta) / cos(alpha)
                 let name = e < 0.06 ? "圆" : (e < 0.985 ? "椭圆"
                     : (e < 1.04 ? "抛物线（截面与母线平行，临界）" : "双曲线"))
-                return ["截面与轴夹角 θ = \(fmt(p.a))°，半顶角 α = \(fmt(p.b))°",
+                return ["截面与轴夹角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a)
+                        + "，半顶角 " + AngleFormat.degreeReadout(name: "α", degrees: p.b),
                         "截线：\(name)，离心率 e = \\frac{cosθ}{cosα} ≈ \(fmt(e))",
                         "θ = α 是抛物线临界，θ 更小截到双锥成双曲线"]
             })
@@ -862,7 +863,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                ["两点绕轴夹角 θ = \(fmt(p.a))°",
+                ["两点绕轴夹角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a),
                  "表面最短路径：展开成平面后两点连线段"]
             })
 

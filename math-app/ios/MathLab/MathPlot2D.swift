@@ -10,6 +10,15 @@ struct ScenePanel: View {
     var fpsCap: Int = 60
     var highQuality: Bool = true
     var height: CGFloat = 380
+    /// 参数 Dock（紧贴舞台下方）：描述符 + 双向绑定 + 实时读数。
+    /// 详情页把舞台+dock 固定在滚动区外，调参时 3D 始终可见；
+    /// 全屏模式底部浮层复用同一 dock。
+    var descriptors: [ParamDescriptor] = []
+    var paramBinding: ((ParamDescriptor) -> Binding<Double>)? = nil
+    var onResetParams: (() -> Void)? = nil
+    var readoutLines: [String] = []
+    var showPlot: Bool = true
+    var compactDock: Bool = false
 
     @State private var options = SceneOptions()
     @State private var savedOptions = SceneOptions()
@@ -87,11 +96,20 @@ struct ScenePanel: View {
                 Spacer()
             }
 
-            Text("拖动 360° 旋转 · 双指缩放 · 滑杆实时变形")
+            if !descriptors.isEmpty, let paramBinding {
+                ParamDock(descriptors: descriptors,
+                          bindingFor: paramBinding,
+                          onReset: onResetParams,
+                          readoutLines: readoutLines,
+                          compact: compactDock)
+            }
+
+            Text("拖动 360° 旋转 · 双指缩放 · 参数贴舞台实时变形")
                 .font(.caption)
                 .foregroundStyle(.secondary)
 
-            if let plot = MathPlot2D.plotFunction(model: model, params: params) {
+            if showPlot,
+               let plot = MathPlot2D.plotFunction(model: model, params: params) {
                 VStack(alignment: .leading, spacing: 6) {
                     Label("2D 图像（与 3D 同步）", systemImage: "chart.xyaxis.line")
                         .font(.subheadline.weight(.semibold))
@@ -122,6 +140,19 @@ struct ScenePanel: View {
                         .background(Capsule().fill(.ultraThinMaterial))
                 }
                 .padding(16)
+                // 全屏参数入口：底部可折叠浮层，调参时模型始终可见
+                if !descriptors.isEmpty, let paramBinding {
+                    VStack {
+                        Spacer()
+                        ParamDock(descriptors: descriptors,
+                                  bindingFor: paramBinding,
+                                  onReset: onResetParams,
+                                  readoutLines: readoutLines,
+                                  floating: true)
+                            .padding(.horizontal, 12)
+                            .padding(.bottom, 12)
+                    }
+                }
             }
         }
     }
@@ -154,6 +185,29 @@ struct ScenePanel: View {
                 }
         }
         .buttonStyle(PressableStyle(scale: 0.92))
+    }
+}
+
+/// 2D 同步图独立小节（详情页放滚动区，舞台+dock 固定区外）
+struct ScenePlotSection: View {
+    var model: MathModel
+    var params: ModelParams
+
+    var body: some View {
+        if let plot = MathPlot2D.plotFunction(model: model, params: params) {
+            VStack(alignment: .leading, spacing: 6) {
+                Label("2D 图像（与 3D 同步）", systemImage: "chart.xyaxis.line")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Theme.violet)
+                MathPlot2DView(function: plot)
+                    .frame(height: 190)
+                    .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
+                                                style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: Theme.corner,
+                                              style: .continuous)
+                        .stroke(Theme.cardStroke, lineWidth: 1))
+            }
+        }
     }
 }
 

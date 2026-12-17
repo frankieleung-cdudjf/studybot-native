@@ -411,14 +411,14 @@ extension MathScenesB {
         d["fn-sin"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: true) },
             readouts: { p in
-                ["θ = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
+                [AngleFormat.readout(name: "θ", radians: p.a),
                  "sinθ ≈ \(fmt(sin(p.a)))，cosθ ≈ \(fmt(cos(p.a)))",
                  "纵坐标即正弦值，右侧曲线同步描点"]
             })
         d["fn-cos"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: false) },
             readouts: { p in
-                ["θ = \(fmt(p.a)) rad（\(fmt(p.a * 180 / Double.pi))°）",
+                [AngleFormat.readout(name: "θ", radians: p.a),
                  "cosθ ≈ \(fmt(cos(p.a)))，sinθ ≈ \(fmt(sin(p.a)))",
                  "横坐标即余弦值，余弦曲线由正弦曲线左移得到"]
             })
@@ -466,7 +466,8 @@ extension MathScenesB {
             },
             readouts: { p in
                 ["振幅 A = \(fmt(p.a))，周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * Double.pi / max(p.b, 0.01)))",
-                 "平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
+                 AngleFormat.readout(name: "φ", radians: p.c)
+                     + "，平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))（不是 φ）"]
             },
             plot: { p in { x in p.a * sin(p.b * x + p.c) } })
         d["fn-abs"] = SceneSpec(

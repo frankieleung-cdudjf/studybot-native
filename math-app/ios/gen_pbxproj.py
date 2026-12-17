@@ -27,6 +27,7 @@ SWIFT_FILES = [
     "QuestionsView.swift", "ProfileView.swift",
     "StepPerformance.swift", "DIYBench.swift", "MathContentData.swift",
     "MathHDAssets.swift", "MathHDStage.swift", "MindMap.swift",
+    "ParamControls.swift",
 ]
 RESOURCE_FILES = ["math-data.json"]  # MathLab/Resources/ 下，进 Resources 打包阶段
 # 线A 高清资产：MathLab/Resources/MathXAssets 以 folder reference 入包

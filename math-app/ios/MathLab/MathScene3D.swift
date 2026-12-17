@@ -738,7 +738,8 @@ enum MathSceneBuilder {
         case .sine:
             return ["振幅 A = \(fmt(p.a))",
                     "周期 T = \\frac{2π}{ω} ≈ \(fmt(2 * .pi / max(p.b, 0.01)))",
-                    "平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))"]
+                    AngleFormat.readout(name: "φ", radians: p.c)
+                        + "，平移量 -\\frac{φ}{ω} ≈ \(fmt(-p.c / max(p.b, 0.01)))"]
         case .exponential:
             return ["底数 a = \(fmt(p.a))", p.a > 1 ? "单调递增" : "单调递减",
                     "恒过 (0, 1)，渐近线 y = 0"]
@@ -759,7 +760,8 @@ enum MathSceneBuilder {
         case .conicSection:
             let e = min(sin(p.a * .pi / 180) / sin(56 * .pi / 180), 1.9)
             let name = e < 0.12 ? "圆" : (e < 0.98 ? "椭圆" : (e < 1.06 ? "抛物线" : "双曲线"))
-            return ["截面倾角 \(fmt(p.a))°", "截线：\(name)", "离心率 e ≈ \(fmt(e))"]
+            return ["截面倾角 " + AngleFormat.degreeReadout(name: "θ", degrees: p.a),
+                    "截线：\(name)", "离心率 e ≈ \(fmt(e))"]
         case .circle:
             let dist = abs(0.5 * p.a - p.b + p.d) / sqrt(1.25)
             let rel = dist < p.c - 0.02 ? "相交（两交点）"
@@ -813,12 +815,14 @@ enum MathSceneBuilder {
                     "点面距离 d = \\frac{|AP·n|}{|n|}"]
         case .unitCircle:
             let t = p.a * .pi / 180
-            return ["α = \(fmt(p.a))°", "sinα ≈ \(fmt(sin(t)))",
+            return [AngleFormat.degreeReadout(name: "α", degrees: p.a),
+                    "sinα ≈ \(fmt(sin(t)))",
                     "cosα ≈ \(fmt(cos(t)))",
                     abs(cos(t)) < 0.01 ? "tanα 不存在" : "tanα ≈ \(fmt(tan(t)))"]
         case .vector3D:
             let dot = p.a * p.b * cos(p.c * .pi / 180)
-            return ["|a| = \(fmt(p.a))，|b| = \(fmt(p.b))，夹角 \(fmt(p.c))°",
+            return ["|a| = \(fmt(p.a))，|b| = \(fmt(p.b))，夹角 "
+                        + AngleFormat.degreeReadout(name: "θ", degrees: p.c),
                     "a·b ≈ \(fmt(dot))",
                     "投影长 \\frac{a·b}{|b|} ≈ \(fmt(dot / max(p.b, 0.01)))"]
         case .normalCurve:
