@@ -73,6 +73,7 @@ struct ModelsView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("模型")
+        .navigationBarTitleDisplayMode(.inline)
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: category)
     }
 }

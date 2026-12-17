@@ -227,6 +227,7 @@ struct CalculatorsView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("计算工具")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
@@ -265,6 +266,7 @@ struct ExamAnalysisView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("考场解析")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
@@ -282,7 +284,11 @@ struct GlobalSearchView: View {
                     EmptyStateView(icon: "magnifyingglass", title: "没有找到",
                                    message: "换个关键词试试，如外接球、裂项、二面角。")
                 } else {
-                    ForEach(Array(Set(hits.map { $0.type })).sorted(), id: \.self) { type in
+                    // 分组按数据首次出现序（考点→模块→公式→专题→工具→考场解析），
+                    // 不用中文字典序
+                    ForEach(hits.reduce(into: [String]()) { order, hit in
+                        if !order.contains(hit.type) { order.append(hit.type) }
+                    }, id: \.self) { type in
                         VStack(alignment: .leading, spacing: 8) {
                             Text(type).font(.headline).foregroundStyle(Theme.violet)
                             ForEach(hits.filter { $0.type == type }.prefix(30)) { hit in
@@ -304,5 +310,6 @@ struct GlobalSearchView: View {
         .pageBackground()
         .bottomTabClearance()
         .navigationTitle("搜索")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
