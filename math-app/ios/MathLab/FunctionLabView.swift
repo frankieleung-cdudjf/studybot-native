@@ -430,6 +430,8 @@ struct FunctionTopicDetailView: View {
         Binding(get: { values[descriptor.key]
                        ?? descriptor.defaultValue },
                 set: { values[descriptor.key] = $0 })
+    }
+
     /// 滑杆数值（教材规范）：弧度角用 π 倍数横杠分数，角度带 °，
     /// 其余数值照常；绝不显示 0.79 rad 这类小数弧度
     private static func paramValueText(param: FunctionParam,
