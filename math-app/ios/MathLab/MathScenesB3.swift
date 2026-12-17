@@ -17,7 +17,7 @@ extension MathScenesB {
         return probs
     }
 
-    static let trigSeqProbSpecs: [String: SceneSpec] = {
+    private static func trigSeqProbSpecsPart0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["trig-unit-circle"] = SceneSpec(
             build: { p, o in unitCircleScene(angle: p.a, o: o, highlightSin: true) },
@@ -25,7 +25,6 @@ extension MathScenesB {
                 ["α = \(fmt(p.a)) rad，sinα ≈ \(fmt(sin(p.a)))，cosα ≈ \(fmt(cos(p.a)))",
                  "符号：一全正、二正弦、三正切、四余弦"]
             })
-
         d["trig-identity"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -51,7 +50,6 @@ extension MathScenesB {
                 ["α = \(fmt(p.a))，β = \(fmt(p.b))，sin(α+β) ≈ \(fmt(sin(p.a + p.b)))",
                  "sin(α+β) = sinαcosβ + cosαsinβ，余弦同理变号"]
             })
-
         d["trig-triangle-solve"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -78,7 +76,6 @@ extension MathScenesB {
                 return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，c = \(fmt(p.c))",
                         "余弦定理 a ≈ \(fmt(sideA))，面积 S = \\frac{1}{2}bc·sinA ≈ \(fmt(0.5 * p.b * p.c * sin(angleA)))"]
             })
-
         d["seq-arithmetic"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -107,7 +104,6 @@ extension MathScenesB {
                 return ["a₁ = \(fmt(p.a))，d = \(fmt(p.b))，a\(n) = \(fmt(an))",
                         "Sₙ = \\frac{n(a₁+aₙ)}{2} = \(fmt(Double(n) * (p.a + an) / 2))"]
             })
-
         d["seq-geometric"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -134,7 +130,6 @@ extension MathScenesB {
                         abs(p.b - 1) < 0.01 ? "q = 1：Sₙ = na₁"
                             : "Sₙ = \\frac{a₁(1-qⁿ)}{1-q} ≈ \(fmt(p.a * (1 - pow(p.b, Double(n))) / (1 - p.b)))"]
             })
-
         d["seq-sum-methods"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -161,7 +156,6 @@ extension MathScenesB {
                 return ["n = \(n)，1 + 2 + … + n = \(n * (n + 1) / 2)",
                         "求和法：倒序相加、错位相减、裂项相消、分组求和"]
             })
-
         d["seq-recurrence"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -190,7 +184,6 @@ extension MathScenesB {
                 ["显示前 \(Int(SB.clamp(p.a.rounded(), 1, 20))) 项",
                  "递推构造：aₙ₊₁ = paₙ + q 化为等比，数学归纳法证通项"]
             })
-
         d["vec-plane"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -221,7 +214,10 @@ extension MathScenesB {
                 return ["夹角 θ = \(fmt(p.a))°，a·b = |a||b|cosθ",
                         "投影长 = \\frac{a·b}{|b|}，\(p.a < 90 ? "锐角数量积为正" : (p.a > 90 ? "钝角数量积为负" : "垂直数量积为零"))"]
             })
-
+        return d
+    }
+    private static func trigSeqProbSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["vec-space"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -251,7 +247,6 @@ extension MathScenesB {
                 ["空间向量夹角 θ = \(fmt(p.a))°",
                  "数量积坐标式 a·b = x₁x₂ + y₁y₂ + z₁z₂，只用点积与投影"]
             })
-
         d["prob-counting"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -297,7 +292,6 @@ extension MathScenesB {
                 return ["n = \(n)，m = \(m)，组合数 C(n,m) = \(fmt(comb))",
                         "有序排列、无序组合，先分类后分步"]
             })
-
         d["prob-classical"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -318,7 +312,6 @@ extension MathScenesB {
                 ["P(A) = \(fmt(SB.clamp(p.a, 0, 1)))，P(对立) = \(fmt(1 - SB.clamp(p.a, 0, 1)))",
                  "古典概型 P = \\frac{有利结果数}{总结果数}"]
             })
-
         d["prob-distribution"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -338,7 +331,6 @@ extension MathScenesB {
                 return ["n = \(n)，p = \(fmt(p.b))，期望 E = np = \(fmt(Double(n) * p.b))",
                         "分布列概率之和为 1，期望是加权平均"]
             })
-
         d["prob-binomial"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -358,7 +350,6 @@ extension MathScenesB {
                 return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 - p.b)))",
                         "二项放回独立，超几何不放回"]
             })
-
         d["prob-normal"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -385,7 +376,6 @@ extension MathScenesB {
                 ["μ = \(fmt(p.a))，σ = \(fmt(p.b))",
                  "P(μ-σ < X < μ+σ) ≈ 0.6827，2σ 约 0.9545，3σ 约 0.9973"]
             })
-
         d["prob-stats"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -410,13 +400,14 @@ extension MathScenesB {
                  "频率分布直方图小矩形面积 = 频率，总面积为 1"]
             })
         return d
-    }()
+    }
+    static let trigSeqProbSpecs: [String: SceneSpec] = trigSeqProbSpecsPart0().merging(trigSeqProbSpecsPart1()) { a, _ in a }
 }
 
 // MARK: - 必考点模型 52（不等式10/集合4/复数4/解析8/三角6/数列6/向量6/概率8）
 
 extension MathScenesB {
-    static let mustKnowSpecs: [String: SceneSpec] = {
+    private static func mustKnowSpecsPart0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["mk-ineq-amgm"] = SceneSpec(
             build: { p, o in
@@ -455,7 +446,6 @@ extension MathScenesB {
                 ["a = \(fmt(p.a))，b = \(fmt(p.b))，\\frac{a+b}{2} = \(fmt((p.a + p.b) / 2)) ≥ √(ab) = \(fmt(sqrt(max(p.a * p.b, 0))))",
                  "一正二定三相等，a = b 时取等"]
             })
-
         d["mk-ineq-one-substitution"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -480,7 +470,6 @@ extension MathScenesB {
                 return ["x = \(fmt(x))，y = \(fmt(1 - x))，x + y = 1",
                         "1 的代换：把 1 换成条件式再展开用基本不等式"]
             })
-
         d["mk-ineq-cauchy"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -505,7 +494,6 @@ extension MathScenesB {
                 ["夹角 θ = \(fmt(p.a)) rad，伸缩 t = \(fmt(p.b))",
                  "柯西：(a·b)² ≤ |a|²|b|²，向量共线同向取等"]
             })
-
         d["mk-ineq-mean-chain"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -533,7 +521,6 @@ extension MathScenesB {
                 return ["调和 \(fmt(2 / (1 / a + 1 / b))) ≤ 几何 \(fmt(sqrt(a * b))) ≤ 算术 \(fmt((a + b) / 2)) ≤ 平方 \(fmt(sqrt((a * a + b * b) / 2)))",
                         "均值链 a = b 时四者相等"]
             })
-
         d["mk-ineq-sugar"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -567,7 +554,6 @@ extension MathScenesB {
                 return ["浓度 \(fmt(before * 100))% → \(fmt(after * 100))%",
                         "糖水不等式：b < a 时 \\frac{b}{a} < \\frac{b+m}{a+m}"]
             })
-
         d["mk-ineq-quadratic-always"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -591,7 +577,6 @@ extension MathScenesB {
                  "二次式恒正：k > 0 且判别式 Δ < 0"]
             },
             plot: { p in { x in p.b * x * x + p.a } })
-
         d["mk-ineq-abs"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -626,7 +611,6 @@ extension MathScenesB {
                 return ["动点 x = \(fmt(p.a))，到 -2 与 1 距离和 = \(fmt(sum))",
                         "最小值是两点距离 3，中间段处处取等；右端常数 c = \(fmt(p.b))"]
             })
-
         d["mk-ineq-fractional"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -650,7 +634,10 @@ extension MathScenesB {
             plot: { p in { x in
                 abs(x - p.b) < 0.05 ? nil : (x - p.a) / (x - p.b)
             } })
-
+        return d
+    }
+    private static func mustKnowSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["mk-ineq-linear-region"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -683,7 +670,6 @@ extension MathScenesB {
                 ["约束右端 c = \(fmt(p.a))，目标系数 k = \(fmt(p.b))",
                  "线性规划最值在可行域顶点取得，目标线平移验证"]
             })
-
         d["mk-ineq-param"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -703,7 +689,6 @@ extension MathScenesB {
                  "含参分类：先二次项系数是否为零，再判别式，再根的大小"]
             },
             plot: { p in { x in (p.a - 1) * x * x + x } })
-
         d["mk-set-venn"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -731,7 +716,6 @@ extension MathScenesB {
                 ["|A| = \(fmt(p.a))，|B| = \(fmt(p.b))，|A∩B| = \(fmt(p.c))",
                  "容斥 |A∪B| = \(fmt(p.a + p.b - p.c))"]
             })
-
         d["mk-set-sufficient"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -763,7 +747,6 @@ extension MathScenesB {
                 ["小集合左端 \(fmt(p.a))，大集合左端 \(fmt(p.b))",
                  "小范围推出大范围：充分不必要；反之必要不充分"]
             })
-
         d["mk-set-quantifier"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -785,7 +768,6 @@ extension MathScenesB {
                  "全称否定变存在，存在否定变全称，结论同时否定"]
             },
             plot: { p in { x in x * x * 0.4 + p.a * 0.7 } })
-
         d["mk-set-param-endpoint"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -809,7 +791,6 @@ extension MathScenesB {
                 ["含参端点 a = \(fmt(p.a))",
                  "端点问题：先空集讨论，再端点取等单独验算"]
             })
-
         d["mk-complex-plane-modulus"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -835,7 +816,6 @@ extension MathScenesB {
                 ["z = \(fmt(p.a)) + \(fmt(p.b))i，模 |z| = \(fmt(sqrt(p.a * p.a + p.b * p.b)))",
                  "复平面点 (a, b)，模是到原点距离"]
             })
-
         d["mk-complex-arithmetic"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -857,7 +837,10 @@ extension MathScenesB {
                 ["z₁ = \(fmt(p.a)) + \(fmt(p.b))i，共轭 \(fmt(p.a)) - \(fmt(p.b))i",
                  "除法乘共轭实数化，z·z̄ = |z|²"]
             })
-
+        return d
+    }
+    private static func mustKnowSpecsPart2() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["mk-complex-locus"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -880,7 +863,6 @@ extension MathScenesB {
                 ["轨迹圆半径 r = \(fmt(p.a))，圆心实部 \(fmt(p.b))",
                  "|z - z₀| = r 圆；|z - z₁| = |z - z₂| 中垂线"]
             })
-
         d["mk-complex-equation"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -903,13 +885,14 @@ extension MathScenesB {
                  "复数方程设 a + bi，实部虚部分别相等列方程组"]
             })
         return d
-    }()
+    }
+    static let mustKnowSpecs: [String: SceneSpec] = mustKnowSpecsPart0().merging(mustKnowSpecsPart1()) { a, _ in a }.merging(mustKnowSpecsPart2()) { a, _ in a }
 }
 
 // MARK: - 必考点续：解析8/三角6/数列6/向量6/概率8
 
 extension MathScenesB {
-    static let mustKnowSpecs2: [String: SceneSpec] = {
+    private static func mustKnowSpecs2Part0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["mk-geo-slope"] = SceneSpec(
             build: { p, o in
@@ -936,7 +919,6 @@ extension MathScenesB {
                  abs(cos(p.a)) < 0.05 ? "α = 90° 斜率不存在"
                                       : "斜率 k = tanα ≈ \(fmt(tan(p.a)))"]
             })
-
         d["mk-geo-parallel-distance"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -963,7 +945,6 @@ extension MathScenesB {
                 return ["斜率 k = \(fmt(p.a))，平行线距离 ≈ \(fmt(distance))",
                         "平行 k 相等截距不等；垂直 k₁k₂ = -1"]
             })
-
         d["mk-geo-circle-chord-tangent"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -994,7 +975,6 @@ extension MathScenesB {
                 return ["弦心距 d = \(fmt(p.a))，半径 r = \(fmt(p.b))，弦长 ≈ \(fmt(chord))",
                         "半弦、弦心距、半径构成直角三角形"]
             })
-
         d["mk-geo-line-circle"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1018,7 +998,6 @@ extension MathScenesB {
                 return ["圆心距 d = \(fmt(p.a))，半径 r = \(fmt(p.b))：\(rel)",
                         "几何法比 d 与 r，代数法看判别式"]
             })
-
         d["mk-geo-two-circles"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1046,7 +1025,6 @@ extension MathScenesB {
                 return ["圆心距 d = \(fmt(p.a))，r = \(fmt(p.b))，R = \(fmt(p.c))：\(rel)",
                         "比较 d 与 R + r、|R - r|"]
             })
-
         d["mk-geo-symmetry-shortest"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1078,7 +1056,6 @@ extension MathScenesB {
                 ["动点位置 t = \(fmt(p.a))",
                  "对称化直：PA + PB 最小当 P 在 A′B 与直线交点处"]
             })
-
         d["mk-geo-locus-equation"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1104,7 +1081,6 @@ extension MathScenesB {
                 ["定点到定直线距离参数 a = \(fmt(p.a))",
                  "轨迹求法：建系、设点、列式、化简、验范围"]
             })
-
         d["mk-geo-fixed-midpoint"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1130,7 +1106,10 @@ extension MathScenesB {
                 ["含参直线斜率 k = \(fmt(p.a))",
                  "定点与弦中点：联立韦达，中点坐标消参"]
             })
-
+        return d
+    }
+    private static func mustKnowSpecs2Part1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["mk-trig-identity-reduction"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1152,7 +1131,6 @@ extension MathScenesB {
                         "a·sinx + b·cosx = R·sin(x + φ)，降幂先升角化一"]
             },
             plot: { p in { x in p.a * sin(x) + p.b * cos(x) + p.c } })
-
         d["mk-sine-graph-five-points"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1179,7 +1157,6 @@ extension MathScenesB {
                  "五点：零、峰、零、谷、零，整体代入求 φ"]
             },
             plot: { p in { x in p.a * sin(p.b * x + p.c) } })
-
         d["mk-side-angle-conversion"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1207,7 +1184,6 @@ extension MathScenesB {
                 return ["a = \(fmt(p.a))，B = \(fmt(p.b))°，C = \(fmt(p.c))°，A = \(fmt(angleA))°",
                         "边角互化：正弦定理边化角、余弦定理角化边"]
             })
-
         d["mk-median-angle-bisector"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1234,7 +1210,6 @@ extension MathScenesB {
                 ["b = \(fmt(p.a))，c = \(fmt(p.b))，a = \(fmt(p.c))",
                  "中线向量法或倍长；角平分线分对边成比例 c:b"]
             })
-
         d["mk-triangle-area-extremum"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1265,7 +1240,6 @@ extension MathScenesB {
                 ["A = \(fmt(p.a))°，a = \(fmt(p.b))，位置参数 θ = \(fmt(p.c))°",
                  "面积最值：余弦定理 + 基本不等式，b = c 时取等"]
             })
-
         d["mk-triangle-solutions-count"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1295,7 +1269,6 @@ extension MathScenesB {
                 return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，a = \(fmt(p.c))，高 h ≈ \(fmt(height))",
                         "解的个数 \(count)：比较 a 与 h、b"]
             })
-
         d["mk-seq-recurrence-methods"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1317,7 +1290,6 @@ extension MathScenesB {
                 ["递推系数 p = \(fmt(p.a))，常数 q = \(fmt(p.b))，项数 \(Int(SB.clamp(p.c.rounded(), 1, 12)))",
                  "构造法：aₙ₊₁ + λ = p(aₙ + λ)，λ = \\frac{q}{p-1}"]
             })
-
         d["mk-seq-staggered-subtraction"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1344,7 +1316,10 @@ extension MathScenesB {
                 ["公比 q = \(fmt(p.a))，项数 \(Int(SB.clamp(p.b.rounded(), 1, 10)))，公差 d = \(fmt(p.c))",
                  "错位相减：S - qS 化为等比求和"]
             })
-
+        return d
+    }
+    private static func mustKnowSpecs2Part2() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["mk-seq-telescoping"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1371,7 +1346,6 @@ extension MathScenesB {
                 return ["n = \(n)，间隔 k = \(fmt(p.b))，和 ≈ \(fmt(sum))",
                         "裂项 \\frac{1}{n(n+k)} = \\frac{1}{k}(\\frac{1}{n} - \\frac{1}{n+k})"]
             })
-
         d["mk-seq-grouping-pairing"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1391,7 +1365,6 @@ extension MathScenesB {
                 ["项数 n = \(Int(SB.clamp(p.a.rounded(), 1, 20)))，公差 d = \(fmt(p.b))",
                  "分组求和拆等差等比；并项看相邻两项和是否成规律"]
             })
-
         d["mk-seq-monotonic-extremum"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1417,7 +1390,6 @@ extension MathScenesB {
                 ["对称轴位置 t = \(fmt(p.a))，最大项在 n ≈ \(fmt(p.a.rounded()))",
                  "数列单调最值：作差或看通项函数对称轴（n 取整数）"]
             })
-
         d["mk-seq-scaling"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1443,7 +1415,6 @@ extension MathScenesB {
                 ["项数 n = \(Int(SB.clamp(p.a.rounded(), 1, 20)))，起始项 m = \(fmt(p.b))",
                  "数列放缩：前几项保留，其余裂项放缩求上界"]
             })
-
         d["mk-vec-collinear-coeff"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1467,7 +1438,6 @@ extension MathScenesB {
                 ["位置参数 t = \(fmt(p.a))，系数 x = \(fmt(p.b))",
                  "P 在直线 AB 上当且仅当 OP = x·OA + y·OB 且 x + y = 1"]
             })
-
         d["mk-vec-equal-sum-line"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1499,7 +1469,6 @@ extension MathScenesB {
                 ["系数和 k = \(fmt(p.a))，位置 t = \(fmt(p.b))",
                  "等和线与 AB 平行，离原点越远系数和越大"]
             })
-
         d["mk-vec-polarization"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1523,7 +1492,6 @@ extension MathScenesB {
                 ["夹角 θ = \(fmt(p.a))°，|b| = \(fmt(p.b))",
                  "a·b = \\frac{1}{4}(|a+b|² - |a-b|²)，数量积化模长"]
             })
-
         d["mk-vec-projection-dot"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1554,7 +1522,10 @@ extension MathScenesB {
                 ["θ = \(fmt(p.a))°，|a| = \(fmt(p.b))，投影长 ≈ \(fmt(p.b * cos(p.a * .pi / 180)))",
                  "投影是数量可正可负，投影向量再乘单位向量"]
             })
-
+        return d
+    }
+    private static func mustKnowSpecs2Part3() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["mk-vec-centroid-median"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1580,7 +1551,6 @@ extension MathScenesB {
                 ["位置参数 t = \(fmt(p.a))（重心处为 \\frac{2}{3}）",
                  "重心向量 OG = \\frac{1}{3}(OA + OB + OC)"]
             })
-
         d["mk-vec-angle-modulus-range"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1602,7 +1572,6 @@ extension MathScenesB {
                 ["θ = \(fmt(p.a))°，|b| = \(fmt(p.b))",
                  "夹角范围先看数量积符号，模长范围用三角不等式"]
             })
-
         d["mk-count-bundle-insert-partition"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1629,7 +1598,6 @@ extension MathScenesB {
                 ["总人数 n = \(Int(SB.clamp(p.a.rounded(), 1, 8)))，不相邻 k = \(fmt(p.b))",
                  "相邻捆绑成一元，不相邻先排其余再插空，同物分组隔板"]
             })
-
         d["mk-binomial-term-coeff"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1656,7 +1624,6 @@ extension MathScenesB {
                 ["指数 n = \(Int(SB.clamp(p.a.rounded(), 1, 12)))，系数 c = \(fmt(p.b))",
                  "通项 T = C(n,k)(cx)ᵏ，系数与二项式系数别混"]
             })
-
         d["mk-conditional-total-bayes"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1694,7 +1661,6 @@ extension MathScenesB {
                 return ["P(A) = \(fmt(p.a))，全概率 ≈ \(fmt(total))",
                         "贝叶斯后验 P(A|发生) ≈ \(fmt(posterior))"]
             })
-
         d["mk-binomial-distribution"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1713,7 +1679,6 @@ extension MathScenesB {
                 return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 - p.b)))",
                         "二项分布：独立重复、每次概率不变"]
             })
-
         d["mk-hypergeometric"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1735,7 +1700,6 @@ extension MathScenesB {
                 ["总体 N = \(fmt(p.a))，次品 M = \(fmt(p.b))，抽 n = \(fmt(p.c))",
                  "超几何不放回，期望 E = n·\\frac{M}{N} = \(fmt(p.c * p.b / max(p.a, 1)))"]
             })
-
         d["mk-expectation-variance"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1757,7 +1721,10 @@ extension MathScenesB {
                 ["a = \(fmt(p.a))，b = \(fmt(p.b))",
                  "E(aX + b) = aE(X) + b，D(aX + b) = a²D(X)"]
             })
-
+        return d
+    }
+    private static func mustKnowSpecs2Part4() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["mk-normal-3sigma"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1782,7 +1749,6 @@ extension MathScenesB {
                 ["μ = \(fmt(p.a))，σ = \(fmt(p.b))，k = \(fmt(p.c))",
                  "3σ 原则：落在 μ±3σ 外概率约 0.27%"]
             })
-
         d["mk-regression-independence"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1810,5 +1776,6 @@ extension MathScenesB {
                  "|r| 越接近 1 线性相关越强；独立性检验看卡方统计量"]
             })
         return d
-    }()
+    }
+    static let mustKnowSpecs2: [String: SceneSpec] = mustKnowSpecs2Part0().merging(mustKnowSpecs2Part1()) { a, _ in a }.merging(mustKnowSpecs2Part2()) { a, _ in a }.merging(mustKnowSpecs2Part3()) { a, _ in a }.merging(mustKnowSpecs2Part4()) { a, _ in a }
 }

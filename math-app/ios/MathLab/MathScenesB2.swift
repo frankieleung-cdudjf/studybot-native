@@ -7,7 +7,7 @@ import UIKit
 // （θ = 90° 圆，α < θ < 90° 椭圆，θ = α 抛物线临界，θ < α 双曲线）。
 
 extension MathScenesB {
-    static let conicSpecs: [String: SceneSpec] = {
+    private static func conicSpecsPart0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["conic-double-cone"] = SceneSpec(
             build: { p, o in
@@ -96,7 +96,6 @@ extension MathScenesB {
                         "截线：\(name)，离心率 e = \\frac{cosθ}{cosα} ≈ \(fmt(e))",
                         "θ = α 是抛物线临界，θ 更小截到双锥成双曲线"]
             })
-
         d["conic-circle"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -134,7 +133,6 @@ extension MathScenesB {
                 return ["半径 r = \(fmt(p.a))，圆心到直线距离 d = \(fmt(p.b))",
                         "位置关系：\(rel)，弦长 ≈ \(fmt(chord))"]
             })
-
         d["conic-ellipse"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -172,7 +170,6 @@ extension MathScenesB {
                         "|PF₁| + |PF₂| = 2a = \(fmt(2 * a))（两钉一线）",
                         "e 越接近 1 越扁，越接近 0 越圆"]
             })
-
         d["conic-hyperbola"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -212,7 +209,6 @@ extension MathScenesB {
                 return ["a = \(fmt(p.a))，c = \(fmt(c))，b = \(fmt(b))，e = \(fmt(p.b)) > 1",
                         "||PF₁| - |PF₂|| = 2a，渐近线斜率 ±\(fmt(b / max(p.a, 0.01)))"]
             })
-
         d["conic-parabola"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -245,7 +241,6 @@ extension MathScenesB {
                 ["p = \(fmt(p.a))，焦点 (\(fmt(p.a / 2)), 0)，准线 x = \(fmt(-p.a / 2))",
                  "焦半径 |PF| = x₀ + \\frac{p}{2}，通径长 2p = \(fmt(2 * p.a))"]
             })
-
         d["conic-line"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -292,7 +287,6 @@ extension MathScenesB {
                 return ["直线斜率 k = \(fmt(p.a))，截距 m = \(fmt(p.b))",
                         "判别式 Δ ≈ \(fmt(disc))（\(disc > 0 ? "相交" : (disc == 0 ? "相切" : "相离"))），弦长 ≈ \(fmt(chord))"]
             })
-
         d["conic-midchord"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -329,7 +323,6 @@ extension MathScenesB {
                                    : "中点在 x 轴上，弦垂直于 x 轴",
                         "k弦 · kOM = -\\frac{b²}{a²}（定值）"]
             })
-
         d["conic-fixed-point"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -357,7 +350,10 @@ extension MathScenesB {
                 ["直线系参数 λ = \(fmt(p.a))，所有直线过同一定点",
                  "定点问题：把方程整理成 λ·f(x,y) + g(x,y) = 0，解 f = g = 0"]
             })
-
+        return d
+    }
+    private static func conicSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["conic-fixed-value"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -382,7 +378,6 @@ extension MathScenesB {
                 ["弦斜率 k = \(fmt(p.a))",
                  "定值问题：设而不求，韦达定理整体代入后参数消去"]
             })
-
         d["conic-area"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -420,7 +415,6 @@ extension MathScenesB {
                 ["弦斜率 k = \(fmt(p.a))，三角形 OAB 面积随 k 变化",
                  "面积最值：S = \\frac{1}{2}·弦长·点到直线距离，化为单变量求最值"]
             })
-
         d["conic-locus"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -452,7 +446,6 @@ extension MathScenesB {
                 ["动点参数 t = \(fmt(p.a))，P(\(fmt(3 * cos(p.a))), \(fmt(1.8 * sin(p.a))))",
                  "轨迹方程：直接法/定义法/相关点法/参数法，消参得方程"]
             })
-
         d["conic-eccentricity"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -500,7 +493,6 @@ extension MathScenesB {
                 ["离心率 e = \(fmt(p.a))：\(p.a < 1 ? "椭圆" : (p.a > 1 ? "双曲线" : "抛物线"))",
                  "统一定义：到焦点与到准线距离之比为 e"]
             })
-
         d["conic-focal"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -543,7 +535,8 @@ extension MathScenesB {
                         "焦半径 |AF| = x₁ + \\frac{p}{2}，焦点弦长公式省联立"]
             })
         return d
-    }()
+    }
+    static let conicSpecs: [String: SceneSpec] = conicSpecsPart0().merging(conicSpecsPart1()) { a, _ in a }
 }
 
 // MARK: - 立体几何：几何体 10 + 三棱锥 12 型
@@ -561,7 +554,7 @@ extension MathScenesB {
         return root
     }
 
-    static let solidSpecs: [String: SceneSpec] = {
+    private static func solidSpecsPart0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["solid-prism"] = SceneSpec(
             build: { p, o in
@@ -582,7 +575,6 @@ extension MathScenesB {
                 ["直三棱柱：高 h = \(fmt(p.a))，底边 \(fmt(p.b))",
                  "体积 V = S底·h，侧棱垂直底面、侧面为矩形"]
             })
-
         d["solid-pyramid"] = SceneSpec(
             build: { p, o in
                 let h = SB.clamp(p.a, 0.8, 3.4)
@@ -608,7 +600,6 @@ extension MathScenesB {
                 ["正四棱锥：高 h = \(fmt(p.a))，底边 \(fmt(p.b))",
                  "体积 V = \\frac{1}{3}S底h，斜高与高、边心距成直角三角形"]
             })
-
         d["solid-frustum"] = SceneSpec(
             build: { p, o in
                 let h = SB.clamp(p.a, 0.8, 3.2)
@@ -634,7 +625,6 @@ extension MathScenesB {
                 ["棱台高 h = \(fmt(p.a))，上下底面相似",
                  "体积 V = \\frac{1}{3}h(S上 + S下 + √(S上S下))，还原成棱锥是常用法"]
             })
-
         d["solid-cylinder"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -666,7 +656,6 @@ extension MathScenesB {
                 ["半径 r = \(fmt(p.a))，高 h = \(fmt(p.b))",
                  "体积 V = πr²h ≈ \(fmt(.pi * p.a * p.a * p.b))，侧面积 2πrh"]
             })
-
         d["solid-cone"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -695,7 +684,6 @@ extension MathScenesB {
                 return ["半径 r = \(fmt(p.a))，高 h = \(fmt(p.b))，母线 l ≈ \(fmt(l))",
                         "体积 V = \\frac{1}{3}πr²h，侧面积 πrl（用母线不用高）"]
             })
-
         d["solid-cone-frustum"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -725,7 +713,6 @@ extension MathScenesB {
                 ["下底 R = \(fmt(p.a))，上底 r = \(fmt(p.b))，高 h = \(fmt(p.c))",
                  "圆台还原成圆锥，上下底半径比等于高之比"]
             })
-
         d["solid-sphere"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -762,7 +749,6 @@ extension MathScenesB {
                         "截面圆半径 r = √(R²-d²) ≈ \(fmt(sectionR))",
                         "表面积 4πR²，体积 \\frac{4}{3}πR³"]
             })
-
         d["solid-composite"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -792,7 +778,10 @@ extension MathScenesB {
                 ["特征边长 a = \(fmt(p.a))，组合体 = 圆柱 + 半球",
                  "组合体表面积注意拼接面不算，体积直接相加"]
             })
-
+        return d
+    }
+    private static func solidSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["solid-section"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -827,7 +816,6 @@ extension MathScenesB {
                 ["切割位置比例 t = \(fmt(SB.clamp(p.a, 0, 1)))",
                  "截面形状由截平面与各面的交线围成，平行面交线平行"]
             })
-
         d["solid-unfold"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -885,7 +873,6 @@ extension MathScenesB {
                 ["正四面体棱长 a = \(fmt(p.a))，六条棱全相等",
                  "高 = \\frac{√6}{3}a，外接球 R = \\frac{√6}{4}a，内切球 r = \\frac{√6}{12}a"]
             })
-
         d["tet-regular-pyramid"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.8
@@ -908,7 +895,6 @@ extension MathScenesB {
                 ["正三棱锥特征边长 a = \(fmt(p.a))",
                  "底面正三角形，侧棱相等，顶点投影为底面中心"]
             })
-
         d["tet-corner"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.78
@@ -934,7 +920,6 @@ extension MathScenesB {
                 ["墙角模型特征边长 a = \(fmt(p.a))，三侧棱两两垂直",
                  "补成长方体，体对角线即外接球直径 2R"]
             })
-
         d["tet-opposite-equal"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.62
@@ -969,7 +954,6 @@ extension MathScenesB {
                 ["对棱相等型特征边长 a = \(fmt(p.a))",
                  "补成长方体，三组对棱为面对角线，外接球同长方体"]
             })
-
         d["tet-opposite-perp"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.66
@@ -987,7 +971,6 @@ extension MathScenesB {
                 ["三组对棱分别垂直，特征边长 a = \(fmt(p.a))",
                  "四面体为垂心四面体，高线交于一点"]
             })
-
         d["tet-side-perp-base"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.75
@@ -1006,7 +989,10 @@ extension MathScenesB {
                 ["侧棱垂直底面型，特征边长 a = \(fmt(p.a))",
                  "PA 为高，体积 = \\frac{1}{3}S底·PA，可补直三棱柱求外接球"]
             })
-
+        return d
+    }
+    private static func solidSpecsPart2() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["tet-right-base"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.75
@@ -1025,7 +1011,6 @@ extension MathScenesB {
                 ["鳄鱼模型特征边长 a = \(fmt(p.a))",
                  "补成长方体，外接球半径为体对角线之半"]
             })
-
         d["tet-isosceles"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.78
@@ -1044,7 +1029,6 @@ extension MathScenesB {
                 ["等腰三棱锥特征边长 a = \(fmt(p.a))",
                  "侧面为等腰三角形，对称面是解题入口"]
             })
-
         d["tet-faces-perp"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.72
@@ -1067,7 +1051,6 @@ extension MathScenesB {
                 ["侧面两两垂直型，特征边长 a = \(fmt(p.a))",
                  "等价于墙角模型，三条侧棱两两垂直"]
             })
-
         d["tet-equal-side"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.8
@@ -1090,7 +1073,6 @@ extension MathScenesB {
                 ["侧棱相等型，特征边长 a = \(fmt(p.a))",
                  "顶点投影是底面外心，球心在高线上定位"]
             })
-
         d["tet-midline"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.7
@@ -1112,7 +1094,6 @@ extension MathScenesB {
                 ["对棱中点连线型，特征边长 a = \(fmt(p.a))",
                  "三条对棱中点连线交于一点且互相平分"]
             })
-
         d["tet-prism-cut"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.8, 3) * 0.72
@@ -1139,7 +1120,8 @@ extension MathScenesB {
                  "外接球与直三棱柱相同，球心在上下底面外心连线中点"]
             })
         return d
-    }()
+    }
+    static let solidSpecs: [String: SceneSpec] = solidSpecsPart0().merging(solidSpecsPart1()) { a, _ in a }.merging(solidSpecsPart2()) { a, _ in a }
 }
 
 // MARK: - 外接球 8 型 + 内切球 6 型 + 建系 9 + 线面关系 6
@@ -1162,7 +1144,7 @@ extension MathScenesB {
             names: names, o, faceHex: faceHex)
     }
 
-    static let sphereCoordSpecs: [String: SceneSpec] = {
+    private static func sphereCoordSpecsPart0() -> [String: SceneSpec] {
         var d: [String: SceneSpec] = [:]
         d["circ-cuboid"] = SceneSpec(
             build: { p, o in
@@ -1190,7 +1172,6 @@ extension MathScenesB {
                 return ["长方体型：体对角线 ≈ \(fmt(diag))，外接球 R ≈ \(fmt(diag / 2))",
                         "球心是长方体中心，到八个顶点等距"]
             })
-
         d["circ-prism"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1218,7 +1199,6 @@ extension MathScenesB {
                 ["直三棱柱型：R² = r底² + (\\frac{h}{2})²",
                  "球心在上下底面外心连线的中点"]
             })
-
         d["circ-regular-pyramid"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1244,7 +1224,6 @@ extension MathScenesB {
                 ["正棱锥型：设球心在高线上，列 R² = r底² + (h - R)²",
                  "球心定位法：到顶点与底面顶点等距列方程"]
             })
-
         d["circ-corner"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1267,7 +1246,6 @@ extension MathScenesB {
                 ["墙角型：2R = √(a² + b² + c²)（补形体对角线）",
                  "三侧棱两两垂直是补形信号"]
             })
-
         d["circ-opposite-equal"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1287,7 +1265,6 @@ extension MathScenesB {
                 ["对棱相等型：补长方体，外接球同长方体",
                  "由对棱长反解长方体长宽高"]
             })
-
         d["circ-center-locate"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1313,7 +1290,6 @@ extension MathScenesB {
                 ["球心定位法：球心在底面外心的垂线上",
                  "设球心位置参数，到各顶点等距列方程"]
             })
-
         d["circ-section"] = SceneSpec(
             build: { p, o in
                 let radius = 2.3 * SB.clamp(p.a, 0.6, 1.3)
@@ -1341,7 +1317,6 @@ extension MathScenesB {
                 ["球的截面型：截面圆半径 r、球心距 d、球半径 R 勾股关系",
                  "已知截面圆与距离反求 R"]
             })
-
         d["circ-cone-cylinder"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.3)
@@ -1368,7 +1343,10 @@ extension MathScenesB {
                 ["圆锥/圆柱型：球心在轴线上，轴截面里定位",
                  "圆柱 R² = r² + (\\frac{h}{2})²"]
             })
-
+        return d
+    }
+    private static func sphereCoordSpecsPart1() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["insc-volume"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1393,7 +1371,6 @@ extension MathScenesB {
                 ["等体积法：V = \\frac{1}{3}r·S表，r = \\frac{3V}{S表}",
                  "球心到各面距离都等于 r"]
             })
-
         d["insc-regular-tetra"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35) * 0.85
@@ -1415,7 +1392,6 @@ extension MathScenesB {
                 ["正四面体内切球 r = \\frac{√6}{12}a，外接球 R = 3r",
                  "球心即重心，到面与到顶点距离比 1:3"]
             })
-
         d["insc-regular-pyramid"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1439,7 +1415,6 @@ extension MathScenesB {
                 ["正棱锥内切球：轴截面三角形内切圆半径即 r",
                  "或用等体积法 r = \\frac{3V}{S表}"]
             })
-
         d["insc-cone"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1461,7 +1436,6 @@ extension MathScenesB {
                 ["圆锥内切球：轴截面等腰三角形内切圆半径",
                  "r = \\frac{r底·h}{l + r底}（等面积法）"]
             })
-
         d["insc-cylinder"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.35)
@@ -1480,7 +1454,6 @@ extension MathScenesB {
                 ["圆柱内切球条件：高等于底面直径 h = 2r",
                  "此时内切球半径即底面半径"]
             })
-
         d["insc-cuboid"] = SceneSpec(
             build: { p, o in
                 let s = SB.clamp(p.a, 0.6, 1.3)
@@ -1527,7 +1500,6 @@ extension MathScenesB {
                 ["建系三原则：原点选垂足、轴沿棱、坐标好写",
                  "先找三条两两垂直的线再建系"]
             })
-
         d["coord-points"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1550,7 +1522,10 @@ extension MathScenesB {
                 ["点坐标逐个写，向量坐标 = 终点减起点",
                  "坐标写错全盘皆错，逐点核对"]
             })
-
+        return d
+    }
+    private static func sphereCoordSpecsPart2() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["coord-normal"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1584,7 +1559,6 @@ extension MathScenesB {
                 ["法向量设 n = (x, y, z)，由 n·a = 0、n·b = 0 列方程组",
                  "只用数量积，取一组方便的整数解"]
             })
-
         d["coord-line-plane-angle"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1617,7 +1591,6 @@ extension MathScenesB {
                 ["线面角是线与投影的角，sinθ = \\frac{|方向向量·n|}{|方向向量||n|}",
                  "投影法：先找垂足再连投影"]
             })
-
         d["coord-dihedral"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1643,7 +1616,6 @@ extension MathScenesB {
                 ["二面角进度 \(fmt(SB.clamp(p.a, 0, 1)))，余弦由两法向量夹角求",
                  "符号结合图形判断锐钝，不能只看法向量夹角"]
             })
-
         d["coord-point-plane-dist"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1674,7 +1646,6 @@ extension MathScenesB {
                 ["点面距离 d = \\frac{|AP·n|}{|n|}（投影法）",
                  "A 为平面内任意一点，n 为法向量"]
             })
-
         d["coord-point-line-dist"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1703,7 +1674,6 @@ extension MathScenesB {
                 ["点线距离只用投影：d = √(|AP|² - (AP·e)²)，e 为单位方向向量",
                  "先投影再勾股，课本工具足够"]
             })
-
         d["coord-skew"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1735,7 +1705,6 @@ extension MathScenesB {
                 ["异面直线夹角由方向向量数量积求",
                  "异面距离转化法：过一条线作平行于另一条的平面，化为点面距离"]
             })
-
         d["coord-vs-geometry"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1794,7 +1763,10 @@ extension MathScenesB {
                 ["进度 \(fmt(SB.clamp(p.a, 0, 1)))：空间两直线平行、相交、异面三种",
                  "异面：不同在任何一个平面内"]
             })
-
+        return d
+    }
+    private static func sphereCoordSpecsPart3() -> [String: SceneSpec] {
+        var d: [String: SceneSpec] = [:]
         d["rel-line-plane-parallel"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1819,7 +1791,6 @@ extension MathScenesB {
                 ["线面平行判定：面外线平行于面内线",
                  "证明写清：a 在面外、b 在面内、a ∥ b"]
             })
-
         d["rel-plane-plane-parallel"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1844,7 +1815,6 @@ extension MathScenesB {
                 ["面面平行判定：一面内两条相交线都平行于另一面",
                  "性质：两平行面被第三面所截，交线平行"]
             })
-
         d["rel-line-plane-perp"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1872,7 +1842,6 @@ extension MathScenesB {
                 ["线面垂直判定：线垂直于面内两条相交线",
                  "性质：垂直于同一平面的两直线平行"]
             })
-
         d["rel-plane-plane-perp"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1901,7 +1870,6 @@ extension MathScenesB {
                 ["面面垂直判定：一面过另一面的垂线",
                  "性质：面内垂直于交线的线垂直于另一面"]
             })
-
         d["rel-angle-dist"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
@@ -1935,5 +1903,6 @@ extension MathScenesB {
                  "统一入口：方向向量与法向量的数量积"]
             })
         return d
-    }()
+    }
+    static let sphereCoordSpecs: [String: SceneSpec] = sphereCoordSpecsPart0().merging(sphereCoordSpecsPart1()) { a, _ in a }.merging(sphereCoordSpecsPart2()) { a, _ in a }.merging(sphereCoordSpecsPart3()) { a, _ in a }
 }
