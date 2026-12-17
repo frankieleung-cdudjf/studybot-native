@@ -95,7 +95,8 @@ struct HomeView: View {
                 : AnyLayout(HStackLayout(spacing: 10))
             layout {
                 Image(systemName: "function")
-                    .font(.title.weight(.bold))
+                    // 图标定尺寸：AX 大字体下 .title 会溢出 52pt 底框
+                    .font(.system(size: 28, weight: .bold))
                     .foregroundStyle(.white)
                     .frame(width: 52, height: 52)
                     .background(.white.opacity(0.22),
