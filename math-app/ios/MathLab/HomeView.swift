@@ -168,6 +168,39 @@ struct HomeView: View {
             if MathDataStore.mustKnowCount > 0 {
                 MustKnowEntryCard()
             }
+            NavigationLink {
+                MindMapHomeView()
+            } label: {
+                HStack(spacing: 10) {
+                    Image(systemName: "point.3.connected.trianglepath.dotted")
+                        .font(.title3.weight(.semibold))
+                        .foregroundStyle(Theme.violet)
+                        .frame(width: 40, height: 40)
+                        .background(Theme.violet.opacity(0.12),
+                                    in: RoundedRectangle(cornerRadius: 12,
+                                                         style: .continuous))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("思维导图").font(.headline)
+                        Text("按章 / 节 / 考点生成大括号图与树状图，可导出 PDF / 图片")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                            .lineLimit(1)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right")
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                }
+                .padding(12)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Theme.card,
+                            in: RoundedRectangle(cornerRadius: Theme.corner,
+                                                 style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: Theme.corner,
+                                          style: .continuous)
+                    .stroke(Theme.cardStroke, lineWidth: 1))
+            }
+            .buttonStyle(PressableStyle())
         }
     }
 
