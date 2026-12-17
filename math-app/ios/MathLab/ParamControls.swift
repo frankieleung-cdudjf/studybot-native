@@ -534,9 +534,12 @@ struct ParamValueEditor: View {
         case .radian:
             if let k = AngleFormat.specialK(radians: value) {
                 // 输入框里用可解析的 π 分数写法
-                let g = [12, 6, 4, 3, 2, 1].first {
-                    k % $0 == 0 && 12 % $0 == 0
-                } ?? 1
+                let divisors: [Int] = [12, 6, 4, 3, 2, 1]
+                var g = 1
+                for d in divisors where k % d == 0 && 12 % d == 0 {
+                    g = d
+                    break
+                }
                 let num = k / g
                 let den = 12 / g
                 if num == 0 { return "0" }
