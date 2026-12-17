@@ -744,7 +744,7 @@
     {
      "id": "c1",
      "label": "小车加速度",
-     "unit": "m/s²",
+     "unit": "m·s⁻²",
      "min": 0.2,
      "max": 3,
      "defaultValue": 1.2,
@@ -778,7 +778,7 @@
        "k": 1,
        "b": 0
       },
-      "formulaText": "T = 1/f",
+      "formulaText": "T = 1⁄f",
       "note": "市电50Hz对应0.02s",
       "defaultReadout": 0.02
      }
@@ -1004,7 +1004,7 @@
      "step": 1,
      "readout": {
       "label": "小车加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "sinDeg",
       "params": {
        "k": 9.8,
@@ -1031,7 +1031,7 @@
        "k": 0.2,
        "b": 0
       },
-      "formulaText": "误差 ∝ 1/T",
+      "formulaText": "误差 ∝ 1⁄T",
       "note": "T太小点距测量误差占比大",
       "defaultReadout": 2.0
      }
@@ -1087,7 +1087,7 @@
    "title": "打点法测重力加速度",
    "featured": false,
    "goal": "自由落体纸带测当地g",
-   "principle": "h=½gt²或Δh=gT²，注意阻力使g偏小",
+   "principle": "h=(1⁄2)gt²或Δh=gT²，注意阻力使g偏小",
    "slots": [
     {
      "id": "s1",
@@ -1213,7 +1213,7 @@
      "options": [
       {
        "id": "o1",
-       "label": "用第一点h=½gt²硬套",
+       "label": "用第一点h=(1⁄2)gt²硬套",
        "correct": false,
        "consequence": "第一点时刻与初速都不可靠",
        "correctionHint": "纠错：改选「Δh=gT²逐差或v-t斜率」——两种方法都避开初速度未知",
@@ -1221,7 +1221,7 @@
       },
       {
        "id": "o2",
-       "label": "g=2h/t²取任意一段",
+       "label": "g=2h⁄t²取任意一段",
        "correct": false,
        "consequence": "初速度不为零，结果偏大",
        "correctionHint": "纠错：改选「Δh=gT²逐差或v-t斜率」——两种方法都避开初速度未知",
@@ -1263,7 +1263,7 @@
        "k": 0.452,
        "b": 0
       },
-      "formulaText": "t = √(2h/g)",
+      "formulaText": "t = √(2h⁄g)",
       "note": "高度增4倍时间增2倍",
       "defaultReadout": 0.4043
      }
@@ -1278,7 +1278,7 @@
      "step": 0.05,
      "readout": {
       "label": "测得g",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "linear",
       "params": {
        "k": -1.5,
@@ -1331,7 +1331,7 @@
      "a": "重力远大于阻力，运动更接近自由落体。"
     }
    ],
-   "successText": "搭建成功：打点法测重力加速度——h=½gt²或Δh=gT²，注意阻力使g偏小。",
+   "successText": "搭建成功：打点法测重力加速度——h=(1⁄2)gt²或Δh=gT²，注意阻力使g偏小。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -1593,7 +1593,7 @@
    "title": "天平量筒测固体密度",
    "featured": false,
    "goal": "测不规则小石块密度",
-   "principle": "ρ=m/V，排水法测体积",
+   "principle": "ρ=m⁄V，排水法测体积",
    "slots": [
     {
      "id": "s1",
@@ -1763,13 +1763,13 @@
      "step": 1,
      "readout": {
       "label": "石块密度",
-      "unit": "g/cm³",
+      "unit": "g·cm⁻³",
       "formulaType": "linear",
       "params": {
        "k": 0.05,
        "b": 0
       },
-      "formulaText": "ρ = m/V（V=20cm³）",
+      "formulaText": "ρ = m⁄V（V=20cm³）",
       "note": "质量越大密度越大",
       "defaultReadout": 2.6
      }
@@ -1784,13 +1784,13 @@
      "step": 1,
      "readout": {
       "label": "石块密度",
-      "unit": "g/cm³",
+      "unit": "g·cm⁻³",
       "formulaType": "inverse",
       "params": {
        "k": 52,
        "b": 0
       },
-      "formulaText": "ρ = 52/V",
+      "formulaText": "ρ = 52⁄V",
       "note": "体积测大则密度偏小",
       "defaultReadout": 2.6
      }
@@ -1837,7 +1837,7 @@
      "a": "俯视时视线斜向下，读数偏大。"
     }
    ],
-   "successText": "搭建成功：天平量筒测固体密度——ρ=m/V，排水法测体积。",
+   "successText": "搭建成功：天平量筒测固体密度——ρ=m⁄V，排水法测体积。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -1846,7 +1846,7 @@
    "title": "光电门测瞬时速度",
    "featured": false,
    "goal": "遮光片通过光电门测速度",
-   "principle": "v=d/Δt，遮光片越窄越接近瞬时速度",
+   "principle": "v=d⁄Δt，遮光片越窄越接近瞬时速度",
    "slots": [
     {
      "id": "s1",
@@ -2022,7 +2022,7 @@
        "k": 12.5,
        "b": 0
       },
-      "formulaText": "Δt = d/v（v=0.8m/s）",
+      "formulaText": "Δt = d⁄v（v=0.8m·s⁻¹）",
       "note": "片越宽遮光越久",
       "defaultReadout": 12.5
      }
@@ -2030,7 +2030,7 @@
     {
      "id": "c2",
      "label": "小车速度",
-     "unit": "m/s",
+     "unit": "m·s⁻¹",
      "min": 0.2,
      "max": 2,
      "defaultValue": 0.8,
@@ -2043,7 +2043,7 @@
        "k": 10,
        "b": 0
       },
-      "formulaText": "Δt = 0.01/v（秒→ms）",
+      "formulaText": "Δt = 0.01⁄v（秒→ms）",
       "note": "速度越大遮光越短",
       "defaultReadout": 12.5
      }
@@ -2090,7 +2090,7 @@
      "a": "遮光片实际宽度小于标称、光束擦边使Δt偏短。"
     }
    ],
-   "successText": "搭建成功：光电门测瞬时速度——v=d/Δt，遮光片越窄越接近瞬时速度。",
+   "successText": "搭建成功：光电门测瞬时速度——v=d⁄Δt，遮光片越窄越接近瞬时速度。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -2098,7 +2098,7 @@
    "categoryId": "newton",
    "title": "探究加速度与力、质量的关系",
    "featured": false,
-   "goal": "控制变量法验证a∝F、a∝1/m",
+   "goal": "控制变量法验证a∝F、a∝1⁄m",
    "principle": "平衡摩擦后钩码重力近似合力",
    "slots": [
     {
@@ -2227,8 +2227,8 @@
        "id": "o1",
        "label": "a-m图弯曲就说不成反比",
        "correct": false,
-       "consequence": "应作a-1/m图化曲为直",
-       "correctionHint": "纠错：改选「a-F成正比、a-m⁻¹ 成正比」——化曲为直处理a-m关系",
+       "consequence": "应作a-1⁄m图化曲为直",
+       "correctionHint": "纠错：改选「a-F成正比、a-1⁄m 成正比」——化曲为直处理a-m关系",
        "effect": "readingAnomaly"
       },
       {
@@ -2236,7 +2236,7 @@
        "label": "图线不过原点硬拉过原点",
        "correct": false,
        "consequence": "掩盖摩擦未平衡的问题",
-       "correctionHint": "纠错：改选「a-F成正比、a-m⁻¹ 成正比」——化曲为直处理a-m关系",
+       "correctionHint": "纠错：改选「a-F成正比、a-1⁄m 成正比」——化曲为直处理a-m关系",
        "effect": "readingAnomaly"
       },
       {
@@ -2244,12 +2244,12 @@
        "label": "只测两组就下结论",
        "correct": false,
        "consequence": "两点必成线，无说服力",
-       "correctionHint": "纠错：改选「a-F成正比、a-m⁻¹ 成正比」——化曲为直处理a-m关系",
+       "correctionHint": "纠错：改选「a-F成正比、a-1⁄m 成正比」——化曲为直处理a-m关系",
        "effect": "readingAnomaly"
       },
       {
        "id": "o4",
-       "label": "a-F成正比、a-m⁻¹ 成正比",
+       "label": "a-F成正比、a-1⁄m 成正比",
        "correct": true,
        "consequence": "正确：化曲为直处理a-m关系",
        "correctionHint": "",
@@ -2269,13 +2269,13 @@
      "step": 0.1,
      "readout": {
       "label": "小车加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "linear",
       "params": {
        "k": 2,
        "b": 0
       },
-      "formulaText": "a = F/m（m=0.5kg）",
+      "formulaText": "a = F⁄m（m=0.5kg）",
       "note": "F越大a越大成正比",
       "defaultReadout": 2
      }
@@ -2290,13 +2290,13 @@
      "step": 0.1,
      "readout": {
       "label": "小车加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "inverse",
       "params": {
        "k": 1,
        "b": 0
       },
-      "formulaText": "a = F/m（F=1N）",
+      "formulaText": "a = F⁄m（F=1N）",
       "note": "m越大a越小成反比",
       "defaultReadout": 2.0
      }
@@ -2364,7 +2364,7 @@
        "label": "量木板与竖直墙夹角",
        "correct": false,
        "consequence": "测的是余角，sin变cos",
-       "correctionHint": "纠错：改选「量角器测木板与桌面夹角」——或用sinθ=h/L计算",
+       "correctionHint": "纠错：改选「量角器测木板与桌面夹角」——或用sinθ=h⁄L计算",
        "effect": "readingAnomaly"
       },
       {
@@ -2372,14 +2372,14 @@
        "label": "垫高后不再复测角度",
        "correct": false,
        "consequence": "木板滑动角度已变",
-       "correctionHint": "纠错：改选「量角器测木板与桌面夹角」——或用sinθ=h/L计算",
+       "correctionHint": "纠错：改选「量角器测木板与桌面夹角」——或用sinθ=h⁄L计算",
        "effect": "tilt"
       },
       {
        "id": "o3",
        "label": "量角器测木板与桌面夹角",
        "correct": true,
-       "consequence": "正确：或用sinθ=h/L计算",
+       "consequence": "正确：或用sinθ=h⁄L计算",
        "correctionHint": "",
        "effect": "success"
       },
@@ -2388,7 +2388,7 @@
        "label": "目测估计倾角",
        "correct": false,
        "consequence": "角度误差大，a-θ关系失真",
-       "correctionHint": "纠错：改选「量角器测木板与桌面夹角」——或用sinθ=h/L计算",
+       "correctionHint": "纠错：改选「量角器测木板与桌面夹角」——或用sinθ=h⁄L计算",
        "effect": "blur"
       }
      ]
@@ -2455,7 +2455,7 @@
       },
       {
        "id": "o3",
-       "label": "秒表测全程时间套x=½at²",
+       "label": "秒表测全程时间套x=(1⁄2)at²",
        "correct": false,
        "consequence": "反应时间误差占比大",
        "correctionHint": "纠错：改选「光电门测速或纸带逐差」——两种方法都可，注意一致性",
@@ -2522,7 +2522,7 @@
      "step": 1,
      "readout": {
       "label": "小车加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "sinDeg",
       "params": {
        "k": 9.8,
@@ -2543,7 +2543,7 @@
      "step": 0.02,
      "readout": {
       "label": "小车加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "linear",
       "params": {
        "k": -9.2,
@@ -2695,14 +2695,14 @@
        "label": "遮光片宽度填错",
        "correct": false,
        "consequence": "速度整体比例错误",
-       "correctionHint": "纠错：改选「两光电门测速差除以时间」——a=(v2−v1)/Δt",
+       "correctionHint": "纠错：改选「两光电门测速差除以时间」——a=(v2−v1)⁄Δt",
        "effect": "readingAnomaly"
       },
       {
        "id": "o2",
        "label": "两光电门测速差除以时间",
        "correct": true,
-       "consequence": "正确：a=(v2−v1)/Δt",
+       "consequence": "正确：a=(v2−v1)⁄Δt",
        "correctionHint": "",
        "effect": "success"
       },
@@ -2711,7 +2711,7 @@
        "label": "一个光电门测速当加速度",
        "correct": false,
        "consequence": "速度与加速度量纲不同",
-       "correctionHint": "纠错：改选「两光电门测速差除以时间」——a=(v2−v1)/Δt",
+       "correctionHint": "纠错：改选「两光电门测速差除以时间」——a=(v2−v1)⁄Δt",
        "effect": "readingAnomaly"
       },
       {
@@ -2719,7 +2719,7 @@
        "label": "秒表掐全程",
        "correct": false,
        "consequence": "反应误差大",
-       "correctionHint": "纠错：改选「两光电门测速差除以时间」——a=(v2−v1)/Δt",
+       "correctionHint": "纠错：改选「两光电门测速差除以时间」——a=(v2−v1)⁄Δt",
        "effect": "readingAnomaly"
       }
      ]
@@ -2775,13 +2775,13 @@
      "step": 0.05,
      "readout": {
       "label": "滑块加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "linear",
       "params": {
        "k": 2.5,
        "b": 0
       },
-      "formulaText": "a = F/m（m=0.4kg）",
+      "formulaText": "a = F⁄m（m=0.4kg）",
       "note": "近无摩擦正比关系更干净",
       "defaultReadout": 1.25
      }
@@ -2796,13 +2796,13 @@
      "step": 0.05,
      "readout": {
       "label": "滑块加速度",
-      "unit": "m/s²",
+      "unit": "m·s⁻²",
       "formulaType": "inverse",
       "params": {
        "k": 0.5,
        "b": 0
       },
-      "formulaText": "a = 0.5/m",
+      "formulaText": "a = 0.5⁄m",
       "note": "质量越大加速越慢",
       "defaultReadout": 1.25
      }
@@ -3111,7 +3111,7 @@
    "title": "测动摩擦因数",
    "featured": false,
    "goal": "匀速拉木块或斜面法测μ",
-   "principle": "μ=f/N，匀速时拉力等于滑动摩擦",
+   "principle": "μ=f⁄N，匀速时拉力等于滑动摩擦",
    "slots": [
     {
      "id": "s1",
@@ -3355,7 +3355,7 @@
      "a": "手拉速度难恒定，可用电动小车或纸带判据辅助。"
     }
    ],
-   "successText": "搭建成功：测动摩擦因数——μ=f/N，匀速时拉力等于滑动摩擦。",
+   "successText": "搭建成功：测动摩擦因数——μ=f⁄N，匀速时拉力等于滑动摩擦。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -3527,7 +3527,7 @@
     {
      "id": "c1",
      "label": "加速度a（向上为正）",
-     "unit": "m/s²",
+     "unit": "m·s⁻²",
      "min": -9.8,
      "max": 5,
      "defaultValue": 2,
@@ -3561,7 +3561,7 @@
        "k": 2,
        "b": 0
       },
-      "formulaText": "ΔF = ma（a=2m/s²）",
+      "formulaText": "ΔF = ma（a=2m·s⁻²）",
       "note": "质量越大增量越大",
       "defaultReadout": 2
      }
@@ -3801,7 +3801,7 @@
     {
      "id": "c2",
      "label": "系统加速度",
-     "unit": "m/s²",
+     "unit": "m·s⁻²",
      "min": 0,
      "max": 3,
      "defaultValue": 1,
@@ -4314,7 +4314,7 @@
      "step": 1,
      "readout": {
       "label": "入射球碰前速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 0.443,
@@ -4375,7 +4375,7 @@
    "categoryId": "momentum",
    "title": "验证机械能守恒定律",
    "featured": false,
-   "goal": "重锤下落纸带验证mgh=½mv²",
+   "goal": "重锤下落纸带验证mgh=(1⁄2)mv²",
    "principle": "动能增量等于重力势能减少量",
    "slots": [
     {
@@ -4440,7 +4440,7 @@
       },
       {
        "id": "o3",
-       "label": "速度单位cm/s不换算",
+       "label": "速度单位cm⁄s不换算",
        "correct": false,
        "consequence": "动能差一万倍",
        "correctionHint": "纠错：改选「v=相邻点距和除以2T」——中间时刻速度",
@@ -4546,13 +4546,13 @@
      "step": 0.05,
      "readout": {
       "label": "重力势能减少量（每kg）",
-      "unit": "J/kg",
+      "unit": "J·kg⁻¹",
       "formulaType": "linear",
       "params": {
        "k": 9.8,
        "b": 0
       },
-      "formulaText": "ΔEp/m = gh",
+      "formulaText": "ΔEp⁄m = gh",
       "note": "高度越大势能减少越多",
       "defaultReadout": 4.9
      }
@@ -4567,7 +4567,7 @@
      "step": 0.05,
      "readout": {
       "label": "末速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 4.43,
@@ -4598,7 +4598,7 @@
       "role": "能量形式",
       "colorHex": "#F59E0B",
       "trajectory": "increase",
-      "note": "½mv²增大"
+      "note": "(1⁄2)mv²增大"
      },
      {
       "id": "e3",
@@ -4799,7 +4799,7 @@
      "step": 1,
      "readout": {
       "label": "小车末速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 0.8,
@@ -4826,7 +4826,7 @@
        "k": 0.72,
        "b": 0
       },
-      "formulaText": "ΔEk=½mv²（v=1.2m/s）",
+      "formulaText": "ΔEk=(1⁄2)mv²（v=1.2m·s⁻¹）",
       "note": "质量越大动能越大",
       "defaultReadout": 0.36
      }
@@ -4859,7 +4859,7 @@
       "role": "能量",
       "colorHex": "#34D399",
       "trajectory": "increase",
-      "note": "½mv²"
+      "note": "(1⁄2)mv²"
      }
     ]
    },
@@ -5052,13 +5052,13 @@
      "step": 0.05,
      "readout": {
       "label": "碰后被碰滑块速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "linear",
       "params": {
        "k": 2.5,
        "b": 0
       },
-      "formulaText": "v2′=2m1v1/(m1+m2)近似区",
+      "formulaText": "v2′=2m1v1⁄(m1+m2)近似区",
       "note": "入射越重传递速度越大",
       "defaultReadout": 1.0
      }
@@ -5305,13 +5305,13 @@
      "step": 0.05,
      "readout": {
       "label": "小车1速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "inverse",
       "params": {
        "k": 0.3,
        "b": 0
       },
-      "formulaText": "v1∝1/m1（冲量一定）",
+      "formulaText": "v1∝1⁄m1（冲量一定）",
       "note": "质量越大反冲速度越小",
       "defaultReadout": 0.6
      }
@@ -5376,7 +5376,7 @@
     },
     {
      "q": "质量大的车为什么速度小？",
-     "a": "动量等大，v=p/m。"
+     "a": "动量等大，v=p⁄m。"
     }
    ],
    "successText": "搭建成功：反冲小车探究——初动量为零，m1v1=m2v2方向相反。",
@@ -5558,7 +5558,7 @@
      "step": 0.1,
      "readout": {
       "label": "末速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 4.43,
@@ -5585,7 +5585,7 @@
        "k": 1.26,
        "b": 0
       },
-      "formulaText": "t∝1/sinθ（h固定近似）",
+      "formulaText": "t∝1⁄sinθ（h固定近似）",
       "note": "倾角越小时间越长，末速度不变",
       "defaultReadout": 0.042
      }
@@ -5811,7 +5811,7 @@
      "step": 0.05,
      "readout": {
       "label": "最低点速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 4.43,
@@ -5838,7 +5838,7 @@
        "k": 2.006,
        "b": 0
       },
-      "formulaText": "T=2π√(L/g)",
+      "formulaText": "T=2π√(L⁄g)",
       "note": "摆长越大周期越大",
       "defaultReadout": 2.006
      }
@@ -6070,7 +6070,7 @@
        "k": 0.015,
        "b": 0
       },
-      "formulaText": "Ep=½kx²",
+      "formulaText": "Ep=(1⁄2)kx²",
       "note": "x增2倍Ep增4倍",
       "defaultReadout": 0.24
      }
@@ -6078,20 +6078,20 @@
     {
      "id": "c2",
      "label": "弹簧劲度系数k",
-     "unit": "N/m",
+     "unit": "N·m⁻¹",
      "min": 20,
      "max": 200,
      "defaultValue": 100,
      "step": 10,
      "readout": {
       "label": "弹射初速度",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 0.283,
        "b": 0
       },
-      "formulaText": "v=x√(k/m)（x=4cm,m=0.2kg）",
+      "formulaText": "v=x√(k⁄m)（x=4cm,m=0.2kg）",
       "note": "k越大弹射越快",
       "defaultReadout": 2.83
      }
@@ -6116,7 +6116,7 @@
       "role": "能量",
       "colorHex": "#F59E0B",
       "trajectory": "store",
-      "note": "½kx²"
+      "note": "(1⁄2)kx²"
      },
      {
       "id": "e3",
@@ -6131,7 +6131,7 @@
    "reveal": [
     {
      "q": "弹性势能由什么决定？",
-     "a": "劲度系数与形变量，Ep=½kx²。"
+     "a": "劲度系数与形变量，Ep=(1⁄2)kx²。"
     },
     {
      "q": "为什么射程与压缩量成正比？",
@@ -6147,7 +6147,7 @@
    "title": "伏安法测电阻",
    "featured": false,
    "goal": "电压表电流表测未知电阻",
-   "principle": "R=U/I，内接外接选法看阻值大小",
+   "principle": "R=U⁄I，内接外接选法看阻值大小",
    "slots": [
     {
      "id": "s1",
@@ -6275,7 +6275,7 @@
        "id": "o1",
        "label": "U-I图斜率直接当R但坐标I-U",
        "correct": false,
-       "consequence": "斜率是1/R，搞反",
+       "consequence": "斜率是1⁄R，搞反",
        "correctionHint": "纠错：改选「多组U-I作图斜率求R」——图线斜率倒数或斜率看坐标",
        "effect": "readingAnomaly"
       },
@@ -6297,7 +6297,7 @@
       },
       {
        "id": "o4",
-       "label": "只测一组U/I定案",
+       "label": "只测一组U⁄I定案",
        "correct": false,
        "consequence": "偶然误差大",
        "correctionHint": "纠错：改选「多组U-I作图斜率求R」——图线斜率倒数或斜率看坐标",
@@ -6323,7 +6323,7 @@
        "k": 0.1,
        "b": 0
       },
-      "formulaText": "I=U/R（R=10Ω）",
+      "formulaText": "I=U⁄R（R=10Ω）",
       "note": "电压越大电流越大",
       "defaultReadout": 0.3
      }
@@ -6344,7 +6344,7 @@
        "k": 3,
        "b": 0
       },
-      "formulaText": "I=3/R",
+      "formulaText": "I=3⁄R",
       "note": "阻值越大电流越小",
       "defaultReadout": 0.3
      }
@@ -6391,7 +6391,7 @@
      "a": "限流保护电表与电阻。"
     }
    ],
-   "successText": "搭建成功：伏安法测电阻——R=U/I，内接外接选法看阻值大小。",
+   "successText": "搭建成功：伏安法测电阻——R=U⁄I，内接外接选法看阻值大小。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -6597,7 +6597,7 @@
        "k": 1.5,
        "b": 1.5
       },
-      "formulaText": "U=E·R/(R+r)",
+      "formulaText": "U=E·R⁄(R+r)",
       "note": "R越大U越接近E（滑杆演示趋势，公式见注）",
       "defaultReadout": 1.1538
      }
@@ -6797,7 +6797,7 @@
        "id": "o3",
        "label": "用某点切线斜率倒数当电阻",
        "correct": false,
-       "consequence": "电阻是U/I即割线斜率倒数",
+       "consequence": "电阻是U⁄I即割线斜率倒数",
        "correctionHint": "纠错：改选「I-U曲线斜率减小，电阻增大」——温度升高金属电阻率增大",
        "effect": "readingAnomaly"
       },
@@ -6906,7 +6906,7 @@
    "title": "测金属丝电阻率",
    "featured": false,
    "goal": "伏安法测电阻加长度直径测量",
-   "principle": "ρ=RS/L，直径用螺旋测微器",
+   "principle": "ρ=RS⁄L，直径用螺旋测微器",
    "slots": [
     {
      "id": "s1",
@@ -6918,7 +6918,7 @@
        "label": "游标卡尺测细丝直径",
        "correct": false,
        "consequence": "精度不足，S误差大",
-       "correctionHint": "纠错：改选「螺旋测微器多处测直径取平均」——S=πd²/4，d误差平方放大",
+       "correctionHint": "纠错：改选「螺旋测微器多处测直径取平均」——S=πd²⁄4，d误差平方放大",
        "effect": "readingAnomaly"
       },
       {
@@ -6926,7 +6926,7 @@
        "label": "只测一处直径",
        "correct": false,
        "consequence": "金属丝不均匀，误差大",
-       "correctionHint": "纠错：改选「螺旋测微器多处测直径取平均」——S=πd²/4，d误差平方放大",
+       "correctionHint": "纠错：改选「螺旋测微器多处测直径取平均」——S=πd²⁄4，d误差平方放大",
        "effect": "readingAnomaly"
       },
       {
@@ -6934,14 +6934,14 @@
        "label": "直径当半径代入面积",
        "correct": false,
        "consequence": "面积差4倍",
-       "correctionHint": "纠错：改选「螺旋测微器多处测直径取平均」——S=πd²/4，d误差平方放大",
+       "correctionHint": "纠错：改选「螺旋测微器多处测直径取平均」——S=πd²⁄4，d误差平方放大",
        "effect": "readingAnomaly"
       },
       {
        "id": "o4",
        "label": "螺旋测微器多处测直径取平均",
        "correct": true,
-       "consequence": "正确：S=πd²/4，d误差平方放大",
+       "consequence": "正确：S=πd²⁄4，d误差平方放大",
        "correctionHint": "",
        "effect": "success"
       }
@@ -7040,7 +7040,7 @@
       },
       {
        "id": "o2",
-       "label": "公式写成ρ=RL/S",
+       "label": "公式写成ρ=RL⁄S",
        "correct": false,
        "consequence": "公式记反",
        "correctionHint": "纠错：改选「ρ＝πd²R⁄（4L）统一单位」——d、L用米，ρ单位Ω·m",
@@ -7082,7 +7082,7 @@
        "k": 8,
        "b": 0
       },
-      "formulaText": "R=ρL/S",
+      "formulaText": "R=ρL⁄S",
       "note": "越长电阻越大",
       "defaultReadout": 4.8
      }
@@ -7103,7 +7103,7 @@
        "k": 0.3,
        "b": 0
       },
-      "formulaText": "R∝1/d²（滑杆近似演示）",
+      "formulaText": "R∝1⁄d²（滑杆近似演示）",
       "note": "越粗电阻越小",
       "defaultReadout": 1.2
      }
@@ -7150,7 +7150,7 @@
      "a": "防发热使电阻率增大。"
     }
    ],
-   "successText": "搭建成功：测金属丝电阻率——ρ=RS/L，直径用螺旋测微器。",
+   "successText": "搭建成功：测金属丝电阻率——ρ=RS⁄L，直径用螺旋测微器。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -7335,7 +7335,7 @@
        "k": 5000,
        "b": 0
       },
-      "formulaText": "偏转∝中值电阻/(中值+Rx)近似",
+      "formulaText": "偏转∝中值电阻⁄(中值+Rx)近似",
       "note": "阻值越大偏转越小",
       "defaultReadout": 5.0
      }
@@ -7356,7 +7356,7 @@
        "k": 1000,
        "b": 0
       },
-      "formulaText": "读数=阻值/倍率",
+      "formulaText": "读数=阻值⁄倍率",
       "note": "倍率越大读数越小",
       "defaultReadout": 10.0
      }
@@ -7588,7 +7588,7 @@
        "k": 6,
        "b": 10
       },
-      "formulaText": "U2=U·R2/(R1+R2)",
+      "formulaText": "U2=U·R2⁄(R1+R2)",
       "note": "R2越大分压越多（趋势演示）",
       "defaultReadout": 4.0
      }
@@ -7609,7 +7609,7 @@
        "k": 6,
        "b": 0
       },
-      "formulaText": "I=U/R（U=6V）",
+      "formulaText": "I=U⁄R（U=6V）",
       "note": "电阻越大分流越少",
       "defaultReadout": 0.3
      }
@@ -7841,7 +7841,7 @@
        "k": 6,
        "b": 2
       },
-      "formulaText": "U=E(1−e^(−t/RC))",
+      "formulaText": "U=E(1−e^(−t⁄RC))",
       "note": "电压指数趋近6V",
       "defaultReadout": 3.7927
      }
@@ -8323,7 +8323,7 @@
        "id": "o4",
        "label": "交直流电压峰值相同就说等效",
        "correct": false,
-       "consequence": "有效值是峰值的1/√2，发热不等",
+       "consequence": "有效值是峰值的1⁄√2，发热不等",
        "correctionHint": "纠错：改选「同阻值电阻分别接交直流，比较发热」——有效值即等效直流发热值",
        "effect": "heatGlow"
       }
@@ -8425,7 +8425,7 @@
        "k": 0.707,
        "b": 0
       },
-      "formulaText": "U=Um/√2",
+      "formulaText": "U=Um⁄√2",
       "note": "峰值12V有效值约8.5V",
       "defaultReadout": 8.484
      }
@@ -8446,7 +8446,7 @@
        "k": 1000,
        "b": 0
       },
-      "formulaText": "T=1/f",
+      "formulaText": "T=1⁄f",
       "note": "50Hz周期20ms",
       "defaultReadout": 20.0
      }
@@ -8467,7 +8467,7 @@
        "k": 0.1,
        "b": 0
       },
-      "formulaText": "P=U²/R（R=10Ω）",
+      "formulaText": "P=U²⁄R（R=10Ω）",
       "note": "电压增2倍功率增4倍",
       "defaultReadout": 3.6
      }
@@ -8507,7 +8507,7 @@
    "reveal": [
     {
      "q": "有效值的定义是什么？",
-     "a": "与交流发热等效的直流值，正弦交流U=Um/√2。"
+     "a": "与交流发热等效的直流值，正弦交流U=Um⁄√2。"
     },
     {
      "q": "整流与滤波各起什么作用？",
@@ -8768,7 +8768,7 @@
     {
      "id": "c1",
      "label": "线圈转速",
-     "unit": "r/s",
+     "unit": "r·s⁻¹",
      "min": 1,
      "max": 10,
      "defaultValue": 5,
@@ -8810,7 +8810,7 @@
     {
      "id": "c3",
      "label": "转速",
-     "unit": "r/s",
+     "unit": "r·s⁻¹",
      "min": 1,
      "max": 10,
      "defaultValue": 5,
@@ -9323,13 +9323,13 @@
      "step": 100,
      "readout": {
       "label": "电子速度",
-      "unit": "×10⁷m/s",
+      "unit": "×10⁷m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 0.059,
        "b": 0
       },
-      "formulaText": "v=√(2eU/m)",
+      "formulaText": "v=√(2eU⁄m)",
       "note": "电压越高电子越快偏转越难",
       "defaultReadout": 1.8657
      }
@@ -9548,7 +9548,7 @@
     {
      "id": "c1",
      "label": "磁铁插入速度",
-     "unit": "m/s",
+     "unit": "m·s⁻¹",
      "min": 0.1,
      "max": 2,
      "defaultValue": 0.5,
@@ -9561,7 +9561,7 @@
        "k": 0.8,
        "b": 0
       },
-      "formulaText": "E∝ΔΦ/Δt",
+      "formulaText": "E∝ΔΦ⁄Δt",
       "note": "插入越快电动势越大",
       "defaultReadout": 0.4
      }
@@ -9582,7 +9582,7 @@
        "k": 0.0008,
        "b": 0
       },
-      "formulaText": "E=N·ΔΦ/Δt",
+      "formulaText": "E=N·ΔΦ⁄Δt",
       "note": "匝数越多电动势越大",
       "defaultReadout": 0.4
      }
@@ -9801,7 +9801,7 @@
     {
      "id": "c1",
      "label": "磁通量变化率",
-     "unit": "Wb/s",
+     "unit": "Wb·s⁻¹",
      "min": 0.01,
      "max": 0.2,
      "defaultValue": 0.05,
@@ -9814,7 +9814,7 @@
        "k": 10,
        "b": 0
       },
-      "formulaText": "E=N·ΔΦ/Δt（N=10近似演示）",
+      "formulaText": "E=N·ΔΦ⁄Δt（N=10近似演示）",
       "note": "变化越快电动势越大",
       "defaultReadout": 0.5
      }
@@ -9835,7 +9835,7 @@
        "k": 0.5,
        "b": 0
       },
-      "formulaText": "I=E/R",
+      "formulaText": "I=E⁄R",
       "note": "电阻越大电流越小",
       "defaultReadout": 0.1
      }
@@ -10067,7 +10067,7 @@
        "k": 0.2,
        "b": 0
       },
-      "formulaText": "τ=L/R",
+      "formulaText": "τ=L⁄R",
       "note": "电感越大电流变化越慢",
       "defaultReadout": 0.1
      }
@@ -10088,7 +10088,7 @@
        "k": 0.25,
        "b": 0
       },
-      "formulaText": "W=½LI²（L=0.5H）",
+      "formulaText": "W=(1⁄2)LI²（L=0.5H）",
       "note": "电流越大储能越多",
       "defaultReadout": 0.5625
      }
@@ -10320,7 +10320,7 @@
        "k": 0.03,
        "b": 0
       },
-      "formulaText": "U2=U1·n2/n1（U1=12V,n1=400）",
+      "formulaText": "U2=U1·n2⁄n1（U1=12V,n1=400）",
       "note": "匝数越多电压越高",
       "defaultReadout": 12.0
      }
@@ -10581,7 +10581,7 @@
     {
      "id": "c2",
      "label": "手摇转速",
-     "unit": "r/s",
+     "unit": "r·s⁻¹",
      "min": 1,
      "max": 8,
      "defaultValue": 4,
@@ -10662,7 +10662,7 @@
        "label": "加速极性接反",
        "correct": false,
        "consequence": "电子无法射出",
-       "correctionHint": "纠错：改选「阴极电子经加速电场加速」——eU=½mv²",
+       "correctionHint": "纠错：改选「阴极电子经加速电场加速」——eU=(1⁄2)mv²",
        "effect": "noMotion"
       },
       {
@@ -10670,14 +10670,14 @@
        "label": "阴极不加热",
        "correct": false,
        "consequence": "无电子发射",
-       "correctionHint": "纠错：改选「阴极电子经加速电场加速」——eU=½mv²",
+       "correctionHint": "纠错：改选「阴极电子经加速电场加速」——eU=(1⁄2)mv²",
        "effect": "noMotion"
       },
       {
        "id": "o3",
        "label": "阴极电子经加速电场加速",
        "correct": true,
-       "consequence": "正确：eU=½mv²",
+       "consequence": "正确：eU=(1⁄2)mv²",
        "correctionHint": "",
        "effect": "success"
       },
@@ -10686,7 +10686,7 @@
        "label": "加速电压太低",
        "correct": false,
        "consequence": "电子速度小偏转过大打极板",
-       "correctionHint": "纠错：改选「阴极电子经加速电场加速」——eU=½mv²",
+       "correctionHint": "纠错：改选「阴极电子经加速电场加速」——eU=(1⁄2)mv²",
        "effect": "dimLight"
       }
      ]
@@ -10778,7 +10778,7 @@
        "id": "o1",
        "label": "偏转量与偏转电压成正比、与加速电压成反比",
        "correct": true,
-       "consequence": "正确：y∝U偏/U加",
+       "consequence": "正确：y∝U偏⁄U加",
        "correctionHint": "",
        "effect": "success"
       },
@@ -10787,7 +10787,7 @@
        "label": "认为加速电压越大偏转越大",
        "correct": false,
        "consequence": "速度大穿越时间短，偏转越小",
-       "correctionHint": "纠错：改选「偏转量与偏转电压成正比、与加速电压成反比」——y∝U偏/U加",
+       "correctionHint": "纠错：改选「偏转量与偏转电压成正比、与加速电压成反比」——y∝U偏⁄U加",
        "effect": "readingAnomaly"
       },
       {
@@ -10795,7 +10795,7 @@
        "label": "偏转量与板长无关",
        "correct": false,
        "consequence": "板越长偏转越大",
-       "correctionHint": "纠错：改选「偏转量与偏转电压成正比、与加速电压成反比」——y∝U偏/U加",
+       "correctionHint": "纠错：改选「偏转量与偏转电压成正比、与加速电压成反比」——y∝U偏⁄U加",
        "effect": "readingAnomaly"
       },
       {
@@ -10803,7 +10803,7 @@
        "label": "电子质量代入计算偏转量",
        "correct": false,
        "consequence": "质量约去，不必知",
-       "correctionHint": "纠错：改选「偏转量与偏转电压成正比、与加速电压成反比」——y∝U偏/U加",
+       "correctionHint": "纠错：改选「偏转量与偏转电压成正比、与加速电压成反比」——y∝U偏⁄U加",
        "effect": "readingAnomaly"
       }
      ]
@@ -10847,7 +10847,7 @@
        "k": 4500,
        "b": 0
       },
-      "formulaText": "y∝1/U加",
+      "formulaText": "y∝1⁄U加",
       "note": "加速电压越大偏转越小",
       "defaultReadout": 3.0
      }
@@ -10903,7 +10903,7 @@
    "title": "复合场·速度选择器",
    "featured": true,
    "goal": "电场磁场正交，特定速度粒子直线通过",
-   "principle": "qE=qvB，v=E/B与电荷无关",
+   "principle": "qE=qvB，v=E⁄B与电荷无关",
    "slots": [
     {
      "id": "s1",
@@ -11071,7 +11071,7 @@
        "label": "同时改变E和B还说速度变",
        "correct": false,
        "consequence": "比值不变速度不变",
-       "correctionHint": "纠错：改选「改变E或B改变选择速度」——v=E/B可调",
+       "correctionHint": "纠错：改选「改变E或B改变选择速度」——v=E⁄B可调",
        "effect": "readingAnomaly"
       },
       {
@@ -11079,7 +11079,7 @@
        "label": "电场电压超极板击穿",
        "correct": false,
        "consequence": "极板间放电火花",
-       "correctionHint": "纠错：改选「改变E或B改变选择速度」——v=E/B可调",
+       "correctionHint": "纠错：改选「改变E或B改变选择速度」——v=E⁄B可调",
        "effect": "spark"
       },
       {
@@ -11087,14 +11087,14 @@
        "label": "磁场不均匀",
        "correct": false,
        "consequence": "选择条件各处不同",
-       "correctionHint": "纠错：改选「改变E或B改变选择速度」——v=E/B可调",
+       "correctionHint": "纠错：改选「改变E或B改变选择速度」——v=E⁄B可调",
        "effect": "readingAnomaly"
       },
       {
        "id": "o4",
        "label": "改变E或B改变选择速度",
        "correct": true,
-       "consequence": "正确：v=E/B可调",
+       "consequence": "正确：v=E⁄B可调",
        "correctionHint": "",
        "effect": "success"
       }
@@ -11117,7 +11117,7 @@
        "id": "o2",
        "label": "半径公式漏掉速度",
        "correct": false,
-       "consequence": "r=mv/qB",
+       "consequence": "r=mv⁄qB",
        "correctionHint": "纠错：改选「选择器后接磁偏转测比荷（质谱仪）」——先选速再偏转测半径",
        "effect": "readingAnomaly"
       },
@@ -11144,20 +11144,20 @@
     {
      "id": "c1",
      "label": "电场强度E",
-     "unit": "V/m",
+     "unit": "V·m⁻¹",
      "min": 1000,
      "max": 10000,
      "defaultValue": 5000,
      "step": 500,
      "readout": {
       "label": "选择速度v",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "linear",
       "params": {
        "k": 200,
        "b": 0
       },
-      "formulaText": "v=E/B（B=0.005T时v=E/0.005，滑杆按比例演示）",
+      "formulaText": "v=E⁄B（B=0.005T时v=E⁄0.005，滑杆按比例演示）",
       "note": "E越大选择速度越大",
       "defaultReadout": 1000000
      }
@@ -11172,13 +11172,13 @@
      "step": 1,
      "readout": {
       "label": "选择速度v",
-      "unit": "×10⁵m/s",
+      "unit": "×10⁵m·s⁻¹",
       "formulaType": "inverse",
       "params": {
        "k": 50,
        "b": 0
       },
-      "formulaText": "v=E/B（E=5×10³V/m）",
+      "formulaText": "v=E⁄B（E=5×10³V·m⁻¹）",
       "note": "B越大选择速度越小",
       "defaultReadout": 10.0
      }
@@ -11239,7 +11239,7 @@
    "reveal": [
     {
      "q": "选择速度与粒子电荷有关吗？",
-     "a": "无关，v=E/B，正负电荷相同。"
+     "a": "无关，v=E⁄B，正负电荷相同。"
     },
     {
      "q": "速度偏大的粒子向哪偏？",
@@ -11250,7 +11250,7 @@
      "a": "使进入磁场的粒子速度相同，半径只反映比荷。"
     }
    ],
-   "successText": "搭建成功：复合场·速度选择器——qE=qvB，v=E/B与电荷无关。",
+   "successText": "搭建成功：复合场·速度选择器——qE=qvB，v=E⁄B与电荷无关。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -11370,7 +11370,7 @@
       },
       {
        "id": "o4",
-       "label": "公式写成U=Bv/d",
+       "label": "公式写成U=Bv⁄d",
        "correct": false,
        "consequence": "量纲错误",
        "correctionHint": "纠错：改选「qE=qvB，U=Bdv」——d为管道直径即电极间距",
@@ -11388,12 +11388,12 @@
        "label": "电压读数不校准零点",
        "correct": false,
        "consequence": "零点漂移使流量测偏",
-       "correctionHint": "纠错：改选「流速v=U/Bd，流量Q=vS」——测电压得流量",
+       "correctionHint": "纠错：改选「流速v=U⁄Bd，流量Q=vS」——测电压得流量",
        "effect": "readingAnomaly"
       },
       {
        "id": "o2",
-       "label": "流速v=U/Bd，流量Q=vS",
+       "label": "流速v=U⁄Bd，流量Q=vS",
        "correct": true,
        "consequence": "正确：测电压得流量",
        "correctionHint": "",
@@ -11404,15 +11404,15 @@
        "label": "流量与流速混为一谈",
        "correct": false,
        "consequence": "Q=vS还要乘截面积",
-       "correctionHint": "纠错：改选「流速v=U/Bd，流量Q=vS」——测电压得流量",
+       "correctionHint": "纠错：改选「流速v=U⁄Bd，流量Q=vS」——测电压得流量",
        "effect": "readingAnomaly"
       },
       {
        "id": "o4",
        "label": "截面积用直径代入",
        "correct": false,
-       "consequence": "S=πd²/4",
-       "correctionHint": "纠错：改选「流速v=U/Bd，流量Q=vS」——测电压得流量",
+       "consequence": "S=πd²⁄4",
+       "correctionHint": "纠错：改选「流速v=U⁄Bd，流量Q=vS」——测电压得流量",
        "effect": "readingAnomaly"
       }
      ]
@@ -11500,7 +11500,7 @@
     {
      "id": "c1",
      "label": "液体流速v",
-     "unit": "m/s",
+     "unit": "m·s⁻¹",
      "min": 0.5,
      "max": 5,
      "defaultValue": 2,
@@ -11534,7 +11534,7 @@
        "k": 40,
        "b": 0
       },
-      "formulaText": "U=Bdv（d=0.02m,v=2m/s）",
+      "formulaText": "U=Bdv（d=0.02m,v=2m·s⁻¹）",
       "note": "磁场越强电压越大",
       "defaultReadout": 4.0
      }
@@ -11549,13 +11549,13 @@
      "step": 0.5,
      "readout": {
       "label": "体积流量Q",
-      "unit": "L/s",
+      "unit": "L·s⁻¹",
       "formulaType": "square",
       "params": {
        "k": 0.157,
        "b": 0
       },
-      "formulaText": "Q=v·πd²/4（v=2m/s）",
+      "formulaText": "Q=v·πd²⁄4（v=2m·s⁻¹）",
       "note": "直径增2倍流量增4倍",
       "defaultReadout": 0.628
      }
@@ -11623,7 +11623,7 @@
    "title": "测玻璃折射率",
    "featured": false,
    "goal": "插针法测平行玻璃砖折射率",
-   "principle": "n=sinθ1/sinθ2，光线侧移不偏折方向",
+   "principle": "n=sinθ1⁄sinθ2，光线侧移不偏折方向",
    "slots": [
     {
      "id": "s1",
@@ -11752,7 +11752,7 @@
        "label": "只测一组定案",
        "correct": false,
        "consequence": "偶然误差大",
-       "correctionHint": "纠错：改选「多组入射角测折射角，sin图斜率求n」——n=sinθ1/sinθ2",
+       "correctionHint": "纠错：改选「多组入射角测折射角，sin图斜率求n」——n=sinθ1⁄sinθ2",
        "effect": "readingAnomaly"
       },
       {
@@ -11760,14 +11760,14 @@
        "label": "量角器读数不估读",
        "correct": false,
        "consequence": "有效数字不足",
-       "correctionHint": "纠错：改选「多组入射角测折射角，sin图斜率求n」——n=sinθ1/sinθ2",
+       "correctionHint": "纠错：改选「多组入射角测折射角，sin图斜率求n」——n=sinθ1⁄sinθ2",
        "effect": "readingAnomaly"
       },
       {
        "id": "o3",
        "label": "多组入射角测折射角，sin图斜率求n",
        "correct": true,
-       "consequence": "正确：n=sinθ1/sinθ2",
+       "consequence": "正确：n=sinθ1⁄sinθ2",
        "correctionHint": "",
        "effect": "success"
       },
@@ -11776,7 +11776,7 @@
        "label": "角度比直接当折射率",
        "correct": false,
        "consequence": "应是正弦比不是角度比",
-       "correctionHint": "纠错：改选「多组入射角测折射角，sin图斜率求n」——n=sinθ1/sinθ2",
+       "correctionHint": "纠错：改选「多组入射角测折射角，sin图斜率求n」——n=sinθ1⁄sinθ2",
        "effect": "readingAnomaly"
       }
      ]
@@ -11799,7 +11799,7 @@
        "k": 0.62,
        "b": 0
       },
-      "formulaText": "sinθ2=sinθ1/n近似演示",
+      "formulaText": "sinθ2=sinθ1⁄n近似演示",
       "note": "入射角越大折射角越大",
       "defaultReadout": 27.9
      }
@@ -11814,13 +11814,13 @@
      "step": 0.05,
      "readout": {
       "label": "光在玻璃中速度",
-      "unit": "×10⁸m/s",
+      "unit": "×10⁸m·s⁻¹",
       "formulaType": "inverse",
       "params": {
        "k": 3,
        "b": 0
       },
-      "formulaText": "v=c/n",
+      "formulaText": "v=c⁄n",
       "note": "折射率越大光速越小",
       "defaultReadout": 2.0
      }
@@ -11864,10 +11864,10 @@
     },
     {
      "q": "折射率与光速关系？",
-     "a": "n=c/v。"
+     "a": "n=c⁄v。"
     }
    ],
-   "successText": "搭建成功：测玻璃折射率——n=sinθ1/sinθ2，光线侧移不偏折方向。",
+   "successText": "搭建成功：测玻璃折射率——n=sinθ1⁄sinθ2，光线侧移不偏折方向。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -11876,7 +11876,7 @@
    "title": "双缝干涉测光波长",
    "featured": true,
    "goal": "测条纹间距算单色光波长",
-   "principle": "Δx=Lλ/d，测多条纹总宽除以间隔数",
+   "principle": "Δx=Lλ⁄d，测多条纹总宽除以间隔数",
    "slots": [
     {
      "id": "s1",
@@ -12044,7 +12044,7 @@
        "label": "红光条纹比紫光窄就下结论",
        "correct": false,
        "consequence": "红光波长大条纹应更宽",
-       "correctionHint": "纠错：改选「λ=dΔx/L」——红光波长大于紫光条纹更宽",
+       "correctionHint": "纠错：改选「λ=dΔx⁄L」——红光波长大于紫光条纹更宽",
        "effect": "readingAnomaly"
       },
       {
@@ -12052,12 +12052,12 @@
        "label": "结果数量级不检查",
        "correct": false,
        "consequence": "可见光波长约10⁻⁷m",
-       "correctionHint": "纠错：改选「λ=dΔx/L」——红光波长大于紫光条纹更宽",
+       "correctionHint": "纠错：改选「λ=dΔx⁄L」——红光波长大于紫光条纹更宽",
        "effect": "readingAnomaly"
       },
       {
        "id": "o3",
-       "label": "λ=dΔx/L",
+       "label": "λ=dΔx⁄L",
        "correct": true,
        "consequence": "正确：红光波长大于紫光条纹更宽",
        "correctionHint": "",
@@ -12065,10 +12065,10 @@
       },
       {
        "id": "o4",
-       "label": "公式写成λ=LΔx/d",
+       "label": "公式写成λ=LΔx⁄d",
        "correct": false,
        "consequence": "公式记反",
-       "correctionHint": "纠错：改选「λ=dΔx/L」——红光波长大于紫光条纹更宽",
+       "correctionHint": "纠错：改选「λ=dΔx⁄L」——红光波长大于紫光条纹更宽",
        "effect": "readingAnomaly"
       }
      ]
@@ -12130,7 +12130,7 @@
        "k": 2.6,
        "b": 0
       },
-      "formulaText": "Δx=Lλ/d（λ=650nm,d=0.25mm）",
+      "formulaText": "Δx=Lλ⁄d（λ=650nm,d=0.25mm）",
       "note": "L越大条纹越宽",
       "defaultReadout": 2.6
      }
@@ -12151,7 +12151,7 @@
        "k": 0.65,
        "b": 0
       },
-      "formulaText": "Δx=Lλ/d（L=1m,λ=650nm）",
+      "formulaText": "Δx=Lλ⁄d（L=1m,λ=650nm）",
       "note": "d越大条纹越窄",
       "defaultReadout": 2.6
      }
@@ -12212,7 +12212,7 @@
    "reveal": [
     {
      "q": "为什么测多条条纹总宽？",
-     "a": "减小单条测量误差，Δx=总宽/(n−1)。"
+     "a": "减小单条测量误差，Δx=总宽⁄(n−1)。"
     },
     {
      "q": "红光与紫光条纹间距谁大？",
@@ -12223,7 +12223,7 @@
      "a": "获得线光源保证双缝光相干。"
     }
    ],
-   "successText": "搭建成功：双缝干涉测光波长——Δx=Lλ/d，测多条纹总宽除以间隔数。",
+   "successText": "搭建成功：双缝干涉测光波长——Δx=Lλ⁄d，测多条纹总宽除以间隔数。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -12321,7 +12321,7 @@
        "id": "o1",
        "label": "折射光消失只剩反射光",
        "correct": true,
-       "consequence": "正确：临界角C满足sinC=1/n",
+       "consequence": "正确：临界角C满足sinC=1⁄n",
        "correctionHint": "",
        "effect": "success"
       },
@@ -12330,7 +12330,7 @@
        "label": "反射光最亮时判临界",
        "correct": false,
        "consequence": "临界判据是折射光消失",
-       "correctionHint": "纠错：改选「折射光消失只剩反射光」——临界角C满足sinC=1/n",
+       "correctionHint": "纠错：改选「折射光消失只剩反射光」——临界角C满足sinC=1⁄n",
        "effect": "readingAnomaly"
       },
       {
@@ -12338,15 +12338,15 @@
        "label": "光从空气入玻璃找全反射",
        "correct": false,
        "consequence": "光疏到光密不发生全反射",
-       "correctionHint": "纠错：改选「折射光消失只剩反射光」——临界角C满足sinC=1/n",
+       "correctionHint": "纠错：改选「折射光消失只剩反射光」——临界角C满足sinC=1⁄n",
        "effect": "noMotion"
       },
       {
        "id": "o4",
        "label": "临界角与折射率成正比就下结论",
        "correct": false,
-       "consequence": "sinC=1/n，n越大C越小",
-       "correctionHint": "纠错：改选「折射光消失只剩反射光」——临界角C满足sinC=1/n",
+       "consequence": "sinC=1⁄n，n越大C越小",
+       "correctionHint": "纠错：改选「折射光消失只剩反射光」——临界角C满足sinC=1⁄n",
        "effect": "readingAnomaly"
       }
      ]
@@ -12429,7 +12429,7 @@
        "k": 62,
        "b": 0
       },
-      "formulaText": "sinC=1/n近似演示",
+      "formulaText": "sinC=1⁄n近似演示",
       "note": "n越大临界角越小",
       "defaultReadout": 41.3333
      }
@@ -12473,7 +12473,7 @@
     },
     {
      "q": "临界角与折射率关系？",
-     "a": "sinC=1/n。"
+     "a": "sinC=1⁄n。"
     }
    ],
    "successText": "搭建成功：观察全反射现象——光从光密到光疏，入射角大于临界角全反射。",
@@ -12485,7 +12485,7 @@
    "title": "探究凸透镜成像规律",
    "featured": false,
    "goal": "物距像距与成像性质关系",
-   "principle": "1/f=1/u+1/v，u>2f倒立缩小实像",
+   "principle": "1⁄f=1⁄u+1⁄v，u>2f倒立缩小实像",
    "slots": [
     {
      "id": "s1",
@@ -12661,7 +12661,7 @@
        "k": 10,
        "b": -10
       },
-      "formulaText": "1/f=1/u+1/v（f=10cm，v=fu/(u−f)滑杆近似）",
+      "formulaText": "1⁄f=1⁄u+1⁄v（f=10cm，v=fu⁄(u−f)滑杆近似）",
       "note": "物距越大像距越小趋近f",
       "defaultReadout": 15.0
      }
@@ -12729,7 +12729,7 @@
      "a": "u>2f，倒立缩小实像。"
     }
    ],
-   "successText": "搭建成功：探究凸透镜成像规律——1/f=1/u+1/v，u>2f倒立缩小实像。",
+   "successText": "搭建成功：探究凸透镜成像规律——1⁄f=1⁄u+1⁄v，u>2f倒立缩小实像。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -12914,7 +12914,7 @@
        "k": 1,
        "b": 0
       },
-      "formulaText": "中央宽∝λL/a",
+      "formulaText": "中央宽∝λL⁄a",
       "note": "缝越窄中央亮纹越宽",
       "defaultReadout": 5.0
      }
@@ -13750,7 +13750,7 @@
    "title": "油膜法测分子直径",
    "featured": false,
    "goal": "单分子油膜估测分子大小",
-   "principle": "d=V/S，油酸酒精溶液稀释",
+   "principle": "d=V⁄S，油酸酒精溶液稀释",
    "slots": [
     {
      "id": "s1",
@@ -13926,7 +13926,7 @@
        "k": 0.17,
        "b": 0
       },
-      "formulaText": "d=V/S（S≈600cm²演示）",
+      "formulaText": "d=V⁄S（S≈600cm²演示）",
       "note": "体积越大算得直径越大",
       "defaultReadout": 1.02
      }
@@ -13947,7 +13947,7 @@
        "k": 600,
        "b": 0
       },
-      "formulaText": "d=V/S",
+      "formulaText": "d=V⁄S",
       "note": "面积越大直径越小",
       "defaultReadout": 1.0
      }
@@ -13994,7 +13994,7 @@
      "a": "10⁻¹⁰m。"
     }
    ],
-   "successText": "搭建成功：油膜法测分子直径——d=V/S，油酸酒精溶液稀释。",
+   "successText": "搭建成功：油膜法测分子直径——d=V⁄S，油酸酒精溶液稀释。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -14132,12 +14132,12 @@
        "label": "认为p与V成正比",
        "correct": false,
        "consequence": "等温时成反比",
-       "correctionHint": "纠错：改选「p-1/V图成正比直线」——化曲为直验证",
+       "correctionHint": "纠错：改选「p-1⁄V图成正比直线」——化曲为直验证",
        "effect": "readingAnomaly"
       },
       {
        "id": "o2",
-       "label": "p-1/V图成正比直线",
+       "label": "p-1⁄V图成正比直线",
        "correct": true,
        "consequence": "正确：化曲为直验证",
        "correctionHint": "",
@@ -14147,8 +14147,8 @@
        "id": "o3",
        "label": "p-V图弯曲否定反比",
        "correct": false,
-       "consequence": "应作p-1/V图",
-       "correctionHint": "纠错：改选「p-1/V图成正比直线」——化曲为直验证",
+       "consequence": "应作p-1⁄V图",
+       "correctionHint": "纠错：改选「p-1⁄V图成正比直线」——化曲为直验证",
        "effect": "readingAnomaly"
       },
       {
@@ -14156,7 +14156,7 @@
        "label": "图线不过原点硬拉",
        "correct": false,
        "consequence": "提示漏气或体积未修正",
-       "correctionHint": "纠错：改选「p-1/V图成正比直线」——化曲为直验证",
+       "correctionHint": "纠错：改选「p-1⁄V图成正比直线」——化曲为直验证",
        "effect": "readingAnomaly"
       }
      ]
@@ -14706,7 +14706,7 @@
        "k": 3000,
        "b": 0
       },
-      "formulaText": "V∝1/p（温度一定时）",
+      "formulaText": "V∝1⁄p（温度一定时）",
       "note": "压强越大体积越小",
       "defaultReadout": 30.0
      }
@@ -14938,7 +14938,7 @@
        "k": 2,
        "b": 0
       },
-      "formulaText": "Δt=Q/(cm)",
+      "formulaText": "Δt=Q⁄(cm)",
       "note": "加热越久升温越多",
       "defaultReadout": 10
      }
@@ -14959,7 +14959,7 @@
        "k": 2,
        "b": 0
       },
-      "formulaText": "Δt∝1/m",
+      "formulaText": "Δt∝1⁄m",
       "note": "质量越大升温越慢",
       "defaultReadout": 10.0
      }
@@ -15438,7 +15438,7 @@
      "step": 5,
      "readout": {
       "label": "表面张力系数",
-      "unit": "mN/m",
+      "unit": "mN·m⁻¹",
       "formulaType": "linear",
       "params": {
        "k": -0.15,
@@ -15459,7 +15459,7 @@
      "step": 0.1,
      "readout": {
       "label": "表面张力系数",
-      "unit": "mN/m",
+      "unit": "mN·m⁻¹",
       "formulaType": "linear",
       "params": {
        "k": -40,
@@ -15774,7 +15774,7 @@
    "title": "单摆测重力加速度",
    "featured": true,
    "goal": "测摆长周期算当地g",
-   "principle": "T=2π√(L/g)，g=4π²L/T²，累积法测周期",
+   "principle": "T=2π√(L⁄g)，g=4π²L⁄T²，累积法测周期",
    "slots": [
     {
      "id": "s1",
@@ -15981,7 +15981,7 @@
        "label": "只测一组摆长定案",
        "correct": false,
        "consequence": "偶然误差大",
-       "correctionHint": "纠错：改选「改变摆长多测几组，T²-L图斜率求g」——斜率=4π²/g",
+       "correctionHint": "纠错：改选「改变摆长多测几组，T²-L图斜率求g」——斜率=4π²⁄g",
        "effect": "readingAnomaly"
       },
       {
@@ -15989,7 +15989,7 @@
        "label": "T-L图弯曲否定公式",
        "correct": false,
        "consequence": "应作T²-L图化曲为直",
-       "correctionHint": "纠错：改选「改变摆长多测几组，T²-L图斜率求g」——斜率=4π²/g",
+       "correctionHint": "纠错：改选「改变摆长多测几组，T²-L图斜率求g」——斜率=4π²⁄g",
        "effect": "readingAnomaly"
       },
       {
@@ -15997,14 +15997,14 @@
        "label": "摆长单位cm直接代入",
        "correct": false,
        "consequence": "g差100倍",
-       "correctionHint": "纠错：改选「改变摆长多测几组，T²-L图斜率求g」——斜率=4π²/g",
+       "correctionHint": "纠错：改选「改变摆长多测几组，T²-L图斜率求g」——斜率=4π²⁄g",
        "effect": "readingAnomaly"
       },
       {
        "id": "o4",
        "label": "改变摆长多测几组，T²-L图斜率求g",
        "correct": true,
-       "consequence": "正确：斜率=4π²/g",
+       "consequence": "正确：斜率=4π²⁄g",
        "correctionHint": "",
        "effect": "success"
       }
@@ -16028,7 +16028,7 @@
        "k": 2.006,
        "b": 0
       },
-      "formulaText": "T=2π√(L/g)",
+      "formulaText": "T=2π√(L⁄g)",
       "note": "摆长增4倍周期增2倍",
       "defaultReadout": 2.006
      }
@@ -16049,7 +16049,7 @@
        "k": 4.03,
        "b": 0
       },
-      "formulaText": "T²=(4π²/g)L",
+      "formulaText": "T²=(4π²⁄g)L",
       "note": "T²与L成正比斜率求g",
       "defaultReadout": 4.03
      }
@@ -16070,7 +16070,7 @@
        "k": 10,
        "b": 0
       },
-      "formulaText": "累积法误差∝1/n",
+      "formulaText": "累积法误差∝1⁄n",
       "note": "次数越多误差越小",
       "defaultReadout": 0.3333
      }
@@ -16121,7 +16121,7 @@
      "a": "速度最大，位置判断最准确。"
     }
    ],
-   "successText": "搭建成功：单摆测重力加速度——T=2π√(L/g)，g=4π²L/T²，累积法测周期。",
+   "successText": "搭建成功：单摆测重力加速度——T=2π√(L⁄g)，g=4π²L⁄T²，累积法测周期。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -16130,7 +16130,7 @@
    "title": "探究弹簧振子周期",
    "featured": false,
    "goal": "测周期与质量劲度系数关系",
-   "principle": "T=2π√(m/k)",
+   "principle": "T=2π√(m⁄k)",
    "slots": [
     {
      "id": "s1",
@@ -16258,7 +16258,7 @@
        "id": "o1",
        "label": "改变质量或换弹簧分别测周期",
        "correct": true,
-       "consequence": "正确：控制变量验证T∝√m、T∝1/√k",
+       "consequence": "正确：控制变量验证T∝√m、T∝1⁄√k",
        "correctionHint": "",
        "effect": "success"
       },
@@ -16267,7 +16267,7 @@
        "label": "同时换质量和弹簧",
        "correct": false,
        "consequence": "变量不控制",
-       "correctionHint": "纠错：改选「改变质量或换弹簧分别测周期」——控制变量验证T∝√m、T∝1/√k",
+       "correctionHint": "纠错：改选「改变质量或换弹簧分别测周期」——控制变量验证T∝√m、T∝1⁄√k",
        "effect": "readingAnomaly"
       },
       {
@@ -16275,7 +16275,7 @@
        "label": "质量改变不称量",
        "correct": false,
        "consequence": "数据错误",
-       "correctionHint": "纠错：改选「改变质量或换弹簧分别测周期」——控制变量验证T∝√m、T∝1/√k",
+       "correctionHint": "纠错：改选「改变质量或换弹簧分别测周期」——控制变量验证T∝√m、T∝1⁄√k",
        "effect": "readingAnomaly"
       },
       {
@@ -16283,7 +16283,7 @@
        "label": "认为周期与振幅有关",
        "correct": false,
        "consequence": "简谐周期与振幅无关",
-       "correctionHint": "纠错：改选「改变质量或换弹簧分别测周期」——控制变量验证T∝√m、T∝1/√k",
+       "correctionHint": "纠错：改选「改变质量或换弹簧分别测周期」——控制变量验证T∝√m、T∝1⁄√k",
        "effect": "readingAnomaly"
       }
      ]
@@ -16306,7 +16306,7 @@
        "k": 1.256,
        "b": 0
       },
-      "formulaText": "T=2π√(m/k)（k=10N/m）",
+      "formulaText": "T=2π√(m⁄k)（k=10N·m⁻¹）",
       "note": "质量增4倍周期增2倍",
       "defaultReadout": 0.7944
      }
@@ -16314,7 +16314,7 @@
     {
      "id": "c2",
      "label": "劲度系数k",
-     "unit": "N/m",
+     "unit": "N·m⁻¹",
      "min": 5,
      "max": 50,
      "defaultValue": 10,
@@ -16327,7 +16327,7 @@
        "k": 3.97,
        "b": 0
       },
-      "formulaText": "T∝1/√k（滑杆近似演示）",
+      "formulaText": "T∝1⁄√k（滑杆近似演示）",
       "note": "弹簧越硬周期越小",
       "defaultReadout": 0.397
      }
@@ -16374,7 +16374,7 @@
      "a": "F=-kx，负号表示与位移反向。"
     }
    ],
-   "successText": "搭建成功：探究弹簧振子周期——T=2π√(m/k)。",
+   "successText": "搭建成功：探究弹簧振子周期——T=2π√(m⁄k)。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   },
   {
@@ -16511,7 +16511,7 @@
        "id": "o1",
        "label": "周期由摆长和重力加速度决定",
        "correct": true,
-       "consequence": "正确：T=2π√(L/g)",
+       "consequence": "正确：T=2π√(L⁄g)",
        "correctionHint": "",
        "effect": "success"
       },
@@ -16520,7 +16520,7 @@
        "label": "认为质量大周期大",
        "correct": false,
        "consequence": "实验数据证伪",
-       "correctionHint": "纠错：改选「周期由摆长和重力加速度决定」——T=2π√(L/g)",
+       "correctionHint": "纠错：改选「周期由摆长和重力加速度决定」——T=2π√(L⁄g)",
        "effect": "readingAnomaly"
       },
       {
@@ -16528,7 +16528,7 @@
        "label": "认为摆角大周期大（小角度内）",
        "correct": false,
        "consequence": "小角度内无关",
-       "correctionHint": "纠错：改选「周期由摆长和重力加速度决定」——T=2π√(L/g)",
+       "correctionHint": "纠错：改选「周期由摆长和重力加速度决定」——T=2π√(L⁄g)",
        "effect": "readingAnomaly"
       },
       {
@@ -16536,7 +16536,7 @@
        "label": "摆钟走快调长摆长",
        "correct": false,
        "consequence": "走快应调长摆长增大周期，方向需判清",
-       "correctionHint": "纠错：改选「周期由摆长和重力加速度决定」——T=2π√(L/g)",
+       "correctionHint": "纠错：改选「周期由摆长和重力加速度决定」——T=2π√(L⁄g)",
        "effect": "readingAnomaly"
       }
      ]
@@ -16559,7 +16559,7 @@
        "k": 2.006,
        "b": 0
       },
-      "formulaText": "T=2π√(L/g)",
+      "formulaText": "T=2π√(L⁄g)",
       "note": "摆长决定周期",
       "defaultReadout": 2.006
      }
@@ -16812,7 +16812,7 @@
        "k": 30,
        "b": 0
       },
-      "formulaText": "λ=v/f",
+      "formulaText": "λ=v⁄f",
       "note": "频率越高波长越短",
       "defaultReadout": 2.0
      }
@@ -17080,13 +17080,13 @@
      "step": 5,
      "readout": {
       "label": "驻波波速",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "sqrt",
       "params": {
        "k": 8.94,
        "b": 0
       },
-      "formulaText": "v=√(F/μ)",
+      "formulaText": "v=√(F⁄μ)",
       "note": "张力越大波速越大",
       "defaultReadout": 39.9809
      }
@@ -17305,7 +17305,7 @@
     {
      "id": "c1",
      "label": "声源速度",
-     "unit": "m/s",
+     "unit": "m·s⁻¹",
      "min": -20,
      "max": 20,
      "defaultValue": 10,
@@ -17318,7 +17318,7 @@
        "k": 2.94,
        "b": 500
       },
-      "formulaText": "f′=f·v/(v−vs)近似演示",
+      "formulaText": "f′=f·v⁄(v−vs)近似演示",
       "note": "靠近频率升高",
       "defaultReadout": 529.4
      }
@@ -17738,14 +17738,14 @@
        "label": "忽略管口修正单位置算波长",
        "correct": false,
        "consequence": "管口效应使有效长度偏大",
-       "correctionHint": "纠错：改选「相邻共鸣管长差等于半波长」——ΔL=λ/2",
+       "correctionHint": "纠错：改选「相邻共鸣管长差等于半波长」——ΔL=λ⁄2",
        "effect": "readingAnomaly"
       },
       {
        "id": "o2",
        "label": "相邻共鸣管长差等于半波长",
        "correct": true,
-       "consequence": "正确：ΔL=λ/2",
+       "consequence": "正确：ΔL=λ⁄2",
        "correctionHint": "",
        "effect": "success"
       },
@@ -17753,8 +17753,8 @@
        "id": "o3",
        "label": "管长直接当波长",
        "correct": false,
-       "consequence": "管长是λ/4奇数倍",
-       "correctionHint": "纠错：改选「相邻共鸣管长差等于半波长」——ΔL=λ/2",
+       "consequence": "管长是λ⁄4奇数倍",
+       "correctionHint": "纠错：改选「相邻共鸣管长差等于半波长」——ΔL=λ⁄2",
        "effect": "readingAnomaly"
       },
       {
@@ -17762,7 +17762,7 @@
        "label": "管长差当波长",
        "correct": false,
        "consequence": "差是半波长",
-       "correctionHint": "纠错：改选「相邻共鸣管长差等于半波长」——ΔL=λ/2",
+       "correctionHint": "纠错：改选「相邻共鸣管长差等于半波长」——ΔL=λ⁄2",
        "effect": "readingAnomaly"
       }
      ]
@@ -17777,14 +17777,14 @@
        "label": "测得声速远超340不查因",
        "correct": false,
        "consequence": "必有测量错误",
-       "correctionHint": "纠错：改选「v=fλ，温度影响声速」——常温约340m/s",
+       "correctionHint": "纠错：改选「v=fλ，温度影响声速」——常温约340m·s⁻¹",
        "effect": "readingAnomaly"
       },
       {
        "id": "o2",
        "label": "v=fλ，温度影响声速",
        "correct": true,
-       "consequence": "正确：常温约340m/s",
+       "consequence": "正确：常温约340m·s⁻¹",
        "correctionHint": "",
        "effect": "success"
       },
@@ -17793,7 +17793,7 @@
        "label": "频率单位用kHz不换算",
        "correct": false,
        "consequence": "声速差1000倍",
-       "correctionHint": "纠错：改选「v=fλ，温度影响声速」——常温约340m/s",
+       "correctionHint": "纠错：改选「v=fλ，温度影响声速」——常温约340m·s⁻¹",
        "effect": "readingAnomaly"
       },
       {
@@ -17801,7 +17801,7 @@
        "label": "认为声速与温度无关",
        "correct": false,
        "consequence": "温度越高声速越大",
-       "correctionHint": "纠错：改选「v=fλ，温度影响声速」——常温约340m/s",
+       "correctionHint": "纠错：改选「v=fλ，温度影响声速」——常温约340m·s⁻¹",
        "effect": "heatGlow"
       }
      ]
@@ -17824,7 +17824,7 @@
        "k": 340,
        "b": 0
       },
-      "formulaText": "λ=v/f",
+      "formulaText": "λ=v⁄f",
       "note": "频率越高波长越短",
       "defaultReadout": 0.6641
      }
@@ -17839,7 +17839,7 @@
      "step": 5,
      "readout": {
       "label": "声速",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "linear",
       "params": {
        "k": 0.6,
@@ -17901,7 +17901,7 @@
    "title": "机械波波长与波速测量",
    "featured": true,
    "goal": "波形图与振动图互译，测λ、T算波速",
-   "principle": "v=λ/T=λf，质点振动与波传播分离",
+   "principle": "v=λ⁄T=λf，质点振动与波传播分离",
    "slots": [
     {
      "id": "s1",
@@ -17991,12 +17991,12 @@
        "label": "波速与质点振动速度混淆",
        "correct": false,
        "consequence": "波速是传播速度，质点速度周期性变化",
-       "correctionHint": "纠错：改选「v=λf或v=λ/T」——三量联动知二求一",
+       "correctionHint": "纠错：改选「v=λf或v=λ⁄T」——三量联动知二求一",
        "effect": "readingAnomaly"
       },
       {
        "id": "o2",
-       "label": "v=λf或v=λ/T",
+       "label": "v=λf或v=λ⁄T",
        "correct": true,
        "consequence": "正确：三量联动知二求一",
        "correctionHint": "",
@@ -18004,18 +18004,18 @@
       },
       {
        "id": "o3",
-       "label": "v=λ/T写成v=T/λ",
+       "label": "v=λ⁄T写成v=T⁄λ",
        "correct": false,
        "consequence": "公式记反",
-       "correctionHint": "纠错：改选「v=λf或v=λ/T」——三量联动知二求一",
+       "correctionHint": "纠错：改选「v=λf或v=λ⁄T」——三量联动知二求一",
        "effect": "readingAnomaly"
       },
       {
        "id": "o4",
        "label": "频率单位用周期代入",
        "correct": false,
-       "consequence": "f=1/T先换算",
-       "correctionHint": "纠错：改选「v=λf或v=λ/T」——三量联动知二求一",
+       "consequence": "f=1⁄T先换算",
+       "correctionHint": "纠错：改选「v=λf或v=λ⁄T」——三量联动知二求一",
        "effect": "readingAnomaly"
       }
      ]
@@ -18149,7 +18149,7 @@
      "step": 0.1,
      "readout": {
       "label": "波速v",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "linear",
       "params": {
        "k": 5,
@@ -18170,7 +18170,7 @@
      "step": 1,
      "readout": {
       "label": "波速v",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "linear",
       "params": {
        "k": 0.8,
@@ -18191,13 +18191,13 @@
      "step": 0.05,
      "readout": {
       "label": "波速v",
-      "unit": "m/s",
+      "unit": "m·s⁻¹",
       "formulaType": "inverse",
       "params": {
        "k": 0.8,
        "b": 0
       },
-      "formulaText": "v=λ/T（λ=0.8m）",
+      "formulaText": "v=λ⁄T（λ=0.8m）",
       "note": "周期越小波速越大",
       "defaultReadout": 4.0
      }
@@ -18248,7 +18248,7 @@
      "a": "介质性质，频率波长随之调整。"
     }
    ],
-   "successText": "搭建成功：机械波波长与波速测量——v=λ/T=λf，质点振动与波传播分离。",
+   "successText": "搭建成功：机械波波长与波速测量——v=λ⁄T=λf，质点振动与波传播分离。",
    "failHint": "有槽位选错：看后果演出定位错误槽位，按纠错提示改选后重试。"
   }
  ]

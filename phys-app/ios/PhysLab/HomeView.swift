@@ -297,9 +297,7 @@ struct HomeView: View {
                                     .font(.subheadline.weight(.semibold))
                                     .foregroundStyle(Color.primary)
                                     .lineLimit(1)
-                                Text(e.summary)
-                                    .font(.caption).foregroundStyle(.secondary)
-                                    .lineLimit(2)
+                                PhysRichText(e.summary, fontSize: 12, color: .secondary, maxLines: 2)
                                     .multilineTextAlignment(.leading)
                                 HStack(spacing: 6) {
                                     TagPill(text: e.category,
@@ -414,8 +412,7 @@ struct FocusZoneDetailView: View {
                                 .background(Theme.accent, in: Circle())
                             VStack(alignment: .leading, spacing: 3) {
                                 Text(topic.title).font(.subheadline.weight(.semibold))
-                                Text(topic.detail)
-                                    .font(.subheadline).foregroundStyle(.secondary)
+                                PhysRichText(topic.detail, fontSize: 15, color: .secondary)
                             }
                             Spacer(minLength: 0)
                         }

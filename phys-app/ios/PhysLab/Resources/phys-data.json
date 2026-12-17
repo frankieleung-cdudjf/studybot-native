@@ -5,7 +5,7 @@
     "subject": "高中物理",
     "curriculum": "人教版必修第一册、必修第二册、必修第三册、选择性必修第一册、选择性必修第二册、选择性必修第三册",
     "audience": "新疆 2028 届物化生考生",
-    "fractionNotation": "表达式中分数用分数斜线 ⁄ 表示，渲染层须排为横线分数，分子在上分母在下",
+    "fractionNotation": "用户可见文本中的分数用分数斜线 ⁄ 标记，渲染层排为横线分数，分子在上、分母在下；单位负指数与科学计数法保留原写法",
     "focusAreas": [
       "electric",
       "magneticComposite",
@@ -414,7 +414,7 @@
     },
     {
       "id": "cp-b1c1-11",
-      "chapterId": "b1c1",
+      "chapterId": "b2c1",
       "title": "运动的合成与分解",
       "core": "合运动与分运动等时、独立、等效，位移速度加速度均按矢量合成",
       "derivation": "小船渡河将速度分解为沿岸与垂直岸两分量分别处理",
@@ -498,7 +498,7 @@
       "chapterId": "b1c2",
       "title": "初速为零比例规律",
       "core": "初速为零匀加速的位移、速度随时间成平方与正比等比例",
-      "derivation": "由 x＝½at² 与 v＝at 直接得各比例",
+      "derivation": "由 x＝(1⁄2)at² 与 v＝at 直接得各比例",
       "formulaIds": [
         "f-005"
       ],
@@ -1383,7 +1383,7 @@
       "chapterId": "b2c3",
       "title": "黑洞与逃逸速度",
       "core": "逃逸速度由机械能守恒推得，黑洞表面逃逸速度达光速",
-      "derivation": "½mv²＝GMm⁄R 得第二宇宙速度形式",
+      "derivation": "(1⁄2)mv²＝GMm⁄R 得第二宇宙速度形式",
       "formulaIds": [
         "f-036",
         "f-048"
@@ -1479,7 +1479,7 @@
       "chapterId": "b2c4",
       "title": "弹性势能",
       "core": "弹性势能与形变量平方成正比，弹力做功等于势能减少",
-      "derivation": "由 F-x 图像三角形面积推得 ½kx²",
+      "derivation": "由 F-x 图像三角形面积推得 (1⁄2)kx²",
       "formulaIds": [
         "f-047"
       ],
@@ -1532,7 +1532,7 @@
       "chapterId": "b2c4",
       "title": "验证机械能守恒实验",
       "core": "自由落体纸带验证重力势能减少等于动能增加",
-      "derivation": "测下落高度与对应点速度，比较 mgh 与 ½mv²",
+      "derivation": "测下落高度与对应点速度，比较 mgh 与 (1⁄2)mv²",
       "formulaIds": [
         "f-048",
         "f-011"
@@ -1869,7 +1869,7 @@
       "chapterId": "b3c2",
       "title": "静电场图像",
       "core": "φ-x 图像斜率负值表示场强，E-x 图像面积表示电势差",
-      "derivation": "由 E＝－Δφ⁄Δx 与 U＝∫E dx 理解图像",
+      "derivation": "由 E＝－Δφ⁄Δx 与 E-x 图像面积表示电势差理解图像",
       "formulaIds": [
         "f-052",
         "f-054"
@@ -2006,7 +2006,7 @@
       "chapterId": "b3c3",
       "title": "测电源电动势内阻",
       "core": "伏安法测 E、r 用 U-I 图像截距斜率，误差源于电表内阻",
-      "derivation": "电流表外接时电压表分流使测量 E 偏小",
+      "derivation": "电压表接在电源两端时，电压表分流使电流表示数小于干路电流，E 测量值偏小",
       "formulaIds": [
         "f-067"
       ],
@@ -2558,7 +2558,7 @@
       "chapterId": "x1c2",
       "title": "弹簧振子",
       "core": "弹簧振子周期与质量劲度有关，与振幅无关",
-      "derivation": "能量在动能弹性势能间转化，总量 ½kA²",
+      "derivation": "能量在动能弹性势能间转化，总量 (1⁄2)kA²",
       "formulaIds": [
         "f-081",
         "f-154"
@@ -5586,7 +5586,7 @@
         "验证位移与时间平方关系"
       ],
       "phenomena": "相邻像间距渐增",
-      "principles": "h＝½gt²",
+      "principles": "h＝(1⁄2)gt²",
       "errors": "空气阻力；频闪频率误差",
       "safety": "暗室防绊倒",
       "sceneKind": "freeFall",
@@ -8111,7 +8111,7 @@
         "作 I-U 图读遏止电压"
       ],
       "phenomena": "反向电压达遏止值电流为零",
-      "principles": "eU_c＝Eₖₘ",
+      "principles": "eU遏＝Eₖₘ",
       "errors": "暗电流；杂散光",
       "safety": "高压电源防触电",
       "sceneKind": "photoelectric",
@@ -8428,7 +8428,7 @@
         "改变电流磁场记录"
       ],
       "phenomena": "霍尔电压随磁场电流增大",
-      "principles": "U_H＝IB⁄（nqd）",
+      "principles": "U霍＝IB⁄（nqd）",
       "errors": "不等位电势差；温度漂移",
       "safety": "元件防静电",
       "sceneKind": "hallEffect",
@@ -8776,7 +8776,7 @@
         {
           "name": "外场强",
           "symbol": "E",
-          "unit": "kV·m⁻¹",
+          "unit": "kV⁄m",
           "min": 1,
           "max": 100,
           "default": 20
@@ -8986,7 +8986,7 @@
       "params": [
         {
           "name": "满偏电流",
-          "symbol": "I_g",
+          "symbol": "Ig",
           "unit": "mA",
           "min": 0.1,
           "max": 10,
@@ -8994,7 +8994,7 @@
         },
         {
           "name": "表头内阻",
-          "symbol": "R_g",
+          "symbol": "Rg",
           "unit": "Ω",
           "min": 10,
           "max": 1000,
@@ -9044,7 +9044,7 @@
       "params": [
         {
           "name": "表头内阻",
-          "symbol": "R_g",
+          "symbol": "Rg",
           "unit": "Ω",
           "min": 10,
           "max": 1000,
@@ -10302,7 +10302,7 @@
       "coreFormulas": [
         "f＝μFₙ",
         "Q＝f·Δx相对",
-        "W合＝½mv²－½mv₀²"
+        "W合＝(1⁄2)mv²－(1⁄2)mv₀²"
       ],
       "coreFormulaIds": [
         "f-015",
@@ -10420,7 +10420,7 @@
       "category": "运动模型",
       "description": "两物体同线运动位移时间关系求相遇，速度相等为距离极值",
       "coreFormulas": [
-        "x＝v₀t＋½at²",
+        "x＝v₀t＋(1⁄2)at²",
         "v＝v₀＋at"
       ],
       "coreFormulaIds": [
@@ -10520,7 +10520,7 @@
       "description": "水平匀速竖直自由落体合成，落点偏角轨迹方程",
       "coreFormulas": [
         "x＝v₀t",
-        "y＝½gt²",
+        "y＝(1⁄2)gt²",
         "tanθ＝gt⁄v₀"
       ],
       "coreFormulaIds": [
@@ -10704,7 +10704,7 @@
       "description": "绳系小球竖直圆周最高点最小速度根号 gr",
       "coreFormulas": [
         "Fₙ＝mv²⁄r＝mω²r",
-        "½mv₁²＋mgh₁＝½mv₂²＋mgh₂"
+        "(1⁄2)mv₁²＋mgh₁＝(1⁄2)mv₂²＋mgh₂"
       ],
       "coreFormulaIds": [
         "f-032",
@@ -10753,7 +10753,7 @@
       "description": "杆管约束最高点最小速度为零，可拉可推双侧约束",
       "coreFormulas": [
         "Fₙ＝mv²⁄r＝mω²r",
-        "½mv₁²＋mgh₁＝½mv₂²＋mgh₂"
+        "(1⁄2)mv₁²＋mgh₁＝(1⁄2)mv₂²＋mgh₂"
       ],
       "coreFormulaIds": [
         "f-032",
@@ -11181,7 +11181,7 @@
       "description": "弹簧连接物体平衡振动能量，瞬时加速度与弹性势能",
       "coreFormulas": [
         "F＝kx",
-        "Eₚ＝½kx²",
+        "Eₚ＝(1⁄2)kx²",
         "T＝2π√（m⁄k）"
       ],
       "coreFormulaIds": [
@@ -11291,7 +11291,7 @@
       "coreFormulas": [
         "F＝－kx",
         "T＝2π√（m⁄k）",
-        "E＝½kA²"
+        "E＝(1⁄2)kA²"
       ],
       "coreFormulaIds": [
         "f-079",
@@ -11622,7 +11622,7 @@
       "category": "电场模型",
       "description": "带电粒子匀强电场加速偏转类平抛示波管",
       "coreFormulas": [
-        "qU＝½mv²－½mv₀²",
+        "qU＝(1⁄2)mv²－(1⁄2)mv₀²",
         "y＝qUl²⁄（2mdv₀²）"
       ],
       "coreFormulaIds": [
@@ -11681,7 +11681,7 @@
       "coreFormulas": [
         "C＝Q⁄U",
         "C＝εᵣS⁄（4πkd）",
-        "E＝½CU²＝½QU"
+        "E＝(1⁄2)CU²＝(1⁄2)QU"
       ],
       "coreFormulaIds": [
         "f-056",
@@ -12419,7 +12419,7 @@
       "description": "分子碰撞器壁产生压强数密度平均动能决定压强",
       "coreFormulas": [
         "p 与分子数密度和平均动能有关",
-        "Eₖ̄＝½mv̄² 统计平均"
+        "Eₖ̄＝(1⁄2)mv̄² 统计平均"
       ],
       "coreFormulaIds": [
         "f-119",
@@ -12511,7 +12511,7 @@
       "coreFormulas": [
         "Eₖₘ＝hν－W₀",
         "ν₀＝W₀⁄h",
-        "eU_c＝Eₖₘ"
+        "eU遏＝Eₖₘ"
       ],
       "coreFormulaIds": [
         "f-125",
@@ -12604,7 +12604,7 @@
       "category": "原子核模型",
       "description": "半衰期衰变规律 α β 衰变方程",
       "coreFormulas": [
-        "N＝N₀（½）ᵗ⁄ᵀ",
+        "N＝N₀（(1⁄2)）ᵗ⁄ᵀ",
         "反应前后电荷数总和相等"
       ],
       "coreFormulaIds": [
@@ -12696,7 +12696,7 @@
       "category": "热学模型",
       "description": "分子力势能随距离变化平衡位置最小势能",
       "coreFormulas": [
-        "Eₖ̄＝½mv̄² 统计平均"
+        "Eₖ̄＝(1⁄2)mv̄² 统计平均"
       ],
       "coreFormulaIds": [
         "f-112"
@@ -12867,8 +12867,8 @@
       "category": "交流模型",
       "description": "感抗容抗随频率变化通阻特性",
       "coreFormulas": [
-        "X_L＝2πfL",
-        "X_C＝1⁄（2πfC）"
+        "X感＝2πfL",
+        "X容＝1⁄（2πfC）"
       ],
       "coreFormulaIds": [
         "f-107",
@@ -12929,7 +12929,7 @@
         {
           "name": "外场强",
           "symbol": "E",
-          "unit": "kV·m⁻¹",
+          "unit": "kV⁄m",
           "min": 1,
           "max": 200,
           "default": 50
@@ -13197,7 +13197,7 @@
       "category": "磁场模型",
       "description": "载流子偏转霍尔电压测磁场判载流子",
       "coreFormulas": [
-        "U_H＝IB⁄（nqd）"
+        "U霍＝IB⁄（nqd）"
       ],
       "coreFormulaIds": [
         "f-144"
@@ -13325,7 +13325,7 @@
       "category": "波动模型",
       "description": "相对运动接收频率变化测速测星系",
       "coreFormulas": [
-        "f′＝f（v＋v₀）⁄（v－v_s）"
+        "f′＝f（v＋v₀）⁄（v－v源）"
       ],
       "coreFormulaIds": [
         "f-138"
@@ -14009,8 +14009,8 @@
       "category": "能量模型",
       "description": "合力功动能重力功势能其他力功机械能摩擦生热",
       "coreFormulas": [
-        "W合＝½mv²－½mv₀²",
-        "½mv₁²＋mgh₁＝½mv₂²＋mgh₂",
+        "W合＝(1⁄2)mv²－(1⁄2)mv₀²",
+        "(1⁄2)mv₁²＋mgh₁＝(1⁄2)mv₂²＋mgh₂",
         "Q＝f·Δx相对"
       ],
       "coreFormulaIds": [
@@ -14318,7 +14318,7 @@
     {
       "id": "f-005",
       "name": "匀变速位移公式",
-      "expression": "x＝v₀t＋½at²",
+      "expression": "x＝v₀t＋(1⁄2)at²",
       "conditions": "加速度恒定",
       "variables": "x 位移，v₀ 初速度，a 加速度，t 时间",
       "chapterId": "b1c2"
@@ -14334,7 +14334,7 @@
     {
       "id": "f-007",
       "name": "平均速度求位移",
-      "expression": "x＝½（v₀＋v）t",
+      "expression": "x＝(1⁄2)（v₀＋v）t",
       "conditions": "匀变速直线运动",
       "variables": "x 位移，v₀ 初速度，v 末速度，t 时间",
       "chapterId": "b1c2"
@@ -14342,7 +14342,7 @@
     {
       "id": "f-008",
       "name": "中间时刻速度",
-      "expression": "vₜ⁄₂＝½（v₀＋v）",
+      "expression": "vₜ⁄₂＝(1⁄2)（v₀＋v）",
       "conditions": "匀变速直线运动",
       "variables": "vₜ⁄₂ 中间时刻瞬时速度",
       "chapterId": "b1c2"
@@ -14366,7 +14366,7 @@
     {
       "id": "f-011",
       "name": "自由落体高度",
-      "expression": "h＝½gt²",
+      "expression": "h＝(1⁄2)gt²",
       "conditions": "初速为零、只受重力",
       "variables": "h 下落高度，g 重力加速度，t 时间",
       "chapterId": "b1c2"
@@ -14382,7 +14382,7 @@
     {
       "id": "f-013",
       "name": "竖直上抛高度",
-      "expression": "h＝v₀t－½gt²",
+      "expression": "h＝v₀t－(1⁄2)gt²",
       "conditions": "只受重力，向上为正",
       "variables": "h 高度，v₀ 初速度，t 时间",
       "chapterId": "b1c2"
@@ -14470,7 +14470,7 @@
     {
       "id": "f-024",
       "name": "平抛竖直位移",
-      "expression": "y＝½gt²",
+      "expression": "y＝(1⁄2)gt²",
       "conditions": "平抛运动竖直方向",
       "variables": "y 竖直位移，g 重力加速度，t 时间",
       "chapterId": "b2c1"
@@ -14622,7 +14622,7 @@
     {
       "id": "f-043",
       "name": "动能",
-      "expression": "Eₖ＝½mv²",
+      "expression": "Eₖ＝(1⁄2)mv²",
       "conditions": "宏观低速",
       "variables": "Eₖ 动能，m 质量，v 速率",
       "chapterId": "b2c4"
@@ -14630,7 +14630,7 @@
     {
       "id": "f-044",
       "name": "动能定理",
-      "expression": "W合＝½mv²－½mv₀²",
+      "expression": "W合＝(1⁄2)mv²－(1⁄2)mv₀²",
       "conditions": "合外力做功",
       "variables": "W合 合外力功，v 末速率，v₀ 初速率",
       "chapterId": "b2c4"
@@ -14646,15 +14646,15 @@
     {
       "id": "f-046",
       "name": "重力做功",
-      "expression": "W_G＝mgh₁－mgh₂",
+      "expression": "WG＝mgh₁－mgh₂",
       "conditions": "只与初末高度有关",
-      "variables": "W_G 重力功，h₁ 初高度，h₂ 末高度",
+      "variables": "WG 重力功，h₁ 初高度，h₂ 末高度",
       "chapterId": "b2c4"
     },
     {
       "id": "f-047",
       "name": "弹性势能",
-      "expression": "Eₚ＝½kx²",
+      "expression": "Eₚ＝(1⁄2)kx²",
       "conditions": "弹性限度内，以原长为零点",
       "variables": "Eₚ 弹性势能，k 劲度系数，x 形变量",
       "chapterId": "b2c4"
@@ -14662,7 +14662,7 @@
     {
       "id": "f-048",
       "name": "机械能守恒",
-      "expression": "½mv₁²＋mgh₁＝½mv₂²＋mgh₂",
+      "expression": "(1⁄2)mv₁²＋mgh₁＝(1⁄2)mv₂²＋mgh₂",
       "conditions": "只有重力或弹力做功",
       "variables": "v₁ 与 v₂ 速率，h₁ 与 h₂ 高度",
       "chapterId": "b2c4"
@@ -15126,17 +15126,17 @@
     {
       "id": "f-106",
       "name": "电容感抗容抗",
-      "expression": "X_C＝1⁄（2πfC）",
+      "expression": "X容＝1⁄（2πfC）",
       "conditions": "电容器对交流电的阻碍",
-      "variables": "X_C 容抗，f 频率，C 电容",
+      "variables": "X容 容抗，f 频率，C 电容",
       "chapterId": "x2c3"
     },
     {
       "id": "f-107",
       "name": "电感感抗",
-      "expression": "X_L＝2πfL",
+      "expression": "X感＝2πfL",
       "conditions": "电感线圈对交流电的阻碍",
-      "variables": "X_L 感抗，f 频率，L 自感系数",
+      "variables": "X感 感抗，f 频率，L 自感系数",
       "chapterId": "x2c3"
     },
     {
@@ -15174,8 +15174,8 @@
     {
       "id": "f-112",
       "name": "分子平均动能",
-      "expression": "Eₖ̄＝½mv̄² 统计平均",
-      "conditions": "温度是分子平均动能标志",
+      "expression": "Eₖ̄＝(1⁄2)mv̄²",
+      "conditions": "温度是分子平均动能的标志，表达式为统计平均",
       "variables": "Eₖ̄ 平均动能，m 分子质量",
       "chapterId": "x3c1"
     },
@@ -15294,9 +15294,9 @@
     {
       "id": "f-127",
       "name": "遏止电压关系",
-      "expression": "eU_c＝Eₖₘ",
+      "expression": "eU遏＝Eₖₘ",
       "conditions": "光电管遏止电压",
-      "variables": "e 元电荷，U_c 遏止电压，Eₖₘ 最大初动能",
+      "variables": "e 元电荷，U遏 遏止电压，Eₖₘ 最大初动能",
       "chapterId": "x3c4"
     },
     {
@@ -15350,15 +15350,15 @@
     {
       "id": "f-134",
       "name": "半衰期衰变规律",
-      "expression": "N＝N₀（½）ᵗ⁄ᵀ",
+      "expression": "N＝N₀(1⁄2)ⁿ，n＝t⁄T",
       "conditions": "放射性衰变统计规律",
-      "variables": "N 剩余核数，N₀ 初始核数，T 半衰期",
+      "variables": "N 剩余核数，N₀ 初始核数，T 半衰期，n 半衰期个数",
       "chapterId": "x3c5"
     },
     {
       "id": "f-135",
       "name": "结合能",
-      "expression": "ΔE＝（Zm_p＋Nm_n－m核）c²",
+      "expression": "ΔE＝（Zmₚ＋Nmₙ－m核）c²",
       "conditions": "原子核结合能",
       "variables": "ΔE 结合能，Z 质子数，N 中子数",
       "chapterId": "x3c5"
@@ -15382,7 +15382,7 @@
     {
       "id": "f-138",
       "name": "多普勒效应近似",
-      "expression": "f′＝f（v＋v₀）⁄（v－v_s）",
+      "expression": "f′＝f（v＋v₀）⁄（v－v源）",
       "conditions": "声源与观察者相向运动",
       "variables": "f′ 接收频率，f 声源频率，v 声速",
       "chapterId": "x1c3"
@@ -15430,9 +15430,9 @@
     {
       "id": "f-144",
       "name": "霍尔电压",
-      "expression": "U_H＝IB⁄（nqd）",
+      "expression": "U霍＝IB⁄（nqd）",
       "conditions": "霍尔效应薄片厚度为 d",
-      "variables": "U_H 霍尔电压，I 电流，B 磁感应强度",
+      "variables": "U霍 霍尔电压，I 电流，B 磁感应强度",
       "chapterId": "x2c1"
     },
     {
@@ -15454,7 +15454,7 @@
     {
       "id": "f-147",
       "name": "电容器储能",
-      "expression": "E＝½CU²＝½QU",
+      "expression": "E＝(1⁄2)CU²＝(1⁄2)QU",
       "conditions": "电容器充电储能",
       "variables": "E 电场能，C 电容，U 电压，Q 电荷量",
       "chapterId": "b3c2"
@@ -15462,7 +15462,7 @@
     {
       "id": "f-148",
       "name": "带电粒子电场加速",
-      "expression": "qU＝½mv²－½mv₀²",
+      "expression": "qU＝(1⁄2)mv²－(1⁄2)mv₀²",
       "conditions": "电场力做功加速",
       "variables": "q 电荷量，U 电压，v 末速率",
       "chapterId": "b3c2"
@@ -15510,7 +15510,7 @@
     {
       "id": "f-154",
       "name": "弹簧振子能量",
-      "expression": "E＝½kA²",
+      "expression": "E＝(1⁄2)kA²",
       "conditions": "简谐运动总机械能",
       "variables": "E 总能量，k 劲度系数，A 振幅",
       "chapterId": "x1c2"
@@ -15607,14 +15607,14 @@
     },
     {
       "name": "质子质量",
-      "symbol": "m_p",
+      "symbol": "mₚ",
       "value": "1.6726219×10⁻²⁷",
       "unit": "kg",
       "note": "高中取 1.67×10⁻²⁷ kg"
     },
     {
       "name": "中子质量",
-      "symbol": "m_n",
+      "symbol": "mₙ",
       "value": "1.6749275×10⁻²⁷",
       "unit": "kg",
       "note": "高中取 1.67×10⁻²⁷ kg"
@@ -15628,7 +15628,7 @@
     },
     {
       "name": "玻尔兹曼常量",
-      "symbol": "k_B",
+      "symbol": "kB",
       "value": "1.380649×10⁻²³",
       "unit": "J·K⁻¹",
       "note": "定义值"
@@ -15707,7 +15707,7 @@
       "name": "真空介电常数",
       "symbol": "ε₀",
       "value": "8.8541878×10⁻¹²",
-      "unit": "C²·N⁻¹·m⁻²",
+      "unit": "C²⁄N⁄m²",
       "note": "与静电力常量关系 k＝1⁄（4πε₀）"
     },
     {

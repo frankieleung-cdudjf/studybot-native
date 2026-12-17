@@ -76,9 +76,7 @@ struct ExperimentRow: View {
                             .font(.caption).foregroundStyle(Theme.amber)
                     }
                 }
-                Text(experiment.summary)
-                    .font(.subheadline).foregroundStyle(.secondary)
-                    .lineLimit(2)
+                PhysRichText(experiment.summary, fontSize: 15, color: .secondary, maxLines: 2)
                 HStack(spacing: 6) {
                     TagPill(text: experiment.category,
                             color: Theme.categoryColor(experiment.category))
@@ -135,7 +133,7 @@ struct ExperimentDetailView: View {
                 if !experiment.principle.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: "实验原理", color: Theme.accent)
-                        Text(experiment.principle).font(.body)
+                        PhysRichText(experiment.principle, fontSize: 17)
                     }
                     .physCard()
                 }
@@ -187,8 +185,7 @@ struct ExperimentDetailView: View {
             }
             Text(experiment.title).font(.title2.weight(.bold))
             if !experiment.summary.isEmpty {
-                Text(experiment.summary)
-                    .font(.subheadline).foregroundStyle(.secondary)
+                PhysRichText(experiment.summary, fontSize: 15, color: .secondary)
             }
         }
     }
@@ -211,7 +208,7 @@ struct ExperimentDetailView: View {
                         Circle().fill(color).frame(width: 7, height: 7)
                             .padding(.top, 7)
                     }
-                    Text(item).font(.subheadline)
+                    PhysRichText(item, fontSize: 15)
                     Spacer(minLength: 0)
                 }
             }

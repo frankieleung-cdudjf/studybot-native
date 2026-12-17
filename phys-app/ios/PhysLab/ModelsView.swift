@@ -74,9 +74,7 @@ struct ModelRow: View {
                             .font(.caption).foregroundStyle(Theme.amber)
                     }
                 }
-                Text(model.summary)
-                    .font(.subheadline).foregroundStyle(.secondary)
-                    .lineLimit(2)
+                PhysRichText(model.summary, fontSize: 15, color: .secondary, maxLines: 2)
                 HStack(spacing: 6) {
                     TagPill(text: model.category,
                             color: Theme.categoryColor(model.category))
@@ -112,15 +110,14 @@ struct ModelDetailView: View {
                     }
                     Text(model.title).font(.title2.weight(.bold))
                     if !model.summary.isEmpty {
-                        Text(model.summary)
-                            .font(.subheadline).foregroundStyle(.secondary)
+                        PhysRichText(model.summary, fontSize: 15, color: .secondary)
                     }
                 }
                 PhysStageView(sceneKind: model.sceneKind, title: model.title)
                 if !model.principle.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: "模型原理", color: Theme.accent)
-                        Text(model.principle).font(.body)
+                        PhysRichText(model.principle, fontSize: 17)
                     }
                     .physCard()
                 }
@@ -178,7 +175,7 @@ struct ModelDetailView: View {
             ForEach(Array(items.enumerated()), id: \.offset) { _, item in
                 HStack(alignment: .top, spacing: 10) {
                     Circle().fill(color).frame(width: 7, height: 7).padding(.top, 7)
-                    Text(item).font(.subheadline)
+                    PhysRichText(item, fontSize: 15)
                     Spacer(minLength: 0)
                 }
             }

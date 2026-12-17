@@ -355,11 +355,7 @@ struct PhysDiyView: View {
                                     .font(.subheadline.bold())
                                     .foregroundStyle(.primary)
                                     .multilineTextAlignment(.leading)
-                                Text(exp.goal)
-                                    .font(.caption)
-                                    .foregroundStyle(.secondary)
-                                    .lineLimit(2)
-                                    .multilineTextAlignment(.leading)
+                                PhysRichText(exp.goal, fontSize: 12, color: .secondary, maxLines: 2)
                             }
                             .frame(width: 200, alignment: .leading)
                             .padding(12)
@@ -432,11 +428,7 @@ struct PhysDiyView: View {
                                         .foregroundStyle(.orange)
                                 }
                             }
-                            Text(exp.goal)
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                                .lineLimit(2)
-                                .multilineTextAlignment(.leading)
+                            PhysRichText(exp.goal, fontSize: 12, color: .secondary, maxLines: 2)
                             Text("\(exp.slots.count) 槽位 · \(exp.conditions.count) 条件滑杆 · \(exp.reveal.count) 揭晓问题")
                                 .font(.caption2)
                                 .foregroundStyle(.secondary)
@@ -584,7 +576,7 @@ struct PhysDiyBenchView: View {
                         .foregroundStyle(.orange)
                 }
             }
-            Text(experiment.goal).font(.subheadline).foregroundStyle(.secondary)
+            PhysRichText(experiment.goal, fontSize: 15, color: .secondary)
             Label(experiment.principle, systemImage: "lightbulb.fill")
                 .font(.caption)
                 .foregroundStyle(.secondary)
@@ -647,8 +639,7 @@ struct PhysDiyBenchView: View {
                   systemImage: effectIcon(option.effect))
                 .font(.headline)
                 .foregroundStyle(.red)
-            Text("「\(option.label)」——\(option.consequence)")
-                .font(.subheadline)
+            PhysRichText("「\(option.label)」——\(option.consequence)", fontSize: 15)
             Button {
                 consequenceTick += 1
                 PhysHaptics.tap()
@@ -657,9 +648,7 @@ struct PhysDiyBenchView: View {
                     .font(.subheadline.bold())
             }
             if showHintSlotIds.contains(slot.id) {
-                Text(option.correctionHint)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                PhysRichText(option.correctionHint, fontSize: 15, color: .secondary)
             } else {
                 Button("看纠错提示") {
                     withAnimation { _ = showHintSlotIds.insert(slot.id) }
@@ -683,7 +672,7 @@ struct PhysDiyBenchView: View {
         VStack(alignment: .leading, spacing: 6) {
             Label("搭建成功", systemImage: "checkmark.seal.fill")
                 .font(.headline).foregroundStyle(.green)
-            Text(experiment.successText).font(.subheadline)
+            PhysRichText(experiment.successText, fontSize: 15)
             Text("现在拖动下方条件滑杆，看读数如何联动；再切到微观/场视角看本质。")
                 .font(.caption).foregroundStyle(.secondary)
         }
@@ -708,8 +697,7 @@ struct PhysDiyBenchView: View {
                         .foregroundStyle(selected.correct ? .green : .red)
                 }
             }
-            Text(slot.prompt)
-                .font(.caption).foregroundStyle(.secondary)
+            PhysRichText(slot.prompt, fontSize: 12, color: .secondary)
             Text("点选器材，或把器材卡上拖吸附到台面槽位。")
                 .font(.caption2).foregroundStyle(.tertiary)
             LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())],
@@ -720,8 +708,7 @@ struct PhysDiyBenchView: View {
                 }
             }
             if let selected, selected.correct {
-                Text(selected.consequence)
-                    .font(.caption).foregroundStyle(.green)
+                PhysRichText(selected.consequence, fontSize: 12, color: .green)
             }
         }
         .padding(12)
@@ -790,16 +777,14 @@ struct PhysDiyBenchView: View {
                 in: cond.min...cond.max,
                 step: max(cond.step, 0.0001))
             HStack(alignment: .firstTextBaseline) {
-                Text(cond.readout.formulaText)
-                    .font(.caption).foregroundStyle(.secondary)
+                PhysRichText(cond.readout.formulaText, fontSize: 12, color: .secondary)
                 Spacer()
                 Text("\(cond.readout.label) \(format(readout)) \(cond.readout.unit)")
                     .font(.headline.monospacedDigit())
                     .foregroundStyle(Color.accentColor)
                     .contentTransition(.numericText())
             }
-            Text(cond.readout.note)
-                .font(.caption2).foregroundStyle(.tertiary)
+            PhysRichText(cond.readout.note, fontSize: 11, color: .secondary)
         }
     }
 
@@ -811,8 +796,7 @@ struct PhysDiyBenchView: View {
                   systemImage: experiment.microView.kind == "field"
                     ? "waveform.path" : "atom")
                 .font(.headline)
-            Text(experiment.microView.description)
-                .font(.subheadline).foregroundStyle(.secondary)
+            PhysRichText(experiment.microView.description, fontSize: 15, color: .secondary)
             ForEach(experiment.microView.entities) { entity in
                 HStack(alignment: .top, spacing: 10) {
                     Circle().fill(entity.color)
@@ -821,13 +805,10 @@ struct PhysDiyBenchView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("\(entity.label) · \(entity.role)")
                             .font(.subheadline.bold())
-                        Text(entity.note)
-                            .font(.caption).foregroundStyle(.secondary)
+                        PhysRichText(entity.note, fontSize: 12, color: .secondary)
                     }
                     Spacer()
-                    Text(entity.trajectory)
-                        .font(.caption2.monospaced())
-                        .foregroundStyle(.tertiary)
+                    PhysRichText(entity.trajectory, fontSize: 11, color: .secondary)
                 }
             }
             Button(microMode ? "切回宏观台面" : "推近到微观/场视角") {
@@ -860,10 +841,7 @@ struct PhysDiyBenchView: View {
                         PhysHaptics.tap()
                     } label: {
                         HStack {
-                            Text(pair.element.q)
-                                .font(.subheadline.bold())
-                                .foregroundStyle(.primary)
-                                .multilineTextAlignment(.leading)
+                            PhysRichText(pair.element.q, fontSize: 15, weight: .bold)
                             Spacer()
                             Image(systemName: revealed.contains(pair.offset)
                                   ? "eye.fill" : "eye.slash.fill")
@@ -872,9 +850,7 @@ struct PhysDiyBenchView: View {
                     }
                     .buttonStyle(.plain)
                     if revealed.contains(pair.offset) {
-                        Text(pair.element.a)
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
+                        PhysRichText(pair.element.a, fontSize: 15, color: .secondary)
                             .transition(.opacity.combined(with: .move(edge: .top)))
                     }
                 }
