@@ -118,9 +118,25 @@ def main():
           [f"{k}: {s[:100]}" for f, k, s in vis if dunhao.search(s)]
           + [f"{k}: {s[:100]}" for f, k, s in vis
              if re.search(r"\([A-Za-z][ᵢ0-9_]*、[A-Za-z]\)", s)])
-    check("插值内数学减号运算符（Swift 编译错误）",
-          [f"{f}: {t[:80]}" for f, t in vis_lits
-           if re.search(r"\\\([^)]*−", t)])
+    interp_bad = []
+    for swift in sorted(glob.glob(os.path.join(ROOT, "math-app/ios/MathLab/*.swift"))):
+        for line in open(swift, encoding="utf-8").read().split("\n"):
+            i = 0
+            while i < len(line):
+                if line[i:i + 2] == "\\(":
+                    depth, j = 1, i + 2
+                    while j < len(line) and depth:
+                        if line[j] == "(":
+                            depth += 1
+                        elif line[j] == ")":
+                            depth -= 1
+                        j += 1
+                    if "−" in line[i + 2:j - 1]:
+                        interp_bad.append(f"{os.path.basename(swift)}: {line[:80]}")
+                    i = j
+                else:
+                    i += 1
+    check("插值内数学减号运算符（Swift 编译错误）", interp_bad)
     jargon = re.compile(
         r"PBR|MSAA|\bfps\b|JSON|未注册|冒充|回退|真 ?3D|专属场景"
         r"|math-data|逐件建模|占位|TODO|未实现|假 ?3D|程序化|着色器"

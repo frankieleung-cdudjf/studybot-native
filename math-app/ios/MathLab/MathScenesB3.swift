@@ -359,7 +359,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let n = Int(SB.clamp(p.a.rounded(), 1, 30))
-                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 − p.b)))",
+                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 - p.b)))",
                         "二项放回独立，超几何不放回"]
             })
         d["prob-normal"] = SceneSpec(
@@ -617,7 +617,7 @@ extension MathScenesB {
                                           hex: Math3D.roseHex))
                 root.addChildNode(SB.line(Vec3(x, 0.85, 0), Vec3(1, 0, 0),
                                           hex: Math3D.amberHex))
-                root.addChildNode(SB.value("距离和=\(fmt(abs(x + 2) + abs(x − 1)))",
+                root.addChildNode(SB.value("距离和=\(fmt(abs(x + 2) + abs(x - 1)))",
                                            Vec3(0, 2.4, 0), o))
                 _ = c
                 return root
@@ -1712,7 +1712,7 @@ extension MathScenesB {
             },
             readouts: { p in
                 let n = Int(SB.clamp(p.a.rounded(), 1, 20))
-                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 − p.b)))",
+                return ["n = \(n)，p = \(fmt(p.b))，E = \(fmt(Double(n) * p.b))，D = \(fmt(Double(n) * p.b * (1 - p.b)))",
                         "二项分布：独立重复、每次概率不变"]
             })
         d["mk-hypergeometric"] = SceneSpec(
