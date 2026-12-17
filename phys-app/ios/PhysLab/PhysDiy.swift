@@ -1074,7 +1074,7 @@ final class PhysBenchCoordinator: NSObject,
 
     private var yaw = 0.42
     private var pitch = 0.44
-    private var distance = 8.4
+    private var distance = 9.3
     private var target = SCNVector3(0, -0.75, 0)
     private var yawVel = 0.0
     private var pitchVel = 0.0
@@ -1163,7 +1163,7 @@ final class PhysBenchCoordinator: NSObject,
     }
 
     @objc private func handleDoubleTap(_ gr: UITapGestureRecognizer) {
-        yaw = 0.42; pitch = 0.44; distance = 8.4
+        yaw = 0.42; pitch = 0.44; distance = 9.3
         target = SCNVector3(0, -0.75, 0)
         placeCamera()
     }
