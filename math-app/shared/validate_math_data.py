@@ -26,11 +26,21 @@ slash = [(p, s[:100]) for p, s in strings(d)
                                          "/checkpointRef", "/topicRef", "/paperId", "/questionId"))]
 if slash:
     errors.append(f"斜线残留 {len(slash)} 处: {slash[:6]}")
+# 线E硬指标：用户可见 $ = 0，只许 \\frac / \\sqrt 两种渲染标记，
+# 上下标已转 Unicode，不许 ^ _ 残留
 for p, s in strings(d):
     if p.endswith(("/svg", "/figureSvg")):
         continue
-    if s.count("$") % 2:
-        errors.append(f"$ 不配平 {p}: {s[:80]}")
+    if "$" in s:
+        errors.append(f"$ 残留 {p}: {s[:80]}")
+        break
+    bad_cmd = [c for c in re.findall(r"\\([a-zA-Z]+)", s)
+               if c not in ("frac", "sqrt")]
+    if bad_cmd:
+        errors.append(f"LaTeX 命令残留 {bad_cmd[:3]} {p}: {s[:80]}")
+        break
+    if "^" in s or "_" in s:
+        errors.append(f"上下标残留 {p}: {s[:80]}")
         break
 
 # 考点 463 五段式逐个
@@ -64,26 +74,43 @@ for f in d["formulas"]:
 
 # 例题 300+ 真相关
 sp_ids = {sp["id"] for sp in subs}
-if len(d["examples"]) < 300:
-    errors.append(f"例题 {len(d['examples'])} < 300")
+if len(d["examples"]) < 900:
+    errors.append(f"例题 {len(d['examples'])} < 900")
 stems = set()
 for ex in d["examples"]:
     if len(ex["options"]) != 4 or len(set(ex["options"])) != 4 or not (0 <= ex["answerIndex"] < 4):
         errors.append(f"例题选项/答案异常 {ex['id']}")
+    idx = ex.get("answerIndices") or []
+    if not idx or any(not (0 <= i < 4) for i in idx) \
+            or len(set(idx)) != len(idx) or idx[0] != ex["answerIndex"]:
+        errors.append(f"例题多选答案下标异常 {ex['id']}")
     if not ex["explanation"] or not ex["checkpointTags"]:
         errors.append(f"例题缺解析/标签 {ex['id']}")
-    if ex["source"]["kind"] not in ("题库匹配", "原创"):
-        errors.append(f"例题来源未标注 {ex['id']}")
-    if ex["source"]["kind"] == "题库匹配" and not ex["source"]["questionId"]:
+    if ex["source"]["kind"] not in ("高考真题", "原创", "模拟题"):
+        errors.append(f"例题来源未标注 {ex['id']}: {ex['source']['kind']}")
+    if ex["source"]["kind"] in ("高考真题", "模拟题") \
+            and not ex["source"]["questionId"]:
         errors.append(f"例题题库匹配无题号 {ex['id']}")
     if re.search(r"如图|下图|图中|图示", ex["stem"]) and not ex["figureSvg"]:
         errors.append(f"例题题图缺失 {ex['id']}")
     if "提交" not in ex["revealPolicy"]:
         errors.append(f"例题揭晓策略缺失 {ex['id']}")
-    key = re.sub(r"\s+", "", ex["stem"])[:80]
+    key = re.sub(r"[\s，。；：、,.!?？()（）]+", "", ex["stem"]) \
+        + "|" + "|".join(sorted(ex["options"]))
     if key in stems:
-        errors.append(f"例题题干重复 {ex['id']}")
+        errors.append(f"例题真重复 {ex['id']}")
     stems.add(key)
+# 考点覆盖：463 二级考点每考点至少一题（标签或主考点）
+covered = set()
+for ex in d["examples"]:
+    if ex["checkpointRef"] in sp_ids:
+        covered.add(ex["checkpointRef"])
+    for t in ex["checkpointTags"]:
+        for sp in subs:
+            if sp["name"] == t:
+                covered.add(sp["id"])
+if len(covered) != 463:
+    errors.append(f"例题考点覆盖 {len(covered)} != 463")
 
 # 考场解析 240+ / 计算工具 18+
 if len(d["examAnalysis"]) < 240:
@@ -106,9 +133,18 @@ for s in d["searchIndex"]:
         break
 def search(q):
     return [s for s in d["searchIndex"] if q in s["title"] or q in s["keywords"] or q in s["aliases"].split()]
-for q in ["外接球", "离心率", "隐零点", "二面角", "正弦型", "裂项", "e", "ω", "Δ", "sin"]:
+for q in ["导数", "导函数", "切线", "单调性", "极值", "隐零点", "函数",
+          "圆锥", "外接球", "内切球", "二面角", "数列", "概率", "向量",
+          "三角", "不等式", "复数", "集合", "统计", "立体几何",
+          "离心率", "正弦型", "裂项", "e", "ω", "Δ", "sin"]:
     if not search(q):
         errors.append(f"搜索无结果 {q}")
+# 导数同义词必须能搜到考点、模型专题与例题三类
+for q in ["导数", "导函数", "切线", "极值", "隐零点"]:
+    types = {s["type"] for s in search(q)}
+    for need in ["考点", "模型专题", "例题"]:
+        if need not in types:
+            errors.append(f"搜索 {q} 缺 {need} 类结果")
 
 # 计数一致
 c = d["counts"]
@@ -117,7 +153,8 @@ actual = {"formulas": len(d["formulas"]), "examples": len(d["examples"]),
           "searchIndex": len(d["searchIndex"]), "checkpointModules": len(flat),
           "checkpointSubPoints": len(subs),
           "examplesWithFigure": sum(1 for e in d["examples"] if e["figureSvg"]),
-          "examplesBankMatched": sum(1 for e in d["examples"] if e["source"]["kind"] == "题库匹配")}
+          "examplesBankMatched": sum(1 for e in d["examples"]
+                                     if e["source"]["kind"] in ("高考真题", "模拟题"))}
 for k, v in actual.items():
     if c.get(k) != v:
         errors.append(f"计数不符 {k}: counts={c.get(k)} actual={v}")
@@ -127,7 +164,26 @@ if dup:
     errors.append(f"id 重复 {dup[:10]}")
 
 print("counts:", json.dumps(actual, ensure_ascii=False))
-print("search hits:", {q: len(search(q)) for q in ["外接球", "离心率", "隐零点", "二面角", "正弦型", "裂项", "e", "ω", "Δ", "sin"]})
+print("search hits:", {q: len(search(q)) for q in
+      ["导数", "导函数", "切线", "单调性", "极值", "隐零点", "函数", "圆锥",
+       "外接球", "内切球", "二面角", "数列", "概率"]})
+for sp in subs:
+    ids = sp.get("practiceExampleIds") or []
+    cnt = sp.get("practiceSourceCounts") or {}
+    if not ids:
+        errors.append(f"考点无练习题 {sp['id']}")
+        break
+    if cnt.get("total") != len(ids) or \
+            cnt.get("高考真题", 0) + cnt.get("原创", 0) \
+            + cnt.get("模拟题", 0) != len(ids):
+        errors.append(f"考点练习来源计数不自洽 {sp['id']}")
+        break
+print("source kinds:", {k: sum(1 for e in d["examples"]
+                               if e["source"]["kind"] == k)
+                        for k in ["高考真题", "原创", "模拟题"]})
+print("example coverage:", len(covered), "/ 463",
+      "multi:", sum(1 for e in d["examples"]
+                    if len(e.get("answerIndices") or []) > 1))
 print("example checkpointRef hit:", sum(1 for e in d["examples"] if e["checkpointRef"] in sp_ids), "/", len(d["examples"]))
 print("file bytes:", len(raw.encode("utf-8")))
 if errors:

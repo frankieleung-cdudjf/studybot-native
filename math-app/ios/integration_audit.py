@@ -53,11 +53,20 @@ def main():
     counts = data.get("counts", {})
     print("counts:", counts)
     expect = {"checkpointSubPoints": 463, "formulas": 127,
-              "examples": 336, "examAnalysis": 386, "calculators": 28,
-              "searchIndex": 1245}
+              "examAnalysis": 386, "calculators": 28}
     for key, want in expect.items():
         if counts.get(key) != want:
             failures.append(f"count {key}={counts.get(key)} want {want}")
+    # 线E题库扩充后例题/搜索为下限指标（940 例题、2185 索引量级）
+    if counts.get("examples", 0) < 900:
+        failures.append(f"count examples={counts.get('examples')} want >=900")
+    if counts.get("searchIndex", 0) < 2000:
+        failures.append(
+            f"count searchIndex={counts.get('searchIndex')} want >=2000")
+    if counts.get("exampleCheckpointCoverage") != 463:
+        failures.append("example checkpoint coverage != 463")
+    if "$" in raw:
+        failures.append("dollar residue in data")
 
     conic = 1 + len(data["conicSections"]["curves"]) \
         + len(data["conicSections"]["topics"])

@@ -371,8 +371,8 @@ enum Catalog {
         let q = query.trimmingCharacters(in: .whitespaces).lowercased()
         if q.isEmpty { return models }
         return models.filter {
-            $0.title.lowercased().contains(q) || $0.subtitle.contains(q)
-                || $0.keywords.contains(q) || $0.category.contains(q)
+            MathSearch.matches($0.title + " " + $0.subtitle + " "
+                               + $0.keywords + " " + $0.category, query: q)
         }
     }
 

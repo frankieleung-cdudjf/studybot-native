@@ -418,12 +418,19 @@ struct MathExample: Decodable, Identifiable, Hashable {
     var checkpointTags: [String] = []
     var figureSvg: String = ""
     var sourceKind: String = ""
+    var answerIndices: [Int] = []
 
     enum CodingKeys: String, CodingKey {
         case id, type, moduleRef, stem, options, answerIndex, explanation
-        case checkpointTags, figureSvg, source
+        case checkpointTags, figureSvg, source, answerIndices
     }
-    struct Source: Decodable { var kind: String = "" }
+    struct Source: Decodable {
+        var kind: String = ""
+        var year: Int?
+        var province: String = ""
+    }
+    var sourceLabel: String = ""
+
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -437,12 +444,23 @@ struct MathExample: Decodable, Identifiable, Hashable {
         checkpointTags = decodeFlexStrings(c, .checkpointTags)
         figureSvg = (try? c.decodeIfPresent(String.self, forKey: .figureSvg)) ?? nil ?? ""
         sourceKind = ((try? c.decodeIfPresent(Source.self, forKey: .source)) ?? nil)?.kind ?? ""
+        if let src = (try? c.decodeIfPresent(Source.self, forKey: .source)) ?? nil {
+            let parts = [src.kind,
+                         src.year.map { String($0) } ?? "",
+                         src.province].filter { !$0.isEmpty }
+            sourceLabel = parts.joined(separator: " · ")
+        }
+        answerIndices = (try? c.decodeIfPresent([Int].self, forKey: .answerIndices)) ?? nil ?? []
+        if answerIndices.isEmpty && answerIndex >= 0 {
+            answerIndices = [answerIndex]
+        }
     }
 
     /// 可安全点选判分的题：题干非空、选项>=2、答案下标在范围内
     var isUsableChoice: Bool {
         !id.isEmpty && !stem.isEmpty && options.count >= 2
-            && answerIndex >= 0 && answerIndex < options.count
+            && !answerIndices.isEmpty
+            && answerIndices.allSatisfy { $0 >= 0 && $0 < options.count }
     }
 }
 
@@ -581,8 +599,8 @@ enum MathDataStore {
         let q = query.trimmingCharacters(in: .whitespaces).lowercased()
         guard !q.isEmpty else { return [] }
         return ((lab?.allTopics ?? []) + extraTopics).filter {
-            $0.title.lowercased().contains(q) || $0.subtitle.contains(q)
-                || $0.keywords.contains(q)
+            MathSearch.matches($0.title + " " + $0.subtitle + " "
+                               + $0.keywords, query: q)
         }
     }
 
@@ -593,10 +611,9 @@ enum MathDataStore {
         return mustKnowGroups.flatMap { group in
             group.topics
                 .filter {
-                    $0.title.lowercased().contains(q)
-                        || $0.subtitle.contains(q)
-                        || $0.keywords.contains(q)
-                        || group.title.contains(q)
+                    MathSearch.matches($0.title + " " + $0.subtitle + " "
+                                       + $0.keywords + " " + group.title,
+                                       query: q)
                 }
                 .map { MustKnowHit(groupTitle: group.title, topic: $0) }
         }
@@ -615,10 +632,21 @@ enum MathDataStore {
                 moduleTitle: topic(id: example.moduleRef)?.title
                     ?? MathContentStore.subPoint(id: example.moduleRef)?.moduleName ?? "",
                 figureSvg: example.figureSvg,
-                sourceKind: example.sourceKind)
+                sourceKind: example.sourceKind,
+                sourceLabel: example.sourceLabel,
+                answerIndices: example.answerIndices,
+                searchText: example.stem + " "
+                    + example.checkpointTags.joined(separator: " ") + " "
+                    + (MathContentStore.subPoint(id: example.moduleRef)
+                        .map { $0.moduleName + " " + $0.keywords } ?? ""))
         }
         return converted.isEmpty ? ContentData.questions : converted
     }
+
+    /// 考点详情练习题按 id 取题（缓存，避免逐卡重转全题库）
+    static let questionsById: [String: QuizQuestion] =
+        Dictionary(questions.map { ($0.id, $0) },
+                   uniquingKeysWith: { first, _ in first })
 
     static func questions(forModuleRef ref: String) -> [QuizQuestion] {
         let refs = exampleModuleRef
@@ -694,11 +722,12 @@ enum MathDataStore {
         var i = 0
         while i < chars.count {
             let ch = chars[i]
+            if ch == "$" { i += 1; continue }  // $ 残留永不外露
             if ch == "\\" {
                 // \frac{..}{..} 保留给 MathText（组内继续净化）
-                if match(chars, i, "\\frac{") {
+                if match(chars, i, "\\frac{") || match(chars, i, "\\dfrac{") {
                     out += "\\frac{"
-                    i += 6
+                    i += match(chars, i, "\\dfrac{") ? 7 : 6
                     let (num, afterNum) = readGroup(chars, i)
                     out += sanitize(num) + "}{"
                     i = afterNum
