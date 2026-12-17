@@ -231,7 +231,7 @@ enum SB {
                                              height: CGFloat(height)))
         node.geometry?.materials = [Math3D.glassMaterial(hex, alpha: alpha)]
         node.position = center.scn
-        if flipped { node.eulerAngles.x = Double.pi }
+        if flipped { node.eulerAngles.x = Float.pi }
         return node
     }
 

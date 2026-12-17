@@ -53,14 +53,14 @@ extension MathScenesB {
         d["trig-triangle-solve"] = SceneSpec(
             build: { p, o in
                 let root = SCNNode()
-                let angleA = SB.clamp(p.a, 12, 150) * Double.pi / 180
-                let b = SB.clamp(p.b, 1, 8) * 0.55
-                let c = SB.clamp(p.c, 1, 8) * 0.55
-                let vertexA = Vec3(-2.2, -1.5, 0)
-                let vertexB = vertexA + Vec3(c, 0, 0)
-                let vertexC = vertexA + Vec3(b * cos(angleA), b * sin(angleA), 0)
+                let angleA: Double = SB.clamp(p.a, 12, 150) * Double.pi / 180
+                let b: Double = SB.clamp(p.b, 1, 8) * 0.55
+                let c: Double = SB.clamp(p.c, 1, 8) * 0.55
+                let vertexA: Vec3 = Vec3(-2.2, -1.5, 0)
+                let vertexB: Vec3 = vertexA + Vec3(c, 0, 0)
+                let vertexC: Vec3 = vertexA + Vec3(b * cos(angleA), b * sin(angleA), 0)
                 root.addChildNode(SB.triangle(vertexA, vertexB, vertexC, o))
-                let sideA = (vertexB - vertexC).length / 0.55
+                let sideA: Double = (vertexB - vertexC).length / 0.55
                 root.addChildNode(SB.value("a≈\(fmt(sideA))",
                                            (vertexB + vertexC) * 0.5 + Vec3(0.6, 0.2, 0), o))
                 root.addChildNode(SB.label("边 c", (vertexA + vertexB) * 0.5
@@ -70,7 +70,7 @@ extension MathScenesB {
                 return root
             },
             readouts: { p in
-                let angleA = p.a * Double.pi / 180
+                let angleA: Double = p.a * Double.pi / 180
                 let sideA = sqrt(p.b * p.b + p.c * p.c
                                  - 2 * p.b * p.c * cos(angleA))
                 return ["A = \(fmt(p.a))°，b = \(fmt(p.b))，c = \(fmt(p.c))",
@@ -714,7 +714,7 @@ extension MathScenesB {
                                                              height: 0.06))
                     disc.geometry?.materials = [Math3D.glassMaterial(hex, alpha: 0.18)]
                     disc.position = Vec3(x, 0.2, -0.1).scn
-                    disc.eulerAngles.x = Double.pi / 2
+                    disc.eulerAngles.x = Float.pi / 2
                     root.addChildNode(disc)
                 }
                 root.addChildNode(SB.label("A", Vec3(-distance / 2 - 1.1, 1.6, 0), o,
