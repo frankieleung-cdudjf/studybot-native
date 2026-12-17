@@ -48,7 +48,7 @@ def main():
                 all_swift += fh.read() + "\n"
     for name in scene_files:
         with open(os.path.join(APP, name), encoding="utf-8") as fh:
-            registered += re.findall(r'^\s+"([a-z0-9\-]+)": SceneSpec\(',
+            registered += re.findall(r'^\s+d\["([a-z0-9\-]+)"\] = SceneSpec\(',
                                      fh.read(), re.M)
     want = topic_ids()
     missing = sorted(set(want) - set(registered))
