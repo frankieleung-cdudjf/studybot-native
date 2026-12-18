@@ -123,9 +123,16 @@ final class TabBarVisibility: ObservableObject {
 struct TabBarAutoHideModifier: ViewModifier {
     @EnvironmentObject private var visibility: TabBarVisibility
 
+    @ViewBuilder
     func body(content: Content) -> some View {
-        content.onScrollGeometryChange(for: CGFloat.self, of: { $0.contentOffset.y }) { _, newValue in
-            visibility.update(offsetY: newValue)
+        // onScrollGeometryChange 为 iOS 18 API；iOS 16/17 回落不随滚动收起
+        // （详情页隐藏 Tab 仍生效，功能等价，仅少滚动收起动效）。
+        if #available(iOS 18.0, macOS 15.0, *) {
+            content.onScrollGeometryChange(for: CGFloat.self, of: { $0.contentOffset.y }) { _, newValue in
+                visibility.update(offsetY: newValue)
+            }
+        } else {
+            content
         }
     }
 }
