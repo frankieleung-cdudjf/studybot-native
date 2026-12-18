@@ -5,6 +5,9 @@ import SwiftUI
 /// 公式页：分类筛选 + 搜索 + 详情（表达式/含义/变量/适用条件）。
 struct FormulasView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var category = "全部"
     @State private var query = ""
 
@@ -30,7 +33,9 @@ struct FormulasView: View {
                     EmptyStateView(icon: "function", title: "没有符合条件的公式",
                                    message: "换个分类或关键词试试。")
                 } else {
-                    LazyVStack(spacing: 12) {
+                    LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                          minimum: 360),
+                              spacing: 12) {
                         ForEach(Array(filtered.enumerated()), id: \.element.id) { i, f in
                             NavigationLink(value: f) { FormulaRow(formula: f) }
                                 .buttonStyle(PressableStyle())
@@ -40,6 +45,8 @@ struct FormulasView: View {
                     .padding(.horizontal, 16)
                 }
             }
+            .adaptivePage(regularMax: 1180, compactHorizontal: 0,
+                          regularHorizontal: 8)
             .padding(.vertical, 12)
         }
         .pageBackground()
@@ -86,17 +93,22 @@ struct FormulaRow: View {
 struct FormulaDetailView: View {
     var formula: FormulaItem
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 8) {
+                    ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 6) {
                         TagPill(text: formula.category,
                                 color: Theme.categoryColor(formula.category))
                         ForEach(formula.tags.prefix(3), id: \.self) { tag in
                             TagPill(text: tag, color: Theme.accent)
                         }
+                    }
                     }
                     Text(formula.title).font(.title2.weight(.bold))
                 }
@@ -139,7 +151,8 @@ struct FormulaDetailView: View {
                 }
                 PhysExampleSectionView(topic: formula.title)
             }
-            .padding(16)
+            .adaptivePage(regularMax: 980)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -160,6 +173,9 @@ struct FormulaDetailView: View {
 
 struct ConstantsView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var query = ""
 
     private var filtered: [ConstantItem] {
@@ -179,6 +195,9 @@ struct ConstantsView: View {
                     EmptyStateView(icon: "number.square", title: "没有找到常数",
                                    message: "换个名称或符号试试。")
                 } else {
+                    LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                          minimum: 360),
+                              spacing: 12) {
                     ForEach(Array(filtered.enumerated()), id: \.element.id) { i, c in
                         HStack(spacing: 14) {
                             Text(c.symbol)
@@ -202,9 +221,11 @@ struct ConstantsView: View {
                         .physCard(padding: 14)
                         .staggered(i)
                     }
+                    }
                 }
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -396,13 +417,17 @@ enum CalcTools {
 }
 
 struct CalculatorToolsView: View {
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 ForEach(CalcTools.groups, id: \.self) { group in
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: group)
-                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)],
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: isRegular ? 190 : 150,
+                                                               maximum: isRegular ? 280 : 220),
+                                                     spacing: 12)],
                                   spacing: 12) {
                             ForEach(CalcTools.all.filter { $0.group == group }) { tool in
                                 NavigationLink { CalcToolDetailView(tool: tool) } label: {
@@ -430,7 +455,8 @@ struct CalculatorToolsView: View {
                     }
                 }
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -440,6 +466,9 @@ struct CalculatorToolsView: View {
 
 struct CalcToolDetailView: View {
     var tool: CalcTool
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var texts: [String] = []
 
     private var values: [Double] {
@@ -470,7 +499,8 @@ struct CalcToolDetailView: View {
                             TextField("", text: binding(i))
                                 .keyboardType(.decimalPad)
                                 .multilineTextAlignment(.trailing)
-                                .padding(.horizontal, 12).padding(.vertical, 9)
+                                .padding(.horizontal, 12)
+                                .frame(minHeight: 44)
                                 .background(Theme.cardMuted,
                                             in: RoundedRectangle(cornerRadius: 10,
                                                                  style: .continuous))
@@ -496,7 +526,8 @@ struct CalcToolDetailView: View {
                 }
                 .physCard()
             }
-            .padding(16)
+            .adaptivePage(regularMax: 860)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()

@@ -3,6 +3,9 @@ import SwiftUI
 /// 模型 Tab：物理模型分类筛选 + 搜索 + 列表（斜面/圆周/天体/电场/复合场…）。
 struct ModelsView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var category = "全部"
     @State private var query = ""
 
@@ -29,7 +32,9 @@ struct ModelsView: View {
                                    title: "没有符合条件的模型",
                                    message: "换个分类或关键词试试。")
                 } else {
-                    LazyVStack(spacing: 12) {
+                    LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                          minimum: 360),
+                              spacing: 12) {
                         ForEach(Array(filtered.enumerated()), id: \.element.id) { i, m in
                             NavigationLink(value: m) { ModelRow(model: m) }
                                 .buttonStyle(PressableStyle())
@@ -39,6 +44,8 @@ struct ModelsView: View {
                     .padding(.horizontal, 16)
                 }
             }
+            .adaptivePage(regularMax: 1180, compactHorizontal: 0,
+                          regularHorizontal: 8)
             .padding(.vertical, 12)
         }
         .pageBackground()
@@ -96,17 +103,22 @@ struct ModelRow: View {
 struct ModelDetailView: View {
     var model: PhysModel
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 8) {
+                    ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 6) {
                         TagPill(text: model.category,
                                 color: Theme.categoryColor(model.category))
                         ForEach(model.tags.prefix(3), id: \.self) { tag in
                             TagPill(text: tag, color: Theme.accent)
                         }
+                    }
                     }
                     Text(model.title).font(.title2.weight(.bold))
                     if !model.summary.isEmpty {
@@ -125,6 +137,9 @@ struct ModelDetailView: View {
                     VStack(alignment: .leading, spacing: 10) {
                         SectionHeader(title: "核心公式",
                                       color: Color(red: 0.05, green: 0.62, blue: 0.75))
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                              minimum: 320),
+                                  spacing: 10) {
                         ForEach(model.formulas, id: \.self) { f in
                             PhysFormulaText(expression: f, fontSize: 19)
                                 .frame(maxWidth: .infinity)
@@ -132,6 +147,7 @@ struct ModelDetailView: View {
                                 .background(Theme.cardMuted,
                                             in: RoundedRectangle(cornerRadius: 12,
                                                                  style: .continuous))
+                        }
                         }
                     }
                     .physCard()
@@ -149,7 +165,8 @@ struct ModelDetailView: View {
                 PhysExampleSectionView(topic: model.title + model.category,
                                        exampleIds: model.exampleIds)
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()

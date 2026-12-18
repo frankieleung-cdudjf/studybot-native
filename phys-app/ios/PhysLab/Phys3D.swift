@@ -40,6 +40,12 @@ struct PhysSceneView: View {
     @State private var resetToken = 0
     @State private var cameraToken = 0
     @State private var showControls = true
+    // iPadOS 适配：以 sizeClass + 实测容器宽度决定并排/堆叠，
+    // 分屏窄窗（compact 或宽度不足）自动回落手机堆叠布局
+    @Environment(\.horizontalSizeClass) private var hSize
+    @State private var containerWidth: CGFloat = 0
+    private var isRegular: Bool { hSize == .regular }
+    private var sideBySide: Bool { isRegular && containerWidth >= 880 }
 
     init(sceneKind: String,
          params: [String: Double] = [:],
@@ -62,7 +68,43 @@ struct PhysSceneView: View {
     }
 
     var body: some View {
-        VStack(spacing: 0) {
+        Group {
+            if sideBySide {
+                // iPad 横屏/大窗：3D 舞台显著放大，参数/读数面板贴右侧并排
+                HStack(spacing: 0) {
+                    stage
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    if showControls {
+                        controlPanel(sideBySide: true)
+                            .frame(width: 352)
+                    }
+                }
+                .frame(height: 660)
+            } else if isRegular {
+                // iPad 竖屏/中窗：舞台放大，参数面板紧贴舞台下方
+                VStack(spacing: 0) {
+                    stage.frame(height: 540)
+                    if showControls { controlPanel(sideBySide: false) }
+                }
+            } else {
+                VStack(spacing: 0) {
+                    stage
+                    if showControls { controlPanel(sideBySide: false) }
+                }
+            }
+        }
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: {
+            containerWidth = $0
+        }
+        .onChange(of: sceneKind) { _ in
+            values = PhysSceneCatalog.mergedValues(
+                kind: sceneKind, params: initialParams)
+            micro = false
+            resetToken += 1
+        }
+    }
+
+    private var stage: some View {
             ZStack(alignment: .topLeading) {
                 PhysSceneCanvas(kind: sceneKind, values: values,
                                 micro: micro,
@@ -87,27 +129,20 @@ struct PhysSceneView: View {
                 }
                 .padding(10)
             }
-            if showControls { controlPanel }
-        }
-        .onChange(of: sceneKind) { _ in
-            values = PhysSceneCatalog.mergedValues(
-                kind: sceneKind, params: initialParams)
-            micro = false
-            resetToken += 1
-        }
     }
 
     private var topBar: some View {
         HStack(spacing: 8) {
             VStack(alignment: .leading, spacing: 1) {
                 Text(title)
-                    .font(.headline).foregroundStyle(.white)
+                    .font(isRegular ? .title3.weight(.semibold) : .headline)
+                    .foregroundStyle(.white)
                     .lineLimit(1).minimumScaleFactor(0.65)
                 Text(micro ? microName : "宏观装置视角")
                     .font(.caption2).foregroundStyle(.cyan.opacity(0.9))
                     .lineLimit(1).minimumScaleFactor(0.8)
             }
-            .frame(width: 104, alignment: .leading)
+            .frame(width: isRegular ? 180 : 104, alignment: .leading)
             .padding(.horizontal, 10).padding(.vertical, 6)
             .background(.black.opacity(0.42),
                         in: RoundedRectangle(cornerRadius: 10))
@@ -147,7 +182,8 @@ struct PhysSceneView: View {
             Text(text)
                 .font(.caption.bold())
                 .foregroundStyle(selected ? .black : .white)
-                .padding(.horizontal, 12).padding(.vertical, 7)
+                .padding(.horizontal, 12)
+                .frame(minHeight: isRegular ? 44 : 30)
                 .background(selected ? Color.cyan : Color.clear,
                             in: Capsule())
         }
@@ -162,7 +198,8 @@ struct PhysSceneView: View {
                 .lineLimit(1)
                 .fixedSize(horizontal: true, vertical: false)
                 .foregroundStyle(active ? .black : .white)
-                .padding(.horizontal, 8).padding(.vertical, 7)
+                .padding(.horizontal, isRegular ? 12 : 8)
+                .frame(minHeight: isRegular ? 44 : 30)
                 .background(active ? Color.cyan
                                    : Color.black.opacity(0.42),
                             in: Capsule())
@@ -170,36 +207,55 @@ struct PhysSceneView: View {
         .buttonStyle(.plain)
     }
 
-    private var controlPanel: some View {
+    private func controlPanel(sideBySide: Bool) -> some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
                 readoutGrid
                 ForEach(specs) { spec in
                     sliderRow(spec)
                 }
-                HStack(spacing: 14) {
-                    Toggle("矢量箭头", isOn: $showVectors)
-                    Toggle("标签", isOn: $showLabels)
-                    Spacer()
-                    Picker("速度", selection: $speed) {
-                        Text("0.5×").tag(0.5)
-                        Text("1×").tag(1.0)
-                        Text("2×").tag(2.0)
+                if isRegular {
+                    // 大屏/侧栏：开关与速度分行，触控区充足不挤压
+                    HStack(spacing: 20) {
+                        Toggle("矢量箭头", isOn: $showVectors)
+                        Toggle("标签", isOn: $showLabels)
                     }
-                    .pickerStyle(.segmented)
-                    .frame(width: 150)
+                    .frame(minHeight: 44)
+                    HStack(spacing: 12) {
+                        Text("速度").foregroundStyle(.secondary)
+                        Picker("速度", selection: $speed) {
+                            Text("0.5×").tag(0.5)
+                            Text("1×").tag(1.0)
+                            Text("2×").tag(2.0)
+                        }
+                        .pickerStyle(.segmented)
+                        .frame(minHeight: 44)
+                    }
+                } else {
+                    HStack(spacing: 14) {
+                        Toggle("矢量箭头", isOn: $showVectors)
+                        Toggle("标签", isOn: $showLabels)
+                        Spacer()
+                        Picker("速度", selection: $speed) {
+                            Text("0.5×").tag(0.5)
+                            Text("1×").tag(1.0)
+                            Text("2×").tag(2.0)
+                        }
+                        .pickerStyle(.segmented)
+                        .frame(width: 150)
+                    }
                 }
-                .font(.caption)
+                .font(isRegular ? .subheadline : .caption)
                 if let formula = PhysSceneCatalog.formulas[sceneKind] ?? PhysCatalogB.formulas[sceneKind] {
                     Text(formula)
-                        .font(.caption)
+                        .font(isRegular ? .subheadline : .caption)
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }
-            .padding(12)
+            .padding(isRegular ? 16 : 12)
         }
-        .frame(maxHeight: 330)
+        .frame(maxHeight: sideBySide ? .infinity : 330)
         .background(.regularMaterial)
     }
 
@@ -207,18 +263,23 @@ struct PhysSceneView: View {
         let items = PhysSceneCatalog.readouts(
             kind: sceneKind, values: values, micro: micro)
         return LazyVGrid(
-            columns: [GridItem(.adaptive(minimum: 104), spacing: 8)],
+            columns: [GridItem(.adaptive(minimum: isRegular ? 112 : 104,
+                                         maximum: isRegular ? 170 : 150),
+                               spacing: 8)],
             spacing: 8) {
             ForEach(Array(items.enumerated()), id: \.offset) { pair in
                 VStack(alignment: .leading, spacing: 1) {
                     Text(pair.element.0)
-                        .font(.caption2).foregroundStyle(.secondary)
+                        .font(isRegular ? .caption : .caption2)
+                        .foregroundStyle(.secondary)
                     Text(pair.element.1)
-                        .font(.subheadline.bold().monospacedDigit())
+                        .font((isRegular ? Font.headline : Font.subheadline)
+                            .bold().monospacedDigit())
                         .lineLimit(1).minimumScaleFactor(0.7)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, 8).padding(.vertical, 6)
+                .padding(.horizontal, 8)
+                .padding(.vertical, isRegular ? 9 : 6)
                 .background(Color.primary.opacity(0.06),
                             in: RoundedRectangle(cornerRadius: 8))
             }
@@ -228,11 +289,12 @@ struct PhysSceneView: View {
     private func sliderRow(_ spec: PhysParamSpec) -> some View {
         VStack(spacing: 2) {
             HStack {
-                Text(spec.label).font(.caption)
+                Text(spec.label).font(isRegular ? .subheadline : .caption)
                 Spacer()
                 Text(physFmt(values[spec.key] ?? spec.def,
                              spec.decimals) + " " + spec.unit)
-                    .font(.caption.bold().monospacedDigit())
+                    .font((isRegular ? Font.subheadline : Font.caption)
+                        .bold().monospacedDigit())
                     .foregroundStyle(.cyan)
             }
             Slider(value: Binding(

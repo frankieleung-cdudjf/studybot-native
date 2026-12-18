@@ -54,6 +54,10 @@ struct ScreenshotRootView: View {
     @EnvironmentObject private var store: DataStore
 
     var body: some View {
+        if page == "root" {
+            // iPad 闸门：真实五 Tab 根视图（regular 侧边栏/compact 底部 Tab）
+            RootView()
+        } else {
         NavigationStack {
             content
                 .navigationDestination(for: Experiment.self) {
@@ -70,6 +74,7 @@ struct ScreenshotRootView: View {
                 }
         }
         .tint(Theme.accent)
+        }
     }
 
     @ViewBuilder
@@ -118,7 +123,8 @@ struct ScreenshotRootView: View {
                                       apparatus: e.apparatus,
                                       textSteps: e.steps,
                                       initialFraction: target.1)
-                        .padding(16)
+                        .adaptivePage(regularMax: 1180)
+                        .padding(.vertical, 16)
                 }
                 .pageBackground()
                 .navigationTitle(e.title)
@@ -142,7 +148,8 @@ struct ScreenshotRootView: View {
                     PhysExampleSectionView(topic: "复合场")
                     PhysExamAnalysisSectionView(title: "复合场")
                 }
-                .padding(16)
+                .adaptivePage(regularMax: 1180)
+                .padding(.vertical, 16)
             }
             .pageBackground()
             .navigationTitle("例题与考场解析")

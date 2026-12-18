@@ -221,6 +221,8 @@ struct PhysStepStageView: View {
     @State private var values: [String: Double] = [:]
     @State private var touchedParams: Set<String> = []
     @State private var cameraToken = 0
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     @State private var scrubbing = false
     @State private var wasPlayingBeforeScrub = false
     @State private var showParams = true
@@ -353,10 +355,11 @@ struct PhysStepStageView: View {
                 cameraGoal: PhysStepAction.cameraGoal(currentStep.action),
                 cameraGoalToken: cameraToken,
                 continuousRendering: false)
-                .frame(height: 340)
+                .frame(height: isRegular ? 560 : 340)
             VStack(alignment: .leading, spacing: 4) {
                 Text(currentStep.title)
-                    .font(.subheadline.bold()).foregroundStyle(.white)
+                    .font(isRegular ? .headline : .subheadline.bold())
+                    .foregroundStyle(.white)
                     .lineLimit(1).minimumScaleFactor(0.7)
                 Text("\(PhysStepAction.name(currentStep.action)) · "
                      + PhysStepAction.automationName(currentStep.automation)
@@ -440,7 +443,7 @@ struct PhysStepStageView: View {
                     Label(playing ? "暂停" : "播放",
                           systemImage: playing ? "pause.fill" : "play.fill")
                         .font(.subheadline.bold())
-                        .frame(maxWidth: .infinity, minHeight: 40)
+                        .frame(maxWidth: .infinity, minHeight: 44)
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(Theme.accent)
@@ -461,7 +464,7 @@ struct PhysStepStageView: View {
                     Text("2×").tag(2.0)
                 }
                 .pickerStyle(.segmented)
-                .frame(width: 150)
+                .frame(width: isRegular ? 210 : 150, height: 44)
                 .accessibilityLabel("播放速度")
             }
         }
@@ -475,7 +478,7 @@ struct PhysStepStageView: View {
                 .font(.caption.bold())
                 .lineLimit(1)
                 .fixedSize(horizontal: true, vertical: false)
-                .frame(minHeight: 40)
+                .frame(minHeight: 44)
         }
         .buttonStyle(.bordered)
     }
@@ -491,7 +494,8 @@ struct PhysStepStageView: View {
                             .font(.caption.weight(
                                 i == cursor.index ? .bold : .regular))
                             .lineLimit(1)
-                            .padding(.horizontal, 10).padding(.vertical, 6)
+                            .padding(.horizontal, 12)
+                            .frame(minHeight: 44)
                             .background(
                                 i == cursor.index
                                     ? Theme.accent
@@ -539,13 +543,18 @@ struct PhysStepStageView: View {
                           ? "chevron.up" : "chevron.down")
                         .font(.caption.bold())
                 }
+                .frame(minHeight: 44)
                 .foregroundStyle(Color.primary)
             }
             .buttonStyle(.plain)
             if showParams {
                 readoutGrid
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                      minimum: 320),
+                          spacing: 12) {
                 ForEach(specs) { spec in
                     paramSlider(spec)
+                }
                 }
                 if let formula = PhysSceneCatalog.formulas[mappedKind] {
                     Text(formula)
@@ -561,18 +570,23 @@ struct PhysStepStageView: View {
         let items = PhysSceneCatalog.readouts(
             kind: mappedKind, values: values, micro: false)
         return LazyVGrid(
-            columns: [GridItem(.adaptive(minimum: 104), spacing: 8)],
+            columns: [GridItem(.adaptive(minimum: isRegular ? 128 : 104,
+                                         maximum: isRegular ? 200 : 150),
+                               spacing: 8)],
             spacing: 8) {
             ForEach(Array(items.enumerated()), id: \.offset) { pair in
                 VStack(alignment: .leading, spacing: 1) {
                     Text(pair.element.0)
-                        .font(.caption2).foregroundStyle(.secondary)
+                        .font(isRegular ? .caption : .caption2)
+                        .foregroundStyle(.secondary)
                     Text(pair.element.1)
-                        .font(.subheadline.bold().monospacedDigit())
+                        .font((isRegular ? Font.headline : Font.subheadline)
+                            .bold().monospacedDigit())
                         .lineLimit(1).minimumScaleFactor(0.7)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, 8).padding(.vertical, 6)
+                .padding(.horizontal, 8)
+                .padding(.vertical, isRegular ? 9 : 6)
                 .background(Color.primary.opacity(0.06),
                             in: RoundedRectangle(cornerRadius: 8))
             }

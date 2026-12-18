@@ -5,6 +5,9 @@ import SwiftUI
 /// 顶部附公式库/常数表/计算工具入口。
 struct TopicsView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var expandedBooks: Set<String> = []
     @State private var expandedChapters: Set<String> = []
     @State private var query = ""
@@ -29,9 +32,13 @@ struct TopicsView: View {
                                        title: "没有找到考点",
                                        message: "换个关键词试试，或从下方册目录逐级查找。")
                     } else {
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                              minimum: 360),
+                                  spacing: 12) {
                         ForEach(searchHits) { cp in
                             NavigationLink(value: cp) { CheckpointRow(checkpoint: cp) }
                                 .buttonStyle(PressableStyle())
+                        }
                         }
                     }
                 } else {
@@ -40,7 +47,8 @@ struct TopicsView: View {
                     }
                 }
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1100)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -55,7 +63,10 @@ struct TopicsView: View {
     }
 
     private var toolEntries: some View {
-        HStack(spacing: 12) {
+        LazyVGrid(columns: isRegular
+                    ? [GridItem(.adaptive(minimum: 240, maximum: 380), spacing: 12)]
+                    : Array(repeating: GridItem(.flexible(), spacing: 12), count: 3),
+                  spacing: 12) {
             NavigationLink { FormulasView() } label: {
                 toolTile(icon: "function", title: "公式库",
                          subtitle: "\(store.data.formulas.count) 条公式", index: 0)
@@ -80,7 +91,7 @@ struct TopicsView: View {
             Text(subtitle).font(.caption2).opacity(0.85)
         }
         .foregroundStyle(.white)
-        .frame(maxWidth: .infinity)
+        .frame(maxWidth: .infinity, minHeight: 44)
         .padding(.vertical, 14)
         .background(Theme.tileGradient(index),
                     in: RoundedRectangle(cornerRadius: 16, style: .continuous))
@@ -117,6 +128,7 @@ struct TopicsView: View {
                         .foregroundStyle(.secondary)
                 }
                 .padding(14)
+                .frame(minHeight: 44)
             }
             .buttonStyle(.plain)
             if expanded {
@@ -160,7 +172,8 @@ struct TopicsView: View {
                         .font(.caption2.weight(.semibold))
                         .foregroundStyle(.secondary)
                 }
-                .padding(.horizontal, 8).padding(.vertical, 9)
+                .padding(.horizontal, 8)
+                .frame(minHeight: 44)
                 .background(Theme.cardMuted,
                             in: RoundedRectangle(cornerRadius: 12, style: .continuous))
             }
@@ -183,7 +196,8 @@ struct TopicsView: View {
                                 .font(.caption2.weight(.semibold))
                                 .foregroundStyle(.tertiary)
                         }
-                        .padding(.horizontal, 12).padding(.vertical, 9)
+                        .padding(.horizontal, 12)
+                        .frame(minHeight: 44)
                     }
                     .buttonStyle(.plain)
                 }
@@ -238,11 +252,15 @@ struct CheckpointRow: View {
 struct CheckpointDetailView: View {
     var checkpoint: Checkpoint
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 8) {
+                    ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 6) {
                         if !checkpoint.bookTitle.isEmpty {
                             TagPill(text: checkpoint.bookTitle, color: Theme.accent)
@@ -253,6 +271,7 @@ struct CheckpointDetailView: View {
                         ForEach(checkpoint.tags.prefix(2), id: \.self) { tag in
                             TagPill(text: tag, color: Theme.amber)
                         }
+                    }
                     }
                     Text(checkpoint.title).font(.title2.weight(.bold))
                 }
@@ -271,7 +290,9 @@ struct CheckpointDetailView: View {
                         Text("本考点以概念辨析为主，无核心公式。")
                             .font(.subheadline).foregroundStyle(.secondary)
                     } else {
-                        VStack(spacing: 10) {
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                              minimum: 320),
+                                  spacing: 10) {
                             ForEach(checkpoint.formulas, id: \.self) { f in
                                 PhysFormulaText(expression: f, fontSize: 19)
                                     .frame(maxWidth: .infinity)
@@ -316,7 +337,8 @@ struct CheckpointDetailView: View {
                     }
                 }
             }
-            .padding(16)
+            .adaptivePage(regularMax: 980)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()

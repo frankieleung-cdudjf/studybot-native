@@ -279,6 +279,8 @@ enum PhysHaptics {
 // MARK: - 主入口
 
 struct PhysDiyView: View {
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     @AppStorage("phys.appearance.mode") private var appearanceRaw = PhysAppearance.system.rawValue
     @State private var data = PhysDiyStore.load()
     @State private var stepsByExperiment = PhysDiyStore.loadSteps()
@@ -307,7 +309,8 @@ struct PhysDiyView: View {
                     categoryChips
                     experimentList
                 }
-                .padding(16)
+                .adaptivePage(regularMax: 1180)
+                .padding(.vertical, 16)
             }
         .background(Color(.systemGroupedBackground))
         .navigationTitle("DIY 实验台")
@@ -335,6 +338,8 @@ struct PhysDiyView: View {
             }
         }
         .pickerStyle(.segmented)
+        .frame(maxWidth: isRegular ? 560 : .infinity, minHeight: 44,
+               alignment: .leading)
     }
 
     private var featuredStrip: some View {
@@ -357,7 +362,8 @@ struct PhysDiyView: View {
                                     .multilineTextAlignment(.leading)
                                 PhysRichText(exp.goal, fontSize: 12, color: .secondary, maxLines: 2)
                             }
-                            .frame(width: 200, alignment: .leading)
+                            .frame(width: isRegular ? 264 : 200,
+                                   alignment: .leading)
                             .padding(12)
                             .background(Color(.secondarySystemGroupedBackground),
                                         in: RoundedRectangle(cornerRadius: 14))
@@ -392,7 +398,7 @@ struct PhysDiyView: View {
             Label(title, systemImage: icon)
                 .font(.subheadline.weight(selected ? .bold : .regular))
                 .padding(.horizontal, 12)
-                .padding(.vertical, 8)
+                .frame(minHeight: 44)
                 .background(selected ? Color.accentColor
                                      : Color(.secondarySystemGroupedBackground),
                             in: Capsule())
@@ -402,7 +408,8 @@ struct PhysDiyView: View {
     }
 
     private var experimentList: some View {
-        VStack(spacing: 10) {
+        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 380),
+                  spacing: 12) {
             ForEach(visibleExperiments) { exp in
                 NavigationLink {
                     PhysDiyBenchView(experiment: exp,
@@ -466,6 +473,8 @@ struct PhysDiyBenchView: View {
     var presetWrong: Bool = false
     var presetAllCorrect: Bool = false
 
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     /// slotId -> optionId
     @State private var selections: [String: String] = [:]
     /// 最近一次选错的槽位（驱动后果演出）
@@ -518,8 +527,12 @@ struct PhysDiyBenchView: View {
                 }
                 if allCorrect { successBanner }
                 progressBar
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                      minimum: 400),
+                          spacing: 12) {
                 ForEach(experiment.slots) { slot in
                     slotCard(slot)
+                }
                 }
                 conditionsCard
                 microCard
@@ -531,7 +544,8 @@ struct PhysDiyBenchView: View {
                     textSteps: steps.map { $0.title })
                 revealCard
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .background(Color(.systemGroupedBackground))
         .navigationTitle(experiment.title)
@@ -604,7 +618,7 @@ struct PhysDiyBenchView: View {
                 },
                 allCorrect: allCorrect,
                 consequenceTick: consequenceTick)
-                .frame(height: 300)
+                .frame(height: isRegular ? 500 : 300)
                 .clipShape(RoundedRectangle(cornerRadius: 18))
             Picker("视角", selection: $microMode) {
                 Text("宏观台面").tag(false)
@@ -612,6 +626,8 @@ struct PhysDiyBenchView: View {
                     .tag(true)
             }
             .pickerStyle(.segmented)
+            .frame(maxWidth: isRegular ? 560 : .infinity, minHeight: 44,
+                   alignment: .leading)
         }
     }
 
@@ -711,6 +727,8 @@ struct PhysDiyBenchView: View {
                 PhysRichText(selected.consequence, fontSize: 12, color: .green)
             }
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity,
+               alignment: .topLeading)
         .padding(12)
         .background(Color(.secondarySystemGroupedBackground),
                     in: RoundedRectangle(cornerRadius: 16))
@@ -750,8 +768,12 @@ struct PhysDiyBenchView: View {
         VStack(alignment: .leading, spacing: 14) {
             Label("调条件 · 联动读数", systemImage: "slider.horizontal.3")
                 .font(.headline)
+            LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                  minimum: 380),
+                      spacing: 14) {
             ForEach(experiment.conditions) { cond in
                 conditionRow(cond)
+            }
             }
         }
         .padding(12)
@@ -797,6 +819,9 @@ struct PhysDiyBenchView: View {
                     ? "waveform.path" : "atom")
                 .font(.headline)
             PhysRichText(experiment.microView.description, fontSize: 15, color: .secondary)
+            LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                  minimum: 360),
+                      spacing: 10) {
             ForEach(experiment.microView.entities) { entity in
                 HStack(alignment: .top, spacing: 10) {
                     Circle().fill(entity.color)
@@ -810,6 +835,7 @@ struct PhysDiyBenchView: View {
                     Spacer()
                     PhysRichText(entity.trajectory, fontSize: 11, color: .secondary)
                 }
+            }
             }
             Button(microMode ? "切回宏观台面" : "推近到微观/场视角") {
                 withAnimation { microMode.toggle() }
@@ -828,6 +854,9 @@ struct PhysDiyBenchView: View {
         VStack(alignment: .leading, spacing: 10) {
             Label("点一下才揭晓", systemImage: "questionmark.circle.fill")
                 .font(.headline)
+            LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                  minimum: 400),
+                      spacing: 10) {
             ForEach(Array(experiment.reveal.enumerated()), id: \.offset) { pair in
                 VStack(alignment: .leading, spacing: 6) {
                     Button {
@@ -855,8 +884,11 @@ struct PhysDiyBenchView: View {
                     }
                 }
                 .padding(10)
+                .frame(maxWidth: .infinity, maxHeight: .infinity,
+                       alignment: .topLeading)
                 .background(Color(.tertiarySystemGroupedBackground),
                             in: RoundedRectangle(cornerRadius: 12))
+            }
             }
         }
         .padding(12)

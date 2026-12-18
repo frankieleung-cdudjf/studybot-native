@@ -729,6 +729,8 @@ private struct PhysSVGWebView: UIViewRepresentable {
 // MARK: - 例题区（真题/模拟 296 题按 topicKey 映射，提交后揭晓）
 
 struct PhysExampleSectionView: View {
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     var topic: String
     var exampleIds: [String] = []
     @State private var picked: [String: Set<Int>] = [:]
@@ -773,8 +775,12 @@ struct PhysExampleSectionView: View {
                 PhysSVGFigureView(svg: figure)
             }
             if q.isChoice {
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                      minimum: 340),
+                          spacing: 8) {
                 ForEach(Array(q.options.enumerated()), id: \.offset) { i, option in
                     optionRow(q: q, index: i, text: option)
+                }
                 }
             }
             if revealed.contains(q.id) {
@@ -845,7 +851,8 @@ struct PhysExampleSectionView: View {
                 PhysRichText(text, fontSize: 15)
                 Spacer(minLength: 0)
             }
-            .padding(.horizontal, 12).padding(.vertical, 9)
+            .padding(.horizontal, 12)
+            .frame(minHeight: 44)
             .background(Theme.cardMuted,
                         in: RoundedRectangle(cornerRadius: 12,
                                              style: .continuous))
@@ -857,6 +864,8 @@ struct PhysExampleSectionView: View {
 // MARK: - 考场解析区（300 条五段式按 topicKey 映射，点开揭晓）
 
 struct PhysExamAnalysisSectionView: View {
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     var title: String
     var points: [String] = []
     @State private var opened: Set<String> = []
@@ -889,8 +898,12 @@ struct PhysExamAnalysisSectionView: View {
                     }
                 }
             } else {
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                      minimum: 420),
+                          spacing: 12) {
                 ForEach(entries) { entry in
                     entryCard(entry)
+                }
                 }
                 if !points.isEmpty {
                     Text("本实验要点：\(points.joined(separator: "；"))")
@@ -932,6 +945,8 @@ struct PhysExamAnalysisSectionView: View {
             }
         }
         .padding(12)
+        .frame(maxWidth: .infinity, maxHeight: .infinity,
+               alignment: .topLeading)
         .background(Theme.cardMuted.opacity(0.55),
                     in: RoundedRectangle(cornerRadius: 14,
                                          style: .continuous))
@@ -958,6 +973,8 @@ struct PhysExamAnalysisSectionView: View {
 // MARK: - DIY 实验台入口（69 实验 / 290 槽位，PhysDiy.swift）
 
 struct PhysDIYSectionView: View {
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
     var experimentTitle: String
     var apparatus: [String]
 
@@ -980,7 +997,9 @@ struct PhysDIYSectionView: View {
                         .font(.caption.weight(.semibold))
                 }
                 .foregroundStyle(.white)
-                .padding(.horizontal, 14).padding(.vertical, 12)
+                .padding(.horizontal, 14)
+                .frame(maxWidth: isRegular ? 520 : .infinity, minHeight: 48,
+                       alignment: .leading)
                 .background(Theme.tileGradient(3),
                             in: RoundedRectangle(cornerRadius: 14,
                                                  style: .continuous))

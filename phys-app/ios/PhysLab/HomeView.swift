@@ -81,6 +81,9 @@ enum FocusZones {
 /// 今日例题 + 公式/常数/工具入口。信息密度高但分区清晰不杂乱。
 struct HomeView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     var body: some View {
         ScrollView {
@@ -94,7 +97,8 @@ struct HomeView: View {
                 PhysExampleSectionView(topic: dailyTopic)
                 toolEntries
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -134,6 +138,7 @@ struct HomeView: View {
                 .background(Color.white.opacity(0.92), in: Capsule())
             }
             .buttonStyle(.plain)
+            .frame(maxWidth: isRegular ? 560 : .infinity, alignment: .leading)
             HStack(spacing: 18) {
                 stat("\(store.data.experiments.count)", "实验")
                 stat("\(store.data.models.count)", "模型")
@@ -169,8 +174,11 @@ struct HomeView: View {
         VStack(alignment: .leading, spacing: 12) {
             SectionHeader(title: "重点专区", subtitle: "电学双层 · 复合场 · 天体圆周 · 波动单摆",
                           color: Theme.amber)
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12),
-                                GridItem(.flexible(), spacing: 12)], spacing: 12) {
+            LazyVGrid(columns: isRegular
+                        ? [GridItem(.adaptive(minimum: 250, maximum: 420), spacing: 14)]
+                        : [GridItem(.flexible(), spacing: 12),
+                           GridItem(.flexible(), spacing: 12)],
+                      spacing: isRegular ? 14 : 12) {
                 ForEach(Array(FocusZones.all.enumerated()), id: \.element.id) { i, zone in
                     NavigationLink { FocusZoneDetailView(zone: zone) } label: {
                         VStack(alignment: .leading, spacing: 8) {
@@ -190,7 +198,9 @@ struct HomeView: View {
                                 .background(Color.white.opacity(0.25), in: Capsule())
                         }
                         .foregroundStyle(.white)
-                        .frame(maxWidth: .infinity, minHeight: 132, alignment: .topLeading)
+                        .frame(maxWidth: .infinity,
+                               minHeight: isRegular ? 156 : 132,
+                               alignment: .topLeading)
                         .padding(14)
                         .background(Theme.tileGradient(zone.gradientIndex),
                                     in: RoundedRectangle(cornerRadius: Theme.corner,
@@ -240,14 +250,17 @@ struct HomeView: View {
     private var categoryGrid: some View {
         VStack(alignment: .leading, spacing: 12) {
             SectionHeader(title: "按分类探索", subtitle: "实验与模型按物理大类归档")
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 76), spacing: 12)], spacing: 12) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: isRegular ? 108 : 76,
+                                                   maximum: isRegular ? 150 : 110),
+                                         spacing: 12)], spacing: 12) {
                 ForEach(Array(allCategories.enumerated()), id: \.element) { i, category in
                     NavigationLink { CategoryDetailView(category: category) } label: {
                         VStack(spacing: 7) {
                             ZStack {
                                 Circle()
                                     .fill(Theme.tileGradient(i))
-                                    .frame(width: 52, height: 52)
+                                    .frame(width: isRegular ? 62 : 52,
+                                           height: isRegular ? 62 : 52)
                                 Image(systemName: Theme.categoryIcon(category))
                                     .foregroundStyle(.white)
                             }
@@ -287,7 +300,8 @@ struct HomeView: View {
                                 ZStack(alignment: .bottomLeading) {
                                     RoundedRectangle(cornerRadius: 16, style: .continuous)
                                         .fill(Theme.categoryColor(e.category).gradient)
-                                        .frame(width: 210, height: 92)
+                                        .frame(width: isRegular ? 264 : 210,
+                                               height: isRegular ? 112 : 92)
                                     Image(systemName: Theme.categoryIcon(e.category))
                                         .font(.title)
                                         .foregroundStyle(.white.opacity(0.95))
@@ -307,7 +321,7 @@ struct HomeView: View {
                                     }
                                 }
                             }
-                            .frame(width: 210, alignment: .leading)
+                            .frame(width: isRegular ? 264 : 210, alignment: .leading)
                             .physCard(padding: 12)
                         }
                         .buttonStyle(PressableStyle())
@@ -321,7 +335,8 @@ struct HomeView: View {
     private var featuredModels: some View {
         VStack(alignment: .leading, spacing: 12) {
             SectionHeader(title: "精选模型", subtitle: "理想化模型与典型情景")
-            LazyVStack(spacing: 12) {
+            LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360),
+                      spacing: 12) {
                 ForEach(store.data.models.prefix(4)) { m in
                     NavigationLink(value: m) { ModelRow(model: m) }
                         .buttonStyle(PressableStyle())
@@ -331,7 +346,10 @@ struct HomeView: View {
     }
 
     private var toolEntries: some View {
-        HStack(spacing: 12) {
+        LazyVGrid(columns: isRegular
+                    ? [GridItem(.adaptive(minimum: 220, maximum: 340), spacing: 12)]
+                    : Array(repeating: GridItem(.flexible(), spacing: 12), count: 4),
+                  spacing: 12) {
             NavigationLink { FormulasView() } label: {
                 entryTile(icon: "function", title: "公式库", index: 0)
             }
@@ -354,7 +372,7 @@ struct HomeView: View {
             Text(title).font(.caption.weight(.semibold))
         }
         .foregroundStyle(.white)
-        .frame(maxWidth: .infinity)
+        .frame(maxWidth: .infinity, minHeight: 44)
         .padding(.vertical, 14)
         .background(Theme.tileGradient(index),
                     in: RoundedRectangle(cornerRadius: 16, style: .continuous))
@@ -366,6 +384,9 @@ struct HomeView: View {
 struct FocusZoneDetailView: View {
     var zone: FocusZone
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     private var experiments: [Experiment] {
         store.data.experiments.filter {
@@ -422,36 +443,44 @@ struct FocusZoneDetailView: View {
                 if !experiments.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "相关实验", subtitle: "\(experiments.count) 个")
-                        ForEach(experiments) { e in
-                            NavigationLink(value: e) { ExperimentRow(experiment: e) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(experiments) { e in
+                                NavigationLink(value: e) { ExperimentRow(experiment: e) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
                 if !models.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "相关模型", subtitle: "\(models.count) 个")
-                        ForEach(models) { m in
-                            NavigationLink(value: m) { ModelRow(model: m) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(models) { m in
+                                NavigationLink(value: m) { ModelRow(model: m) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
                 if !checkpoints.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "相关考点", subtitle: "\(checkpoints.count) 个")
-                        ForEach(checkpoints) { cp in
-                            NavigationLink(value: cp) { CheckpointRow(checkpoint: cp) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(checkpoints) { cp in
+                                NavigationLink(value: cp) { CheckpointRow(checkpoint: cp) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
                 if !formulas.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "相关公式", subtitle: "\(formulas.count) 条")
-                        ForEach(formulas) { f in
-                            NavigationLink(value: f) { FormulaRow(formula: f) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(formulas) { f in
+                                NavigationLink(value: f) { FormulaRow(formula: f) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
@@ -462,7 +491,8 @@ struct FocusZoneDetailView: View {
                 PhysExamAnalysisSectionView(title: zone.title)
                 PhysExampleSectionView(topic: zone.title + zone.subtitle)
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -476,6 +506,9 @@ struct FocusZoneDetailView: View {
 struct CategoryDetailView: View {
     var category: String
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     private var experiments: [Experiment] {
         store.data.experiments.filter { $0.category == category }
@@ -508,27 +541,33 @@ struct CategoryDetailView: View {
                 if !experiments.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "实验")
-                        ForEach(experiments) { e in
-                            NavigationLink(value: e) { ExperimentRow(experiment: e) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(experiments) { e in
+                                NavigationLink(value: e) { ExperimentRow(experiment: e) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
                 if !models.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "模型")
-                        ForEach(models) { m in
-                            NavigationLink(value: m) { ModelRow(model: m) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(models) { m in
+                                NavigationLink(value: m) { ModelRow(model: m) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
                 if !formulas.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "公式")
-                        ForEach(formulas) { f in
-                            NavigationLink(value: f) { FormulaRow(formula: f) }
-                                .buttonStyle(PressableStyle())
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360), spacing: 12) {
+                            ForEach(formulas) { f in
+                                NavigationLink(value: f) { FormulaRow(formula: f) }
+                                    .buttonStyle(PressableStyle())
+                            }
                         }
                     }
                 }
@@ -538,7 +577,8 @@ struct CategoryDetailView: View {
                                    message: "实验、模型与公式将陆续补充。")
                 }
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()

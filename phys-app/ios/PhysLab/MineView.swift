@@ -4,6 +4,9 @@ import UniformTypeIdentifiers
 /// 我的 Tab：收藏 / 学习进度 / JSON 导出导入 / 外观三档 / 工具入口 / 关于。
 struct MineView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @AppStorage(AppearanceMode.storageKey) private var appearanceRaw =
         AppearanceMode.system.rawValue
     @State private var exportURL: URL? = nil
@@ -25,7 +28,8 @@ struct MineView: View {
                 toolsSection
                 aboutSection
             }
-            .padding(16)
+            .adaptivePage(regularMax: 980)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -81,6 +85,9 @@ struct MineView: View {
                                message: "在实验、模型、考点详情页点星标即可收藏到这里。")
                     .physCard()
             } else {
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                      minimum: 380),
+                          spacing: 12) {
                 ForEach(store.favoriteExperiments) { e in
                     NavigationLink(value: e) { ExperimentRow(experiment: e) }
                         .buttonStyle(PressableStyle())
@@ -96,6 +103,7 @@ struct MineView: View {
                 ForEach(store.favoriteFormulas) { f in
                     NavigationLink(value: f) { FormulaRow(formula: f) }
                         .buttonStyle(PressableStyle())
+                }
                 }
             }
         }
@@ -123,7 +131,7 @@ struct MineView: View {
                                 .foregroundStyle(Theme.accent)
                         }
                     }
-                    .padding(.vertical, 4)
+                    .frame(minHeight: 44)
                 }
                 .buttonStyle(.plain)
             }
@@ -207,7 +215,7 @@ struct MineView: View {
             Image(systemName: "chevron.right")
                 .font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
         }
-        .padding(.vertical, 4)
+        .frame(minHeight: 44)
     }
 
     private var aboutSection: some View {

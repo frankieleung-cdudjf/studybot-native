@@ -1,7 +1,9 @@
 import SwiftUI
 
-/// 底部五 Tab：首页 / 实验 / 模型 / 考点 / 我的。
-/// Tab 栏与导航栏用毛玻璃材质（液态玻璃层次），内容区标准材质卡片。
+/// 五 Tab：首页 / 实验 / 模型 / 考点 / 我的。
+/// iPadOS 适配（1.3.0）：.sidebarAdaptable —— regular（iPad 全屏/大分屏）
+/// 显示侧边栏，compact（iPhone、分屏窄窗、台前调度小窗）回落底部 Tab。
+/// ⌘1–⌘5 外接键盘切 Tab。Tab 栏与导航栏毛玻璃材质，内容区标准材质卡片。
 /// navigationDestination 只在每个栈的根部注册一次，避免同一栈内重复注册。
 struct RootView: View {
     @State private var tab = 0
@@ -11,19 +13,25 @@ struct RootView: View {
             stack { HomeView() }
                 .tabItem { Label("首页", systemImage: "house.fill") }
                 .tag(0)
+                .keyboardShortcut("1", modifiers: .command)
             stack { ExperimentsView() }
                 .tabItem { Label("实验", systemImage: "flask.fill") }
                 .tag(1)
+                .keyboardShortcut("2", modifiers: .command)
             stack { ModelsView() }
                 .tabItem { Label("模型", systemImage: "cube.transparent.fill") }
                 .tag(2)
+                .keyboardShortcut("3", modifiers: .command)
             stack { TopicsView() }
                 .tabItem { Label("考点", systemImage: "target") }
                 .tag(3)
+                .keyboardShortcut("4", modifiers: .command)
             stack { MineView() }
                 .tabItem { Label("我的", systemImage: "person.crop.circle.fill") }
                 .tag(4)
+                .keyboardShortcut("5", modifiers: .command)
         }
+        .tabViewStyle(.sidebarAdaptable)
         .tint(Theme.accent)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)

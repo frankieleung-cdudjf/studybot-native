@@ -3,6 +3,9 @@ import SwiftUI
 /// 全局搜索：实验 / 模型 / 考点 / 公式 / 常数分组直达。
 struct GlobalSearchView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var query = ""
 
     private let hotWords = ["单摆", "电动势", "复合场", "变轨", "圆周",
@@ -16,15 +19,16 @@ struct GlobalSearchView: View {
                 if query.trimmingCharacters(in: .whitespaces).isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "热门搜索", subtitle: "点一个关键词直达相关内容")
-                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 92), spacing: 10)],
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: isRegular ? 128 : 92,
+                                                               maximum: isRegular ? 180 : 140),
+                                                     spacing: 10)],
                                   alignment: .leading, spacing: 10) {
                             ForEach(hotWords, id: \.self) { word in
                                 Button { query = word } label: {
                                     Text(word)
                                         .font(.subheadline)
                                         .foregroundStyle(Theme.accent)
-                                        .frame(maxWidth: .infinity)
-                                        .padding(.vertical, 9)
+                                        .frame(maxWidth: .infinity, minHeight: 44)
                                         .background(Theme.accent.opacity(0.12), in: Capsule())
                                 }
                                 .buttonStyle(.plain)
@@ -122,7 +126,8 @@ struct GlobalSearchView: View {
                     }
                 }
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1100)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -134,7 +139,11 @@ struct GlobalSearchView: View {
                                       @ViewBuilder content: () -> Content) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             SectionHeader(title: title, subtitle: "\(count) 项")
-            content()
+            LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                  minimum: 360),
+                      spacing: 12) {
+                content()
+            }
         }
     }
 }

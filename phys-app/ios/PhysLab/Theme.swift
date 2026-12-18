@@ -127,6 +127,52 @@ enum Theme {
     }
 }
 
+// MARK: - iPadOS 自适应布局（1.3.0）
+//
+// 以 horizontalSizeClass 为准（不用 idiom 判断）：
+// iPad 全屏/大分屏为 regular 走大屏布局；分屏窄窗/台前调度小窗
+// 自动回落 compact，与 iPhone 布局一致，不裁切不拉伸。
+enum PhysLayout {
+    /// regular 时按最小卡宽自适应列数；compact 单列（保持手机原样）
+    static func columns(regular: Bool, minimum: CGFloat,
+                        spacing: CGFloat = 12,
+                        maximum: CGFloat? = nil) -> [GridItem] {
+        if regular {
+            return [GridItem(.adaptive(minimum: minimum,
+                                       maximum: maximum ?? minimum * 1.7),
+                             spacing: spacing)]
+        }
+        return [GridItem(.flexible(), spacing: spacing)]
+    }
+}
+
+/// 页面容器：regular 限可读最大宽度居中 + 更大边距；compact 原边距全宽
+struct AdaptivePageModifier: ViewModifier {
+    @Environment(\.horizontalSizeClass) private var hSize
+    var regularMax: CGFloat
+    var compactHorizontal: CGFloat
+    var regularHorizontal: CGFloat
+    func body(content: Content) -> some View {
+        let regular = hSize == .regular
+        return content
+            .padding(.horizontal, regular ? regularHorizontal
+                                          : compactHorizontal)
+            .frame(maxWidth: regular ? regularMax : .infinity,
+                   alignment: .leading)
+            .frame(maxWidth: .infinity, alignment: .center)
+    }
+}
+
+extension View {
+    func adaptivePage(regularMax: CGFloat = 1100,
+                      compactHorizontal: CGFloat = 16,
+                      regularHorizontal: CGFloat = 24) -> some View {
+        modifier(AdaptivePageModifier(regularMax: regularMax,
+                                      compactHorizontal: compactHorizontal,
+                                      regularHorizontal: regularHorizontal))
+    }
+}
+
 // MARK: - 通用修饰
 
 extension View {
@@ -237,7 +283,7 @@ struct CategoryChips: View {
                 .font(.subheadline.weight(selected ? .semibold : .regular))
                 .foregroundStyle(selected ? Color.white : Color.primary)
                 .padding(.horizontal, 14)
-                .padding(.vertical, 8)
+                .frame(minHeight: 44)
                 .background(selected ? Theme.accent : Theme.cardMuted,
                             in: Capsule())
                 .overlay(Capsule().stroke(Theme.cardStroke, lineWidth: selected ? 0 : 1))
@@ -290,6 +336,8 @@ struct FavoriteButton: View {
         Button(action: action) {
             Image(systemName: isFavorite ? "star.fill" : "star")
                 .foregroundStyle(isFavorite ? Theme.amber : Color.secondary)
+                .frame(width: 44, height: 44)
+                .contentShape(Rectangle())
         }
         .accessibilityLabel(isFavorite ? "取消收藏" : "收藏")
     }

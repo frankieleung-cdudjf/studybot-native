@@ -3,6 +3,9 @@ import SwiftUI
 /// 实验 Tab：分类筛选（力学/电学/电磁/光学/热学/波动/原子…）+ 搜索 + 列表。
 struct ExperimentsView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
     @State private var category = "全部"
     @State private var query = ""
 
@@ -29,7 +32,9 @@ struct ExperimentsView: View {
                                    title: "没有符合条件的实验",
                                    message: "换个分类或关键词试试。")
                 } else {
-                    LazyVStack(spacing: 12) {
+                    LazyVGrid(columns: PhysLayout.columns(regular: isRegular,
+                                                          minimum: 360),
+                              spacing: 12) {
                         ForEach(Array(filtered.enumerated()), id: \.element.id) { i, e in
                             NavigationLink(value: e) {
                                 ExperimentRow(experiment: e)
@@ -41,6 +46,8 @@ struct ExperimentsView: View {
                     .padding(.horizontal, 16)
                 }
             }
+            .adaptivePage(regularMax: 1180, compactHorizontal: 0,
+                          regularHorizontal: 8)
             .padding(.vertical, 12)
         }
         .pageBackground()
@@ -103,6 +110,9 @@ struct ExperimentRow: View {
 struct ExperimentDetailView: View {
     var experiment: Experiment
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSize
+    private var isRegular: Bool { hSize == .regular }
+
 
     var body: some View {
         ScrollView {
@@ -149,7 +159,8 @@ struct ExperimentDetailView: View {
                 PhysExampleSectionView(topic: experiment.title + experiment.category,
                                        exampleIds: experiment.exampleIds)
             }
-            .padding(16)
+            .adaptivePage(regularMax: 1180)
+            .padding(.vertical, 16)
         }
         .pageBackground()
         .bottomTabClearance()
