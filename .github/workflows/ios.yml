@@ -6,7 +6,7 @@ name: iOS v9 Build
 
 on:
   push:
-    branches: [main]
+    branches: [main, "studybot-**"]
     paths:
       - "ios/**"
       - ".github/workflows/ios.yml"
@@ -76,7 +76,9 @@ jobs:
           /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "Payload/StudyBot.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "Payload/StudyBot.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/StudyBot.app/Info.plist"
-          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/StudyBot.app/Info.plist" || true
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/StudyBot.app/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "Payload/StudyBot.app/Info.plist"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' Payload/StudyBot.app/Info.plist)" = "16.0"
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
@@ -86,13 +88,14 @@ jobs:
           retention-days: 30
 
       - name: Release latest-v9
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest-v9
           name: StudyBot v9 latest
           body: |
             StudyBot v9 iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.review，显示名：StudyBot，版本：12.0.0。
+            Bundle ID: com.tifen.review，显示名：StudyBot，版本：12.0.1。
             详见 ios/README.md。
           files: ios/StudyBot-v9.ipa
           fail_on_unmatched_files: true

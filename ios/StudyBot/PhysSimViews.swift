@@ -129,7 +129,7 @@ struct ProjectileView: View {
                                                      y: to.y + 9 * sin(ang + sgn)))
                             ctx.stroke(head, with: .color(color), lineWidth: 2.5)
                         }
-                        ctx.draw(Text(label).font(.caption.bold()).foregroundStyle(color),
+                        ctx.draw(Text(label).font(.caption.bold()).foregroundColor(color),
                                  at: CGPoint(x: to.x + 12, y: to.y - 4))
                     }
                     arrow(ball, CGFloat(vx) * vScale, 0, .orange, "vx")
@@ -178,7 +178,7 @@ struct ProjectileView: View {
             Text("水平方向匀速（vx=v₀ 不变，等时频闪点水平等距）；竖直方向自由落体（vy=gt，间距越来越大）。轨迹是抛物线。")
                 .font(.footnote).foregroundStyle(.secondary)
         }
-        .onChange(of: params) { _, _ in playing = false; startDate = nil; playhead = 0 }
+        .onChange(of: params) { _ in playing = false; startDate = nil; playhead = 0 }
     }
 }
 
@@ -228,8 +228,8 @@ struct CollisionView: View {
                     let px2 = animating ? x2 : cx + 110
                     ctx.fill(Path(ellipseIn: CGRect(x: px1 - r1, y: trackY - r1, width: r1 * 2, height: r1 * 2)), with: .color(.blue))
                     ctx.fill(Path(ellipseIn: CGRect(x: px2 - r2, y: trackY - r2, width: r2 * 2, height: r2 * 2)), with: .color(.red))
-                    ctx.draw(Text("m₁").font(.caption.bold()).foregroundStyle(.white), at: CGPoint(x: px1, y: trackY))
-                    ctx.draw(Text("m₂").font(.caption.bold()).foregroundStyle(.white), at: CGPoint(x: px2, y: trackY))
+                    ctx.draw(Text("m₁").font(.caption.bold()).foregroundColor(.white), at: CGPoint(x: px1, y: trackY))
+                    ctx.draw(Text("m₂").font(.caption.bold()).foregroundColor(.white), at: CGPoint(x: px2, y: trackY))
                     ctx.draw(Text(phase < 0.5 ? "碰撞前：v₁=\(formatNumber(v1))，v₂=\(formatNumber(v2))" : "碰撞后：v₁′=\(formatNumber(v1p))，v₂′=\(formatNumber(v2p))").font(.caption),
                              at: CGPoint(x: cx, y: 16))
                 }
@@ -310,7 +310,7 @@ struct GalvanicCellView: View {
                         gap.move(to: CGPoint(x: w / 2 - 46, y: 30))
                         gap.addLine(to: CGPoint(x: w / 2 - 14, y: 18))
                         ctx.stroke(gap, with: .color(.primary), lineWidth: 2)
-                        ctx.draw(Text("开关断开").font(.caption).foregroundStyle(.red),
+                        ctx.draw(Text("开关断开").font(.caption).foregroundColor(.red),
                                  at: CGPoint(x: w / 2, y: 52))
                     }
                     // 电子流动（闭合时沿导线 Zn → Cu）
@@ -347,10 +347,10 @@ struct GalvanicCellView: View {
                         // 离子移动：Zn²⁺ 进入溶液（上浮），Cu²⁺ 移向铜片（下沉）
                         for k in 0..<4 {
                             let yy = 150 + CGFloat(sin(t * 1.5 + Double(k) * 1.3)) * 6
-                            ctx.draw(Text("Zn²⁺").font(.caption2).foregroundStyle(.blue),
+                            ctx.draw(Text("Zn²⁺").font(.caption2).foregroundColor(.blue),
                                      at: CGPoint(x: leftBeaker.midX - 24 + CGFloat(k % 2) * 40, y: yy + CGFloat(k) * 8))
                             let cy = 150 + CGFloat(sin(t * 1.5 + Double(k) * 1.1 + 2)) * 6
-                            ctx.draw(Text("Cu²⁺").font(.caption2).foregroundStyle(.orange),
+                            ctx.draw(Text("Cu²⁺").font(.caption2).foregroundColor(.orange),
                                      at: CGPoint(x: rightBeaker.midX - 20 + CGFloat(k % 2) * 36, y: cy + CGFloat(k) * 8))
                         }
                     }

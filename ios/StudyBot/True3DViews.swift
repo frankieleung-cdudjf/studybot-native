@@ -6990,7 +6990,7 @@ struct True3DFieldNumberFields: View {
         .onAppear {
             for (key, _) in keys { texts[key] = String(format: "%g", params[key] ?? 0) }
         }
-        .onChange(of: params) { _, newParams in
+        .onChange(of: params) { newParams in
             // 只同步“文本解析值 ≠ 新参数值”的格子，避免打断正在输入的数字（如 "1."）
             for (key, _) in keys {
                 if Double(texts[key] ?? "") != newParams[key] {

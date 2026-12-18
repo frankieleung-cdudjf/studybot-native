@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate ios/StudyBot.xcodeproj/project.pbxproj (Xcode 16, iOS 18, SwiftUI app).
+"""Generate ios/StudyBot.xcodeproj/project.pbxproj (Xcode 16, iOS 16, SwiftUI app).
 
 Deterministic UUIDs (sha1 of the key), classic groups (no synchronised groups),
 top-level JSON files as flat bundle resources, demo-packs/, papers-structured/
@@ -22,7 +22,9 @@ SWIFT_FILES = [
     "StudyBotApp.swift", "Models.swift", "Stores.swift", "ExprEval.swift",
     "HomeViews.swift", "ExerciseViews.swift", "SearchViews.swift",
     "DemoViews.swift", "PhysSimViews.swift", "TextbookBrowserProfileViews.swift",
-    "MockMatching.swift", "PhotoSolveService.swift",
+    "MockMatching.swift", "PhotoSolveService.swift", "DeviceAdapt.swift",
+    "LiquidGlass.swift", "MathFormula.swift", "CollectIngest.swift",
+    "True3DViews.swift", "Backup.swift",
 ]
 TOP_JSON = ["review-catalog.json", "papers-index.json", "formulas.json",
             "question-manifest.json", "vector-bank.json"]
@@ -275,12 +277,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "6",
+    "CURRENT_PROJECT_VERSION": "7",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "16.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "12.0.0",
+    "MARKETING_VERSION": "12.0.1",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.review",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
@@ -307,7 +309,7 @@ tgt_common = {
     "SUPPORTS_MACCATALYST": "YES",
     "SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD": "NO",
     "INFOPLIST_FILE": "StudyBot/Info.plist",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "16.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.review",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',

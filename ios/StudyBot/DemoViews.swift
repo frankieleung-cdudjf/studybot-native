@@ -292,14 +292,14 @@ struct DemoDetailView: View {
             phase = Double(model.params.first(where: { $0.k == "phase" })?.def ?? 0)
             progress = Double(model.params.first(where: { $0.k == "prog" })?.def ?? 50) / 100
         }
-        .onChange(of: params) { _, newParams in
+        .onChange(of: params) { newParams in
             if let prog = newParams["prog"], abs(prog / 100 - progress) > 0.0001 {
                 progress = prog / 100
             }
         }
         // 滑杆联动单数据源：进程滑杆/播放推进 progress 时回写 params["prog"]，
         // 使读 prog 参数的场景（工业反应器/有丝分裂/电路充电）与进程滑杆同步。
-        .onChange(of: progress) { _, newProgress in
+        .onChange(of: progress) { newProgress in
             if model.params.contains(where: { $0.k == "prog" }) {
                 params["prog"] = progress * 100
             }
@@ -1321,7 +1321,7 @@ struct MoleculeCanvasView: View {
                     let r = CGFloat(atom[4].doubleValue) * scale
                     ctx.fill(Path(ellipseIn: CGRect(x: pt.x - r, y: pt.y - r, width: r * 2, height: r * 2)),
                              with: .color(atomColor(symbol)))
-                    ctx.draw(Text(symbol).font(.caption.bold()).foregroundStyle(.white), at: pt)
+                    ctx.draw(Text(symbol).font(.caption.bold()).foregroundColor(.white), at: pt)
                 }
                 // 反应进程：已反应的原子变淡/移位示意
                 if model.kind == "reaction" {
@@ -1391,7 +1391,7 @@ struct LabSceneCanvasView: View {
                 bench.move(to: CGPoint(x: 8, y: h - 18))
                 bench.addLine(to: CGPoint(x: w - 8, y: h - 18))
                 ctx.stroke(bench, with: .color(.secondary), lineWidth: 2)
-                ctx.draw(Text("实验台").font(.caption2).foregroundStyle(.secondary),
+                ctx.draw(Text("实验台").font(.caption2).foregroundColor(.secondary),
                          at: CGPoint(x: w - 30, y: h - 8))
                 switch scene {
                 case "beaker", "flask", "testtube", "electrolysis": drawVessel(&ctx, size: size, t: t)
@@ -1418,7 +1418,7 @@ struct LabSceneCanvasView: View {
                 // 场景标题 + 强度读数
                 ctx.draw(Text("\(model.name) · 场景：\(sceneLabel)").font(.caption.bold()),
                          at: CGPoint(x: w / 2, y: 12))
-                ctx.draw(Text("进程 \(Int(progress * 100))% · 强度 \(Int(intensity * 100))%").font(.caption2).foregroundStyle(.secondary),
+                ctx.draw(Text("进程 \(Int(progress * 100))% · 强度 \(Int(intensity * 100))%").font(.caption2).foregroundColor(.secondary),
                          at: CGPoint(x: w / 2, y: h - 30))
             }
         }
@@ -1610,7 +1610,7 @@ struct LabSceneCanvasView: View {
             drawArrow(&ctx, from: CGPoint(x: px, y: h - 70), to: CGPoint(x: px + 34, y: h - 70), color: .orange)
         }
         ctx.draw(Text("生产者 → 消费者 → 分解者").font(.caption), at: CGPoint(x: w / 2, y: h - 52))
-        ctx.draw(Text("能量流动逐级递减").font(.caption2).foregroundStyle(.secondary), at: CGPoint(x: w / 2, y: h - 40))
+        ctx.draw(Text("能量流动逐级递减").font(.caption2).foregroundColor(.secondary), at: CGPoint(x: w / 2, y: h - 40))
     }
 
     private func drawGlobe(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
@@ -1789,7 +1789,7 @@ struct LabSceneCanvasView: View {
         let w = size.width, h = size.height
         let c = CGPoint(x: w / 2, y: h / 2)
         ctx.fill(Path(ellipseIn: CGRect(x: c.x - 12, y: c.y - 12, width: 24, height: 24)), with: .color(.red))
-        ctx.draw(Text("+Q").font(.caption.bold()).foregroundStyle(.white), at: c)
+        ctx.draw(Text("+Q").font(.caption.bold()).foregroundColor(.white), at: c)
         for k in 0..<8 {
             let a = Double(k) * .pi / 4
             let p1 = CGPoint(x: c.x + CGFloat(cos(a)) * 22, y: c.y + CGFloat(sin(a)) * 22)

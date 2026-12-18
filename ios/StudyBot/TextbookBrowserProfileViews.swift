@@ -271,7 +271,7 @@ struct BrowserHomeView: View {
                     Text("百度").tag("百度")
                 }
                 .pickerStyle(.segmented)
-                .onChange(of: engine) { _, newValue in
+                .onChange(of: engine) { newValue in
                     UserDefaults.standard.set(newValue == "百度" ? "baidu" : "bing", forKey: "browserSearchEngine")
                 }
                 Button("打开") { openAddress() }
@@ -980,13 +980,13 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
 .frame(minHeight: 44)
 .autocapitalization(.none)
 .disableAutocorrection(true)
-.onChange(of: favorites.apiKey) { _, _ in favorites.saveApiSettings() }
-.onChange(of: favorites.apiProvider) { _, _ in favorites.saveApiSettings() }
+.onChange(of: favorites.apiKey) { _ in favorites.saveApiSettings() }
+.onChange(of: favorites.apiProvider) { _ in favorites.saveApiSettings() }
                 TextField("模型 / 接入点（可空，默认 \(FavoritesStore.defaultModel(for: favorites.apiProvider)))", text: $favorites.apiModel)
                     .frame(minHeight: 44)
                     .autocapitalization(.none)
                     .disableAutocorrection(true)
-                    .onChange(of: favorites.apiModel) { _, _ in favorites.saveApiSettings() }
+                    .onChange(of: favorites.apiModel) { _ in favorites.saveApiSettings() }
                 Text("Key 与模型只保存在本机 UserDefaults，不会上传到任何服务器。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图，若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面。未填 Key 时拍照解题会明确提示去设置填写，不会假装已解出。")
                     .font(.footnote).foregroundStyle(.secondary)
             }

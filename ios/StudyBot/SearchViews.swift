@@ -66,7 +66,7 @@ struct SBIconTile: View {
     var size: CGFloat = 36
 
     var body: some View {
-        Image(systemName: systemImage)
+        Image(systemName: sbSymbol(systemImage))
             .font(.system(size: size * 0.46, weight: .semibold))
             .foregroundStyle(.white)
             .frame(width: size, height: size)
@@ -138,7 +138,7 @@ struct SBChip: View {
     var body: some View {
         HStack(spacing: 4) {
             if let systemImage {
-                Image(systemName: systemImage).font(.caption2.weight(.semibold))
+                Image(systemName: sbSymbol(systemImage)).font(.caption2.weight(.semibold))
             }
             Text(text).font(.caption.weight(.medium)).lineLimit(1)
         }
@@ -180,7 +180,7 @@ struct SBStatCard: View {
                 } else {
                     Text(shown, format: .number)
                         .font(.system(size: 30, weight: .bold, design: .rounded))
-                        .contentTransition(.numericText(value: Double(shown)))
+                        .sbNumericTransition(value: Double(shown))
                         .lineLimit(1).minimumScaleFactor(0.6)
                 }
                 if !unit.isEmpty {
@@ -198,7 +198,7 @@ struct SBStatCard: View {
             if reduceMotion { shown = value }
             else { withAnimation(SBAnim.count) { shown = value } }
         }
-        .onChange(of: value) { _, newValue in
+        .onChange(of: value) { newValue in
             if reduceMotion { shown = newValue }
             else { withAnimation(SBAnim.count) { shown = newValue } }
         }
@@ -347,7 +347,7 @@ struct SBDetailHeader: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 14) {
-            Image(systemName: icon)
+            Image(systemName: sbSymbol(icon))
                 .font(.system(size: 22, weight: .semibold))
                 .foregroundStyle(.white)
                 .frame(width: 52, height: 52)
@@ -1593,9 +1593,9 @@ let q = item.question
             }
             .background(GlassBackground())
             .navigationTitle("考点匹配出题")
-            .onChange(of: typeFilter) { _, _ in refreshDisplay() }
-            .onChange(of: sourceFilter) { _, _ in refreshDisplay() }
-            .onChange(of: sortMode) { _, _ in refreshDisplay() }
+            .onChange(of: typeFilter) { _ in refreshDisplay() }
+            .onChange(of: sourceFilter) { _ in refreshDisplay() }
+            .onChange(of: sortMode) { _ in refreshDisplay() }
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("关闭") { dismiss() }
@@ -1674,7 +1674,7 @@ struct GeneratedPDFSheet: View {
                 Text("本地文件：\(item.url.lastPathComponent)")
                     .font(.footnote).foregroundStyle(.secondary)
                 NavigationLink(destination: LocalPDFView(url: item.url, title: item.name)) {
-                    Label("打开预览", systemImage: "doc.text.magnifyingglass")
+                    Label("打开预览", systemImage: sbSymbol("doc.text.magnifyingglass"))
                         .frame(maxWidth: .infinity, minHeight: 44)
                 }
                 .buttonStyle(SBGlassCapsuleButtonStyle())

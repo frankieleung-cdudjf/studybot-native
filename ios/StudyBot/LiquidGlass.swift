@@ -2,7 +2,7 @@
 // 设计令牌 SBColor / SBAnim / SBLayout + MeshGradient 渐变网格背景 +
 // 白半透玻璃卡片（折射亮边 + 双层阴影）+ 悬浮玻璃胶囊 Tab + 通用组件库
 // （堆叠卡轮播、分组列表、Sheet 头图、统计小卡、迷你柱状图、占比条等）。
-// 部署目标 iOS 18：MeshGradient 可用；.glassEffect（iOS 26）不可用，
+// 部署目标 iOS 16：MeshGradient 仅 iOS 18+，旧系统线性渐变回落；.glassEffect（iOS 26）不可用，
 // 玻璃全部用 Material + 白半透 + 描边高光 + 阴影实现。
 // 无障碍：降低透明度时玻璃/背景退化为不透明标准材质；减弱动效时去掉弹簧缩放；
 // 增强对比度时加深描边。原公开 API 签名全部保留兼容。
@@ -185,14 +185,21 @@ struct GlassBackground: View {
                            Color(red: 0.97, green: 0.95, blue: 0.94)],
                     startPoint: .topLeading, endPoint: .bottomTrailing)
             } else {
-                MeshGradient(
-                    width: 3, height: 3,
-                    points: [
-                        SIMD2<Float>(0, 0), SIMD2<Float>(0.5, 0), SIMD2<Float>(1, 0),
-                        SIMD2<Float>(0, 0.5), SIMD2<Float>(0.5, 0.42), SIMD2<Float>(1, 0.5),
-                        SIMD2<Float>(0, 1), SIMD2<Float>(0.5, 1), SIMD2<Float>(1, 1),
-                    ],
-                    colors: meshColors)
+                // MeshGradient 为 iOS 18 API；iOS 16/17 回落同色系多段线性渐变，
+                // 光晕层不变，玻璃层次保留（降档明说：网格融合改为斜向过渡）。
+                if #available(iOS 18.0, macOS 15.0, *) {
+                    MeshGradient(
+                        width: 3, height: 3,
+                        points: [
+                            SIMD2<Float>(0, 0), SIMD2<Float>(0.5, 0), SIMD2<Float>(1, 0),
+                            SIMD2<Float>(0, 0.5), SIMD2<Float>(0.5, 0.42), SIMD2<Float>(1, 0.5),
+                            SIMD2<Float>(0, 1), SIMD2<Float>(0.5, 1), SIMD2<Float>(1, 1),
+                        ],
+                        colors: meshColors)
+                } else {
+                    LinearGradient(colors: meshColors,
+                                   startPoint: .topLeading, endPoint: .bottomTrailing)
+                }
                 // 光晕：两团大模糊色斑，给玻璃提供可折射的明暗层次
                 Circle()
                     .fill((colorScheme == .dark ? SBColor.sky : Color.white)
@@ -352,7 +359,7 @@ struct GlassCircleButton: View {
 
     var body: some View {
         Button(action: action) {
-            Image(systemName: systemImage)
+            Image(systemName: sbSymbol(systemImage))
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(.primary)
                 .frame(width: 44, height: 44)
@@ -392,7 +399,7 @@ struct GlassCapsuleButton: View {
     var body: some View {
         Button(action: action) {
             HStack(spacing: 8) {
-                Image(systemName: systemImage)
+                Image(systemName: sbSymbol(systemImage))
                     .font(.system(size: 12, weight: .bold))
                     .foregroundStyle(.white)
                     .frame(width: 24, height: 24)
@@ -446,7 +453,7 @@ struct StatBigNumber: View {
             Text("\(displayed)")
                 .font(.system(size: 46, weight: .bold, design: .rounded))
                 .foregroundStyle(tint)
-                .contentTransition(.numericText(value: Double(displayed)))
+                .sbNumericTransition(value: Double(displayed))
                 .monospacedDigit()
             if !label.isEmpty {
                 Text(label)
@@ -461,7 +468,7 @@ struct StatBigNumber: View {
                 withAnimation(SBAnim.count) { displayed = value }
             }
         }
-        .onChange(of: value) { _, newValue in
+        .onChange(of: value) { newValue in
             if reduceMotion {
                 displayed = newValue
             } else {
@@ -576,7 +583,7 @@ struct StackedCardCarousel<Card: View>: View {
     private func pagerArrow(systemImage: String, enabled: Bool,
                             action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            Image(systemName: systemImage)
+            Image(systemName: sbSymbol(systemImage))
                 .font(.system(size: 12, weight: .bold))
                 .foregroundStyle(enabled ? Color.primary : Color.primary.opacity(0.25))
                 .frame(width: 32, height: 32)
@@ -612,7 +619,7 @@ struct GroupedListRow: View {
 
     var body: some View {
         HStack(spacing: 14) {
-            Image(systemName: icon)
+            Image(systemName: sbSymbol(icon))
                 .font(.system(size: 18, weight: .semibold))
                 .foregroundStyle(.white)
                 .frame(width: SBLayout.iconSize, height: SBLayout.iconSize)
@@ -697,7 +704,7 @@ struct SheetHeaderView: View {
                     .frame(width: 40, height: 5)
                     .padding(.top, 10)
                 HStack(alignment: .center, spacing: 14) {
-                    Image(systemName: systemImage)
+                    Image(systemName: sbSymbol(systemImage))
                         .font(.system(size: 24, weight: .semibold))
                         .foregroundStyle(.white)
                         .frame(width: 54, height: 54)
@@ -747,7 +754,7 @@ struct InfoTileView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Image(systemName: icon)
+            Image(systemName: sbSymbol(icon))
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(.white)
                 .frame(width: SBLayout.iconSize, height: SBLayout.iconSize)
@@ -785,7 +792,7 @@ struct IconInfoRow: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            Image(systemName: icon)
+            Image(systemName: sbSymbol(icon))
                 .font(.system(size: 14, weight: .semibold))
                 .foregroundStyle(tint)
                 .frame(width: 32, height: 32)
@@ -966,7 +973,7 @@ struct FloatingTabBar: View {
                     }
                 } label: {
                     VStack(spacing: 3) {
-                        Image(systemName: tab.systemImage)
+                        Image(systemName: sbSymbol(tab.systemImage))
                             .font(.title3)
                             .fontWeight(selection == tab ? .semibold : .regular)
                         Text(tab.title)

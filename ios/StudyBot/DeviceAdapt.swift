@@ -171,3 +171,70 @@ private struct TabBarSpacingPreview: View {
     TabBarSpacingPreview()
 }
 #endif
+
+// MARK: - iOS 16 兼容回落（iPad 第9代 iPadOS 16.6.1；新系统保留原效果）
+
+/// SF Symbol 运行时回落：iOS 17/18 才有的符号名在 iPadOS 16 上为空白。
+/// 先查当前系统是否真有该符号，有则原样用，没有才换 iOS 16 等价名。
+func sbSymbol(_ name: String) -> String { SBSymbolCompat.resolve(name) }
+
+enum SBSymbolCompat {
+    private static var cache: [String: String] = [:]
+    private static let lock = NSLock()
+    private static let fallback: [String: String] = [
+        "pencil.and.list.clipboard": "list.bullet.rectangle",
+        "books.vertical.fill": "book.fill",
+        "books.vertical": "book.closed",
+        "flask.fill": "testtube.2",
+        "flask": "testtube.2",
+        "cube.transparent.fill": "cube.fill",
+        "text.book.closed.fill": "book.closed.fill",
+        "text.book.closed": "book.closed",
+        "rotate.3d.fill": "rotate.3d",
+        "globe.asia.australia.fill": "globe",
+        "list.bullet.rectangle.fill": "list.bullet.rectangle",
+        "doc.text.magnifyingglass": "doc.text",
+        "arrow.down.doc.fill": "arrow.down.doc",
+        "checkmark.seal.fill": "checkmark.seal",
+        "shippingbox.fill": "shippingbox",
+    ]
+    static func resolve(_ name: String) -> String {
+        lock.lock(); defer { lock.unlock() }
+        if let hit = cache[name] { return hit }
+        let resolved = UIImage(systemName: name) != nil
+            ? name : (fallback[name] ?? "questionmark.circle")
+        cache[name] = resolved
+        return resolved
+    }
+}
+
+extension View {
+    /// iOS 17 contentTransition(.numericText)；iOS 16 回落普通数字切换
+    /// （既有弹簧计数动画仍在，仅少数字滚动过渡）。
+    @ViewBuilder
+    func sbNumericTransition(value: Double) -> some View {
+        if #available(iOS 17.0, macOS 14.0, *) {
+            self.contentTransition(.numericText(value: value))
+        } else {
+            self
+        }
+    }
+}
+
+extension Scene {
+    /// Mac Catalyst 窗口默认尺寸（iOS 17/macOS 13 API）；
+    /// iOS 16 回落系统默认，Mac（最低 macOS 15）仍生效。
+    @SceneBuilder
+    func sbWindowDefaults() -> some Scene {
+        #if targetEnvironment(macCatalyst)
+        if #available(macOS 13.0, *) {
+            self.defaultSize(width: 1180, height: 820)
+                .windowResizability(.contentMinSize)
+        } else {
+            self
+        }
+        #else
+        self
+        #endif
+    }
+}

@@ -92,7 +92,7 @@ let group = vectorChapters[idx]
             } message: {
                 Text(downloads.errorMessage ?? "未知错误")
             }
-            .onChange(of: downloads.errorMessage) { _, newValue in
+            .onChange(of: downloads.errorMessage) { newValue in
                 if newValue != nil { showDownloadError = true }
             }
         }

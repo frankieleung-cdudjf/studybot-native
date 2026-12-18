@@ -481,13 +481,13 @@ struct HomeStackCard: View {
                 .frame(width: 200, height: 200)
                 .blur(radius: 45)
                 .offset(x: 150, y: -90)
-            Image(systemName: icon)
+            Image(systemName: sbSymbol(icon))
                 .font(.system(size: 92, weight: .semibold))
                 .foregroundStyle(Color.white.opacity(0.16))
                 .offset(x: 210, y: 46)
             VStack(alignment: .leading, spacing: 8) {
                 HStack(spacing: 6) {
-                    Image(systemName: icon)
+                    Image(systemName: sbSymbol(icon))
                         .font(.system(size: 13, weight: .bold))
                     Text(eyebrow)
                         .font(.subheadline.weight(.bold))
@@ -660,7 +660,7 @@ struct SubjectCardView: View {
                 Text(store.subjectName(subjectKey))
                     .font(.title3.bold())
                 Spacer()
-                Image(systemName: SBColor.subjectIcon(subjectKey))
+                Image(systemName: sbSymbol(SBColor.subjectIcon(subjectKey)))
                     .font(.system(size: 16, weight: .semibold))
                     .foregroundStyle(.white)
                     .frame(width: SBLayout.iconSize, height: SBLayout.iconSize)
@@ -1257,13 +1257,13 @@ struct PhotoSolveView: View {
                 }
                 return true
             }
-            .onChange(of: pendingImage) { _, newImage in
+            .onChange(of: pendingImage) { newImage in
                 // 新图先进入框选页，不直接解题
                 if let newImage {
                     cropSourceImage = PhotoSolveService.orientedImage(newImage) // v10 原图框选，裁剪后才压缩
                 }
             }
-            .onChange(of: image) { _, _ in
+            .onChange(of: image) { _ in
                 // 换图（确认新裁剪）后清空旧结果与追问，避免旧解析配新图
                 result = nil
                 solveError = nil

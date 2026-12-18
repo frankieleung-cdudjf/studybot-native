@@ -68,10 +68,7 @@ struct StudyBotApp: App {
                 .frame(minWidth: DeviceAdapt.isMac ? 900 : nil,
                        minHeight: DeviceAdapt.isMac ? 640 : nil)
         }
-        #if targetEnvironment(macCatalyst)
-        .defaultSize(width: 1180, height: 820)
-        .windowResizability(.contentMinSize)
-        #endif
+        .sbWindowDefaults()
     }
 }
 
@@ -186,6 +183,8 @@ struct ContentView: View {
                     .accessibilityHidden(selection != .profile)
             }
             .environmentObject(tabVisibility)
+            // iPad regular 宽窗：内容限可读宽度居中不拉伸；分屏窄窗自动回落全宽
+            .frame(maxWidth: 1180, maxHeight: .infinity)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             // 悬浮液态玻璃胶囊 Tab：半透明材质 + 折射亮边 + 选中 pill + 弹簧动效，
             // 滚动收起 / 展开；二级详情页在栈上时隐藏（TabBarVisibility.isTabBarHidden）。
@@ -194,6 +193,7 @@ struct ContentView: View {
             // 现用 .ignoresSafeArea(edges: .bottom) 以真屏底定位，底部间距只取
             // DeviceAdapt.tabBarBottomOffset（= 安全区 + 10pt），不再叠加。
             FloatingTabBar(selection: $selection)
+                .frame(maxWidth: 560)
                 .padding(.horizontal, 16)
                 .padding(.bottom, DeviceAdapt.tabBarBottomOffset)
                 .ignoresSafeArea(edges: .bottom)
@@ -203,7 +203,7 @@ struct ContentView: View {
                 .accessibilityHidden(tabVisibility.isTabBarHidden)
                 .allowsHitTesting(!tabVisibility.isTabBarHidden)
         }
-        .onChange(of: selection) { _, _ in tabVisibility.resetForTabChange() }
+        .onChange(of: selection) { _ in tabVisibility.resetForTabChange() }
         .background(GlassBackground())
         .background {
             // Mac 操作逻辑：⌘1–⌘5 切 Tab（手机端无键盘，不生效）
@@ -245,7 +245,7 @@ struct EmptyStateView: View {
     var systemImage: String = "tray"
     var body: some View {
         VStack(spacing: 12) {
-            Image(systemName: systemImage)
+            Image(systemName: sbSymbol(systemImage))
                 .font(.system(size: 36))
                 .foregroundStyle(.secondary)
             Text(text)
