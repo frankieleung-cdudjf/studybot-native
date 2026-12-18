@@ -28,6 +28,7 @@ SWIFT_FILES = [
     "StepPerformance.swift", "DIYBench.swift", "MathContentData.swift",
     "MathHDAssets.swift", "MathHDStage.swift", "MindMap.swift",
     "ParamControls.swift", "MathTeaching.swift",  # 线C讲解层
+    "MathExpandF.swift",  # 线F高频专属模型
 ]
 RESOURCE_FILES = ["math-data.json", "teaching-data.json"]  # 线C讲解数据  # MathLab/Resources/ 下，进 Resources 打包阶段
 # 线A 高清资产：MathLab/Resources/MathXAssets 以 folder reference 入包
@@ -290,12 +291,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "2",
+    "CURRENT_PROJECT_VERSION": "3",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "1.1.0",
+    "MARKETING_VERSION": "1.2.0",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.math",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
@@ -317,8 +318,8 @@ tgt_common = {
     "INFOPLIST_FILE": "MathLab/Info.plist",
     "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
-    "MARKETING_VERSION": "1.1.0",
-    "CURRENT_PROJECT_VERSION": "2",
+    "MARKETING_VERSION": "1.2.0",
+    "CURRENT_PROJECT_VERSION": "3",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.math",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",

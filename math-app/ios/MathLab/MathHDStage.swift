@@ -95,14 +95,14 @@ enum MathHDMapping {
         "conic-ellipse": "ellipse_string_rig",
         "conic-hyperbola": "hyperbola_zipper_rig",
         "conic-parabola": "parabola_focus_rig",
-        "conic-line": "conic_section_ellipse",
-        "conic-midchord": "conic_section_ellipse",
-        "conic-fixed-point": "parabola_focus_rig",
-        "conic-fixed-value": "ellipse_string_rig",
-        "conic-area": "conic_section_parabola",
-        "conic-locus": "ellipse_string_rig",
-        "conic-eccentricity": "double_cone",
-        "conic-focal": "parabola_focus_rig",
+        "conic-line": "fx_line_conic_rig",
+        "conic-midchord": "fx_midchord_pointdiff_rig",
+        "conic-fixed-point": "fx_fixed_point_rig",
+        "conic-fixed-value": "fx_fixed_value_rig",
+        "conic-area": "fx_conic_area_rig",
+        "conic-locus": "fx_locus_moving_rig",
+        "conic-eccentricity": "fx_eccentricity_rig",
+        "conic-focal": "fx_focal_chord_rig",
         // 立体 22（几何体 + 三棱锥分型）
         "solid-prism": "triangular_prism", "solid-pyramid": "square_pyramid",
         "solid-frustum": "square_frustum", "solid-cylinder": "cylinder",
@@ -111,8 +111,8 @@ enum MathHDMapping {
         "solid-section": "cube_section_hexagon", "solid-unfold": "cube_net",
         "tet-regular": "regular_tetrahedron",
         "tet-regular-pyramid": "triangular_pyramid",
-        "tet-corner": "right_angle_tetrahedron",
-        "tet-opposite-equal": "opposite_edges_tetrahedron",
+        "tet-corner": "fx_tet_corner_rig",
+        "tet-opposite-equal": "fx_tet_opposite_rig",
         "tet-opposite-perp": "opposite_edges_tetrahedron",
         "tet-side-perp-base": "right_angle_tetrahedron",
         "tet-right-base": "triangular_pyramid",
@@ -123,26 +123,26 @@ enum MathHDMapping {
         "tet-prism-cut": "triangular_prism",
         // 外接/内切 14
         "circ-cuboid": "cuboid_circumscribed_sphere",
-        "circ-prism": "prism_circumscribed_sphere",
-        "circ-regular-pyramid": "pyramid_circumscribed_sphere",
-        "circ-corner": "circumscribed_sphere_tetrahedron",
+        "circ-prism": "fx_circ_prism_rig",
+        "circ-regular-pyramid": "fx_circ_pyramid_rig",
+        "circ-corner": "fx_circ_corner_rig",
         "circ-opposite-equal": "circumscribed_sphere_tetrahedron",
         "circ-center-locate": "sphere_tangent_plane",
         "circ-section": "sphere_section",
         "circ-cone-cylinder": "cone",
         "insc-volume": "inscribed_sphere_tetrahedron",
         "insc-regular-tetra": "inscribed_sphere_tetrahedron",
-        "insc-regular-pyramid": "square_pyramid",
-        "insc-cone": "cone", "insc-cylinder": "cylinder",
+        "insc-regular-pyramid": "fx_insc_pyramid_rig",
+        "insc-cone": "fx_insc_cone_rig", "insc-cylinder": "cylinder",
         "insc-cuboid": "cube_inscribed_sphere",
         // 建系/关系 15
         "coord-build": "coordinate_stage", "coord-points": "coordinate_axes_3d",
         "coord-normal": "vector_arrows_set",
-        "coord-line-plane-angle": "line_plane_angle_rig",
-        "coord-dihedral": "dihedral_angle_rig",
-        "coord-point-plane-dist": "sphere_tangent_plane",
+        "coord-line-plane-angle": "fx_line_plane_angle_rig",
+        "coord-dihedral": "fx_dihedral_rig",
+        "coord-point-plane-dist": "fx_point_plane_dist_rig",
         "coord-point-line-dist": "skew_lines_rig",
-        "coord-skew": "skew_lines_rig",
+        "coord-skew": "fx_skew_dist_rig",
         "coord-vs-geometry": "coordinate_stage",
         "rel-line-line": "skew_lines_rig",
         "rel-line-plane-parallel": "line_plane_angle_rig",
@@ -151,14 +151,14 @@ enum MathHDMapping {
         "rel-plane-plane-perp": "dihedral_angle_rig",
         "rel-angle-dist": "dihedral_angle_rig",
         // 三角数列向量概率 15
-        "trig-unit-circle": "unit_circle", "trig-identity": "unit_circle",
-        "trig-triangle-solve": "protractor_instrument",
-        "seq-arithmetic": "abacus", "seq-geometric": "coin_stack",
+        "trig-unit-circle": "fx_sine_five_points_rig", "trig-identity": "unit_circle",
+        "trig-triangle-solve": "fx_triangle_solve_rig",
+        "seq-arithmetic": "fx_seq_arith_rig", "seq-geometric": "fx_seq_geo_rig",
         "seq-sum-methods": "geoboard_rig", "seq-recurrence": "helix_curve",
-        "vec-plane": "vector_arrows_set", "vec-space": "vector_arrows_set",
+        "vec-plane": "fx_vec_projection_rig", "vec-space": "vector_arrows_set",
         "prob-counting": "dice_pair", "prob-classical": "spinner_wheel",
-        "prob-distribution": "galton_board", "prob-binomial": "galton_board",
-        "prob-normal": "gaussian_surface", "prob-stats": "galton_board",
+        "prob-distribution": "galton_board", "prob-binomial": "fx_prob_binomial_rig",
+        "prob-normal": "fx_prob_normal_rig", "prob-stats": "galton_board",
     ]
 
     static func asset(forTopicID id: String) -> String? { byTopicID[id] }
@@ -302,7 +302,7 @@ struct MathHDPanel: View {
     }
 }
 
-/// 高清展厅：全部 81 件逐件可打开（展厅本体为首件）
+/// 高清展厅：全部 129 件逐件可打开（展厅本体为首件）
 struct MathHDHallView: View {
     @State private var query = ""
 

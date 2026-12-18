@@ -21,6 +21,7 @@
 import SceneKit
 import ModelIO
 import UIKit
+import ImageIO
 
 enum MathHDQuality {
     case balanced   // 默认：60fps / MSAA 2x / 阴影 1024
@@ -41,7 +42,7 @@ enum MathHDQuality {
 }
 
 enum MathHD {
-    /// 81 件逐件建模模型（与 MathXAssets/models-manifest.json 一一对应）
+    /// 129 件逐件建模模型（81 件原有 + 48 件高频考点专属）
     static let modelNames: [String] = [
         "abacus", "calculator", "catenoid", "chalk_and_board",
         "circumscribed_sphere_tetrahedron", "coin_stack", "compass_instrument", "cone",
@@ -63,9 +64,26 @@ enum MathHD {
         "square_frustum", "square_pyramid", "tangram_set", "three_perpendiculars_rig", "torus",
         "triangular_bipyramid", "triangular_frustum", "triangular_prism", "triangular_pyramid",
         "unit_circle", "vector_arrows_set",
+        // 高频考点专属模型 48 件（逐个专属实体）
+        "fx_ellipse_moving_rig", "fx_hyperbola_moving_rig", "fx_parabola_moving_rig",
+        "fx_chord_length_rig", "fx_half_chord_rig", "fx_midchord_pointdiff_rig",
+        "fx_focal_chord_rig", "fx_eccentricity_rig", "fx_line_conic_rig",
+        "fx_fixed_point_rig", "fx_fixed_value_rig", "fx_conic_tangent_rig",
+        "fx_locus_moving_rig", "fx_conic_area_rig", "fx_hidden_zero_rig",
+        "fx_tangent_scale_rig", "fx_construct_function_rig", "fx_extremum_shift_rig",
+        "fx_deriv_zero_count_rig", "fx_common_tangent_rig", "fx_param_monotone_rig",
+        "fx_prove_ineq_rig", "fx_transform_rig", "fx_zero_count_rig",
+        "fx_always_exists_rig", "fx_parity_symmetry_rig", "fx_piecewise_zero_rig",
+        "fx_hook_extremum_rig", "fx_circ_corner_rig", "fx_circ_prism_rig",
+        "fx_circ_pyramid_rig", "fx_circ_cone_rig", "fx_insc_cone_rig",
+        "fx_insc_pyramid_rig", "fx_tet_corner_rig", "fx_tet_opposite_rig",
+        "fx_line_plane_angle_rig", "fx_dihedral_rig", "fx_point_plane_dist_rig",
+        "fx_skew_dist_rig", "fx_sine_five_points_rig", "fx_triangle_solve_rig",
+        "fx_seq_arith_rig", "fx_seq_geo_rig", "fx_vec_projection_rig",
+        "fx_vec_equal_sum_rig", "fx_prob_binomial_rig", "fx_prob_normal_rig",
     ]
 
-    /// 100 套 PBR 材质（albedo/roughness/normal/metalness 四图齐全）
+    /// 132 套 PBR 材质（100 套原有 + 32 套高频模型新材质，四图齐全）
     static let materialNames: [String] = [
         "abacus_bead", "acrylic_clear", "aluminium_plate", "amber_plastic", "bakelite_black",
         "ball_blue", "ball_red", "ball_yellow", "bamboo", "blue_enamel", "brass",
@@ -87,6 +105,18 @@ enum MathHD {
         "tangram_amber", "tangram_red", "tangram_teal", "teal_plastic", "terracotta",
         "tessellation", "velvet_dark", "violet_plastic", "water_surface", "white_enamel",
         "whiteboard", "wood_bench", "wood_walnut", "zinc_plate",
+        // 高频模型新材质 32 套 PBR 四图
+        "fx_glass_cyan", "fx_glass_violet", "fx_metal_copper",
+        "fx_metal_titanium", "fx_enamel_indigo", "fx_enamel_teal",
+        "fx_enamel_amber", "fx_enamel_rose", "fx_marble_blue",
+        "fx_marble_violet", "fx_carbon_weave", "fx_brushed_gold",
+        "fx_chalk_grid", "fx_graph_glow", "fx_pearl_mint",
+        "fx_obsidian_blue", "fx_wood_maple", "fx_leather_navy",
+        "fx_ceramic_sky", "fx_rubber_slate", "fx_hologram_grid",
+        "fx_sandstone", "fx_ice_crystal", "fx_velvet_indigo",
+        "fx_marble_mint", "fx_marble_rose", "fx_ice_violet",
+        "fx_carbon_blue", "fx_wood_oak", "fx_glass_amber",
+        "fx_enamel_mint", "fx_metal_bronze",
     ]
 
     /// 9 张环境 IBL / 星空 / 舞台背景单图（8192x4096 等距柱状，文件名为 <name>.png）
@@ -110,11 +140,28 @@ enum MathHD {
         guard let url = Bundle.main.url(
             forResource: name, withExtension: "png",
             subdirectory: "MathXAssets/Textures"),
-              let img = UIImage(contentsOfFile: url.path) else {
+              let img = Self.downsampled(url: url, maxPixel: 1024) else {
             return nil
         }
         textureCache[name] = img
         return img
+    }
+
+    /// 运行时解码封顶：4096 资产按需降采样到 1024 解码（文件不缩水），
+    /// 降低显存与发热；同屏只加载当前场景材质，离屏 clearCaches 释放。
+    private static func downsampled(url: URL, maxPixel: Int) -> UIImage? {
+        let options: [CFString: Any] = [
+            kCGImageSourceCreateThumbnailFromImageAlways: true,
+            kCGImageSourceCreateThumbnailWithTransform: true,
+            kCGImageSourceThumbnailMaxPixelSize: maxPixel,
+            kCGImageSourceShouldCacheImmediately: true,
+        ]
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+              let cg = CGImageSourceCreateThumbnailAtIndex(
+                source, 0, options as CFDictionary) else {
+            return UIImage(contentsOfFile: url.path)
+        }
+        return UIImage(cgImage: cg)
     }
 
     private static func apply(_ image: UIImage?, to property: SCNMaterialProperty,

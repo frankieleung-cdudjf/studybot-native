@@ -33,6 +33,7 @@
 		DA75FA98CAB859073483FBF2 = {isa = PBXBuildFile; fileRef = EB7ADC7AC333EB812B4205A9; };
 		4845E23ECAECA35E39CC21D3 = {isa = PBXBuildFile; fileRef = 717D150B2190B7786C5F2B5A; };
 		F8E1CA27481F1FF4F3C619AD = {isa = PBXBuildFile; fileRef = F43CE80960DD528E633451B9; };
+		CACB0F47B3F00C8D07EEF620 = {isa = PBXBuildFile; fileRef = 85940B0D6AD4F62FE08846ED; };
 		DEC74508A6ECB1B13C5D602E = {isa = PBXBuildFile; fileRef = 1FEBF45C9F5B3DFC53F41CC9; };
 		A72274568CF80155402CB282 = {isa = PBXBuildFile; fileRef = 6F6C122F4475AA1D4101A522; };
 		E4771E14EE13173F65C5BA4E = {isa = PBXBuildFile; fileRef = 7C73B1166C2DFF9D09973B0D; };
@@ -66,6 +67,7 @@
 		EB7ADC7AC333EB812B4205A9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MindMap.swift; path = MindMap.swift; sourceTree = "<group>"; };
 		717D150B2190B7786C5F2B5A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ParamControls.swift; path = ParamControls.swift; sourceTree = "<group>"; };
 		F43CE80960DD528E633451B9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathTeaching.swift; path = MathTeaching.swift; sourceTree = "<group>"; };
+		85940B0D6AD4F62FE08846ED = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathExpandF.swift; path = MathExpandF.swift; sourceTree = "<group>"; };
 		1FEBF45C9F5B3DFC53F41CC9 = {isa = PBXFileReference; lastKnownFileType = text.json; name = math-data.json; path = math-data.json; sourceTree = "<group>"; };
 		6F6C122F4475AA1D4101A522 = {isa = PBXFileReference; lastKnownFileType = text.json; name = teaching-data.json; path = teaching-data.json; sourceTree = "<group>"; };
 		9165285C1F1223F4A0497A41 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -127,6 +129,7 @@
 				EB7ADC7AC333EB812B4205A9,
 				717D150B2190B7786C5F2B5A,
 				F43CE80960DD528E633451B9,
+				85940B0D6AD4F62FE08846ED,
 				9165285C1F1223F4A0497A41,
 				BE7C98F6F8DB7F69C5C4A341,
 				C4B312C7989454A190756905,
@@ -235,6 +238,7 @@
 				DA75FA98CAB859073483FBF2,
 				4845E23ECAECA35E39CC21D3,
 				F8E1CA27481F1FF4F3C619AD,
+				CACB0F47B3F00C8D07EEF620,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -248,12 +252,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -276,12 +280,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -300,8 +304,8 @@
 				INFOPLIST_FILE = MathLab/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.1.0;
-				CURRENT_PROJECT_VERSION = 2;
+				MARKETING_VERSION = 1.2.0;
+				CURRENT_PROJECT_VERSION = 3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -320,8 +324,8 @@
 				INFOPLIST_FILE = MathLab/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.1.0;
-				CURRENT_PROJECT_VERSION = 2;
+				MARKETING_VERSION = 1.2.0;
+				CURRENT_PROJECT_VERSION = 3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.math;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;

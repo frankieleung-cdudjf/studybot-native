@@ -2,7 +2,7 @@
 """数境 MathX 四线集成闸门审计（Gate2 文字 / Gate3 题图 / 计数）。
 
 硬指标必须为 0：禁用向量词、斜线分数（数字/数字）、内部占位话术、
-分值小数尾巴。计数：79 专题接线、29 滑杆、HD 映射、81 资产、
+分值小数尾巴。计数：79 专题接线、29 滑杆、HD 映射、129 资产、
 考点/公式/例题/考场/工具/搜索、步骤/DIY。
 """
 import json
@@ -113,7 +113,7 @@ def main():
             if f.endswith(".png"):
                 pngs.append(f)
     print(f"HD assets: obj={len(objs)} png={len(pngs)}")
-    if len(objs) != 81 or len(pngs) != 409:
+    if len(objs) != 129 or len(pngs) != 537:
         failures.append("HD asset count mismatch")
     if os.path.isdir(os.path.join(APP, "Resources", "Models3D")) or \
             os.path.isdir(os.path.join(APP, "Resources", "Textures3D")):
