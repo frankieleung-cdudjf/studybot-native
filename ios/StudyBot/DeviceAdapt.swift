@@ -211,6 +211,17 @@ enum SBSymbolCompat {
 extension View {
     /// iOS 17 contentTransition(.numericText)；iOS 16 回落普通数字切换
     /// （既有弹簧计数动画仍在，仅少数字滚动过渡）。
+    /// presentationCornerRadius 为 iOS 16.4 API；16.0–16.3 回落默认圆角
+    /// （iPad 第9代 16.6.1 仍生效）。
+    @ViewBuilder
+    func sbPresentationCornerRadius(_ radius: CGFloat) -> some View {
+        if #available(iOS 16.4, macOS 13.3, *) {
+            self.presentationCornerRadius(radius)
+        } else {
+            self
+        }
+    }
+
     @ViewBuilder
     func sbNumericTransition(value: Double) -> some View {
         if #available(iOS 17.0, macOS 14.0, *) {

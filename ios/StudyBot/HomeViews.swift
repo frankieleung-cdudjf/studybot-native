@@ -131,7 +131,7 @@ struct HomeView: View {
                 HomeStatsSheetView()
                     .presentationDetents([.large])
                     .presentationDragIndicator(.hidden)
-                    .presentationCornerRadius(28)
+                    .sbPresentationCornerRadius(28)
             }
         }
     }

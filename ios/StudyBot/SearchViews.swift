@@ -439,7 +439,7 @@ extension View {
     func sbSheetStyle() -> some View {
         presentationDetents([.large])
             .presentationDragIndicator(.visible)
-            .presentationCornerRadius(28)
+            .sbPresentationCornerRadius(28)
     }
 }
 
