@@ -820,6 +820,7 @@ struct IndustrialPlayerView: View {
 
     var body: some View {
         // iPad 横屏宽窗：舞台+控制左侧，解析贴右侧；其余保持上下排
+        Group {
         if sizeClass == .regular, availableWidth >= 980 {
             HStack(alignment: .top, spacing: 14) {
                 VStack(alignment: .leading, spacing: 14) {
@@ -835,6 +836,7 @@ struct IndustrialPlayerView: View {
                 controlCard
                 analysisSection
             }
+        }
         }
         .onAppear { isActive = true }
         .onDisappear { isActive = false; playing = false }
