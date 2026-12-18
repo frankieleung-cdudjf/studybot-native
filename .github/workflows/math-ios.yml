@@ -48,6 +48,9 @@ jobs:
       - name: Scene audit gate (line B)
         run: python3 math-app/ios/scene_audit.py
 
+      - name: Expand audit gate (high-frequency models + assets)
+        run: python3 math-app/ios/expand_audit.py
+
       - name: Integration audit gate (four lanes)
         run: |
           python3 math-app/ios/integration_audit.py
@@ -82,8 +85,8 @@ jobs:
           echo "--- HD assets inside app ---"
           ls Payload/MathLab.app/MathXAssets/Models/*.obj | wc -l
           ls Payload/MathLab.app/MathXAssets/Textures/*.png | wc -l
-          test $(ls Payload/MathLab.app/MathXAssets/Models/*.obj | wc -l) -eq 81
-          test $(ls Payload/MathLab.app/MathXAssets/Textures/*.png | wc -l) -eq 409
+          test $(ls Payload/MathLab.app/MathXAssets/Models/*.obj | wc -l) -eq 129
+          test $(ls Payload/MathLab.app/MathXAssets/Textures/*.png | wc -l) -eq 537
           ls -lh Payload/MathLab.app/math-data.json
           /usr/bin/zip -r -q MathLab.ipa Payload
           echo "--- IPA info ---"

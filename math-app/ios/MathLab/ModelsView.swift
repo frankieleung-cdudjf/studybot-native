@@ -34,6 +34,7 @@ struct ModelsView: View {
                     ExtraTopicSections(query: query, category: category)
                 }
                 if category == "全部" && query.isEmpty {
+                    ExpandEntryCard()
                     HDHallEntryCard()
                 }
                 if category == "函数" && MathDataStore.isLoaded {
