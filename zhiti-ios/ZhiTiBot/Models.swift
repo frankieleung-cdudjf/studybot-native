@@ -26,9 +26,11 @@ struct LocalPaper: Decodable {
     var kind: String
     var province: String?
     var subject: String
-    var url: String
+    var url: String?
+    var sourceUrl: String?
     var year: Int?
     var note: String?
+    var link: String { url ?? sourceUrl ?? "" }
 }
 
 let subjects = ["全部", "数学", "英语", "物理", "化学", "生物"]
@@ -118,7 +120,7 @@ final class Store: ObservableObject {
                         source: "StudyBot本地库", subject: p.subject,
                         kind: p.kind == "answer" ? "答案解析" : "真题试卷",
                         summary: "\(p.year ?? 0) · \(p.province ?? "") · \(p.subject) · 公开免费，可直接下载 PDF",
-                        url: p.url, year: p.year, province: p.province,
+                        url: p.link, year: p.year, province: p.province,
                         tags: [p.subject, p.province ?? "", p.kind == "answer" ? "答案" : "试卷"].filter { !$0.isEmpty })
         }
     }

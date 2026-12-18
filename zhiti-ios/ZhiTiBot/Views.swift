@@ -152,7 +152,7 @@ struct FlowChips: View {
     var body: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 8)], alignment: .leading, spacing: 8) {
             ForEach(items, id: \.self) { p in
-                Button(p) { tap(p) }.font(.subheadline).padding(.horizontal, 12).padding(.vertical, 8)
+                Button(p) { tap(p) }.font(.subheadline).lineLimit(1).padding(.horizontal, 12).padding(.vertical, 8)
                     .background(Capsule().fill(Color.blue.opacity(0.12))).foregroundColor(.blue)
             }
         }
