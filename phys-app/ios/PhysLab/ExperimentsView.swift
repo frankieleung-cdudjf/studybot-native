@@ -120,6 +120,8 @@ struct ExperimentDetailView: View {
                 header
                 PhysStageView(sceneKind: experiment.sceneKind,
                               title: experiment.title)
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 420),
+                          alignment: .leading, spacing: 12) {
                 if !experiment.apparatus.isEmpty {
                     listCard(title: "实验器材", icon: "wrench.and.screwdriver.fill",
                              color: Theme.accent, items: experiment.apparatus,
@@ -130,11 +132,14 @@ struct ExperimentDetailView: View {
                              color: Color(red: 0.05, green: 0.62, blue: 0.75),
                              items: experiment.steps, numbered: true)
                 }
+                }
                 PhysStepStageView(experimentId: experiment.id,
                                   title: experiment.title,
                                   sceneKind: experiment.sceneKind,
                                   apparatus: experiment.apparatus,
                                   textSteps: experiment.steps)
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 420),
+                          alignment: .leading, spacing: 12) {
                 if !experiment.phenomena.isEmpty {
                     listCard(title: "现象观察", icon: "eye.fill",
                              color: Color(red: 0.15, green: 0.72, blue: 0.40),
@@ -151,6 +156,7 @@ struct ExperimentDetailView: View {
                     listCard(title: "误差分析", icon: "exclamationmark.triangle.fill",
                              color: Theme.amber, items: experiment.errors,
                              numbered: false)
+                }
                 }
                 PhysDIYSectionView(experimentTitle: experiment.title,
                                    apparatus: experiment.apparatus)
@@ -224,6 +230,9 @@ struct ExperimentDetailView: View {
                 }
             }
         }
+        .frame(maxWidth: .infinity,
+               maxHeight: isRegular ? .infinity : nil,
+               alignment: .topLeading)
         .physCard()
     }
 }

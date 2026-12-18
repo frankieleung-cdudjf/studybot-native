@@ -175,7 +175,7 @@ struct HomeView: View {
             SectionHeader(title: "重点专区", subtitle: "电学双层 · 复合场 · 天体圆周 · 波动单摆",
                           color: Theme.amber)
             LazyVGrid(columns: isRegular
-                        ? [GridItem(.adaptive(minimum: 250, maximum: 420), spacing: 14)]
+                        ? [GridItem(.adaptive(minimum: 340, maximum: 620), spacing: 14)]
                         : [GridItem(.flexible(), spacing: 12),
                            GridItem(.flexible(), spacing: 12)],
                       spacing: isRegular ? 14 : 12) {

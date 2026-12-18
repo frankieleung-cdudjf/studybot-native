@@ -23,10 +23,17 @@ struct MineView: View {
             VStack(alignment: .leading, spacing: 16) {
                 header
                 favoritesSection
-                appearanceSection
-                progressSection
-                toolsSection
-                aboutSection
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 420),
+                          alignment: .leading, spacing: 16) {
+                    appearanceSection
+                        .frame(maxHeight: .infinity, alignment: .top)
+                    progressSection
+                        .frame(maxHeight: .infinity, alignment: .top)
+                    toolsSection
+                        .frame(maxHeight: .infinity, alignment: .top)
+                    aboutSection
+                        .frame(maxHeight: .infinity, alignment: .top)
+                }
             }
             .adaptivePage(regularMax: 980)
             .padding(.vertical, 16)

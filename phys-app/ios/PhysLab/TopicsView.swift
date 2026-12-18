@@ -179,6 +179,8 @@ struct TopicsView: View {
             }
             .buttonStyle(.plain)
             if expanded {
+                LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 360),
+                          alignment: .leading, spacing: 4) {
                 ForEach(chapter.checkpoints) { cp in
                     NavigationLink(value: cp) {
                         HStack(spacing: 10) {
@@ -200,6 +202,7 @@ struct TopicsView: View {
                         .frame(minHeight: 44)
                     }
                     .buttonStyle(.plain)
+                }
                 }
             }
         }

@@ -38,6 +38,8 @@ struct GlobalSearchView: View {
                     .physCard()
                     VStack(alignment: .leading, spacing: 12) {
                         SectionHeader(title: "重点专区直达")
+                        LazyVGrid(columns: PhysLayout.columns(regular: isRegular, minimum: 420),
+                                  alignment: .leading, spacing: 12) {
                         ForEach(FocusZones.all) { zone in
                             NavigationLink { FocusZoneDetailView(zone: zone) } label: {
                                 HStack(spacing: 12) {
@@ -62,6 +64,7 @@ struct GlobalSearchView: View {
                                 }
                             }
                             .buttonStyle(.plain)
+                        }
                         }
                     }
                     .physCard()

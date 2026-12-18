@@ -268,7 +268,8 @@ jobs:
               xcrun simctl launch "$UDID" com.tifen.phys \
                 -physScreenshotPage "$page"
               case "$page" in
-                experiment-*|model-detail|zone-*|step-*|diy-bench*|scene-*) sleep 18 ;;
+                diy-bench*|scene-*) sleep 40 ;;
+                experiment-*|model-detail|zone-*|step-*) sleep 18 ;;
                 *) sleep 6 ;;
               esac
               xcrun simctl io "$UDID" screenshot \
@@ -286,7 +287,7 @@ jobs:
               xcrun simctl terminate "$UDID" com.tifen.phys || true
               xcrun simctl launch "$UDID" com.tifen.phys \
                 -physScreenshotPage "$page"
-              sleep 10
+              case "$page" in diy-bench*) sleep 30 ;; *) sleep 10 ;; esac
               xcrun simctl io "$UDID" screenshot \
                 "screenshots-ipad/ipad-${page}-${appearance}-AX3.png"
               echo "shot ipad ${page} ${appearance} AX3"
