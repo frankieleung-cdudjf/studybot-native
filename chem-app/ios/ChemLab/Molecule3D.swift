@@ -61,6 +61,7 @@ enum ElementStyle {
 }
 
 struct MoleculeLabView: View {
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var category = "全部"
     @State private var query = ""
     private var categories: [String] {
@@ -113,6 +114,7 @@ struct MoleculeLabView: View {
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -152,7 +154,7 @@ struct MoleculeDetailView: View {
                                                 selected = idx
                                             }
                                         })
-                        .frame(height: 360)
+                        .frame(height: sizeClass == .regular ? 540 : 360)
                     VStack(alignment: .leading, spacing: 4) {
                         Text(model.formula).font(.title2.bold()).foregroundStyle(.white)
                         Text("\(model.name) · \(model.geometry) · 真 3D").font(.footnote.weight(.semibold))
@@ -244,6 +246,7 @@ struct MoleculeDetailView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }.chemCard()
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.82), value: selected)
         }

@@ -1345,6 +1345,7 @@ struct IndustrialHubView: View {
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85),
                        value: section)
@@ -1547,10 +1548,13 @@ struct IndustrialThemeDetailView: View {
     private var store: IndustrialStore { .shared }
 
     var body: some View {
+        GeometryReader { geo in
         ScrollView {
             LazyVStack(spacing: 14) {
                 hero.staggered(0)
-                IndustrialPlayerView(theme: theme).staggered(1)
+                IndustrialPlayerView(theme: theme,
+                                     availableWidth: geo.size.width)
+                    .staggered(1)
                 if !theme.equations.isEmpty {
                     EquationListSection(
                         title: "核心方程式",
@@ -1562,7 +1566,9 @@ struct IndustrialThemeDetailView: View {
                               items: theme.keyPoints).staggered(3)
                 relatedQuestions.staggered(4)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
+        }
         }
         .pageBackground()
         .bottomTabClearance()
@@ -1679,6 +1685,7 @@ struct IndustrialQuestionDetailView: View {
                     .staggered(3)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()

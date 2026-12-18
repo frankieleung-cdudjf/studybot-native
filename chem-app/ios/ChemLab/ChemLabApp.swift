@@ -16,7 +16,8 @@ struct ChemLabApp: App {
             // -chemScreenshotZ <序数>，直达展厅各模式供 simctl 截图过闸门；
             // Release 包不含此代码，正式行为不受影响。
             if let page = Self.screenshotPage {
-                ScreenshotRootView(page: page, z: Self.screenshotZ)
+                ScreenshotRootView(page: page, z: Self.screenshotZ,
+                                   landscape: Self.screenshotLandscape)
                     .environmentObject(store)
                     .preferredColorScheme(
                         AppearanceMode(rawValue: appearanceRaw)?.colorScheme)
@@ -69,6 +70,13 @@ struct ChemLabApp: App {
         return args[i + 1]
     }
 
+    static var screenshotLandscape: Bool {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-chemScreenshotLandscape"),
+              i + 1 < args.count else { return false }
+        return args[i + 1] == "1"
+    }
+
     static var screenshotZ: Int {
         let args = ProcessInfo.processInfo.arguments
         guard let i = args.firstIndex(of: "-chemScreenshotZ"),
@@ -104,6 +112,7 @@ struct ChemLabApp: App {
 struct ScreenshotRootView: View {
     var page: String
     var z: Int
+    var landscape: Bool = false
     @EnvironmentObject private var store: DataStore
 
     private func compound(_ id: String) -> Compound? {
@@ -114,6 +123,16 @@ struct ScreenshotRootView: View {
     }
 
     var body: some View {
+        content
+            .onAppear {
+                // iPad 截图矩阵横屏组：请求横屏（regular 不强制方向，
+                // 正式行为不受影响，仅 Debug 截图路由）
+                Orientation.request(landscape ? .landscape : .portrait)
+            }
+    }
+
+    @ViewBuilder
+    private var content: some View {
         switch page {
         // 任务K超级集成关键页：单质专区/新单质详情/例题判分/
         // DIY台面三态/步骤动画演中帧（均独立导航栈，无底部Tab，
@@ -250,6 +269,22 @@ struct ScreenshotRootView: View {
         case "hall-skyline":
             NavigationStack {
                 AtomHallView(initialZ: z, initialMode: .skyline)
+            }
+        case "tab-home":
+            RootView(initialTab: 0)
+        case "tab-compounds":
+            RootView(initialTab: 1)
+        case "tab-experiments":
+            RootView(initialTab: 2)
+        case "tab-periodic":
+            RootView(initialTab: 3)
+        case "tab-favorites":
+            RootView(initialTab: 4)
+        case "substance":
+            NavigationStack {
+                if let item = compound("cmp-0170") {
+                    SubstanceCenterView(item: item)
+                } else { RootView() }
             }
         default:
             RootView()

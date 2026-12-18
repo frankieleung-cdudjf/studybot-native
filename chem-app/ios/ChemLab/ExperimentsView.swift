@@ -69,15 +69,18 @@ struct ExperimentsView: View {
                             ? "数据文件就绪后，这里会列出全部实验方法。"
                             : "换个关键词或分类试试。")
                 } else {
-                    ForEach(Array(filtered.enumerated()), id: \.element.id) { index, item in
-                        NavigationLink(value: item) {
-                            ExperimentRow(item: item)
+                    LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                        ForEach(Array(filtered.enumerated()), id: \.element.id) { index, item in
+                            NavigationLink(value: item) {
+                                ExperimentRow(item: item)
+                            }
+                            .buttonStyle(PressableStyle())
+                            .staggered(index)
                         }
-                        .buttonStyle(PressableStyle())
-                        .staggered(index)
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: filtered.map(\.id))
@@ -117,6 +120,7 @@ struct ExperimentRow: View {
             }
         }
         .chemCard()
+        .frame(maxHeight: .infinity, alignment: .top)
         .contentShape(Rectangle())
     }
 }
@@ -176,6 +180,7 @@ struct ExperimentDetailView: View {
                 BulletSection(title: "高考考点", icon: "target", items: item.examPoints).staggered(9)
                 ExamAnalysisSection(experimentId: item.id).staggered(10)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }

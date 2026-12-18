@@ -80,15 +80,18 @@ struct CompoundsView: View {
                             ? "数据文件就绪后，这里会列出全部化合物。"
                             : "换个关键词或分类试试：化学式用普通写法（如 Na2CO3），也可搜俗名（如 纯碱、小苏打）。")
                 } else {
-                    ForEach(Array(filtered.enumerated()), id: \.element.id) { index, item in
-                        NavigationLink(value: item) {
-                            CompoundRow(item: item)
+                    LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                        ForEach(Array(filtered.enumerated()), id: \.element.id) { index, item in
+                            NavigationLink(value: item) {
+                                CompoundRow(item: item)
+                            }
+                            .buttonStyle(PressableStyle())
+                            .staggered(index)
                         }
-                        .buttonStyle(PressableStyle())
-                        .staggered(index)
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: filtered.map(\.id))
@@ -143,6 +146,7 @@ struct CompoundRow: View {
             }
         }
         .chemCard()
+        .frame(maxHeight: .infinity, alignment: .top)
         .contentShape(Rectangle())
     }
 }

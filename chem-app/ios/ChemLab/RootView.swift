@@ -4,7 +4,11 @@ import SwiftUI
 /// Tab 栏与导航栏用毛玻璃材质（液态玻璃层次），内容区标准材质卡片。
 /// navigationDestination 只在每个栈的根部注册一次，避免同一栈内重复注册。
 struct RootView: View {
-    @State private var tab = 0
+    @State private var tab: Int
+
+    init(initialTab: Int = 0) {
+        _tab = State(initialValue: min(max(initialTab, 0), 4))
+    }
 
     var body: some View {
         #if targetEnvironment(macCatalyst)
@@ -78,6 +82,9 @@ struct RootView: View {
             .tabItem { Label("收藏", systemImage: "star.fill") }
             .tag(4)
         }
+        // iPadOS：regular 侧边栏、compact 底部 Tab（分屏/台前调度窄窗
+        // 自动回落紧凑布局）；iPhone 保持底部 Tab 原样。
+        .tabViewStyle(.sidebarAdaptable)
         .tint(Theme.teal)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)

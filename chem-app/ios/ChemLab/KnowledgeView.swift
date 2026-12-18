@@ -58,6 +58,7 @@ struct KnowledgeView: View {
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }
@@ -281,6 +282,7 @@ struct KnowledgePointDetailView: View {
                     generalFallback: QuestionStore.shared.general())
                     .staggered(3)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }

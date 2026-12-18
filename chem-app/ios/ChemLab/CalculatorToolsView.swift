@@ -130,6 +130,7 @@ struct CalculatorView: View {
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }
@@ -235,6 +236,7 @@ struct CalcToolScreen: View {
                     copyButton(outcome).staggered(7)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }

@@ -610,6 +610,11 @@ struct DiyStageCard: View {
     var wireConnected: Bool = true
     var microSpeed: Double = 1
     var height: CGFloat = 400
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    /// iPad regular 舞台放大；compact 保持原高
+    private var stageHeight: CGFloat {
+        sizeClass == .regular ? max(height, 580) : height
+    }
     /// 宏观模式底部右侧附加信息（如步骤指示）
     var stepText: String? = nil
 
@@ -723,7 +728,7 @@ struct DiyStageCard: View {
                             onDiveLabelTap: { dive(to: $0) })
                     }
                 }
-                .frame(height: height)
+                .frame(height: stageHeight)
                 .id(mode)
                 .transition(.opacity.combined(
                     with: .scale(scale: mode == .micro ? 1.12 : 0.94)))
@@ -1073,6 +1078,7 @@ struct DiyLabHubView: View {
                     .staggered(index)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -1147,6 +1153,7 @@ struct DiyCategoryView: View {
                     .staggered(index)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -1162,6 +1169,7 @@ struct DiyBuildView: View {
     var item: Experiment
     @EnvironmentObject private var store: DataStore
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.horizontalSizeClass) private var sizeClass
 
     private enum Phase { case building, running, failed }
     @State private var phase: Phase = .building
@@ -1327,29 +1335,51 @@ struct DiyBuildView: View {
         DiyHaptics.place()
     }
 
+    /// 舞台区（搭建实验台 / 运行舞台），宽窄布局共用同一实例逻辑
+    @ViewBuilder
+    private var stageSection: some View {
+        if phase != .running {
+            // 搭建/失败：实验台常驻（拖放搭建 + 条件联动 +
+            // 失败后果演出）；成功运行切既有宏观/微观舞台
+            DiyBenchCard(item: item, config: config,
+                         slots: build.slots,
+                         focusedSlotId: $focusedSlotId,
+                         placed: selections, input: benchInput,
+                         isActive: isActive && scenePhase == .active,
+                         onPlace: selectOption)
+        }
+        if phase == .running {
+            DiyStageCard(item: item, config: stageConfig, micro: micro,
+                         mode: $mode, progress: progress,
+                         amount: 15, paramValue: paramValue,
+                         isActive: isActive && scenePhase == .active,
+                         electroReversed: electroReversed,
+                         wireConnected: wireConnected,
+                         microSpeed: fastForward ? 3.2 : 1)
+            stageControls
+        }
+    }
+
     var body: some View {
+        GeometryReader { geo in
         ScrollView {
             LazyVStack(spacing: 14) {
                 headerCard
-                if phase != .running {
-                    // 搭建/失败：实验台常驻（拖放搭建 + 条件联动 +
-                    // 失败后果演出）；成功运行切既有宏观/微观舞台
-                    DiyBenchCard(item: item, config: config,
-                                 slots: build.slots,
-                                 focusedSlotId: $focusedSlotId,
-                                 placed: selections, input: benchInput,
-                                 isActive: isActive && scenePhase == .active,
-                                 onPlace: selectOption)
-                }
-                if phase == .running {
-                    DiyStageCard(item: item, config: stageConfig, micro: micro,
-                                 mode: $mode, progress: progress,
-                                 amount: 15, paramValue: paramValue,
-                                 isActive: isActive && scenePhase == .active,
-                                 electroReversed: electroReversed,
-                                 wireConnected: wireConnected,
-                                 microSpeed: fastForward ? 3.2 : 1)
-                    stageControls
+                // iPad 横屏宽窗：舞台左侧放大，选器材/调条件/开始贴右侧；
+                // 窄窗/竖屏/compact 保持原上下排。
+                if sizeClass == .regular, geo.size.width >= 980 {
+                    HStack(alignment: .top, spacing: 14) {
+                        VStack(spacing: 14) { stageSection }
+                            .frame(maxWidth: .infinity)
+                        VStack(spacing: 14) {
+                            slotsSection
+                            conditionsSection
+                            startButton
+                        }
+                        .frame(width: 420)
+                    }
+                } else {
+                    stageSection
                 }
                 if phase != .building {
                     verdictCard
@@ -1359,9 +1389,11 @@ struct DiyBuildView: View {
                                         reversed: $electroReversed,
                                         wireConnected: $wireConnected)
                 }
-                slotsSection
-                conditionsSection
-                startButton
+                if !(sizeClass == .regular && geo.size.width >= 980) {
+                    slotsSection
+                    conditionsSection
+                    startButton
+                }
                 if phase != .building {
                     RevealCardsView(reveals: reveals)
                 }
@@ -1369,8 +1401,10 @@ struct DiyBuildView: View {
                 DetailSection(title: "安全提示", icon: "shield.lefthalf.filled",
                               text: item.safety)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.5, dampingFraction: 0.85), value: phase)
+        }
         }
         .pageBackground()
         .bottomTabClearance()

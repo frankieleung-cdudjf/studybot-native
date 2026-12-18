@@ -80,6 +80,7 @@ struct FavoritesView: View {
                 default: compoundList
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: kind)
@@ -126,10 +127,12 @@ struct FavoritesView: View {
                            title: query.isEmpty ? "还没有收藏化合物" : "收藏中没有匹配的化合物",
                            message: "在化合物列表或详情页点右上角的星标，就会收藏到这里。")
         } else {
-            ForEach(Array(compounds.enumerated()), id: \.element.id) { index, item in
-                NavigationLink(value: item) { CompoundRow(item: item) }
-                    .buttonStyle(PressableStyle())
-                    .staggered(index)
+            LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                ForEach(Array(compounds.enumerated()), id: \.element.id) { index, item in
+                    NavigationLink(value: item) { CompoundRow(item: item) }
+                        .buttonStyle(PressableStyle())
+                        .staggered(index)
+                }
             }
         }
     }
@@ -141,10 +144,12 @@ struct FavoritesView: View {
                            title: query.isEmpty ? "还没有收藏实验" : "收藏中没有匹配的实验",
                            message: "在实验列表或详情页点星标，就会收藏到这里。")
         } else {
-            ForEach(Array(experiments.enumerated()), id: \.element.id) { index, item in
-                NavigationLink(value: item) { ExperimentRow(item: item) }
-                    .buttonStyle(PressableStyle())
-                    .staggered(index)
+            LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                ForEach(Array(experiments.enumerated()), id: \.element.id) { index, item in
+                    NavigationLink(value: item) { ExperimentRow(item: item) }
+                        .buttonStyle(PressableStyle())
+                        .staggered(index)
+                }
             }
         }
     }
@@ -156,10 +161,12 @@ struct FavoritesView: View {
                            title: query.isEmpty ? "还没有收藏方程式" : "收藏中没有匹配的方程式",
                            message: "在方程式卡片上点星标，就会收藏到这里。")
         } else {
-            ForEach(Array(reactions.enumerated()), id: \.element.id) { index, item in
-                NavigationLink(value: item) { ReactionCard(item: item) }
-                    .buttonStyle(PressableStyle())
-                    .staggered(index)
+            LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                ForEach(Array(reactions.enumerated()), id: \.element.id) { index, item in
+                    NavigationLink(value: item) { ReactionCard(item: item) }
+                        .buttonStyle(PressableStyle())
+                        .staggered(index)
+                }
             }
         }
     }
@@ -228,8 +235,10 @@ struct FavoritesView: View {
                            title: query.isEmpty ? "还没有收藏公式" : "收藏中没有匹配的公式",
                            message: "在公式卡片上点星标，就会收藏到这里。")
         } else {
-            ForEach(Array(formulas.enumerated()), id: \.element.id) { index, item in
-                FormulaCard(item: item).staggered(index)
+            LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                ForEach(Array(formulas.enumerated()), id: \.element.id) { index, item in
+                    FormulaCard(item: item).staggered(index)
+                }
             }
         }
     }

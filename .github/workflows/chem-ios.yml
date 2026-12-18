@@ -6,7 +6,7 @@ name: ChemLab iOS Build
 
 on:
   push:
-    branches: [main]
+    branches: [main, "chemx-**"]
     paths:
       - "chem-app/ios/**"
       - ".github/workflows/chem-ios.yml"
@@ -109,7 +109,7 @@ jobs:
           artifacts: chem-app/ios/ChemLab.ipa
           body: |
             化境ChemX iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.5.1，最低 iOS 18。
+            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.6.0，最低 iOS 18。
 
   screenshots:
     # 闸门截图：仅手动 dispatch 时跑（push main 出包不跑）；
@@ -200,4 +200,105 @@ jobs:
         with:
           name: ChemLab-screenshots
           path: screenshots
+          retention-days: 30
+
+  screenshots-ipad:
+    # iPadOS 适配闸门：chemx-** 分支 push 与手动 dispatch 时跑
+    # （iPad 模拟器矩阵：五 Tab/物质详情/结构/立体周期表/实验3D/DIY，
+    # 浅/深 Large + AX3 子集 + 横屏子集）；不发布 release。
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/heads/chemx-')
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 16
+        run: |
+          ls /Applications | grep -i xcode || true
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_$v.app" ]; then
+              sudo xcode-select -s "/Applications/Xcode_$v.app"; break
+            fi
+          done
+          xcodebuild -version
+
+      - name: Sync chem-data.json from shared (if present)
+        run: |
+          if [ -f chem-app/shared/chem-data.json ]; then
+            cp chem-app/shared/chem-data.json chem-app/ios/ChemLab/Resources/chem-data.json
+          fi
+
+      - name: Build Debug for simulator
+        run: |
+          cd chem-app/ios
+          xcodebuild -project ChemLab.xcodeproj \
+            -scheme ChemLab \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build-dd \
+            build
+          APP=$(find build-dd/Build/Products -maxdepth 2 -name 'ChemLab.app' | head -n 1)
+          echo "APP=$APP"
+          echo "APP_PATH=chem-app/ios/$APP" >> "$GITHUB_ENV"
+
+      - name: Boot iPad simulator and screenshot matrix
+        run: |
+          set -e
+          xcrun simctl list devices available | grep -i ipad || true
+          UDID=$(xcrun simctl list devices available | grep -m1 -E 'iPad (Pro|Air) 13' | grep -oE '[0-9A-F-]{36}' || true)
+          if [ -z "$UDID" ]; then
+            UDID=$(xcrun simctl list devices available | grep -m1 'iPad' | grep -oE '[0-9A-F-]{36}')
+          fi
+          echo "UDID=$UDID"
+          xcrun simctl list devices | grep "$UDID" || true
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP_PATH"
+          mkdir -p screenshots-ipad
+          shot() {
+            page="$1"; appearance="$2"; size="$3"; tag="$4"; land="$5"
+            xcrun simctl terminate "$UDID" com.tifen.chem || true
+            xcrun simctl launch "$UDID" com.tifen.chem \
+              -chemScreenshotPage "$page" -chemScreenshotZ 26 \
+              -chemScreenshotLandscape "$land"
+            case "$page" in
+              diy-*|step-*) sleep 22 ;;
+              structure-*|hall-*) sleep 16 ;;
+              *) sleep 8 ;;
+            esac
+            xcrun simctl io "$UDID" screenshot \
+              "screenshots-ipad/${page}-${appearance}-${tag}-land${land}.png"
+            echo "shot ${page} ${appearance} ${tag} land${land}"
+          }
+          PAGES="tab-home tab-compounds tab-experiments tab-periodic tab-favorites substance structure-bond hall-skyline step-pour diy-build"
+          for appearance in light dark; do
+            xcrun simctl ui "$UDID" appearance "$appearance"
+            xcrun simctl launch "$UDID" com.tifen.chem >/dev/null || true
+            sleep 4
+            xcrun simctl terminate "$UDID" com.tifen.chem || true
+            xcrun simctl ui "$UDID" content_size large
+            for page in $PAGES; do
+              shot "$page" "$appearance" Large 0
+            done
+          done
+          # AX3 大字体子集（浅色）
+          xcrun simctl ui "$UDID" appearance light
+          xcrun simctl ui "$UDID" content_size accessibility-extra-extra-extra-large
+          for page in tab-home tab-compounds tab-periodic; do
+            shot "$page" light AX3 0
+          done
+          # 横屏子集（浅色 Large）
+          xcrun simctl ui "$UDID" content_size large
+          for page in tab-home tab-periodic substance step-pour; do
+            shot "$page" light Large 1
+          done
+          ls -lh screenshots-ipad
+          ls screenshots-ipad | wc -l
+
+      - name: Upload iPad screenshots artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChemLab-screenshots-ipad
+          path: screenshots-ipad
           retention-days: 30

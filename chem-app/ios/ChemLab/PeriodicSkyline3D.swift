@@ -147,6 +147,7 @@ struct PeriodicSkylineStage: View {
     @State private var metric: SkylineMetric3D = .outermost
     // 默认不自转：键帽字母在默认视角正向可读（2026-12-16 真机
     // 反馈字母倒置错乱，自转半圈字母必然倒置）；点「自动旋转」才转。
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var autoRotate = false
     @State private var showArcs = true
     @State private var resetToken = 0
@@ -178,7 +179,7 @@ struct PeriodicSkylineStage: View {
                                      }
                                  },
                                  onOpenAtom: onOpenAtom)
-                    .frame(height: 460)
+                    .frame(height: sizeClass == .regular ? 640 : 460)
                     .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                     .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
                         .stroke(Color.white.opacity(0.14), lineWidth: 1))

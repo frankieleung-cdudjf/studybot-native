@@ -1126,6 +1126,7 @@ struct QuestionsHubView: View {
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85),
                        value: filtered.map(\.id))
@@ -1255,6 +1256,7 @@ struct CheckpointCoverageView: View {
                 .buttonStyle(PressableStyle(scale: 0.98))
                 .chemCard()
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()

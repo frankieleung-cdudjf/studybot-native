@@ -125,6 +125,7 @@ struct Experiment3DView: View {
     var configOverride: ExperimentSceneConfig? = nil
     @EnvironmentObject private var store: DataStore
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var resetToken = 0
     @State private var isActive = false
     @State private var step = 0
@@ -228,9 +229,23 @@ struct Experiment3DView: View {
     }
 
     var body: some View {
+        GeometryReader { geo in
         ScrollView {
             LazyVStack(spacing: 14) {
-                sceneCard
+                // iPad 横屏宽窗：3D 舞台左侧放大，步骤/参数贴舞台右侧并排；
+                // 窄窗/竖屏/compact 保持原上下排（步骤卡在下方原位）。
+                if sizeClass == .regular, geo.size.width >= 980 {
+                    HStack(alignment: .top, spacing: 14) {
+                        sceneCard.frame(maxWidth: .infinity)
+                        VStack(spacing: 14) {
+                            stepsCard
+                            parameterCard
+                        }
+                        .frame(width: 400)
+                    }
+                } else {
+                    sceneCard
+                }
                 if DiyLabStore.isElectro(item, config: config) {
                     ElectroControlsView(item: item, config: config,
                                         reversed: $electroReversed,
@@ -247,15 +262,19 @@ struct Experiment3DView: View {
                                     emptyNote: equations.physicalNote)
                 EquationListSection(title: "离子 / 电极方程式", icon: "plusminus.circle",
                                     items: equations.ionic)
-                stepsCard
-                parameterCard
+                if !(sizeClass == .regular && geo.size.width >= 980) {
+                    stepsCard
+                    parameterCard
+                }
                 DetailSection(title: "实验现象（与方程式对应）", icon: "eye", text: item.phenomena)
                 DetailSection(title: "实验原理", icon: "lightbulb", text: item.principle)
                 BulletSection(title: "高考考点", icon: "target", items: item.examPoints)
                 DetailSection(title: "安全提示", icon: "shield.lefthalf.filled", text: item.safety)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85), value: step)
+        }
         }
         .pageBackground()
         .bottomTabClearance()
@@ -502,6 +521,7 @@ struct Experiment3DHubView: View {
                     .staggered(index)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()

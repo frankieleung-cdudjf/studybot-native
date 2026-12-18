@@ -148,6 +148,7 @@ enum StructureFillMode: String, CaseIterable {
 // MARK: - 详情页结构卡（378 物质逐个可达，搜索直达同一详情页）
 
 struct SubstanceStructureCard: View {
+    @Environment(\.horizontalSizeClass) private var sizeClass
     var compound: Compound
     var expanded: Bool = false
     @Environment(\.scenePhase) private var scenePhase
@@ -234,7 +235,9 @@ struct SubstanceStructureCard: View {
                     .padding(10)
                     .allowsHitTesting(false)
             }
-            .frame(height: expanded ? 460 : 330)
+            .frame(height: sizeClass == .regular
+                   ? (expanded ? 680 : 520)
+                   : (expanded ? 460 : 330))
             .background(
                 LinearGradient(colors: [Color(red: 0.01, green: 0.10, blue: 0.13),
                                         Color(red: 0.02, green: 0.22, blue: 0.24)],
@@ -446,6 +449,7 @@ struct SubstanceStructurePage: View {
                     bondTable(s)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()

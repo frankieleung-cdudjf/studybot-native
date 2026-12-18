@@ -68,6 +68,7 @@ struct VirtualLabView: View {
                     .contentShape(Rectangle())
                 }.buttonStyle(PressableStyle(scale: 0.97))
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -176,6 +177,7 @@ struct SimScaffold<CanvasContent: View, Controls: View>: View {
                     }
                 }.chemCard()
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .bottomTabClearance()

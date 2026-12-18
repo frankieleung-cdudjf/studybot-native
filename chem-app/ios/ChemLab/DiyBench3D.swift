@@ -1445,7 +1445,10 @@ struct DiyBenchCard: View {
     @State private var dragHover = false
     @State private var hoverHapticFired = false
 
-    private let benchHeight: CGFloat = 372
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    private var benchHeight: CGFloat {
+        sizeClass == .regular ? 540 : 372
+    }
 
     private var focusedSlot: DiySlot? {
         slots.first(where: { $0.id == focusedSlotId }) ?? slots.first

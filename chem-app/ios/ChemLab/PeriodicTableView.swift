@@ -144,6 +144,7 @@ enum PeriodicTrendData {
 
 struct PeriodicTableView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var query = ""
     @State private var selected: ElementItem?
     @State private var legendFilter: String? = nil
@@ -226,6 +227,7 @@ struct PeriodicTableView: View {
                     }
                     .accessibilityLabel(panelExpanded ? "收起功能按钮" : "展开功能按钮")
 #if !targetEnvironment(macCatalyst)
+                    if sizeClass != .regular {
                     Button { toggleLandscape() } label: {
                         Label(isLandscape ? "竖屏" : "横屏",
                               systemImage: isLandscape
@@ -235,20 +237,31 @@ struct PeriodicTableView: View {
                             .frame(minHeight: 44)
                     }
                     .accessibilityLabel(isLandscape ? "切回竖屏" : "横屏观看周期表")
+                    }
                     #endif
                 }
             }
         }
-        // 默认竖屏：进入不自动旋转；离开一律恢复竖屏并复位状态
-        .onAppear { if !isLandscape { Orientation.request(.portrait) } }
+        // compact（iPhone）：默认竖屏，进入不自动旋转，离开恢复竖屏；
+        // regular（iPad 全屏/分屏宽窗）：尊重当前方向，点 Tab 不强制
+        // 旋转，横竖屏都适宽完整显示（用户纠正过强制横屏）。
+        .onAppear {
+            if sizeClass != .regular, !isLandscape {
+                Orientation.request(.portrait)
+            }
+        }
         .onDisappear {
             isLandscape = false
-            Orientation.request(.portrait)
+            if sizeClass != .regular {
+                Orientation.request(.portrait)
+            }
         }
         .sheet(item: $selected) { element in
             ElementDetailView(element: element)
                 .presentationDetents([.medium, .large])
                 .presentationDragIndicator(.visible)
+                // iPad sheet 合理尺寸不裁切（compact 无效、保持原样）
+                .presentationSizing(.page)
         }
     }
 
@@ -400,6 +413,7 @@ struct PeriodicTableView: View {
             .buttonStyle(PressableStyle(scale: 0.94))
             .accessibilityLabel("打开原子结构展厅")
             #if !targetEnvironment(macCatalyst)
+            if sizeClass != .regular {
             Button { toggleLandscape() } label: {
                 Label(isLandscape ? "竖屏" : "横屏",
                       systemImage: isLandscape
@@ -413,6 +427,7 @@ struct PeriodicTableView: View {
             }
             .buttonStyle(PressableStyle(scale: 0.94))
             .accessibilityLabel(isLandscape ? "切回竖屏" : "横屏观看周期表")
+            }
             #endif
         Button {
             withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
@@ -485,6 +500,12 @@ struct PeriodicTableView: View {
         let fitByHeight = (height - 150) / (10 * 1.18 + 2)
         var fitCell = isWide ? min(fitByWidth, max(fitByHeight, 24))
                              : max(fitByWidth, 34)
+        if sizeClass == .regular {
+            // iPad：横竖屏都按可用宽度精确适宽，18 列完整不裁切
+            // （侧边栏/分屏占宽时格宽随之缩小但整表一屏可见，
+            // 仍可缩放滑杆放大横滑）；大屏封顶 64 不拉成巨块。
+            fitCell = min(fitByWidth, 64)
+        }
         #if targetEnvironment(macCatalyst)
         // Mac 宽窗：格宽封顶 76，超宽屏不把元素格拉成巨块，
         // 整表居左适宽、余下留白；窄窗仍可横滑（保底 34 不变）。
@@ -932,6 +953,7 @@ struct ElementDetailView: View {
                         .staggered(6)
                     }
                 }
+                .readableContentWidth()
                 .padding(.horizontal, 16)
                 .padding(.vertical, 14)
             }

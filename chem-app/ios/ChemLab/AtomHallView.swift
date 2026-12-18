@@ -234,6 +234,7 @@ enum AtomOrbitalShape: String, CaseIterable {
 // MARK: - 展厅主视图
 
 struct AtomHallView: View {
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @EnvironmentObject private var store: DataStore
     @Environment(\.scenePhase) private var scenePhase
     @ObservedObject private var renderSettings = RenderSettings.shared
@@ -285,6 +286,7 @@ struct AtomHallView: View {
                 infoCard
                 orbitalDiagramCard
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }
@@ -433,7 +435,7 @@ struct AtomHallView: View {
                                 showLabels: showLabels, paused: paused,
                                 isActive: atomStageActive,
                                 resetToken: atomResetToken)
-                .frame(height: 380)
+                .frame(height: sizeClass == .regular ? 560 : 380)
                 .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                 .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
                     .stroke(Color.white.opacity(0.14), lineWidth: 1))

@@ -141,6 +141,21 @@ extension View {
             Color.clear.frame(height: height)
         }
     }
+
+    /// iPadOS 适配：正文/列表可读最大宽度居中，大屏不把卡片拉成全宽单列；
+    /// compact（iPhone / 分屏窄窗）宽度小于上限，布局保持原样。
+    func readableContentWidth(_ maxWidth: CGFloat = 1180) -> some View {
+        self.frame(maxWidth: maxWidth)
+            .frame(maxWidth: .infinity)
+    }
+}
+
+/// iPadOS 适配列定义：以可用宽度自适应（horizontalSizeClass regular 时
+/// 2–3 列，compact/分屏窄窗自动回落 1 列），不只判 idiom。
+enum AdaptiveColumns {
+    /// 物质/实验/收藏等卡片行：compact 单列原样，regular 多列
+    static let card = [GridItem(.adaptive(minimum: 340, maximum: 560),
+                                spacing: 14)]
 }
 
 /// 卡片按压缩放回弹

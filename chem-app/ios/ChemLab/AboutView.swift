@@ -21,6 +21,7 @@ struct AboutView: View {
                     .lineSpacing(4)
                     .staggered(3)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }

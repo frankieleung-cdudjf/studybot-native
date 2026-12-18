@@ -23,6 +23,7 @@ struct MolarCalculatorView: View {
                 }
                 tipsCard.staggered(4)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }

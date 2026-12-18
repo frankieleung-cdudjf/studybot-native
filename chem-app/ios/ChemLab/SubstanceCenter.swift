@@ -431,10 +431,12 @@ struct SubstanceSearchView: View {
                 if query.trimmingCharacters(in: .whitespaces).isEmpty {
                     hotSection
                     SectionTitle(title: "常用物质", subtitle: "点开进入物质中心")
-                    ForEach(commonCompounds) { item in
-                        NavigationLink(value: item) {
-                            CompoundRow(item: item)
-                        }.buttonStyle(PressableStyle())
+                    LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                        ForEach(commonCompounds) { item in
+                            NavigationLink(value: item) {
+                                CompoundRow(item: item)
+                            }.buttonStyle(PressableStyle())
+                        }
                     }
                     NavigationLink { CompoundsView() } label: {
                         Text("按类别浏览全部 \(store.data.compounds.count) 种化合物")
@@ -468,6 +470,7 @@ struct SubstanceSearchView: View {
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85),
                        value: hits.map(\.id))
@@ -505,6 +508,7 @@ struct SubstanceSearchView: View {
 
 struct SubstanceCenterView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var sizeClass
     var item: Compound
     @State private var expandedGroups: Set<String> = []
 
@@ -627,13 +631,28 @@ struct SubstanceCenterView: View {
     }
 
     var body: some View {
+        GeometryReader { geo in
         ScrollView {
             LazyVStack(spacing: 14) {
-                hero.staggered(0)
-                quickFacts.staggered(1)
-                // 线C：378 单质+化合物详情内嵌动态结构（键/共用电子双视角），
-                // 搜索直达同一详情页同样可达；不挤占下方反应圈与例题。
-                SubstanceStructureCard(compound: item).staggered(2)
+                // iPad 横屏宽窗：详情速览与结构动态图并排；窄窗/竖屏上下排
+                if sizeClass == .regular, geo.size.width >= 980 {
+                    HStack(alignment: .top, spacing: 14) {
+                        VStack(spacing: 14) {
+                            hero.staggered(0)
+                            quickFacts.staggered(1)
+                        }
+                        .frame(maxWidth: 520)
+                        SubstanceStructureCard(compound: item)
+                            .staggered(2)
+                            .frame(maxWidth: .infinity)
+                    }
+                } else {
+                    hero.staggered(0)
+                    quickFacts.staggered(1)
+                    // 线C：378 单质+化合物详情内嵌动态结构（键/共用电子双视角），
+                    // 搜索直达同一详情页同样可达；不挤占下方反应圈与例题。
+                    SubstanceStructureCard(compound: item).staggered(2)
+                }
                 DetailSection(title: "物理性质", icon: "eye",
                               text: propertySplit.physical).staggered(3)
                 DetailSection(title: "化学性质", icon: "atom",
@@ -665,8 +684,10 @@ struct SubstanceCenterView: View {
                     .staggered(15)
                 sameCategorySection.staggered(16)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
+        }
         }
         .pageBackground()
         .bottomTabClearance()
@@ -1056,6 +1077,7 @@ struct ReactionDetailView: View {
                     generalFallback: QuestionStore.shared.general())
                     .staggered(10)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }
@@ -1342,6 +1364,7 @@ struct Lab3DHubView: View {
                     ExperimentsView()
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()

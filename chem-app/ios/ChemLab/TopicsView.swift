@@ -182,6 +182,7 @@ struct TopicsHubView: View {
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -240,6 +241,7 @@ struct BuiltinTopicDetailView: View {
                 }
                 relatedLinks
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -372,6 +374,7 @@ struct DataTopicDetailView: View {
                             in: RoundedRectangle(cornerRadius: 24, style: .continuous))
                 DataTopicSections(topic: topic)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -855,6 +858,7 @@ struct CalcTopicsListView: View {
                     }
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()
@@ -892,6 +896,7 @@ struct CalcTopicDetailView: View {
                 logicSection
                 relatedToolsSection
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
         }
         .pageBackground()

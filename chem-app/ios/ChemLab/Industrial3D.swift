@@ -790,7 +790,10 @@ private struct IndustrialScene3DView: UIViewRepresentable {
 
 struct IndustrialPlayerView: View {
     var theme: IndustrialTheme
+    /// 父级可用宽度（iPad 横屏宽窗并排判定；0=上下排）
+    var availableWidth: CGFloat = 0
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @ObservedObject private var render = RenderSettings.shared
     @State private var progress: Double = 0
     @State private var playing = false
@@ -816,22 +819,22 @@ struct IndustrialPlayerView: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            sceneCard
-            controlCard
-            // 3D 下方全过程详情解析区（仪器作用/操作/现象/产物/方程式
-            // + examAngles 考场视角），与 3D 当前步同步、点卡跳步
-            ProcessAnalysisSection(
-                steps: steps.map(\.analysis),
-                examAngles: theme.resolvedExamAngles,
-                currentStep: currentIndex,
-                onSelectStep: { index in
-                    playing = false
-                    withAnimation(.spring(response: 0.55,
-                                          dampingFraction: 0.82)) {
-                        progress = Double(index)
-                    }
-                })
+        // iPad 横屏宽窗：舞台+控制左侧，解析贴右侧；其余保持上下排
+        if sizeClass == .regular, availableWidth >= 980 {
+            HStack(alignment: .top, spacing: 14) {
+                VStack(alignment: .leading, spacing: 14) {
+                    sceneCard
+                    controlCard
+                }
+                .frame(maxWidth: .infinity)
+                analysisSection.frame(width: 420)
+            }
+        } else {
+            VStack(alignment: .leading, spacing: 14) {
+                sceneCard
+                controlCard
+                analysisSection
+            }
         }
         .onAppear { isActive = true }
         .onDisappear { isActive = false; playing = false }
@@ -854,6 +857,22 @@ struct IndustrialPlayerView: View {
         }
     }
 
+    /// 3D 下方/右侧全过程详情解析区（仪器作用/操作/现象/产物/方程式
+    /// + examAngles 考场视角），与 3D 当前步同步、点卡跳步
+    private var analysisSection: some View {
+            ProcessAnalysisSection(
+                steps: steps.map(\.analysis),
+                examAngles: theme.resolvedExamAngles,
+                currentStep: currentIndex,
+                onSelectStep: { index in
+                    playing = false
+                    withAnimation(.spring(response: 0.55,
+                                          dampingFraction: 0.82)) {
+                        progress = Double(index)
+                    }
+                })
+    }
+
     private var sceneCard: some View {
         ZStack(alignment: .topLeading) {
             IndustrialScene3DView(
@@ -861,7 +880,7 @@ struct IndustrialPlayerView: View {
                 params: params, showLabels: showLabels, follow: follow,
                 autoRotate: autoRotate, resetToken: resetToken,
                 isActive: isActive && scenePhase == .active && !fullscreen)
-                .frame(height: 392)
+                .frame(height: sizeClass == .regular ? 580 : 392)
             VStack(alignment: .leading, spacing: 4) {
                 Text("\(theme.title) · 3D 全过程")
                     .font(.headline).foregroundStyle(.white)

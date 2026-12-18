@@ -556,6 +556,7 @@ struct SettingsView: View {
                 backupSection.staggered(4)
                 aboutSection.staggered(5)
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }
@@ -1035,6 +1036,7 @@ struct WrongQuestionsView: View {
                     .buttonStyle(PressableStyle(scale: 0.97))
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
             .animation(.spring(response: 0.45, dampingFraction: 0.85),
                        value: wrongQuestions.map(\.id))

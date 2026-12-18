@@ -5,6 +5,7 @@ import SwiftUI
 /// 其余功能（分子3D、公式速查、知识点手册、实验方法）收进对应宫格的枢纽页。
 struct HomeView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var query = ""
     @State private var submittedQuery = ""
     @State private var showResults = false
@@ -41,6 +42,7 @@ struct HomeView: View {
                         .multilineTextAlignment(.center)
                 }
             }
+            .readableContentWidth()
             .padding(.horizontal, 16)
             .padding(.vertical, 14)
         }
@@ -202,8 +204,12 @@ struct HomeView: View {
         VStack(alignment: .leading, spacing: 12) {
             SectionTitle(title: "分类入口",
                          subtitle: "物质、反应、实验、专题、计算、例题、周期表、收藏，DIY 自己搭装置")
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10),
-                                     count: 4),
+            // iPad regular：宫格随宽度增列（不拉宽单格）；compact 保持 4 列
+            LazyVGrid(columns: sizeClass == .regular
+                        ? [GridItem(.adaptive(minimum: 150, maximum: 220),
+                                    spacing: 10)]
+                        : Array(repeating: GridItem(.flexible(), spacing: 10),
+                                count: 4),
                       spacing: 10) {
                 gridTile(title: "物质中心", subtitle: "\(store.data.compounds.count) 种",
                          icon: "flask.fill", index: 0) { SubstanceSearchView() }
@@ -397,12 +403,14 @@ struct HomeView: View {
                 }
                 .buttonStyle(PressableStyle(scale: 0.92))
             }
-            ForEach(Array(commonExperiments.enumerated()), id: \.element.id) { index, item in
-                NavigationLink(value: item) {
-                    ExperimentRow(item: item)
+            LazyVGrid(columns: AdaptiveColumns.card, spacing: 14) {
+                ForEach(Array(commonExperiments.enumerated()), id: \.element.id) { index, item in
+                    NavigationLink(value: item) {
+                        ExperimentRow(item: item)
+                    }
+                    .buttonStyle(PressableStyle())
+                    .staggered(index)
                 }
-                .buttonStyle(PressableStyle())
-                .staggered(index)
             }
         }
     }
