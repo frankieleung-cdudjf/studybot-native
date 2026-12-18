@@ -12,6 +12,8 @@ struct Item: Identifiable, Codable, Hashable {
     var year: Int?
     var province: String?
     var tags: [String]
+    var cover: String? = nil
+    var bvid: String? = nil
     var isLocal: Bool { source == "StudyBot本地库" }
     var isPDF: Bool { url.lowercased().contains(".pdf") }
     var isImage: Bool {
@@ -59,7 +61,8 @@ let sourceDefs: [SourceDef] = [
     .init(name: "知乎", domain: "zhihu.com", icon: "text.bubble"),
     .init(name: "百度贴吧", domain: "tieba.baidu.com", icon: "person.2"),
     .init(name: "百度文库", domain: "wenku.baidu.com", icon: "doc.text"),
-    .init(name: "微博", domain: "weibo.com", icon: "at")
+    .init(name: "微博", domain: "weibo.com", icon: "at"),
+    .init(name: "B站", domain: "bilibili.com", icon: "play.tv")
 ]
 
 enum AppearanceMode: String, CaseIterable, Identifiable {
@@ -85,6 +88,7 @@ final class Store: ObservableObject {
     @Published var history: [String] = []
     @Published var appearance: AppearanceMode = .system
     @Published var downloads: [URL] = []
+    @Published var biliPlayerMode: String = UserDefaults.standard.string(forKey: "biliPlayerMode") ?? "自带播放器"
     @Published var toast = ""
     var localPapers: [LocalPaper] = []
 

@@ -84,9 +84,14 @@ extension Store {
         let suffix = mode == 0 ? " 高考题" : " 试卷"
         await withTaskGroup(of: (String, [Item]).self) { group in
             for def in sourceDefs where enabledSources.contains(def.name) {
+                let subj = subject
                 group.addTask {
+                    if def.name == "B站" {
+                        let items = await fetchBilibili(keyword: base, subject: subj)
+                        return (def.name, items)
+                    }
                     let query = def.domain.isEmpty ? base + suffix : "site:\(def.domain) \(base)"
-                    let items = await fetchBing(query: query, source: def.name, subject: self.subject)
+                    let items = await fetchBing(query: query, source: def.name, subject: subj)
                     return (def.name, items)
                 }
             }
@@ -110,4 +115,43 @@ extension Store {
         }
         return out.sorted { ($0.isLocal ? 0 : 1) < ($1.isLocal ? 0 : 1) }
     }
+}
+
+
+struct BiliResp: Decodable { struct D: Decodable { var result: [V]? }; struct V: Decodable {
+    var title: String?; var pic: String?; var bvid: String?; var author: String?
+    var duration: String?; var play: Int?; var description: String?
+}; var data: D? }
+
+func fetchBilibili(keyword: String, subject: String) async -> [Item] {
+    var comps = URLComponents(string: "https://api.bilibili.com/x/web-interface/search/type")!
+    comps.queryItems = [URLQueryItem(name: "search_type", value: "video"),
+                        URLQueryItem(name: "keyword", value: keyword),
+                        URLQueryItem(name: "page", value: "1"),
+                        URLQueryItem(name: "order", value: "totalrank")]
+    guard let url = comps.url else { return [] }
+    var req = URLRequest(url: url, timeoutInterval: 15)
+    req.setValue("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15", forHTTPHeaderField: "User-Agent")
+    req.setValue("https://www.bilibili.com", forHTTPHeaderField: "Referer")
+    if let (data, _) = try? await URLSession.shared.data(for: req),
+       let resp = try? JSONDecoder().decode(BiliResp.self, from: data),
+       let vids = resp.data?.result, !vids.isEmpty {
+        return vids.compactMap { v in
+            guard let bvid = v.bvid, let raw = v.title else { return nil }
+            let title = stripTags(raw)
+            let desc = v.description ?? ""
+            if isPaid(title + desc) || title.contains("充电专属") { return nil }
+            var pic = v.pic ?? ""
+            if pic.hasPrefix("//") { pic = "https:" + pic }
+            return Item(id: "bili-" + bvid, title: title, source: "B站",
+                        subject: subject == "全部" ? guessSubject(title) : subject,
+                        kind: "视频讲解",
+                        summary: "\(v.author ?? "") · 时长 \(v.duration ?? "") · 播放 \(v.play ?? 0)\n\(desc)",
+                        url: "https://www.bilibili.com/video/\(bvid)",
+                        year: guessYear(title), province: nil, tags: ["B站视频"],
+                        cover: pic.isEmpty ? nil : pic, bvid: bvid)
+        }
+    }
+    // 公开接口被限流时回落公开索引
+    return await fetchBing(query: "site:bilibili.com/video \(keyword)", source: "B站", subject: subject)
 }

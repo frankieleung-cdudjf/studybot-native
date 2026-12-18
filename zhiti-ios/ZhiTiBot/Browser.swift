@@ -202,3 +202,62 @@ struct PDFPreview: UIViewRepresentable {
     }
     func updateUIView(_ uiView: PDFView, context: Context) {}
 }
+
+// MARK: - B站播放：自带播放器（官方嵌入播放器，横屏全屏+弹幕）/ 内置浏览器，设置可切换
+struct BiliWebView: UIViewRepresentable {
+    var url: URL
+    func makeUIView(context: Context) -> WKWebView {
+        let cfg = WKWebViewConfiguration()
+        cfg.allowsInlineMediaPlayback = true
+        cfg.mediaTypesRequiringUserActionForPlayback = []
+        let wv = WKWebView(frame: .zero, configuration: cfg)
+        wv.scrollView.isScrollEnabled = false
+        wv.load(URLRequest(url: url))
+        return wv
+    }
+    func updateUIView(_ uiView: WKWebView, context: Context) {
+        if uiView.url != url { uiView.load(URLRequest(url: url)) }
+    }
+}
+
+struct BiliPlayerView: View {
+    @EnvironmentObject var store: Store
+    var item: Item
+    @State var danmaku = true
+    @State var mode = ""
+    var bvid: String {
+        if let b = item.bvid { return b }
+        if let r = item.url.range(of: "BV[0-9A-Za-z]+", options: .regularExpression) { return String(item.url[r]) }
+        return ""
+    }
+    var playURL: URL {
+        if mode == "内置浏览器" || bvid.isEmpty {
+            return URL(string: item.url) ?? URL(string: "https://www.bilibili.com")!
+        }
+        return URL(string: "https://player.bilibili.com/player.html?bvid=\(bvid)&page=1&high_quality=1&danmaku=\(danmaku ? 1 : 0)&autoplay=1")!
+    }
+    var body: some View {
+        VStack(spacing: 0) {
+            BiliWebView(url: playURL)
+                .aspectRatio(16.0/9.0, contentMode: .fit)
+                .background(Color.black)
+            VStack(alignment: .leading, spacing: 12) {
+                Text(item.title).font(.headline)
+                Text(item.summary).font(.caption).foregroundColor(.secondary)
+                Picker("播放方式", selection: $mode) {
+                    Text("自带播放器").tag("自带播放器")
+                    Text("内置浏览器").tag("内置浏览器")
+                }.pickerStyle(.segmented)
+                HStack(spacing: 12) {
+                    Toggle("弹幕", isOn: $danmaku).disabled(mode == "内置浏览器")
+                    Button { store.toggleFav(item) } label: { Label(store.isFav(item) ? "已收藏" : "收藏", systemImage: "star") }.buttonStyle(.bordered)
+                }
+                Text("横屏旋转手机即可全屏观看；自带播放器为B站官方嵌入播放器，支持弹幕开关。播放方式可在「我的」设置默认。")
+                    .font(.caption).foregroundColor(.secondary)
+                Spacer()
+            }.padding()
+        }
+        .navigationTitle("B站视频").navigationBarTitleDisplayMode(.inline)
+        .onAppear { if mode.isEmpty { mode = store.biliPlayerMode } }
+    }
+}

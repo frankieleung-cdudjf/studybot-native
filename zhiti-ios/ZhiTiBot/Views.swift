@@ -16,11 +16,17 @@ struct ItemRow: View {
     var item: Item
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            ZStack {
-                RoundedRectangle(cornerRadius: 14).fill((subjectColors[item.subject] ?? .blue).gradient)
-                Image(systemName: item.isPDF ? "doc.richtext" : (item.isLocal ? "books.vertical" : "doc.text.magnifyingglass"))
-                    .foregroundColor(.white).font(.title3)
-            }.frame(width: 52, height: 52)
+            if let cover = item.cover, let cu = URL(string: cover) {
+                AsyncImage(url: cu) { img in img.resizable().scaledToFill() } placeholder: { Color.gray.opacity(0.2) }
+                    .frame(width: 96, height: 60).clipShape(RoundedRectangle(cornerRadius: 12))
+                    .overlay(Image(systemName: "play.circle.fill").foregroundColor(.white).font(.title2).shadow(radius: 4))
+            } else {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 14).fill((subjectColors[item.subject] ?? .blue).gradient)
+                    Image(systemName: item.isPDF ? "doc.richtext" : (item.isLocal ? "books.vertical" : "doc.text.magnifyingglass"))
+                        .foregroundColor(.white).font(.title3)
+                }.frame(width: 52, height: 52)
+            }
             VStack(alignment: .leading, spacing: 5) {
                 Text(item.title).font(.subheadline).fontWeight(.semibold).lineLimit(2)
                 Text(item.summary).font(.caption).foregroundColor(.secondary).lineLimit(2)
@@ -51,6 +57,15 @@ struct DetailView: View {
                 HStack(spacing: 6) {
                     Text(item.source).badgeStyle(.blue); Text(item.subject).badgeStyle(.purple)
                     Text(item.kind).badgeStyle(.orange); Text("公开免费").badgeStyle(.green)
+                }
+                if let cover = item.cover, let cu = URL(string: cover) {
+                    AsyncImage(url: cu) { img in img.resizable().scaledToFit() } placeholder: { ProgressView() }
+                        .clipShape(RoundedRectangle(cornerRadius: 16))
+                }
+                if item.source == "B站" {
+                    NavigationLink { BiliPlayerView(item: item) } label: {
+                        Label("播放视频（\(store.biliPlayerMode)）", systemImage: "play.tv.fill").frame(maxWidth: .infinity)
+                    }.buttonStyle(.borderedProminent)
                 }
                 if item.isPDF, let url = URL(string: item.url) {
                     PDFPreview(url: url).frame(height: 480).clipShape(RoundedRectangle(cornerRadius: 16))
@@ -340,6 +355,15 @@ struct MineView: View {
                         .pickerStyle(.segmented)
                         .onChange(of: store.appearance) { _, v in UserDefaults.standard.set(v.rawValue, forKey: "appearance") }
                 }
+                Section("B站播放") {
+                    Picker("播放方式", selection: $store.biliPlayerMode) {
+                        Text("自带播放器").tag("自带播放器")
+                        Text("内置浏览器").tag("内置浏览器")
+                    }.pickerStyle(.segmented)
+                    .onChange(of: store.biliPlayerMode) { _, v in UserDefaults.standard.set(v, forKey: "biliPlayerMode") }
+                    Text("自带播放器：横屏全屏+弹幕开关；内置浏览器：打开B站原页播放。视频页内也可临时切换。")
+                        .font(.caption).foregroundColor(.secondary)
+                }
                 Section("来源管理（公开免费，付费自动过滤不显示）") {
                     ForEach(sourceDefs) { d in
                         Toggle(isOn: Binding(get: { store.enabledSources.contains(d.name) },
@@ -354,7 +378,7 @@ struct MineView: View {
                     Button("导出收藏 JSON 备份") { exportJSON() }
                     Button("清除搜索历史") { store.history = []; UserDefaults.standard.set([String](), forKey: "history"); store.toast = "已清除" }
                     LabeledContent("本地库试卷索引", value: "\(store.localPapers.count) 份")
-                    LabeledContent("版本", value: "1.0.0")
+                    LabeledContent("版本", value: "1.1.0")
                 }
                 Section("合规说明") {
                     Text("仅整理公开免费来源并标注出处；付费内容自动嗅探过滤、不显示。下载内容版权归原作者，请勿商用传播。")
