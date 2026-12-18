@@ -138,7 +138,8 @@ jobs:
               xcrun simctl io "$UDID" screenshot "screenshots/home-$appearance-$size.png" || true
             done
           done
-          # 线C讲解页截图（单位圆/外接球，深浅两档，Gate2b 回读）
+          # 线C讲解页截图（单位圆/外接球，深浅两档 + AX3，Gate2b 回读）
+          xcrun simctl ui "$UDID" content_size large || true
           for appearance in light dark; do
             xcrun simctl ui "$UDID" appearance $appearance || true
             for demo in unit-circle sphere-circum; do
@@ -148,6 +149,11 @@ jobs:
               xcrun simctl io "$UDID" screenshot "screenshots/teaching-$demo-$appearance.png" || true
             done
           done
+          xcrun simctl ui "$UDID" content_size accessibility-extra-extra-extra-large || true
+          xcrun simctl terminate "$UDID" com.tifen.math || true
+          xcrun simctl launch "$UDID" com.tifen.math -mathxTeaching unit-circle || true
+          sleep 6
+          xcrun simctl io "$UDID" screenshot "screenshots/teaching-unit-circle-ax3.png" || true
           ls -lh screenshots/
 
       - name: Upload screenshots artifact

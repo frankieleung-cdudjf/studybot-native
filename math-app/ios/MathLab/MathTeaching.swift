@@ -126,17 +126,18 @@ struct TeachingPanel: View {
             let index = min(stepIndex, lesson.steps.count - 1)
             let step = lesson.steps[index]
             VStack(alignment: .leading, spacing: 14) {
-                HStack {
-                    Label("分步讲解", systemImage: "list.number")
-                        .font(.headline)
-                        .foregroundStyle(Theme.violet)
-                    Spacer()
-                    Text("第 \(index + 1) / \(lesson.steps.count) 步")
-                        .font(.subheadline.monospacedDigit().weight(.semibold))
-                        .foregroundStyle(Theme.cyan)
-                        .padding(.horizontal, 10)
-                        .padding(.vertical, 3)
-                        .background(Theme.cyan.opacity(0.14), in: Capsule())
+                ViewThatFits(in: .horizontal) {
+                    HStack {
+                        teachingHeaderTitle
+                        Spacer()
+                        teachingStepChip(index: index,
+                                         count: lesson.steps.count)
+                    }
+                    VStack(alignment: .leading, spacing: 8) {
+                        teachingHeaderTitle
+                        teachingStepChip(index: index,
+                                         count: lesson.steps.count)
+                    }
                 }
 
                 TeachingDiagramView(
@@ -208,6 +209,25 @@ struct TeachingPanel: View {
             }
             .onDisappear { playing = false }
         }
+    }
+
+    private var teachingHeaderTitle: some View {
+        Label("分步讲解", systemImage: "list.number")
+            .font(.headline)
+            .foregroundStyle(Theme.violet)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
+    }
+
+    private func teachingStepChip(index: Int, count: Int) -> some View {
+        Text("第 \(index + 1) / \(count) 步")
+            .font(.subheadline.monospacedDigit().weight(.semibold))
+            .foregroundStyle(Theme.cyan)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 3)
+            .background(Theme.cyan.opacity(0.14), in: Capsule())
     }
 
     private func stepBar(count: Int, index: Int) -> some View {
