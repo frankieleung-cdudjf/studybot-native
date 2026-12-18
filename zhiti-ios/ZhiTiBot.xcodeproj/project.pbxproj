@@ -1,0 +1,249 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		C3C5DFF7BF8BC5FB848DE54E = {isa = PBXBuildFile; fileRef = 7FB8C29C80A744592883590A; };
+		88F0BEBA48D385E56E0D226E = {isa = PBXBuildFile; fileRef = E8B332FFA4A9173035B930B3; };
+		9F38C8E6950CA4A7D0961628 = {isa = PBXBuildFile; fileRef = F0B27CD56DA07BEEC9A3649F; };
+		E627A21565FB674B6FC09A72 = {isa = PBXBuildFile; fileRef = 4CF8E1A1B2222A0DA131716D; };
+		F125F64B1ACF57ABC58EDA75 = {isa = PBXBuildFile; fileRef = 193A1E1C1BB6A17F9AEC0CDB; };
+		00F9CD4B063CED81440E0156 = {isa = PBXBuildFile; fileRef = C20BEA2149D2C1505BBA1D0F; };
+		222F0DBFFE5EB23DCD3FD16F = {isa = PBXBuildFile; fileRef = 5B04B2273026590A440D27C9; };
+		2FB03CD2C2C42A9511DD5362 = {isa = PBXBuildFile; fileRef = 05296E44F4A82B6E5C97E69A; };
+		7FB8C29C80A744592883590A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ZhiTiBotApp.swift; path = ZhiTiBotApp.swift; sourceTree = "<group>"; };
+		E8B332FFA4A9173035B930B3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
+		F0B27CD56DA07BEEC9A3649F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchEngine.swift; path = SearchEngine.swift; sourceTree = "<group>"; };
+		4CF8E1A1B2222A0DA131716D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Views.swift; path = Views.swift; sourceTree = "<group>"; };
+		193A1E1C1BB6A17F9AEC0CDB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Browser.swift; path = Browser.swift; sourceTree = "<group>"; };
+		C20BEA2149D2C1505BBA1D0F = {isa = PBXFileReference; lastKnownFileType = text.json; name = papers-index.json; path = papers-index.json; sourceTree = "<group>"; };
+		1507F021100E808DBE2FAA00 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
+		05296E44F4A82B6E5C97E69A = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5B04B2273026590A440D27C9 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		1049A9000660D9A3E911B791 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZhiTiBot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF5BDB0BEAFE176F9629192A = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				CF8D0BD4B75E8C2C174692A5,
+				00C45FD35CB0F9C5F764F070,
+			);
+			sourceTree = "<group>";
+		};
+		00C45FD35CB0F9C5F764F070 = {
+			isa = PBXGroup;
+			children = (
+				1049A9000660D9A3E911B791,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF8D0BD4B75E8C2C174692A5 = {
+			isa = PBXGroup;
+			children = (
+				7FB8C29C80A744592883590A,
+				E8B332FFA4A9173035B930B3,
+				F0B27CD56DA07BEEC9A3649F,
+				4CF8E1A1B2222A0DA131716D,
+				193A1E1C1BB6A17F9AEC0CDB,
+				1507F021100E808DBE2FAA00,
+				05296E44F4A82B6E5C97E69A,
+				5B04B2273026590A440D27C9,
+				0E9A2A1DFC42A8FE8E1E91CB,
+			);
+			name = ZhiTiBot;
+			path = ZhiTiBot;
+			sourceTree = "<group>";
+		};
+		0E9A2A1DFC42A8FE8E1E91CB = {
+			isa = PBXGroup;
+			children = (
+				C20BEA2149D2C1505BBA1D0F,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		26E78583FE5D2DD26ED2EEEC = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D28A2B497FA98060CD1B56AC;
+			buildPhases = (
+				1CDF2F71A52B082132B04DFF,
+				CF5BDB0BEAFE176F9629192A,
+				C02F1309AF4906C92F1EAD44,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZhiTiBot;
+			productName = ZhiTiBot;
+			productReference = 1049A9000660D9A3E911B791;
+			productType = "com.apple.product-type.application";
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					26E78583FE5D2DD26ED2EEEC = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 00C45FD35CB0F9C5F764F070;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				26E78583FE5D2DD26ED2EEEC,
+			);
+		};
+		C02F1309AF4906C92F1EAD44 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FB03CD2C2C42A9511DD5362,
+				00F9CD4B063CED81440E0156,
+				222F0DBFFE5EB23DCD3FD16F,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CDF2F71A52B082132B04DFF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3C5DFF7BF8BC5FB848DE54E,
+				88F0BEBA48D385E56E0D226E,
+				9F38C8E6950CA4A7D0961628,
+				E627A21565FB674B6FC09A72,
+				F125F64B1ACF57ABC58EDA75,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		855D4B0C75ECD556474FD8F5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.zhiti;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.zhiti;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			};
+			name = Release;
+		};
+		112DB64EE5DD2663C7F9CA6C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ZhiTiBot/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.zhiti;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		1DD7FB0A527F4C0E67C68D57 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ZhiTiBot/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.zhiti;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		3D29D9F3A882C4202964FB56 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5,
+				4E74312DBBD620AE1CB5D771,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D28A2B497FA98060CD1B56AC = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				112DB64EE5DD2663C7F9CA6C,
+				1DD7FB0A527F4C0E67C68D57,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}
