@@ -96,7 +96,7 @@ DIAGRAMS["unit_circle"] = [
     el("axes", "x 轴 · y 轴", 0.90, 0.40,
        [AR(0.03, _cy, 0.97, _cy), AR(_cx, 0.04, _cx, 0.96)]),
     el("circle", "单位圆 r=1", 0.16, 0.86, [CI(_cx, _cy, _r)]),
-    el("radius", "斜边 OP=1", 0.40, 0.79, [L(_cx, _cy, _px, _py), PT(_px, _py)]),
+    el("radius", "斜边 OP=1", 0.35, 0.71, [L(_cx, _cy, _px, _py), PT(_px, _py)]),
     el("sin", "垂线段 PM=sinα", 0.80, 0.66,
        [L(_px, _py, _px, _cy)], leader=[_px, (_py + _cy) / 2]),
     el("cos", "横段 OM=cosα", 0.55, 0.30, [L(_cx, _cy, _px, _cy), PT(_px, _cy)]),

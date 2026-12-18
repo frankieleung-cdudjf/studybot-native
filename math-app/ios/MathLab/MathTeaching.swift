@@ -88,11 +88,11 @@ func teachingAngleText(degrees: Double) -> String {
     let deg = degrees.truncatingRemainder(dividingBy: 360)
     let shown = deg < 0 ? deg + 360 : deg
     var best: (num: Int, den: Int, err: Double)?
-    for den in 1...12 {
+    for den in 1...6 {
         let num = Int((shown / 180 * Double(den)).rounded())
         guard num >= 0 else { continue }
         let err = abs(Double(num) / Double(den) * 180 - shown)
-        if err < 1.6, best == nil || err < best!.err {
+        if err < 0.51, best == nil || err < best!.err {
             best = (num, den, err)
         }
     }
