@@ -133,6 +133,9 @@ struct ModelDetailView: View {
                            fpsCap: min(store.fpsCap, 60),
                            highQuality: store.highQuality)
                 MathHDPanel(topicID: model.id)
+                // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
+                TeachingPanel(topicID: model.id, params: params,
+                              paramSpecs: model.paramSpecs)
 
                 // 参数滑杆
                 VStack(alignment: .leading, spacing: 14) {

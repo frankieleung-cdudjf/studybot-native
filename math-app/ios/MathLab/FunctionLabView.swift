@@ -331,6 +331,9 @@ struct FunctionTopicDetailView: View {
                            fpsCap: min(store.fpsCap, 60), highQuality: store.highQuality,
                            height: 360)
                 MathHDPanel(topicID: topic.id)
+                // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
+                TeachingPanel(topicID: topic.id, params: sceneParams,
+                              paramSpecs: sceneModel.paramSpecs)
 
                 if !topic.params.isEmpty {
                     VStack(alignment: .leading, spacing: 14) {
@@ -527,6 +530,11 @@ struct ProgressSceneSection: View {
                 }
             }
             .mathCard()
+            // 线C讲解层挂载：变换/零点专题，读演示进度联动
+            TeachingPanel(topicID: topicID,
+                          params: ModelParams(a: progress),
+                          paramSpecs: [ParamSpec(key: "a", label: "演示进度",
+                                                 range: 0...1, step: 0.01)])
         }
     }
 }

@@ -5,6 +5,9 @@ import SwiftUI
 /// navigationDestination 只在每个栈根部注册一次，避免重复注册。
 struct RootView: View {
     @State private var tab = 0
+    // 线C讲解层截图入口：仅启动参数 -mathxTeaching <模型id> 触发
+    // （CI 模拟器截图回读用），正常使用不出现。
+    @State private var teachingDemoID: String?
 
     var body: some View {
         TabView(selection: $tab) {
@@ -68,9 +71,36 @@ struct RootView: View {
             .tabItem { Label("我的", systemImage: "person.crop.circle.fill") }
             .tag(4)
         }
+        .sheet(isPresented: Binding(
+            get: { teachingDemoID != nil },
+            set: { if !$0 { teachingDemoID = nil } })) {
+            NavigationStack {
+                ScrollView {
+                    TeachingPanel(
+                        topicID: teachingDemoID ?? "unit-circle",
+                        params: Catalog.model(
+                            id: teachingDemoID ?? "")?.defaults
+                            ?? ModelParams(a: 50),
+                        paramSpecs: Catalog.model(
+                            id: teachingDemoID ?? "")?.paramSpecs ?? [])
+                        .padding(16)
+                }
+                .pageBackground()
+                .navigationTitle("分步讲解")
+                .navigationBarTitleDisplayMode(.inline)
+            }
+        }
+        .onAppear {
+            let args = ProcessInfo.processInfo.arguments
+            if let i = args.firstIndex(of: "-mathxTeaching"),
+               i + 1 < args.count {
+                teachingDemoID = args[i + 1]
+            }
+        }
         .tint(Theme.violet)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: tab)
     }
 }
+

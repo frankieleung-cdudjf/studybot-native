@@ -27,8 +27,9 @@ SWIFT_FILES = [
     "QuestionsView.swift", "ProfileView.swift",
     "StepPerformance.swift", "DIYBench.swift", "MathContentData.swift",
     "MathHDAssets.swift", "MathHDStage.swift",
+    "MathTeaching.swift",  # 线C讲解层
 ]
-RESOURCE_FILES = ["math-data.json"]  # MathLab/Resources/ 下，进 Resources 打包阶段
+RESOURCE_FILES = ["math-data.json", "teaching-data.json"]  # 线C讲解数据  # MathLab/Resources/ 下，进 Resources 打包阶段
 # 线A 高清资产：MathLab/Resources/MathXAssets 以 folder reference 入包
 # （81 OBJ + 409 贴图 + manifest）；旧 Models3D/Textures3D 已移除，
 # 不再双份/死资产凑包体。缺失时集成审计闸门直接失败（见 CI）。

@@ -53,6 +53,10 @@ jobs:
           python3 math-app/ios/integration_audit.py
           python3 math-app/shared/validate_math_data.py
 
+      # 线C讲解层审计闸门：覆盖计数/禁用词/回读残留/标签重叠/数值复算
+      - name: Teaching audit gate (line C)
+        run: python3 math-app/ios/teaching_audit.py
+
       - name: List project (xcodebuild -list)
         run: |
           cd math-app/ios
@@ -132,6 +136,16 @@ jobs:
               xcrun simctl launch "$UDID" com.tifen.math || true
               sleep 6
               xcrun simctl io "$UDID" screenshot "screenshots/home-$appearance-$size.png" || true
+            done
+          done
+          # 线C讲解页截图（单位圆/外接球，深浅两档，Gate2b 回读）
+          for appearance in light dark; do
+            xcrun simctl ui "$UDID" appearance $appearance || true
+            for demo in unit-circle sphere-circum; do
+              xcrun simctl terminate "$UDID" com.tifen.math || true
+              xcrun simctl launch "$UDID" com.tifen.math -mathxTeaching $demo || true
+              sleep 6
+              xcrun simctl io "$UDID" screenshot "screenshots/teaching-$demo-$appearance.png" || true
             done
           done
           ls -lh screenshots/
