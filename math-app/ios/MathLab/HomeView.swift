@@ -130,7 +130,7 @@ struct HomeView: View {
 
     private var grid: some View {
         let entries: [(String, String, String, Int)] = [
-            ("函数实验室", "chart.line.uptrend.xyaxis", "函数", 0),
+            ("函数实验室", safeSymbolName("chart.line.uptrend.xyaxis", fallback: "chart.xyaxis.line"), "函数", 0),
             ("圆锥曲线", "cone", "圆锥曲线", 1),
             ("立体几何", "cube", "立体几何", 2),
             ("三角·向量·概率", "ruler", "三角·向量·概率", 3),
@@ -189,7 +189,7 @@ struct HomeView: View {
                 NavigationLink {
                     QuestionsView()
                 } label: {
-                    entryCard(icon: "pencil.and.list.clipboard", title: "精选演练", gradient: 5)
+                    entryCard(icon: safeSymbolName("pencil.and.list.clipboard", fallback: "square.and.pencil"), title: "精选演练", gradient: 5)
                 }
                 .buttonStyle(PressableStyle())
             }
@@ -284,7 +284,7 @@ struct HomeView: View {
                 }
                 .padding(.vertical, 2)
             }
-            .scrollClipDisabled()
+            .scrollClipDisabledCompat()
         }
     }
 
@@ -326,7 +326,7 @@ struct HomeView: View {
                 }
                 .padding(.vertical, 2)
             }
-            .scrollClipDisabled()
+            .scrollClipDisabledCompat()
         }
     }
 }

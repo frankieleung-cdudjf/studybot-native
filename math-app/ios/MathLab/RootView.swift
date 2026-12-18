@@ -1,7 +1,8 @@
 import SwiftUI
 
 /// 五 Tab：首页 / 模型 / 考点 / 题库 / 我的。
-/// iPad 适配（2026-12-18）：sidebarAdaptable——regular 宽度
+/// iPad 适配（2026-12-18）：iOS 18+ sidebarAdaptable——regular 宽度
+/// iOS 16/17 回落普通底部 Tab（adaptiveTabStyleCompat，2026-12-19）。
 /// （iPad 全屏/宽分屏）显示可收起侧边栏，compact（手机与
 /// iPad 窄分屏）保持底部 Tab 与液态玻璃动画原样。
 /// Tab 栏与导航栏毛玻璃材质（液态玻璃层次），内容区标准材质卡片；
@@ -66,7 +67,7 @@ struct RootView: View {
                         CheckpointDetailView(checkpoint: $0)
                     }
             }
-            .tabItem { Label("题库", systemImage: "pencil.and.list.clipboard") }
+            .tabItem { Label("题库", systemImage: safeSymbolName("pencil.and.list.clipboard", fallback: "square.and.pencil")) }
             .tag(3)
 
             NavigationStack {
@@ -111,7 +112,7 @@ struct RootView: View {
                 .navigationTitle("分步讲解")
                 .navigationBarTitleDisplayMode(.inline)
             }
-            .presentationSizing(.page)
+            .pagePresentationCompat()
         }
         .onAppear {
             let args = ProcessInfo.processInfo.arguments
@@ -120,7 +121,7 @@ struct RootView: View {
                 teachingDemoID = args[i + 1]
             }
         }
-        .tabViewStyle(.sidebarAdaptable)
+        .adaptiveTabStyleCompat()
         .tint(Theme.violet)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)

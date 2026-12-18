@@ -36,7 +36,7 @@ func sceneKind(forTopicID id: String, modelKind: String) -> ModelKind {
 }
 
 func topicIcon(forTopicID id: String) -> String {
-    if id.hasPrefix("dv-") { return "pencil.and.ruler" }
+    if id.hasPrefix("dv-") { return safeSymbolName("pencil.and.ruler", fallback: "pencil.and.outline") }
     if id.hasPrefix("tf-") { return "arrow.left.arrow.right" }
     if id.hasPrefix("zero-") { return "scope" }
     if id.hasPrefix("prop") { return "list.bullet.rectangle" }
@@ -64,7 +64,7 @@ func topicIcon(forTopicID id: String) -> String {
     if id.hasPrefix("vec-") { return "arrow.up.right" }
     if id.hasPrefix("count-") || id.hasPrefix("prob-")
         || id.hasPrefix("stat-") { return "chart.bar" }
-    return "chart.line.uptrend.xyaxis"
+    return safeSymbolName("chart.line.uptrend.xyaxis", fallback: "chart.xyaxis.line")
 }
 
 /// 独立函数实验室页（首页「函数实验室」入口）
@@ -448,7 +448,7 @@ struct FunctionTopicDetailView: View {
         return Group {
             if !lines.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
-                    Label("实时读数", systemImage: "gauge.with.dots.needle.50percent")
+                    Label("实时读数", systemImage: safeSymbolName("gauge.with.dots.needle.50percent", fallback: "speedometer"))
                         .font(.headline)
                         .foregroundStyle(Theme.violet)
                     ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
@@ -587,7 +587,7 @@ struct ProgressSceneSection<Content: View>: View {
                         params: ModelParams(a: progress, b: 0, c: 0, d: 0))
                     VStack(alignment: .leading, spacing: 8) {
                         Label("实时读数",
-                              systemImage: "gauge.with.dots.needle.50percent")
+                              systemImage: safeSymbolName("gauge.with.dots.needle.50percent", fallback: "speedometer"))
                             .font(.headline)
                             .foregroundStyle(Theme.violet)
                         ForEach(MathSceneBuilder.readouts(

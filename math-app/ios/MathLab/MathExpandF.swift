@@ -1580,7 +1580,7 @@ struct ExpandDetailView: View {
                 .mathCard()
 
                 VStack(alignment: .leading, spacing: 10) {
-                    Label("实时读数", systemImage: "gauge.with.dots.needle.33percent")
+                    Label("实时读数", systemImage: safeSymbolName("gauge.with.dots.needle.33percent", fallback: "speedometer"))
                         .font(.headline)
                         .foregroundStyle(Theme.cyan)
                     ForEach(ExpandScene.readouts(model: model, params: params),

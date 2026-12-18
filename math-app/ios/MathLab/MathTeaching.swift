@@ -180,7 +180,7 @@ struct TeachingPanel: View {
                             MathText(text: MathDataStore.display(live),
                                      size: 15, color: Theme.cyan)
                         } icon: {
-                            Image(systemName: "gauge.with.dots.needle.50percent")
+                            Image(systemName: safeSymbolName("gauge.with.dots.needle.50percent", fallback: "speedometer"))
                                 .foregroundStyle(Theme.cyan)
                         }
                     }

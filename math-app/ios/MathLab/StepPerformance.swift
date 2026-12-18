@@ -17,11 +17,11 @@ enum StepKind: String, CaseIterable {
 
     var icon: String {
         switch self {
-        case .unfold: return "square.on.square.dashed"
+        case .unfold: return safeSymbolName("square.on.square.dashed", fallback: "square.on.square")
         case .complement: return "cube.transparent"
         case .section: return "scissors"
-        case .locus: return "point.topleft.down.curvedto.point.bottomright.up"
-        case .tangent: return "line.diagonal"
+        case .locus: return safeSymbolName("point.topleft.down.curvedto.point.bottomright.up", fallback: "waveform.path")
+        case .tangent: return safeSymbolName("line.diagonal", fallback: "arrow.up.right")
         case .conicTilt: return "cone"
         }
     }
@@ -997,7 +997,7 @@ struct StepPlayerView: View {
                     }
                 } label: {
                     VStack(spacing: 2) {
-                        Image(systemName: "gauge.with.dots.needle.50percent")
+                        Image(systemName: safeSymbolName("gauge.with.dots.needle.50percent", fallback: "speedometer"))
                             .font(.title3)
                         Text("\(fmt(speed))×").font(.caption2)
                     }

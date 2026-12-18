@@ -1,6 +1,62 @@
 import SwiftUI
 import UIKit
 
+/// iOS 16 兼容（2026-12-19，iPad 第 9 代 iPadOS 16.6.1）：
+/// 新系统保留原效果，旧系统功能等价回落，不删功能。
+/// SF Symbol 名在旧系统不存在时只会空白不崩；关键图标运行时
+/// 探测，缺失时换 iOS 16 可用名（新系统仍用原名）。
+func safeSymbolName(_ name: String, fallback: String) -> String {
+    UIImage(systemName: name) != nil ? name : fallback
+}
+
+extension View {
+    /// scrollClipDisabled 为 iOS 17+；iOS 16 回落为默认裁切
+    /// （横向 chip 行已有 padding，功能等价，仅边缘阴影/缩放
+    /// 可能被裁切，不影响点击与滚动）。
+    @ViewBuilder
+    func scrollClipDisabledCompat() -> some View {
+        if #available(iOS 17, *) {
+            self.scrollClipDisabled()
+        } else {
+            self
+        }
+    }
+
+    /// symbolEffect(.bounce) 为 iOS 17+；iOS 16 靠调用方已有
+    /// scaleEffect + spring 动画等价弹跳。
+    @ViewBuilder
+    func bounceSymbolEffectCompat(value: Bool) -> some View {
+        if #available(iOS 17, *) {
+            self.symbolEffect(.bounce, value: value)
+        } else {
+            self
+        }
+    }
+
+    /// tabViewStyle(.sidebarAdaptable) 为 iOS 18+（iPad regular
+    /// 侧边栏）；iOS 16/17 回落普通 TabView 底部 Tab，五 Tab
+    /// 全部可见可达，功能等价。
+    @ViewBuilder
+    func adaptiveTabStyleCompat() -> some View {
+        if #available(iOS 18, *) {
+            self.tabViewStyle(.sidebarAdaptable)
+        } else {
+            self
+        }
+    }
+
+    /// presentationSizing(.page) 为 iOS 18+；iOS 16/17 回落
+    /// presentationDetents([.large]) 大页 sheet，内容一致。
+    @ViewBuilder
+    func pagePresentationCompat() -> some View {
+        if #available(iOS 18, *) {
+            self.presentationSizing(.page)
+        } else {
+            self.presentationDetents([.large])
+        }
+    }
+}
+
 /// 数境MathX 视觉语言：与化境ChemX 同系——深色底 + 渐变大卡片 +
 /// 胶囊搜索/筛选 + spring 弹性动画；品牌色换为靛蓝→紫→青（数学感）。
 /// 毛玻璃材质只用于导航栏 / Tab 栏 / 重点控件，内容区标准材质卡片。
@@ -281,7 +337,7 @@ struct ChipRow: View {
             .padding(.horizontal, 2)
             .padding(.vertical, 2)
         }
-        .scrollClipDisabled()
+        .scrollClipDisabledCompat()
     }
 }
 
@@ -295,7 +351,7 @@ struct StarButton: View {
             Image(systemName: isFavorite ? "star.fill" : "star")
                 .font(.title3)
                 .foregroundStyle(isFavorite ? Theme.amber : Color.secondary)
-                .symbolEffect(.bounce, value: isFavorite)
+                .bounceSymbolEffectCompat(value: isFavorite)
                 .scaleEffect(isFavorite ? 1.12 : 1)
                 .frame(width: 44, height: 44)
                 .contentShape(Rectangle())

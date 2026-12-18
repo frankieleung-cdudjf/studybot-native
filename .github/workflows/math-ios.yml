@@ -112,9 +112,18 @@ jobs:
           /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "Payload/MathLab.app/Info.plist" || true
           /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "Payload/MathLab.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/MathLab.app/Info.plist"
-          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/MathLab.app/Info.plist" || true
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/MathLab.app/Info.plist"
           echo "--- UIDeviceFamily (expect 1 and 2: iPhone + iPad) ---"
-          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "Payload/MathLab.app/Info.plist" || true
+          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "Payload/MathLab.app/Info.plist"
+          # iOS 16 兼容硬断言（2026-12-19，iPad9 iPadOS 16.6.1）：
+          # MinimumOSVersion 必须 16.0、版本 1.3.1(5)、universal
+          test "$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' Payload/MathLab.app/Info.plist)" = "16.0"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Payload/MathLab.app/Info.plist)" = "1.3.1"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' Payload/MathLab.app/Info.plist)" = "5"
+          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "Payload/MathLab.app/Info.plist" | grep -q "1"
+          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "Payload/MathLab.app/Info.plist" | grep -q "2"
+          echo "--- simulator runtimes available (iOS16 runtime check) ---"
+          xcrun simctl list runtimes || true
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4

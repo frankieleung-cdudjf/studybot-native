@@ -517,10 +517,10 @@ struct ParamValueEditor: View {
             }
         }
         .onAppear { syncText() }
-        .onChange(of: value) { _, _ in
+        .onChange(of: value) { _ in
             if !focused { syncText() }
         }
-        .onChange(of: focused) { _, isFocused in
+        .onChange(of: focused) { isFocused in
             if !isFocused, text != editableCurrent {
                 commit()
             }

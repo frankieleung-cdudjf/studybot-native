@@ -1221,12 +1221,12 @@ struct MindMapViewer: View {
                 controls(in: geo.size)
             }
             .onAppear { fit(in: geo.size) }
-            .onChange(of: geo.size) { _, newSize in
+            .onChange(of: geo.size) { newSize in
                 // 旋转/分屏/台前调度 resize 后重新适配画布，
                 // 不让导图裁切或缩在角落
                 fit(in: newSize)
             }
-            .onChange(of: layoutKind) { _, _ in fit(in: geo.size) }
+            .onChange(of: layoutKind) { _ in fit(in: geo.size) }
         }
         .navigationTitle(root.title)
         .navigationBarTitleDisplayMode(.inline)
@@ -1276,7 +1276,7 @@ struct MindMapViewer: View {
                     exportAndShare(kind: "pdf")
                 } label: {
                     Label("导出 PDF · 分享/其他应用打开",
-                          systemImage: "doc.richtext")
+                          systemImage: safeSymbolName("doc.richtext", fallback: "doc.text"))
                 }
                 Button {
                     exportAndShare(kind: "png")
@@ -1319,7 +1319,7 @@ struct MindMapViewer: View {
                     fit(in: size)
                 }
                 if !isFullscreen {
-                    controlButton(icon: "arrow.up.left.and.arrow.down.right.rectangle") {
+                    controlButton(icon: safeSymbolName("arrow.up.left.and.arrow.down.right.rectangle", fallback: "arrow.up.left.and.arrow.down.right")) {
                         showFullscreen = true
                     }
                 }
@@ -1559,7 +1559,7 @@ struct MindMapBuilderView: View {
                 .foregroundStyle(.secondary)
             TextField("导图标题（留空自动命名）", text: $title)
                 .textFieldStyle(.roundedBorder)
-                .onChange(of: title) { _, _ in titleTouched = true }
+                .onChange(of: title) { _ in titleTouched = true }
             HStack(spacing: 10) {
                 Button("全选五册") {
                     selected = Set(MathContentStore.subPoints.map { $0.id })
@@ -2004,7 +2004,7 @@ struct MindMapSavedListView: View {
             ZStack {
                 Theme.violet.opacity(0.12)
                 Image(systemName: item.kind == "pdf"
-                      ? "doc.richtext" : "photo")
+                      ? safeSymbolName("doc.richtext", fallback: "doc.text") : "photo")
                     .foregroundStyle(Theme.violet)
             }
         }

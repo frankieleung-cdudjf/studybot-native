@@ -52,7 +52,7 @@ struct QuestionsView: View {
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 if filtered.isEmpty {
-                    EmptyStateView(icon: "pencil.and.list.clipboard",
+                    EmptyStateView(icon: safeSymbolName("pencil.and.list.clipboard", fallback: "square.and.pencil"),
                                    title: "没有找到题目",
                                    message: "换个关键词或分类试试。")
                 }

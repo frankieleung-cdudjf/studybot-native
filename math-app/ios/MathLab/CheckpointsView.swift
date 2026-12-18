@@ -274,7 +274,7 @@ struct CheckpointDetailView: View {
                     }
                     .padding(.vertical, 2)
                 }
-                .scrollClipDisabled()
+                .scrollClipDisabledCompat()
                 section(title: "详细讲解 · 核心结论", icon: "target",
                         lines: checkpoint.fivePart.core)
                 section(title: "详细讲解 · 推导过程", icon: "list.number",
@@ -293,7 +293,7 @@ struct CheckpointDetailView: View {
                 .mathCard()
                 VStack(alignment: .leading, spacing: 10) {
                     Label("例题主导 · 原创讲解例题",
-                          systemImage: "pencil.and.list.clipboard")
+                          systemImage: safeSymbolName("pencil.and.list.clipboard", fallback: "square.and.pencil"))
                         .font(.headline).foregroundStyle(Theme.violet)
                     MathText(text: MathDataStore.display(checkpoint.fivePart.example.question), size: 17)
                     if showAnswer {

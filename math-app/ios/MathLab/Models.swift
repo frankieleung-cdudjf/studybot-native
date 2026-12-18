@@ -75,7 +75,7 @@ enum Catalog {
         // MARK: 函数
         MathModel(
             id: "quadratic", title: "二次函数", subtitle: "开口·顶点·对称轴·零点",
-            category: "函数", kind: .quadratic, icon: "chart.line.uptrend.xyaxis",
+            category: "函数", kind: .quadratic, icon: safeSymbolName("chart.line.uptrend.xyaxis", fallback: "chart.xyaxis.line"),
             gradientIndex: 0,
             formula: "y = ax² + bx + c，顶点横坐标 x₀ = -\\frac{b}{2a}",
             keywords: "抛物线 顶点 对称轴 判别式 零点 二次",
@@ -104,7 +104,7 @@ enum Catalog {
                          spec("c", "φ（初相）", -3.14, 3.14)]),
         MathModel(
             id: "exponential", title: "指数函数", subtitle: "底数·渐近线·恒过定点",
-            category: "函数", kind: .exponential, icon: "chart.line.uptrend.xyaxis",
+            category: "函数", kind: .exponential, icon: safeSymbolName("chart.line.uptrend.xyaxis", fallback: "chart.xyaxis.line"),
             gradientIndex: 2,
             formula: "y = aˣ（a > 0，a ≠ 1），恒过 (0, 1)",
             keywords: "指数 底数 渐近线 单调 增长",
@@ -155,7 +155,7 @@ enum Catalog {
                          spec("c", "k（顶点纵坐标）", -2.5, 2.5)]),
         MathModel(
             id: "derivative", title: "导数与切线", subtitle: "切点滑动·斜率读数·极值",
-            category: "函数", kind: .derivative, icon: "pencil.and.ruler",
+            category: "函数", kind: .derivative, icon: safeSymbolName("pencil.and.ruler", fallback: "pencil.and.outline"),
             gradientIndex: 0,
             formula: "f(x) = x³ − 3x，f′(x) = 3x² − 3",
             keywords: "导数 切线 斜率 极值 单调 隐零点",

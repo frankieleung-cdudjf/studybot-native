@@ -187,7 +187,7 @@ struct ModelDetailView: View {
                     // 实时读数（Dock 内已同步显示前两行，此处全量）
                     VStack(alignment: .leading, spacing: 8) {
                         Label("实时读数",
-                              systemImage: "gauge.with.dots.needle.50percent")
+                              systemImage: safeSymbolName("gauge.with.dots.needle.50percent", fallback: "speedometer"))
                             .font(.headline)
                             .foregroundStyle(Theme.violet)
                         ForEach(MathSceneBuilder.readouts(
