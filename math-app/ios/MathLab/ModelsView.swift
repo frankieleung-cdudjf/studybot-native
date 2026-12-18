@@ -157,6 +157,9 @@ struct ModelDetailView: View {
                 VStack(alignment: .leading, spacing: 16) {
                     ScenePlotSection(model: model, params: params)
                     MathHDPanel(topicID: model.id)
+                    // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
+                    TeachingPanel(topicID: model.id, params: params,
+                                  paramSpecs: model.paramSpecs)
 
                     // 实时读数（Dock 内已同步显示前两行，此处全量）
                     VStack(alignment: .leading, spacing: 8) {

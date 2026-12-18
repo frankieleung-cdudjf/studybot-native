@@ -63,6 +63,9 @@ jobs:
 
       - name: Mind map audit gate (line G)
         run: python3 math-app/ios/mindmap_audit.py
+      # 线C讲解层审计闸门：覆盖计数/禁用词/回读残留/标签重叠/数值复算
+      - name: Teaching audit gate (line C)
+        run: python3 math-app/ios/teaching_audit.py
 
       - name: List project (xcodebuild -list)
         run: |
@@ -159,6 +162,22 @@ jobs:
           xcrun simctl ui "$UDID" appearance dark || true
           sleep 2
           xcrun simctl io "$UDID" screenshot "screenshots/mindmap-canvas-brace-dark.png" || true
+          # 线C讲解页截图（单位圆/外接球，深浅两档 + AX3，Gate2b 回读）
+          xcrun simctl ui "$UDID" content_size large || true
+          for appearance in light dark; do
+            xcrun simctl ui "$UDID" appearance $appearance || true
+            for demo in unit-circle sphere-circum; do
+              xcrun simctl terminate "$UDID" com.tifen.math || true
+              xcrun simctl launch "$UDID" com.tifen.math -mathxTeaching $demo || true
+              sleep 6
+              xcrun simctl io "$UDID" screenshot "screenshots/teaching-$demo-$appearance.png" || true
+            done
+          done
+          xcrun simctl ui "$UDID" content_size accessibility-extra-extra-extra-large || true
+          xcrun simctl terminate "$UDID" com.tifen.math || true
+          xcrun simctl launch "$UDID" com.tifen.math -mathxTeaching unit-circle || true
+          sleep 6
+          xcrun simctl io "$UDID" screenshot "screenshots/teaching-unit-circle-ax3.png" || true
           ls -lh screenshots/
 
       - name: Upload screenshots artifact

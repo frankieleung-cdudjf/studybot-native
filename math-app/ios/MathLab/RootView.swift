@@ -13,6 +13,8 @@ struct RootView: View {
         ProcessInfo.processInfo.arguments.contains("-mindmap-canvas-demo")
     @State private var demoLayout: MMLayoutKind = .brace
     @State private var demoCollapsed: Set<String> = []
+    // 线C讲解层截图入口：仅启动参数 -mathxTeaching <模型id> 触发
+    @State private var teachingDemoID: String?
 
     var body: some View {
         TabView(selection: $tab) {
@@ -84,6 +86,32 @@ struct RootView: View {
                 MindMapViewer(root: MindMapSample.root(),
                               layoutKind: $demoLayout,
                               collapsed: $demoCollapsed)
+            }
+        }
+        .sheet(isPresented: Binding(
+            get: { teachingDemoID != nil },
+            set: { if !$0 { teachingDemoID = nil } })) {
+            NavigationStack {
+                ScrollView {
+                    TeachingPanel(
+                        topicID: teachingDemoID ?? "unit-circle",
+                        params: Catalog.model(
+                            id: teachingDemoID ?? "")?.defaults
+                            ?? ModelParams(a: 50),
+                        paramSpecs: Catalog.model(
+                            id: teachingDemoID ?? "")?.paramSpecs ?? [])
+                        .padding(16)
+                }
+                .pageBackground()
+                .navigationTitle("分步讲解")
+                .navigationBarTitleDisplayMode(.inline)
+            }
+        }
+        .onAppear {
+            let args = ProcessInfo.processInfo.arguments
+            if let i = args.firstIndex(of: "-mathxTeaching"),
+               i + 1 < args.count {
+                teachingDemoID = args[i + 1]
             }
         }
         .tint(Theme.violet)
