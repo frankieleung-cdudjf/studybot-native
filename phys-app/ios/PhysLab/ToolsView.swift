@@ -159,7 +159,7 @@ struct FormulaDetailView: View {
         .navigationTitle(formula.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 FavoriteButton(isFavorite: store.isFavorite(formula.favoriteKey)) {
                     store.toggleFavorite(formula.favoriteKey)
                 }
@@ -340,7 +340,7 @@ enum CalcTools {
             return [CalcOutput(label: "电流 I", value: i, unit: "A"),
                     CalcOutput(label: "电功率 P", value: v[0] * i, unit: "W")]
         },
-        CalcTool(id: "closed", title: "闭合电路与输出功率", icon: "battery.100percent",
+        CalcTool(id: "closed", title: "闭合电路与输出功率", icon: "battery.100",
                  group: "电学", note: "I=E/(R+r)，R=r 时输出功率最大。",
                  inputs: [CalcInput(label: "电动势 E", unit: "V", defaultValue: 6),
                           CalcInput(label: "内阻 r", unit: "Ω", defaultValue: 1),
@@ -387,7 +387,7 @@ enum CalcTools {
             return [CalcOutput(label: "末速度 v", value: speed / 1e6, unit: "10⁶ m/s"),
                     CalcOutput(label: "动能", value: v[0], unit: "eV")]
         },
-        CalcTool(id: "collision", title: "完全非弹性碰撞", icon: "arrow.left.and.right.circle.fill",
+        CalcTool(id: "collision", title: "完全非弹性碰撞", icon: "arrow.left.arrow.right.circle.fill",
                  group: "动量与能量", note: "动量守恒求共速，动能损失最大。",
                  inputs: [CalcInput(label: "质量 m₁", unit: "kg", defaultValue: 1),
                           CalcInput(label: "速度 v₁", unit: "m/s", defaultValue: 6),

@@ -348,7 +348,7 @@ struct CheckpointDetailView: View {
         .navigationTitle(checkpoint.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 FavoriteButton(isFavorite: store.isFavorite(checkpoint.favoriteKey)) {
                     store.toggleFavorite(checkpoint.favoriteKey)
                 }

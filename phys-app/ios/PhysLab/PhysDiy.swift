@@ -454,7 +454,7 @@ struct PhysDiyView: View {
     }
 
     private func categoryIcon(_ id: String) -> String {
-        data.categories.first { $0.id == id }?.icon ?? "flask.fill"
+        data.categories.first { $0.id == id }?.icon ?? "testtube.2"
     }
 }
 
@@ -900,7 +900,7 @@ struct PhysDiyBenchView: View {
         switch effect {
         case "smoke", "heatGlow": return "smoke.fill"
         case "spark", "shortCircuit": return "bolt.trianglebadge.exclamationmark.fill"
-        case "readingAnomaly": return "gauge.with.dots.needle.33percent"
+        case "readingAnomaly": return "speedometer"
         case "noMotion": return "hand.raised.slash.fill"
         case "overflow", "splash": return "drop.triangle.fill"
         case "blur", "dimLight": return "eye.slash.fill"
@@ -1990,6 +1990,7 @@ enum PhysBenchBuilder {
     }
 }
 
-#Preview {
-    PhysDiyView()
+// iOS 16 等价回落：#Preview 宏需 iOS 17 部署目标，改 PreviewProvider
+struct PhysDiyView_Previews: PreviewProvider {
+    static var previews: some View { PhysDiyView() }
 }

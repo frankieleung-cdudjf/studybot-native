@@ -173,7 +173,7 @@ struct ModelDetailView: View {
         .navigationTitle(model.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 FavoriteButton(isFavorite: store.isFavorite(model.favoriteKey)) {
                     store.toggleFavorite(model.favoriteKey)
                 }

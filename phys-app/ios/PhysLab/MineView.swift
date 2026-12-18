@@ -42,9 +42,9 @@ struct MineView: View {
         .bottomTabClearance()
         .navigationTitle("我的")
         .task { prepareExport() }
-        .onChange(of: store.favorites) { _, _ in prepareExport() }
-        .onChange(of: store.viewed) { _, _ in prepareExport() }
-        .onChange(of: appearanceRaw) { _, _ in prepareExport() }
+        .onChange(of: store.favorites) { _ in prepareExport() }
+        .onChange(of: store.viewed) { _ in prepareExport() }
+        .onChange(of: appearanceRaw) { _ in prepareExport() }
         .fileImporter(isPresented: $importing,
                       allowedContentTypes: [.json],
                       allowsMultipleSelection: false) { result in

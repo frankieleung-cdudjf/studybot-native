@@ -18,7 +18,7 @@ enum AppearanceMode: String, CaseIterable {
     }
     var icon: String {
         switch self {
-        case .system: return "circle.lefthalf.filled"
+        case .system: return "circle.lefthalf.fill"
         case .light: return "sun.max.fill"
         case .dark: return "moon.fill"
         }
@@ -44,7 +44,7 @@ enum AppearanceMode: String, CaseIterable {
 /// 页面 chrome（背景/卡片/描边/强调色）随外观自适应：浅色清爽浅蓝底+白卡+深字，
 /// 深色深空蓝；3D 舞台本身恒为深色 CG 舞台（像游戏场景），不随外观洗白。
 /// 液态玻璃（毛玻璃材质）只用于导航栏 / Tab 栏 / 重点控件，内容区用标准材质卡片。
-/// 部署目标 iOS 18，无 iOS 26 的 glassEffect API，故以 ultraThinMaterial 实现同等层次。
+/// 部署目标 iOS 16，无 iOS 26 的 glassEffect API，故以 ultraThinMaterial 实现同等层次。
 enum Theme {
     /// 随 colorScheme 自适应的动态色（UIColor trait 解析，浅/深各一套）
     private static func adaptive(light: (CGFloat, CGFloat, CGFloat, CGFloat),
@@ -118,11 +118,11 @@ enum Theme {
         if category.contains("力学") || category.contains("运动") { return "arrow.up.right.circle.fill" }
         if category.contains("电磁") || category.contains("电路") { return "bolt.fill" }
         if category.contains("光") { return "sun.max.fill" }
-        if category.contains("热") { return "thermometer.medium" }
+        if category.contains("热") { return "thermometer" }
         if category.contains("振动") || category.contains("波") { return "waveform.path.ecg" }
         if category.contains("近代") || category.contains("原子") || category.contains("量子") { return "atom" }
         if category.contains("天体") || category.contains("万有引力") { return "globe.asia.australia.fill" }
-        if category.contains("能量") || category.contains("动量") { return "gauge.with.dots.needle.67percent" }
+        if category.contains("能量") || category.contains("动量") { return "speedometer" }
         return "function"
     }
 }

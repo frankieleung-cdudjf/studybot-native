@@ -93,9 +93,13 @@ struct PhysSceneView: View {
                 }
             }
         }
-        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: {
-            containerWidth = $0
-        }
+        // iOS 16 等价回落：onGeometryChange 为 iOS 18 API，
+        // 改用 GeometryReader 背景测宽（效果相同：容器宽度驱动并排/堆叠）
+        .background(GeometryReader { geo in
+            Color.clear
+                .onAppear { containerWidth = geo.size.width }
+                .onChange(of: geo.size.width) { containerWidth = $0 }
+        })
         .onChange(of: sceneKind) { _ in
             values = PhysSceneCatalog.mergedValues(
                 kind: sceneKind, params: initialParams)

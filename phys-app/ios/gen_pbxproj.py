@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate phys-app/ios/PhysLab.xcodeproj (Xcode 16, iOS 18, SwiftUI).
+"""Generate phys-app/ios/PhysLab.xcodeproj (Xcode 16, iOS 16, SwiftUI).
 
 物境PhysX 独立工程，做法与仓库 ios/gen_pbxproj.py 一致：
 确定性 UUID（key 的 sha1）、经典 group（不用 synchronised groups）。
@@ -291,12 +291,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "5",
+    "CURRENT_PROJECT_VERSION": "6",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "16.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "1.3.0",
+    "MARKETING_VERSION": "1.3.1",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.phys",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
@@ -316,10 +316,10 @@ tgt_common = {
     "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
     "CODE_SIGN_STYLE": "Automatic",
     "INFOPLIST_FILE": "PhysLab/Info.plist",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "16.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
-    "MARKETING_VERSION": "1.3.0",
-    "CURRENT_PROJECT_VERSION": "5",
+    "MARKETING_VERSION": "1.3.1",
+    "CURRENT_PROJECT_VERSION": "6",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.phys",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",

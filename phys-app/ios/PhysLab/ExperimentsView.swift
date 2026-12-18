@@ -28,7 +28,7 @@ struct ExperimentsView: View {
                     .font(.caption).foregroundStyle(.secondary)
                     .padding(.horizontal, 16)
                 if filtered.isEmpty {
-                    EmptyStateView(icon: "flask",
+                    EmptyStateView(icon: "testtube.2",
                                    title: "没有符合条件的实验",
                                    message: "换个分类或关键词试试。")
                 } else {
@@ -173,7 +173,7 @@ struct ExperimentDetailView: View {
         .navigationTitle(experiment.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 FavoriteButton(isFavorite: store.isFavorite(experiment.favoriteKey)) {
                     store.toggleFavorite(experiment.favoriteKey)
                 }
