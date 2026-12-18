@@ -1367,7 +1367,7 @@ struct IndustrialHubView: View {
                         .lineSpacing(3)
                 }
                 Spacer()
-                Image(systemName: "factory.fill")
+                Image(systemName: chemSymbol("factory.fill"))
                     .font(.system(size: 42))
                     .foregroundStyle(.white.opacity(0.35))
             }
@@ -1399,7 +1399,7 @@ struct IndustrialHubView: View {
     @ViewBuilder
     private var themeList: some View {
         if filteredThemes.isEmpty {
-            EmptyStateView(icon: "factory", title: "没有匹配的工业主题",
+            EmptyStateView(icon: chemSymbol("factory"), title: "没有匹配的工业主题",
                            message: "换个关键词或分类试试。")
         } else {
             ForEach(Array(filteredThemes.enumerated()), id: \.element.id) { index, theme in
@@ -1408,7 +1408,7 @@ struct IndustrialHubView: View {
                 } label: {
                     VStack(alignment: .leading, spacing: 10) {
                         HStack(spacing: 12) {
-                            Image(systemName: "factory.fill")
+                            Image(systemName: chemSymbol("factory.fill"))
                                 .font(.title3).foregroundStyle(.white)
                                 .frame(width: 50, height: 50)
                                 .background(Theme.tileGradient(index % 6),
@@ -1484,7 +1484,7 @@ struct IndustrialHubView: View {
     private var questionList: some View {
         if filteredQuestions.isEmpty {
             EmptyStateView(
-                icon: "list.bullet.clipboard",
+                icon: chemSymbol("list.bullet.clipboard"),
                 title: sourceFilter == "真题" && store.realQuestionCount == 0
                     ? "真题数据尚未载入"
                     : "没有匹配的流程题",
@@ -1597,7 +1597,7 @@ struct IndustrialThemeDetailView: View {
                      values: theme.rawMaterials)
             infoLine(icon: "shippingbox.fill", label: "产品",
                      values: theme.products)
-            infoLine(icon: "thermometer.sun.fill", label: "关键条件",
+            infoLine(icon: chemSymbol("thermometer.sun.fill"), label: "关键条件",
                      values: theme.conditions)
         }
         .chemCard()
@@ -1623,7 +1623,7 @@ struct IndustrialThemeDetailView: View {
         if !related.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
                 Label("关联流程题（\(related.count) 道）",
-                      systemImage: "list.bullet.clipboard.fill")
+                      systemImage: chemSymbol("list.bullet.clipboard.fill"))
                     .font(.headline).foregroundStyle(Theme.teal)
                 ForEach(related) { question in
                     NavigationLink {
@@ -1659,7 +1659,7 @@ struct IndustrialQuestionDetailView: View {
                         IndustrialThemeDetailView(theme: theme)
                     } label: {
                         HStack(spacing: 14) {
-                            Image(systemName: "factory.fill")
+                            Image(systemName: chemSymbol("factory.fill"))
                                 .font(.title2).foregroundStyle(.white)
                                 .frame(width: 54, height: 54)
                                 .background(.white.opacity(0.22),

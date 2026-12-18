@@ -2,7 +2,7 @@
 
 独立高中化学专项 App（SwiftUI），与 StudyBot 完全分离。
 
-- 显示名：化境ChemX（App 内标题「化境ChemX」）；Bundle ID `com.tifen.chem`；版本 1.0.0；最低 iOS 18
+- 显示名：化境ChemX（App 内标题「化境ChemX」）；Bundle ID `com.tifen.chem`；版本 1.6.1；最低 iOS 16（iPad 第9代 iPadOS 16.6.1 可装；Mac Catalyst 最低 macOS 15 不变）
 - 工程：`ChemLab.xcodeproj`（scheme `ChemLab`），由 `gen_pbxproj.py` 生成
   （确定性 UUID、经典 group；改 Swift 文件清单后重跑该脚本）
 - 图标：`make_icon.py` 生成的原创 1024 PNG（橙红渐变 + 试管 + 原子轨道椭圆与电子点）；启动图同款 Logo

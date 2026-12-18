@@ -8,7 +8,8 @@
 - `SUPPORTS_MACCATALYST = YES`
 - `SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO`（只出 Catalyst 入口，不与 Designed for iPad 混淆）
 - `DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO`（与 iOS 同 `com.tifen.chem`）
-- `MACOSX_DEPLOYMENT_TARGET = 15.0`（与 iOS 18 对应）→ **最低 macOS 15.0**
+- `MACOSX_DEPLOYMENT_TARGET = 15.0` → **最低 macOS 15.0**（2026-12-19 iOS 最低降至 16.0 时 Mac 目标保持 15.0 不变，不扩大 Mac 兼容面）
+- `IPHONEOS_DEPLOYMENT_TARGET = 16.0`（iPad 第9代 iPadOS 16.6.1 可装；`TARGETED_DEVICE_FAMILY = "1,2"` universal 不变）
 - `ENABLE_HARDENED_RUNTIME = YES`（为将来签名/公证预留；CI 未签名构建不嵌入 runtime 标志）
 - `SDKROOT = iphoneos`、`TARGETED_DEVICE_FAMILY = "1,2"` 保持不变（Catalyst 正确形态）
 - `gen_pbxproj.py` 的 `tgt_common` 已同步以上设置；注意该脚本的

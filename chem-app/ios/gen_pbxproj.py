@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate chem-app/ios/ChemLab.xcodeproj (Xcode 16, iOS 18, SwiftUI).
+"""Generate chem-app/ios/ChemLab.xcodeproj (Xcode 16, iOS 16, SwiftUI).
 
 化境ChemX 独立工程，做法与仓库 ios/gen_pbxproj.py 一致：
 确定性 UUID（key 的 sha1）、经典 group（不用 synchronised groups）。
@@ -310,12 +310,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "7",
+    "CURRENT_PROJECT_VERSION": "8",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "16.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "1.6.0",
+    "MARKETING_VERSION": "1.6.1",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.chem",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
@@ -335,14 +335,15 @@ tgt_common = {
     "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
     "CODE_SIGN_STYLE": "Automatic",
     "INFOPLIST_FILE": "ChemLab/Info.plist",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "16.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
-    "MARKETING_VERSION": "1.6.0",
-    "CURRENT_PROJECT_VERSION": "7",
+    "MARKETING_VERSION": "1.6.1",
+    "CURRENT_PROJECT_VERSION": "8",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.chem",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SDKROOT": "iphoneos",
-    # Mac Catalyst 同源（线D）：iOS 18 <-> macOS 15；不派生 bundle id，
+    # Mac Catalyst 同源（线D）：iOS 最低 16.0（iPad 第9代 16.6.1 可装），
+    # Mac 最低仍 macOS 15.0 不随 iOS 下降（不扩大 Mac 兼容面、不改坏 Catalyst）；不派生 bundle id，
     # 与 iOS 同 com.tifen.chem；关闭 Designed for iPad 避免双入口混淆
     "SUPPORTS_MACCATALYST": "YES",
     "SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD": "NO",

@@ -164,7 +164,7 @@ struct TopicsHubView: View {
                     NavigationLink { DataTopicDetailView(topic: topic) } label: {
                         topicRow(title: topic.title,
                                  subtitle: topic.subtitle.isEmpty ? topic.summary : topic.subtitle,
-                                 icon: topic.icon.isEmpty ? "book.pages.fill" : topic.icon,
+                                 icon: topic.icon.isEmpty ? chemSymbol("book.pages.fill") : topic.icon,
                                  gradientIndex: index + 2, badge: nil)
                     }
                     .buttonStyle(PressableStyle(scale: 0.97))
@@ -249,7 +249,7 @@ struct BuiltinTopicDetailView: View {
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 StarButton(isFavorite: store.isFavTopic("builtin:" + topic.id)) {
                     store.toggleTopic("builtin:" + topic.id)
                 }
@@ -315,7 +315,7 @@ struct BuiltinTopicDetailView: View {
                     CalcTopicDetailView(topic: CalcTopicsStore.shared.topic(id: "equilibrium-k-conversion"))
                 }
             case "organic":
-                linkRow("有机物化合物库", "flask.fill") {
+                linkRow("有机物化合物库", chemSymbol("flask.fill")) {
                     CompoundsView(initialCategory: "有机物")
                 }
                 linkRow("有机反应方程式", "arrow.left.arrow.right") { ReactionsView() }
@@ -382,7 +382,7 @@ struct DataTopicDetailView: View {
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 StarButton(isFavorite: store.isFavTopic("data:" + topic.id)) {
                     store.toggleTopic("data:" + topic.id)
                 }
@@ -421,7 +421,7 @@ struct DataTopicSections: View {
             }
             if topic.summary.isEmpty && topic.points.isEmpty
                 && topic.sections.isEmpty && topic.equations.isEmpty {
-                EmptyStateView(icon: "book.pages", title: "专题内容整理中",
+                EmptyStateView(icon: chemSymbol("book.pages"), title: "专题内容整理中",
                                message: "该专题的详细内容将在数据更新后呈现，可先查看其他专题。")
             }
         }
@@ -904,7 +904,7 @@ struct CalcTopicDetailView: View {
         .navigationTitle(topic.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 StarButton(isFavorite: store.isFavTopic("calc:" + topic.id)) {
                     store.toggleTopic("calc:" + topic.id)
                 }
@@ -1079,7 +1079,7 @@ struct CalcTopicDetailView: View {
                 }
                 ForEach(Array(spec.guards.enumerated()), id: \.offset) { _, guardText in
                     HStack(alignment: .top, spacing: 8) {
-                        Image(systemName: "shield.lefthalf.filled")
+                        Image(systemName: chemSymbol("shield.lefthalf.filled"))
                             .font(.caption).foregroundStyle(Theme.amber).padding(.top, 3)
                         Text(guardText).font(.footnote).foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)

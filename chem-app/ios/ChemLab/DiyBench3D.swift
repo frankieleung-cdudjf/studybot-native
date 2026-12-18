@@ -204,11 +204,11 @@ enum DiyBenchClassifier {
 
     static func itemIcon(_ kind: DiyBenchItemKind) -> String {
         switch kind {
-        case .apparatus: return "flask.fill"
+        case .apparatus: return chemSymbol("flask.fill")
         case .reagent: return "drop.fill"
         case .electrode: return "bolt.fill"
         case .wire: return "link"
-        case .card: return "list.clipboard.fill"
+        case .card: return chemSymbol("list.clipboard.fill")
         case .generic: return "shippingbox.fill"
         }
     }
@@ -1671,7 +1671,7 @@ struct DiyBenchCard: View {
     private var qualityNote: some View {
         VStack(alignment: .leading, spacing: 3) {
             HStack(spacing: 6) {
-                Image(systemName: "gauge.with.dots.needle.50percent")
+                Image(systemName: chemSymbol("gauge.with.dots.needle.50percent"))
                     .font(.caption.weight(.bold)).foregroundStyle(Theme.teal)
                 Text("画质「\(renderSettings.quality.rawValue)」· \(renderSettings.effectiveFPS) 帧封顶 · 纹理上限 \(Int(renderSettings.textureMaxDimension)) · LOD \(renderSettings.effectiveLOD)")
                     .font(.caption.weight(.semibold))
@@ -1680,7 +1680,7 @@ struct DiyBenchCard: View {
             }
             if !renderSettings.thermalNote.isEmpty {
                 Label(renderSettings.thermalNote,
-                      systemImage: "thermometer.sun.fill")
+                      systemImage: chemSymbol("thermometer.sun.fill"))
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(Theme.amber)
                     .fixedSize(horizontal: false, vertical: true)

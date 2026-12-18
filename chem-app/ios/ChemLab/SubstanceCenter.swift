@@ -661,7 +661,7 @@ struct SubstanceCenterView: View {
                 EquationListSection(title: "离子方程式", icon: "plusminus.circle",
                                     items: ionic).staggered(6)
                 if !item.preparation.isEmpty {
-                    DetailSection(title: "制备方法", icon: "flask",
+                    DetailSection(title: "制备方法", icon: chemSymbol("flask"),
                                   text: item.preparation).staggered(7)
                 }
                 DetailSection(title: "用途", icon: "wrench.and.screwdriver",
@@ -695,7 +695,7 @@ struct SubstanceCenterView: View {
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { ProgressStore.shared.markViewedCompound(item.id) }
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 StarButton(isFavorite: store.isFavCompound(item.id)) {
                     store.toggleCompound(item.id)
                 }
@@ -713,7 +713,7 @@ struct SubstanceCenterView: View {
                     .foregroundStyle(.white)
                     .lineLimit(2).minimumScaleFactor(0.6)
                 Spacer()
-                Image(systemName: "flask.fill")
+                Image(systemName: chemSymbol("flask.fill"))
                     .font(.system(size: 34))
                     .foregroundStyle(.white.opacity(0.35))
             }
@@ -822,7 +822,7 @@ struct SubstanceCenterView: View {
                     .font(.subheadline).foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            reactionGroup(title: "制备该物质", icon: "flask",
+            reactionGroup(title: "制备该物质", icon: chemSymbol("flask"),
                           reactions: g.preparation, key: "prep")
             reactionGroup(title: "作反应物", icon: "arrow.right.circle",
                           reactions: g.asReactant, key: "reactant")
@@ -1087,7 +1087,7 @@ struct ReactionDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { ProgressStore.shared.markViewedReaction(item.id) }
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 StarButton(isFavorite: store.isFavReaction(item.id)) {
                     store.toggleReaction(item.id)
                 }
@@ -1128,7 +1128,7 @@ struct ReactionDetailView: View {
 
     private var stoichiometrySection: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("配平系数与物质的量比", systemImage: "scalemass")
+            Label("配平系数与物质的量比", systemImage: chemSymbol("scalemass"))
                 .font(.headline).foregroundStyle(Theme.teal)
             HStack(spacing: 8) {
                 Text("物质的量比").font(.subheadline.weight(.bold))
@@ -1232,13 +1232,13 @@ struct ReactionDetailView: View {
         // 每条课本反应必有 3D 场景入口（装置/粒子过程），另附分子与实验 3D
         let scene = ReactionSceneFactory.make(for: item)
         VStack(alignment: .leading, spacing: 12) {
-            Label("关联 3D 模型", systemImage: "cube.transparent.fill")
+            Label("关联 3D 模型", systemImage: chemSymbol("cube.transparent.fill"))
                 .font(.headline).foregroundStyle(Theme.teal)
             NavigationLink {
                 Experiment3DView(item: scene.experiment,
                                  configOverride: scene.config)
             } label: {
-                modelRow(icon: "cube.transparent.fill",
+                modelRow(icon: chemSymbol("cube.transparent.fill"),
                          title: "本反应 3D 场景（装置 + 粒子过程）",
                          subtitle: "\(scene.experiment.apparatus.count) 件仪器建模 · \(scene.config.particleLabel) · 步骤动画与参数可调",
                          index: 0)
@@ -1343,7 +1343,7 @@ struct Lab3DHubView: View {
                 .background(Theme.heroGradient,
                             in: RoundedRectangle(cornerRadius: 24, style: .continuous))
 
-                hubLink(index: 0, icon: "cube.transparent.fill",
+                hubLink(index: 0, icon: chemSymbol("cube.transparent.fill"),
                         title: "课本实验全量 3D 装置",
                         subtitle: "已覆盖 \(Experiment3DCatalog.coveredCount) / \(store.data.experiments.count) 条实验 · 逐件建模、步骤动画、参数可调") {
                     Experiment3DHubView()

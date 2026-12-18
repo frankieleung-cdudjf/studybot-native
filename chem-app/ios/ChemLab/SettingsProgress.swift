@@ -606,7 +606,7 @@ struct SettingsView: View {
 
     private var appearanceSection: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("外观", systemImage: "circle.lefthalf.filled")
+            Label("外观", systemImage: chemSymbol("circle.lefthalf.filled"))
                 .font(.headline).foregroundStyle(Theme.teal)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 10),
                                 GridItem(.flexible(), spacing: 10),
@@ -661,7 +661,7 @@ struct SettingsView: View {
 
     private var qualitySection: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("3D 画质", systemImage: "cube.transparent.fill")
+            Label("3D 画质", systemImage: chemSymbol("cube.transparent.fill"))
                 .font(.headline).foregroundStyle(Theme.teal)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 10),
                                 GridItem(.flexible(), spacing: 10)], spacing: 10) {
@@ -702,7 +702,7 @@ struct SettingsView: View {
                 }
             }
             if !render.thermalNote.isEmpty {
-                Label(render.thermalNote, systemImage: "thermometer.sun.fill")
+                Label(render.thermalNote, systemImage: chemSymbol("thermometer.sun.fill"))
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(Color.orange)
                     .fixedSize(horizontal: false, vertical: true)
@@ -718,7 +718,7 @@ struct SettingsView: View {
 
     private var performanceSection: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Label("性能与防发烫", systemImage: "gauge.with.dots.needle.33percent")
+            Label("性能与防发烫", systemImage: chemSymbol("gauge.with.dots.needle.33percent"))
                 .font(.headline).foregroundStyle(Theme.teal)
                 .padding(.bottom, 4)
 
@@ -848,7 +848,7 @@ struct SettingsView: View {
             Divider()
             NavigationLink { WrongQuestionsView() } label: {
                 HStack(spacing: 10) {
-                    Image(systemName: "exclamationmark.book.closed.fill")
+                    Image(systemName: chemSymbol("exclamationmark.book.closed.fill"))
                         .foregroundStyle(Color.red)
                     Text("错题本").font(.subheadline.weight(.semibold))
                         .foregroundStyle(.primary)

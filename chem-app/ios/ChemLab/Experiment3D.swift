@@ -269,7 +269,7 @@ struct Experiment3DView: View {
                 DetailSection(title: "实验现象（与方程式对应）", icon: "eye", text: item.phenomena)
                 DetailSection(title: "实验原理", icon: "lightbulb", text: item.principle)
                 BulletSection(title: "高考考点", icon: "target", items: item.examPoints)
-                DetailSection(title: "安全提示", icon: "shield.lefthalf.filled", text: item.safety)
+                DetailSection(title: "安全提示", icon: chemSymbol("shield.lefthalf.filled"), text: item.safety)
             }
             .readableContentWidth()
             .padding(.horizontal, 16).padding(.vertical, 14)
@@ -498,7 +498,7 @@ struct Experiment3DHubView: View {
                 ForEach(Array(filtered.enumerated()), id: \.element.id) { index, item in
                     NavigationLink { Experiment3DView(item: item) } label: {
                         HStack(spacing: 14) {
-                            Image(systemName: "cube.transparent.fill")
+                            Image(systemName: chemSymbol("cube.transparent.fill"))
                                 .font(.title3).foregroundStyle(.white)
                                 .frame(width: 48, height: 48)
                                 .background(Theme.tileGradient(index % 6),

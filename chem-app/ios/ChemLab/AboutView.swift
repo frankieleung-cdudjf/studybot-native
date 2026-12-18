@@ -52,7 +52,7 @@ struct AboutView: View {
 
     private var statsCard: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("内容规模", systemImage: "books.vertical")
+            Label("内容规模", systemImage: chemSymbol("books.vertical"))
                 .font(.headline)
                 .foregroundStyle(Theme.teal)
             statRow("化合物", store.data.compounds.count)
@@ -82,13 +82,13 @@ struct AboutView: View {
             Label("功能一览", systemImage: "sparkles")
                 .font(.headline)
                 .foregroundStyle(Theme.teal)
-            featureRow("flask.fill", "化合物查询", "分类筛选、搜索、详情与收藏")
+            featureRow(chemSymbol("flask.fill"), "化合物查询", "分类筛选、搜索、详情与收藏")
             featureRow("testtube.2", "实验方法", "目的、原理、步骤、误差与安全")
             featureRow("arrow.left.arrow.right", "反应方程式", "无机/有机与类型双筛选")
-            featureRow("scalemass.fill", "摩尔质量计算", "括号与结晶水化学式解析")
+            featureRow(chemSymbol("scalemass.fill"), "摩尔质量计算", "括号与结晶水化学式解析")
             featureRow("square.grid.3x3.fill", "元素周期表", "118 元素、镧锕系、电子排布")
             featureRow("function", "计算公式", "表达式、变量、备注与例题")
-            featureRow("book.pages.fill", "知识点手册", "必修与选必三级展开")
+            featureRow(chemSymbol("book.pages.fill"), "知识点手册", "必修与选必三级展开")
             featureRow("star.fill", "我的收藏", "四类收藏，重启不丢失")
         }
         .chemCard()

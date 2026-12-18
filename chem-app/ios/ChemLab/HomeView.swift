@@ -50,7 +50,7 @@ struct HomeView: View {
         .bottomTabClearance()
         .navigationTitle("化境ChemX")
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 NavigationLink {
                     AboutView()
                 } label: {
@@ -95,7 +95,7 @@ struct HomeView: View {
                         .lineSpacing(4)
                 }
                 Spacer()
-                Image(systemName: "flask.fill")
+                Image(systemName: chemSymbol("flask.fill"))
                     .font(.system(size: 44))
                     .foregroundStyle(.white.opacity(0.35))
             }
@@ -213,17 +213,17 @@ struct HomeView: View {
                                 count: 4),
                       spacing: 10) {
                 gridTile(title: "物质中心", subtitle: "\(store.data.compounds.count) 种",
-                         icon: "flask.fill", index: 0) { SubstanceSearchView() }
+                         icon: chemSymbol("flask.fill"), index: 0) { SubstanceSearchView() }
                 gridTile(title: "反应", subtitle: "\(store.data.reactions.count) 条",
                          icon: "arrow.left.arrow.right", index: 1) { ReactionsView() }
                 gridTile(title: "实验3D", subtitle: "\(Experiment3DCatalog.coveredCount) 装置",
-                         icon: "cube.transparent.fill", index: 2) { Lab3DHubView() }
+                         icon: chemSymbol("cube.transparent.fill"), index: 2) { Lab3DHubView() }
                 gridTile(title: "专题精讲", subtitle: "原理+演示",
-                         icon: "book.pages.fill", index: 3) { TopicsHubView() }
+                         icon: chemSymbol("book.pages.fill"), index: 3) { TopicsHubView() }
                 gridTile(title: "计算工具", subtitle: "工具+公式",
                          icon: "function", index: 4) { CalculatorView() }
                 gridTile(title: "题库例题", subtitle: "\(checkpointTotal) 考点",
-                         icon: "list.bullet.clipboard.fill", index: 5) { QuestionsHubView() }
+                         icon: chemSymbol("list.bullet.clipboard.fill"), index: 5) { QuestionsHubView() }
                 gridTile(title: "周期表", subtitle: "118 元素",
                          icon: "square.grid.3x3.fill", index: 0) { PeriodicTableView() }
                 gridTile(title: "收藏", subtitle: "\(store.favoriteCount) 条",
@@ -302,7 +302,7 @@ struct HomeView: View {
                 IndustrialHubView()
             } label: {
                 HStack(spacing: 14) {
-                    Image(systemName: "factory.fill")
+                    Image(systemName: chemSymbol("factory.fill"))
                         .font(.title2).foregroundStyle(.white)
                         .frame(width: 56, height: 56)
                         .background(.white.opacity(0.22),
@@ -372,7 +372,7 @@ struct HomeView: View {
                                     .foregroundStyle(.white.opacity(0.85))
                                     .lineLimit(1)
                                 Spacer(minLength: 0)
-                                Image(systemName: "flask")
+                                Image(systemName: chemSymbol("flask"))
                                     .foregroundStyle(.white.opacity(0.5))
                             }
                             .padding(16)
@@ -387,7 +387,7 @@ struct HomeView: View {
                 }
                 .padding(.vertical, 4)
             }
-            .scrollClipDisabled()
+            .chemScrollClipDisabled()
         }
     }
 

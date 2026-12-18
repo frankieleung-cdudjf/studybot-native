@@ -103,11 +103,11 @@ struct ReactionsView: View {
         .bottomTabClearance()
         .navigationTitle("反应方程式")
         .navigationBarTitleDisplayMode(.inline)
-        .onChange(of: scope) { _, _ in
+        .onChange(of: scope) { _ in
             if !categories.contains(category) { category = "全部" }
             if !types.contains(type) { type = "全部" }
         }
-        .onChange(of: category) { _, _ in
+        .onChange(of: category) { _ in
             if !types.contains(type) { type = "全部" }
         }
     }

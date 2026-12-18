@@ -37,7 +37,7 @@ struct RootView: View {
                         ReactionDetailView(item: $0)
                     }
             }
-            .tabItem { Label("化合物", systemImage: "flask.fill") }
+            .tabItem { Label("化合物", systemImage: chemSymbol("flask.fill")) }
             .tag(1)
             NavigationStack {
                 ExperimentsView()
@@ -84,7 +84,7 @@ struct RootView: View {
         }
         // iPadOS：regular 侧边栏、compact 底部 Tab（分屏/台前调度窄窗
         // 自动回落紧凑布局）；iPhone 保持底部 Tab 原样。
-        .tabViewStyle(.sidebarAdaptable)
+        .chemSidebarAdaptableTabStyle()
         .tint(Theme.teal)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)

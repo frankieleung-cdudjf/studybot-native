@@ -109,7 +109,7 @@ jobs:
           artifacts: chem-app/ios/ChemLab.ipa
           body: |
             化境ChemX iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.6.0，最低 iOS 18。
+            Bundle ID: com.tifen.chem，显示名：化境ChemX，版本：1.6.1，最低 iOS 16。
 
   screenshots:
     # 闸门截图：仅手动 dispatch 时跑（push main 出包不跑）；

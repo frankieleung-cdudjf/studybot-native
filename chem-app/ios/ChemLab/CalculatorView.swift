@@ -36,12 +36,12 @@ struct MolarCalculatorView: View {
                 Button("完成") { focused = false }
             }
         }
-        .onChange(of: input) { _, _ in recalculate() }
+        .onChange(of: input) { _ in recalculate() }
     }
 
     private var inputCard: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Label("输入化学式", systemImage: "scalemass")
+            Label("输入化学式", systemImage: chemSymbol("scalemass"))
                 .font(.headline)
                 .foregroundStyle(Theme.teal)
             HStack(spacing: 10) {
@@ -114,7 +114,7 @@ struct MolarCalculatorView: View {
                 }
                 .padding(.vertical, 2)
             }
-            .scrollClipDisabled()
+            .chemScrollClipDisabled()
         }
     }
 

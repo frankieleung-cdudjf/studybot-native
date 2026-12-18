@@ -49,11 +49,11 @@ struct ExamAngle: Identifiable, Hashable {
         switch category {
         case "考什么": return "target"
         case "易错点": return "exclamationmark.triangle.fill"
-        case "条件理由": return "thermometer.sun.fill"
+        case "条件理由": return chemSymbol("thermometer.sun.fill")
         case "分离提纯": return "line.3.horizontal.decrease.circle.fill"
         case "产率计算": return "percent"
         case "绿色与循环": return "leaf.fill"
-        default: return "shield.lefthalf.filled"
+        default: return chemSymbol("shield.lefthalf.filled")
         }
     }
     var tint: Color {
@@ -100,7 +100,7 @@ struct ProcessAnalysisSection: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 3) {
-                Label(title, systemImage: "list.bullet.rectangle.portrait.fill")
+                Label(title, systemImage: chemSymbol("list.bullet.rectangle.portrait.fill"))
                     .font(.headline).foregroundStyle(Theme.teal)
                 Text(subtitle)
                     .font(.footnote).foregroundStyle(.secondary)
@@ -124,7 +124,7 @@ struct ProcessAnalysisSection: View {
                    value: currentStep)
         .animation(.spring(response: 0.45, dampingFraction: 0.85),
                    value: expanded)
-        .onChange(of: currentStep) { _, newValue in
+        .onChange(of: currentStep) { newValue in
             // 3D 推进到哪一步，下方自动展开哪一步的解析卡
             if let i = newValue, steps.indices.contains(i) {
                 expanded.insert(steps[i].id)

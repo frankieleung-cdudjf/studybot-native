@@ -1039,7 +1039,7 @@ struct QuestionSectionView: View {
                     QuestionCardView(question: q)
                 }
             } else {
-                EmptyStateView(icon: "list.bullet.clipboard",
+                EmptyStateView(icon: chemSymbol("list.bullet.clipboard"),
                                title: "暂无匹配例题",
                                message: "换个物质、反应或考点试试，这里会匹配对应例题。")
             }
@@ -1088,7 +1088,7 @@ struct QuestionsHubView: View {
                 HStack(spacing: 12) {
                     NavigationLink { CompoundsView() } label: {
                         hubTile(title: "按物质找题", subtitle: "物质中心页下方例题",
-                                icon: "flask.fill", index: 1)
+                                icon: chemSymbol("flask.fill"), index: 1)
                     }.buttonStyle(PressableStyle(scale: 0.96))
                     NavigationLink { ReactionsView() } label: {
                         hubTile(title: "按反应找题", subtitle: "反应详情页下方例题",
@@ -1099,7 +1099,7 @@ struct QuestionsHubView: View {
                 NavigationLink { WrongQuestionsView() } label: {
                     hubRow(title: "错题本（\(progress.wrongQuestionIDs.count) 道）",
                            subtitle: "答错自动收录，重做答对自动移出",
-                           icon: "exclamationmark.book.closed.fill", index: 3)
+                           icon: chemSymbol("exclamationmark.book.closed.fill"), index: 3)
                 }.buttonStyle(PressableStyle(scale: 0.98))
 
                 CapsuleSearchField(placeholder: "搜物质 / 化学式 / 考点，如 二氧化硫、SO2、漂白",
@@ -1135,8 +1135,8 @@ struct QuestionsHubView: View {
         .bottomTabClearance()
         .navigationTitle("题库例题")
         .navigationBarTitleDisplayMode(.inline)
-        .onChange(of: kind) { _, _ in showCount = 30 }
-        .onChange(of: query) { _, _ in showCount = 30 }
+        .onChange(of: kind) { _ in showCount = 30 }
+        .onChange(of: query) { _ in showCount = 30 }
     }
 
     private func hubRow(title: String, subtitle: String, icon: String,
@@ -1223,7 +1223,7 @@ struct CheckpointCoverageView: View {
                                    text: $query)
 
                 if store.data.knowledge.isEmpty {
-                    EmptyStateView(icon: "book.pages", title: "考点数据待载入",
+                    EmptyStateView(icon: chemSymbol("book.pages"), title: "考点数据待载入",
                                    message: "数据文件就绪后，这里按册 → 章列出全部考点。")
                 } else if !query.trimmingCharacters(in: .whitespaces).isEmpty {
                     Text("找到 \(searchResults.count) 个考点")
@@ -1241,7 +1241,7 @@ struct CheckpointCoverageView: View {
 
                 NavigationLink { KnowledgeView() } label: {
                     HStack(spacing: 12) {
-                        Image(systemName: "book.pages.fill")
+                        Image(systemName: chemSymbol("book.pages.fill"))
                             .font(.title3).foregroundStyle(Theme.teal)
                         VStack(alignment: .leading, spacing: 2) {
                             Text("知识点手册").font(.headline).foregroundStyle(.primary)

@@ -89,7 +89,7 @@ struct CalculatorView: View {
                     NavigationLink { CalcTopicsListView() } label: {
                         toolRow(title: "计算专题",
                                 subtitle: "\(CalcTopicsStore.shared.topics.count) 个专题：晶胞、K 与 Ksp、守恒法…",
-                                icon: "list.bullet.clipboard.fill", index: 4)
+                                icon: chemSymbol("list.bullet.clipboard.fill"), index: 4)
                     }.buttonStyle(PressableStyle(scale: 0.98))
                 }
                 .staggered(1)
@@ -99,7 +99,7 @@ struct CalculatorView: View {
                         NavigationLink { MolarCalculatorView() } label: {
                             toolRow(title: "摩尔质量计算",
                                     subtitle: "化学式 → 摩尔质量与元素质量分数",
-                                    icon: "scalemass.fill", index: 3)
+                                    icon: chemSymbol("scalemass.fill"), index: 3)
                         }
                         .buttonStyle(PressableStyle(scale: 0.98))
                     }
@@ -285,7 +285,7 @@ struct CalcToolScreen: View {
             }
             .padding(.vertical, 2)
         }
-        .scrollClipDisabled()
+        .chemScrollClipDisabled()
     }
 
     private var examplesRow: some View {
@@ -309,7 +309,7 @@ struct CalcToolScreen: View {
                 }
                 .padding(.vertical, 2)
             }
-            .scrollClipDisabled()
+            .chemScrollClipDisabled()
         }
     }
 
@@ -583,7 +583,7 @@ enum CalcToolCatalog {
             CalcToolSpec(
                 id: "amount", title: "物质的量综合换算",
                 subtitle: "m、n、N、cV 互算与微粒个数，留空一项自动求",
-                icon: "scalemass", group: "方程式与反应",
+                icon: chemSymbol("scalemass"), group: "方程式与反应",
                 modes: [
                     CalcModeSpec(name: "m ↔ n",
                                  fields: [f("molar", "摩尔质量 M", "g/mol", "58.5"),
@@ -717,7 +717,7 @@ enum CalcToolCatalog {
             CalcToolSpec(
                 id: "concentration", title: "浓度 / 稀释计算器",
                 subtitle: "c=n/V、稀释定律、质量分数换算、配制称量",
-                icon: "flask.fill", group: "溶液与平衡",
+                icon: chemSymbol("flask.fill"), group: "溶液与平衡",
                 modes: [
                     CalcModeSpec(name: "c = n/V",
                                  fields: [f("n", "溶质的物质的量 n", "mol", "0.5"),
@@ -752,7 +752,7 @@ enum CalcToolCatalog {
             CalcToolSpec(
                 id: "equilibrium", title: "平衡常数 / 转化率",
                 subtitle: "由平衡浓度算 K、转化率、Q 与 K、三段式",
-                icon: "scale.3d", group: "溶液与平衡",
+                icon: chemSymbol("scale.3d"), group: "溶液与平衡",
                 modes: [
                     CalcModeSpec(name: "算 K",
                                  fields: [f("a", "A 的系数 a", "", "1"), f("b", "B 的系数 b", "", "3"),
@@ -957,7 +957,7 @@ enum CalcToolCatalog {
             CalcToolSpec(
                 id: "thermochem", title: "反应热 ΔH",
                 subtitle: "量热法（中和热）与键能估算",
-                icon: "thermometer.medium", group: "气体与能量",
+                icon: chemSymbol("thermometer.medium"), group: "气体与能量",
                 modes: [
                     CalcModeSpec(name: "量热法",
                                  fields: [f("mass", "溶液质量", "g", "100"),

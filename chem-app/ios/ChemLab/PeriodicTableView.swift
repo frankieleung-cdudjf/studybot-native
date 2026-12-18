@@ -220,7 +220,7 @@ struct PeriodicTableView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(isLandscape ? .hidden : .visible, for: .tabBar)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 HStack(spacing: 4) {
                     Button {
                         withAnimation(.spring(response: 0.45, dampingFraction: 0.82)) {
@@ -268,7 +268,7 @@ struct PeriodicTableView: View {
                 .presentationDetents([.medium, .large])
                 .presentationDragIndicator(.visible)
                 // iPad sheet 合理尺寸不裁切（compact 无效、保持原样）
-                .presentationSizing(.page)
+                .chemPresentationPageSizing()
         }
     }
 
@@ -332,7 +332,7 @@ struct PeriodicTableView: View {
                 }
                 .padding(.horizontal, 2)
             }
-            .scrollClipDisabled()
+            .chemScrollClipDisabled()
             legendRow
             HStack(spacing: 12) {
                 Label("缩放", systemImage: "magnifyingglass")
@@ -401,7 +401,7 @@ struct PeriodicTableView: View {
             }
             .padding(.horizontal, 2)
         }
-        .scrollClipDisabled()
+        .chemScrollClipDisabled()
     }
 
     private var floatingButtons: some View {
@@ -937,7 +937,7 @@ struct ElementDetailView: View {
                     if !relatedCompounds.isEmpty {
                         VStack(alignment: .leading, spacing: 10) {
                             Label("含该元素的化合物（点开进物质中心）",
-                                  systemImage: "flask")
+                                  systemImage: chemSymbol("flask"))
                                 .font(.headline).foregroundStyle(Theme.teal)
                             ForEach(relatedCompounds) { compound in
                                 NavigationLink(value: compound) {
@@ -978,7 +978,7 @@ struct ElementDetailView: View {
                 ReactionDetailView(item: $0)
             }
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     Button("完成") { dismiss() }
                         .frame(minWidth: 44, minHeight: 44)
                 }

@@ -90,7 +90,7 @@ struct FavoritesView: View {
         .navigationTitle("我的收藏")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 NavigationLink { SettingsView() } label: {
                     Image(systemName: "gearshape.fill")
                         .frame(minWidth: 44, minHeight: 44)
@@ -123,7 +123,7 @@ struct FavoritesView: View {
     @ViewBuilder
     private var compoundList: some View {
         if compounds.isEmpty {
-            EmptyStateView(icon: "flask",
+            EmptyStateView(icon: chemSymbol("flask"),
                            title: query.isEmpty ? "还没有收藏化合物" : "收藏中没有匹配的化合物",
                            message: "在化合物列表或详情页点右上角的星标，就会收藏到这里。")
         } else {

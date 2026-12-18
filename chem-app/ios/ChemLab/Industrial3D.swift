@@ -1044,7 +1044,7 @@ struct IndustrialPlayerView: View {
                 ("粒子负载", "\(Int(render.particleScale * 100))%"),
             ])
             if !render.thermalNote.isEmpty {
-                Label(render.thermalNote, systemImage: "thermometer.sun.fill")
+                Label(render.thermalNote, systemImage: chemSymbol("thermometer.sun.fill"))
                     .font(.footnote.weight(.semibold)).foregroundStyle(.orange)
                     .fixedSize(horizontal: false, vertical: true)
             }

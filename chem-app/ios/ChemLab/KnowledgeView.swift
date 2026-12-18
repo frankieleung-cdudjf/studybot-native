@@ -46,7 +46,7 @@ struct KnowledgeView: View {
 
                 if store.data.knowledge.isEmpty {
                     EmptyStateView(
-                        icon: "book.pages",
+                        icon: chemSymbol("book.pages"),
                         title: "知识点数据待载入",
                         message: "数据文件就绪后，这里按必修、选必分册展开全部考点。")
                 } else if !query.trimmingCharacters(in: .whitespaces).isEmpty {
@@ -264,7 +264,7 @@ struct KnowledgePointDetailView: View {
                 .shadow(color: Theme.teal.opacity(0.35), radius: 16, x: 0, y: 8)
                 .staggered(0)
 
-                DetailSection(title: "考点概览", icon: "text.book.closed",
+                DetailSection(title: "考点概览", icon: chemSymbol("text.book.closed"),
                               text: point.summary).staggered(1)
                 BulletSection(title: "核心要点", icon: "star",
                               items: point.keyPoints).staggered(2)

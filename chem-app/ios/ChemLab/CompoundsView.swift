@@ -74,7 +74,7 @@ struct CompoundsView: View {
 
                 if filtered.isEmpty {
                     EmptyStateView(
-                        icon: "flask",
+                        icon: chemSymbol("flask"),
                         title: store.data.compounds.isEmpty ? "化合物数据待载入" : "没有找到匹配的化合物",
                         message: store.data.compounds.isEmpty
                             ? "数据文件就绪后，这里会列出全部化合物。"

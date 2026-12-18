@@ -67,7 +67,7 @@ struct DiyCategory: Identifiable, Hashable, Decodable {
         experimentCategory = c.diyString(.experimentCategory).isEmpty
             ? name : c.diyString(.experimentCategory)
         id = c.diyString(.id).isEmpty ? experimentCategory : c.diyString(.id)
-        icon = c.diyString(.icon).isEmpty ? "flask.fill" : c.diyString(.icon)
+        icon = chemSymbol(c.diyString(.icon).isEmpty ? "flask.fill" : c.diyString(.icon))
         tagline = c.diyString(.tagline)
         diyTitle = c.diyString(.diyTitle).isEmpty ? "\(name) DIY" : c.diyString(.diyTitle)
         diyIntro = c.diyString(.diyIntro)
@@ -324,12 +324,12 @@ enum DiyLabStore {
     }
 
     static let fallbackCategories: [DiyCategory] = [
-        DiyCategory(id: "prep", name: "物质制备与提纯", icon: "flask.fill",
+        DiyCategory(id: "prep", name: "物质制备与提纯", icon: chemSymbol("flask.fill"),
                     tagline: "蒸馏 · 萃取 · 结晶，自己搭制备装置",
                     experimentCategory: "物质制备与提纯",
                     diyTitle: "制备工坊 DIY",
                     diyIntro: "选对发生装置与收集方式，把目标物质一步步做出来。"),
-        DiyCategory(id: "principle", name: "反应原理", icon: "scale.3d",
+        DiyCategory(id: "principle", name: "反应原理", icon: chemSymbol("scale.3d"),
                     tagline: "速率 · 平衡 · 热效应，调条件看走向",
                     experimentCategory: "反应原理",
                     diyTitle: "原理实验室 DIY",
@@ -583,7 +583,7 @@ enum DiyFallback {
 enum LabViewMode: String, CaseIterable {
     case macro, micro
     var label: String { self == .macro ? "宏观装置" : "微观世界" }
-    var icon: String { self == .macro ? "flask.fill" : "atom" }
+    var icon: String { self == .macro ? chemSymbol("flask.fill") : "atom" }
 }
 
 /// 3D 舞台卡：分段开关一键切换宏观装置 ↔ 微观晶格/离子世界，
@@ -988,7 +988,7 @@ struct ElectroControlsView: View {
                     wireConnected = true
                 }
                 ControlChip(title: wireConnected ? "断开导线" : "导线已断开",
-                            icon: "link.badge.plus", isOn: !wireConnected) {
+                            icon: chemSymbol("link.badge.plus"), isOn: !wireConnected) {
                     wireConnected = false
                 }
             }
@@ -1117,7 +1117,7 @@ struct DiyCategoryView: View {
                                                  style: .continuous))
                 CapsuleSearchField(placeholder: "搜本类实验", text: $query)
                 if items.isEmpty {
-                    EmptyStateView(icon: "flask", title: "没有匹配的实验",
+                    EmptyStateView(icon: chemSymbol("flask"), title: "没有匹配的实验",
                                    message: "换个关键词试试。")
                 }
                 ForEach(Array(items.enumerated()), id: \.element.id) { index, item in
@@ -1398,7 +1398,7 @@ struct DiyBuildView: View {
                     RevealCardsView(reveals: reveals)
                 }
                 DetailSection(title: "实验目的", icon: "target", text: item.purpose)
-                DetailSection(title: "安全提示", icon: "shield.lefthalf.filled",
+                DetailSection(title: "安全提示", icon: chemSymbol("shield.lefthalf.filled"),
                               text: item.safety)
             }
             .readableContentWidth()
@@ -1644,7 +1644,7 @@ struct DiyBuildView: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
                 Label("反应进度 \(Int(progress * 100))%",
-                      systemImage: "gauge.with.dots.needle.33percent")
+                      systemImage: chemSymbol("gauge.with.dots.needle.33percent"))
                     .font(.subheadline.weight(.bold))
                     .foregroundStyle(Theme.teal)
                 Spacer()
@@ -1670,7 +1670,7 @@ struct DiyBuildView: View {
                     resetToken += 1
                     playing = phase == .running
                 }
-                ControlChip(title: "重新开始", icon: "trash.slash.fill") {
+                ControlChip(title: "重新开始", icon: chemSymbol("trash.slash.fill")) {
                     selections = [:]
                     focusedSlotId = build.slots.first?.id
                     phase = .building

@@ -24,7 +24,7 @@ struct ExperimentsView: View {
             LazyVStack(spacing: 14) {
                 NavigationLink { Experiment3DHubView() } label: {
                     HStack(spacing: 14) {
-                        Image(systemName: "cube.transparent.fill").font(.title2).foregroundStyle(.white)
+                        Image(systemName: chemSymbol("cube.transparent.fill")).font(.title2).foregroundStyle(.white)
                             .frame(width: 54, height: 54)
                             .background(.white.opacity(0.22), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                         VStack(alignment: .leading, spacing: 4) {
@@ -48,7 +48,7 @@ struct ExperimentsView: View {
                             .background(Theme.tileGradient(5), in: Capsule())
                     }.buttonStyle(PressableStyle(scale: 0.95))
                     NavigationLink { VirtualLabView() } label: {
-                        Label("虚拟实验模拟", systemImage: "flask.fill")
+                        Label("虚拟实验模拟", systemImage: chemSymbol("flask.fill"))
                             .font(.subheadline.weight(.bold)).foregroundStyle(.white)
                             .frame(maxWidth: .infinity, minHeight: 48)
                             .background(Theme.tileGradient(2), in: Capsule())
@@ -151,7 +151,7 @@ struct ExperimentDetailView: View {
                 hero.staggered(0)
                 NavigationLink { Experiment3DView(item: item) } label: {
                     HStack(spacing: 14) {
-                        Image(systemName: "cube.transparent.fill").font(.title2).foregroundStyle(.white)
+                        Image(systemName: chemSymbol("cube.transparent.fill")).font(.title2).foregroundStyle(.white)
                             .frame(width: 54, height: 54)
                             .background(.white.opacity(0.22), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                         VStack(alignment: .leading, spacing: 4) {
@@ -176,7 +176,7 @@ struct ExperimentDetailView: View {
                 }
                 DetailSection(title: "实验结论", icon: "checkmark.seal", text: item.conclusion).staggered(6)
                 DetailSection(title: "误差分析", icon: "chart.line.uptrend.xyaxis", text: item.errors).staggered(7)
-                DetailSection(title: "安全提示", icon: "shield.lefthalf.filled", text: item.safety).staggered(8)
+                DetailSection(title: "安全提示", icon: chemSymbol("shield.lefthalf.filled"), text: item.safety).staggered(8)
                 BulletSection(title: "高考考点", icon: "target", items: item.examPoints).staggered(9)
                 ExamAnalysisSection(experimentId: item.id).staggered(10)
             }
@@ -190,7 +190,7 @@ struct ExperimentDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { ProgressStore.shared.markViewedExperiment(item.id) }
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 StarButton(isFavorite: store.isFavExperiment(item.id)) {
                     store.toggleExperiment(item.id)
                 }

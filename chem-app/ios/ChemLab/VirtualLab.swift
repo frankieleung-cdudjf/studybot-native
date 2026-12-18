@@ -8,14 +8,14 @@ struct SimInfo: Identifiable {
 
 enum VirtualLabCatalog {
     static let all: [SimInfo] = [
-        SimInfo(id: "titration", title: "酸碱滴定曲线", subtitle: "强/弱酸 · pH 实时曲线 · 指示剂变色", icon: "chart.xyaxis.line", gradientIndex: 0),
+        SimInfo(id: "titration", title: "酸碱滴定曲线", subtitle: "强/弱酸 · pH 实时曲线 · 指示剂变色", icon: chemSymbol("chart.xyaxis.line"), gradientIndex: 0),
         SimInfo(id: "equilibrium", title: "化学平衡移动", subtitle: "合成氨 · 温度/压强 · 勒夏特列", icon: "arrow.left.arrow.right", gradientIndex: 1),
         SimInfo(id: "galvanic", title: "原电池（锌铜）", subtitle: "电子/离子流 · 能斯特方程", icon: "bolt.fill", gradientIndex: 3),
-        SimInfo(id: "electrolysis", title: "电解池", subtitle: "CuCl₂/食盐水/水 · 法拉第定律", icon: "battery.100percent.bolt", gradientIndex: 2),
-        SimInfo(id: "gas", title: "气体收集", subtitle: "O₂/H₂/CO₂/Cl₂ · 收集方法选择", icon: "bubbles.and.sparkles.fill", gradientIndex: 5),
+        SimInfo(id: "electrolysis", title: "电解池", subtitle: "CuCl₂/食盐水/水 · 法拉第定律", icon: chemSymbol("battery.100percent.bolt"), gradientIndex: 2),
+        SimInfo(id: "gas", title: "气体收集", subtitle: "O₂/H₂/CO₂/Cl₂ · 收集方法选择", icon: chemSymbol("bubbles.and.sparkles.fill"), gradientIndex: 5),
         SimInfo(id: "flame", title: "焰色试验", subtitle: "六种金属 · 钴玻璃 · 波长", icon: "flame.fill", gradientIndex: 4),
         SimInfo(id: "rate", title: "反应速率", subtitle: "温度/浓度/催化剂 · 产气曲线", icon: "gauge.with.needle.fill", gradientIndex: 1),
-        SimInfo(id: "colloid", title: "胶体与丁达尔", subtitle: "激光光路 · 聚沉 · 粒径", icon: "light.beacon.max.fill", gradientIndex: 0),
+        SimInfo(id: "colloid", title: "胶体与丁达尔", subtitle: "激光光路 · 聚沉 · 粒径", icon: chemSymbol("light.beacon.max.fill"), gradientIndex: 0),
     ]
 }
 
@@ -52,7 +52,7 @@ struct VirtualLabView: View {
                 }
                 NavigationLink { Experiment3DHubView() } label: {
                     HStack(spacing: 14) {
-                        Image(systemName: "cube.transparent.fill").font(.title).foregroundStyle(.white)
+                        Image(systemName: chemSymbol("cube.transparent.fill")).font(.title).foregroundStyle(.white)
                             .frame(width: 56, height: 56)
                             .background(.white.opacity(0.22), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                         VStack(alignment: .leading, spacing: 4) {

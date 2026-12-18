@@ -373,7 +373,7 @@ struct AtomHallView: View {
                     .padding(.horizontal, 2)
                     .padding(.vertical, 2)
                 }
-                .onChange(of: selectedZ) { _, newZ in
+                .onChange(of: selectedZ) { newZ in
                     withAnimation(.easeInOut(duration: 0.3)) {
                         proxy.scrollTo(newZ, anchor: .center)
                     }
@@ -708,7 +708,7 @@ struct AtomHallView: View {
     /// 轨道表示式（外围能级方框 + 箭头，洪特规则）
     private var orbitalDiagramCard: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Label("轨道表示式（价电子层）", systemImage: "square.grid.3x1.below.line.grid.1x2")
+            Label("轨道表示式（价电子层）", systemImage: chemSymbol("square.grid.3x1.below.line.grid.1x2"))
                 .font(.headline).foregroundStyle(Theme.teal)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(alignment: .bottom, spacing: 18) {

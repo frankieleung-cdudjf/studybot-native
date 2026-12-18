@@ -17,7 +17,7 @@ enum AppearanceMode: String, CaseIterable {
     }
     var icon: String {
         switch self {
-        case .system: return "circle.lefthalf.filled"
+        case .system: return chemSymbol("circle.lefthalf.filled")
         case .light: return "sun.max.fill"
         case .dark: return "moon.fill"
         }
@@ -42,7 +42,7 @@ enum AppearanceMode: String, CaseIterable {
 /// 页面 chrome（背景/卡片/描边/强调色）随外观自适应：浅色为清爽浅底+白卡+深字，
 /// 深色保持深海墨绿；3D 舞台本身恒为深色 CG 舞台（像游戏场景），不随外观洗白。
 /// 液态玻璃（毛玻璃材质）只用于导航栏 / Tab 栏 / 重点控件，内容区用标准材质卡片。
-/// 部署目标 iOS 18，无 iOS 26 的 glassEffect API，故以 ultraThinMaterial 实现同等层次。
+/// 部署目标 iOS 16，无 iOS 26 的 glassEffect API，故以 ultraThinMaterial 实现同等层次。
 enum Theme {
     /// 随 colorScheme 自适应的动态色（UIColor trait 解析，浅/深各一套）
     private static func adaptive(light: (CGFloat, CGFloat, CGFloat, CGFloat),
@@ -113,9 +113,115 @@ enum Theme {
     }
 }
 
+// MARK: - iOS 16 兼容回落（部署目标 16.0，新系统保留原效果）
+
+/// SF Symbol 名运行时回落：iOS 17/18 才有的符号名在 iPadOS 16.6 等
+/// 旧系统上 UIImage(systemName:) 为 nil、图标会空白。先查当前系统
+/// 是否真有该符号，有则原样用（新系统效果不变），没有才换 iOS 16
+/// 可用的等价名。结果缓存，避免列表渲染反复查表。
+func chemSymbol(_ name: String) -> String {
+    ChemSymbolCompat.resolve(name)
+}
+
+enum ChemSymbolCompat {
+    private static var cache: [String: String] = [:]
+    private static let lock = NSLock()
+    private static let fallback: [String: String] = [
+        "flask": "testtube.2",
+        "flask.fill": "testtube.2",
+        "book.pages": "book.closed",
+        "book.pages.fill": "book.closed.fill",
+        "books.vertical": "book.closed.fill",
+        "factory": "building.2",
+        "factory.fill": "building.2.fill",
+        "cube.transparent.fill": "cube.fill",
+        "scalemass": "equal.circle",
+        "scalemass.fill": "equal.circle.fill",
+        "gauge.with.dots.needle.33percent": "gauge.with.needle.fill",
+        "gauge.with.dots.needle.50percent": "gauge.with.needle.fill",
+        "thermometer.medium": "thermometer",
+        "thermometer.sun.fill": "thermometer.sun",
+        "battery.100percent.bolt": "battery.100.bolt",
+        "bubbles.and.sparkles.fill": "sparkles",
+        "light.beacon.max.fill": "lightbulb.fill",
+        "list.bullet.clipboard": "list.bullet",
+        "list.bullet.clipboard.fill": "list.bullet",
+        "list.clipboard.fill": "list.bullet",
+        "list.bullet.rectangle.portrait.fill": "list.bullet",
+        "square.grid.3x1.below.line.grid.1x2": "square.grid.3x3.fill",
+        "circle.lefthalf.filled": "circle.lefthalf.fill",
+        "shield.lefthalf.filled": "shield.lefthalf.fill",
+        "exclamationmark.book.closed.fill": "exclamationmark.circle.fill",
+        "text.book.closed": "book.closed",
+        "chart.xyaxis.line": "chart.line.uptrend.xyaxis",
+        "link.badge.plus": "link",
+        "trash.slash.fill": "trash.fill",
+        "scale.3d": "cube.fill",
+    ]
+
+    static func resolve(_ name: String) -> String {
+        lock.lock()
+        defer { lock.unlock() }
+        if let hit = cache[name] { return hit }
+        let resolved: String
+        if UIImage(systemName: name) != nil {
+            resolved = name
+        } else {
+            resolved = fallback[name] ?? "questionmark.circle"
+        }
+        cache[name] = resolved
+        return resolved
+    }
+}
+
 // MARK: - 通用修饰
 
 extension View {
+    /// iOS 18 sidebarAdaptable（iPad regular 侧边栏 / compact 底部 Tab）；
+    /// iOS 16/17 回落普通 TabView（底部 Tab，功能等价、无侧边栏形态）。
+    /// Mac Catalyst 最低 macOS 15 不变，仍走 sidebarAdaptable。
+    @ViewBuilder
+    func chemSidebarAdaptableTabStyle() -> some View {
+        if #available(iOS 18.0, macOS 15.0, *) {
+            self.tabViewStyle(.sidebarAdaptable)
+        } else {
+            self
+        }
+    }
+
+    /// iOS 17 scrollClipDisabled（横滑行阴影/缩放不被裁切）；
+    /// iOS 16 回落默认裁切，内容与交互不变，仅边缘阴影可能被切。
+    @ViewBuilder
+    func chemScrollClipDisabled() -> some View {
+        if #available(iOS 17.0, macOS 14.0, *) {
+            self.scrollClipDisabled()
+        } else {
+            self
+        }
+    }
+
+    /// iOS 18 presentationSizing(.page)（iPad sheet 页式尺寸）；
+    /// iOS 16/17 回落默认 sheet 尺寸（presentationDetents 仍生效）。
+    @ViewBuilder
+    func chemPresentationPageSizing() -> some View {
+        if #available(iOS 18.0, macOS 15.0, *) {
+            self.presentationSizing(.page)
+        } else {
+            self
+        }
+    }
+
+    /// iOS 17 symbolEffect(.bounce)（收藏星标弹跳）；
+    /// iOS 16 回落既有 scaleEffect + spring 动画（StarButton 内已有）。
+    @ViewBuilder
+    func chemSymbolBounce(value: Bool) -> some View {
+        if #available(iOS 17.0, macOS 14.0, *) {
+            self.symbolEffect(.bounce, value: value)
+        } else {
+            self
+        }
+    }
+
     func chemCard(padding: CGFloat = 16) -> some View {
         self
             .padding(padding)
@@ -283,7 +389,7 @@ struct ChipRow: View {
             .padding(.horizontal, 2)
             .padding(.vertical, 2)
         }
-        .scrollClipDisabled()
+        .chemScrollClipDisabled()
     }
 }
 
@@ -297,7 +403,7 @@ struct StarButton: View {
             Image(systemName: isFavorite ? "star.fill" : "star")
                 .font(.title3)
                 .foregroundStyle(isFavorite ? Theme.amber : Color.secondary)
-                .symbolEffect(.bounce, value: isFavorite)
+                .chemSymbolBounce(value: isFavorite)
                 .scaleEffect(isFavorite ? 1.12 : 1)
                 .frame(width: 44, height: 44)
                 .contentShape(Rectangle())
