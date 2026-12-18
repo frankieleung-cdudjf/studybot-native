@@ -139,7 +139,7 @@ struct CompoundRow: View {
                     Text("\(formatMass(item.molarMass)) g/mol")
                         .font(.footnote.weight(.semibold))
                         .foregroundStyle(.secondary)
-                        .lineLimit(1).minimumScaleFactor(0.7)
+                        .lineLimit(1).minimumScaleFactor(0.5)
                 }
             }
             StarButton(isFavorite: store.isFavCompound(item.id)) {

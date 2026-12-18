@@ -121,7 +121,7 @@ struct HomeView: View {
         Text(text)
             .font(.caption.weight(.bold))
             .foregroundStyle(.white)
-            .lineLimit(2).minimumScaleFactor(0.8)
+            .lineLimit(3).minimumScaleFactor(0.8)
             .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity, minHeight: 34)
             .padding(.horizontal, 8).padding(.vertical, 6)
