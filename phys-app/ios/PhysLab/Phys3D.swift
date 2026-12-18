@@ -214,6 +214,7 @@ struct PhysSceneView: View {
                 ForEach(specs) { spec in
                     sliderRow(spec)
                 }
+                Group {
                 if isRegular {
                     // 大屏/侧栏：开关与速度分行，触控区充足不挤压
                     HStack(spacing: 20) {
@@ -244,6 +245,7 @@ struct PhysSceneView: View {
                         .pickerStyle(.segmented)
                         .frame(width: 150)
                     }
+                }
                 }
                 .font(isRegular ? .subheadline : .caption)
                 if let formula = PhysSceneCatalog.formulas[sceneKind] ?? PhysCatalogB.formulas[sceneKind] {
