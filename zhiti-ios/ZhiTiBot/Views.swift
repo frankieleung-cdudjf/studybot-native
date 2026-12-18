@@ -361,7 +361,8 @@ struct MineView: View {
                         Text("内置浏览器").tag("内置浏览器")
                     }.pickerStyle(.segmented)
                     .onChange(of: store.biliPlayerMode) { _, v in UserDefaults.standard.set(v, forKey: "biliPlayerMode") }
-                    Text("自带播放器：横屏全屏+弹幕开关；内置浏览器：打开B站原页播放。视频页内也可临时切换。")
+                    NavigationLink { BiliLoginView() } label: { Label("登录B站（长期保留，解锁720/1080）", systemImage: "person.crop.circle") }
+                    Text("自带播放器：锁定/长按倍速/滑动亮度音量/自定义倍速/清晰度/横屏全屏/后台小窗/画面尺寸；内置浏览器：打开B站原页。会员拿不到流显示无法播放。")
                         .font(.caption).foregroundColor(.secondary)
                 }
                 Section("来源管理（公开免费，付费自动过滤不显示）") {
@@ -378,7 +379,7 @@ struct MineView: View {
                     Button("导出收藏 JSON 备份") { exportJSON() }
                     Button("清除搜索历史") { store.history = []; UserDefaults.standard.set([String](), forKey: "history"); store.toast = "已清除" }
                     LabeledContent("本地库试卷索引", value: "\(store.localPapers.count) 份")
-                    LabeledContent("版本", value: "1.1.0")
+                    LabeledContent("版本", value: "1.2.0")
                 }
                 Section("合规说明") {
                     Text("仅整理公开免费来源并标注出处；付费内容自动嗅探过滤、不显示。下载内容版权归原作者，请勿商用传播。")
