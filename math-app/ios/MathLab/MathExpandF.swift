@@ -1467,6 +1467,8 @@ struct ExpandEntryCard: View {
 
 struct ExpandListView: View {
     @State private var query = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     var body: some View {
         ScrollView {
@@ -1482,7 +1484,9 @@ struct ExpandListView: View {
                     if !items.isEmpty {
                         SectionTitle(title: category,
                                      subtitle: "\(items.count) 个专属模型")
-                        LazyVStack(spacing: 12) {
+                        LazyVGrid(columns: adaptiveColumns(
+                                      regular: isRegular, minimum: 360),
+                                  spacing: 12) {
                             ForEach(Array(items.enumerated()),
                                     id: \.element.id) { index, model in
                                 NavigationLink {
@@ -1520,7 +1524,8 @@ struct ExpandListView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -1534,6 +1539,8 @@ struct ExpandDetailView: View {
     @State private var params: ModelParams
     @State private var stepIndex: Int = 0
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     init(model: ExpandModel) {
         self.model = model
@@ -1555,7 +1562,7 @@ struct ExpandDetailView: View {
 
                 ExpandStageView(model: model, params: params,
                                 highQuality: store.highQuality)
-                    .frame(height: 400)
+                    .frame(height: isRegular ? 620 : 400)
                     .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                                 style: .continuous))
 
@@ -1624,7 +1631,8 @@ struct ExpandDetailView: View {
                 }
                 .mathCard()
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1100)
         }
         .pageBackground()
         .bottomTabClearance()

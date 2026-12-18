@@ -5,8 +5,11 @@ struct HomeView: View {
     @State private var query = ""
     @EnvironmentObject private var store: DataStore
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @Environment(\.horizontalSizeClass) private var hSizeClass
     /// AX 大字体（AX1–AX5）下改纵向排布，防 hero/宫格横向溢出截断
     private var isAccessibilitySize: Bool { dynamicTypeSize.isAccessibilitySize }
+    /// iPad regular 宽度（分屏窄窗自动回落 compact 原布局）
+    private var isRegular: Bool { hSizeClass == .regular }
 
     private var searchResults: [MathModel] {
         query.trimmingCharacters(in: .whitespaces).isEmpty
@@ -37,7 +40,8 @@ struct HomeView: View {
                     formulaStrip
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -46,7 +50,10 @@ struct HomeView: View {
     }
 
     private var searchSection: some View {
-                VStack(spacing: 10) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 340,
+                              spacing: 10),
+                          spacing: 10) {
                     ForEach(Array(topicResults.enumerated()),
                             id: \.element.id) { index, topic in
                         NavigationLink {
@@ -132,7 +139,10 @@ struct HomeView: View {
             SectionTitle(title: "模型实验室", subtitle: "立体模型 · 拖动滑杆实时变形")
             LazyVGrid(columns: isAccessibilitySize
                         ? [GridItem(.flexible())]
-                        : [GridItem(.flexible()), GridItem(.flexible())],
+                        : adaptiveColumns(
+                            regular: isRegular, minimum: 240,
+                            compact: [GridItem(.flexible()),
+                                      GridItem(.flexible())]),
                       spacing: 12) {
                 ForEach(Array(entries.enumerated()), id: \.offset) { index, entry in
                     NavigationLink {
@@ -258,7 +268,8 @@ struct HomeView: View {
                                         .fixedSize(horizontal: false, vertical: true)
                                 }
                                 .padding(14)
-                                .frame(width: isAccessibilitySize ? 210 : 150,
+                                .frame(width: isAccessibilitySize ? 210
+                                       : (isRegular ? 200 : 150),
                                        alignment: .leading)
                                 .background(Theme.card,
                                             in: RoundedRectangle(cornerRadius: Theme.corner,
@@ -302,7 +313,8 @@ struct HomeView: View {
                             MathText(text: item.formula, size: 15)
                         }
                         .padding(14)
-                        .frame(width: isAccessibilitySize ? 290 : 230,
+                        .frame(width: isAccessibilitySize ? 290
+                               : (isRegular ? 290 : 230),
                                alignment: .leading)
                         .background(Theme.card,
                                     in: RoundedRectangle(cornerRadius: Theme.corner,

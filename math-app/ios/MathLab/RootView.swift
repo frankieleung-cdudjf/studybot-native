@@ -1,6 +1,9 @@
 import SwiftUI
 
-/// 底部五 Tab：首页 / 模型 / 考点 / 题库 / 我的。
+/// 五 Tab：首页 / 模型 / 考点 / 题库 / 我的。
+/// iPad 适配（2026-12-18）：sidebarAdaptable——regular 宽度
+/// （iPad 全屏/宽分屏）显示可收起侧边栏，compact（手机与
+/// iPad 窄分屏）保持底部 Tab 与液态玻璃动画原样。
 /// Tab 栏与导航栏毛玻璃材质（液态玻璃层次），内容区标准材质卡片；
 /// navigationDestination 只在每个栈根部注册一次，避免重复注册。
 struct RootView: View {
@@ -101,12 +104,14 @@ struct RootView: View {
                         paramSpecs: Catalog.model(
                             id: teachingDemoID ?? "")?.paramSpecs ?? [])
                         .padding(16)
+                        .readableWidth(920)
                 }
                 .pageBackground()
                 .bottomTabClearance()
                 .navigationTitle("分步讲解")
                 .navigationBarTitleDisplayMode(.inline)
             }
+            .presentationSizing(.page)
         }
         .onAppear {
             let args = ProcessInfo.processInfo.arguments
@@ -115,9 +120,28 @@ struct RootView: View {
                 teachingDemoID = args[i + 1]
             }
         }
+        .tabViewStyle(.sidebarAdaptable)
         .tint(Theme.violet)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
         .toolbarBackground(.visible, for: .tabBar)
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: tab)
+        // 外接键盘 ⌘1–⌘5 切 Tab（iPad 键盘快捷键，隐藏按钮承载）
+        .background {
+            Group {
+                Button("") { tab = 0 }
+                    .keyboardShortcut("1", modifiers: .command)
+                Button("") { tab = 1 }
+                    .keyboardShortcut("2", modifiers: .command)
+                Button("") { tab = 2 }
+                    .keyboardShortcut("3", modifiers: .command)
+                Button("") { tab = 3 }
+                    .keyboardShortcut("4", modifiers: .command)
+                Button("") { tab = 4 }
+                    .keyboardShortcut("5", modifiers: .command)
+            }
+            .opacity(0)
+            .frame(width: 0, height: 0)
+            .accessibilityHidden(true)
+        }
     }
 }

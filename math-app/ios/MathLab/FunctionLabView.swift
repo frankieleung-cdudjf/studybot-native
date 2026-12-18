@@ -70,6 +70,7 @@ func topicIcon(forTopicID id: String) -> String {
 /// 独立函数实验室页（首页「函数实验室」入口）
 struct FunctionLabView: View {
     @State private var query = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
 
     var body: some View {
         ScrollView {
@@ -78,7 +79,8 @@ struct FunctionLabView: View {
                                    text: $query)
                 FunctionLabSections(query: query)
             }
-            .padding(16)
+            .padding(hSizeClass == .regular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -90,6 +92,8 @@ struct FunctionLabView: View {
 /// 数据驱动分组列表（函数实验室页与模型页「函数」分类共用）
 struct FunctionLabSections: View {
     var query: String = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     private func matches(_ title: String, _ subtitle: String,
                          _ keywords: String = "") -> Bool {
@@ -142,6 +146,9 @@ struct FunctionLabSections: View {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionTitle(title: "图像变换",
                                      subtitle: "平移 · 伸缩 · 翻折 · 对称")
+                        LazyVGrid(columns: adaptiveColumns(
+                                      regular: isRegular, minimum: 360),
+                                  spacing: 12) {
                         ForEach(Array(transforms.enumerated()), id: \.element.id) {
                             index, topic in
                             NavigationLink {
@@ -155,12 +162,16 @@ struct FunctionLabSections: View {
                             }
                             .buttonStyle(PressableStyle())
                         }
+                        }
                     }
                 }
                 if !zeros.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
                         SectionTitle(title: "零点与方程",
                                      subtitle: "零点个数 · 交点 · 函数模型")
+                        LazyVGrid(columns: adaptiveColumns(
+                                      regular: isRegular, minimum: 360),
+                                  spacing: 12) {
                         ForEach(Array(zeros.enumerated()), id: \.element.id) {
                             index, topic in
                             NavigationLink {
@@ -176,6 +187,7 @@ struct FunctionLabSections: View {
                             }
                             .buttonStyle(PressableStyle())
                         }
+                        }
                     }
                 }
             }
@@ -189,6 +201,9 @@ struct FunctionLabSections: View {
         if !topics.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
                 SectionTitle(title: title, subtitle: subtitle)
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 360),
+                          spacing: 12) {
                 ForEach(Array(topics.enumerated()), id: \.element.id) { index, topic in
                     NavigationLink {
                         FunctionTopicDetailView(topic: topic)
@@ -200,6 +215,7 @@ struct FunctionLabSections: View {
                                  tag: title)
                     }
                     .buttonStyle(PressableStyle())
+                }
                 }
             }
         }
@@ -249,6 +265,8 @@ struct FunctionTopicDetailView: View {
     var tag: String = ""
     @State private var values: [String: Double]
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     init(topic: FunctionTopic, tag: String = "") {
         self.topic = topic
@@ -328,7 +346,8 @@ struct FunctionTopicDetailView: View {
             ScenePanel(model: sceneModel, params: sceneParams,
                        fpsCap: min(store.fpsCap, 60),
                        highQuality: store.highQuality,
-                       height: geo.size.height < 720 ? 220 : 300,
+                       height: AdaptiveStage.height(
+                           container: geo.size, regular: isRegular),
                        descriptors: descriptors,
                        paramBinding: { descriptor in
                            binding(for: descriptor)
@@ -343,10 +362,14 @@ struct FunctionTopicDetailView: View {
                        },
                        readoutLines: readoutLines,
                        showPlot: false,
-                       compactDock: geo.size.height < 720)
-                .padding(.horizontal, 16)
+                       compactDock: !isRegular
+                           && geo.size.height < 720,
+                       sideDock: AdaptiveStage.sideDock(
+                           container: geo.size, regular: isRegular))
+                .padding(.horizontal, isRegular ? 24 : 16)
                 .padding(.top, 8)
                 .padding(.bottom, 4)
+                .readableWidth(1280)
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     if !tag.isEmpty {
@@ -359,12 +382,20 @@ struct FunctionTopicDetailView: View {
                             size: 17, weight: .medium)
                             .padding(.horizontal, 4)
                     }
+                    if isRegular {
+                        TeachingPanel(topicID: topic.id,
+                                      params: sceneParams,
+                                      paramSpecs: sceneModel.paramSpecs)
+                    }
                     ScenePlotSection(model: sceneModel,
                                      params: sceneParams)
                     MathHDPanel(topicID: topic.id)
-                    // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
-                    TeachingPanel(topicID: topic.id, params: sceneParams,
-                                  paramSpecs: sceneModel.paramSpecs)
+                    if !isRegular {
+                        // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
+                        TeachingPanel(topicID: topic.id,
+                                      params: sceneParams,
+                                      paramSpecs: sceneModel.paramSpecs)
+                    }
                     readoutsSection
                     detailSections(detail: topic.detail,
                                    fallbackCore: [],
@@ -391,7 +422,8 @@ struct FunctionTopicDetailView: View {
                         }
                     }
                 }
-                .padding(16)
+                .padding(isRegular ? 24 : 16)
+                .readableWidth(1100)
             }
         }
         }
@@ -507,6 +539,8 @@ struct ProgressSceneSection<Content: View>: View {
     @ViewBuilder var content: () -> Content
     @State private var progress = 0.65
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     private var sceneModel: MathModel {
         MathModel(id: topicID, title: title, subtitle: "", category: "函数",
@@ -530,7 +564,8 @@ struct ProgressSceneSection<Content: View>: View {
                 params: ModelParams(a: progress, b: 0, c: 0, d: 0),
                 fpsCap: min(store.fpsCap, 60),
                 highQuality: store.highQuality,
-                height: geo.size.height < 720 ? 220 : 300,
+                height: AdaptiveStage.height(
+                    container: geo.size, regular: isRegular),
                 descriptors: [descriptor],
                 paramBinding: { _ in $progress },
                 onResetParams: { progress = 0.65 },
@@ -538,10 +573,13 @@ struct ProgressSceneSection<Content: View>: View {
                     model: sceneModel,
                     params: ModelParams(a: progress, b: 0, c: 0, d: 0)),
                 showPlot: false,
-                compactDock: geo.size.height < 720)
-                .padding(.horizontal, 16)
+                compactDock: !isRegular && geo.size.height < 720,
+                sideDock: AdaptiveStage.sideDock(
+                    container: geo.size, regular: isRegular))
+                .padding(.horizontal, isRegular ? 24 : 16)
                 .padding(.top, 8)
                 .padding(.bottom, 4)
+                .readableWidth(1280)
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     ScenePlotSection(
@@ -568,7 +606,8 @@ struct ProgressSceneSection<Content: View>: View {
                                                          range: 0...1, step: 0.01)])
                     content()
                 }
-                .padding(16)
+                .padding(isRegular ? 24 : 16)
+                .readableWidth(1100)
             }
         }
         }

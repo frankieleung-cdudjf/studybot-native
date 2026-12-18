@@ -6,6 +6,8 @@ struct ModelsView: View {
     @State private var category: String
     @State private var query = ""
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     init(initialCategory: String = "全部") {
         self.initialCategory = initialCategory
@@ -43,7 +45,9 @@ struct ModelsView: View {
                     FunctionLabSections(query: query)
                     SectionTitle(title: "经典立体模型",
                                  subtitle: "拖动滑杆，模型实时变形")
-                    LazyVStack(spacing: 12) {
+                    LazyVGrid(columns: adaptiveColumns(
+                                  regular: isRegular, minimum: 360),
+                              spacing: 12) {
                         ForEach(Array(filtered.enumerated()), id: \.element.id) { index, model in
                             NavigationLink(value: model) {
                                 ModelCard(model: model,
@@ -57,7 +61,9 @@ struct ModelsView: View {
                     EmptyStateView(icon: "cube.transparent", title: "没有找到模型",
                                    message: "换个关键词试试，如「外接球」「正弦」「渐近线」。")
                 } else {
-                    LazyVStack(spacing: 12) {
+                    LazyVGrid(columns: adaptiveColumns(
+                                  regular: isRegular, minimum: 360),
+                              spacing: 12) {
                         ForEach(Array(filtered.enumerated()), id: \.element.id) { index, model in
                             NavigationLink(value: model) {
                                 ModelCard(model: model,
@@ -69,7 +75,8 @@ struct ModelsView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -121,6 +128,8 @@ struct ModelDetailView: View {
     var model: MathModel
     @State private var params: ModelParams
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     init(model: MathModel) {
         self.model = model
@@ -141,7 +150,8 @@ struct ModelDetailView: View {
             ScenePanel(model: model, params: params,
                        fpsCap: min(store.fpsCap, 60),
                        highQuality: store.highQuality,
-                       height: geo.size.height < 720 ? 220 : 300,
+                       height: AdaptiveStage.height(
+                           container: geo.size, regular: isRegular),
                        descriptors: descriptors,
                        paramBinding: { descriptor in
                            binding(for: descriptor)
@@ -150,17 +160,29 @@ struct ModelDetailView: View {
                        readoutLines: MathSceneBuilder.readouts(
                            model: model, params: params),
                        showPlot: false,
-                       compactDock: geo.size.height < 720)
-                .padding(.horizontal, 16)
+                       compactDock: !isRegular
+                           && geo.size.height < 720,
+                       sideDock: AdaptiveStage.sideDock(
+                           container: geo.size, regular: isRegular))
+                .padding(.horizontal, isRegular ? 24 : 16)
                 .padding(.top, 8)
                 .padding(.bottom, 4)
+                .readableWidth(1280)
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
+                    // iPad regular：讲解紧跟舞台与 Dock 同屏可达，
+                    // 不远距离滚动；compact 保持原顺序不变
+                    if isRegular {
+                        TeachingPanel(topicID: model.id, params: params,
+                                      paramSpecs: model.paramSpecs)
+                    }
                     ScenePlotSection(model: model, params: params)
                     MathHDPanel(topicID: model.id)
-                    // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
-                    TeachingPanel(topicID: model.id, params: params,
-                                  paramSpecs: model.paramSpecs)
+                    if !isRegular {
+                        // 线C讲解层挂载：分步讲解/标注/推导，读当前参数联动
+                        TeachingPanel(topicID: model.id, params: params,
+                                      paramSpecs: model.paramSpecs)
+                    }
 
                     // 实时读数（Dock 内已同步显示前两行，此处全量）
                     VStack(alignment: .leading, spacing: 8) {
@@ -184,7 +206,8 @@ struct ModelDetailView: View {
                                   icon: "exclamationmark.triangle",
                                   items: model.pitfalls)
                 }
-                .padding(16)
+                .padding(isRegular ? 24 : 16)
+                .readableWidth(1100)
             }
         }
         }
@@ -276,6 +299,7 @@ struct MustKnowEntryCard: View {
 /// 模型 Tab 搜索命中（标题/关键词/分组名），直达 topic 详情
 struct MustKnowSearchHits: View {
     var query: String
+    @Environment(\.horizontalSizeClass) private var hSizeClass
 
     var body: some View {
         let hits = MathDataStore.searchMustKnow(query)
@@ -283,6 +307,10 @@ struct MustKnowSearchHits: View {
             VStack(alignment: .leading, spacing: 12) {
                 SectionTitle(title: "必考点模型",
                              subtitle: "命中 \(hits.count) 个专题")
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: hSizeClass == .regular,
+                              minimum: 360),
+                          spacing: 12) {
                 ForEach(Array(hits.enumerated()), id: \.element.id) {
                     index, hit in
                     NavigationLink {
@@ -299,6 +327,7 @@ struct MustKnowSearchHits: View {
                     .buttonStyle(PressableStyle())
                     .staggered(index)
                 }
+                }
             }
         }
     }
@@ -309,6 +338,8 @@ struct MustKnowSearchHits: View {
 /// examAsks、animationSteps、配套例题均在详情页）
 struct MustKnowView: View {
     @State private var query = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     private func matches(_ topic: FunctionTopic,
                          groupTitle: String) -> Bool {
@@ -348,7 +379,8 @@ struct MustKnowView: View {
                     groupsSection
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -368,6 +400,9 @@ struct MustKnowView: View {
                             subtitle: entry.group.subtitle.isEmpty
                                 ? "\(entry.topics.count) 个模型"
                                 : entry.group.subtitle)
+                        LazyVGrid(columns: adaptiveColumns(
+                                      regular: isRegular, minimum: 360),
+                                  spacing: 12) {
                         ForEach(Array(entry.topics.enumerated()),
                                 id: \.element.id) { index, topic in
                             NavigationLink {
@@ -386,6 +421,7 @@ struct MustKnowView: View {
                             }
                             .buttonStyle(PressableStyle())
                             .staggered(index)
+                        }
                         }
                     }
                 }
@@ -484,6 +520,7 @@ struct HDHallEntryCard: View {
 struct ExtraTopicSections: View {
     var query: String
     var category: String
+    @Environment(\.horizontalSizeClass) private var hSizeClass
 
     private func groupVisible(_ title: String) -> Bool {
         switch category {
@@ -513,6 +550,10 @@ struct ExtraTopicSections: View {
                 VStack(alignment: .leading, spacing: 12) {
                     SectionTitle(title: group.title,
                                  subtitle: "\(topics.count) 个专题 · \(group.subtitle)")
+                    LazyVGrid(columns: adaptiveColumns(
+                                  regular: hSizeClass == .regular,
+                                  minimum: 360),
+                              spacing: 12) {
                     ForEach(Array(topics.enumerated()), id: \.element.id) {
                         index, topic in
                         NavigationLink {
@@ -528,6 +569,7 @@ struct ExtraTopicSections: View {
                                 tag: group.title)
                         }
                         .buttonStyle(PressableStyle())
+                    }
                     }
                 }
             }

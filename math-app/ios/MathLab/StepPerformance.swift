@@ -870,6 +870,8 @@ enum StepPainter {
 // MARK: - 演出目录页（紧凑入口落地页）
 
 struct StepPerformanceListView: View {
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @State private var kind: StepKind = .unfold
 
     var body: some View {
@@ -880,7 +882,9 @@ struct StepPerformanceListView: View {
                 ChipRow(options: StepKind.allCases.map(\.rawValue),
                         selection: Binding(get: { kind.rawValue },
                                            set: { kind = StepKind(rawValue: $0) ?? .unfold }))
-                LazyVStack(spacing: 12) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 420),
+                          spacing: 12) {
                     ForEach(StepCatalog.performances(of: kind)) { perf in
                         NavigationLink(value: perf) {
                             HStack(spacing: 14) {
@@ -906,7 +910,8 @@ struct StepPerformanceListView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -920,6 +925,8 @@ struct StepPerformanceListView: View {
 
 struct StepPlayerView: View {
     var performance: StepPerformance
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @State private var progress: Double = 0
     @State private var playing = false
     @State private var speed: Double = 1
@@ -934,14 +941,15 @@ struct StepPlayerView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 StepStageView(performance: performance, progress: progress)
-                    .frame(height: 340)
+                    .frame(height: isRegular ? 560 : 340)
                 controls
                 beatCard
                 beatList
                 DetailSection(title: "带走一句话", icon: "lightbulb.fill",
                               text: performance.takeaway)
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1100)
         }
         .pageBackground()
         .bottomTabClearance()

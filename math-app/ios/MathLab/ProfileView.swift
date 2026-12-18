@@ -4,6 +4,8 @@ import UIKit
 /// 我的 Tab：收藏 / 错题 / 3D 设置 / JSON 进度导出导入
 struct ProfileView: View {
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @State private var importText = ""
     @State private var message: String? = nil
 
@@ -17,7 +19,8 @@ struct ProfileView: View {
                 backupSection
                 aboutSection
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(920)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -56,11 +59,15 @@ struct ProfileView: View {
                     .font(.subheadline).foregroundStyle(.secondary)
                     .mathCard()
             } else {
-                ForEach(models) { model in
-                    NavigationLink(value: model) {
-                        ModelCard(model: model, isFavorite: true)
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 360),
+                          spacing: 12) {
+                    ForEach(models) { model in
+                        NavigationLink(value: model) {
+                            ModelCard(model: model, isFavorite: true)
+                        }
+                        .buttonStyle(PressableStyle())
                     }
-                    .buttonStyle(PressableStyle())
                 }
             }
         }
@@ -76,12 +83,16 @@ struct ProfileView: View {
                     .font(.subheadline).foregroundStyle(.secondary)
                     .mathCard()
             } else {
-                ForEach(wrong) { question in
-                    VStack(alignment: .leading, spacing: 6) {
-                        TagChip(text: question.category, tint: Theme.amber)
-                        MathText(text: question.stem, size: 16)
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 420),
+                          spacing: 12) {
+                    ForEach(wrong) { question in
+                        VStack(alignment: .leading, spacing: 6) {
+                            TagChip(text: question.category, tint: Theme.amber)
+                            MathText(text: question.stem, size: 16)
+                        }
+                        .mathCard()
                     }
-                    .mathCard()
                 }
             }
         }
@@ -188,7 +199,7 @@ struct ProfileView: View {
             Text("数境 MathX · 高中数学专项。函数、圆锥曲线、立体几何都有可拖动旋转的立体模型，拖动滑杆即可实时变形；向量只用课本工具（坐标、数量积、投影）。")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
-            Text("版本 1.2.0")
+            Text("版本 1.3.0")
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }

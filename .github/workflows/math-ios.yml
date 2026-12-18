@@ -113,6 +113,8 @@ jobs:
           /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "Payload/MathLab.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "Payload/MathLab.app/Info.plist"
           /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "Payload/MathLab.app/Info.plist" || true
+          echo "--- UIDeviceFamily (expect 1 and 2: iPhone + iPad) ---"
+          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "Payload/MathLab.app/Info.plist" || true
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
@@ -190,5 +192,58 @@ jobs:
         with:
           name: MathLab-screenshots
           path: math-app/ios/screenshots/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      # iPadOS 适配截图矩阵（模拟器代理，明说非真机）：13 英寸
+      # iPad Pro/Air 优先，fallback 任一 iPad；首页浅/深/AX3 +
+      # 思维导图主页/画布 + 分步讲解，查侧边栏/网格/拉伸裁切
+      - name: iPad simulator screenshot matrix (Gate1 proxy)
+        continue-on-error: true
+        run: |
+          cd math-app/ios
+          APP=$(ls -d build/sim/Build/Products/Debug-iphonesimulator/*.app | head -n 1)
+          echo "SIM_APP=$APP"
+          xcrun simctl list devices available | grep -i ipad | head -n 20
+          UDID=$(xcrun simctl list devices available | grep -E "iPad Pro 13" | head -n 1 | grep -oE "[0-9A-F-]{36}")
+          if [ -z "$UDID" ]; then
+            UDID=$(xcrun simctl list devices available | grep -E "iPad Air 13" | head -n 1 | grep -oE "[0-9A-F-]{36}")
+          fi
+          if [ -z "$UDID" ]; then
+            UDID=$(xcrun simctl list devices available | grep -E "iPad" | head -n 1 | grep -oE "[0-9A-F-]{36}")
+          fi
+          echo "IPAD_UDID=$UDID"
+          xcrun simctl list devices available | grep "$UDID" || true
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b || true
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p screenshots-ipad
+          shot() {
+            xcrun simctl terminate "$UDID" com.tifen.math || true
+            xcrun simctl launch "$UDID" com.tifen.math $2 || true
+            sleep 7
+            xcrun simctl io "$UDID" screenshot "screenshots-ipad/$1.png" || true
+          }
+          xcrun simctl ui "$UDID" appearance light || true
+          xcrun simctl ui "$UDID" content_size large || true
+          shot ipad-home-light-large ""
+          xcrun simctl ui "$UDID" appearance dark || true
+          shot ipad-home-dark-large ""
+          xcrun simctl ui "$UDID" appearance light || true
+          xcrun simctl ui "$UDID" content_size accessibility-extra-extra-extra-large || true
+          shot ipad-home-light-ax3 ""
+          xcrun simctl ui "$UDID" content_size large || true
+          shot ipad-mindmap-home-light "-mindmap-demo"
+          shot ipad-mindmap-canvas-light "-mindmap-canvas-demo"
+          shot ipad-teaching-unit-circle-light "-mathxTeaching unit-circle"
+          ls -lh screenshots-ipad/
+
+      - name: Upload iPad screenshots artifact
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: MathLab-screenshots-ipad
+          path: math-app/ios/screenshots-ipad/
           retention-days: 30
           if-no-files-found: ignore

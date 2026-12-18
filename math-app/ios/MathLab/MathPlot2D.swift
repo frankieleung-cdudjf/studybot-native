@@ -19,6 +19,11 @@ struct ScenePanel: View {
     var readoutLines: [String] = []
     var showPlot: Bool = true
     var compactDock: Bool = false
+    /// iPad 横屏宽窗：参数 Dock 右侧并排，舞台与调参同屏；
+    /// 竖屏/compact Dock 贴舞台下方（原布局）
+    var sideDock: Bool = false
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     @State private var options = SceneOptions()
     @State private var savedOptions = SceneOptions()
@@ -27,7 +32,39 @@ struct ScenePanel: View {
     @State private var showFullscreen = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        Group {
+            if sideDock, !descriptors.isEmpty, let paramBinding {
+                HStack(alignment: .top, spacing: 14) {
+                    VStack(alignment: .leading, spacing: 10) {
+                        stageView
+                        controlsRow
+                        hintText
+                        plotSection
+                    }
+                    .frame(maxWidth: .infinity)
+                    ParamDock(descriptors: descriptors,
+                              bindingFor: paramBinding,
+                              onReset: onResetParams,
+                              readoutLines: readoutLines,
+                              compact: compactDock)
+                        .frame(width: 350)
+                }
+            } else {
+                VStack(alignment: .leading, spacing: 10) {
+                    stageView
+                    controlsRow
+                    dockSection
+                    hintText
+                    plotSection
+                }
+            }
+        }
+        .fullScreenCover(isPresented: $showFullscreen) {
+            fullscreenView
+        }
+    }
+
+    private var stageView: some View {
             ZStack(alignment: .topTrailing) {
                 MathScene3DView(model: model, params: params, options: options,
                                 fpsCap: fpsCap, highQuality: highQuality,
@@ -49,7 +86,9 @@ struct ScenePanel: View {
             }
             .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
                 .stroke(Theme.cardStroke, lineWidth: 1))
+    }
 
+    private var controlsRow: some View {
             HStack(spacing: 10) {
                 Button {
                     if isPure {
@@ -95,36 +134,45 @@ struct ScenePanel: View {
 
                 Spacer()
             }
+    }
 
-            if !descriptors.isEmpty, let paramBinding {
-                ParamDock(descriptors: descriptors,
-                          bindingFor: paramBinding,
-                          onReset: onResetParams,
-                          readoutLines: readoutLines,
-                          compact: compactDock)
-            }
+    @ViewBuilder
+    private var dockSection: some View {
+        if !descriptors.isEmpty, let paramBinding {
+            ParamDock(descriptors: descriptors,
+                      bindingFor: paramBinding,
+                      onReset: onResetParams,
+                      readoutLines: readoutLines,
+                      compact: compactDock)
+        }
+    }
 
-            Text("拖动 360° 旋转 · 双指缩放 · 参数贴舞台实时变形")
-                .font(.caption)
-                .foregroundStyle(.secondary)
+    private var hintText: some View {
+        Text("拖动 360° 旋转 · 双指缩放 · 参数贴舞台实时变形")
+            .font(.caption)
+            .foregroundStyle(.secondary)
+    }
 
-            if showPlot,
-               let plot = MathPlot2D.plotFunction(model: model, params: params) {
-                VStack(alignment: .leading, spacing: 6) {
-                    Label("2D 图像（与 3D 同步）", systemImage: "chart.xyaxis.line")
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(Theme.violet)
-                    MathPlot2DView(function: plot)
-                        .frame(height: 190)
-                        .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
-                                                    style: .continuous))
-                        .overlay(RoundedRectangle(cornerRadius: Theme.corner,
-                                                  style: .continuous)
-                            .stroke(Theme.cardStroke, lineWidth: 1))
-                }
+    @ViewBuilder
+    private var plotSection: some View {
+        if showPlot,
+           let plot = MathPlot2D.plotFunction(model: model, params: params) {
+            VStack(alignment: .leading, spacing: 6) {
+                Label("2D 图像（与 3D 同步）", systemImage: "chart.xyaxis.line")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Theme.violet)
+                MathPlot2DView(function: plot)
+                    .frame(height: isRegular ? 260 : 190)
+                    .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
+                                                style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: Theme.corner,
+                                              style: .continuous)
+                        .stroke(Theme.cardStroke, lineWidth: 1))
             }
         }
-        .fullScreenCover(isPresented: $showFullscreen) {
+    }
+
+    private var fullscreenView: some View {
             ZStack(alignment: .topTrailing) {
                 MathScene3DView(model: model, params: params, options: options,
                                 fpsCap: fpsCap, highQuality: highQuality,
@@ -149,12 +197,12 @@ struct ScenePanel: View {
                                   onReset: onResetParams,
                                   readoutLines: readoutLines,
                                   floating: true)
+                            .frame(maxWidth: isRegular ? 680 : .infinity)
                             .padding(.horizontal, 12)
                             .padding(.bottom, 12)
                     }
                 }
             }
-        }
     }
 
     private func binding(_ keyPath: WritableKeyPath<SceneOptions, Bool>)
@@ -192,6 +240,7 @@ struct ScenePanel: View {
 struct ScenePlotSection: View {
     var model: MathModel
     var params: ModelParams
+    @Environment(\.horizontalSizeClass) private var hSizeClass
 
     var body: some View {
         if let plot = MathPlot2D.plotFunction(model: model, params: params) {
@@ -200,7 +249,7 @@ struct ScenePlotSection: View {
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(Theme.violet)
                 MathPlot2DView(function: plot)
-                    .frame(height: 190)
+                    .frame(height: hSizeClass == .regular ? 300 : 190)
                     .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                                 style: .continuous))
                     .overlay(RoundedRectangle(cornerRadius: Theme.corner,

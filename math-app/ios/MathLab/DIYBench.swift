@@ -413,6 +413,8 @@ enum DIYCatalog {
 // MARK: - DIY 目录页
 
 struct DIYBenchListView: View {
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @AppStorage("diyCompleted") private var completedRaw: String = ""
     @State private var category: String = DIYCatalog.categories[0]
 
@@ -437,7 +439,9 @@ struct DIYBenchListView: View {
                 Text("选条件拼目标：选错立刻在舞台上看到真实后果并给出纠错，可反复重试。")
                     .font(.subheadline).foregroundStyle(.secondary)
                 ChipRow(options: DIYCatalog.categories, selection: $category)
-                LazyVStack(spacing: 12) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 420),
+                          spacing: 12) {
                     ForEach(DIYCatalog.tasks(of: category)) { task in
                         NavigationLink(value: task) {
                             HStack(spacing: 14) {
@@ -463,7 +467,8 @@ struct DIYBenchListView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -477,6 +482,8 @@ struct DIYBenchListView: View {
 
 struct DIYTaskView: View {
     var task: DIYTask
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @AppStorage("diyCompleted") private var completedRaw: String = ""
     @State private var selected: DIYOption?
     @State private var attempts = 0
@@ -489,7 +496,7 @@ struct DIYTaskView: View {
                 MathText(text: task.goal, size: 18, weight: .semibold)
                 DIYStageView(task: task, selected: selected,
                              scale: stageScale)
-                    .frame(height: 280)
+                    .frame(height: isRegular ? 480 : 280)
                 // 数值实验台紧贴舞台：滑杆/键盘输入/快捷键，
                 // 改数值舞台实时缩放、读数同步（不影响选项判定）
                 DIYNumericBench(task: task, stageScale: $stageScale)
@@ -513,7 +520,8 @@ struct DIYTaskView: View {
                     .buttonStyle(.bordered)
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1100)
         }
         .pageBackground()
         .bottomTabClearance()

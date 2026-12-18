@@ -7,6 +7,8 @@ struct CheckpointsView: View {
     @State private var query = ""
     @State private var expandedBooks: Set<String> = []
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     /// 册序规范（线A整改）：绝不能用中文字符串 sorted()——字典序会把
     /// 「选择性必修第三册」排到「第二册」前面（三 < 二）。按教材顺序
@@ -85,7 +87,8 @@ struct CheckpointsView: View {
                     .buttonStyle(PressableStyle())
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -127,7 +130,10 @@ struct CheckpointsView: View {
                 EmptyStateView(icon: "map", title: "没有找到考点", message: "换个关键词试试。")
             } else {
                 Text("共 \(results.count) 个二级考点").font(.caption).foregroundStyle(.secondary)
-                LazyVStack(spacing: 10) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 360,
+                              spacing: 10),
+                          spacing: 10) {
                     ForEach(results) { sp in
                         NavigationLink(value: sp) { subPointRow(sp) }
                             .buttonStyle(PressableStyle())
@@ -169,9 +175,14 @@ struct CheckpointsView: View {
                                         TagChip(text: mod.frequency, tint: Theme.amber)
                                     }
                                 }
-                                ForEach(mod.subPoints) { sp in
-                                    NavigationLink(value: sp) { subPointRow(sp) }
-                                        .buttonStyle(PressableStyle())
+                                LazyVGrid(columns: adaptiveColumns(
+                                              regular: isRegular,
+                                              minimum: 340, spacing: 10),
+                                          spacing: 10) {
+                                    ForEach(mod.subPoints) { sp in
+                                        NavigationLink(value: sp) { subPointRow(sp) }
+                                            .buttonStyle(PressableStyle())
+                                    }
                                 }
                             }
                         }
@@ -214,7 +225,9 @@ struct CheckpointsView: View {
         } else {
             Text("共 \(items.count) 条公式 · 含适用条件与易错提醒")
                 .font(.caption).foregroundStyle(.secondary)
-            LazyVStack(spacing: 12) {
+            LazyVGrid(columns: adaptiveColumns(
+                          regular: isRegular, minimum: 420),
+                      spacing: 12) {
                 ForEach(items) { item in
                     HStack(alignment: .top, spacing: 10) {
                         VStack(alignment: .leading, spacing: 6) {
@@ -247,6 +260,8 @@ struct CheckpointDetailView: View {
     var checkpoint: ContentSubPoint
     @State private var showAnswer = false
     @EnvironmentObject private var store: DataStore
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     var body: some View {
         ScrollView {
@@ -269,7 +284,7 @@ struct CheckpointDetailView: View {
                         .font(.headline).foregroundStyle(Theme.violet)
                     if !checkpoint.fivePart.diagram.svg.isEmpty {
                         FigureSVGView(svg: checkpoint.fivePart.diagram.svg)
-                            .frame(height: 190)
+                            .frame(height: isRegular ? 320 : 190)
                             .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                     }
                     MathText(text: MathDataStore.display(checkpoint.fivePart.diagram.caption),
@@ -314,7 +329,8 @@ struct CheckpointDetailView: View {
                         lines: checkpoint.fivePart.pitfalls)
                 practiceSection
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(920)
         }
         .pageBackground()
         .bottomTabClearance()

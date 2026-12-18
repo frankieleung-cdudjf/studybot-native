@@ -1222,7 +1222,9 @@ struct MindMapViewer: View {
             }
             .onAppear { fit(in: geo.size) }
             .onChange(of: geo.size) { _, newSize in
-                if !fitted { fit(in: newSize) }
+                // 旋转/分屏/台前调度 resize 后重新适配画布，
+                // 不让导图裁切或缩在角落
+                fit(in: newSize)
             }
             .onChange(of: layoutKind) { _, _ in fit(in: geo.size) }
         }
@@ -1521,6 +1523,7 @@ struct MindMapBuilderView: View {
                 Color.clear.frame(height: 76)
             }
             .padding(16)
+            .readableWidth(1100)
         }
         .pageBackground()
         .safeAreaInset(edge: .bottom) { generateBar }
@@ -1829,6 +1832,7 @@ struct MindMapHomeView: View {
                     selection: $segment)
                 .padding(.horizontal, 16)
                 .padding(.vertical, 10)
+                .readableWidth(1100)
             if segment == "新建导图" {
                 MindMapBuilderView()
             } else {

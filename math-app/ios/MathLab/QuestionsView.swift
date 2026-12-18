@@ -7,6 +7,8 @@ struct QuestionsView: View {
     @State private var query = ""
     @EnvironmentObject private var store: DataStore
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     /// 题库数据源：math-data.json examples（扩充后 100+），
     /// 加载失败回退硬编码精选题（MathDataStore.questions 内部处理）
@@ -54,14 +56,18 @@ struct QuestionsView: View {
                                    title: "没有找到题目",
                                    message: "换个关键词或分类试试。")
                 }
-                LazyVStack(spacing: 14) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 480,
+                              spacing: 14),
+                          spacing: 14) {
                     ForEach(Array(filtered.enumerated()), id: \.element.id) { index, question in
                         QuestionCard(question: question)
                             .staggered(index)
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -84,6 +90,7 @@ struct QuestionsView: View {
 
 struct QuestionCard: View {
     var question: QuizQuestion
+    @Environment(\.horizontalSizeClass) private var hSizeClass
     @State private var selected: Set<Int> = []
     private var isCorrect: Bool { selected == question.answerSet }
     @State private var submitted = false
@@ -106,7 +113,7 @@ struct QuestionCard: View {
             MathText(text: question.stem, size: 17, weight: .medium)
             if !question.figureSvg.isEmpty {
                 FigureSVGView(svg: question.figureSvg)
-                    .frame(height: 190)
+                    .frame(height: hSizeClass == .regular ? 260 : 190)
                     .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
             }
             if !question.sourceLabel.isEmpty {

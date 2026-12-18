@@ -245,6 +245,8 @@ struct FigureSVGView: UIViewRepresentable {
 
 struct CalculatorsView: View {
     @State private var query = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
@@ -254,6 +256,10 @@ struct CalculatorsView: View {
                 }
                 Text("共 \(items.count) 个工具 · 公式、代入过程与结果一起看")
                     .font(.caption).foregroundStyle(.secondary)
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 480,
+                              spacing: 14),
+                          spacing: 14) {
                 ForEach(items) { calc in
                     VStack(alignment: .leading, spacing: 8) {
                         Text(calc.title).font(.headline)
@@ -273,8 +279,10 @@ struct CalculatorsView: View {
                     }
                     .mathCard()
                 }
+                }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -285,6 +293,8 @@ struct CalculatorsView: View {
 
 struct ExamAnalysisView: View {
     @State private var query = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
@@ -295,7 +305,9 @@ struct ExamAnalysisView: View {
                 }
                 Text("共 \(items.count) 条考场解析 · 问法、回答、原理、易错、变式")
                     .font(.caption).foregroundStyle(.secondary)
-                LazyVStack(spacing: 12) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 480),
+                          spacing: 12) {
                     ForEach(items) { exam in
                         VStack(alignment: .leading, spacing: 8) {
                             TagChip(text: exam.topicTitle)
@@ -313,7 +325,8 @@ struct ExamAnalysisView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -324,6 +337,8 @@ struct ExamAnalysisView: View {
 
 struct GlobalSearchView: View {
     @State private var query = ""
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
@@ -343,6 +358,10 @@ struct GlobalSearchView: View {
                     }, id: \.self) { type in
                         VStack(alignment: .leading, spacing: 8) {
                             Text(type).font(.headline).foregroundStyle(Theme.violet)
+                            LazyVGrid(columns: adaptiveColumns(
+                                          regular: isRegular,
+                                          minimum: 360, spacing: 10),
+                                      spacing: 10) {
                             ForEach(hits.filter { $0.type == type }.prefix(30)) { hit in
                                 HStack {
                                     MathText(text: MathDataStore.display(hit.title), size: 16)
@@ -353,11 +372,13 @@ struct GlobalSearchView: View {
                                 .background(Theme.violet.opacity(0.07),
                                             in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                             }
+                            }
                         }
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1100)
         }
         .pageBackground()
         .bottomTabClearance()

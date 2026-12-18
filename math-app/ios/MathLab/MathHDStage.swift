@@ -295,6 +295,8 @@ struct MathHDStageView: UIViewRepresentable {
 /// 详情页 HD 面板（有映射才显示）：舞台 + 环境切换 + 缩放滑杆
 struct MathHDPanel: View {
     var topicID: String
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @State private var scale: Double = 1
     @State private var environment: String = "env_hall_blue"
     @EnvironmentObject private var store: DataStore
@@ -316,7 +318,7 @@ struct MathHDPanel: View {
                 MathHDStageView(assetName: asset, scale: scale,
                                 environment: environment,
                                 highQuality: store.highQuality)
-                    .frame(height: 320)
+                    .frame(height: isRegular ? 460 : 320)
                     .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                                 style: .continuous))
                 ParamValueEditor(
@@ -353,6 +355,8 @@ struct MathHDPanel: View {
 /// 高清展厅：全部 129 件逐件可打开（展厅本体为首件）
 struct MathHDHallView: View {
     @State private var query = ""
+@Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
 
     private var names: [String] {
         let all = ["exhibition_hall"] + MathHD.modelNames.filter {
@@ -373,7 +377,9 @@ struct MathHDHallView: View {
                 Text("共 \(MathHD.modelNames.count) 件立体模型 · \(MathHD.materialNames.count) 套材质 · \(MathHD.environmentNames.count) 套环境，点开任意一件即可旋转查看。")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
-                LazyVStack(spacing: 12) {
+                LazyVGrid(columns: adaptiveColumns(
+                              regular: isRegular, minimum: 360),
+                          spacing: 12) {
                     ForEach(Array(names.enumerated()), id: \.element) {
                         index, name in
                         NavigationLink {
@@ -410,7 +416,8 @@ struct MathHDHallView: View {
                     }
                 }
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1240)
         }
         .pageBackground()
         .bottomTabClearance()
@@ -421,6 +428,8 @@ struct MathHDHallView: View {
 
 struct MathHDDetailView: View {
     var assetName: String
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    private var isRegular: Bool { hSizeClass == .regular }
     @State private var scale: Double = 1
     @State private var environment: String = "env_hall_blue"
     @EnvironmentObject private var store: DataStore
@@ -431,7 +440,7 @@ struct MathHDDetailView: View {
                 MathHDStageView(assetName: assetName, scale: scale,
                                 environment: environment,
                                 highQuality: store.highQuality)
-                    .frame(height: 420)
+                    .frame(height: isRegular ? 640 : 420)
                     .clipShape(RoundedRectangle(cornerRadius: Theme.corner,
                                                 style: .continuous))
                 VStack(alignment: .leading, spacing: 12) {
@@ -453,7 +462,8 @@ struct MathHDDetailView: View {
                 }
                 .mathCard()
             }
-            .padding(16)
+            .padding(isRegular ? 24 : 16)
+            .readableWidth(1100)
         }
         .pageBackground()
         .bottomTabClearance()

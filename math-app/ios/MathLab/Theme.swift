@@ -81,10 +81,77 @@ extension View {
     /// 滚不到完全露出。92pt = 胶囊高 + 底部悬浮边距 + 16pt 呼吸，
     /// 作为 ScrollView 底部 content inset 后，任何页面最后一张卡
     /// 都能完整滚到 Tab 上方。全 App 21 处调用共用此默认值。
+    /// iPad 适配（2026-12-18）：regular 宽度下 Tab 变侧边栏/顶栏，
+    /// 底部不再有悬浮胶囊，避让收为 24pt 呼吸；compact（手机与
+    /// iPad 分屏窄窗）保持 92pt 原样。
     func bottomTabClearance(_ height: CGFloat = 92) -> some View {
-        self.safeAreaInset(edge: .bottom, spacing: 0) {
-            Color.clear.frame(height: height)
+        modifier(BottomTabClearance(height: height))
+    }
+
+    /// iPad 适配：regular 宽度下正文限可读最大宽度并居中，左右
+    /// 留白，不让卡片拉成整屏单列；compact 原样透传，手机布局
+    /// 与动画不变。分屏/台前调度窄窗自动回落 compact。
+    func readableWidth(_ maxWidth: CGFloat = 1100) -> some View {
+        modifier(ReadableWidth(maxWidth: maxWidth))
+    }
+}
+
+/// 底部避让（按 horizontalSizeClass 分流，见 bottomTabClearance）
+struct BottomTabClearance: ViewModifier {
+    var height: CGFloat = 92
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+
+    func body(content: Content) -> some View {
+        content.safeAreaInset(edge: .bottom, spacing: 0) {
+            Color.clear.frame(height: hSizeClass == .regular ? 24 : height)
         }
+    }
+}
+
+/// 正文可读宽度（regular 限宽居中，compact 不动）
+struct ReadableWidth: ViewModifier {
+    var maxWidth: CGFloat = 1100
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+
+    func body(content: Content) -> some View {
+        if hSizeClass == .regular {
+            content
+                .frame(maxWidth: maxWidth)
+                .frame(maxWidth: .infinity)
+        } else {
+            content
+        }
+    }
+}
+
+/// iPad 适配网格列：regular 用 adaptive 按可用宽度增列（分屏/
+/// 台前调度 resize 自动重排），compact 保持调用方原列数。
+func adaptiveColumns(regular: Bool, minimum: CGFloat,
+                     compact: [GridItem] = [GridItem(.flexible())],
+                     spacing: CGFloat = 12) -> [GridItem] {
+    regular
+        ? [GridItem(.adaptive(minimum: minimum), spacing: spacing,
+                    alignment: .top)]
+        : compact
+}
+
+/// 模型详情舞台尺寸（iPad 适配）：compact 与旧版逐值一致
+/// （矮屏 220 / 常规 300）；regular 舞台随宽度显著放大，
+/// 横屏宽窗参数 Dock 右侧并排（sideDock），竖屏 Dock 贴舞台下。
+enum AdaptiveStage {
+    static func sideDock(container: CGSize, regular: Bool) -> Bool {
+        regular && container.width >= 920
+    }
+
+    static func height(container: CGSize, regular: Bool) -> CGFloat {
+        guard regular else {
+            return container.height < 720 ? 220 : 300
+        }
+        if sideDock(container: container, regular: regular) {
+            return min(max(container.height * 0.58, 420), 620)
+        }
+        return min(min(max(container.width * 0.52, 380), 560),
+                   container.height * 0.52)
     }
 }
 
@@ -140,6 +207,7 @@ struct CapsuleSearchField: View {
     var placeholder: String
     @Binding var text: String
     var onSubmit: (() -> Void)? = nil
+    @Environment(\.horizontalSizeClass) private var hSizeClass
 
     var body: some View {
         HStack(spacing: 10) {
@@ -170,6 +238,9 @@ struct CapsuleSearchField: View {
         .background(.ultraThinMaterial, in: Capsule())
         .overlay(Capsule().stroke(Theme.violet.opacity(0.35), lineWidth: 1))
         .shadow(color: Theme.violet.opacity(0.15), radius: 12, x: 0, y: 4)
+        // iPad 大屏搜索框限宽左对齐，不拉成整行长条；compact 不变
+        .frame(maxWidth: hSizeClass == .regular ? 720 : .infinity,
+               alignment: .leading)
     }
 }
 
