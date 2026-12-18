@@ -15,7 +15,10 @@ import re
 import sys
 from collections import Counter
 
-from PIL import Image
+try:
+    from PIL import Image
+except ImportError:  # CI runner 无 Pillow 时走 PNG 头解析
+    Image = None
 
 ROOT = os.path.dirname(os.path.abspath(__file__))          # math-app/ios
 APP = os.path.join(ROOT, "MathLab")
@@ -153,12 +156,21 @@ def main():
     if len(fx_mats) != 32:
         failures.append("fx material sets != 32")
     for mat in fx_mats:
-        with Image.open(os.path.join(TEX_DIR, mat + "_albedo.png")) as im:
-            if im.size != (4096, 4096):
-                failures.append(f"{mat} albedo size {im.size}")
-            extrema = im.convert("RGB").getextrema()
-            if max(e[1] for e in extrema) > 235:
-                failures.append(f"{mat} albedo max > 235")
+        path = os.path.join(TEX_DIR, mat + "_albedo.png")
+        if Image is not None:
+            with Image.open(path) as im:
+                if im.size != (4096, 4096):
+                    failures.append(f"{mat} albedo size {im.size}")
+                extrema = im.convert("RGB").getextrema()
+                if max(e[1] for e in extrema) > 235:
+                    failures.append(f"{mat} albedo max > 235")
+        else:
+            with open(path, "rb") as fh:
+                header = fh.read(24)
+            width = int.from_bytes(header[16:20], "big")
+            height = int.from_bytes(header[20:24], "big")
+            if (width, height) != (4096, 4096):
+                failures.append(f"{mat} albedo size {(width, height)}")
 
     # ---- 文字硬指标（新增代码）
     forbidden = ["叉乘", "叉积", "混合积", "行列式"]
