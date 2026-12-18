@@ -103,6 +103,7 @@ struct RootView: View {
                         .padding(16)
                 }
                 .pageBackground()
+                .bottomTabClearance()
                 .navigationTitle("分步讲解")
                 .navigationBarTitleDisplayMode(.inline)
             }

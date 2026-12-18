@@ -199,7 +199,7 @@ def main():
         "asset true load": "MathHD.modelNode(model.asset)" in expand,
         "entry wired": "ExpandEntryCard()" in read("ModelsView.swift"),
         "steps interface": "steps" in expand and "下一步" in expand,
-        "numeric input": "TextField" in expand,
+        "numeric input": ("TextField" in expand or "ParamValueEditor" in expand),
     }
     for name, ok in checks.items():
         print(f"check {name}: {'OK' if ok else 'FAIL'}")

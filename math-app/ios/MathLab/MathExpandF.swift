@@ -293,13 +293,13 @@ enum ExpandCatalog {
                 "零点在顶点两侧各一个：x = a − 1 与 x = a + 1。",
                 "分段函数零点要逐段求解，并检验解是否落在该段范围内。"]),
         emodel("fx-hook-extremum", "函数", "对勾函数极值",
-               "x + a/x 型 · 均值不等式取等点", "fx_hook_extremum_rig",
+               "x + \\frac{a}{x} 型 · 均值不等式取等点", "fx_hook_extremum_rig",
                "f(x) = x + \\frac{a}{x}（x > 0），最小值 2\\sqrt{a}",
                "对勾函数 均值不等式 极值",
                [espec("a", "系数 a", 0.3, 4), espec("b", "标记点横坐标", 0.3, 3.5)],
                1.5, 1.2,
-               ["x 与 a/x 一增一减，图像在 x = √a 处取得最小值。",
-                "均值不等式 x + a/x ≥ 2√a，等号在 x = √a 时成立。",
+               ["x 与 \\frac{a}{x} 一增一减，图像在 x = \\sqrt{a} 处取得最小值。",
+                "均值不等式 x + \\frac{a}{x} ≥ 2\\sqrt{a}，等号在 x = \\sqrt{a} 时成立。",
                 "用均值不等式前先查一正、二定、三相等，缺一不可。"]),
 
         // MARK: 立体几何 12
@@ -355,7 +355,7 @@ enum ExpandCatalog {
                [espec("a", "底边长", 1.6, 4), espec("b", "锥高 h", 1.2, 4)],
                3, 2.6,
                ["连球心与各顶点，把棱锥分割成若干小棱锥。",
-                "总体积等于各小棱锥体积之和，提出 r 得 r = 3V/S表。",
+                "总体积等于各小棱锥体积之和，提出 r 得 r = \\frac{3V}{S_表}。",
                 "等体积法适用于一切有内切球的多面体，先算体积与表面积。"]),
         emodel("fx-tet-corner", "立体几何", "墙角三棱锥",
                "三侧棱两两垂直 · 体积与外接球", "fx_tet_corner_rig",
@@ -364,7 +364,7 @@ enum ExpandCatalog {
                [espec("a", "棱长 a", 1.2, 3.8), espec("b", "棱长 b", 1.2, 3.8)],
                2.8, 2.4,
                ["以互相垂直的两棱所在面为底面，第三棱就是高。",
-                "体积是长方体体积的六分之一：V = abc/6。",
+                "体积是长方体体积的六分之一：V = \\frac{abc}{6}。",
                 "隐藏棱画虚线，顶点字母齐全，先认清哪三条棱互相垂直。"]),
         emodel("fx-tet-opposite", "立体几何", "对棱相等三棱锥",
                "补成长方体 · 对棱是面对角线", "fx_tet_opposite_rig",
@@ -1566,7 +1566,7 @@ struct ExpandDetailView: View {
                     ForEach(model.paramSpecs) { spec in
                         ExpandParamRow(spec: spec, params: $params)
                     }
-                    Text("均衡档 60fps 封顶、MSAA 2x、阴影 1024；高清档 MSAA 4x、阴影 2048，仍封顶 60fps 防发热。只加载当前模型，离开页面释放缓存。")
+                    Text("均衡档画面流畅优先；高清档画质优先，仍控制帧率防发热。只加载当前模型，离开页面释放缓存。")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -1636,65 +1636,13 @@ struct ExpandDetailView: View {
 struct ExpandParamRow: View {
     var spec: ParamSpec
     @Binding var params: ModelParams
-    @State private var text: String = ""
-    @FocusState private var focused: Bool
-
-    private var value: Double { params[spec.key] }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(spacing: 10) {
-                Text(spec.label).font(.subheadline)
-                Spacer()
-                TextField(fmt(value), text: $text)
-                    .keyboardType(.decimalPad)
-                    .multilineTextAlignment(.trailing)
-                    .frame(width: 84)
-                    .padding(.horizontal, 10)
-                    .frame(minHeight: 36)
-                    .background(Theme.card,
-                                in: RoundedRectangle(cornerRadius: 10,
-                                                     style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 10,
-                                              style: .continuous)
-                        .stroke(Theme.cardStroke, lineWidth: 1))
-                    .focused($focused)
-                    .onSubmit { commit() }
-                    .onChange(of: focused) { _, isFocused in
-                        if !isFocused { commit() }
-                    }
-            }
-            Slider(value: Binding(
-                get: { value },
-                set: { var copy = params; copy[spec.key] = $0; params = copy }),
-                   in: spec.range, step: spec.step)
-                .tint(Theme.violet)
-            HStack {
-                Text(fmt(spec.range.lowerBound))
-                Spacer()
-                Text("当前 \(fmt(value))")
-                    .fontWeight(.semibold)
-                    .foregroundStyle(Theme.cyan)
-                Spacer()
-                Text(fmt(spec.range.upperBound))
-            }
-            .font(.caption.monospacedDigit())
-            .foregroundStyle(.secondary)
-        }
-        .onAppear { text = fmt(value) }
-        .onChange(of: value) { _, newValue in
-            if !focused { text = fmt(newValue) }
-        }
-    }
-
-    private func commit() {
-        let cleaned = text.trimmingCharacters(in: .whitespaces)
-        if let parsed = Double(cleaned) {
-            var copy = params
-            copy[spec.key] = min(max(parsed, spec.range.lowerBound),
-                                 spec.range.upperBound)
-            params = copy
-        }
-        text = fmt(params[spec.key])
+        // 统一走线D参数编辑器：滑杆 + 数值直输（分数/特殊角）同步
+        ParamValueEditor(
+            descriptor: spec.descriptor(defaultValue: params[spec.key]),
+            value: Binding(
+                get: { params[spec.key] },
+                set: { var copy = params; copy[spec.key] = $0; params = copy }))
     }
 }
