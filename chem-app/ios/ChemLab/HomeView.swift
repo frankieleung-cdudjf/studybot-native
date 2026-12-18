@@ -121,9 +121,10 @@ struct HomeView: View {
         Text(text)
             .font(.caption.weight(.bold))
             .foregroundStyle(.white)
-            .lineLimit(1).minimumScaleFactor(0.8)
+            .lineLimit(2).minimumScaleFactor(0.8)
+            .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity, minHeight: 34)
-            .padding(.horizontal, 8)
+            .padding(.horizontal, 8).padding(.vertical, 6)
             .background(.white.opacity(0.22), in: Capsule())
     }
 
@@ -256,6 +257,7 @@ struct HomeView: View {
                     .foregroundStyle(.secondary)
                     .lineLimit(1).minimumScaleFactor(0.8)
             }
+            .padding(.vertical, 12)
             .frame(maxWidth: .infinity, minHeight: 108)
             .background(Theme.card,
                         in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
@@ -276,12 +278,14 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("DIY 实验台").font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
                     Text("七大类自己搭装置 · \(store.data.experiments.count) 个实验 · 宏观/微观切换")
-                        .font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.85)
+                        .font(.caption).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
                 Spacer(minLength: 4)
                 Image(systemName: "chevron.right").font(.caption.weight(.bold)).foregroundStyle(.tertiary)
             }
-            .padding(.horizontal, 14).frame(height: 64)
+            .padding(.horizontal, 14).padding(.vertical, 10)
+            .frame(minHeight: 64)
             .background(Theme.card, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).stroke(Theme.cardStroke, lineWidth: 1))
             .contentShape(Rectangle())

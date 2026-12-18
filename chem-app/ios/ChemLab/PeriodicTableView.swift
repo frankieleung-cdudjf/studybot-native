@@ -203,6 +203,13 @@ struct PeriodicTableView: View {
                     ScrollView([.horizontal, .vertical], showsIndicators: true) {
                         table(width: geo.size.width, height: geo.size.height)
                             .padding(10)
+                            // 表格字号封顶：AX 大字体不撑爆标头/占位格
+                            // （元素格本就是按格宽定字号）
+                            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                            // 内容小于视口时靠上排，不垂直居中留大片空白
+                            .frame(minWidth: geo.size.width,
+                                   minHeight: geo.size.height,
+                                   alignment: .topLeading)
                     }
                 }
                 floatingButtons

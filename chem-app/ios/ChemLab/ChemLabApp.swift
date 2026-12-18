@@ -126,8 +126,17 @@ struct ScreenshotRootView: View {
         content
             .onAppear {
                 // iPad 截图矩阵横屏组：请求横屏（regular 不强制方向，
-                // 正式行为不受影响，仅 Debug 截图路由）
-                Orientation.request(landscape ? .landscape : .portrait)
+                // 正式行为不受影响，仅 Debug 截图路由）；延迟重试，
+                // 避开场景未激活时请求被忽略。
+                let mask: UIInterfaceOrientationMask =
+                    landscape ? .landscape : .portrait
+                Orientation.request(mask)
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                    Orientation.request(mask)
+                }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
+                    Orientation.request(mask)
+                }
             }
     }
 

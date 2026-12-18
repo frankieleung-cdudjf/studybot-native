@@ -122,12 +122,12 @@ struct CompoundRow: View {
                     Text("俗名 \(alias)")
                         .font(.footnote.weight(.semibold))
                         .foregroundStyle(Color.orange)
-                        .lineLimit(1)
+                        .fixedSize(horizontal: false, vertical: true)
                 } else if !item.english.isEmpty {
                     Text(item.english)
                         .font(.footnote)
                         .foregroundStyle(.secondary)
-                        .lineLimit(1)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             }
             Spacer(minLength: 8)
@@ -139,6 +139,7 @@ struct CompoundRow: View {
                     Text("\(formatMass(item.molarMass)) g/mol")
                         .font(.footnote.weight(.semibold))
                         .foregroundStyle(.secondary)
+                        .lineLimit(1).minimumScaleFactor(0.7)
                 }
             }
             StarButton(isFavorite: store.isFavCompound(item.id)) {

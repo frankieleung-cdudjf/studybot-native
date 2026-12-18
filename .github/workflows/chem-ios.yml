@@ -257,7 +257,7 @@ jobs:
           xcrun simctl install "$UDID" "$APP_PATH"
           mkdir -p screenshots-ipad
           shot() {
-            page="$1"; appearance="$2"; size="$3"; tag="$4"; land="$5"
+            page="$1"; appearance="$2"; tag="$3"; land="$4"
             xcrun simctl terminate "$UDID" com.tifen.chem || true
             xcrun simctl launch "$UDID" com.tifen.chem \
               -chemScreenshotPage "$page" -chemScreenshotZ 26 \
