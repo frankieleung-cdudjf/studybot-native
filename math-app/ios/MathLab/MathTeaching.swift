@@ -399,7 +399,7 @@ struct TeachingDiagramView: View {
         let text = Text(element.label)
             .font(.system(size: fontSize,
                           weight: hot ? .bold : .medium))
-            .foregroundStyle(hot ? Color.white : Color.primary)
+            .foregroundColor(hot ? Color.white : Color.primary) // iOS16: Text.foregroundStyle 为 17+
         let resolved = context.resolve(text)
         let textSize = resolved.measure(in: CGSize(width: side,
                                                    height: side))

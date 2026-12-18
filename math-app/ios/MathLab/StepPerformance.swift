@@ -410,7 +410,7 @@ enum StepPainter {
 
     static func label(_ ctx: inout GraphicsContext, _ s: String, at p: CGPoint,
                       color: Color = ink, size: CGFloat = 13) {
-        ctx.draw(Text(s).font(.system(size: size, weight: .semibold)).foregroundStyle(color),
+        ctx.draw(Text(s).font(.system(size: size, weight: .semibold)).foregroundColor(color), // iOS16: Text.foregroundStyle 为 17+
                  at: p)
     }
 
