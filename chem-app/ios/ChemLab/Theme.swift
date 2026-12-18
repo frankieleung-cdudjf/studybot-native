@@ -174,6 +174,21 @@ enum ChemSymbolCompat {
     }
 }
 
+extension Scene {
+    /// iOS 17 / macOS 13 defaultSize + windowResizability（Mac 窗口
+    /// 默认 1280x860、内容最小尺寸）；iOS 16 回落系统默认窗口行为，
+    /// Mac Catalyst（最低 macOS 15）仍生效，iPhone 行为不变。
+    @SceneBuilder
+    func chemWindowDefaults() -> some Scene {
+        if #available(iOS 17.0, macOS 13.0, *) {
+            self.defaultSize(width: 1280, height: 860)
+                .windowResizability(.contentMinSize)
+        } else {
+            self
+        }
+    }
+}
+
 // MARK: - 通用修饰
 
 extension View {

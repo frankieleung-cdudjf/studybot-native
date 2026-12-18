@@ -72,8 +72,14 @@ struct HomeView: View {
         .navigationDestination(isPresented: $showResults) {
             SubstanceSearchView(initialQuery: submittedQuery)
         }
-        .navigationDestination(item: $directCompound) { compound in
-            SubstanceCenterView(item: compound)
+        // navigationDestination(item:) 为 iOS 17 API；iOS 16 用
+        // isPresented 等价回落（选中物质直达、返回清空选择）。
+        .navigationDestination(isPresented: Binding(
+            get: { directCompound != nil },
+            set: { if !$0 { directCompound = nil } })) {
+            if let compound = directCompound {
+                SubstanceCenterView(item: compound)
+            }
         }
         .navigationDestination(for: Compound.self) { CompoundDetailView(item: $0) }
         .navigationDestination(for: Experiment.self) { ExperimentDetailView(item: $0) }

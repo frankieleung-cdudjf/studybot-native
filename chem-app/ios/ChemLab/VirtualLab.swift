@@ -262,7 +262,7 @@ enum SimDraw {
             ctx.fill(Path(ellipseIn: CGRect(x: x - r, y: y - r, width: r * 2, height: r * 2)),
                      with: .color(color.opacity(0.9 - phase * 0.35)))
             if let label, i % 6 == 0 {
-                ctx.draw(Text(label).font(.system(size: 9, weight: .bold)).foregroundStyle(.white),
+                ctx.draw(Text(label).font(.system(size: 9, weight: .bold)).foregroundColor(.white),
                          at: CGPoint(x: x, y: y), anchor: .center)
             }
         }
@@ -270,7 +270,7 @@ enum SimDraw {
     static func frac(_ v: Double) -> Double { v - floor(v) }
     static func label(_ ctx: inout GraphicsContext, _ text: String, at pt: CGPoint,
                       color: Color = .white, size: Double = 12) {
-        ctx.draw(Text(text).font(.system(size: size, weight: .bold)).foregroundStyle(color),
+        ctx.draw(Text(text).font(.system(size: size, weight: .bold)).foregroundColor(color),
                  at: pt, anchor: .center)
     }
 }

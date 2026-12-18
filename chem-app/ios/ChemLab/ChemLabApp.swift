@@ -31,8 +31,7 @@ struct ChemLabApp: App {
         // Mac Catalyst 窗口比例：默认 1280x860（约 3:2，宽窗一屏看全
         // 周期表/3D 详情），最小尺寸由 RootView 的 Catalyst frame 钳制；
         // iPhone 上 defaultSize 不生效、行为不变。
-        .defaultSize(width: 1280, height: 860)
-        .windowResizability(.contentMinSize)
+        .chemWindowDefaults()
         .commands {
             // Mac 菜单栏/快捷键：⌘1...⌘5 切 Tab（RootView 监听通知），
             // 外观三档与设置页同一 AppStorage，菜单里直接切换。
