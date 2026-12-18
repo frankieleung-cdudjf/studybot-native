@@ -61,7 +61,6 @@ enum ElementStyle {
 }
 
 struct MoleculeLabView: View {
-    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var category = "全部"
     @State private var query = ""
     private var categories: [String] {
@@ -127,6 +126,7 @@ struct MoleculeLabView: View {
 enum MoleculeRenderMode: String, CaseIterable { case ballStick = "球棍模型", spaceFill = "空间填充", stick = "棍状模型" }
 
 struct MoleculeDetailView: View {
+    @Environment(\.horizontalSizeClass) private var sizeClass
     var model: MoleculeModel
     @Environment(\.scenePhase) private var scenePhase
     @State private var mode: MoleculeRenderMode = .ballStick
