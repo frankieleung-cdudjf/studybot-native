@@ -1,43 +1,81 @@
 import Foundation
+import CryptoKit
 
 // 付费内容自动过滤：命中即不显示给用户（不绕付费墙，只保留公开免费）
-let paidKeywords = ["付费", "vip", "VIP", "会员专享", "会员下载", "积分下载", "充值", "购买后", "付费下载", "开通会员", "付费专栏", "付费阅读", "价格", "￥", "¥"]
+let paidKeywords = ["付费", "vip", "会员专享", "会员下载", "积分下载", "充值", "购买后", "付费下载", "开通会员", "付费专栏", "付费阅读", "￥", "¥"]
 func isPaid(_ text: String) -> Bool { paidKeywords.contains { text.localizedCaseInsensitiveContains($0) } }
 
 func stripTags(_ s: String) -> String {
-    var t = s.replacingOccurrences(of: "<[^>]+>", with: "", options: .regularExpression)
-    let ents = ["&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": "\"", "&#39;": "'", "&nbsp;": " "]
+    var t = s.replacingOccurrences(of: "<[^>]+>", with: " ", options: .regularExpression)
+    let ents = ["&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": "\"", "&#39;": "'", "&nbsp;": " ", "\\u003cem\\u003e": "", "\\u003c/em\\u003e": ""]
     for (k, v) in ents { t = t.replacingOccurrences(of: k, with: v) }
-    return t.trimmingCharacters(in: .whitespacesAndNewlines)
+    return t.replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
+        .trimmingCharacters(in: .whitespacesAndNewlines)
 }
 
-func parseRSS(_ xml: String, source: String, subject: String) -> [Item] {
-    var items: [Item] = []
-    let pattern = "<item>(.*?)</item>"
-    guard let re = try? NSRegularExpression(pattern: pattern, options: [.dotMatchesLineSeparators]) else { return [] }
-    let ns = xml as NSString
-    for m in re.matches(in: xml, range: NSRange(location: 0, length: ns.length)) {
-        let block = ns.substring(with: m.range(at: 1))
-        func field(_ tag: String) -> String {
-            guard let r = try? NSRegularExpression(pattern: "<\(tag)>(?:<!\\[CDATA\\[)?(.*?)(?:\\]\\]>)?</\(tag)>", options: [.dotMatchesLineSeparators]),
-                  let mm = r.firstMatch(in: block, range: NSRange(location: 0, length: (block as NSString).length)) else { return "" }
-            return stripTags((block as NSString).substring(with: mm.range(at: 1)))
-        }
-        let title = field("title"), link = field("link"), desc = field("description")
-        guard !title.isEmpty, link.hasPrefix("http") else { continue }
-        if isPaid(title + desc + link) { continue } // 付费自动过滤不显示
-        items.append(Item(id: "web-" + link, title: title, source: source,
-                          subject: subject == "全部" ? guessSubject(title) : subject,
-                          kind: guessKind(title), summary: desc.isEmpty ? "公开来源，点击预览或打开原文" : desc,
-                          url: link, year: guessYear(title), province: nil, tags: []))
+// MARK: - 相关性硬过滤（整改核心：无关结果一律不显示）
+// 核心词 = 查询去掉科目/高考等修饰词后的主体；标题或摘要必须命中核心词或其关键子串
+func coreTerms(_ q: String) -> [String] {
+    var s = q
+    for w in ["数学", "英语", "物理", "化学", "生物", "高考", "真题", "模拟", "试卷", "试题", "题目", "讲解", "视频", "知识点"] {
+        s = s.replacingOccurrences(of: w, with: " ")
     }
-    return items
+    let parts = s.split(whereSeparator: { " \t,，。、/".contains($0) }).map(String.init).filter { $0.count >= 2 }
+    return parts.isEmpty ? [q.trimmingCharacters(in: .whitespaces)] : parts
+}
+
+func relevanceScore(title: String, summary: String, query: String) -> Int {
+    let t = title.replacingOccurrences(of: " ", with: "")
+    let all = (title + summary).replacingOccurrences(of: " ", with: "")
+    var score = 0
+    for term in coreTerms(query) {
+        let c = term.replacingOccurrences(of: " ", with: "")
+        if t.contains(c) { score += 10; continue }
+        if all.contains(c) { score += 5; continue }
+        // 长词允许关键子串命中（如“测电阻”→“电阻”，“极值点偏移”→“极值点”）
+        if c.count >= 3 {
+            let sub = String(c.dropFirst())
+            if t.contains(sub) { score += 6; continue }
+            let sub2 = String(c.dropLast())
+            if t.contains(sub2) { score += 6; continue }
+        }
+        // 二字滑窗命中率
+        let chars = Array(c)
+        if chars.count >= 4 {
+            var hit = 0, total = 0
+            for i in 0..<(chars.count - 1) {
+                total += 1
+                if t.contains(String(chars[i...i + 1])) { hit += 1 }
+            }
+            if total > 0 && Double(hit) / Double(total) >= 0.6 { score += 4 }
+        }
+    }
+    return score
+}
+func isRelevant(title: String, summary: String, query: String) -> Bool {
+    relevanceScore(title: title, summary: summary, query: query) >= 5
+}
+
+// 来源标签只认真实 URL 域名，绝不按查询意图错标
+func sourceName(forHost host: String) -> String {
+    let h = host.lowercased()
+    if h.contains("xiaohongshu") { return "小红书" }
+    if h.contains("douyin") { return "抖音" }
+    if h.contains("kuaishou") || h.contains("gifshow") { return "快手" }
+    if h.contains("zhihu") { return "知乎" }
+    if h.contains("tieba.baidu") { return "百度贴吧" }
+    if h.contains("wenku.baidu") { return "百度文库" }
+    if h.contains("weibo") { return "微博" }
+    if h.contains("bilibili") { return "B站" }
+    if h.contains("toutiao") { return "今日头条" }
+    if h.contains("zxxk") { return "学科网" }
+    return "公开网页"
 }
 
 func guessSubject(_ t: String) -> String {
     for s in ["数学", "英语", "物理", "化学", "生物"] where t.contains(s) { return s }
-    if t.contains("导数") || t.contains("圆锥") || t.contains("函数") { return "数学" }
-    if t.contains("电场") || t.contains("力学") { return "物理" }
+    if t.contains("导数") || t.contains("圆锥") || t.contains("函数") || t.contains("极值") { return "数学" }
+    if t.contains("电场") || t.contains("力学") || t.contains("电阻") || t.contains("电路") { return "物理" }
     if t.contains("有机") || t.contains("离子") { return "化学" }
     if t.contains("遗传") || t.contains("细胞") { return "生物" }
     return "综合"
@@ -46,7 +84,7 @@ func guessKind(_ t: String) -> String {
     if t.contains("答案") || t.contains("解析") { return "答案解析" }
     if t.contains("真题") || t.contains("高考") { return "真题试卷" }
     if t.contains("模拟") { return "模拟试卷" }
-    if t.contains(".pdf") || t.lowercased().contains("pdf") { return "文件" }
+    if t.lowercased().contains("pdf") || t.contains("讲义") || t.contains("课件") { return "文件" }
     return "帖子"
 }
 func guessYear(_ t: String) -> Int? {
@@ -55,15 +93,121 @@ func guessYear(_ t: String) -> Int? {
     return Int((t as NSString).substring(with: m.range(at: 1)))
 }
 
-func fetchBing(query: String, source: String, subject: String) async -> [Item] {
-    var comps = URLComponents(string: "https://www.bing.com/search")!
-    comps.queryItems = [URLQueryItem(name: "format", value: "rss"), URLQueryItem(name: "q", value: query), URLQueryItem(name: "count", value: "20")]
-    guard let url = comps.url else { return [] }
-    var req = URLRequest(url: url, timeoutInterval: 15)
-    req.setValue("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15", forHTTPHeaderField: "User-Agent")
-    guard let (data, _) = try? await URLSession.shared.data(for: req),
-          let xml = String(data: data, encoding: .utf8) else { return [] }
-    return parseRSS(xml, source: source, subject: subject)
+let webUA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+func fetchHTML(_ url: URL, referer: String? = nil) async -> String? {
+    var req = URLRequest(url: url, timeoutInterval: 20)
+    req.setValue(webUA, forHTTPHeaderField: "User-Agent")
+    req.setValue("zh-CN,zh;q=0.9", forHTTPHeaderField: "Accept-Language")
+    if let referer { req.setValue(referer, forHTTPHeaderField: "Referer") }
+    guard let (data, resp) = try? await URLSession.shared.data(for: req),
+          (resp as? HTTPURLResponse)?.statusCode ?? 200 < 400 else { return nil }
+    return String(data: data, encoding: .utf8)
+}
+
+// MARK: - 头条搜索聚合（大陆可达、相关性实测好；结果按真实域名标注来源，带封面）
+func fetchToutiao(keyword: String, subject: String, query: String) async -> [Item] {
+    var comps = URLComponents(string: "https://so.toutiao.com/search")!
+    comps.queryItems = [URLQueryItem(name: "keyword", value: keyword)]
+    guard let url = comps.url, let html = await fetchHTML(url) else { return [] }
+    return parseToutiao(html, subject: subject, query: query)
+}
+
+func parseToutiao(_ html: String, subject: String, query: String) -> [Item] {
+    guard let re = try? NSRegularExpression(pattern: "<a[^>]+href=\"(/search/jump\\?[^\"]+)\"[^>]*>(.*?)</a>",
+                                            options: [.dotMatchesLineSeparators]) else { return [] }
+    let ns = html as NSString
+    var covers: [String: String] = [:]
+    var rows: [(target: String, title: String)] = []
+    for m in re.matches(in: html, range: NSRange(location: 0, length: ns.length)) {
+        let href = stripTags(ns.substring(with: m.range(at: 1))).replacingOccurrences(of: " ", with: "")
+        let inner = ns.substring(with: m.range(at: 2))
+        guard let qc = URLComponents(string: "https://so.toutiao.com" + href),
+              let target = qc.queryItems?.first(where: { $0.name == "url" })?.value,
+              target.hasPrefix("http") else { continue }
+        if let imgRe = try? NSRegularExpression(pattern: "<img[^>]+src=\"([^\"]+)\""),
+           let im = imgRe.firstMatch(in: inner, range: NSRange(location: 0, length: (inner as NSString).length)) {
+            var src = (inner as NSString).substring(with: im.range(at: 1))
+            if src.hasPrefix("//") { src = "https:" + src }
+            if covers[target] == nil { covers[target] = src }
+        }
+        let title = stripTags(inner)
+        if title.count >= 4 { rows.append((target, title)) }
+    }
+    var seen = Set<String>(); var out: [Item] = []
+    for row in rows {
+        if seen.contains(row.target) { continue }
+        seen.insert(row.target)
+        let host = URL(string: row.target)?.host ?? ""
+        let src = sourceName(forHost: host)
+        guard isRelevant(title: row.title, summary: "", query: query) else { continue }
+        if isPaid(row.title) { continue }
+        let bvid = row.target.range(of: "BV[0-9A-Za-z]+", options: .regularExpression)
+            .map { String(row.target[$0]) }
+        out.append(Item(id: "tt-" + row.target, title: row.title, source: src,
+                        subject: subject == "全部" ? guessSubject(row.title) : subject,
+                        kind: src == "B站" || src == "抖音" ? "视频讲解" : guessKind(row.title),
+                        summary: "公开免费 · 来源 \(src)，点击预览或打开原文",
+                        url: row.target, year: guessYear(row.title), province: nil, tags: [],
+                        cover: covers[row.target], bvid: bvid))
+    }
+    return out
+}
+
+// MARK: - B站 WBI 签名搜索（带 buvid 设备标识，封面+标题+UP主+时长）
+struct BiliResp: Decodable { struct D: Decodable { var result: [V]? }; struct V: Decodable {
+    var title: String?; var pic: String?; var bvid: String?; var author: String?
+    var duration: String?; var play: Int?; var description: String?
+}; var data: D? }
+struct BiliSpi: Decodable { struct D: Decodable { var b_3: String; var b_4: String }; var data: D? }
+struct BiliNav: Decodable { struct D: Decodable { struct W: Decodable { var img_url: String; var sub_url: String }
+    var wbi_img: W }; var data: D? }
+
+func biliSignedItems(keyword: String, subject: String, query: String) async -> [Item] {
+    let headers = ["User-Agent": webUA, "Referer": "https://search.bilibili.com/"]
+    func get(_ u: URL, cookie: String? = nil) async -> Data? {
+        var req = URLRequest(url: u, timeoutInterval: 15)
+        for (k, v) in headers { req.setValue(v, forHTTPHeaderField: k) }
+        if let cookie { req.setValue(cookie, forHTTPHeaderField: "Cookie") }
+        return try? await URLSession.shared.data(for: req).0
+    }
+    guard let spiData = await get(URL(string: "https://api.bilibili.com/x/frontend/finger/spi")!),
+          let spi = try? JSONDecoder().decode(BiliSpi.self, from: spiData), let sd = spi.data else { return [] }
+    let cookie = "buvid3=\(sd.b_3); buvid4=\(sd.b_4)"
+    guard let navData = await get(URL(string: "https://api.bilibili.com/x/web-interface/nav")!, cookie: cookie),
+          let nav = try? JSONDecoder().decode(BiliNav.self, from: navData), let nd = nav.data else { return [] }
+    func key(_ u: String) -> String { String(u.split(separator: "/").last?.split(separator: ".").first ?? "") }
+    let raw = key(nd.wbi_img.img_url) + key(nd.wbi_img.sub_url)
+    let tab = [46,47,18,2,53,8,23,32,15,35,10,31,58,3,45,35,27,43,5,49,33,9,42,19,29,28,14,39,12,38,41,13,37,48,7,16,24,55,40,61,26,17,0,1,60,51,30,4,22,25,54,21,56,59,6,63,57,62,11,36,20,34,44,52]
+    let chars = Array(raw)
+    guard chars.count > 63 else { return [] }
+    let mixin = String(tab.map { chars[$0] }.prefix(32))
+    var params: [(String, String)] = [("keyword", keyword), ("order", "totalrank"), ("page", "1"),
+                                      ("search_type", "video"), ("wts", String(Int(Date().timeIntervalSince1970)))]
+    let qs = params.map { "\($0.0)=\($0.1.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? $0.1)" }
+        .joined(separator: "&")
+    let rid = Insecure.MD5.hash(data: Data((qs + mixin).utf8)).map { String(format: "%02x", $0) }.joined()
+    params.append(("w_rid", rid))
+    var comps = URLComponents(string: "https://api.bilibili.com/x/web-interface/search/type")!
+    comps.queryItems = params.map { URLQueryItem(name: $0.0, value: $0.1) }
+    guard let url = comps.url, let data = await get(url, cookie: cookie),
+          let resp = try? JSONDecoder().decode(BiliResp.self, from: data),
+          let vids = resp.data?.result else { return [] }
+    return vids.compactMap { v in
+        guard let bvid = v.bvid, let rawTitle = v.title else { return nil }
+        let title = stripTags(rawTitle)
+        let desc = v.description ?? ""
+        guard isRelevant(title: title, summary: desc, query: query) else { return nil }
+        if isPaid(title + desc) || title.contains("充电专属") { return nil }
+        var pic = v.pic ?? ""
+        if pic.hasPrefix("//") { pic = "https:" + pic }
+        return Item(id: "bili-" + bvid, title: title, source: "B站",
+                    subject: subject == "全部" ? guessSubject(title) : subject,
+                    kind: "视频讲解",
+                    summary: "\(v.author ?? "") · 时长 \(v.duration ?? "") · 播放 \(v.play ?? 0)\n\(desc)",
+                    url: "https://www.bilibili.com/video/\(bvid)",
+                    year: guessYear(title), province: nil, tags: ["B站视频"],
+                    cover: pic.isEmpty ? nil : pic, bvid: bvid)
+    }
 }
 
 extension Store {
@@ -74,84 +218,68 @@ extension Store {
         addHistory(q)
         sourceStatus = [:]
         var all: [Item] = []
-        // 本地库一路
+        // 本地库一路（同样过相关性）
         let local = localSearch(q: q, subject: subject)
+            .filter { isRelevant(title: $0.title, summary: $0.summary, query: q) }
         all += local
         sourceStatus["StudyBot本地库"] = "\(local.count) 条"
         results = all
-        // 全网公开聚合：按来源并行
-        let base = subject == "全部" ? q : "\(subject) \(q)"
-        let suffix = mode == 0 ? " 高考题" : " 试卷"
-        await withTaskGroup(of: (String, [Item]).self) { group in
-            for def in sourceDefs where enabledSources.contains(def.name) {
+        let subjPrefix = subject == "全部" ? "" : subject + " "
+        // 1) 头条聚合多查询变体：真实相关结果，来源按域名标注
+        let variants = mode == 1
+            ? ["\(subjPrefix)\(q) 试卷", "\(q)"]
+            : ["\(subjPrefix)\(q) 高考", "\(q) 试题", "\(q)"]
+        await withTaskGroup(of: [Item].self) { group in
+            for v in variants {
                 let subj = subject
-                group.addTask {
-                    if def.name == "B站" {
-                        let items = await fetchBilibili(keyword: base, subject: subj)
-                        return (def.name, items)
-                    }
-                    let query = def.domain.isEmpty ? base + suffix : "site:\(def.domain) \(base)"
-                    let items = await fetchBing(query: query, source: def.name, subject: subj)
-                    return (def.name, items)
-                }
+                group.addTask { await fetchToutiao(keyword: v, subject: subj, query: q) }
             }
-            for await (name, items) in group {
-                sourceStatus[name] = items.isEmpty ? "无公开命中" : "\(items.count) 条"
-                all += items
-                results = dedupe(all)
-            }
+            for await items in group { all += items; results = dedupe(all, query: q) }
         }
-        results = dedupe(all)
+        // 2) B站签名接口（封面列表）；无结果不拿无关内容冒充
+        if enabledSources.contains("B站") {
+            let bili = await biliSignedItems(keyword: subjPrefix + q, subject: subject, query: q)
+            all += bili
+            results = dedupe(all, query: q)
+        }
+        // 3) 各站原生搜索页提取（小红书/抖音/快手/知乎/贴吧/文库/微博/B站网页）
+        let webSources = ["小红书", "抖音", "快手", "知乎", "百度贴吧", "百度文库", "微博", "B站"]
+            .filter { enabledSources.contains($0) }
+        for name in webSources {
+            statusText = "正在嗅探\(name)站内搜索…"
+            let items = await WebSiteSearch.shared.search(source: name, keyword: q, subject: subject)
+            all += items
+            results = dedupe(all, query: q)
+        }
+        // 按启用来源过滤 + 状态统计（真实计数）
+        let enabled = enabledSources
+        results = dedupe(all, query: q).filter { it in
+            it.isLocal || enabled.contains(it.source) || it.source == "公开网页" && enabled.contains("公开网页")
+                || (it.source == "今日头条" || it.source == "学科网") && enabled.contains("公开网页")
+        }
+        for def in sourceDefs {
+            let n = results.filter { $0.source == def.name }.count
+            sourceStatus[def.name] = n == 0 ? "无公开命中" : "\(n) 条"
+        }
         searching = false
-        statusText = results.isEmpty ? "没有公开免费命中，换个关键词试试（付费内容已自动过滤）" : "共 \(results.count) 条公开免费结果，付费内容已自动过滤不显示"
+        statusText = results.isEmpty
+            ? "没有相关公开免费命中，换个关键词试试（付费与无关内容已自动过滤）"
+            : "共 \(results.count) 条相关公开免费结果，付费与无关内容已自动过滤不显示"
     }
 
-    func dedupe(_ items: [Item]) -> [Item] {
+    func dedupe(_ items: [Item], query: String) -> [Item] {
         var seen = Set<String>(); var out: [Item] = []
         for it in items {
             let key = it.url.lowercased()
             if seen.contains(key) { continue }
             seen.insert(key); out.append(it)
         }
-        return out.sorted { ($0.isLocal ? 0 : 1) < ($1.isLocal ? 0 : 1) }
-    }
-}
-
-
-struct BiliResp: Decodable { struct D: Decodable { var result: [V]? }; struct V: Decodable {
-    var title: String?; var pic: String?; var bvid: String?; var author: String?
-    var duration: String?; var play: Int?; var description: String?
-}; var data: D? }
-
-func fetchBilibili(keyword: String, subject: String) async -> [Item] {
-    var comps = URLComponents(string: "https://api.bilibili.com/x/web-interface/search/type")!
-    comps.queryItems = [URLQueryItem(name: "search_type", value: "video"),
-                        URLQueryItem(name: "keyword", value: keyword),
-                        URLQueryItem(name: "page", value: "1"),
-                        URLQueryItem(name: "order", value: "totalrank")]
-    guard let url = comps.url else { return [] }
-    var req = URLRequest(url: url, timeoutInterval: 15)
-    req.setValue("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15", forHTTPHeaderField: "User-Agent")
-    req.setValue("https://www.bilibili.com", forHTTPHeaderField: "Referer")
-    if let (data, _) = try? await URLSession.shared.data(for: req),
-       let resp = try? JSONDecoder().decode(BiliResp.self, from: data),
-       let vids = resp.data?.result, !vids.isEmpty {
-        return vids.compactMap { v in
-            guard let bvid = v.bvid, let raw = v.title else { return nil }
-            let title = stripTags(raw)
-            let desc = v.description ?? ""
-            if isPaid(title + desc) || title.contains("充电专属") { return nil }
-            var pic = v.pic ?? ""
-            if pic.hasPrefix("//") { pic = "https:" + pic }
-            return Item(id: "bili-" + bvid, title: title, source: "B站",
-                        subject: subject == "全部" ? guessSubject(title) : subject,
-                        kind: "视频讲解",
-                        summary: "\(v.author ?? "") · 时长 \(v.duration ?? "") · 播放 \(v.play ?? 0)\n\(desc)",
-                        url: "https://www.bilibili.com/video/\(bvid)",
-                        year: guessYear(title), province: nil, tags: ["B站视频"],
-                        cover: pic.isEmpty ? nil : pic, bvid: bvid)
+        return out.sorted {
+            let a = ($0.isLocal ? 100 : 0) + relevanceScore(title: $0.title, summary: $0.summary, query: query)
+                + ($0.cover != nil ? 2 : 0)
+            let b = ($1.isLocal ? 100 : 0) + relevanceScore(title: $1.title, summary: $1.summary, query: query)
+                + ($1.cover != nil ? 2 : 0)
+            return a > b
         }
     }
-    // 公开接口被限流时回落公开索引
-    return await fetchBing(query: "site:bilibili.com/video \(keyword)", source: "B站", subject: subject)
 }

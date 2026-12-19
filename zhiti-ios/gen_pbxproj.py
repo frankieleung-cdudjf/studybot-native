@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))  # ios/
 APP = os.path.join(ROOT, "ZhiTiBot")
 RES = os.path.join(APP, "Resources")
 
-SWIFT_FILES = ["ZhiTiBotApp.swift","Models.swift","SearchEngine.swift","Views.swift","Browser.swift"]
+SWIFT_FILES = ["ZhiTiBotApp.swift","Models.swift","SearchEngine.swift","Views.swift","Browser.swift","WebSiteSearch.swift"]
 TOP_JSON = ["papers-index.json"]
 FOLDER_REFS = []
 
@@ -269,12 +269,12 @@ proj_common = {
     "CLANG_ENABLE_OBJC_ARC": "YES",
     "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
     "COPY_PHASE_STRIP": "NO",
-    "CURRENT_PROJECT_VERSION": "3",
+    "CURRENT_PROJECT_VERSION": "4",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
     "IPHONEOS_DEPLOYMENT_TARGET": "17.0",
     "LOCALIZATION_PREFS": '""',
-    "MARKETING_VERSION": "1.2.0",
+    "MARKETING_VERSION": "1.3.0",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.zhiti",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',
     "SWIFT_EMBED_LIBRARIES_WITH_INSTALL": "YES",
