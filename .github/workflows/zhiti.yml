@@ -1,7 +1,7 @@
 name: ZhiTiBot iOS Build
 on:
   push:
-    branches: [zhiti-engine-bot-1219]
+    branches: [zhiti-super-1219, zhiti-engine-bot-1219]
     paths: ["zhiti-ios/**", ".github/workflows/zhiti.yml"]
   workflow_dispatch:
 permissions:
@@ -25,6 +25,11 @@ jobs:
           /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" Payload/ZhiTiBot.app/Info.plist
           /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" Payload/ZhiTiBot.app/Info.plist
           ls Payload/ZhiTiBot.app/papers-index.json
+          ls Payload/ZhiTiBot.app/offline-manifest.json
+          echo "offline PDFs: $(ls Payload/ZhiTiBot.app/offline-papers | wc -l)"
+          du -sh Payload/ZhiTiBot.app/offline-papers
+          SIZE=$(stat -f%z ZhiTiBot.ipa); echo "IPA bytes: $SIZE"
+          test "$SIZE" -ge 50000000
       - name: Simulator screenshots
         continue-on-error: true
         run: |

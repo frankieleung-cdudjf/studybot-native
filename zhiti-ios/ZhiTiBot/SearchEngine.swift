@@ -130,7 +130,7 @@ func parseToutiao(_ html: String, subject: String, query: String) -> [Item] {
             if src.hasPrefix("//") { src = "https:" + src }
             if covers[target] == nil { covers[target] = src }
         }
-        let title = stripTags(inner)
+        let title = cleanText(stripTags(inner))
         if title.count >= 4 { rows.append((target, title)) }
     }
     var seen = Set<String>(); var out: [Item] = []
@@ -146,7 +146,7 @@ func parseToutiao(_ html: String, subject: String, query: String) -> [Item] {
         out.append(Item(id: "tt-" + row.target, title: row.title, source: src,
                         subject: subject == "全部" ? guessSubject(row.title) : subject,
                         kind: src == "B站" || src == "抖音" ? "视频讲解" : guessKind(row.title),
-                        summary: "公开免费 · 来源 \(src)，点击预览或打开原文",
+                        summary: src,
                         url: row.target, year: guessYear(row.title), province: nil, tags: [],
                         cover: covers[row.target], bvid: bvid))
     }
@@ -194,8 +194,8 @@ func biliSignedItems(keyword: String, subject: String, query: String) async -> [
           let vids = resp.data?.result else { return [] }
     return vids.compactMap { v in
         guard let bvid = v.bvid, let rawTitle = v.title else { return nil }
-        let title = stripTags(rawTitle)
-        let desc = v.description ?? ""
+        let title = cleanText(stripTags(rawTitle))
+        let desc = cleanText(v.description ?? "")
         guard isRelevant(title: title, summary: desc, query: query) else { return nil }
         if isPaid(title + desc) || title.contains("充电专属") { return nil }
         var pic = v.pic ?? ""
@@ -203,7 +203,8 @@ func biliSignedItems(keyword: String, subject: String, query: String) async -> [
         return Item(id: "bili-" + bvid, title: title, source: "B站",
                     subject: subject == "全部" ? guessSubject(title) : subject,
                     kind: "视频讲解",
-                    summary: "\(v.author ?? "") · 时长 \(v.duration ?? "") · 播放 \(v.play ?? 0)\n\(desc)",
+                    summary: [v.author ?? "", v.duration ?? "", (v.play ?? 0) > 0 ? "播放 \(v.play ?? 0)" : ""]
+                        .filter { !$0.isEmpty }.joined(separator: " · "),
                     url: "https://www.bilibili.com/video/\(bvid)",
                     year: guessYear(title), province: nil, tags: ["B站视频"],
                     cover: pic.isEmpty ? nil : pic, bvid: bvid)
@@ -214,15 +215,15 @@ extension Store {
     func runSearch() async {
         let q = query.trimmingCharacters(in: .whitespaces)
         guard !q.isEmpty else { return }
-        searching = true; statusText = "正在嗅探公开免费来源，付费内容自动过滤…"
+        searching = true; statusText = "正在嗅探…"
         addHistory(q)
         sourceStatus = [:]
         var all: [Item] = []
         // 本地库一路（同样过相关性）
-        let local = localSearch(q: q, subject: subject)
+        let local = (offlineSearch(q: q, subject: subject) + localSearch(q: q, subject: subject))
             .filter { isRelevant(title: $0.title, summary: $0.summary, query: q) }
         all += local
-        sourceStatus["StudyBot本地库"] = "\(local.count) 条"
+        sourceStatus["本地库"] = "\(local.count) 条"
         results = all
         let subjPrefix = subject == "全部" ? "" : subject + " "
         // 1) 头条聚合多查询变体：真实相关结果，来源按域名标注
@@ -246,7 +247,7 @@ extension Store {
         let webSources = ["小红书", "抖音", "快手", "知乎", "百度贴吧", "百度文库", "微博", "B站"]
             .filter { enabledSources.contains($0) }
         for name in webSources {
-            statusText = "正在嗅探\(name)站内搜索…"
+            statusText = "正在嗅探\(name)…"
             let items = await WebSiteSearch.shared.search(source: name, keyword: q, subject: subject)
             all += items
             results = dedupe(all, query: q)
@@ -259,12 +260,10 @@ extension Store {
         }
         for def in sourceDefs {
             let n = results.filter { $0.source == def.name }.count
-            sourceStatus[def.name] = n == 0 ? "无公开命中" : "\(n) 条"
+            sourceStatus[def.name] = "\(n) 条"
         }
         searching = false
-        statusText = results.isEmpty
-            ? "没有相关公开免费命中，换个关键词试试（付费与无关内容已自动过滤）"
-            : "共 \(results.count) 条相关公开免费结果，付费与无关内容已自动过滤不显示"
+        statusText = results.isEmpty ? "无相关命中" : "共 \(results.count) 条"
     }
 
     func dedupe(_ items: [Item], query: String) -> [Item] {

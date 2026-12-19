@@ -28,10 +28,12 @@ struct ItemRow: View {
                 }.frame(width: 52, height: 52)
             }
             VStack(alignment: .leading, spacing: 5) {
-                Text(item.title).font(.subheadline).fontWeight(.semibold).lineLimit(2)
-                Text(item.summary).font(.caption).foregroundColor(.secondary).lineLimit(2)
+                Text(cleanText(item.title)).font(.subheadline).fontWeight(.semibold).lineLimit(2)
+                if !item.summary.isEmpty && item.summary != item.source {
+                    Text(cleanText(item.summary)).font(.caption).foregroundColor(.secondary).lineLimit(2)
+                }
                 HStack(spacing: 6) {
-                    badge(item.source, .blue); badge(item.subject, subjectColors[item.subject] ?? .gray); badge(item.kind, .orange); badge("公开免费", .green)
+                    badge(item.source, .blue); badge(item.subject, subjectColors[item.subject] ?? .gray); badge(item.kind, .orange)
                     Spacer()
                     Button { store.toggleFav(item) } label: {
                         Image(systemName: store.isFav(item) ? "star.fill" : "star").foregroundColor(.yellow)
@@ -53,39 +55,41 @@ struct DetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                Text(item.title).font(.title3).fontWeight(.bold)
+                Text(cleanText(item.title)).font(.title3).fontWeight(.bold)
                 HStack(spacing: 6) {
                     Text(item.source).badgeStyle(.blue); Text(item.subject).badgeStyle(.purple)
-                    Text(item.kind).badgeStyle(.orange); Text("公开免费").badgeStyle(.green)
+                    Text(item.kind).badgeStyle(.orange)
                 }
                 if let cover = item.cover, let cu = URL(string: cover) {
                     AsyncImage(url: cu) { img in img.resizable().scaledToFit() } placeholder: { ProgressView() }
                         .clipShape(RoundedRectangle(cornerRadius: 16))
                 }
                 if item.source == "B站" {
-                    NavigationLink { BiliPlayerView(item: item) } label: {
-                        Label("播放视频（\(store.biliPlayerMode)）", systemImage: "play.tv.fill").frame(maxWidth: .infinity)
+                    NavigationLink { NativePlayerView(item: item) } label: {
+                        Label("播放", systemImage: "play.tv.fill").frame(maxWidth: .infinity)
                     }.buttonStyle(.borderedProminent)
                 }
-                if item.isPDF, let url = URL(string: item.url) {
+                if let local = store.offlineURL(item) {
+                    PDFPreview(url: local).frame(height: 560).clipShape(RoundedRectangle(cornerRadius: 16))
+                } else if item.isPDF, let url = URL(string: item.url) {
                     PDFPreview(url: url).frame(height: 480).clipShape(RoundedRectangle(cornerRadius: 16))
                 } else if item.isImage, let url = URL(string: item.url) {
                     AsyncImage(url: url) { img in img.resizable().scaledToFit() } placeholder: { ProgressView() }
                         .clipShape(RoundedRectangle(cornerRadius: 16))
                 }
-                Card { VStack(alignment: .leading, spacing: 8) {
-                    Text("摘要").fontWeight(.semibold)
-                    Text(item.summary).foregroundColor(.secondary)
-                    Text("来源：\(item.source) · 付费内容已自动过滤，本条为公开免费").font(.caption).foregroundColor(.secondary)
-                } }
+                if !item.summary.isEmpty && item.summary != item.source {
+                    Text(cleanText(item.summary)).foregroundColor(.secondary)
+                }
                 VStack(spacing: 10) {
-                    NavigationLink { BrowserView(item: item) } label: {
-                        Label("打开原文 · 悬浮解析下载", systemImage: "safari").frame(maxWidth: .infinity)
-                    }.buttonStyle(.borderedProminent)
+                    if !item.isOffline {
+                        NavigationLink { BrowserView(item: item) } label: {
+                            Label("打开原文", systemImage: "safari").frame(maxWidth: .infinity)
+                        }.buttonStyle(.borderedProminent)
+                    }
                     HStack(spacing: 10) {
                         Button { Task { await store.download(item) } } label: { Label("下载", systemImage: "arrow.down.circle").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
                         Button { store.toggleFav(item) } label: { Label(store.isFav(item) ? "已收藏" : "收藏", systemImage: "star").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
-                        Button { if let u = URL(string: item.url) { shareURLs = [u] } } label: { Label("分享", systemImage: "square.and.arrow.up").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
+                        Button { if let local = store.offlineURL(item) { shareURLs = [local] } else if let u = URL(string: item.url) { shareURLs = [u] } } label: { Label("分享", systemImage: "square.and.arrow.up").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
                     }
                 }
             }.padding().padding(.bottom, 92)
@@ -110,10 +114,9 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 18) {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("智题引擎Bot").font(.largeTitle).fontWeight(.bold)
-                        Text("五科真题 · 模拟 · 试卷，全网公开免费嗅探，付费自动过滤").foregroundColor(.secondary).font(.subheadline)
                     }
                     Button { store.tab = 1 } label: {
-                        HStack { Image(systemName: "magnifyingglass"); Text("输知识点 / 帖子名 / 文件名，如「导数隐零点」").foregroundColor(.secondary); Spacer() }
+                        HStack { Image(systemName: "magnifyingglass"); Text("知识点 / 帖子名 / 文件名").foregroundColor(.secondary); Spacer() }
                             .padding(14).background(Capsule().fill(Color(.secondarySystemGroupedBackground)))
                     }.buttonStyle(.plain)
                     HStack(spacing: 10) {
@@ -148,11 +151,20 @@ struct HomeView: View {
                             FlowChips(items: Array(store.history.prefix(8))) { p in store.query = p; store.tab = 1; Task { await store.runSearch() } }
                         } }
                     }
-                    Text("本地库已联动：\(store.localPapers.count) 份试卷/答案索引，离线可搜可下载").font(.caption).foregroundColor(.secondary)
+                    HStack(spacing: 10) {
+                        statCard("离线真题", "\(store.offlinePapers.count) 份")
+                        statCard("试卷索引", "\(store.localPapers.count) 份")
+                        statCard("收藏", "\(store.favorites.count)")
+                    }
                 }.padding().padding(.bottom, 92)
             }
             .navigationTitle("首页").navigationBarTitleDisplayMode(.inline)
         }
+    }
+    func statCard(_ t: String, _ v: String) -> some View {
+        VStack(spacing: 4) { Text(v).font(.headline); Text(t).font(.caption).foregroundColor(.secondary) }
+            .frame(maxWidth: .infinity).padding(.vertical, 14)
+            .background(RoundedRectangle(cornerRadius: 18).fill(Color(.secondarySystemGroupedBackground)))
     }
     func icon(_ s: String) -> String { ["数学": "function", "英语": "character.book.closed", "物理": "atom", "化学": "flask", "生物": "leaf"][s] ?? "book" }
     func quick(_ t: String, _ i: String, _ a: @escaping () -> Void) -> some View {
@@ -187,7 +199,6 @@ struct SearchView: View {
                 }.pickerStyle(.segmented).padding(.horizontal)
                 if store.mode == 2 {
                     Card { VStack(spacing: 12) {
-                        Text("拍照或选图，识别题目文字后搜同款/变式").foregroundColor(.secondary).font(.subheadline)
                         HStack(spacing: 12) {
                             PhotosPicker(selection: $photoItem, matching: .images) { Label("相册选图", systemImage: "photo") }.buttonStyle(.borderedProminent)
                             Button { showCamera = true } label: { Label("拍照", systemImage: "camera") }.buttonStyle(.bordered)
@@ -197,7 +208,7 @@ struct SearchView: View {
                 } else {
                     HStack(spacing: 8) {
                         HStack { Image(systemName: "magnifyingglass").foregroundColor(.secondary)
-                            TextField(store.mode == 0 ? "知识点，如 隐零点 / 电动势" : "帖子或文件名，如 高三物理模拟卷 pdf", text: $store.query)
+                            TextField(store.mode == 0 ? "知识点" : "帖子或文件名", text: $store.query)
                                 .submitLabel(.search).onSubmit { Task { await store.runSearch() } }
                         }.padding(12).background(Capsule().fill(Color(.secondarySystemGroupedBackground)))
                         Button("嗅探") { Task { await store.runSearch() } }.buttonStyle(.borderedProminent).disabled(store.searching)
@@ -278,7 +289,8 @@ struct PapersView: View {
     @State var subject = "数学"
     @State var kind = "全部"
     var filtered: [Item] {
-        store.localSearch(q: "", subject: subject).filter { kind == "全部" || $0.kind == kind }
+        (store.offlineSearch(q: "", subject: subject) + store.localSearch(q: "", subject: subject))
+            .filter { kind == "全部" || $0.kind == kind }
     }
     var body: some View {
         NavigationStack {
@@ -287,7 +299,7 @@ struct PapersView: View {
                     .pickerStyle(.segmented).padding(.horizontal)
                 Picker("", selection: $kind) { Text("全部").tag("全部"); Text("试卷").tag("真题试卷"); Text("答案解析").tag("答案解析") }
                     .pickerStyle(.segmented).padding(.horizontal)
-                Text("\(subject)共 \(filtered.count) 份（试卷与答案分开，公开免费）").font(.caption).foregroundColor(.secondary)
+                Text("\(subject) · \(filtered.count) 份").font(.caption).foregroundColor(.secondary)
                 List(filtered) { item in NavigationLink { DetailView(item: item) } label: { ItemRow(item: item) } }
                     .listStyle(.plain).padding(.bottom, 84)
             }.navigationTitle("试卷库").navigationBarTitleDisplayMode(.inline)
@@ -303,8 +315,8 @@ struct FavoritesView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("收藏（\(store.favorites.count)）· 多选组卷，答案放末尾") {
-                    if store.favorites.isEmpty { Text("还没有收藏，去搜索页点星标收藏题目/试卷").foregroundColor(.secondary) }
+                Section("收藏（\(store.favorites.count)）") {
+                    if store.favorites.isEmpty { Text("暂无收藏").foregroundColor(.secondary) }
                     ForEach(store.favorites) { item in
                         HStack {
                             Image(systemName: selected.contains(item.id) ? "checkmark.circle.fill" : "circle")
@@ -317,11 +329,20 @@ struct FavoritesView: View {
                         Button("生成组卷PDF") { compose() }.buttonStyle(.borderedProminent).disabled(selected.isEmpty) }
                 }
                 Section("下载管理（\(store.downloads.count)）") {
-                    if store.downloads.isEmpty { Text("暂无下载，详情页或悬浮解析可一键下载打包").foregroundColor(.secondary) }
+                    if store.downloads.isEmpty { Text("暂无下载").foregroundColor(.secondary) }
                     ForEach(store.downloads, id: \.self) { url in
-                        HStack { Image(systemName: url.pathExtension == "pdf" ? "doc.richtext" : "doc").foregroundColor(.red)
-                            VStack(alignment: .leading) { Text(url.lastPathComponent).lineLimit(1); Text(sizeText(url)).font(.caption).foregroundColor(.secondary) }
+                        HStack { Image(systemName: downloadIcon(url)).foregroundColor(.red)
+                            VStack(alignment: .leading) { Text(cleanText(url.lastPathComponent)).lineLimit(1); Text(sizeText(url)).font(.caption).foregroundColor(.secondary) }
                             Spacer()
+                            if isVideoFile(url) {
+                                NavigationLink {
+                                    NativePlayerView(item: Item(id: url.path, title: url.deletingPathExtension().lastPathComponent,
+                                                                source: "下载", subject: "综合", kind: "视频",
+                                                                summary: "", url: url.absoluteString,
+                                                                year: nil, province: nil, tags: []),
+                                                     directURL: url)
+                                } label: { Image(systemName: "play.circle.fill").font(.title3) }
+                            }
                             Button { shareURLs = [url] } label: { Image(systemName: "square.and.arrow.up") }
                         }
                     }.onDelete { idx in idx.forEach { try? FileManager.default.removeItem(at: store.downloads[$0]) }; store.refreshDownloads() }
@@ -330,6 +351,14 @@ struct FavoritesView: View {
             .navigationTitle("收藏").navigationBarTitleDisplayMode(.inline)
             .sheet(isPresented: Binding(get: { !shareURLs.isEmpty }, set: { if !$0 { shareURLs = [] } })) { ShareSheet(items: shareURLs) }
         }
+    }
+    func isVideoFile(_ url: URL) -> Bool {
+        ["mp4", "mov", "m4v", "movpkg"].contains(url.pathExtension.lowercased())
+    }
+    func downloadIcon(_ url: URL) -> String {
+        if isVideoFile(url) { return "play.rectangle.fill" }
+        if ["jpg", "jpeg", "png", "webp"].contains(url.pathExtension.lowercased()) { return "photo" }
+        return "doc.richtext"
     }
     func sizeText(_ url: URL) -> String {
         let s = (try? FileManager.default.attributesOfItem(atPath: url.path)[.size] as? Int) ?? 0
@@ -340,7 +369,7 @@ struct FavoritesView: View {
         let data = makeComposePDF(items: items, title: composeTitle)
         let dest = store.downloadDir.appendingPathComponent(store.sanitize(composeTitle) + ".pdf")
         try? data.write(to: dest); store.refreshDownloads(); shareURLs = [dest]
-        store.toast = "组卷 PDF 已生成，答案在末尾"
+        store.toast = "组卷已生成"
     }
 }
 
@@ -361,29 +390,21 @@ struct MineView: View {
                         Text("内置浏览器").tag("内置浏览器")
                     }.pickerStyle(.segmented)
                     .onChange(of: store.biliPlayerMode) { _, v in UserDefaults.standard.set(v, forKey: "biliPlayerMode") }
-                    NavigationLink { BiliLoginView() } label: { Label("登录B站（长期保留，解锁720/1080）", systemImage: "person.crop.circle") }
-                    Text("自带播放器：锁定/长按倍速/滑动亮度音量/自定义倍速/清晰度/横屏全屏/后台小窗/画面尺寸；内置浏览器：打开B站原页。会员拿不到流显示无法播放。")
-                        .font(.caption).foregroundColor(.secondary)
+                    NavigationLink { BiliLoginView() } label: { Label("登录B站", systemImage: "person.crop.circle") }
                 }
-                Section("来源管理（公开免费，付费自动过滤不显示）") {
+                Section("来源") {
                     ForEach(sourceDefs) { d in
                         Toggle(isOn: Binding(get: { store.enabledSources.contains(d.name) },
                                              set: { if $0 { store.enabledSources.insert(d.name) } else { store.enabledSources.remove(d.name) } })) {
                             Label(d.name, systemImage: d.icon)
                         }
                     }
-                    Text("小红书/抖音/快手/知乎/贴吧/文库/微博只聚合公开索引，打开原文后用悬浮按钮解析公开图片/文件一键打包；不绕付费墙、不绕登录。")
-                        .font(.caption).foregroundColor(.secondary)
                 }
                 Section("数据") {
-                    Button("导出收藏 JSON 备份") { exportJSON() }
+                    Button("导出备份") { exportJSON() }
                     Button("清除搜索历史") { store.history = []; UserDefaults.standard.set([String](), forKey: "history"); store.toast = "已清除" }
-                    LabeledContent("本地库试卷索引", value: "\(store.localPapers.count) 份")
-                    LabeledContent("版本", value: "1.2.0")
-                }
-                Section("合规说明") {
-                    Text("仅整理公开免费来源并标注出处；付费内容自动嗅探过滤、不显示。下载内容版权归原作者，请勿商用传播。")
-                        .font(.caption).foregroundColor(.secondary)
+                    LabeledContent("离线真题", value: "\(store.offlinePapers.count) 份 · \(ByteCountFormatter.string(fromByteCount: Int64(store.offlineBytes), countStyle: .file))")
+                    LabeledContent("版本", value: "2.0.0")
                 }
             }.padding(.bottom, 84)
             .navigationTitle("我的").navigationBarTitleDisplayMode(.inline)

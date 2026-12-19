@@ -83,7 +83,8 @@ final class WebSiteSearch: NSObject, WKNavigationDelegate {
         webView = nil
         var out: [Item] = []
         for r in raw {
-            guard let u = r["url"], let title = r["title"] else { continue }
+            guard let u = r["url"], let rawTitle = r["title"] else { continue }
+            let title = cleanText(rawTitle)
             let host = URL(string: u)?.host ?? ""
             // 域名与来源必须一致 + 内容页路径 + 相关性，三重校验
             guard sourceName(forHost: host) == source, isContentURL(source: source, url: u) else { continue }
@@ -95,7 +96,7 @@ final class WebSiteSearch: NSObject, WKNavigationDelegate {
             out.append(Item(id: "site-" + u, title: title, source: source,
                             subject: subject == "全部" ? guessSubject(title) : subject,
                             kind: (source == "B站" || source == "抖音" || source == "快手") ? "视频讲解" : guessKind(title),
-                            summary: "公开免费 · \(source)站内搜索，点开预览或悬浮解析下载",
+                            summary: source,
                             url: u, year: guessYear(title), province: nil, tags: [],
                             cover: cover.isEmpty ? nil : cover, bvid: bvid))
             if out.count >= 20 { break }

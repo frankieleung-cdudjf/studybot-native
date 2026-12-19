@@ -1,6 +1,31 @@
 import SwiftUI
 import Foundation
 
+// 显示文本清洗：去 HTML/实体/控制符/JSON 残片，乱码不外露
+func cleanText(_ raw: String) -> String {
+    var t = raw
+    t = t.replacingOccurrences(of: "<[^>]+>", with: " ", options: .regularExpression)
+    let ents = ["&amp;":"&","&lt;":"<","&gt;":">","&quot;":"\"","&#39;":"'","&nbsp;":" ",
+                "&middot;":"·","&hellip;":"…","&mdash;":"—","\\u003c":"<","\\u003e":">","\\u0026":"&"]
+    for (k,v) in ents { t = t.replacingOccurrences(of: k, with: v) }
+    t = t.replacingOccurrences(of: "&#\\d+;", with: " ", options: .regularExpression)
+    t = String(t.unicodeScalars.filter { !CharacterSet.controlCharacters.contains($0) || $0 == "\n" })
+    t = t.replacingOccurrences(of: "[\\[\\]{}]", with: " ", options: .regularExpression)
+    t = t.replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
+    return t.trimmingCharacters(in: .whitespacesAndNewlines)
+}
+
+struct OfflinePaper: Decodable, Identifiable {
+    var id: String
+    var filename: String
+    var title: String
+    var subject: String
+    var kind: String
+    var year: Int?
+    var province: String?
+    var bytes: Int
+}
+
 struct Item: Identifiable, Codable, Hashable {
     var id: String
     var title: String
@@ -14,7 +39,8 @@ struct Item: Identifiable, Codable, Hashable {
     var tags: [String]
     var cover: String? = nil
     var bvid: String? = nil
-    var isLocal: Bool { source == "StudyBot本地库" }
+    var isLocal: Bool { source == "StudyBot本地库" || source == "离线真题库" }
+    var isOffline: Bool { source == "离线真题库" }
     var isPDF: Bool { url.lowercased().contains(".pdf") }
     var isImage: Bool {
         let u = url.lowercased()
@@ -91,6 +117,8 @@ final class Store: ObservableObject {
     @Published var biliPlayerMode: String = UserDefaults.standard.string(forKey: "biliPlayerMode") ?? "自带播放器"
     @Published var toast = ""
     var localPapers: [LocalPaper] = []
+    var offlinePapers: [OfflinePaper] = []
+    var offlineBytes: Int { offlinePapers.reduce(0) { $0 + $1.bytes } }
 
     init() {
         loadLocal()
@@ -104,10 +132,32 @@ final class Store: ObservableObject {
     }
 
     func loadLocal() {
-        guard let url = Bundle.main.url(forResource: "papers-index", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let v = try? JSONDecoder().decode([LocalPaper].self, from: data) else { return }
-        localPapers = v
+        if let url = Bundle.main.url(forResource: "papers-index", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let v = try? JSONDecoder().decode([LocalPaper].self, from: data) { localPapers = v }
+        if let url = Bundle.main.url(forResource: "offline-manifest", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let v = try? JSONDecoder().decode([OfflinePaper].self, from: data) { offlinePapers = v }
+    }
+
+    func offlineURL(_ item: Item) -> URL? {
+        guard item.isOffline else { return nil }
+        return Bundle.main.url(forResource: item.id, withExtension: "pdf", subdirectory: "offline-papers")
+    }
+
+    func offlineSearch(q: String, subject: String) -> [Item] {
+        offlinePapers.compactMap { p -> Item? in
+            if subject != "全部" && p.subject != subject { return nil }
+            let hay = "\(p.title) \(p.subject) \(p.province ?? "") \(p.year ?? 0)"
+            if !q.isEmpty && !hay.localizedCaseInsensitiveContains(q)
+                && !coreTerms(q).contains(where: { hay.contains($0) }) { return nil }
+            return Item(id: p.id, title: cleanText(p.title), source: "离线真题库",
+                        subject: p.subject,
+                        kind: p.kind == "answer" ? "答案解析" : "真题试卷",
+                        summary: "\(p.year ?? 0) · \(p.province ?? "") · \(ByteCountFormatter.string(fromByteCount: Int64(p.bytes), countStyle: .file))",
+                        url: "offline://\(p.id).pdf", year: p.year, province: p.province,
+                        tags: ["离线"])
+        }
     }
 
     func localSearch(q: String, subject: String) -> [Item] {
@@ -120,10 +170,10 @@ final class Store: ObservableObject {
                 if !tokens.contains(where: { hay.localizedCaseInsensitiveContains($0) }) { return nil }
             }
             return Item(id: "local-" + p.id,
-                        title: p.filename.replacingOccurrences(of: ".pdf", with: ""),
+                        title: cleanText(p.filename.replacingOccurrences(of: ".pdf", with: "")),
                         source: "StudyBot本地库", subject: p.subject,
                         kind: p.kind == "answer" ? "答案解析" : "真题试卷",
-                        summary: "\(p.year ?? 0) · \(p.province ?? "") · \(p.subject) · 公开免费，可直接下载 PDF",
+                        summary: "\(p.year ?? 0) · \(p.province ?? "") · \(p.subject)",
                         url: p.link, year: p.year, province: p.province,
                         tags: [p.subject, p.province ?? "", p.kind == "answer" ? "答案" : "试卷"].filter { !$0.isEmpty })
         }
@@ -156,20 +206,27 @@ final class Store: ObservableObject {
     }
 
     func download(_ item: Item) async {
+        if let local = offlineURL(item) {
+            let dest = SniffDownloader.shared.uniqueURL(downloadDir, sanitize(item.title) + ".pdf")
+            do { try FileManager.default.copyItem(at: local, to: dest)
+                 refreshDownloads(); toast = "已下载到收藏页" }
+            catch { toast = "下载失败" }
+            return
+        }
         guard let url = URL(string: item.url) else { toast = "链接无效"; return }
         toast = "正在下载…"
         do {
             let (data, resp) = try await URLSession.shared.data(from: url)
-            if let http = resp as? HTTPURLResponse, http.statusCode >= 400 { toast = "下载失败（\(http.statusCode)），可打开原文查看"; return }
+            if let http = resp as? HTTPURLResponse, http.statusCode >= 400 { toast = "下载失败（\(http.statusCode)）"; return }
             let ext = url.pathExtension.isEmpty ? "bin" : url.pathExtension
             let name = sanitize(item.title) + "." + ext
             let dest = downloadDir.appendingPathComponent(name)
             try data.write(to: dest)
-            refreshDownloads(); toast = "已下载到收藏页下载管理"
-        } catch { toast = "下载失败：\(error.localizedDescription)" }
+            refreshDownloads(); toast = "已下载到收藏页"
+        } catch { toast = "下载失败" }
     }
 
     func sanitize(_ s: String) -> String {
-        String(s.map { "/\\:*?\"<>|".contains($0) ? "_" : $0 }).prefix(60).description
+        String(cleanText(s).map { "/\\:*?\"<>|".contains($0) ? "_" : $0 }).prefix(60).description
     }
 }
