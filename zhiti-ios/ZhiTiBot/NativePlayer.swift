@@ -2,7 +2,22 @@ import AVFoundation
 import AVKit
 import MediaPlayer
 import SwiftUI
+import UIKit
 import WebKit
+
+// MARK: - 方向锁：全屏才横屏，退出/离开强制恢复竖屏，杜绝整 App 卡横屏
+enum OrientationLock {
+    static var mask: UIInterfaceOrientationMask = .portrait
+    @MainActor static func apply(_ newMask: UIInterfaceOrientationMask) {
+        mask = newMask
+        guard let scene = UIApplication.shared.connectedScenes
+            .first(where: { $0.activationState == .foregroundActive }) as? UIWindowScene
+            ?? UIApplication.shared.connectedScenes.first as? UIWindowScene else { return }
+        scene.keyWindow?.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
+        let orientations: UIInterfaceOrientationMask = newMask == .landscape ? .landscape : .portrait
+        scene.requestGeometryUpdate(.iOS(interfaceOrientations: orientations)) { _ in }
+    }
+}
 
 // MARK: - B站真实流解析（view 取 cid，playurl 取 mp4 直链，带登录 Cookie）
 struct BiliStream {
@@ -123,6 +138,7 @@ final class NativePlayerModel: ObservableObject {
     private var timeObs: Any?
     private var statusObs: NSKeyValueObservation?
     weak var playerLayer: AVPlayerLayer?
+    var pipController: AVPictureInPictureController?
 
     func load(url: URL, headers: [String: String] = [:], title: String) {
         self.title = title
@@ -248,6 +264,7 @@ struct NativePlayerView: View {
     @State var useWeb = false
     @State var scrubbing = false
     @State var scrubValue: Double = 0
+    @State var isFullscreen = false
     @Environment(\.dismiss) var dismiss
 
     var bvid: String {
@@ -340,13 +357,56 @@ struct NativePlayerView: View {
         }
         .navigationTitle("播放").navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $showLogin) { NavigationStack { BiliLoginView() } }
+        .fullScreenCover(isPresented: $isFullscreen, onDismiss: {
+            OrientationLock.apply(.portrait)
+        }) {
+            ZStack {
+                Color.black.ignoresSafeArea()
+                PlayerLayerView(model: model, fill: fillScreen).ignoresSafeArea()
+                if danmakuOn && !model.danmaku.isEmpty { danmakuOverlay }
+                gestureLayer
+                if model.loading { ProgressView().tint(.white).scaleEffect(1.4) }
+                if !hint.isEmpty {
+                    Text(hint).font(.subheadline).fontWeight(.semibold).foregroundColor(.white)
+                        .padding(.horizontal, 14).padding(.vertical, 8)
+                        .background(Capsule().fill(Color.black.opacity(0.65)))
+                }
+                VStack {
+                    HStack {
+                        Button { exitFullscreen() } label: {
+                            Image(systemName: "arrow.down.right.and.arrow.up.left")
+                                .font(.title3).foregroundColor(.white)
+                                .padding(12).background(Circle().fill(Color.black.opacity(0.55)))
+                        }
+                        Text(cleanDisplayTitle(item.title)).font(.subheadline).fontWeight(.semibold)
+                            .foregroundColor(.white).lineLimit(1)
+                        Spacer()
+                    }.padding(.horizontal, 16).padding(.top, 10)
+                    Spacer()
+                }
+                if locked {
+                    VStack { Spacer(); HStack {
+                        Button { locked = false } label: {
+                            Image(systemName: "lock.fill").padding(12)
+                                .background(Circle().fill(Color.black.opacity(0.55))).foregroundColor(.white)
+                        }
+                        Spacer()
+                    }.padding(12) }
+                } else if showControls && model.errorText.isEmpty {
+                    controlsOverlay
+                }
+            }
+            .statusBarHidden(true)
+            .onAppear { OrientationLock.apply(.landscape) }
+        }
         .onAppear {
+            OrientationLock.apply(.portrait)
             try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .moviePlayback)
             try? AVAudioSession.sharedInstance().setActive(true)
             if store.biliPlayerMode == "内置浏览器" && directURL == nil { useWeb = true }
             Task { await start() }
         }
-        .onDisappear { model.teardown() }
+        .onDisappear { OrientationLock.apply(.portrait); model.teardown() }
     }
 
     func start() async {
@@ -438,7 +498,7 @@ struct NativePlayerView: View {
                     }
                     ctrl("goforward.15") { model.seek(to: model.current + 15) }
                     ctrl("rectangle.on.rectangle") { startPiP() }
-                    ctrl("arrow.up.left.and.arrow.down.right") { landscape() }
+                    ctrl(isFullscreen ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right") { isFullscreen ? exitFullscreen() : landscape() }
                 }
             }
             .padding(.horizontal, 14).padding(.vertical, 10)
@@ -484,10 +544,15 @@ struct NativePlayerView: View {
             showHint("小窗不可用"); return
         }
         pip.canStartPictureInPictureAutomaticallyFromInline = true
+        model.pipController = pip // 保留引用，否则小窗立刻失效
         pip.startPictureInPicture()
     }
     func landscape() {
-        guard let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene else { return }
-        scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscape)) { _ in }
+        // 真全屏：全屏层 + 横屏；退出走 exitFullscreen 恢复竖屏
+        isFullscreen = true
+    }
+    func exitFullscreen() {
+        isFullscreen = false
+        OrientationLock.apply(.portrait)
     }
 }

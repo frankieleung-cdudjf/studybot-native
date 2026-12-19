@@ -14,6 +14,7 @@
 		ABDE128AAB3A361937C9A105 = {isa = PBXBuildFile; fileRef = 1660E2370E1C29FDE77F471B; };
 		00F9CD4B063CED81440E0156 = {isa = PBXBuildFile; fileRef = C20BEA2149D2C1505BBA1D0F; };
 		1C2051BC2EC9EAC0772DED14 = {isa = PBXBuildFile; fileRef = 9B16A0741DB1A8103793AA4F; };
+		EF0D7AA037BC8B983C1C83FC = {isa = PBXBuildFile; fileRef = 737873D5A94EDE7480CA35D2; };
 		40551C51F01384787B3F0B9F = {isa = PBXBuildFile; fileRef = D4246BD4739522C8A3136C00; };
 		222F0DBFFE5EB23DCD3FD16F = {isa = PBXBuildFile; fileRef = 5B04B2273026590A440D27C9; };
 		7FB8C29C80A744592883590A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ZhiTiBotApp.swift; path = ZhiTiBotApp.swift; sourceTree = "<group>"; };
@@ -25,6 +26,7 @@
 		1660E2370E1C29FDE77F471B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NativePlayer.swift; path = NativePlayer.swift; sourceTree = "<group>"; };
 		C20BEA2149D2C1505BBA1D0F = {isa = PBXFileReference; lastKnownFileType = text.json; name = papers-index.json; path = papers-index.json; sourceTree = "<group>"; };
 		9B16A0741DB1A8103793AA4F = {isa = PBXFileReference; lastKnownFileType = text.json; name = offline-manifest.json; path = offline-manifest.json; sourceTree = "<group>"; };
+		737873D5A94EDE7480CA35D2 = {isa = PBXFileReference; lastKnownFileType = text.json; name = mock-index.json; path = mock-index.json; sourceTree = "<group>"; };
 		D4246BD4739522C8A3136C00 = {isa = PBXFileReference; lastKnownFileType = folder; name = offline-papers; path = offline-papers; sourceTree = "<group>"; };
 		1507F021100E808DBE2FAA00 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
 		5B04B2273026590A440D27C9 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -75,6 +77,7 @@
 			children = (
 				C20BEA2149D2C1505BBA1D0F,
 				9B16A0741DB1A8103793AA4F,
+				737873D5A94EDE7480CA35D2,
 				D4246BD4739522C8A3136C00,
 			);
 			name = Resources;
@@ -131,6 +134,7 @@
 			files = (
 				00F9CD4B063CED81440E0156,
 				1C2051BC2EC9EAC0772DED14,
+				EF0D7AA037BC8B983C1C83FC,
 				40551C51F01384787B3F0B9F,
 				222F0DBFFE5EB23DCD3FD16F,
 			);
@@ -160,12 +164,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 2.0.0;
+				MARKETING_VERSION = 2.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.zhiti;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -188,12 +192,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 2.0.0;
+				MARKETING_VERSION = 2.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.zhiti;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;

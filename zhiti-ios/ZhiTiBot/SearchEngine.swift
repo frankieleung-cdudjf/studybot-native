@@ -104,6 +104,14 @@ func fetchHTML(_ url: URL, referer: String? = nil) async -> String? {
     return String(data: data, encoding: .utf8)
 }
 
+// 封面校验：头像/图标/logo 不当封面，灰占位不如无封面走彩色图标
+func validCover(_ raw: String?) -> String? {
+    guard let raw, raw.hasPrefix("http") else { return nil }
+    let u = raw.lowercased()
+    if u.contains("avatar") || u.contains("/icon") || u.contains("logo") || u.contains("favicon") { return nil }
+    return raw
+}
+
 // MARK: - 头条搜索聚合（大陆可达、相关性实测好；结果按真实域名标注来源，带封面）
 func fetchToutiao(keyword: String, subject: String, query: String) async -> [Item] {
     var comps = URLComponents(string: "https://so.toutiao.com/search")!
@@ -130,7 +138,7 @@ func parseToutiao(_ html: String, subject: String, query: String) -> [Item] {
             if src.hasPrefix("//") { src = "https:" + src }
             if covers[target] == nil { covers[target] = src }
         }
-        let title = cleanText(stripTags(inner))
+        let title = cleanDisplayTitle(stripTags(inner))
         if title.count >= 4 { rows.append((target, title)) }
     }
     var seen = Set<String>(); var out: [Item] = []
@@ -140,15 +148,16 @@ func parseToutiao(_ html: String, subject: String, query: String) -> [Item] {
         let host = URL(string: row.target)?.host ?? ""
         let src = sourceName(forHost: host)
         guard isRelevant(title: row.title, summary: "", query: query) else { continue }
-        if isPaid(row.title) { continue }
+        if isPaid(row.title) || isJuniorContent(row.title) { continue }
         let bvid = row.target.range(of: "BV[0-9A-Za-z]+", options: .regularExpression)
             .map { String(row.target[$0]) }
         out.append(Item(id: "tt-" + row.target, title: row.title, source: src,
                         subject: subject == "全部" ? guessSubject(row.title) : subject,
-                        kind: src == "B站" || src == "抖音" ? "视频讲解" : guessKind(row.title),
-                        summary: src,
+                        // 视频只归 B站；小红书/抖音等一律图片/文件帖子
+                        kind: src == "B站" ? "视频讲解" : (src == "小红书" || src == "抖音" ? "图片帖子" : guessKind(row.title)),
+                        summary: "",
                         url: row.target, year: guessYear(row.title), province: nil, tags: [],
-                        cover: covers[row.target], bvid: bvid))
+                        cover: validCover(covers[row.target]), bvid: bvid))
     }
     return out
 }
@@ -197,88 +206,129 @@ func biliSignedItems(keyword: String, subject: String, query: String) async -> [
         let title = cleanText(stripTags(rawTitle))
         let desc = cleanText(v.description ?? "")
         guard isRelevant(title: title, summary: desc, query: query) else { return nil }
-        if isPaid(title + desc) || title.contains("充电专属") { return nil }
+        if isPaid(title + desc) || title.contains("充电专属") || isJuniorContent(title) { return nil }
         var pic = v.pic ?? ""
         if pic.hasPrefix("//") { pic = "https:" + pic }
         return Item(id: "bili-" + bvid, title: title, source: "B站",
                     subject: subject == "全部" ? guessSubject(title) : subject,
                     kind: "视频讲解",
-                    summary: [v.author ?? "", v.duration ?? "", (v.play ?? 0) > 0 ? "播放 \(v.play ?? 0)" : ""]
+                    summary: [v.author ?? "", v.duration ?? "",
+                              (v.play ?? 0) >= 10000 ? String(format: "%.1f万播放", Double(v.play ?? 0) / 10000.0)
+                                                     : ((v.play ?? 0) > 0 ? "\(v.play ?? 0)播放" : "")]
                         .filter { !$0.isEmpty }.joined(separator: " · "),
                     url: "https://www.bilibili.com/video/\(bvid)",
                     year: guessYear(title), province: nil, tags: ["B站视频"],
-                    cover: pic.isEmpty ? nil : pic, bvid: bvid)
+                    cover: validCover(pic.isEmpty ? nil : pic), bvid: bvid)
     }
 }
 
 extension Store {
+    // 内容类型开关过滤：图片帖子 / 文件试卷 / B站视频
+    func passesTypeSwitches(_ it: Item) -> Bool {
+        if seniorOnly && isJuniorContent(it.title) { return false }
+        if it.isVideo { return showVideos }
+        if it.kind == "图片帖子" || it.isImage { return showImages }
+        return showFiles
+    }
+
     func runSearch() async {
         let q = query.trimmingCharacters(in: .whitespaces)
-        guard !q.isEmpty else { return }
+        guard !q.isEmpty, !searching else { return }
         searching = true; statusText = "正在嗅探…"
         addHistory(q)
         sourceStatus = [:]
         var all: [Item] = []
-        // 本地库一路（同样过相关性）
-        let local = (offlineSearch(q: q, subject: subject) + localSearch(q: q, subject: subject))
-            .filter { isRelevant(title: $0.title, summary: $0.summary, query: q) }
-        all += local
-        sourceStatus["本地库"] = "\(local.count) 条"
-        results = all
+        // 1) StudyBot 本地题库（真题/模拟/离线按开关）
+        let bank = bankSearch(q: q, subject: subject)
+            .filter { isRelevant(title: $0.title, summary: $0.summary + " " + $0.tags.joined(separator: " "), query: q) }
+        all += bank
+        results = dedupe(all, query: q)
         let subjPrefix = subject == "全部" ? "" : subject + " "
-        // 1) 头条聚合多查询变体：真实相关结果，来源按域名标注
+        let seniorPrefix = seniorOnly ? "高考 " : ""
+        // 2) 主力：小红书 + 抖音站内提取（图片/文件）与 B站视频、公开网页聚合并行
+        statusText = "正在嗅探小红书 · 抖音 · B站…"
+        let mainSources = ["小红书", "抖音"].filter { enabledSources.contains($0) }
+        let wantBili = enabledSources.contains("B站") && showVideos
         let variants = mode == 1
-            ? ["\(subjPrefix)\(q) 试卷", "\(q)"]
-            : ["\(subjPrefix)\(q) 高考", "\(q) 试题", "\(q)"]
+            ? ["\(seniorPrefix)\(subjPrefix)\(q) 试卷", "\(q)"]
+            : ["\(seniorPrefix)\(subjPrefix)\(q)", "\(q) 试题", "\(q)"]
         await withTaskGroup(of: [Item].self) { group in
+            for name in mainSources {
+                let subj = subject
+                group.addTask { await WebSiteSearch.search(source: name, keyword: q, subject: subj) }
+            }
+            if wantBili {
+                let subj = subject
+                group.addTask { await biliSignedItems(keyword: seniorPrefix + subjPrefix + q, subject: subj, query: q) }
+            }
             for v in variants {
                 let subj = subject
                 group.addTask { await fetchToutiao(keyword: v, subject: subj, query: q) }
             }
             for await items in group { all += items; results = dedupe(all, query: q) }
         }
-        // 2) B站签名接口（封面列表）；无结果不拿无关内容冒充
-        if enabledSources.contains("B站") {
-            let bili = await biliSignedItems(keyword: subjPrefix + q, subject: subject, query: q)
-            all += bili
-            results = dedupe(all, query: q)
-        }
-        // 3) 各站原生搜索页提取（小红书/抖音/快手/知乎/贴吧/文库/微博/B站网页）
-        let webSources = ["小红书", "抖音", "快手", "知乎", "百度贴吧", "百度文库", "微博", "B站"]
+        // 3) 底牌站点：仅用户打开开关才搜，不拖慢主力
+        let fallback = ["快手", "知乎", "百度贴吧", "百度文库", "微博"]
             .filter { enabledSources.contains($0) }
-        for name in webSources {
-            statusText = "正在嗅探\(name)…"
-            let items = await WebSiteSearch.shared.search(source: name, keyword: q, subject: subject)
-            all += items
-            results = dedupe(all, query: q)
+        if !fallback.isEmpty {
+            statusText = "正在嗅探" + fallback.joined(separator: " · ") + "…"
+            await withTaskGroup(of: [Item].self) { group in
+                for name in fallback {
+                    let subj = subject
+                    group.addTask { await WebSiteSearch.search(source: name, keyword: q, subject: subj) }
+                }
+                for await items in group { all += items; results = dedupe(all, query: q) }
+            }
         }
-        // 按启用来源过滤 + 状态统计（真实计数）
-        let enabled = enabledSources
-        results = dedupe(all, query: q).filter { it in
-            it.isLocal || enabled.contains(it.source) || it.source == "公开网页" && enabled.contains("公开网页")
-                || (it.source == "今日头条" || it.source == "学科网") && enabled.contains("公开网页")
+        results = dedupe(all, query: q)
+        // 真实计数：只报已启用平台与题库，不再一排 0 条
+        var counts: [String: String] = [:]
+        if includeOffline { counts["离线真题"] = "\(results.filter { $0.source == "离线真题库" }.count)" }
+        if includeRealBank { counts["真题题库"] = "\(results.filter { $0.source == "StudyBot本地库" }.count)" }
+        if includeMockBank { counts["模拟题库"] = "\(results.filter { $0.source == "StudyBot模拟题库" }.count)" }
+        for def in sourceDefs where enabledSources.contains(def.name) {
+            let n = results.filter {
+                $0.source == def.name
+                    || (def.name == "公开网页" && ["公开网页", "今日头条", "学科网"].contains($0.source))
+            }.count
+            counts[def.name] = "\(n)"
         }
-        for def in sourceDefs {
-            let n = results.filter { $0.source == def.name }.count
-            sourceStatus[def.name] = "\(n) 条"
-        }
+        sourceStatus = counts
         searching = false
-        statusText = results.isEmpty ? "无相关命中" : "共 \(results.count) 条"
+        statusText = results.isEmpty ? "无相关命中，试试打开更多平台开关" : "共 \(results.count) 条"
     }
 
     func dedupe(_ items: [Item], query: String) -> [Item] {
         var seen = Set<String>(); var out: [Item] = []
         for it in items {
+            // 平台开关 + 内容类型 + 学段三重过滤
+            if !it.isLocal {
+                let platformOn = enabledSources.contains(it.source)
+                    || (["公开网页", "今日头条", "学科网"].contains(it.source) && enabledSources.contains("公开网页"))
+                if !platformOn { continue }
+            }
+            if !passesTypeSwitches(it) { continue }
             let key = it.url.lowercased()
             if seen.contains(key) { continue }
             seen.insert(key); out.append(it)
         }
+        // 排序：小红书/抖音主力 → 本地题库 → B站视频 → 公开网页 → 底牌；同层看相关性与封面
+        func tier(_ it: Item) -> Int {
+            switch it.source {
+            case "小红书", "抖音": return 0
+            case "离线真题库", "StudyBot本地库", "StudyBot模拟题库": return 1
+            case "B站": return 2
+            case "公开网页", "今日头条", "学科网": return 3
+            default: return 4
+            }
+        }
         return out.sorted {
-            let a = ($0.isLocal ? 100 : 0) + relevanceScore(title: $0.title, summary: $0.summary, query: query)
-                + ($0.cover != nil ? 2 : 0)
-            let b = ($1.isLocal ? 100 : 0) + relevanceScore(title: $1.title, summary: $1.summary, query: query)
-                + ($1.cover != nil ? 2 : 0)
-            return a > b
+            let ta = tier($0), tb = tier($1)
+            if ta != tb { return ta < tb }
+            let a = relevanceScore(title: $0.title, summary: $0.summary, query: query) + ($0.cover != nil ? 2 : 0)
+            let b = relevanceScore(title: $1.title, summary: $1.summary, query: query) + ($1.cover != nil ? 2 : 0)
+            if a != b { return a > b }
+            return $0.title < $1.title
         }
     }
 }

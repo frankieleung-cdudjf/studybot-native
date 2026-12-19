@@ -135,22 +135,26 @@ final class SniffDownloader: NSObject, ObservableObject, AVAssetDownloadDelegate
 final class WebHolder: NSObject, ObservableObject, WKScriptMessageHandler, WKNavigationDelegate {
     @Published var assets: [SniffedAsset] = []
     @Published var pageTitle = ""
+    @Published var blockedDataPage = false
+    var imageFileOnly = false // 小红书/抖音：只嗅图片/文件，视频不进列表
     weak var webView: WKWebView?
     private var seen = Set<String>()
 
     func add(_ url: String) {
         guard url.hasPrefix("http"), !seen.contains(url), let kind = sniffKind(url) else { return }
+        if imageFileOnly && kind == "视频" { return }
+        let low = url.lowercased()
+        if low.contains("avatar") || low.contains("/icon") || low.contains("logo") { return }
         if isPaid(url) { return }
         seen.insert(url)
         let idx = assets.filter { $0.kind == kind }.count
         DispatchQueue.main.async {
             self.assets.append(SniffedAsset(url: url, kind: kind,
                                             name: assetDisplayName(url, kind: kind, index: idx)))
-            // 视频排最前
-            self.assets.sort { a, b in
-                let rank = ["视频": 0, "图片": 1, "文件": 2]
-                return (rank[a.kind] ?? 3) < (rank[b.kind] ?? 3)
-            }
+            // 主力站图片最前；其他页视频最前
+            let rank: [String: Int] = self.imageFileOnly
+                ? ["图片": 0, "文件": 1, "视频": 2] : ["视频": 0, "图片": 1, "文件": 2]
+            self.assets.sort { (rank[$0.kind] ?? 3) < (rank[$1.kind] ?? 3) }
         }
     }
 
@@ -165,6 +169,14 @@ final class WebHolder: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
     }
     func webView(_ webView: WKWebView, decidePolicyFor navigationResponse: WKNavigationResponse,
                  decisionHandler: @escaping (WKNavigationResponsePolicy) -> Void) {
+        // 数据接口页（JSON 原文）拦截，不喷乱码给用户
+        if navigationResponse.isForMainFrame,
+           let mime = navigationResponse.response.mimeType,
+           mime.contains("json") {
+            DispatchQueue.main.async { self.blockedDataPage = true }
+            decisionHandler(.cancel)
+            return
+        }
         if let url = navigationResponse.response.url?.absoluteString,
            let mime = navigationResponse.response.mimeType,
            mime.hasPrefix("video/") || mime == "application/pdf"
@@ -190,8 +202,16 @@ final class WebHolder: NSObject, ObservableObject, WKScriptMessageHandler, WKNav
               if(v.srcObject) {}
             });
             document.querySelectorAll('img').forEach(function(i){
-              var s=i.currentSrc||i.src;
-              if(s && (i.naturalWidth>240 || i.width>240)) report(s);
+              var s=i.currentSrc||i.getAttribute('data-src')||i.src;
+              if(i.srcset){
+                var parts=i.srcset.split(',').map(function(x){return x.trim().split(' ')[0];});
+                if(parts.length) s=parts[parts.length-1];
+              }
+              if(s && (i.naturalWidth>200 || i.width>200 || !i.naturalWidth)) report(s);
+            });
+            document.querySelectorAll('[style*=background]').forEach(function(el){
+              var m=(el.style.backgroundImage||'').match(/url\\(["']?(https?:[^"')]+)["']?\\)/);
+              if(m) report(m[1]);
             });
             document.querySelectorAll('a[href]').forEach(function(a){ report(a.href); });
             try{
@@ -249,12 +269,24 @@ struct BrowserView: View {
     @State var packing = false
     @State var ballPos: CGPoint? = nil
     @State var playAsset: SniffedAsset? = nil
+    @State var previewAsset: SniffedAsset? = nil
 
     var body: some View {
         GeometryReader { geo in
             ZStack {
                 if let url = URL(string: item.url) {
                     WebView(url: url, holder: holder).ignoresSafeArea(edges: .bottom)
+                }
+                if holder.blockedDataPage {
+                    VStack(spacing: 14) {
+                        Image(systemName: "doc.text.magnifyingglass").font(.largeTitle).foregroundColor(.secondary)
+                        Text("该链接是数据接口，无法直接预览").fontWeight(.semibold)
+                        Button("返回") { holder.blockedDataPage = false; holder.webView?.goBack() }
+                            .buttonStyle(.borderedProminent)
+                    }
+                    .padding(28)
+                    .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 24))
+                    .padding(.horizontal, 32)
                 }
                 floatingBall(geo: geo)
             }
@@ -277,6 +309,29 @@ struct BrowserView: View {
         }
         .navigationDestination(item: $playAsset) { asset in
             NativePlayerView(item: item, directURL: URL(string: asset.url))
+        }
+        .sheet(item: $previewAsset) { asset in
+            NavigationStack {
+                ScrollView {
+                    VStack(spacing: 16) {
+                        CoverImage(urlString: asset.url, source: item.source)
+                            .frame(maxWidth: .infinity).frame(height: 520)
+                            .clipShape(RoundedRectangle(cornerRadius: 18))
+                        HStack(spacing: 12) {
+                            Button { Task { await downloadOne(asset) } } label: {
+                                Label("下载到软件", systemImage: "arrow.down.circle")
+                            }.buttonStyle(.borderedProminent)
+                            Button { if let u = URL(string: asset.url) { shareURLs = [u] } } label: {
+                                Label("分享", systemImage: "square.and.arrow.up")
+                            }.buttonStyle(.bordered)
+                        }
+                    }.padding()
+                }
+                .navigationTitle("图片预览").navigationBarTitleDisplayMode(.inline)
+            }
+        }
+        .onAppear {
+            holder.imageFileOnly = (item.source == "小红书" || item.source == "抖音")
         }
     }
 
@@ -320,11 +375,11 @@ struct BrowserView: View {
                 if holder.assets.isEmpty {
                     VStack(spacing: 12) {
                         ProgressView()
-                        Text("正在嗅探本页视频、图片、文件…").foregroundColor(.secondary)
+                        Text(holder.imageFileOnly ? "正在嗅探本页图片、文件…" : "正在嗅探本页视频、图片、文件…").foregroundColor(.secondary)
                     }.padding(30)
                 } else {
                     List {
-                        ForEach(["视频", "图片", "文件"], id: \.self) { kind in
+                        ForEach(holder.imageFileOnly ? ["图片", "文件"] : ["视频", "图片", "文件"], id: \.self) { kind in
                             let rows = holder.assets.filter { $0.kind == kind }
                             if !rows.isEmpty {
                                 Section("\(kind)（\(rows.count)）") {
@@ -357,10 +412,10 @@ struct BrowserView: View {
             Image(systemName: selected.contains(a.id) ? "checkmark.circle.fill" : "circle")
                 .foregroundColor(selected.contains(a.id) ? .blue : .secondary).font(.title3)
                 .onTapGesture { toggle(a) }
-            if a.kind == "图片", let u = URL(string: a.url) {
-                AsyncImage(url: u) { img in img.resizable().scaledToFill() }
-                    placeholder: { Color.gray.opacity(0.2) }
+            if a.kind == "图片" {
+                CoverImage(urlString: a.url, source: item.source)
                     .frame(width: 56, height: 56).clipShape(RoundedRectangle(cornerRadius: 10))
+                    .onTapGesture { previewAsset = a }
             } else {
                 ZStack {
                     RoundedRectangle(cornerRadius: 10)

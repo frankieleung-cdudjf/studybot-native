@@ -1,7 +1,16 @@
 import SwiftUI
+import UIKit
+
+final class AppDelegate: NSObject, UIApplicationDelegate {
+    func application(_ application: UIApplication,
+                     supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
+        OrientationLock.mask
+    }
+}
 
 @main
 struct ZhiTiBotApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     @StateObject var store = Store()
     var body: some Scene {
         WindowGroup {
@@ -16,6 +25,22 @@ struct RootView: View {
     let tabs = [("首页", "house.fill"), ("搜索", "magnifyingglass"), ("试卷库", "books.vertical.fill"), ("收藏", "star.fill"), ("我的", "person.fill")]
     var body: some View {
         ZStack(alignment: .bottom) {
+            // 数化物三境成熟风格：mesh 渐变底（iOS 18）+ 液态玻璃，iOS 17 等价渐变回落
+            Group {
+                if #available(iOS 18.0, *) {
+                    MeshGradient(width: 3, height: 3,
+                                 points: [SIMD2<Float>(0, 0), SIMD2<Float>(0.5, 0), SIMD2<Float>(1, 0),
+                                          SIMD2<Float>(0, 0.5), SIMD2<Float>(0.5, 0.5), SIMD2<Float>(1, 0.5),
+                                          SIMD2<Float>(0, 1), SIMD2<Float>(0.5, 1), SIMD2<Float>(1, 1)],
+                                 colors: [.blue.opacity(0.20), .cyan.opacity(0.14), .purple.opacity(0.16),
+                                          .teal.opacity(0.10), Color(.systemGroupedBackground), .pink.opacity(0.10),
+                                          .indigo.opacity(0.14), .blue.opacity(0.10), .mint.opacity(0.12)])
+                } else {
+                    LinearGradient(colors: [.blue.opacity(0.18), Color(.systemGroupedBackground), .purple.opacity(0.14)],
+                                   startPoint: .topLeading, endPoint: .bottomTrailing)
+                }
+            }
+            .ignoresSafeArea()
             Group {
                 switch store.tab {
                 case 0: HomeView()

@@ -15,6 +15,31 @@ func cleanText(_ raw: String) -> String {
     return t.trimmingCharacters(in: .whitespacesAndNewlines)
 }
 
+// 标题清洗：去掉时长前缀、作者/日期/播放量尾巴、话题标签，标题只留标题
+func cleanDisplayTitle(_ raw: String) -> String {
+    var t = cleanText(raw)
+    let patterns = [
+        "^[0-9]{1,2}:[0-9]{2}(:[0-9]{2})?\\s*",
+        "\\s*[0-9]+(\\.[0-9]+)?\\s*(万|亿)?次播放.*$",
+        "\\s*[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日.*$",
+        "\\s*[0-9]+\\s*天前.*$",
+        "\\s*#[^#\\s]+",
+        "\\s*[-—|]\\s*(小红书|抖音|哔哩哔哩|bilibili|知乎|微博|今日头条|百度文库|百度贴吧|快手)\\s*$"
+    ]
+    for pat in patterns {
+        t = t.replacingOccurrences(of: pat, with: " ", options: .regularExpression)
+    }
+    t = t.replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
+    return t.trimmingCharacters(in: .whitespacesAndNewlines)
+}
+
+// 学段过滤：只看高中/高考，初中/中考/小学一律不显示
+func isJuniorContent(_ title: String) -> Bool {
+    let junior = ["初中", "中考", "小升初", "小学", "七年级", "八年级", "九年级", "初一", "初二", "初三"]
+    let senior = ["高考", "高中", "高三", "高二", "高一", "新高考"]
+    return junior.contains { title.contains($0) } && !senior.contains { title.contains($0) }
+}
+
 struct OfflinePaper: Decodable, Identifiable {
     var id: String
     var filename: String
@@ -24,6 +49,16 @@ struct OfflinePaper: Decodable, Identifiable {
     var year: Int?
     var province: String?
     var bytes: Int
+}
+
+struct MockPaper: Decodable, Identifiable {
+    var id: String
+    var title: String
+    var subject: String
+    var year: Int?
+    var province: String?
+    var questionCount: Int
+    var keywords: String
 }
 
 struct Item: Identifiable, Codable, Hashable {
@@ -39,7 +74,9 @@ struct Item: Identifiable, Codable, Hashable {
     var tags: [String]
     var cover: String? = nil
     var bvid: String? = nil
-    var isLocal: Bool { source == "StudyBot本地库" || source == "离线真题库" }
+    var isLocal: Bool { source == "StudyBot本地库" || source == "离线真题库" || source == "StudyBot模拟题库" }
+    var isMock: Bool { source == "StudyBot模拟题库" }
+    var isVideo: Bool { source == "B站" && kind == "视频讲解" }
     var isOffline: Bool { source == "离线真题库" }
     var isPDF: Bool { url.lowercased().contains(".pdf") }
     var isImage: Bool {
@@ -78,18 +115,21 @@ struct SourceDef: Identifiable, Hashable {
     var name: String
     var domain: String
     var icon: String
+    var role: String // 主力图片文件 / 视频 / 公开网页 / 底牌
 }
+// 平台优先级：小红书·抖音主力（图片/文件预览下载）→ B站视频为辅 → 公开网页 → 其他底牌
 let sourceDefs: [SourceDef] = [
-    .init(name: "公开网页", domain: "", icon: "globe"),
-    .init(name: "小红书", domain: "xiaohongshu.com", icon: "book.pages"),
-    .init(name: "抖音", domain: "douyin.com", icon: "music.note"),
-    .init(name: "快手", domain: "kuaishou.com", icon: "play.rectangle"),
-    .init(name: "知乎", domain: "zhihu.com", icon: "text.bubble"),
-    .init(name: "百度贴吧", domain: "tieba.baidu.com", icon: "person.2"),
-    .init(name: "百度文库", domain: "wenku.baidu.com", icon: "doc.text"),
-    .init(name: "微博", domain: "weibo.com", icon: "at"),
-    .init(name: "B站", domain: "bilibili.com", icon: "play.tv")
+    .init(name: "小红书", domain: "xiaohongshu.com", icon: "book.pages", role: "主力 · 图片/文件"),
+    .init(name: "抖音", domain: "douyin.com", icon: "music.note", role: "主力 · 图片/文件"),
+    .init(name: "B站", domain: "bilibili.com", icon: "play.tv", role: "视频"),
+    .init(name: "公开网页", domain: "", icon: "globe", role: "公开网页"),
+    .init(name: "快手", domain: "kuaishou.com", icon: "play.rectangle", role: "底牌"),
+    .init(name: "知乎", domain: "zhihu.com", icon: "text.bubble", role: "底牌"),
+    .init(name: "百度贴吧", domain: "tieba.baidu.com", icon: "person.2", role: "底牌"),
+    .init(name: "百度文库", domain: "wenku.baidu.com", icon: "doc.text", role: "底牌"),
+    .init(name: "微博", domain: "weibo.com", icon: "at", role: "底牌")
 ]
+let defaultSources: Set<String> = ["小红书", "抖音", "B站", "公开网页"]
 
 enum AppearanceMode: String, CaseIterable, Identifiable {
     case system = "跟随系统", light = "浅色", dark = "深色"
@@ -109,7 +149,15 @@ final class Store: ObservableObject {
     @Published var searching = false
     @Published var statusText = ""
     @Published var sourceStatus: [String: String] = [:]
-    @Published var enabledSources: Set<String> = Set(sourceDefs.map { $0.name })
+    @Published var enabledSources: Set<String> = defaultSources
+    // 详细开关：StudyBot 题库 / 内容类型 / 学段
+    @Published var includeRealBank = true
+    @Published var includeMockBank = true
+    @Published var includeOffline = true
+    @Published var showImages = true
+    @Published var showFiles = true
+    @Published var showVideos = true
+    @Published var seniorOnly = true
     @Published var favorites: [Item] = []
     @Published var history: [String] = []
     @Published var appearance: AppearanceMode = .system
@@ -117,6 +165,7 @@ final class Store: ObservableObject {
     @Published var biliPlayerMode: String = UserDefaults.standard.string(forKey: "biliPlayerMode") ?? "自带播放器"
     @Published var toast = ""
     var localPapers: [LocalPaper] = []
+    var mockPapers: [MockPaper] = []
     var offlinePapers: [OfflinePaper] = []
     var offlineBytes: Int { offlinePapers.reduce(0) { $0 + $1.bytes } }
 
@@ -127,14 +176,42 @@ final class Store: ObservableObject {
         history = UserDefaults.standard.stringArray(forKey: "history") ?? []
         if let a = UserDefaults.standard.string(forKey: "appearance"),
            let m = AppearanceMode(rawValue: a) { appearance = m }
+        let ud = UserDefaults.standard
+        if let saved = ud.stringArray(forKey: "enabledSources") { enabledSources = Set(saved) }
+        includeRealBank = ud.object(forKey: "includeRealBank") as? Bool ?? true
+        includeMockBank = ud.object(forKey: "includeMockBank") as? Bool ?? true
+        includeOffline = ud.object(forKey: "includeOffline") as? Bool ?? true
+        showImages = ud.object(forKey: "showImages") as? Bool ?? true
+        showFiles = ud.object(forKey: "showFiles") as? Bool ?? true
+        showVideos = ud.object(forKey: "showVideos") as? Bool ?? true
+        seniorOnly = ud.object(forKey: "seniorOnly") as? Bool ?? true
         refreshDownloads()
         results = localSearch(q: "", subject: "全部").prefix(30).map { $0 }
+    }
+
+    func saveSwitches() {
+        let ud = UserDefaults.standard
+        ud.set(Array(enabledSources), forKey: "enabledSources")
+        ud.set(includeRealBank, forKey: "includeRealBank")
+        ud.set(includeMockBank, forKey: "includeMockBank")
+        ud.set(includeOffline, forKey: "includeOffline")
+        ud.set(showImages, forKey: "showImages")
+        ud.set(showFiles, forKey: "showFiles")
+        ud.set(showVideos, forKey: "showVideos")
+        ud.set(seniorOnly, forKey: "seniorOnly")
+    }
+    func setSource(_ name: String, _ on: Bool) {
+        if on { enabledSources.insert(name) } else { enabledSources.remove(name) }
+        saveSwitches()
     }
 
     func loadLocal() {
         if let url = Bundle.main.url(forResource: "papers-index", withExtension: "json"),
            let data = try? Data(contentsOf: url),
            let v = try? JSONDecoder().decode([LocalPaper].self, from: data) { localPapers = v }
+        if let url = Bundle.main.url(forResource: "mock-index", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let v = try? JSONDecoder().decode([MockPaper].self, from: data) { mockPapers = v }
         if let url = Bundle.main.url(forResource: "offline-manifest", withExtension: "json"),
            let data = try? Data(contentsOf: url),
            let v = try? JSONDecoder().decode([OfflinePaper].self, from: data) { offlinePapers = v }
@@ -179,6 +256,29 @@ final class Store: ObservableObject {
         }
     }
 
+    func mockSearch(q: String, subject: String) -> [Item] {
+        mockPapers.compactMap { p -> Item? in
+            if subject != "全部" && p.subject != subject { return nil }
+            let hay = "\(p.title) \(p.subject) \(p.province ?? "") \(p.year ?? 0) 模拟 \(p.keywords)"
+            if !q.isEmpty && !hay.localizedCaseInsensitiveContains(q)
+                && !coreTerms(q).contains(where: { hay.contains($0) }) { return nil }
+            return Item(id: "mock-" + p.id, title: cleanDisplayTitle(p.title),
+                        source: "StudyBot模拟题库", subject: p.subject, kind: "模拟试卷",
+                        summary: "\(p.year ?? 0) · \(p.province ?? "") · \(p.questionCount) 题",
+                        url: "mock://\(p.id)", year: p.year, province: p.province,
+                        tags: Array(p.keywords.split(separator: " ").prefix(12).map(String.init)))
+        }
+    }
+
+    // 按详细开关组合本地题库：真题 / 模拟 / 离线可分别开关
+    func bankSearch(q: String, subject: String) -> [Item] {
+        var out: [Item] = []
+        if includeOffline { out += offlineSearch(q: q, subject: subject) }
+        if includeRealBank { out += localSearch(q: q, subject: subject) }
+        if includeMockBank { out += mockSearch(q: q, subject: subject) }
+        return out
+    }
+
     func toggleFav(_ item: Item) {
         if let i = favorites.firstIndex(where: { $0.id == item.id }) { favorites.remove(at: i); toast = "已取消收藏" }
         else { favorites.insert(item, at: 0); toast = "已收藏" }
@@ -209,7 +309,16 @@ final class Store: ObservableObject {
         if let local = offlineURL(item) {
             let dest = SniffDownloader.shared.uniqueURL(downloadDir, sanitize(item.title) + ".pdf")
             do { try FileManager.default.copyItem(at: local, to: dest)
-                 refreshDownloads(); toast = "已下载到收藏页" }
+                 let ud = UserDefaults.standard
+        if let saved = ud.stringArray(forKey: "enabledSources") { enabledSources = Set(saved) }
+        includeRealBank = ud.object(forKey: "includeRealBank") as? Bool ?? true
+        includeMockBank = ud.object(forKey: "includeMockBank") as? Bool ?? true
+        includeOffline = ud.object(forKey: "includeOffline") as? Bool ?? true
+        showImages = ud.object(forKey: "showImages") as? Bool ?? true
+        showFiles = ud.object(forKey: "showFiles") as? Bool ?? true
+        showVideos = ud.object(forKey: "showVideos") as? Bool ?? true
+        seniorOnly = ud.object(forKey: "seniorOnly") as? Bool ?? true
+        refreshDownloads(); toast = "已下载到收藏页" }
             catch { toast = "下载失败" }
             return
         }
@@ -222,7 +331,16 @@ final class Store: ObservableObject {
             let name = sanitize(item.title) + "." + ext
             let dest = downloadDir.appendingPathComponent(name)
             try data.write(to: dest)
-            refreshDownloads(); toast = "已下载到收藏页"
+            let ud = UserDefaults.standard
+        if let saved = ud.stringArray(forKey: "enabledSources") { enabledSources = Set(saved) }
+        includeRealBank = ud.object(forKey: "includeRealBank") as? Bool ?? true
+        includeMockBank = ud.object(forKey: "includeMockBank") as? Bool ?? true
+        includeOffline = ud.object(forKey: "includeOffline") as? Bool ?? true
+        showImages = ud.object(forKey: "showImages") as? Bool ?? true
+        showFiles = ud.object(forKey: "showFiles") as? Bool ?? true
+        showVideos = ud.object(forKey: "showVideos") as? Bool ?? true
+        seniorOnly = ud.object(forKey: "seniorOnly") as? Bool ?? true
+        refreshDownloads(); toast = "已下载到收藏页"
         } catch { toast = "下载失败" }
     }
 

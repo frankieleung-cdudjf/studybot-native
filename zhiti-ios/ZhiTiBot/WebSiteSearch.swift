@@ -1,20 +1,26 @@
 import Foundation
 import WebKit
 
-// 各站原生搜索页提取：用站内搜索的真实结果（封面+标题），
-// 持久 Cookie（用户登录状态保留），提取后过相关性+域名双校验，绝不冒充来源。
+// 各站原生搜索页提取：主力小红书/抖音只收图片/文件帖子（视频只归 B站），
+// 持久 Cookie 保留登录；每次搜索独立实例，可并行；相关性+域名+学段三重校验。
 @MainActor
 final class WebSiteSearch: NSObject, WKNavigationDelegate {
-    static let shared = WebSiteSearch()
     private var webView: WKWebView?
     private var continuation: CheckedContinuation<Void, Never>?
 
+    static func search(source: String, keyword: String, subject: String) async -> [Item] {
+        let engine = WebSiteSearch()
+        return await engine.run(source: source, keyword: keyword, subject: subject)
+    }
+
     private func searchURL(source: String, keyword: String) -> URL? {
-        let k = keyword.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? keyword
+        // 高考语境下给主力站加学段词，减少初中混入（结果仍过学段过滤）
+        let scoped = (source == "小红书" || source == "抖音") ? "高考 " + keyword : keyword
+        let k = scoped.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? scoped
         let s: String
         switch source {
         case "小红书": s = "https://www.xiaohongshu.com/search_result?keyword=\(k)&type=51"
-        case "抖音": s = "https://www.douyin.com/search/\(k)?type=general"
+        case "抖音": s = "https://www.douyin.com/search/\(k)?type=note"
         case "快手": s = "https://www.kuaishou.com/search/video?searchKey=\(k)"
         case "知乎": s = "https://www.zhihu.com/search?type=content&q=\(k)"
         case "百度贴吧": s = "https://tieba.baidu.com/f/search/res?ie=utf-8&qw=\(k)"
@@ -26,12 +32,11 @@ final class WebSiteSearch: NSObject, WKNavigationDelegate {
         return URL(string: s)
     }
 
-    // 内容页路径特征：只收帖子/视频/文档详情链接，不收导航页
     private func isContentURL(source: String, url: String) -> Bool {
         let u = url.lowercased()
         switch source {
         case "小红书": return u.contains("/explore/") || u.contains("/discovery/item/")
-        case "抖音": return u.contains("/video/") || u.contains("/note/")
+        case "抖音": return u.contains("/note/") || u.contains("/video/")
         case "快手": return u.contains("/short-video/") || u.contains("/fw/photo/")
         case "知乎": return u.contains("/question/") || u.contains("/p/") || u.contains("/zvideo/")
         case "百度贴吧": return u.contains("/p/")
@@ -42,36 +47,54 @@ final class WebSiteSearch: NSObject, WKNavigationDelegate {
         }
     }
 
-    func search(source: String, keyword: String, subject: String) async -> [Item] {
+    func run(source: String, keyword: String, subject: String) async -> [Item] {
         guard let url = searchURL(source: source, keyword: keyword) else { return [] }
         let config = WKWebViewConfiguration()
-        config.websiteDataStore = .default() // 登录状态长期保留
+        config.websiteDataStore = .default()
         let wv = WKWebView(frame: CGRect(x: 0, y: 0, width: 390, height: 844), configuration: config)
         wv.customUserAgent = webUA
         wv.navigationDelegate = self
         webView = wv
-        var req = URLRequest(url: url, timeoutInterval: 20)
+        var req = URLRequest(url: url, timeoutInterval: 18)
         req.setValue(webUA, forHTTPHeaderField: "User-Agent")
         wv.load(req)
-        await waitLoad(timeout: 12)
-        // 给站内 JS 渲染时间并滚动触发懒加载
-        try? await Task.sleep(nanoseconds: 2_500_000_000)
-        _ = try? await wv.evaluateJavaScript("window.scrollTo(0, document.body.scrollHeight*0.6)")
-        try? await Task.sleep(nanoseconds: 1_500_000_000)
+        await waitLoad(timeout: 9)
+        try? await Task.sleep(nanoseconds: 1_800_000_000)
+        _ = try? await wv.evaluateJavaScript("window.scrollTo(0, document.body.scrollHeight*0.55)")
+        try? await Task.sleep(nanoseconds: 1_100_000_000)
+        _ = try? await wv.evaluateJavaScript("window.scrollTo(0, document.body.scrollHeight*0.9)")
+        try? await Task.sleep(nanoseconds: 900_000_000)
         let js = """
         (function(){
           var out=[], seen={};
+          function bestImg(scope){
+            var imgs=scope.querySelectorAll('img'), best='', bestArea=0;
+            imgs.forEach(function(i){
+              var s=i.currentSrc||i.getAttribute('data-src')||i.src||'';
+              if(!s || s.indexOf('data:')===0) return;
+              var low=s.toLowerCase();
+              if(low.indexOf('avatar')>=0||low.indexOf('/icon')>=0||low.indexOf('logo')>=0) return;
+              var area=(i.naturalWidth||i.width||0)*(i.naturalHeight||i.height||0);
+              if(area>=bestArea){bestArea=area;best=s;}
+            });
+            return best;
+          }
           document.querySelectorAll('a[href]').forEach(function(a){
-            var href=a.href||''; if(!href.startsWith('http')||seen[href]) return;
-            var img=a.querySelector('img');
-            var cover=img?(img.currentSrc||img.src||''):'';
-            var title=(a.innerText||a.getAttribute('aria-label')||a.title||'').replace(/\\s+/g,' ').trim();
-            if(title.length<4 && img && img.alt) title=img.alt.trim();
+            var href=a.href||''; if(href.indexOf('http')!==0||seen[href]) return;
+            var card=a.closest('section,article,li,div')||a;
+            var cover=bestImg(a)||bestImg(card);
+            var titleEl=card.querySelector('[class*=title],[class*=Title],h3,h2');
+            var title=((titleEl&&titleEl.innerText)||a.innerText||a.getAttribute('aria-label')||a.title||'')
+              .replace(/\\s+/g,' ').trim();
+            if(title.length<4){
+              var img=a.querySelector('img');
+              if(img&&img.alt) title=img.alt.trim();
+            }
             if(title.length<4) return;
             seen[href]=1;
-            out.push({url:href,title:title.slice(0,120),cover:cover});
+            out.push({url:href,title:title.slice(0,140),cover:cover});
           });
-          return JSON.stringify(out.slice(0,120));
+          return JSON.stringify(out.slice(0,140));
         })()
         """
         var raw: [[String: String]] = []
@@ -84,22 +107,26 @@ final class WebSiteSearch: NSObject, WKNavigationDelegate {
         var out: [Item] = []
         for r in raw {
             guard let u = r["url"], let rawTitle = r["title"] else { continue }
-            let title = cleanText(rawTitle)
+            let title = cleanDisplayTitle(rawTitle)
             let host = URL(string: u)?.host ?? ""
-            // 域名与来源必须一致 + 内容页路径 + 相关性，三重校验
             guard sourceName(forHost: host) == source, isContentURL(source: source, url: u) else { continue }
             guard isRelevant(title: title, summary: "", query: keyword) else { continue }
-            if isPaid(title) { continue }
+            if isPaid(title) || isJuniorContent(title) { continue }
             var cover = r["cover"] ?? ""
             if cover.hasPrefix("//") { cover = "https:" + cover }
             let bvid = u.range(of: "BV[0-9A-Za-z]+", options: .regularExpression).map { String(u[$0]) }
+            // 主力与底牌一律图片/文件；只有 B站是视频
+            let kind: String
+            if source == "B站" { kind = "视频讲解" }
+            else if source == "百度文库" { kind = "文件" }
+            else if source == "小红书" || source == "抖音" { kind = "图片帖子" }
+            else { kind = guessKind(title) == "视频讲解" ? "图片帖子" : guessKind(title) }
             out.append(Item(id: "site-" + u, title: title, source: source,
                             subject: subject == "全部" ? guessSubject(title) : subject,
-                            kind: (source == "B站" || source == "抖音" || source == "快手") ? "视频讲解" : guessKind(title),
-                            summary: source,
+                            kind: kind, summary: "",
                             url: u, year: guessYear(title), province: nil, tags: [],
-                            cover: cover.isEmpty ? nil : cover, bvid: bvid))
-            if out.count >= 20 { break }
+                            cover: validCover(cover.isEmpty ? nil : cover), bvid: bvid))
+            if out.count >= 24 { break }
         }
         return out
     }

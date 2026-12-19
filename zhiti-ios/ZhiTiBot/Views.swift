@@ -7,7 +7,55 @@ struct Card<Content: View>: View {
     @ViewBuilder var content: Content
     var body: some View {
         content.padding(16)
-            .background(RoundedRectangle(cornerRadius: 20).fill(Color(.secondarySystemGroupedBackground)))
+            .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 22))
+            .overlay(RoundedRectangle(cornerRadius: 22).stroke(Color.primary.opacity(0.07)))
+            .shadow(color: .black.opacity(0.06), radius: 12, y: 4)
+    }
+}
+
+// 封面加载：带 UA/Referer 防盗链，失败回落彩色图标，不留灰占位
+final class CoverCache {
+    static let shared = NSCache<NSString, UIImage>()
+}
+struct CoverImage: View {
+    var urlString: String
+    var source: String
+    @State var image: UIImage?
+    @State var failed = false
+    var body: some View {
+        Group {
+            if let image {
+                Image(uiImage: image).resizable().scaledToFill()
+            } else if failed {
+                LinearGradient(colors: [.blue.opacity(0.55), .purple.opacity(0.55)],
+                               startPoint: .topLeading, endPoint: .bottomTrailing)
+                    .overlay(Image(systemName: "photo").foregroundColor(.white))
+            } else {
+                LinearGradient(colors: [.blue.opacity(0.25), .cyan.opacity(0.25)],
+                               startPoint: .topLeading, endPoint: .bottomTrailing)
+                    .overlay(ProgressView().tint(.white))
+            }
+        }
+        .task(id: urlString) { await load() }
+    }
+    func load() async {
+        if let hit = CoverCache.shared.object(forKey: urlString as NSString) { image = hit; return }
+        guard let url = URL(string: urlString) else { failed = true; return }
+        var req = URLRequest(url: url, timeoutInterval: 15)
+        req.setValue(webUA, forHTTPHeaderField: "User-Agent")
+        let referer: String
+        switch source {
+        case "小红书": referer = "https://www.xiaohongshu.com/"
+        case "抖音": referer = "https://www.douyin.com/"
+        case "B站": referer = "https://www.bilibili.com/"
+        default: referer = "https://www.toutiao.com/"
+        }
+        req.setValue(referer, forHTTPHeaderField: "Referer")
+        guard let (data, resp) = try? await URLSession.shared.data(for: req),
+              (resp as? HTTPURLResponse)?.statusCode ?? 200 < 400,
+              let img = UIImage(data: data) else { failed = true; return }
+        CoverCache.shared.setObject(img, forKey: urlString as NSString)
+        image = img
     }
 }
 
@@ -16,10 +64,14 @@ struct ItemRow: View {
     var item: Item
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            if let cover = item.cover, let cu = URL(string: cover) {
-                AsyncImage(url: cu) { img in img.resizable().scaledToFill() } placeholder: { Color.gray.opacity(0.2) }
-                    .frame(width: 96, height: 60).clipShape(RoundedRectangle(cornerRadius: 12))
-                    .overlay(Image(systemName: "play.circle.fill").foregroundColor(.white).font(.title2).shadow(radius: 4))
+            if let cover = item.cover {
+                CoverImage(urlString: cover, source: item.source)
+                    .frame(width: 96, height: 64).clipShape(RoundedRectangle(cornerRadius: 12))
+                    .overlay {
+                        if item.isVideo {
+                            Image(systemName: "play.circle.fill").foregroundColor(.white).font(.title2).shadow(radius: 4)
+                        }
+                    }
             } else {
                 ZStack {
                     RoundedRectangle(cornerRadius: 14).fill((subjectColors[item.subject] ?? .blue).gradient)
@@ -28,7 +80,7 @@ struct ItemRow: View {
                 }.frame(width: 52, height: 52)
             }
             VStack(alignment: .leading, spacing: 5) {
-                Text(cleanText(item.title)).font(.subheadline).fontWeight(.semibold).lineLimit(2)
+                Text(cleanDisplayTitle(item.title)).font(.subheadline).fontWeight(.semibold).lineLimit(2)
                 if !item.summary.isEmpty && item.summary != item.source {
                     Text(cleanText(item.summary)).font(.caption).foregroundColor(.secondary).lineLimit(2)
                 }
@@ -40,7 +92,7 @@ struct ItemRow: View {
                     }.buttonStyle(.plain)
                 }
             }
-        }.padding(.vertical, 4)
+        }.padding(.vertical, 6).frame(minHeight: 76, alignment: .top)
     }
     func badge(_ t: String, _ c: Color) -> some View {
         Text(t).font(.caption2).padding(.horizontal, 7).padding(.vertical, 3)
@@ -55,14 +107,14 @@ struct DetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                Text(cleanText(item.title)).font(.title3).fontWeight(.bold)
+                Text(cleanDisplayTitle(item.title)).font(.title3).fontWeight(.bold)
                 HStack(spacing: 6) {
                     Text(item.source).badgeStyle(.blue); Text(item.subject).badgeStyle(.purple)
                     Text(item.kind).badgeStyle(.orange)
                 }
-                if let cover = item.cover, let cu = URL(string: cover) {
-                    AsyncImage(url: cu) { img in img.resizable().scaledToFit() } placeholder: { ProgressView() }
-                        .clipShape(RoundedRectangle(cornerRadius: 16))
+                if let cover = item.cover {
+                    CoverImage(urlString: cover, source: item.source)
+                        .frame(height: 220).clipShape(RoundedRectangle(cornerRadius: 16))
                 }
                 if item.source == "B站" {
                     NavigationLink { NativePlayerView(item: item) } label: {
@@ -80,14 +132,24 @@ struct DetailView: View {
                 if !item.summary.isEmpty && item.summary != item.source {
                     Text(cleanText(item.summary)).foregroundColor(.secondary)
                 }
+                if item.isMock && !item.tags.isEmpty {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("考点").fontWeight(.bold)
+                        FlowChips(items: item.tags) { _ in }
+                    }
+                }
                 VStack(spacing: 10) {
-                    if !item.isOffline {
+                    if !item.isOffline && !item.isMock {
                         NavigationLink { BrowserView(item: item) } label: {
-                            Label("打开原文", systemImage: "safari").frame(maxWidth: .infinity)
+                            Label(item.source == "小红书" || item.source == "抖音"
+                                  ? "打开帖子 · 预览下载图片/文件" : "打开原文",
+                                  systemImage: "safari").frame(maxWidth: .infinity)
                         }.buttonStyle(.borderedProminent)
                     }
                     HStack(spacing: 10) {
-                        Button { Task { await store.download(item) } } label: { Label("下载", systemImage: "arrow.down.circle").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
+                        if !item.isMock {
+                            Button { Task { await store.download(item) } } label: { Label("下载", systemImage: "arrow.down.circle").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
+                        }
                         Button { store.toggleFav(item) } label: { Label(store.isFav(item) ? "已收藏" : "收藏", systemImage: "star").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
                         Button { if let local = store.offlineURL(item) { shareURLs = [local] } else if let u = URL(string: item.url) { shareURLs = [u] } } label: { Label("分享", systemImage: "square.and.arrow.up").frame(maxWidth: .infinity) }.buttonStyle(.bordered)
                     }
@@ -112,8 +174,20 @@ struct HomeView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
-                    VStack(alignment: .leading, spacing: 6) {
+                    VStack(alignment: .leading, spacing: 10) {
                         Text("智题引擎Bot").font(.largeTitle).fontWeight(.bold)
+                            .foregroundStyle(LinearGradient(colors: [.blue, .purple], startPoint: .leading, endPoint: .trailing))
+                        HStack(spacing: 8) {
+                            platformChip("小红书图片", "book.pages", .red) {
+                                store.setSource("小红书", true); store.showImages = true; store.saveSwitches(); store.tab = 1
+                            }
+                            platformChip("抖音图文", "music.note", .primary) {
+                                store.setSource("抖音", true); store.showImages = true; store.saveSwitches(); store.tab = 1
+                            }
+                            platformChip("B站视频", "play.tv", .pink) {
+                                store.setSource("B站", true); store.showVideos = true; store.saveSwitches(); store.tab = 1
+                            }
+                        }
                     }
                     Button { store.tab = 1 } label: {
                         HStack { Image(systemName: "magnifyingglass"); Text("知识点 / 帖子名 / 文件名").foregroundColor(.secondary); Spacer() }
@@ -153,13 +227,22 @@ struct HomeView: View {
                     }
                     HStack(spacing: 10) {
                         statCard("离线真题", "\(store.offlinePapers.count) 份")
-                        statCard("试卷索引", "\(store.localPapers.count) 份")
+                        statCard("真题/模拟", "\(store.localPapers.count)/\(store.mockPapers.count)")
                         statCard("收藏", "\(store.favorites.count)")
                     }
                 }.padding().padding(.bottom, 92)
             }
             .navigationTitle("首页").navigationBarTitleDisplayMode(.inline)
         }
+    }
+    func platformChip(_ t: String, _ icon: String, _ color: Color, _ action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Label(t, systemImage: icon).font(.caption).fontWeight(.semibold)
+                .padding(.horizontal, 12).padding(.vertical, 8)
+                .background(.ultraThinMaterial, in: Capsule())
+                .overlay(Capsule().stroke(Color.primary.opacity(0.08)))
+                .foregroundColor(color)
+        }.buttonStyle(.plain)
     }
     func statCard(_ t: String, _ v: String) -> some View {
         VStack(spacing: 4) { Text(v).font(.headline); Text(t).font(.caption).foregroundColor(.secondary) }
@@ -191,6 +274,7 @@ struct SearchView: View {
     @State var photoItem: PhotosPickerItem?
     @State var ocrText = ""
     @State var showCamera = false
+    @State var showFilters = false
     var body: some View {
         NavigationStack {
             VStack(spacing: 10) {
@@ -211,9 +295,13 @@ struct SearchView: View {
                             TextField(store.mode == 0 ? "知识点" : "帖子或文件名", text: $store.query)
                                 .submitLabel(.search).onSubmit { Task { await store.runSearch() } }
                         }.padding(12).background(Capsule().fill(Color(.secondarySystemGroupedBackground)))
+                        Button { withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) { showFilters.toggle() } } label: {
+                            Image(systemName: "slider.horizontal.3")
+                        }.buttonStyle(.bordered)
                         Button("嗅探") { Task { await store.runSearch() } }.buttonStyle(.borderedProminent).disabled(store.searching)
                     }.padding(.horizontal)
                 }
+                // 科目快选
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {
                         ForEach(subjects, id: \.self) { s in
@@ -222,23 +310,39 @@ struct SearchView: View {
                                 .background(Capsule().fill(store.subject == s ? Color.blue : Color(.secondarySystemGroupedBackground)))
                                 .foregroundColor(store.subject == s ? .white : .primary)
                         }
-                        ForEach(sourceDefs) { d in
-                            Button(d.name) { if store.enabledSources.contains(d.name) { store.enabledSources.remove(d.name) } else { store.enabledSources.insert(d.name) } }
-                                .font(.caption).padding(.horizontal, 10).padding(.vertical, 7)
-                                .background(Capsule().fill(store.enabledSources.contains(d.name) ? Color.green.opacity(0.2) : Color(.secondarySystemGroupedBackground)))
-                                .foregroundColor(store.enabledSources.contains(d.name) ? .green : .secondary)
-                        }
                     }.padding(.horizontal)
                 }
+                if showFilters { filterPanel }
                 if store.searching { HStack { ProgressView(); Text(store.statusText).font(.caption).foregroundColor(.secondary) } }
                 else if !store.statusText.isEmpty { Text(store.statusText).font(.caption).foregroundColor(.secondary).padding(.horizontal) }
                 if !store.sourceStatus.isEmpty {
-                    Text(store.sourceStatus.sorted { $0.key < $1.key }.map { "\($0.key):\($0.value)" }.joined(separator: " · "))
-                        .font(.caption2).foregroundColor(.secondary).padding(.horizontal).lineLimit(2)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 6) {
+                            ForEach(store.sourceStatus.sorted { $0.key < $1.key }, id: \.key) { kv in
+                                Text("\(kv.key) \(kv.value)")
+                                    .font(.caption2).padding(.horizontal, 8).padding(.vertical, 4)
+                                    .background(Capsule().fill(Color.blue.opacity(0.10))).foregroundColor(.blue)
+                            }
+                        }.padding(.horizontal)
+                    }
                 }
-                List(store.results) { item in
-                    NavigationLink { DetailView(item: item) } label: { ItemRow(item: item) }
-                }.listStyle(.plain).padding(.bottom, 84)
+                ScrollView {
+                    LazyVStack(spacing: 0) {
+                        ForEach(store.results) { item in
+                            NavigationLink { DetailView(item: item) } label: {
+                                HStack(spacing: 4) {
+                                    ItemRow(item: item)
+                                    Image(systemName: "chevron.right").font(.caption).foregroundColor(.secondary)
+                                }
+                                .padding(.horizontal).contentShape(Rectangle())
+                            }.buttonStyle(.plain)
+                            Divider().padding(.leading, 124)
+                        }
+                        if store.results.isEmpty && !store.searching {
+                            Text("暂无结果").foregroundColor(.secondary).padding(.top, 40)
+                        }
+                    }
+                }.padding(.bottom, 84)
             }
             .navigationTitle("搜索").navigationBarTitleDisplayMode(.inline)
             .onChange(of: photoItem) { _, new in
@@ -250,6 +354,45 @@ struct SearchView: View {
             .sheet(isPresented: $showCamera) { CameraPicker { img in recognize(img) } }
         }
     }
+
+    // 详细开关：平台 / StudyBot题库 / 内容类型 / 学段
+    var filterPanel: some View {
+        Card {
+            VStack(alignment: .leading, spacing: 12) {
+                Text("平台").fontWeight(.bold)
+                ForEach(sourceDefs) { d in
+                    Toggle(isOn: Binding(get: { store.enabledSources.contains(d.name) },
+                                         set: { store.setSource(d.name, $0) })) {
+                        HStack(spacing: 8) {
+                            Label(d.name, systemImage: d.icon)
+                            Text(d.role).font(.caption).foregroundColor(.secondary)
+                        }
+                    }
+                }
+                Divider()
+                Text("StudyBot 题库").fontWeight(.bold)
+                Toggle("真题题库（\(store.localPapers.count) 份）", isOn: $store.includeRealBank)
+                Toggle("模拟题库（\(store.mockPapers.count) 份）", isOn: $store.includeMockBank)
+                Toggle("离线真题（\(store.offlinePapers.count) 份）", isOn: $store.includeOffline)
+                Divider()
+                Text("内容").fontWeight(.bold)
+                Toggle("图片帖子（小红书/抖音主力）", isOn: $store.showImages)
+                Toggle("文件/试卷", isOn: $store.showFiles)
+                Toggle("B站视频", isOn: $store.showVideos)
+                Toggle("只看高中/高考", isOn: $store.seniorOnly)
+            }
+            .onChange(of: store.includeRealBank) { _, _ in store.saveSwitches() }
+            .onChange(of: store.includeMockBank) { _, _ in store.saveSwitches() }
+            .onChange(of: store.includeOffline) { _, _ in store.saveSwitches() }
+            .onChange(of: store.showImages) { _, _ in store.saveSwitches() }
+            .onChange(of: store.showFiles) { _, _ in store.saveSwitches() }
+            .onChange(of: store.showVideos) { _, _ in store.saveSwitches() }
+            .onChange(of: store.seniorOnly) { _, _ in store.saveSwitches() }
+        }
+        .padding(.horizontal)
+        .transition(.move(edge: .top).combined(with: .opacity))
+    }
+
     func recognize(_ img: UIImage) {
         guard let cg = img.cgImage else { return }
         let req = VNRecognizeTextRequest { request, _ in
@@ -288,20 +431,39 @@ struct PapersView: View {
     @EnvironmentObject var store: Store
     @State var subject = "数学"
     @State var kind = "全部"
+    @State var bank = "全部题库"
     var filtered: [Item] {
-        (store.offlineSearch(q: "", subject: subject) + store.localSearch(q: "", subject: subject))
-            .filter { kind == "全部" || $0.kind == kind }
+        var pool: [Item] = []
+        if bank == "全部题库" || bank == "离线真题" { pool += store.offlineSearch(q: "", subject: subject) }
+        if bank == "全部题库" || bank == "真题题库" { pool += store.localSearch(q: "", subject: subject) }
+        if bank == "全部题库" || bank == "模拟题库" { pool += store.mockSearch(q: "", subject: subject) }
+        return pool.filter { kind == "全部" || $0.kind == kind }
     }
     var body: some View {
         NavigationStack {
             VStack(spacing: 10) {
                 Picker("", selection: $subject) { ForEach(["数学", "英语", "物理", "化学", "生物"], id: \.self) { Text($0) } }
                     .pickerStyle(.segmented).padding(.horizontal)
-                Picker("", selection: $kind) { Text("全部").tag("全部"); Text("试卷").tag("真题试卷"); Text("答案解析").tag("答案解析") }
+                Picker("", selection: $bank) {
+                    Text("全部题库").tag("全部题库"); Text("真题").tag("真题题库")
+                    Text("模拟").tag("模拟题库"); Text("离线").tag("离线真题")
+                }.pickerStyle(.segmented).padding(.horizontal)
+                Picker("", selection: $kind) { Text("全部").tag("全部"); Text("真题试卷").tag("真题试卷"); Text("模拟试卷").tag("模拟试卷"); Text("答案解析").tag("答案解析") }
                     .pickerStyle(.segmented).padding(.horizontal)
                 Text("\(subject) · \(filtered.count) 份").font(.caption).foregroundColor(.secondary)
-                List(filtered) { item in NavigationLink { DetailView(item: item) } label: { ItemRow(item: item) } }
-                    .listStyle(.plain).padding(.bottom, 84)
+                ScrollView {
+                    LazyVStack(spacing: 0) {
+                        ForEach(filtered.prefix(400)) { item in
+                            NavigationLink { DetailView(item: item) } label: {
+                                HStack(spacing: 4) {
+                                    ItemRow(item: item)
+                                    Image(systemName: "chevron.right").font(.caption).foregroundColor(.secondary)
+                                }.padding(.horizontal).contentShape(Rectangle())
+                            }.buttonStyle(.plain)
+                            Divider().padding(.leading, 80)
+                        }
+                    }
+                }.padding(.bottom, 84)
             }.navigationTitle("试卷库").navigationBarTitleDisplayMode(.inline)
         }
     }
@@ -392,19 +554,32 @@ struct MineView: View {
                     .onChange(of: store.biliPlayerMode) { _, v in UserDefaults.standard.set(v, forKey: "biliPlayerMode") }
                     NavigationLink { BiliLoginView() } label: { Label("登录B站", systemImage: "person.crop.circle") }
                 }
-                Section("来源") {
+                Section("平台") {
                     ForEach(sourceDefs) { d in
                         Toggle(isOn: Binding(get: { store.enabledSources.contains(d.name) },
-                                             set: { if $0 { store.enabledSources.insert(d.name) } else { store.enabledSources.remove(d.name) } })) {
-                            Label(d.name, systemImage: d.icon)
+                                             set: { store.setSource(d.name, $0) })) {
+                            HStack(spacing: 8) {
+                                Label(d.name, systemImage: d.icon)
+                                Text(d.role).font(.caption).foregroundColor(.secondary)
+                            }
                         }
                     }
                 }
+                Section("StudyBot 题库") {
+                    Toggle("真题题库（\(store.localPapers.count) 份）", isOn: $store.includeRealBank)
+                    Toggle("模拟题库（\(store.mockPapers.count) 份）", isOn: $store.includeMockBank)
+                    Toggle("离线真题（\(store.offlinePapers.count) 份）", isOn: $store.includeOffline)
+                    Toggle("只看高中/高考", isOn: $store.seniorOnly)
+                }
+                .onChange(of: store.includeRealBank) { _, _ in store.saveSwitches() }
+                .onChange(of: store.includeMockBank) { _, _ in store.saveSwitches() }
+                .onChange(of: store.includeOffline) { _, _ in store.saveSwitches() }
+                .onChange(of: store.seniorOnly) { _, _ in store.saveSwitches() }
                 Section("数据") {
                     Button("导出备份") { exportJSON() }
                     Button("清除搜索历史") { store.history = []; UserDefaults.standard.set([String](), forKey: "history"); store.toast = "已清除" }
                     LabeledContent("离线真题", value: "\(store.offlinePapers.count) 份 · \(ByteCountFormatter.string(fromByteCount: Int64(store.offlineBytes), countStyle: .file))")
-                    LabeledContent("版本", value: "2.0.0")
+                    LabeledContent("版本", value: "2.1.0")
                 }
             }.padding(.bottom, 84)
             .navigationTitle("我的").navigationBarTitleDisplayMode(.inline)

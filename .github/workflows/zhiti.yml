@@ -1,7 +1,7 @@
 name: ZhiTiBot iOS Build
 on:
   push:
-    branches: [zhiti-super-1219, zhiti-engine-bot-1219]
+    branches: [zhiti-optimize-1219, zhiti-super-1219, zhiti-engine-bot-1219]
     paths: ["zhiti-ios/**", ".github/workflows/zhiti.yml"]
   workflow_dispatch:
 permissions:
@@ -24,7 +24,9 @@ jobs:
           ls -lh ZhiTiBot.ipa && shasum -a 256 ZhiTiBot.ipa
           /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" Payload/ZhiTiBot.app/Info.plist
           /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" Payload/ZhiTiBot.app/Info.plist
+          python3 audit_zhiti.py
           ls Payload/ZhiTiBot.app/papers-index.json
+          ls Payload/ZhiTiBot.app/mock-index.json
           ls Payload/ZhiTiBot.app/offline-manifest.json
           echo "offline PDFs: $(ls Payload/ZhiTiBot.app/offline-papers | wc -l)"
           du -sh Payload/ZhiTiBot.app/offline-papers
