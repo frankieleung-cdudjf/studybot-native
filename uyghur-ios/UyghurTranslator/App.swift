@@ -122,12 +122,37 @@ func translate(_ input: String, zhToUg: Bool) -> Result {
     }
 }
 
+// MARK: - 三境苹果风: mesh渐变 + 液态玻璃
+struct MeshBackground: View {
+    var body: some View {
+        if #available(iOS 18.0, *) {
+            MeshGradient(width: 3, height: 3,
+                points: [[0,0],[0.5,0],[1,0],[0,0.5],[0.5,0.5],[1,0.5],[0,1],[0.5,1],[1,1]],
+                colors: [.teal.opacity(0.35), .cyan.opacity(0.25), .indigo.opacity(0.3),
+                         .mint.opacity(0.2), Color(.systemBackground), .purple.opacity(0.18),
+                         .blue.opacity(0.25), .teal.opacity(0.18), .orange.opacity(0.15)])
+            .ignoresSafeArea()
+        } else {
+            LinearGradient(colors: [.teal.opacity(0.28), Color(.systemBackground), .indigo.opacity(0.22)],
+                           startPoint: .topLeading, endPoint: .bottomTrailing)
+            .ignoresSafeArea()
+        }
+    }
+}
+extension View {
+    func glassCard() -> some View {
+        self.background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(.white.opacity(0.25), lineWidth: 0.7))
+            .shadow(color: .black.opacity(0.08), radius: 14, y: 5)
+    }
+}
 // MARK: - UI
 struct ContentView: View {
     @State var tab = 0
     @StateObject var store = Store()
     var body: some View {
         ZStack(alignment: .bottom) {
+            MeshBackground()
             Group {
                 if tab == 0 { TranslateView(store: store) }
                 else if tab == 1 { CameraView() }
@@ -142,12 +167,13 @@ struct ContentView: View {
             }
             .padding(6)
             .background(.ultraThinMaterial, in: Capsule())
-            .shadow(radius: 8, y: 2)
+            .overlay(Capsule().stroke(.white.opacity(0.35), lineWidth: 0.8))
+            .shadow(color: .black.opacity(0.15), radius: 16, y: 6)
             .padding(.bottom, 10)
         }
     }
     func tabButton(_ i: Int, _ title: String, _ icon: String) -> some View {
-        Button { withAnimation(.spring) { tab = i } } label: {
+        Button { withAnimation(.spring(response: 0.42, dampingFraction: 0.78)) { tab = i } } label: {
             VStack(spacing: 2) {
                 Image(systemName: icon).font(.title3)
                 Text(title).font(.caption2)
@@ -197,9 +223,9 @@ struct TranslateView: View {
                         }
                         if rec.listening { Text(rec.text.isEmpty ? "正在听…说完点停止" : rec.text).font(.footnote).foregroundStyle(.secondary) }
                     }
-                    .padding().background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 24))
+                    .padding().glassCard()
                     // 互换
-                    Button { zhToUg.toggle(); swap(&input, &result.ug); result = Result(ug: "", latin: "", homophone: "", note: "") } label: {
+                    Button { withAnimation(.spring(response: 0.45, dampingFraction: 0.75)) { zhToUg.toggle() }; swap(&input, &result.ug); result = Result(ug: "", latin: "", homophone: "", note: "") } label: {
                         Image(systemName: "arrow.up.arrow.down").padding(10)
                             .background(.ultraThinMaterial, in: Circle())
                     }
@@ -225,7 +251,7 @@ struct TranslateView: View {
                             }
                         }
                     }
-                    .padding().background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 24))
+                    .padding().glassCard()
                     // 场景短语
                     HStack {
                         Text("生活场景短语").font(.headline); Spacer()
@@ -234,7 +260,7 @@ struct TranslateView: View {
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack {
                             ForEach(["全部"] + scenes, id: \.self) { s in
-                                Button(s) { scene = s }
+                                Button(s) { withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { scene = s } }
                                     .padding(.horizontal, 14).padding(.vertical, 7)
                                     .background(scene == s ? Color.teal : Color(.tertiarySystemFill), in: Capsule())
                                     .foregroundStyle(scene == s ? .white : .primary)
@@ -300,7 +326,7 @@ struct PhraseRow: View {
                         .foregroundStyle(.orange) }
             }
         }
-        .padding().background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 16))
+        .padding().glassCard()
     }
 }
 
