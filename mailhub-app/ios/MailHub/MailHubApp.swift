@@ -2,13 +2,23 @@ import SwiftUI
 import BackgroundTasks
 import UserNotifications
 
+final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
+    func userNotificationCenter(_ center: UNUserNotificationCenter,
+                                willPresent notification: UNNotification) async -> UNNotificationPresentationOptions {
+        [.banner, .list, .sound, .badge]
+    }
+}
+
 @main
 struct MailHubApp: App {
+    private let notificationDelegate = NotificationDelegate()
     @StateObject private var store = MailStore()
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
+        UNUserNotificationCenter.current().delegate = notificationDelegate
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .badge, .sound]) { _, _ in }
+        Self.scheduleRefresh()
         BGTaskScheduler.shared.register(
             forTaskWithIdentifier: "com.tifen.mailhub.refresh",
             using: nil
