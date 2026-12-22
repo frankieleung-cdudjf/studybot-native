@@ -1,6 +1,7 @@
 import Foundation
 import SwiftUI
 import UserNotifications
+import UIKit
 
 struct PersistedState: Codable {
     var accounts: [MailAccount] = []
@@ -20,6 +21,32 @@ final class MailStore: ObservableObject {
     @Published var isRefreshing = false
     @Published var errorMessage: String?
     @Published var lastRefresh: Date?
+    @Published var newMailBanner: NewMailBanner?
+
+    struct NewMailBanner: Identifiable, Equatable {
+        var id = UUID(); var title: String; var body: String
+    }
+
+    func requestNotificationPermission() async {
+        _ = try? await UNUserNotificationCenter.current()
+            .requestAuthorization(options: [.alert, .badge, .sound])
+        updateBadge()
+    }
+
+    func updateBadge() {
+        let count = totalUnread
+        Task { try? await UNUserNotificationCenter.current().setBadgeCount(count) }
+    }
+
+    func sendTestNotification() {
+        let content = UNMutableNotificationContent()
+        content.title = "MailX 测试通知"
+        content.body = "通知链路正常：后台查到新邮件时会这样提醒你。"
+        content.sound = .default
+        content.badge = NSNumber(value: totalUnread)
+        UNUserNotificationCenter.current().add(
+            UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: nil))
+    }
 
     init() {
         if let state = EncryptedCache.load(PersistedState.self) {
@@ -112,9 +139,10 @@ final class MailStore: ObservableObject {
             if let idx = accounts.firstIndex(where: { $0.id == account.id }) {
                 accounts[idx].unreadCount = unseen
             }
-            if account.notifyEnabled, !newOnes.isEmpty, !oldIDs.isEmpty {
+            if account.notifyEnabled, !newOnes.isEmpty, !oldIDs.isEmpty || lastRefresh != nil {
                 notify(account: account, messages: newOnes)
             }
+            updateBadge()
             persist()
         } catch {
             await client.logout()
@@ -131,6 +159,15 @@ final class MailStore: ObservableObject {
             content.body = "收到 \(messages.count) 封新邮件"
         }
         content.sound = .default
+        content.badge = NSNumber(value: totalUnread)
+        if UIApplication.shared.applicationState == .active {
+            newMailBanner = NewMailBanner(title: content.title, body: content.body)
+            let bannerID = newMailBanner?.id
+            Task {
+                try? await Task.sleep(nanoseconds: 6_000_000_000)
+                if self.newMailBanner?.id == bannerID { self.newMailBanner = nil }
+            }
+        }
         let request = UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: nil)
         UNUserNotificationCenter.current().add(request)
     }
@@ -176,6 +213,7 @@ final class MailStore: ObservableObject {
         try? await client.setFlag(folder: message.folder, uid: message.uid, flag: "\\Seen", add: read)
         await client.logout()
         persist()
+        updateBadge()
     }
 
     func toggleStar(_ message: MailMessage) async {
