@@ -282,7 +282,7 @@ struct TranslateView: View {
                 }
                 .padding()
             }
-            .navigationTitle("维语通")
+            .navigationTitle("Wtranslater")
             .toolbar {
                 Button { showSettings = true } label: { Image(systemName: "gearshape") }
             }
