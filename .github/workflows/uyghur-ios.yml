@@ -1,0 +1,35 @@
+name: Uyghur Translator iOS
+on:
+  push:
+    branches: [uyghur-translator-1223]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          sudo xcode-select -s /Applications/Xcode_16.4.app || sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+      - name: Archive unsigned
+        run: |
+          cd uyghur-ios
+          xcodebuild -project UyghurTranslator.xcodeproj -scheme UyghurTranslator -configuration Release -destination 'generic/platform=iOS' -archivePath build/Uyghur.xcarchive archive CODE_SIGNING_ALLOWED=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
+      - name: Package IPA + verify
+        run: |
+          cd uyghur-ios
+          APP=$(ls -d build/Uyghur.xcarchive/Products/Applications/*.app | head -1)
+          rm -rf Payload UyghurTranslator.ipa
+          mkdir Payload && cp -R "$APP" Payload/
+          /usr/bin/zip -qr UyghurTranslator.ipa Payload
+          ls -l UyghurTranslator.ipa && shasum -a 256 UyghurTranslator.ipa
+          for k in CFBundleIdentifier CFBundleDisplayName CFBundleShortVersionString CFBundleVersion MinimumOSVersion UIDeviceFamily; do echo -n "$k="; /usr/libexec/PlistBuddy -c "Print :$k" "Payload/UyghurTranslator.app/Info.plist" || true; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UyghurTranslator-ipa
+          path: uyghur-ios/UyghurTranslator.ipa
+          retention-days: 30
