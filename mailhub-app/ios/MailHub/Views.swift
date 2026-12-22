@@ -3,6 +3,7 @@ import WebKit
 import UniformTypeIdentifiers
 import UserNotifications
 import UIKit
+import CryptoKit
 
 // MARK: - 三境苹果风基础组件
 
@@ -115,7 +116,7 @@ struct MailHomeView: View {
                             }.buttonStyle(.plain)
                             divider
                             NavigationLink { ContactsView(importantOnly: true) } label: {
-                                FeatureRow(icon: "bookmark.fill", colors: [.orange, .pink], title: "重要联系人", subtitle: "按来信频率")
+                                FeatureRow(icon: "bookmark.fill", colors: [.orange, .pink], title: "重要联系人", subtitle: "")
                             }.buttonStyle(.plain)
                             divider
                             NavigationLink { FilteredMessagesView(title: "星标邮件", messages: starred) } label: {
@@ -146,19 +147,17 @@ struct MailHomeView: View {
                             }.buttonStyle(.plain)
                             divider
                             NavigationLink { ContactsView(importantOnly: false) } label: {
-                                FeatureRow(icon: "person.crop.circle.fill", colors: [.orange, .yellow], title: "通讯录", subtitle: "来自已收邮件发件人")
+                                FeatureRow(icon: "person.crop.circle.fill", colors: [.orange, .yellow], title: "通讯录", subtitle: "")
                             }.buttonStyle(.plain)
                             divider
                             Button { tab = 3 } label: {
-                                FeatureRow(icon: "doc.text.fill", colors: [.green, .teal], title: "草稿箱", subtitle: "只存本机", badge: store.drafts.count)
+                                FeatureRow(icon: "doc.text.fill", colors: [.green, .teal], title: "草稿箱", subtitle: "", badge: store.drafts.count)
                             }.buttonStyle(.plain)
                             divider
                             Button { tab = 4 } label: {
-                                FeatureRow(icon: "lock.shield.fill", colors: [.purple, .pink], title: "隐私与安全", subtitle: "凭据与邮件只在本机")
+                                FeatureRow(icon: "lock.shield.fill", colors: [.purple, .pink], title: "隐私与安全", subtitle: "")
                             }.buttonStyle(.plain)
                         }
-                        Text("无服务器中转：后台由系统定时唤醒查信并本地通知（通常 15 分钟至数小时，系统决定），不是秒级推送；前台每 5 分钟自动查信。")
-                            .font(.caption).foregroundStyle(.secondary).padding(.horizontal, 4)
                     }
                     .padding()
                     .padding(.bottom, 70)
@@ -194,11 +193,10 @@ struct MailHomeView: View {
     private var accountHeader: some View {
         GlassCard {
             HStack(spacing: 12) {
-                ZStack {
-                    Circle().fill(LinearGradient(colors: [.cyan, .purple], startPoint: .topLeading, endPoint: .bottomTrailing))
-                        .frame(width: 52, height: 52)
-                    Text(String((primary?.label ?? "M").prefix(1)).uppercased())
-                        .font(.title3.bold()).foregroundStyle(.white)
+                if let primary {
+                    AccountAvatar(account: primary, size: 52)
+                } else {
+                    IconBadge(icon: "envelope.fill", colors: [.cyan, .purple], size: 52)
                 }
                 VStack(alignment: .leading, spacing: 2) {
                     Text(primary?.label ?? "尚未添加邮箱").font(.headline).lineLimit(1)
@@ -238,7 +236,7 @@ struct MailHomeView: View {
                 IconBadge(icon: "bell.badge.fill", colors: [.red, .orange])
                 VStack(alignment: .leading, spacing: 2) {
                     Text("开启新邮件通知").font(.headline)
-                    Text(notifStatus == .denied ? "通知已被关闭，去系统设置开启后才能收到提醒" : "后台查到新邮件时弹窗、响铃并更新角标")
+                    Text(notifStatus == .denied ? "已关闭" : "新邮件提醒")
                         .font(.caption).foregroundStyle(.secondary)
                 }
                 Spacer()
@@ -317,9 +315,147 @@ struct ContactsView: View {
                 .listRowBackground(Color.clear)
             }
             .listStyle(.plain).scrollContentBackground(.hidden)
-            .overlay { if contacts.isEmpty { Text("收过邮件后发件人会出现在这里").foregroundStyle(.secondary) } }
+            .overlay { if contacts.isEmpty { Text("暂无联系人").foregroundStyle(.secondary) } }
         }
         .navigationTitle(importantOnly ? "重要联系人" : "通讯录").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+
+// MARK: - 账号头像（QQ头像 / Gravatar，失败彩色首字兜底）
+
+struct AccountAvatar: View {
+    let account: MailAccount
+    var size: CGFloat = 40
+    private var avatarURL: URL? {
+        let email = account.email.lowercased().trimmingCharacters(in: .whitespaces)
+        if account.provider == .qq, let qq = email.split(separator: "@").first,
+           qq.allSatisfy({ $0.isNumber }) {
+            return URL(string: "https://q1.qlogo.cn/g?b=qq&nk=\(qq)&s=160")
+        }
+        let hash = Insecure.MD5.hash(data: Data(email.utf8)).map { String(format: "%02x", $0) }.joined()
+        return URL(string: "https://www.gravatar.com/avatar/\(hash)?s=160&d=404")
+    }
+    var body: some View {
+        ZStack {
+            Circle().fill(LinearGradient(colors: [account.provider.color, account.provider.color.opacity(0.55)],
+                                         startPoint: .topLeading, endPoint: .bottomTrailing))
+            Text(String(account.label.prefix(1)).uppercased())
+                .font(.system(size: size * 0.42, weight: .bold)).foregroundStyle(.white)
+            if let avatarURL {
+                AsyncImage(url: avatarURL) { phase in
+                    if let image = phase.image {
+                        image.resizable().scaledToFill()
+                    } else { Color.clear }
+                }
+            }
+        }
+        .frame(width: size, height: size)
+        .clipShape(Circle())
+        .overlay(Circle().stroke(.white.opacity(0.35), lineWidth: 0.8))
+    }
+}
+
+struct AccountSwitcherSheet: View {
+    @EnvironmentObject var store: MailStore
+    @Environment(\.dismiss) private var dismiss
+    var onAdd: () -> Void
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                MeshBackground()
+                ScrollView {
+                    VStack(spacing: 12) {
+                        row(icon: "tray.full.fill", colors: [.orange, .yellow], title: "统一收件箱",
+                            subtitle: "\(store.accounts.count) 个邮箱", badge: store.totalUnread,
+                            selected: store.selectedAccountID == nil) {
+                            store.selectedAccountID = nil; store.selectedFolder = "INBOX"; dismiss()
+                        }
+                        ForEach(store.accounts) { account in
+                            VStack(spacing: 0) {
+                                HStack(spacing: 12) {
+                                    AccountAvatar(account: account, size: 46)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(account.label).font(.headline).lineLimit(1)
+                                        Text("\(account.provider.name) · \(account.email)")
+                                            .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                                    }
+                                    Spacer()
+                                    if account.unreadCount > 0 {
+                                        Text("\(account.unreadCount)").font(.caption.bold())
+                                            .padding(.horizontal, 7).padding(.vertical, 2)
+                                            .background(.red, in: Capsule()).foregroundStyle(.white)
+                                    }
+                                    if store.selectedAccountID == account.id {
+                                        Image(systemName: "checkmark.circle.fill").foregroundStyle(.blue)
+                                    }
+                                }
+                                .padding(.horizontal, 14).padding(.top, 12)
+                                Divider().padding(.leading, 72).padding(.top, 10)
+                                let folders = store.foldersByAccount[account.id] ?? [MailFolder(name: "INBOX")]
+                                ForEach(folders) { folder in
+                                    Button {
+                                        store.selectedAccountID = account.id
+                                        store.selectedFolder = folder.name
+                                        dismiss()
+                                        Task { await store.refresh(account: account) }
+                                    } label: {
+                                        HStack(spacing: 12) {
+                                            IconBadge(icon: folder.icon, colors: folderColors(folder), size: 30)
+                                            Text(folder.displayName).foregroundStyle(.primary)
+                                            Spacer()
+                                            if store.selectedAccountID == account.id && store.selectedFolder == folder.name {
+                                                Image(systemName: "checkmark").foregroundStyle(.blue).font(.caption.bold())
+                                            }
+                                        }
+                                        .padding(.horizontal, 14).padding(.vertical, 8)
+                                        .contentShape(Rectangle())
+                                    }.buttonStyle(.plain)
+                                }
+                                Color.clear.frame(height: 6)
+                            }
+                            .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                            .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).stroke(.white.opacity(0.25), lineWidth: 0.8))
+                        }
+                        Button { dismiss(); onAdd() } label: {
+                            HStack(spacing: 12) {
+                                IconBadge(icon: "plus", colors: [.blue, .cyan])
+                                Text("添加邮箱账号").foregroundStyle(.primary)
+                                Spacer()
+                            }
+                            .padding(14)
+                            .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                        }.buttonStyle(.plain)
+                    }
+                    .padding()
+                }
+            }
+            .navigationTitle("邮箱账号").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("完成") { dismiss() } } }
+        }
+        .presentationDetents([.medium, .large])
+        .presentationDragIndicator(.visible)
+    }
+    private func row(icon: String, colors: [Color], title: String, subtitle: String, badge: Int,
+                     selected: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: 12) {
+                IconBadge(icon: icon, colors: colors, size: 46)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.headline).foregroundStyle(.primary)
+                    Text(subtitle).font(.caption).foregroundStyle(.secondary)
+                }
+                Spacer()
+                if badge > 0 {
+                    Text("\(badge)").font(.caption.bold()).padding(.horizontal, 7).padding(.vertical, 2)
+                        .background(.red, in: Capsule()).foregroundStyle(.white)
+                }
+                if selected { Image(systemName: "checkmark.circle.fill").foregroundStyle(.blue) }
+            }
+            .padding(14)
+            .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).stroke(.white.opacity(0.25), lineWidth: 0.8))
+        }.buttonStyle(.plain)
     }
 }
 
@@ -387,7 +523,7 @@ struct ContentView: View {
         .preferredColorScheme(AppearanceMode(rawValue: appearanceRaw)?.scheme)
         .task {
             if faceIDLock {
-                unlocked = await BiometricLock.authenticate(reason: "解锁聚合邮箱")
+                unlocked = await BiometricLock.authenticate(reason: "解锁 MailX")
             } else {
                 unlocked = true
             }
@@ -415,10 +551,10 @@ struct ContentView: View {
             Image(systemName: "lock.shield.fill")
                 .font(.system(size: 54))
                 .foregroundStyle(.cyan)
-            Text("聚合邮箱已锁定").font(.title2.bold())
+            Text("MailX 已锁定").font(.title2.bold())
             Text("邮件与凭据只保存在本机").foregroundStyle(.secondary)
             Button("用 Face ID 解锁") {
-                Task { unlocked = await BiometricLock.authenticate(reason: "解锁聚合邮箱") }
+                Task { unlocked = await BiometricLock.authenticate(reason: "解锁 MailX") }
             }
             .buttonStyle(.borderedProminent)
         }
@@ -476,43 +612,20 @@ struct InboxView: View {
     }
 
     private var switcherButton: some View {
-        Menu {
-            Button {
-                withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
-                    store.selectedAccountID = nil
-                    store.selectedFolder = "INBOX"
-                }
-            } label: {
-                Label("统一收件箱\(store.totalUnread > 0 ? "（\(store.totalUnread) 未读）" : "")",
-                      systemImage: store.selectedAccountID == nil ? "checkmark.circle.fill" : "tray.full.fill")
-            }
-            Divider()
-            ForEach(store.accounts) { account in
-                Menu {
-                    ForEach(store.foldersByAccount[account.id] ?? [MailFolder(name: "INBOX")]) { folder in
-                        Button {
-                            withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
-                                store.selectedAccountID = account.id
-                                store.selectedFolder = folder.name
-                            }
-                            Task { await store.refresh(account: account) }
-                        } label: {
-                            Label(folder.displayName, systemImage: folder.icon)
+        Button { showSwitcher = true } label: {
+            HStack(spacing: 6) {
+                if let id = store.selectedAccountID,
+                   let account = store.accounts.first(where: { $0.id == id }) {
+                    AccountAvatar(account: account, size: 28)
+                } else if store.accounts.count == 1, let account = store.accounts.first {
+                    AccountAvatar(account: account, size: 28)
+                } else {
+                    HStack(spacing: -8) {
+                        ForEach(Array(store.accounts.prefix(3))) { account in
+                            AccountAvatar(account: account, size: 26)
                         }
                     }
-                } label: {
-                    Label("\(account.provider.name) · \(account.label)\(account.unreadCount > 0 ? "（\(account.unreadCount)）" : "")",
-                          systemImage: store.selectedAccountID == account.id ? "checkmark.circle.fill" : account.provider.icon)
                 }
-            }
-            Divider()
-            Button { showAddAccount = true } label: {
-                Label("添加邮箱账号", systemImage: "plus")
-            }
-        } label: {
-            HStack(spacing: 5) {
-                Image(systemName: "line.3.horizontal.circle.fill")
-                    .font(.title3)
                 if store.totalUnread > 0 {
                     Text("\(store.totalUnread)")
                         .font(.caption.bold())
@@ -522,8 +635,11 @@ struct InboxView: View {
                 }
                 Image(systemName: "chevron.down").font(.caption2.bold())
             }
-            .padding(.horizontal, 10).padding(.vertical, 6)
+            .padding(.horizontal, 8).padding(.vertical, 5)
             .background(.ultraThinMaterial, in: Capsule())
+        }
+        .sheet(isPresented: $showSwitcher) {
+            AccountSwitcherSheet { showAddAccount = true }
         }
     }
 
@@ -533,7 +649,7 @@ struct InboxView: View {
                 .font(.system(size: 56))
                 .foregroundStyle(.cyan)
             Text("把四个邮箱装进一个 App").font(.title2.bold())
-            Text("QQ邮箱、网易邮箱、Gmail、苹果邮箱\n凭据只存本机钥匙串，不上传云端")
+            Text("QQ邮箱 · 网易邮箱 · Gmail · 苹果邮箱")
                 .multilineTextAlignment(.center)
                 .foregroundStyle(.secondary)
             Button("添加第一个邮箱") { showAddAccount = true }
@@ -546,7 +662,7 @@ struct InboxView: View {
     private var messageList: some View {
         List {
             if let last = store.lastRefresh {
-                Text("上次同步 \(last.formatted(date: .omitted, time: .shortened)) · 其他邮箱后台定时查信并通知")
+                Text("上次同步 \(last.formatted(date: .omitted, time: .shortened))")
                     .font(.caption).foregroundStyle(.secondary)
                     .listRowBackground(Color.clear)
             }
@@ -594,7 +710,7 @@ struct InboxView: View {
             if store.visibleMessages().isEmpty && !store.isRefreshing {
                 VStack(spacing: 10) {
                     Image(systemName: "tray").font(.largeTitle).foregroundStyle(.secondary)
-                    Text("这里还没有邮件，下拉刷新").foregroundStyle(.secondary)
+                    Text("暂无邮件").foregroundStyle(.secondary)
                 }
             }
         }
@@ -822,7 +938,7 @@ struct MessageDetailView: View {
                 Label("本机翻译（正文不上传）", systemImage: "lock.shield.fill")
                     .font(.subheadline.bold()).foregroundStyle(.cyan)
                 Text(result.text).textSelection(.enabled)
-                Text("词典覆盖约 \(Int(result.coverage * 100))%，未覆盖词保留原文。联网翻译需你另行同意，本 App 默认不上传正文。")
+                Text("覆盖约 \(Int(result.coverage * 100))%")
                     .font(.caption).foregroundStyle(.secondary)
             }
             .padding()
@@ -926,7 +1042,7 @@ struct ComposeEntryView: View {
                         }
                     }
                     if !store.drafts.isEmpty {
-                        Section("草稿（只存本机）") {
+                        Section("草稿") {
                             ForEach(store.drafts) { draft in
                                 Button {
                                     editingDraft = draft
@@ -1177,8 +1293,7 @@ struct SettingsView: View {
                     Section("邮箱账号") {
                         ForEach(store.accounts) { account in
                             HStack {
-                                Image(systemName: account.provider.icon)
-                                    .foregroundStyle(account.provider.color)
+                                AccountAvatar(account: account, size: 38)
                                 VStack(alignment: .leading) {
                                     Text("\(account.provider.name) · \(account.label)")
                                     Text(account.email).font(.caption).foregroundStyle(.secondary)
@@ -1208,14 +1323,14 @@ struct SettingsView: View {
                         }
                         .pickerStyle(.segmented)
                     }
-                    Section("隐私与安全（最高级）") {
+                    Section("隐私与安全") {
                         Toggle(isOn: $faceIDLock) {
                             Label("Face ID 锁定", systemImage: "faceid")
                         }
                         NavigationLink {
                             PrivacyView()
                         } label: {
-                            Label("隐私清单：数据只去哪", systemImage: "lock.shield.fill")
+                            Label("隐私", systemImage: "lock.shield.fill")
                         }
                         Button(role: .destructive) {
                             EncryptedCache.wipe()
@@ -1237,8 +1352,6 @@ struct SettingsView: View {
                         Button { store.sendTestNotification() } label: {
                             Label("发一条测试通知", systemImage: "paperplane.fill")
                         }
-                        Text("前台每 5 分钟自动查信并弹应用内横幅；退到后台/熄屏后由 iOS 后台刷新定时唤醒查信（最早 15 分钟，实际间隔由系统按使用习惯决定，可能数小时），查到新邮件发本地通知并更新桌面角标。无服务器中转，因此做不到秒级推送，换取邮件不经第三方。")
-                            .font(.footnote).foregroundStyle(.secondary)
                     }
                     Section {
                         Text("MailX 1.1.0 · 最低 iOS 16")
@@ -1259,23 +1372,17 @@ struct PrivacyView: View {
             MeshBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    privacyRow("key.fill", "凭据只存钥匙串",
-                               "授权码/应用专用密码只存 iOS Keychain（本机、仅此设备），不写入代码、不上传云端、不经过开发者服务器。")
-                    privacyRow("lock.doc.fill", "邮件只存本机加密",
-                               "邮件缓存用 AES-GCM 加密存本机，密钥在钥匙串，文件带完整保护；删除账号即删凭据，可一键清缓存。")
-                    privacyRow("network.slash", "零第三方、零统计",
-                               "无第三方 SDK、无埋点、无广告、无崩溃上报。网络只直连 QQ/网易/Gmail/iCloud 官方 IMAP/SMTP 服务器。")
-                    privacyRow("character.bubble.fill", "翻译不上传正文",
-                               "一键翻译用本机词典处理，正文永不离开手机；覆盖率明示，未覆盖保留原文。")
-                    privacyRow("bell.badge.fill", "通知在本机生成",
-                               "后台查信在本机完成，通知由本机发出，没有推送服务器经手你的邮件。")
-                    privacyRow("faceid", "Face ID 锁",
-                               "可开启生物识别锁定，离开 App 再回来需验证。")
+                    privacyRow("key.fill", "凭据只存钥匙串", "")
+                    privacyRow("lock.doc.fill", "邮件只存本机加密", "")
+                    privacyRow("network.slash", "零第三方、零统计", "")
+                    privacyRow("character.bubble.fill", "翻译不上传正文", "")
+                    privacyRow("bell.badge.fill", "通知在本机生成", "")
+                    privacyRow("faceid", "Face ID 锁", "")
                 }
                 .padding()
             }
         }
-        .navigationTitle("隐私清单")
+        .navigationTitle("隐私")
         .navigationBarTitleDisplayMode(.inline)
     }
 
