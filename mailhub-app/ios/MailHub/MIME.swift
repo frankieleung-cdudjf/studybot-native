@@ -1,0 +1,208 @@
+import Foundation
+
+enum MIME {
+    static func decodeHeader(_ raw: String) -> String {
+        var result = raw
+        // RFC2047 encoded-word: =?charset?B/Q?text?=
+        let pattern = "=\\?([^?]+)\\?([BbQq])\\?([^?]*)\\?="
+        guard let regex = try? NSRegularExpression(pattern: pattern) else { return raw }
+        let ns = result as NSString
+        let matches = regex.matches(in: result, range: NSRange(location: 0, length: ns.length)).reversed()
+        for m in matches {
+            let charset = ns.substring(with: m.range(at: 1)).lowercased()
+            let encoding = ns.substring(with: m.range(at: 2)).uppercased()
+            let payload = ns.substring(with: m.range(at: 3))
+            var data: Data?
+            if encoding == "B" {
+                data = Data(base64Encoded: payload)
+            } else {
+                data = decodeQuotedPrintable(payload.replacingOccurrences(of: "_", with: " "))
+            }
+            if let data, let text = string(from: data, charset: charset) {
+                result = (result as NSString).replacingCharacters(in: m.range, with: text)
+            }
+        }
+        return result.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    static func string(from data: Data, charset: String) -> String? {
+        let cs = charset.lowercased()
+        if cs.contains("utf-8") || cs.contains("utf8") { return String(data: data, encoding: .utf8) }
+        if cs.contains("gb") {
+            let cf = CFStringConvertEncodingToNSStringEncoding(CFStringEncoding(CFStringEncodings.GB_18030_2000.rawValue))
+            return String(data: data, encoding: String.Encoding(rawValue: cf))
+        }
+        if cs.contains("iso-8859") || cs.contains("latin") { return String(data: data, encoding: .isoLatin1) }
+        if cs.contains("shift") || cs.contains("sjis") { return String(data: data, encoding: .shiftJIS) }
+        return String(data: data, encoding: .utf8) ?? String(data: data, encoding: .isoLatin1)
+    }
+
+    static func decodeQuotedPrintable(_ text: String) -> Data {
+        var bytes: [UInt8] = []
+        let chars = Array(text.utf8)
+        var i = 0
+        while i < chars.count {
+            if chars[i] == 61 { // =
+                if i + 2 < chars.count,
+                   let hi = hexVal(chars[i + 1]), let lo = hexVal(chars[i + 2]) {
+                    bytes.append(UInt8(hi * 16 + lo))
+                    i += 3
+                    continue
+                }
+                // soft line break =\r\n or =\n
+                var j = i + 1
+                while j < chars.count && (chars[j] == 13 || chars[j] == 10) { j += 1 }
+                if j > i + 1 { i = j; continue }
+            }
+            bytes.append(chars[i])
+            i += 1
+        }
+        return Data(bytes)
+    }
+
+    private static func hexVal(_ c: UInt8) -> Int? {
+        switch c {
+        case 48...57: return Int(c - 48)
+        case 65...70: return Int(c - 65) + 10
+        case 97...102: return Int(c - 97) + 10
+        default: return nil
+        }
+    }
+
+    struct ParsedBody {
+        var text: String = ""
+        var html: String = ""
+        var attachments: [Attachment] = []
+    }
+
+    /// 解析 RFC822 原文（headers + body），递归 multipart。
+    static func parse(raw: String) -> ParsedBody {
+        var out = ParsedBody()
+        parsePart(raw, into: &out)
+        if out.text.isEmpty && !out.html.isEmpty {
+            out.text = stripHTML(out.html)
+        }
+        return out
+    }
+
+    private static func splitHeaders(_ raw: String) -> ([String: String], String) {
+        let normalized = raw.replacingOccurrences(of: "\r\n", with: "\n")
+        guard let range = normalized.range(of: "\n\n") else { return ([:], normalized) }
+        let head = String(normalized[..<range.lowerBound])
+        let body = String(normalized[range.upperBound...])
+        var headers: [String: String] = [:]
+        var currentKey: String?
+        for line in head.components(separatedBy: "\n") {
+            if line.hasPrefix(" ") || line.hasPrefix("\t"), let key = currentKey {
+                headers[key, default: ""] += " " + line.trimmingCharacters(in: .whitespaces)
+            } else if let colon = line.firstIndex(of: ":") {
+                let key = String(line[..<colon]).lowercased()
+                headers[key] = String(line[line.index(after: colon)...]).trimmingCharacters(in: .whitespaces)
+                currentKey = key
+            }
+        }
+        return (headers, body)
+    }
+
+    private static func param(_ header: String, _ name: String) -> String? {
+        // name=value / name="value" / name*=utf-8''%XX
+        let pattern = name + "\\*?\\s*=\\s*(\"[^\"]*\"|[^;\\s]+)"
+        guard let regex = try? NSRegularExpression(pattern: pattern, options: [.caseInsensitive]),
+              let m = regex.firstMatch(in: header, range: NSRange(header.startIndex..., in: header)),
+              let r = Range(m.range(at: 1), in: header) else { return nil }
+        var value = String(header[r]).trimmingCharacters(in: CharacterSet(charactersIn: "\""))
+        if value.lowercased().hasPrefix("utf-8''") {
+            value = String(value.dropFirst(7)).removingPercentEncoding ?? value
+        }
+        return decodeHeader(value)
+    }
+
+    private static func parsePart(_ raw: String, into out: inout ParsedBody) {
+        let (headers, body) = splitHeaders(raw)
+        let contentType = (headers["content-type"] ?? "text/plain").lowercased()
+        let disposition = (headers["content-disposition"] ?? "").lowercased()
+        let transfer = (headers["content-transfer-encoding"] ?? "").lowercased()
+        let filename = param(headers["content-disposition"] ?? "", "filename")
+            ?? param(headers["content-type"] ?? "", "name")
+
+        if contentType.hasPrefix("multipart/"), let boundary = param(headers["content-type"] ?? "", "boundary") {
+            let parts = body.components(separatedBy: "--" + boundary)
+            for part in parts {
+                let trimmed = part.trimmingCharacters(in: CharacterSet(charactersIn: "\r\n-"))
+                if trimmed.isEmpty || trimmed == "--" { continue }
+                parsePart(part.hasPrefix("\n") || part.hasPrefix("\r") ? String(part.drop(while: { $0 == "\r" || $0 == "\n" })) : part, into: &out)
+            }
+            return
+        }
+
+        let charset = param(headers["content-type"] ?? "", "charset") ?? "utf-8"
+        func decodedData() -> Data {
+            if transfer.contains("base64") {
+                let cleaned = body.filter { !$0.isWhitespace }
+                return Data(base64Encoded: cleaned) ?? Data()
+            }
+            if transfer.contains("quoted-printable") {
+                return decodeQuotedPrintable(body)
+            }
+            return Data(body.utf8)
+        }
+
+        if disposition.contains("attachment") || (filename != nil && !contentType.hasPrefix("text/")) {
+            let data = decodedData()
+            if !data.isEmpty {
+                out.attachments.append(Attachment(
+                    filename: filename ?? "附件",
+                    mimeType: contentType.components(separatedBy: ";").first ?? "application/octet-stream",
+                    data: data))
+            }
+            return
+        }
+        if contentType.hasPrefix("text/html") {
+            if let text = string(from: decodedData(), charset: charset) { out.html = text }
+        } else if contentType.hasPrefix("text/") {
+            if let text = string(from: decodedData(), charset: charset) { out.text = text }
+        } else if let filename {
+            let data = decodedData()
+            if !data.isEmpty {
+                out.attachments.append(Attachment(filename: filename, mimeType: contentType, data: data))
+            }
+        }
+    }
+
+    static func stripHTML(_ html: String) -> String {
+        var text = html
+        text = text.replacingOccurrences(of: "(?is)<(script|style)[^>]*>.*?</\\1>", with: " ", options: .regularExpression)
+        text = text.replacingOccurrences(of: "(?i)<br[^>]*>", with: "\n", options: .regularExpression)
+        text = text.replacingOccurrences(of: "(?i)</p>", with: "\n\n", options: .regularExpression)
+        text = text.replacingOccurrences(of: "<[^>]+>", with: "", options: .regularExpression)
+        let entities = ["&nbsp;": " ", "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": "\"", "&#39;": "'"]
+        for (k, v) in entities { text = text.replacingOccurrences(of: k, with: v) }
+        return text.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    static func parseAddress(_ raw: String) -> (name: String, email: String) {
+        let decoded = decodeHeader(raw)
+        if let lt = decoded.firstIndex(of: "<"), let gt = decoded.firstIndex(of: ">"), lt < gt {
+            let name = String(decoded[..<lt]).trimmingCharacters(in: CharacterSet(charactersIn: " \""))
+            let email = String(decoded[decoded.index(after: lt)..<gt])
+            return (name.isEmpty ? email : name, email)
+        }
+        return (decoded, decoded)
+    }
+
+    static func parseDate(_ raw: String) -> Date {
+        let cleaned = raw.components(separatedBy: "(").first ?? raw
+        let formats = [
+            "EEE, d MMM yyyy HH:mm:ss Z", "EEE, dd MMM yyyy HH:mm:ss Z",
+            "d MMM yyyy HH:mm:ss Z", "EEE, d MMM yyyy HH:mm Z",
+            "yyyy-MM-dd HH:mm:ss", "EEE, d MMM yyyy HH:mm:ss"
+        ]
+        for format in formats {
+            let f = DateFormatter()
+            f.locale = Locale(identifier: "en_US_POSIX")
+            f.dateFormat = format
+            if let date = f.date(from: cleaned.trimmingCharacters(in: .whitespaces)) { return date }
+        }
+        return Date()
+    }
+}

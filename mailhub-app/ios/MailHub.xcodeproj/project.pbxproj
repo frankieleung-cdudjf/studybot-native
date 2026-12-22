@@ -1,0 +1,164 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		6C3BED0F0CB81537D80CB2EC /* MailHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C5A78CE0CCE0CF9B0019C99 /* MailHubApp.swift */; };
+		E0FADF967BE69B1E9F5982E1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4EFE066E4E15DF67EF08EE /* Models.swift */; };
+		0EE827E35B9CB786EFDCCD90 /* Security.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C930DC03F44A6C9689A280F /* Security.swift */; };
+		F890678807B6DD3727935841 /* MIME.swift in Sources */ = {isa = PBXBuildFile; fileRef = C411A65FEF9D602266E624D1 /* MIME.swift */; };
+		125FA7979D637F7FD9CBA46B /* MailClients.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC822A612A8B7E125E14B9C /* MailClients.swift */; };
+		A87787FE59E2ED4069B086BB /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C060438392E4012BF8EA0E /* Store.swift */; };
+		F13E0276FA76AC1908DE4E7C /* LocalTranslate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29C725C0EF8E27AAAF3E08B2 /* LocalTranslate.swift */; };
+		7999DCF0DE52956B2E3A663B /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4AE0E69859FB7BC12ADAF7C /* Views.swift */; };
+		E81BD923770EFD27C37FD148 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 854BAF93AB8B5A2F9366B194 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		0CBA5C34985D65298407B811 /* MailHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MailHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C5A78CE0CCE0CF9B0019C99 /* MailHubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailHubApp.swift; sourceTree = "<group>"; };
+		8B4EFE066E4E15DF67EF08EE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3C930DC03F44A6C9689A280F /* Security.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Security.swift; sourceTree = "<group>"; };
+		C411A65FEF9D602266E624D1 /* MIME.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIME.swift; sourceTree = "<group>"; };
+		1CC822A612A8B7E125E14B9C /* MailClients.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailClients.swift; sourceTree = "<group>"; };
+		45C060438392E4012BF8EA0E /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		29C725C0EF8E27AAAF3E08B2 /* LocalTranslate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalTranslate.swift; sourceTree = "<group>"; };
+		D4AE0E69859FB7BC12ADAF7C /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		854BAF93AB8B5A2F9366B194 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1F52123E56043BFD8C38DB63 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		BD44F36BB2CB1DFC86DCFDE8 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		26955810525A3A95D6F99827 /* MailHub */ = {
+			isa = PBXGroup;
+			children = (
+				3C5A78CE0CCE0CF9B0019C99 /* MailHubApp.swift */,
+				8B4EFE066E4E15DF67EF08EE /* Models.swift */,
+				3C930DC03F44A6C9689A280F /* Security.swift */,
+				C411A65FEF9D602266E624D1 /* MIME.swift */,
+				1CC822A612A8B7E125E14B9C /* MailClients.swift */,
+				45C060438392E4012BF8EA0E /* Store.swift */,
+				29C725C0EF8E27AAAF3E08B2 /* LocalTranslate.swift */,
+				D4AE0E69859FB7BC12ADAF7C /* Views.swift */,
+				854BAF93AB8B5A2F9366B194 /* Assets.xcassets */,
+				1F52123E56043BFD8C38DB63 /* Info.plist */,
+			);
+			path = MailHub;
+			sourceTree = "<group>";
+		};
+		2BE15EC0245B7F8C85822824 = {
+			isa = PBXGroup;
+			children = (
+				26955810525A3A95D6F99827 /* MailHub */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* MailHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2DAEB06ECED2A120D5D9042 /* Build configuration list for PBXNativeTarget "MailHub" */;
+			buildPhases = (
+				1D32129EF21DA82AF4F09F88 /* Sources */,
+				BD44F36BB2CB1DFC86DCFDE8 /* Frameworks */,
+				7455A8F4BCCF4B096609591D /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = MailHub;
+			productName = MailHub;
+			productReference = 0CBA5C34985D65298407B811 /* MailHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = { CreatedOnToolsVersion = 16.0; };
+				};
+			};
+			buildConfigurationList = 3DC652F212FDCBB426753E7C /* Build configuration list for PBXProject "MailHub" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = ( en, Base, );
+			mainGroup = 2BE15EC0245B7F8C85822824;
+			productRefGroup = 2BE15EC0245B7F8C85822824;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ( 42AEFBAE01D2DFD981F7DA7D /* MailHub */, );
+		};
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		7455A8F4BCCF4B096609591D /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (E81BD923770EFD27C37FD148 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		1D32129EF21DA82AF4F09F88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C3BED0F0CB81537D80CB2EC /* MailHubApp.swift in Sources */,
+				E0FADF967BE69B1E9F5982E1 /* Models.swift in Sources */,
+				0EE827E35B9CB786EFDCCD90 /* Security.swift in Sources */,
+				F890678807B6DD3727935841 /* MIME.swift in Sources */,
+				125FA7979D637F7FD9CBA46B /* MailClients.swift in Sources */,
+				A87787FE59E2ED4069B086BB /* Store.swift in Sources */,
+				F13E0276FA76AC1908DE4E7C /* LocalTranslate.swift in Sources */,
+				7999DCF0DE52956B2E3A663B /* Views.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		1BFEF058FC915816555210CC /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+		A6120C4C5D30B57B4566307F /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; }; name = Release; };
+		1A4784061330F2D212DD116C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MailHub/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.mailhub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E8360BD69633DC4B3024D425 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MailHub/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.mailhub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		3DC652F212FDCBB426753E7C /* Build configuration list for PBXProject "MailHub" */ = {isa = XCConfigurationList; buildConfigurations = (1BFEF058FC915816555210CC /* Debug */, A6120C4C5D30B57B4566307F /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A2DAEB06ECED2A120D5D9042 /* Build configuration list for PBXNativeTarget "MailHub" */ = {isa = XCConfigurationList; buildConfigurations = (1A4784061330F2D212DD116C /* Debug */, E8360BD69633DC4B3024D425 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
