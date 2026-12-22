@@ -1,6 +1,9 @@
 name: MailX iOS15 Build
 
 on:
+  push:
+    branches: [mailhub]
+    paths: [".github/workflows/mailx-ios15.yml","mailhub-app/**"]
   workflow_dispatch:
 
 permissions:
