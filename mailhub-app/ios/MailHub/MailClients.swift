@@ -22,7 +22,6 @@ final class TLSConnection {
 
     func connect(host: String, port: Int) async throws {
         let params = NWParameters(tls: NWProtocolTLS.Options())
-        params.requiredInterfaceType = .wifi
         let conn = NWConnection(host: NWEndpoint.Host(host),
                                 port: NWEndpoint.Port(rawValue: UInt16(port)) ?? 993,
                                 using: params)
