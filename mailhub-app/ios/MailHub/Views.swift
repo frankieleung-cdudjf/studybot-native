@@ -1,6 +1,8 @@
 import SwiftUI
 import WebKit
 import UniformTypeIdentifiers
+import UserNotifications
+import UIKit
 
 // MARK: - 三境苹果风基础组件
 
@@ -30,6 +32,297 @@ struct GlassCard<Content: View>: View {
     }
 }
 
+
+// MARK: - QQ邮箱式彩色功能图标（三境玻璃质感）
+
+struct IconBadge: View {
+    let icon: String; let colors: [Color]; var size: CGFloat = 34
+    var body: some View {
+        RoundedRectangle(cornerRadius: size*0.28, style: .continuous)
+            .fill(LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing))
+            .frame(width: size, height: size)
+            .overlay(Image(systemName: icon).font(.system(size: size*0.48, weight: .semibold)).foregroundStyle(.white))
+            .overlay(RoundedRectangle(cornerRadius: size*0.28, style: .continuous).stroke(.white.opacity(0.35), lineWidth: 0.7))
+            .shadow(color: colors.first?.opacity(0.35) ?? .clear, radius: 5, y: 2)
+    }
+}
+
+struct FeatureRow: View {
+    let icon: String; let colors: [Color]; let title: String
+    var subtitle: String = ""; var badge: Int = 0
+    var body: some View {
+        HStack(spacing: 12) {
+            IconBadge(icon: icon, colors: colors)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(title).font(.body)
+                if !subtitle.isEmpty { Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1) }
+            }
+            Spacer()
+            if badge > 0 {
+                Text("\(badge)").font(.caption.bold()).padding(.horizontal, 7).padding(.vertical, 2)
+                    .background(Color.blue.opacity(0.14), in: Capsule()).foregroundStyle(.blue)
+            }
+            Image(systemName: "chevron.right").font(.caption.bold()).foregroundStyle(.tertiary)
+        }
+        .padding(.vertical, 3)
+        .contentShape(Rectangle())
+    }
+}
+
+func folderColors(_ folder: MailFolder) -> [Color] {
+    let n = folder.name.lowercased()
+    if n == "inbox" { return [.orange, .yellow] }
+    if n.contains("sent") { return [.gray, .secondary] }
+    if n.contains("draft") { return [.indigo, .purple] }
+    if n.contains("trash") || n.contains("deleted") { return [.red, .pink] }
+    if n.contains("junk") || n.contains("spam") { return [.brown, .orange] }
+    if n.contains("archive") { return [.teal, .green] }
+    return [.blue, .cyan]
+}
+
+// MARK: - 邮箱首页（账号头 + 搜索 + 分组彩色列表）
+
+struct MailHomeView: View {
+    @EnvironmentObject var store: MailStore
+    @Binding var tab: Int
+    @State private var showAddAccount = false
+    @State private var notifStatus: UNAuthorizationStatus = .notDetermined
+
+    private var primary: MailAccount? { store.accounts.first }
+    private var starred: [MailMessage] { store.messages.filter { $0.isStarred } }
+    private var unread: [MailMessage] { store.messages.filter { !$0.isRead && $0.folder.uppercased() == "INBOX" } }
+    private var withAttachment: [MailMessage] { store.messages.filter { $0.hasAttachment } }
+
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                MeshBackground()
+                ScrollView {
+                    VStack(spacing: 16) {
+                        accountHeader
+                        searchBar
+                        if notifStatus != .authorized && notifStatus != .provisional {
+                            notificationCard
+                        }
+                        groupCard("我的邮件") {
+                            Button { tab = 1 } label: {
+                                FeatureRow(icon: "tray.full.fill", colors: [.orange, .yellow], title: "统一收件箱",
+                                           subtitle: "\(store.accounts.count) 个邮箱合并", badge: store.totalUnread)
+                            }.buttonStyle(.plain)
+                            divider
+                            NavigationLink { FilteredMessagesView(title: "未读邮件", messages: unread) } label: {
+                                FeatureRow(icon: "envelope.badge.fill", colors: [.blue, .cyan], title: "未读邮件", badge: unread.count)
+                            }.buttonStyle(.plain)
+                            divider
+                            NavigationLink { ContactsView(importantOnly: true) } label: {
+                                FeatureRow(icon: "bookmark.fill", colors: [.orange, .pink], title: "重要联系人", subtitle: "按来信频率")
+                            }.buttonStyle(.plain)
+                            divider
+                            NavigationLink { FilteredMessagesView(title: "星标邮件", messages: starred) } label: {
+                                FeatureRow(icon: "star.fill", colors: [.yellow, .orange], title: "星标邮件", badge: starred.count)
+                            }.buttonStyle(.plain)
+                        }
+                        ForEach(store.accounts) { account in
+                            groupCard("\(account.provider.name) · 文件夹") {
+                                let folders = store.foldersByAccount[account.id] ?? [MailFolder(name: "INBOX")]
+                                ForEach(Array(folders.enumerated()), id: \.element.id) { idx, folder in
+                                    if idx > 0 { divider }
+                                    Button {
+                                        store.selectedAccountID = account.id
+                                        store.selectedFolder = folder.name
+                                        tab = 1
+                                        Task { await store.refresh(account: account) }
+                                    } label: {
+                                        FeatureRow(icon: folder.icon, colors: folderColors(folder),
+                                                   title: folder.displayName,
+                                                   badge: folder.name.uppercased() == "INBOX" ? account.unreadCount : 0)
+                                    }.buttonStyle(.plain)
+                                }
+                            }
+                        }
+                        groupCard("我的应用") {
+                            NavigationLink { FilteredMessagesView(title: "附件管理", messages: withAttachment) } label: {
+                                FeatureRow(icon: "paperclip", colors: [.indigo, .blue], title: "附件管理", badge: withAttachment.count)
+                            }.buttonStyle(.plain)
+                            divider
+                            NavigationLink { ContactsView(importantOnly: false) } label: {
+                                FeatureRow(icon: "person.crop.circle.fill", colors: [.orange, .yellow], title: "通讯录", subtitle: "来自已收邮件发件人")
+                            }.buttonStyle(.plain)
+                            divider
+                            Button { tab = 3 } label: {
+                                FeatureRow(icon: "doc.text.fill", colors: [.green, .teal], title: "草稿箱", subtitle: "只存本机", badge: store.drafts.count)
+                            }.buttonStyle(.plain)
+                            divider
+                            Button { tab = 4 } label: {
+                                FeatureRow(icon: "lock.shield.fill", colors: [.purple, .pink], title: "隐私与安全", subtitle: "凭据与邮件只在本机")
+                            }.buttonStyle(.plain)
+                        }
+                        Text("无服务器中转：后台由系统定时唤醒查信并本地通知（通常 15 分钟至数小时，系统决定），不是秒级推送；前台每 5 分钟自动查信。")
+                            .font(.caption).foregroundStyle(.secondary).padding(.horizontal, 4)
+                    }
+                    .padding()
+                    .padding(.bottom, 70)
+                }
+            }
+            .navigationTitle("MailX")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { showAddAccount = true } label: {
+                        Image(systemName: "plus").font(.headline)
+                            .padding(8).background(.ultraThinMaterial, in: Circle())
+                    }
+                }
+            }
+            .sheet(isPresented: $showAddAccount) { AddAccountView() }
+            .task { await refreshNotifStatus() }
+        }
+    }
+
+    private var divider: some View { Divider().padding(.leading, 46) }
+
+    private func groupCard<Content: View>(_ title: String, @ViewBuilder content: () -> Content) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(title).font(.footnote.bold()).foregroundStyle(.secondary).padding(.leading, 6)
+            GlassCard {
+                VStack(spacing: 6) { content() }
+                    .padding(.horizontal, 14).padding(.vertical, 10)
+            }
+        }
+    }
+
+    private var accountHeader: some View {
+        GlassCard {
+            HStack(spacing: 12) {
+                ZStack {
+                    Circle().fill(LinearGradient(colors: [.cyan, .purple], startPoint: .topLeading, endPoint: .bottomTrailing))
+                        .frame(width: 52, height: 52)
+                    Text(String((primary?.label ?? "M").prefix(1)).uppercased())
+                        .font(.title3.bold()).foregroundStyle(.white)
+                }
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(primary?.label ?? "尚未添加邮箱").font(.headline).lineLimit(1)
+                    Text(primary?.email ?? "点右上角 + 添加 QQ/网易/Gmail/苹果邮箱")
+                        .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    if store.totalUnread > 0 {
+                        Text("\(store.totalUnread) 封未读").font(.caption.bold()).foregroundStyle(.blue)
+                    }
+                }
+                Spacer()
+                if store.isRefreshing { ProgressView() }
+                Button { Task { await store.refreshAll() } } label: {
+                    Image(systemName: "arrow.clockwise").font(.headline)
+                        .padding(9).background(.ultraThinMaterial, in: Circle())
+                }
+            }
+            .padding(14)
+        }
+    }
+
+    private var searchBar: some View {
+        Button { tab = 2 } label: {
+            HStack(spacing: 8) {
+                Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
+                Text("搜索全部邮箱").foregroundStyle(.secondary)
+                Spacer()
+            }
+            .padding(.horizontal, 14).padding(.vertical, 11)
+            .background(.ultraThinMaterial, in: Capsule())
+            .overlay(Capsule().stroke(.white.opacity(0.25), lineWidth: 0.7))
+        }.buttonStyle(.plain)
+    }
+
+    private var notificationCard: some View {
+        GlassCard {
+            HStack(spacing: 12) {
+                IconBadge(icon: "bell.badge.fill", colors: [.red, .orange])
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("开启新邮件通知").font(.headline)
+                    Text(notifStatus == .denied ? "通知已被关闭，去系统设置开启后才能收到提醒" : "后台查到新邮件时弹窗、响铃并更新角标")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                Spacer()
+                Button(notifStatus == .denied ? "去设置" : "开启") {
+                    if notifStatus == .denied {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                    } else {
+                        Task { await store.requestNotificationPermission(); await refreshNotifStatus() }
+                    }
+                }.buttonStyle(.borderedProminent).controlSize(.small)
+            }.padding(14)
+        }
+    }
+
+    private func refreshNotifStatus() async {
+        notifStatus = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
+    }
+}
+
+struct FilteredMessagesView: View {
+    @EnvironmentObject var store: MailStore
+    let title: String
+    let messages: [MailMessage]
+    var body: some View {
+        ZStack {
+            MeshBackground()
+            List(messages.sorted { $0.date > $1.date }) { message in
+                NavigationLink { MessageDetailView(message: message) } label: { MessageRow(message: message) }
+                    .listRowBackground(Color.clear)
+            }
+            .listStyle(.plain).scrollContentBackground(.hidden)
+            .overlay {
+                if messages.isEmpty {
+                    VStack(spacing: 10) {
+                        Image(systemName: "tray").font(.largeTitle).foregroundStyle(.secondary)
+                        Text("这里还没有邮件").foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        .navigationTitle(title).navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+struct ContactsView: View {
+    @EnvironmentObject var store: MailStore
+    let importantOnly: Bool
+    private var contacts: [(name: String, email: String, count: Int)] {
+        var map: [String: (String, Int)] = [:]
+        for m in store.messages where !m.fromEmail.isEmpty {
+            let cur = map[m.fromEmail] ?? (m.from, 0)
+            map[m.fromEmail] = (cur.0, cur.1 + 1)
+        }
+        var list = map.map { (name: $0.value.0, email: $0.key, count: $0.value.1) }
+            .sorted { $0.count > $1.count }
+        if importantOnly { list = Array(list.prefix(20)) }
+        return list
+    }
+    var body: some View {
+        ZStack {
+            MeshBackground()
+            List(contacts, id: \.email) { c in
+                HStack(spacing: 12) {
+                    ZStack {
+                        Circle().fill(LinearGradient(colors: [.cyan, .blue], startPoint: .topLeading, endPoint: .bottomTrailing))
+                            .frame(width: 40, height: 40)
+                        Text(String(c.name.prefix(1)).uppercased()).font(.headline).foregroundStyle(.white)
+                    }
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(c.name).lineLimit(1)
+                        Text(c.email).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    }
+                    Spacer()
+                    Text("\(c.count) 封").font(.caption).foregroundStyle(.secondary)
+                }
+                .listRowBackground(Color.clear)
+            }
+            .listStyle(.plain).scrollContentBackground(.hidden)
+            .overlay { if contacts.isEmpty { Text("收过邮件后发件人会出现在这里").foregroundStyle(.secondary) } }
+        }
+        .navigationTitle(importantOnly ? "重要联系人" : "通讯录").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
 // MARK: - 主界面
 
 struct ContentView: View {
@@ -47,22 +340,50 @@ struct ContentView: View {
                 lockView
             } else {
                 TabView(selection: $tab) {
+                    MailHomeView(tab: $tab)
+                        .tabItem { Label("邮箱", systemImage: "envelope.fill") }
+                        .tag(0)
                     InboxView()
                         .tabItem { Label("收件箱", systemImage: "tray.full.fill") }
                         .badge(store.totalUnread)
-                        .tag(0)
+                        .tag(1)
                     SearchView()
                         .tabItem { Label("搜索", systemImage: "magnifyingglass") }
-                        .tag(1)
+                        .tag(2)
                     ComposeEntryView(showCompose: $showCompose)
                         .tabItem { Label("写信", systemImage: "square.and.pencil") }
-                        .tag(2)
+                        .tag(3)
                     SettingsView()
                         .tabItem { Label("我的", systemImage: "person.crop.circle.fill") }
-                        .tag(3)
+                        .tag(4)
                 }
+                .toolbarBackground(.ultraThinMaterial, for: .tabBar)
             }
         }
+        .overlay(alignment: .top) {
+            if let banner = store.newMailBanner {
+                Button { tab = 1; store.newMailBanner = nil } label: {
+                    HStack(spacing: 10) {
+                        IconBadge(icon: "envelope.badge.fill", colors: [.blue, .cyan], size: 36)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(banner.title).font(.subheadline.bold()).foregroundStyle(.primary).lineLimit(1)
+                            Text(banner.body).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+                        }
+                        Spacer()
+                        Image(systemName: "xmark.circle.fill").foregroundStyle(.secondary)
+                            .onTapGesture { store.newMailBanner = nil }
+                    }
+                    .padding(12)
+                    .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).stroke(.white.opacity(0.3), lineWidth: 0.8))
+                    .shadow(color: .black.opacity(0.15), radius: 16, y: 6)
+                    .padding(.horizontal, 14)
+                }
+                .buttonStyle(.plain)
+                .transition(.move(edge: .top).combined(with: .opacity))
+            }
+        }
+        .animation(.spring(response: 0.4, dampingFraction: 0.85), value: store.newMailBanner?.id)
         .preferredColorScheme(AppearanceMode(rawValue: appearanceRaw)?.scheme)
         .task {
             if faceIDLock {
@@ -71,6 +392,10 @@ struct ContentView: View {
                 unlocked = true
             }
             await store.refreshAll()
+            while !Task.isCancelled {
+                try? await Task.sleep(nanoseconds: 5 * 60 * 1_000_000_000)
+                await store.refreshAll()
+            }
         }
         .sheet(isPresented: $showCompose) {
             ComposeView(draft: Draft(accountID: store.selectedAccountID ?? store.accounts.first?.id))
@@ -900,12 +1225,23 @@ struct SettingsView: View {
                             Label("清除本机邮件缓存", systemImage: "trash")
                         }
                     }
-                    Section("通知时效") {
-                        Text("当前账号前台实时查信；其他账号由系统后台刷新定时查信并本地通知，延迟几分钟。无服务器中转，因此不做秒级推送，换取隐私不外泄。")
+                    Section("新邮件通知") {
+                        Button { Task { await store.requestNotificationPermission() } } label: {
+                            Label("申请/检查通知权限", systemImage: "bell.badge.fill")
+                        }
+                        Button {
+                            if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                        } label: {
+                            Label("去系统设置开启通知与角标", systemImage: "gearshape.fill")
+                        }
+                        Button { store.sendTestNotification() } label: {
+                            Label("发一条测试通知", systemImage: "paperplane.fill")
+                        }
+                        Text("前台每 5 分钟自动查信并弹应用内横幅；退到后台/熄屏后由 iOS 后台刷新定时唤醒查信（最早 15 分钟，实际间隔由系统按使用习惯决定，可能数小时），查到新邮件发本地通知并更新桌面角标。无服务器中转，因此做不到秒级推送，换取邮件不经第三方。")
                             .font(.footnote).foregroundStyle(.secondary)
                     }
                     Section {
-                        Text("聚合邮箱 MailHub 1.0.0 · 最低 iOS 16")
+                        Text("MailX 1.1.0 · 最低 iOS 16")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                 }
