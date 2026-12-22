@@ -55,16 +55,16 @@ jobs:
           echo "APP_PATH=$APP_PATH"
           /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "$APP_PATH/Info.plist" || true
           /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "$APP_PATH/Info.plist" || true
-          rm -rf Payload MailHub.ipa
+          rm -rf Payload MailX.ipa
           mkdir -p Payload
           cp -R "$APP_PATH" Payload/
-          /usr/bin/zip -r MailHub.ipa Payload
-          ls -lh MailHub.ipa
-          shasum -a 256 MailHub.ipa
+          /usr/bin/zip -r MailX.ipa Payload
+          ls -lh MailX.ipa
+          shasum -a 256 MailX.ipa
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: MailHub-ipa
-          path: mailhub-app/ios/MailHub.ipa
+          name: MailX-ipa
+          path: mailhub-app/ios/MailX.ipa
           if-no-files-found: error
