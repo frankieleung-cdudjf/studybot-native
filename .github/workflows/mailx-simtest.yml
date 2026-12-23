@@ -28,12 +28,14 @@ jobs:
         run: |
           xcrun simctl list devices available | head -30
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for v in d.values() for x in v if 'iPhone' in x['name']][0])")
-          echo "UDID=$UDID"
+          export UDID; echo "UDID=$UDID"
           xcrun simctl boot "$UDID" || true
           xcrun simctl bootstatus "$UDID" -b
           APP=mailhub-app/ios/build-sim/Build/Products/Debug-iphonesimulator/MailHub.app
           xcrun simctl install "$UDID" "$APP"
-          timeout 25 xcrun simctl launch --console-pty "$UDID" com.tifen.mailhub > /tmp/console.log 2>&1; echo "console rc=$?"
+          python3 -c "import subprocess,os; f=open('/tmp/console.log','wb'); p=subprocess.Popen(['xcrun','simctl','launch','--console-pty',os.environ['UDID'],'com.tifen.mailhub'],stdout=f,stderr=subprocess.STDOUT); print('console rc=', end='');
+            try: print(p.wait(timeout=25))
+            except subprocess.TimeoutExpired: p.kill(); print('still-running')" || true
           cat /tmp/console.log
           xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub || echo "PROCESS_NOT_RUNNING"
           echo "== crash reports in sim =="
