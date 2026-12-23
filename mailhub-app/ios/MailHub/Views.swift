@@ -263,7 +263,7 @@ struct FilteredMessagesView: View {
         ZStack {
             MeshBackground()
             List(messages.sorted { $0.date > $1.date }) { message in
-                NavigationLink { MessageDetailView(message: message) } label: { MessageRow(message: message) }
+                NavigationLink { MessageDetailView(message: message, siblings: messages.sorted { $0.date > $1.date }) } label: { MessageRow(message: message) }
                     .listRowBackground(Color.clear)
             }
             .listStyle(.plain).scrollContentBackground(.hidden)
@@ -473,25 +473,15 @@ struct ContentView: View {
             if faceIDLock && !unlocked {
                 lockView
             } else {
-                TabView(selection: $tab) {
-                    MailHomeView(tab: $tab)
-                        .tabItem { Label("邮箱", systemImage: "envelope.fill") }
-                        .tag(0)
-                    InboxView()
-                        .tabItem { Label("收件箱", systemImage: "tray.full.fill") }
-                        .badge(store.totalUnread)
-                        .tag(1)
-                    SearchView()
-                        .tabItem { Label("搜索", systemImage: "magnifyingglass") }
-                        .tag(2)
-                    ComposeEntryView(showCompose: $showCompose)
-                        .tabItem { Label("写信", systemImage: "square.and.pencil") }
-                        .tag(3)
-                    SettingsView()
-                        .tabItem { Label("我的", systemImage: "person.crop.circle.fill") }
-                        .tag(4)
+                ZStack {
+                    MailHomeView(tab: $tab).opacity(tab == 0 ? 1 : 0).allowsHitTesting(tab == 0)
+                    InboxView().opacity(tab == 1 ? 1 : 0).allowsHitTesting(tab == 1)
+                    SearchView().opacity(tab == 2 ? 1 : 0).allowsHitTesting(tab == 2)
+                    ComposeEntryView(showCompose: $showCompose).opacity(tab == 3 ? 1 : 0).allowsHitTesting(tab == 3)
+                    SettingsView().opacity(tab == 4 ? 1 : 0).allowsHitTesting(tab == 4)
                 }
-                .toolbarBackground(.ultraThinMaterial, for: .tabBar)
+                .padding(.bottom, 78)
+                .overlay(alignment: .bottom) { capsuleTabBar }
             }
         }
         .overlay(alignment: .top) {
@@ -542,6 +532,44 @@ struct ContentView: View {
         } message: {
             Text(store.errorMessage ?? "")
         }
+    }
+
+    private var capsuleTabBar: some View {
+        let items: [(String, String)] = [("envelope.fill", "邮箱"), ("tray.full.fill", "收件箱"),
+                                         ("magnifyingglass", "搜索"), ("square.and.pencil", "写信"),
+                                         ("person.crop.circle.fill", "我的")]
+        return HStack(spacing: 2) {
+            ForEach(Array(items.enumerated()), id: \.offset) { idx, item in
+                Button {
+                    withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) { tab = idx }
+                } label: {
+                    VStack(spacing: 2) {
+                        Image(systemName: item.0).font(.system(size: 19, weight: .semibold))
+                        Text(item.1).font(.caption2)
+                    }
+                    .foregroundStyle(tab == idx ? Color.blue : Color.secondary)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 7)
+                    .background(tab == idx ? Color.blue.opacity(0.14) : Color.clear, in: Capsule())
+                    .overlay(alignment: .topTrailing) {
+                        if idx == 1 && store.totalUnread > 0 {
+                            Text(store.totalUnread > 99 ? "99+" : "\(store.totalUnread)")
+                                .font(.caption2.bold()).foregroundStyle(.white)
+                                .padding(.horizontal, 5).padding(.vertical, 1)
+                                .background(.red, in: Capsule())
+                                .offset(x: -8, y: -2)
+                        }
+                    }
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding(6)
+        .background(.ultraThinMaterial, in: Capsule())
+        .overlay(Capsule().stroke(Color.white.opacity(0.35), lineWidth: 0.8))
+        .shadow(color: .black.opacity(0.16), radius: 18, y: 8)
+        .padding(.horizontal, 16)
+        .padding(.bottom, 8)
     }
 
     private var lockView: some View {
@@ -666,7 +694,7 @@ struct InboxView: View {
             }
             ForEach(store.visibleMessages()) { message in
                 NavigationLink {
-                    MessageDetailView(message: message)
+                    MessageDetailView(message: message, siblings: store.visibleMessages())
                 } label: {
                     MessageRow(message: message)
                 }
@@ -715,6 +743,89 @@ struct InboxView: View {
     }
 }
 
+
+/// 发件人品牌头像：QQ 号取真头像，知名品牌用品牌色+标志字母/图标，其余按域名确定性配色首字（不请求第三方）
+struct SenderAvatar: View {
+    let message: MailMessage
+    var size: CGFloat = 42
+    private var domain: String {
+        message.fromEmail.split(separator: "@").last.map(String.init)?.lowercased() ?? ""
+    }
+    private var brand: (letter: String, colors: [Color], icon: String?)? {
+        let d = domain
+        let table: [(String, String, [Color], String?)] = [
+            ("github", "G", [.black, .gray], "chevron.left.forwardslash.chevron.right"),
+            ("gitlab", "G", [.orange, .red], nil),
+            ("qq.com", "Q", [.blue, .cyan], nil), ("tencent", "腾", [.blue, .indigo], nil),
+            ("163.com", "网", [.red, .orange], nil), ("126.com", "网", [.red, .pink], nil),
+            ("google", "G", [.red, .orange], nil), ("gmail", "G", [.red, .yellow], "envelope.fill"),
+            ("apple", "", [.gray, .black], "apple.logo"), ("icloud", "", [.cyan, .blue], "cloud.fill"),
+            ("microsoft", "M", [.blue, .teal], nil), ("outlook", "O", [.blue, .indigo], nil),
+            ("amazon", "a", [.orange, .yellow], nil), ("taobao", "淘", [.orange, .red], nil),
+            ("alibaba", "阿", [.orange, .red], nil), ("alipay", "支", [.blue, .cyan], nil),
+            ("jd.com", "京", [.red, .pink], nil), ("bilibili", "B", [.pink, .purple], "play.tv.fill"),
+            ("zhihu", "知", [.blue, .cyan], nil), ("weibo", "微", [.red, .orange], nil),
+            ("paypal", "P", [.blue, .indigo], nil), ("netflix", "N", [.red, .black], nil),
+            ("spotify", "S", [.green, .teal], "music.note"), ("youtube", "", [.red, .pink], "play.fill"),
+            ("twitter", "X", [.black, .gray], nil), ("x.com", "X", [.black, .gray], nil),
+            ("facebook", "f", [.blue, .indigo], nil), ("instagram", "", [.purple, .pink], "camera.fill"),
+            ("linkedin", "in", [.blue, .cyan], nil), ("dropbox", "", [.blue, .cyan], "shippingbox.fill"),
+            ("notion", "N", [.black, .gray], nil), ("steam", "", [.indigo, .black], "gamecontroller.fill"),
+            ("douyin", "抖", [.black, .purple], "music.note"), ("xiaohongshu", "红", [.red, .pink], nil),
+            ("baidu", "百", [.blue, .indigo], nil), ("sina", "新", [.red, .orange], nil),
+            ("sohu", "搜", [.red, .yellow], nil), ("yahoo", "Y", [.purple, .indigo], nil),
+            ("bank", "银", [.teal, .green], "building.columns.fill"),
+            ("icbc", "工", [.red, .orange], nil), ("ccb", "建", [.blue, .indigo], nil),
+            ("abchina", "农", [.green, .teal], nil), ("boc", "中", [.red, .pink], nil),
+            ("cmbchina", "招", [.red, .orange], nil),
+        ]
+        for row in table where d.contains(row.0) { return (row.1, row.2, row.3) }
+        return nil
+    }
+    private var qqNumber: String? {
+        let local = message.fromEmail.split(separator: "@").first.map(String.init) ?? ""
+        return (domain == "qq.com" && !local.isEmpty && local.allSatisfy { $0.isNumber }) ? local : nil
+    }
+    var body: some View {
+        ZStack {
+            if let qqNumber, let url = URL(string: "https://q1.qlogo.cn/g?b=qq&nk=\(qqNumber)&s=100") {
+                AsyncImage(url: url) { phase in
+                    if let image = phase.image {
+                        image.resizable().scaledToFill()
+                    } else { fallback }
+                }
+            } else { fallback }
+            if !message.isRead {
+                Circle().fill(.blue).frame(width: 10, height: 10)
+                    .overlay(Circle().stroke(Color(.systemBackground), lineWidth: 1.5))
+                    .offset(x: size * 0.38, y: -size * 0.38)
+            }
+        }
+        .frame(width: size, height: size)
+        .clipShape(Circle())
+    }
+    private var fallback: some View {
+        let palette: [[Color]] = [[.blue, .cyan], [.purple, .pink], [.orange, .red],
+                                  [.green, .teal], [.indigo, .purple], [.pink, .orange]]
+        let colors = brand?.colors ?? palette[abs(domain.hashValue) % palette.count]
+        return ZStack {
+            LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
+            if let icon = brand?.icon {
+                Image(systemName: icon).font(.system(size: size * 0.42, weight: .semibold)).foregroundStyle(.white)
+            } else {
+                Text(brand?.letter ?? String(message.from.prefix(1)).uppercased())
+                    .font(.system(size: size * 0.42, weight: .bold)).foregroundStyle(.white)
+            }
+        }
+    }
+}
+
+func cleanPreview(_ message: MailMessage) -> String {
+    var text = MIME.makePreview(fromRaw: message.preview)
+    if text.isEmpty { text = MIME.makePreview(fromRaw: message.bodyText) }
+    return text.isEmpty ? "点击查看这封邮件的内容" : text
+}
+
 struct MessageRow: View {
     @EnvironmentObject var store: MailStore
     let message: MailMessage
@@ -725,17 +836,7 @@ struct MessageRow: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 10) {
-            ZStack {
-                Circle().fill((account?.provider.color ?? .gray).opacity(0.18))
-                    .frame(width: 42, height: 42)
-                Text(String(message.from.prefix(1)).uppercased())
-                    .font(.headline)
-                    .foregroundStyle(account?.provider.color ?? .gray)
-                if !message.isRead {
-                    Circle().fill(.blue).frame(width: 10, height: 10)
-                        .offset(x: 16, y: -16)
-                }
-            }
+            SenderAvatar(message: message, size: 42)
             VStack(alignment: .leading, spacing: 3) {
                 HStack {
                     Text(message.from)
@@ -762,7 +863,7 @@ struct MessageRow: View {
                     if message.hasAttachment {
                         Image(systemName: "paperclip").font(.caption2).foregroundStyle(.secondary)
                     }
-                    Text(message.preview)
+                    Text(cleanPreview(message))
                         .font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
             }
@@ -785,154 +886,245 @@ struct MessageRow: View {
 
 struct HTMLView: UIViewRepresentable {
     let html: String
+    @Binding var height: CGFloat
+    func makeCoordinator() -> Coordinator { Coordinator(height: $height) }
     func makeUIView(context: Context) -> WKWebView {
         let config = WKWebViewConfiguration()
-        config.defaultWebpagePreferences.allowsContentJavaScript = false
+        config.defaultWebpagePreferences.allowsContentJavaScript = true
         let view = WKWebView(frame: .zero, configuration: config)
+        view.navigationDelegate = context.coordinator
         view.isOpaque = false
         view.backgroundColor = .clear
         view.scrollView.backgroundColor = .clear
+        view.scrollView.isScrollEnabled = false
+        view.scrollView.bounces = false
         return view
     }
     func updateUIView(_ view: WKWebView, context: Context) {
+        guard context.coordinator.lastHTML != html else { return }
+        context.coordinator.lastHTML = html
         let wrapped = """
         <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
-        <style>body{font-family:-apple-system;font-size:16px;line-height:1.55;color:CanvasText;background:transparent;word-break:break-word}img{max-width:100%;height:auto}</style>
-        </head><body>\(html)</body></html>
+        <style>
+        :root{color-scheme:light dark}
+        body{font-family:-apple-system;font-size:16px;line-height:1.6;color:CanvasText;background:transparent;word-break:break-word;margin:0;padding:0}
+        img{max-width:100%!important;height:auto!important}
+        table{max-width:100%!important;border-collapse:collapse;display:block;overflow-x:auto}
+        td,th{word-break:break-word}
+        pre{white-space:pre-wrap;word-break:break-word}
+        a{color:#0a84ff}
+        *{max-width:100%}
+        </style></head><body>\(html)</body></html>
         """
         view.loadHTMLString(wrapped, baseURL: nil)
+    }
+    final class Coordinator: NSObject, WKNavigationDelegate {
+        @Binding var height: CGFloat
+        var lastHTML = ""
+        init(height: Binding<CGFloat>) { _height = height }
+        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+            webView.evaluateJavaScript("Math.max(document.body.scrollHeight, document.documentElement.scrollHeight)") { [weak self] value, _ in
+                if let h = value as? CGFloat, h > 0 {
+                    DispatchQueue.main.async { self?.height = max(120, h + 8) }
+                }
+            }
+        }
     }
 }
 
 struct MessageDetailView: View {
     @EnvironmentObject var store: MailStore
+    @Environment(\.dismiss) private var dismiss
     @State var message: MailMessage
+    let siblings: [MailMessage]
+    @State private var index: Int
     @State private var loading = true
     @State private var showTranslation = false
     @State private var shareItem: ShareItem?
+    @State private var showShareText = false
     @State private var showReply = false
     @State private var showForward = false
+    @State private var htmlHeight: CGFloat = 420
+
+    init(message: MailMessage, siblings: [MailMessage] = []) {
+        let sibs = siblings.isEmpty ? [message] : siblings
+        _message = State(initialValue: message)
+        self.siblings = sibs
+        _index = State(initialValue: sibs.firstIndex(where: { $0.id == message.id }) ?? 0)
+    }
 
     var body: some View {
         ZStack {
             MeshBackground()
             ScrollView {
-                VStack(alignment: .leading, spacing: 14) {
-                    VStack(alignment: .leading, spacing: 8) {
-                            Text(message.subject).font(.title3.bold())
-                            HStack {
-                                Text(message.from).font(.subheadline.bold())
-                                Text(message.fromEmail).font(.caption).foregroundStyle(.secondary)
-                            }
-                            Text("收件人：\(message.to)").font(.caption).foregroundStyle(.secondary)
-                            Text(message.date.formatted(date: .complete, time: .shortened))
-                                .font(.caption).foregroundStyle(.secondary)
-                        }
+                VStack(alignment: .leading, spacing: 12) {
+                    Text(message.subject).font(.title3.bold())
                         .frame(maxWidth: .infinity, alignment: .leading)
-
+                    HStack(spacing: 10) {
+                        SenderAvatar(message: message, size: 44)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(message.from).font(.subheadline.bold()).lineLimit(1)
+                            Text(message.fromEmail).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                        }
+                        Spacer()
+                        Text(message.date.formatted(date: .abbreviated, time: .shortened))
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                    Text("收件人：\(message.to)").font(.caption).foregroundStyle(.secondary)
                     Divider().opacity(0.35)
-
                     if loading {
                         HStack { Spacer(); ProgressView("正在读取正文…"); Spacer() }
                             .padding(.vertical, 40)
+                    } else if showTranslation {
+                        let source = message.bodyText.isEmpty ? MIME.stripHTML(message.bodyHTML) : message.bodyText
+                        let result = LocalTranslate.translateToChinese(source)
+                        Text(result.text.isEmpty ? "（无正文）" : result.text)
+                            .font(.body).textSelection(.enabled)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        Text("本机翻译 · 覆盖约 \(Int(result.coverage * 100))%")
+                            .font(.caption2).foregroundStyle(.secondary)
+                    } else if !message.bodyHTML.isEmpty {
+                        HTMLView(html: message.bodyHTML, height: $htmlHeight)
+                            .frame(height: htmlHeight)
                     } else {
-                        if showTranslation {
-                            translationCard
-                        }
-                        Group {
-                                if !message.bodyHTML.isEmpty {
-                                    HTMLView(html: message.bodyHTML)
-                                        .frame(minHeight: 420)
-                                } else {
-                                    Text(message.bodyText.isEmpty ? "（无正文）" : message.bodyText)
-                                        .font(.body)
-                                        .textSelection(.enabled)
-                                        .frame(maxWidth: .infinity, alignment: .leading)
+                        Text(message.bodyText.isEmpty ? "（无正文）" : message.bodyText)
+                            .font(.body).textSelection(.enabled)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                    if !loading && !message.attachments.isEmpty {
+                        Divider().opacity(0.35)
+                        Text("附件 \(message.attachments.count) 个").font(.headline)
+                        ForEach(message.attachments) { att in
+                            HStack {
+                                Image(systemName: "doc.fill").foregroundStyle(.cyan)
+                                VStack(alignment: .leading) {
+                                    Text(att.filename).lineLimit(1)
+                                    Text(att.sizeText).font(.caption).foregroundStyle(.secondary)
                                 }
+                                Spacer()
+                                Button("下载/分享") { shareItem = ShareItem(data: att.data, filename: att.filename) }
+                                    .buttonStyle(.bordered)
                             }
-                        if !message.attachments.isEmpty {
-                            Text("附件 \(message.attachments.count) 个").font(.headline)
-                            ForEach(message.attachments) { att in
-                                    HStack {
-                                        Image(systemName: "doc.fill").foregroundStyle(.cyan)
-                                        VStack(alignment: .leading) {
-                                            Text(att.filename).lineLimit(1)
-                                            Text(att.sizeText).font(.caption).foregroundStyle(.secondary)
-                                        }
-                                        Spacer()
-                                        Button("下载/分享") {
-                                            shareItem = ShareItem(data: att.data, filename: att.filename)
-                                        }
-                                        .buttonStyle(.bordered)
-                                    }
-                                    .padding(.vertical, 6)
-                            }
+                            .padding(.vertical, 4)
                         }
                     }
                 }
-                .padding()
+                .padding(.horizontal, 18)
+                .padding(.top, 12)
+                .padding(.bottom, 130)
             }
         }
         .navigationTitle("邮件")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItemGroup(placement: .bottomBar) {
-                Button { showReply = true } label: { Label("回复", systemImage: "arrowshape.turn.up.left") }
-                Spacer()
-                Button { showForward = true } label: { Label("转发", systemImage: "arrowshape.turn.up.right") }
-                Spacer()
-                Button {
-                    withAnimation(.spring()) { showTranslation.toggle() }
-                } label: {
-                    Label(showTranslation ? "原文" : "翻译", systemImage: "character.bubble")
-                }
-                Spacer()
-                Button {
-                    Task { await store.toggleStar(message); message.isStarred.toggle() }
-                } label: {
-                    Image(systemName: message.isStarred ? "star.fill" : "star")
-                }
-                Spacer()
-                Button(role: .destructive) {
-                    Task { await store.delete(message) }
-                } label: {
-                    Image(systemName: "trash")
-                }
+            ToolbarItemGroup(placement: .topBarTrailing) {
+                Button { switchMessage(-1) } label: { Image(systemName: "chevron.up") }
+                    .disabled(index <= 0)
+                Button { switchMessage(1) } label: { Image(systemName: "chevron.down") }
+                    .disabled(index >= siblings.count - 1)
             }
         }
+        .overlay(alignment: .bottomTrailing) {
+            Button {
+                withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { showTranslation.toggle() }
+            } label: {
+                HStack(spacing: 4) {
+                    Image(systemName: "character.bubble.fill")
+                    Text(showTranslation ? "原文" : "翻译").font(.subheadline.bold())
+                }
+                .padding(.horizontal, 14).padding(.vertical, 9)
+                .background(.ultraThinMaterial, in: Capsule())
+                .overlay(Capsule().stroke(Color.white.opacity(0.35), lineWidth: 0.8))
+                .shadow(color: .black.opacity(0.16), radius: 12, y: 6)
+            }
+            .buttonStyle(.plain)
+            .padding(.trailing, 18)
+            .padding(.bottom, 96)
+        }
+        .overlay(alignment: .bottom) { actionBar }
         .task {
             message = await store.loadBody(message)
             loading = false
         }
-        .sheet(item: $shareItem) { item in
-            ShareSheet(items: [item.fileURL])
+        .sheet(item: $shareItem) { item in ShareSheet(items: [item.fileURL]) }
+        .sheet(isPresented: $showShareText) {
+            ShareSheet(items: ["\(message.subject)\n\n\(message.bodyText.isEmpty ? MIME.stripHTML(message.bodyHTML) : message.bodyText)"])
         }
         .sheet(isPresented: $showReply) {
-            ComposeView(draft: Draft(
-                accountID: message.accountID,
-                to: message.fromEmail,
+            ComposeView(draft: Draft(accountID: message.accountID, to: message.fromEmail,
                 subject: message.subject.hasPrefix("Re:") ? message.subject : "Re: \(message.subject)",
                 body: "\n\n--- 原邮件 ---\n\(message.bodyText)"))
         }
         .sheet(isPresented: $showForward) {
-            ComposeView(draft: Draft(
-                accountID: message.accountID,
+            ComposeView(draft: Draft(accountID: message.accountID,
                 subject: "Fwd: \(message.subject)",
                 body: "\n\n--- 转发邮件 ---\n发件人：\(message.from) <\(message.fromEmail)>\n\(message.bodyText)"))
         }
     }
 
-    private var translationCard: some View {
-        let source = message.bodyText.isEmpty ? MIME.stripHTML(message.bodyHTML) : message.bodyText
-        let result = LocalTranslate.translateToChinese(source)
-        return VStack(alignment: .leading, spacing: 8) {
-                Label("本机翻译（正文不上传）", systemImage: "lock.shield.fill")
-                    .font(.subheadline.bold()).foregroundStyle(.cyan)
-                Text(result.text).textSelection(.enabled)
-                Text("覆盖约 \(Int(result.coverage * 100))%")
-                    .font(.caption).foregroundStyle(.secondary)
+    private var actionBar: some View {
+        HStack(spacing: 4) {
+            barButton("trash", "删除") {
+                Task { await store.delete(message); dismiss() }
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
+            barButton("square.and.arrow.up", "分享") { showShareText = true }
+            Menu {
+                Button { showReply = true } label: { Label("回复", systemImage: "arrowshape.turn.up.left") }
+                Button { showForward = true } label: { Label("转发", systemImage: "arrowshape.turn.up.right") }
+            } label: {
+                barLabel("arrowshape.turn.up.left", "回复转发")
+            }
+            Menu {
+                Button {
+                    Task { await store.toggleStar(message); message.isStarred.toggle() }
+                } label: { Label(message.isStarred ? "取消星标" : "星标", systemImage: "star") }
+                Button {
+                    Task { await store.markRead(message, read: false); dismiss() }
+                } label: { Label("标为未读", systemImage: "envelope.badge") }
+                Button {
+                    Task { await store.archive(message); dismiss() }
+                } label: { Label("归档", systemImage: "archivebox") }
+                Button { showTranslation.toggle() } label: {
+                    Label(showTranslation ? "查看原文" : "翻译全文", systemImage: "character.bubble")
+                }
+            } label: {
+                barLabel("ellipsis.circle", "更多")
+            }
+        }
+        .padding(.horizontal, 10).padding(.vertical, 8)
+        .background(.ultraThinMaterial, in: Capsule())
+        .overlay(Capsule().stroke(Color.white.opacity(0.35), lineWidth: 0.8))
+        .shadow(color: .black.opacity(0.18), radius: 18, y: 8)
+        .padding(.horizontal, 18)
+        .padding(.bottom, 14)
+    }
+
+    private func barLabel(_ icon: String, _ title: String) -> some View {
+        VStack(spacing: 2) {
+            Image(systemName: icon).font(.system(size: 18, weight: .semibold))
+            Text(title).font(.caption2)
+        }
+        .foregroundStyle(.primary)
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 4)
+    }
+
+    private func barButton(_ icon: String, _ title: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) { barLabel(icon, title) }.buttonStyle(.plain)
+    }
+
+    private func switchMessage(_ delta: Int) {
+        let next = index + delta
+        guard siblings.indices.contains(next) else { return }
+        index = next
+        message = siblings[next]
+        showTranslation = false
+        htmlHeight = 420
+        loading = true
+        Task {
+            message = await store.loadBody(message)
+            loading = false
+        }
     }
 }
 
@@ -982,7 +1174,7 @@ struct SearchView: View {
                     }
                     .padding(.horizontal)
                     List(filtered) { message in
-                        NavigationLink { MessageDetailView(message: message) } label: {
+                        NavigationLink { MessageDetailView(message: message, siblings: filtered) } label: {
                             MessageRow(message: message)
                         }
                         .listRowBackground(Color.clear)
