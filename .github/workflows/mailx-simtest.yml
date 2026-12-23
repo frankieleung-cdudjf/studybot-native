@@ -33,9 +33,12 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           APP=mailhub-app/ios/build-sim/Build/Products/Debug-iphonesimulator/MailHub.app
           xcrun simctl install "$UDID" "$APP"
-          xcrun simctl launch "$UDID" com.tifen.mailhub || echo "LAUNCH_FAILED rc=$?"
-          sleep 8
+          timeout 25 xcrun simctl launch --console-pty "$UDID" com.tifen.mailhub > /tmp/console.log 2>&1; echo "console rc=$?"
+          cat /tmp/console.log
           xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub || echo "PROCESS_NOT_RUNNING"
+          echo "== crash reports in sim =="
+          find ~/Library/Developer/CoreSimulator/Devices/"$UDID" -name "*.ips" -mmin -15 2>/dev/null | head
+          for f in $(find ~/Library/Developer/CoreSimulator/Devices/"$UDID" -name "*MailHub*.ips" -mmin -15 2>/dev/null | head -2); do echo "== $f"; head -c 4000 "$f"; echo; done
           xcrun simctl io "$UDID" screenshot /tmp/sim-shot.png || true
           ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head
           find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head
