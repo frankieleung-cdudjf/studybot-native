@@ -180,6 +180,42 @@ enum MIME {
         return text.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
+    /// 把 BODY[TEXT] 原始片段清洗成真人话摘要：去 literal 标记/MIME 头/边界/base64/QP/HTML/链接
+    static func makePreview(fromRaw raw: String) -> String {
+        var text = raw
+        if let r = text.range(of: "\\{\\d+\\}\\r\\n", options: .regularExpression) {
+            text = String(text[r.upperBound...])
+        }
+        text = text.replacingOccurrences(of: "BODY\\[[^\\]]*\\](<\\d+>)?", with: " ", options: .regularExpression)
+        // 去掉 MIME 头与边界行
+        var lines: [String] = []
+        for line in text.components(separatedBy: .newlines) {
+            let t = line.trimmingCharacters(in: .whitespaces)
+            let low = t.lowercased()
+            if t.hasPrefix("--") || low.hasPrefix("content-type:") || low.hasPrefix("content-transfer-encoding:")
+                || low.hasPrefix("content-disposition:") || low.hasPrefix("mime-version:")
+                || low.hasPrefix("charset=") || t == ")" { continue }
+            lines.append(line)
+        }
+        text = lines.joined(separator: "\n")
+        // 整段 base64 则解码
+        let compact = text.filter { !$0.isWhitespace }
+        if compact.count > 40, compact.allSatisfy({ $0.isLetter || $0.isNumber || "+/=".contains($0) }),
+           let data = Data(base64Encoded: compact),
+           let decoded = string(from: data, charset: "utf-8") ?? string(from: data, charset: "gb18030") {
+            text = decoded
+        } else if text.contains("=") {
+            if let decoded = string(from: decodeQuotedPrintable(text), charset: "utf-8") { text = decoded }
+        }
+        text = stripHTML(text)
+        text = decodeHeader(text)
+        text = text.replacingOccurrences(of: "https?://\\S+", with: " ", options: .regularExpression)
+        text = text.replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
+        text = text.trimmingCharacters(in: CharacterSet(charactersIn: " \t\r\n0123456789{}<>[]()|"))
+        if text.count < 4 { return "" }
+        return String(text.prefix(90))
+    }
+
     static func parseAddress(_ raw: String) -> (name: String, email: String) {
         let decoded = decodeHeader(raw)
         if let lt = decoded.firstIndex(of: "<"), let gt = decoded.firstIndex(of: ">"), lt < gt {
