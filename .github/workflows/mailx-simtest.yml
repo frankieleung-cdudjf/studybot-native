@@ -33,9 +33,11 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           APP=mailhub-app/ios/build-sim/Build/Products/Debug-iphonesimulator/MailHub.app
           xcrun simctl install "$UDID" "$APP"
-          python3 -c "import subprocess,os; f=open('/tmp/console.log','wb'); p=subprocess.Popen(['xcrun','simctl','launch','--console-pty',os.environ['UDID'],'com.tifen.mailhub'],stdout=f,stderr=subprocess.STDOUT); print('console rc=', end='');
-            try: print(p.wait(timeout=25))
-            except subprocess.TimeoutExpired: p.kill(); print('still-running')" || true
+          xcrun simctl launch --console-pty "$UDID" com.tifen.mailhub > /tmp/console.log 2>&1 &
+          LPID=$!
+          sleep 12
+          kill $LPID 2>/dev/null || true
+          echo "console done"
           cat /tmp/console.log
           xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub || echo "PROCESS_NOT_RUNNING"
           echo "== crash reports in sim =="
