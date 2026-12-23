@@ -682,7 +682,6 @@ struct SelectableMessageList: View {
                 Text(headerText)
                     .font(.caption).foregroundStyle(.secondary)
                     .listRowBackground(Color.clear)
-                    .selectionDisabled()
             }
             ForEach(visible) { message in
                 NavigationLink {
