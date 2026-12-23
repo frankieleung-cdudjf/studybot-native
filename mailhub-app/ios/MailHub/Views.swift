@@ -3,7 +3,6 @@ import WebKit
 import UniformTypeIdentifiers
 import UserNotifications
 import UIKit
-import CryptoKit
 
 // MARK: - 三境苹果风基础组件
 
@@ -322,7 +321,7 @@ struct ContactsView: View {
 }
 
 
-// MARK: - 账号头像（QQ头像 / Gravatar，失败彩色首字兜底）
+// MARK: - 账号头像（QQ同步真头像，非QQ彩色首字头像，不请求第三方）
 
 struct AccountAvatar: View {
     let account: MailAccount
@@ -333,8 +332,7 @@ struct AccountAvatar: View {
            qq.allSatisfy({ $0.isNumber }) {
             return URL(string: "https://q1.qlogo.cn/g?b=qq&nk=\(qq)&s=160")
         }
-        let hash = Insecure.MD5.hash(data: Data(email.utf8)).map { String(format: "%02x", $0) }.joined()
-        return URL(string: "https://www.gravatar.com/avatar/\(hash)?s=160&d=404")
+        return nil
     }
     var body: some View {
         ZStack {
