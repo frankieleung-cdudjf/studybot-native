@@ -1,0 +1,45 @@
+name: MailX Sim Launch Test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simtest:
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: |
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_${v}.app" ]; then sudo xcode-select -s "/Applications/Xcode_${v}.app"; break; fi
+          done
+          xcodebuild -version
+      - name: Build simulator
+        run: |
+          cd mailhub-app/ios
+          xcodebuild -project MailHub.xcodeproj -scheme MailHub -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build-sim \
+            CODE_SIGNING_ALLOWED=NO build 2>&1 | tail -20
+          ls build-sim/Build/Products/Debug-iphonesimulator/
+      - name: Boot sim, install, launch
+        run: |
+          xcrun simctl list devices available | head -30
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for v in d.values() for x in v if 'iPhone' in x['name']][0])")
+          echo "UDID=$UDID"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          APP=mailhub-app/ios/build-sim/Build/Products/Debug-iphonesimulator/MailHub.app
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl launch "$UDID" com.tifen.mailhub || echo "LAUNCH_FAILED rc=$?"
+          sleep 8
+          xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub || echo "PROCESS_NOT_RUNNING"
+          xcrun simctl io "$UDID" screenshot /tmp/sim-shot.png || true
+          ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head
+          find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head
+          for f in $(find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head -3); do echo "== $f"; head -60 "$f"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sim-shot
+          path: /tmp/sim-shot.png
+          if-no-files-found: ignore
