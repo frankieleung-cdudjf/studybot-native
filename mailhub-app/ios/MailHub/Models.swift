@@ -110,25 +110,63 @@ struct MailMessage: Codable, Identifiable, Hashable {
 struct MailFolder: Identifiable, Hashable {
     var id: String { name }
     var name: String
+    /// IMAP modified UTF-7 解码后的完整路径（原始 name 仍用于 SELECT 等服务器命令）
+    var decodedName: String { Self.decodeIMAPUTF7(name) }
     var displayName: String {
-        let lower = name.lowercased()
+        let decoded = decodedName
+        // 嵌套路径只显示最后一级，如 其他文件夹/QQ邮件 -> QQ邮件
+        let leaf = decoded.split(separator: "/").last.map(String.init) ?? decoded
+        let lower = leaf.lowercased()
         if lower == "inbox" { return "收件箱" }
-        if lower.contains("sent") { return "已发送" }
-        if lower.contains("draft") { return "草稿" }
-        if lower.contains("trash") || lower.contains("deleted") { return "垃圾箱" }
-        if lower.contains("junk") || lower.contains("spam") { return "垃圾邮件" }
-        if lower.contains("archive") { return "归档" }
-        return name
+        if lower.contains("sent") || leaf.contains("已发送") || leaf.contains("发件") { return "已发送" }
+        if lower.contains("draft") || leaf.contains("草稿") { return "草稿" }
+        if lower.contains("trash") || lower.contains("deleted") || leaf.contains("已删除") { return "垃圾箱" }
+        if lower.contains("junk") || lower.contains("spam") || leaf.contains("垃圾邮件") { return "垃圾邮件" }
+        if lower.contains("archive") || leaf.contains("归档") { return "归档" }
+        return leaf
     }
     var icon: String {
-        let lower = name.lowercased()
+        let leaf = decodedName.split(separator: "/").last.map(String.init) ?? decodedName
+        let lower = leaf.lowercased()
         if lower == "inbox" { return "tray.fill" }
-        if lower.contains("sent") { return "paperplane.fill" }
-        if lower.contains("draft") { return "doc.text.fill" }
-        if lower.contains("trash") || lower.contains("deleted") { return "trash.fill" }
-        if lower.contains("junk") || lower.contains("spam") { return "exclamationmark.shield.fill" }
-        if lower.contains("archive") { return "archivebox.fill" }
+        if lower.contains("sent") || leaf.contains("已发送") { return "paperplane.fill" }
+        if lower.contains("draft") || leaf.contains("草稿") { return "doc.text.fill" }
+        if lower.contains("trash") || lower.contains("deleted") || leaf.contains("已删除") { return "trash.fill" }
+        if lower.contains("junk") || lower.contains("spam") || leaf.contains("垃圾邮件") { return "exclamationmark.shield.fill" }
+        if lower.contains("archive") || leaf.contains("归档") { return "archivebox.fill" }
         return "folder.fill"
+    }
+    /// RFC 3501 modified UTF-7：&...- 段为 UTF-16BE 的 modified base64（, 代替 /），&- 表示 &
+    static func decodeIMAPUTF7(_ input: String) -> String {
+        guard input.contains("&") else { return input }
+        var result = ""
+        var rest = Substring(input)
+        while let amp = rest.firstIndex(of: "&") {
+            result += rest[..<amp]
+            let after = rest[rest.index(after: amp)...]
+            if after.hasPrefix("-") {
+                result += "&"
+                rest = after.dropFirst()
+                continue
+            }
+            guard let dash = after.firstIndex(of: "-") else {
+                result += "&" + after
+                rest = ""
+                break
+            }
+            let encoded = String(after[..<dash])
+            rest = after[after.index(after: dash)...]
+            var b64 = encoded.replacingOccurrences(of: ",", with: "/")
+            while b64.count % 4 != 0 { b64 += "=" }
+            if let data = Data(base64Encoded: b64),
+               let decoded = String(data: data, encoding: .utf16BigEndian) {
+                result += decoded
+            } else {
+                result += "&" + encoded + "-"
+            }
+        }
+        result += rest
+        return result
     }
 }
 
