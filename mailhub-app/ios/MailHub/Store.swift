@@ -285,6 +285,58 @@ final class MailStore: ObservableObject {
         await client.logout()
     }
 
+
+    /// 批量全部已读：本地立刻同步未读角标，服务器按账号合并一次登录逐封打已读标记
+    func markAllRead(_ targets: [MailMessage]) async {
+        let unread = targets.filter { m in
+            !(messages.first(where: { $0.id == m.id })?.isRead ?? m.isRead)
+        }
+        for m in unread {
+            if let idx = messages.firstIndex(where: { $0.id == m.id }) {
+                messages[idx].isRead = true
+            }
+            if m.folder.uppercased() == "INBOX",
+               let aidx = accounts.firstIndex(where: { $0.id == m.accountID }) {
+                accounts[aidx].unreadCount = max(0, accounts[aidx].unreadCount - 1)
+            }
+        }
+        persist(); updateBadge()
+        for (accountID, group) in Dictionary(grouping: unread, by: \.accountID) {
+            guard let account = accounts.first(where: { $0.id == accountID }),
+                  let credential = credential(for: account) else { continue }
+            let client = IMAPClient()
+            try? await client.login(account: account, credential: credential)
+            for m in group {
+                try? await client.setFlag(folder: m.folder, uid: m.uid, flag: "\\Seen", add: true)
+            }
+            await client.logout()
+        }
+    }
+
+    /// 批量全部删除：本地立刻移除并同步角标，服务器按账号合并一次登录逐封移垃圾箱/删除
+    func deleteAll(_ targets: [MailMessage]) async {
+        for m in targets { adjustUnread(forRemoved: m) }
+        let ids = Set(targets.map(\.id))
+        messages.removeAll { ids.contains($0.id) }
+        persist(); updateBadge()
+        for (accountID, group) in Dictionary(grouping: targets, by: \.accountID) {
+            guard let account = accounts.first(where: { $0.id == accountID }),
+                  let credential = credential(for: account) else { continue }
+            let folders = foldersByAccount[account.id] ?? []
+            let trash = folders.first(where: { $0.displayName == "垃圾箱" })
+            let client = IMAPClient()
+            try? await client.login(account: account, credential: credential)
+            for m in group {
+                if let trash, m.folder != trash.name {
+                    try? await client.move(folder: m.folder, uid: m.uid, to: trash.name)
+                } else {
+                    try? await client.delete(folder: m.folder, uid: m.uid)
+                }
+            }
+            await client.logout()
+        }
+    }
+
     func search(keyword: String) async -> [MailMessage] {
         let trimmed = keyword.trimmingCharacters(in: .whitespaces)
         guard !trimmed.isEmpty else { return [] }
