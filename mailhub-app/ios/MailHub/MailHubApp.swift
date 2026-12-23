@@ -18,7 +18,7 @@ struct MailHubApp: App {
     init() {
         UNUserNotificationCenter.current().delegate = notificationDelegate
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .badge, .sound]) { _, _ in }
-        Self.scheduleRefresh()
+        // 必须先 register 再 submit：未注册就 submit 会抛 NSInternalInconsistencyException 启动闪退
         BGTaskScheduler.shared.register(
             forTaskWithIdentifier: "com.tifen.mailhub.refresh",
             using: nil
@@ -32,6 +32,7 @@ struct MailHubApp: App {
             }
             refreshTask.expirationHandler = { work.cancel() }
         }
+        Self.scheduleRefresh()
     }
 
     static func scheduleRefresh() {
