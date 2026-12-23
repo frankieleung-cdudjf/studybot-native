@@ -229,14 +229,9 @@ final class IMAPClient {
                 }
             }
             let (fromName, fromEmail) = MIME.parseAddress(headers["from"] ?? "")
-            // 预览：第二个 literal 之后粗略取文本
             var preview = ""
             if let textRange = block.range(of: "BODY[TEXT]") {
-                let tail = String(block[textRange.upperBound...])
-                preview = MIME.stripHTML(tail)
-                    .replacingOccurrences(of: "[^\\p{L}\\p{N}，。！？、；：,.!?;:\\s]", with: "", options: .regularExpression)
-                    .trimmingCharacters(in: .whitespacesAndNewlines)
-                preview = String(preview.prefix(90))
+                preview = MIME.makePreview(fromRaw: String(block[textRange.upperBound...]))
             }
             messages.append(MailMessage(
                 accountID: account.id,
