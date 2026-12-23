@@ -187,6 +187,10 @@ final class MailStore: ObservableObject {
             updated.attachments = parsed.attachments
             updated.hasAttachment = !parsed.attachments.isEmpty
             updated.bodyLoaded = true
+            if !message.isRead, message.folder.uppercased() == "INBOX",
+               let aidx = accounts.firstIndex(where: { $0.id == message.accountID }) {
+                accounts[aidx].unreadCount = max(0, accounts[aidx].unreadCount - 1)
+            }
             updated.isRead = true
             if let idx = messages.firstIndex(where: { $0.id == message.id }) {
                 messages[idx] = updated
@@ -202,9 +206,24 @@ final class MailStore: ObservableObject {
         }
     }
 
+    private func adjustUnread(forRemoved message: MailMessage) {
+        let current = messages.first(where: { $0.id == message.id }) ?? message
+        if !current.isRead, current.folder.uppercased() == "INBOX",
+           let aidx = accounts.firstIndex(where: { $0.id == message.accountID }) {
+            accounts[aidx].unreadCount = max(0, accounts[aidx].unreadCount - 1)
+            updateBadge()
+        }
+    }
+
     func markRead(_ message: MailMessage, read: Bool) async {
+        let wasRead = messages.first(where: { $0.id == message.id })?.isRead ?? message.isRead
         if let idx = messages.firstIndex(where: { $0.id == message.id }) {
             messages[idx].isRead = read
+        }
+        // 本地立刻同步账号未读数，所有角标（Tab/首页/账号列表/桌面）同源一致，不等下次刷新跳变
+        if wasRead != read, message.folder.uppercased() == "INBOX",
+           let aidx = accounts.firstIndex(where: { $0.id == message.accountID }) {
+            accounts[aidx].unreadCount = max(0, accounts[aidx].unreadCount + (read ? -1 : 1))
         }
         guard let account = accounts.first(where: { $0.id == message.accountID }),
               let credential = credential(for: account) else { return }
@@ -231,6 +250,7 @@ final class MailStore: ObservableObject {
     }
 
     func delete(_ message: MailMessage) async {
+        adjustUnread(forRemoved: message)
         messages.removeAll { $0.id == message.id }
         persist()
         guard let account = accounts.first(where: { $0.id == message.accountID }),
@@ -256,6 +276,7 @@ final class MailStore: ObservableObject {
             errorMessage = "该邮箱没有归档文件夹"
             return
         }
+        adjustUnread(forRemoved: message)
         messages.removeAll { $0.id == message.id }
         persist()
         let client = IMAPClient()
