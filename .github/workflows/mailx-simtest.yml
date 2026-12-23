@@ -36,14 +36,14 @@ jobs:
           xcrun simctl launch --console-pty "$UDID" com.tifen.mailhub > /tmp/console.log 2>&1 &
           LPID=$!
           sleep 12
+          xcrun simctl io "$UDID" screenshot /tmp/sim-shot.png || true
+          xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub && echo "PROCESS_RUNNING_OK" || echo "PROCESS_NOT_RUNNING"
           kill $LPID 2>/dev/null || true
           echo "console done"
           cat /tmp/console.log
-          xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub || echo "PROCESS_NOT_RUNNING"
           echo "== crash reports in sim =="
           find ~/Library/Developer/CoreSimulator/Devices/"$UDID" -name "*.ips" -mmin -15 2>/dev/null | head
           for f in $(find ~/Library/Developer/CoreSimulator/Devices/"$UDID" -name "*MailHub*.ips" -mmin -15 2>/dev/null | head -2); do echo "== $f"; head -c 4000 "$f"; echo; done
-          xcrun simctl io "$UDID" screenshot /tmp/sim-shot.png || true
           ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head
           find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head
           for f in $(find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head -3); do echo "== $f"; head -60 "$f"; done
