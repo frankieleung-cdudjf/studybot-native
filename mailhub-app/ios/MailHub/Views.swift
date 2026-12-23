@@ -262,19 +262,7 @@ struct FilteredMessagesView: View {
     var body: some View {
         ZStack {
             MeshBackground()
-            List(messages.sorted { $0.date > $1.date }) { message in
-                NavigationLink { MessageDetailView(message: message, siblings: messages.sorted { $0.date > $1.date }) } label: { MessageRow(message: message) }
-                    .listRowBackground(Color.clear)
-            }
-            .listStyle(.plain).scrollContentBackground(.hidden)
-            .overlay {
-                if messages.isEmpty {
-                    VStack(spacing: 10) {
-                        Image(systemName: "tray").font(.largeTitle).foregroundStyle(.secondary)
-                        Text("这里还没有邮件").foregroundStyle(.secondary)
-                    }
-                }
-            }
+            SelectableMessageList(messages: messages.sorted { $0.date > $1.date }, emptyText: "这里还没有邮件")
         }
         .navigationTitle(title).navigationBarTitleDisplayMode(.inline)
     }
@@ -588,6 +576,242 @@ struct ContentView: View {
     }
 }
 
+
+// MARK: - 邮件列表（双指滑动批量选择 + 左右滑已读/未读/删除）
+
+/// 双指滑动选择：给底层 UITableView 装一个双指 pan，滑动经过的行直接选中，
+/// 同时回调进入选择状态。单指滚动不受影响（滚动手势限定单指）。
+struct TwoFingerSelectInstaller: UIViewRepresentable {
+    var headerRowCount: Int
+    var onBegin: () -> Void
+    var onSelectRows: (Set<Int>) -> Void
+
+    func makeCoordinator() -> Coordinator { Coordinator(parent: self) }
+    func makeUIView(context: Context) -> UIView {
+        let v = UIView()
+        v.isUserInteractionEnabled = false
+        context.coordinator.hostView = v
+        DispatchQueue.main.async { context.coordinator.installIfNeeded() }
+        return v
+    }
+    func updateUIView(_ uiView: UIView, context: Context) {
+        context.coordinator.parent = self
+        DispatchQueue.main.async { context.coordinator.installIfNeeded() }
+    }
+
+    final class Coordinator: NSObject, UIGestureRecognizerDelegate {
+        var parent: TwoFingerSelectInstaller
+        weak var hostView: UIView?
+        weak var tableView: UITableView?
+        var installed = false
+        var dragRows: Set<Int> = []
+        init(parent: TwoFingerSelectInstaller) { self.parent = parent }
+
+        func installIfNeeded() {
+            guard !installed, let host = hostView, let window = host.window else { return }
+            guard let table = findTableView(in: window) else { return }
+            tableView = table
+            table.panGestureRecognizer.maximumNumberOfTouches = 1
+            let pan = UIPanGestureRecognizer(target: self, action: #selector(handlePan(_:)))
+            pan.minimumNumberOfTouches = 2
+            pan.maximumNumberOfTouches = 2
+            pan.delegate = self
+            pan.cancelsTouchesInView = false
+            table.addGestureRecognizer(pan)
+            installed = true
+        }
+        private func findTableView(in view: UIView) -> UITableView? {
+            if let t = view as? UITableView { return t }
+            for sub in view.subviews {
+                if let t = findTableView(in: sub) { return t }
+            }
+            return nil
+        }
+        func gestureRecognizer(_ g: UIGestureRecognizer,
+                               shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer) -> Bool { true }
+        @objc func handlePan(_ pan: UIPanGestureRecognizer) {
+            guard let table = tableView else { return }
+            switch pan.state {
+            case .began:
+                dragRows = []
+                parent.onBegin()
+                select(at: pan.location(in: table), table: table)
+            case .changed:
+                select(at: pan.location(in: table), table: table)
+            default:
+                break
+            }
+        }
+        private func select(at point: CGPoint, table: UITableView) {
+            guard let indexPath = table.indexPathForRow(at: point) else { return }
+            let row = indexPath.row - parent.headerRowCount
+            guard row >= 0 else { return }
+            if dragRows.insert(row).inserted {
+                parent.onSelectRows(dragRows)
+            }
+        }
+    }
+}
+
+struct SelectableMessageList: View {
+    @EnvironmentObject var store: MailStore
+    let messages: [MailMessage]
+    var headerText: String? = nil
+    var emptyText: String = "暂无邮件"
+
+    @State private var selection: Set<String> = []
+    @State private var editMode: EditMode = .inactive
+    @State private var confirmDeleteSelected = false
+    @State private var deletedIDs: Set<String> = []
+    @State private var readOverrides: [String: Bool] = [:]
+
+    private var visible: [MailMessage] {
+        messages.filter { !deletedIDs.contains($0.id) }.map { msg in
+            var m = store.messages.first(where: { $0.id == msg.id }) ?? msg
+            if let r = readOverrides[msg.id] { m.isRead = r }
+            return m
+        }
+    }
+    private var selectedMessages: [MailMessage] {
+        visible.filter { selection.contains($0.id) }
+    }
+
+    var body: some View {
+        List(selection: $selection) {
+            if let headerText {
+                Text(headerText)
+                    .font(.caption).foregroundStyle(.secondary)
+                    .listRowBackground(Color.clear)
+                    .selectionDisabled()
+            }
+            ForEach(visible) { message in
+                NavigationLink {
+                    MessageDetailView(message: message, siblings: visible)
+                } label: {
+                    MessageRow(message: message)
+                }
+                .listRowBackground(Color.clear)
+                // 右滑：删除 + 已读/未读（已读邮件右滑为删除+未读）
+                .swipeActions(edge: .leading, allowsFullSwipe: false) {
+                    Button(role: .destructive) { deleteOne(message) } label: {
+                        Label("删除", systemImage: "trash")
+                    }
+                    Button { toggleRead(message) } label: {
+                        Label(message.isRead ? "未读" : "已读",
+                              systemImage: message.isRead ? "envelope.badge" : "envelope.open")
+                    }
+                    .tint(.blue)
+                }
+                // 左滑：删除 + 已读（已读邮件为删除+未读）
+                .swipeActions(edge: .trailing, allowsFullSwipe: false) {
+                    Button(role: .destructive) { deleteOne(message) } label: {
+                        Label("删除", systemImage: "trash")
+                    }
+                    Button { toggleRead(message) } label: {
+                        Label(message.isRead ? "未读" : "已读",
+                              systemImage: message.isRead ? "envelope.badge" : "envelope.open")
+                    }
+                    .tint(.blue)
+                }
+            }
+        }
+        .listStyle(.plain)
+        .scrollContentBackground(.hidden)
+        .environment(\.editMode, $editMode)
+        .background(
+            TwoFingerSelectInstaller(headerRowCount: headerText == nil ? 0 : 1,
+                                     onBegin: {
+                                         if !editMode.isEditing {
+                                             withAnimation { editMode = .active }
+                                         }
+                                     },
+                                     onSelectRows: { rows in
+                                         let ids = rows.compactMap { r in
+                                             visible.indices.contains(r) ? visible[r].id : nil
+                                         }
+                                         selection.formUnion(ids)
+                                     })
+        )
+        .overlay {
+            if visible.isEmpty {
+                VStack(spacing: 10) {
+                    Image(systemName: "tray").font(.largeTitle).foregroundStyle(.secondary)
+                    Text(emptyText).foregroundStyle(.secondary)
+                }
+            }
+        }
+        .safeAreaInset(edge: .bottom) {
+            if editMode.isEditing { selectionBar }
+        }
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button(editMode.isEditing ? "完成" : "选择") {
+                    withAnimation {
+                        editMode = editMode.isEditing ? .inactive : .active
+                        if !editMode.isEditing { selection = [] }
+                    }
+                }
+            }
+        }
+        .confirmationDialog("删除选中的 \(selectedMessages.count) 封邮件？",
+                            isPresented: $confirmDeleteSelected, titleVisibility: .visible) {
+            Button("全部删除", role: .destructive) { deleteSelected() }
+            Button("取消", role: .cancel) {}
+        }
+    }
+
+    private var selectionBar: some View {
+        HStack(spacing: 10) {
+            Text("已选 \(selectedMessages.count) 封")
+                .font(.subheadline.bold())
+            Spacer()
+            Button(selection.count == visible.count && !visible.isEmpty ? "取消全选" : "全选") {
+                selection = (selection.count == visible.count) ? [] : Set(visible.map(\.id))
+            }
+            Button {
+                markSelectedRead()
+            } label: {
+                Label("全部已读", systemImage: "envelope.open")
+            }
+            .disabled(selectedMessages.isEmpty)
+            Button(role: .destructive) {
+                confirmDeleteSelected = true
+            } label: {
+                Label("全部删除", systemImage: "trash")
+            }
+            .disabled(selectedMessages.isEmpty)
+        }
+        .font(.subheadline)
+        .padding(.horizontal, 16).padding(.vertical, 12)
+        .background(.ultraThinMaterial, in: Capsule())
+        .overlay(Capsule().stroke(Color.white.opacity(0.35), lineWidth: 0.8))
+        .shadow(color: .black.opacity(0.16), radius: 18, y: 8)
+        .padding(.horizontal, 16).padding(.bottom, 8)
+    }
+
+    private func toggleRead(_ message: MailMessage) {
+        readOverrides[message.id] = !message.isRead
+        Task { await store.markRead(message, read: !message.isRead) }
+    }
+    private func deleteOne(_ message: MailMessage) {
+        deletedIDs.insert(message.id)
+        selection.remove(message.id)
+        Task { await store.delete(message) }
+    }
+    private func markSelectedRead() {
+        let targets = selectedMessages
+        for m in targets { readOverrides[m.id] = true }
+        Task { await store.markAllRead(targets) }
+        withAnimation { editMode = .inactive; selection = [] }
+    }
+    private func deleteSelected() {
+        let targets = selectedMessages
+        for m in targets { deletedIDs.insert(m.id) }
+        Task { await store.deleteAll(targets) }
+        withAnimation { editMode = .inactive; selection = [] }
+    }
+}
+
 // MARK: - 收件箱 + 左上角账号切换
 
 struct InboxView: View {
@@ -686,60 +910,13 @@ struct InboxView: View {
     }
 
     private var messageList: some View {
-        List {
-            if let last = store.lastRefresh {
-                Text("上次同步 \(last.formatted(date: .omitted, time: .shortened))")
-                    .font(.caption).foregroundStyle(.secondary)
-                    .listRowBackground(Color.clear)
-            }
-            ForEach(store.visibleMessages()) { message in
-                NavigationLink {
-                    MessageDetailView(message: message, siblings: store.visibleMessages())
-                } label: {
-                    MessageRow(message: message)
-                }
-                .listRowBackground(Color.clear)
-                .swipeActions(edge: .leading) {
-                    Button {
-                        Task { await store.markRead(message, read: !message.isRead) }
-                    } label: {
-                        Label(message.isRead ? "未读" : "已读",
-                              systemImage: message.isRead ? "envelope.badge" : "envelope.open")
-                    }
-                    .tint(.blue)
-                    Button {
-                        Task { await store.toggleStar(message) }
-                    } label: {
-                        Label("星标", systemImage: "star.fill")
-                    }
-                    .tint(.orange)
-                }
-                .swipeActions(edge: .trailing) {
-                    Button(role: .destructive) {
-                        Task { await store.delete(message) }
-                    } label: {
-                        Label("删除", systemImage: "trash")
-                    }
-                    Button {
-                        Task { await store.archive(message) }
-                    } label: {
-                        Label("归档", systemImage: "archivebox")
-                    }
-                    .tint(.purple)
-                }
-            }
-        }
-        .listStyle(.plain)
-        .scrollContentBackground(.hidden)
+        SelectableMessageList(
+            messages: store.visibleMessages(),
+            headerText: store.lastRefresh.map {
+                "上次同步 \($0.formatted(date: .omitted, time: .shortened))"
+            },
+            emptyText: "暂无邮件")
         .refreshable { await store.refreshAll() }
-        .overlay {
-            if store.visibleMessages().isEmpty && !store.isRefreshing {
-                VStack(spacing: 10) {
-                    Image(systemName: "tray").font(.largeTitle).foregroundStyle(.secondary)
-                    Text("暂无邮件").foregroundStyle(.secondary)
-                }
-            }
-        }
     }
 }
 
@@ -1173,20 +1350,8 @@ struct SearchView: View {
                         if searching { ProgressView() }
                     }
                     .padding(.horizontal)
-                    List(filtered) { message in
-                        NavigationLink { MessageDetailView(message: message, siblings: filtered) } label: {
-                            MessageRow(message: message)
-                        }
-                        .listRowBackground(Color.clear)
-                    }
-                    .listStyle(.plain)
-                    .scrollContentBackground(.hidden)
-                    .overlay {
-                        if filtered.isEmpty && !searching {
-                            Text(keyword.isEmpty ? "跨全部邮箱搜索主题、发件人与正文" : "没有找到相关邮件")
-                                .foregroundStyle(.secondary)
-                        }
-                    }
+                    SelectableMessageList(messages: filtered,
+                                          emptyText: keyword.isEmpty ? "跨全部邮箱搜索主题、发件人与正文" : "没有找到相关邮件")
                 }
             }
             .navigationTitle("搜索")
