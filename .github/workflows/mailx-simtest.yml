@@ -2,7 +2,7 @@ name: MailX Sim Launch Test
 on:
   push:
     branches: [mailhub]
-    paths: [".github/workflows/mailx-simtest.yml"]
+    paths: [".github/workflows/mailx-simtest.yml", "mailhub-app/**"]
   workflow_dispatch:
 permissions:
   contents: read
