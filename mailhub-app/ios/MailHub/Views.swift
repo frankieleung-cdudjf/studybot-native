@@ -111,7 +111,7 @@ struct MailHomeView: View {
                             }.buttonStyle(.plain)
                             divider
                             NavigationLink { FilteredMessagesView(title: "未读邮件", messages: unread) } label: {
-                                FeatureRow(icon: "envelope.badge.fill", colors: [.blue, .cyan], title: "未读邮件", badge: unread.count)
+                                FeatureRow(icon: "envelope.badge.fill", colors: [.blue, .cyan], title: "未读邮件", badge: store.totalUnread)
                             }.buttonStyle(.plain)
                             divider
                             NavigationLink { ContactsView(importantOnly: true) } label: {
@@ -818,8 +818,7 @@ struct MessageDetailView: View {
             MeshBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    GlassCard {
-                        VStack(alignment: .leading, spacing: 8) {
+                    VStack(alignment: .leading, spacing: 8) {
                             Text(message.subject).font(.title3.bold())
                             HStack {
                                 Text(message.from).font(.subheadline.bold())
@@ -829,9 +828,9 @@ struct MessageDetailView: View {
                             Text(message.date.formatted(date: .complete, time: .shortened))
                                 .font(.caption).foregroundStyle(.secondary)
                         }
-                        .padding()
                         .frame(maxWidth: .infinity, alignment: .leading)
-                    }
+
+                    Divider().opacity(0.35)
 
                     if loading {
                         HStack { Spacer(); ProgressView("正在读取正文…"); Spacer() }
@@ -840,8 +839,7 @@ struct MessageDetailView: View {
                         if showTranslation {
                             translationCard
                         }
-                        GlassCard {
-                            Group {
+                        Group {
                                 if !message.bodyHTML.isEmpty {
                                     HTMLView(html: message.bodyHTML)
                                         .frame(minHeight: 420)
@@ -850,14 +848,11 @@ struct MessageDetailView: View {
                                         .font(.body)
                                         .textSelection(.enabled)
                                         .frame(maxWidth: .infinity, alignment: .leading)
-                                        .padding()
                                 }
                             }
-                        }
                         if !message.attachments.isEmpty {
                             Text("附件 \(message.attachments.count) 个").font(.headline)
                             ForEach(message.attachments) { att in
-                                GlassCard {
                                     HStack {
                                         Image(systemName: "doc.fill").foregroundStyle(.cyan)
                                         VStack(alignment: .leading) {
@@ -870,8 +865,7 @@ struct MessageDetailView: View {
                                         }
                                         .buttonStyle(.bordered)
                                     }
-                                    .padding()
-                                }
+                                    .padding(.vertical, 6)
                             }
                         }
                     }
@@ -931,17 +925,14 @@ struct MessageDetailView: View {
     private var translationCard: some View {
         let source = message.bodyText.isEmpty ? MIME.stripHTML(message.bodyHTML) : message.bodyText
         let result = LocalTranslate.translateToChinese(source)
-        return GlassCard {
-            VStack(alignment: .leading, spacing: 8) {
+        return VStack(alignment: .leading, spacing: 8) {
                 Label("本机翻译（正文不上传）", systemImage: "lock.shield.fill")
                     .font(.subheadline.bold()).foregroundStyle(.cyan)
                 Text(result.text).textSelection(.enabled)
                 Text("覆盖约 \(Int(result.coverage * 100))%")
                     .font(.caption).foregroundStyle(.secondary)
             }
-            .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
-        }
     }
 }
 
