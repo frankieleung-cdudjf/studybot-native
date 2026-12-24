@@ -1,0 +1,41 @@
+name: ShopX Sim Test
+on:
+  push:
+    branches: [shopx]
+    paths: [".github/workflows/shopx-sim.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sim:
+    runs-on: macos-15-intel
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and launch
+        timeout-minutes: 12
+        run: |
+          set -x
+          cd shopx-app/ios
+          xcodebuild -project ShopX.xcodeproj -scheme ShopX -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath build-sim CODE_SIGNING_ALLOWED=NO build
+          APP=$(ls -d build-sim/Build/Products/Release-iphonesimulator/*.app | head -n 1)
+          ls "$APP" | grep -i appicon
+          xcrun simctl list devices available | head -30
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone" | head -n 1 | sed -E 's/.*\(([0-9A-Fa-f-]+)\).*/\1/')
+          echo UDID=$UDID
+          xcrun simctl boot "$UDID" || true
+          timeout 120 xcrun simctl bootstatus "$UDID" -b || true
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl launch "$UDID" com.tifen.shopx
+          sleep 6
+          xcrun simctl io "$UDID" screenshot home.png
+          xcrun simctl terminate "$UDID" com.tifen.shopx || true
+          sleep 2
+          xcrun simctl io "$UDID" screenshot springboard.png || true
+          ls -lh *.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ShopX-sim-screenshots
+          path: shopx-app/ios/*.png
+          if-no-files-found: warn
