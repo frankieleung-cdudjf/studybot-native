@@ -1,0 +1,98 @@
+name: ShopX iOS Build
+
+on:
+  push:
+    branches: [shopx]
+    paths: [".github/workflows/shopx-ios.yml","shopx-app/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-shopx-ios:
+    runs-on: macos-15-intel
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_${v}.app" ]; then
+              sudo xcode-select -s "/Applications/Xcode_${v}.app"
+              break
+            fi
+          done
+          xcodebuild -version
+          swift --version
+
+      - name: List project
+        run: |
+          cd shopx-app/ios
+          xcodebuild -list -project ShopX.xcodeproj
+
+      - name: Archive (unsigned)
+        run: |
+          cd shopx-app/ios
+          xcodebuild -project ShopX.xcodeproj \
+            -scheme ShopX \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/ShopX.xcarchive \
+            archive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Package unsigned IPA
+        run: |
+          cd shopx-app/ios
+          APP_PATH=$(ls -d build/ShopX.xcarchive/Products/Applications/*.app | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "$APP_PATH/Info.plist" || true
+          /usr/libexec/PlistBuddy -c "Print :UIDeviceFamily" "$APP_PATH/Info.plist" || true
+          rm -rf Payload ShopX.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          /usr/bin/zip -r ShopX.ipa Payload
+          ls -lh ShopX.ipa
+          shasum -a 256 ShopX.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShopX-ipa
+          path: shopx-app/ios/ShopX.ipa
+          if-no-files-found: error
+
+  sim-test:
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build simulator and launch screenshot
+        run: |
+          cd shopx-app/ios
+          xcodebuild -project ShopX.xcodeproj -scheme ShopX -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath build-sim CODE_SIGNING_ALLOWED=NO build
+          APP=$(ls -d build-sim/Build/Products/Release-iphonesimulator/*.app | head -n 1)
+          echo "APP=$APP"; ls "$APP" | grep -i appicon || true
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIcons" "$APP/Info.plist" || true
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[56]" | head -n 1 | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/')
+          echo "UDID=$UDID"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b || true
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl launch "$UDID" com.tifen.shopx
+          sleep 6
+          xcrun simctl io "$UDID" screenshot home.png
+          xcrun simctl terminate "$UDID" com.tifen.shopx || true
+          # springboard screenshot for icon check
+          sleep 2
+          xcrun simctl io "$UDID" screenshot springboard.png || true
+          ls -lh *.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ShopX-sim-screenshots
+          path: shopx-app/ios/*.png
+          if-no-files-found: warn
