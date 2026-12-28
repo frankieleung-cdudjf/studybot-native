@@ -315,13 +315,12 @@ enum MIME {
     /// 把 BODY[TEXT] 原始片段清洗成真人话摘要：去 literal 标记/MIME 头/边界/base64/QP/HTML/链接
     static func makePreview(fromRaw raw: String) -> String {
         var text = raw
-        if let r = text.range(of: "\{\d+\}\r\n", options: .regularExpression) {
+        if let r = text.range(of: "\\{\\d+\\}\r\n", options: .regularExpression) {
             text = String(text[r.upperBound...])
         }
         let isMultipart = text.contains("This is a multi-part message")
             || text.contains("Content-Type: multipart")
-            || text.range(of: "
---[A-Za-z0-9_=-]{8,}", options: .regularExpression) != nil
+            || text.range(of: "\\n--[A-Za-z0-9_=-]{8,}", options: .regularExpression) != nil
         return cleanPreview(rawText: text,
                             contentType: isMultipart ? "multipart/mixed" : "",
                             transferEncoding: "")
