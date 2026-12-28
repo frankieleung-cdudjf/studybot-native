@@ -69,8 +69,9 @@ enum MIME {
     static func cleanPreview(rawText: String, contentType: String = "", transferEncoding: String = "") -> String {
         var text = rawText
         let lowerCT = contentType.lowercased()
-        if lowerCT.hasPrefix("multipart/") || text.contains("This is a multi-part message") {
-            text = extractTextPart(fromMultipart: text)
+        if lowerCT.hasPrefix("multipart/") || text.contains("This is a multi-part message")
+            || text.range(of: "(?m)^--[^\\s]{4,}", options: .regularExpression) != nil {
+            text = extractTextPart(fromMultipart: text, boundary: param(contentType, "boundary"))
         } else if transferEncoding.lowercased().contains("base64") {
             let cleaned = text.filter { !$0.isWhitespace }
             if let data = Data(base64Encoded: cleaned),
@@ -90,7 +91,7 @@ enum MIME {
         param(contentType, "charset") ?? "utf-8"
     }
 
-    private static func extractTextPart(fromMultipart raw: String) -> String {
+    private static func extractTextPart(fromMultipart raw: String, boundary: String? = nil) -> String {
         // 按 boundary 切分，逐段解析分部头，优先 text/plain，其次 text/html
         var plain = ""
         var html = ""
@@ -104,7 +105,7 @@ enum MIME {
             let ct = (headers["content-type"] ?? "").lowercased()
             let transfer = (headers["content-transfer-encoding"] ?? "").lowercased()
             if ct.hasPrefix("multipart/") {
-                let nested = extractTextPart(fromMultipart: body)
+                let nested = extractTextPart(fromMultipart: body, boundary: param(headers["content-type"] ?? "", "boundary"))
                 if plain.isEmpty { plain = nested }
                 return
             }
@@ -125,8 +126,10 @@ enum MIME {
             }
         }
         for line in lines {
-            let trimmed = line.trimmingCharacters(in: .whitespaces)
-            if trimmed.hasPrefix("--") && trimmed.count > 2 && !trimmed.contains(" ") {
+            let trimmed = line.trimmingCharacters(in: .whitespacesAndNewlines)
+            let isBoundary = boundary.map { trimmed == "--" + $0 || trimmed == "--" + $0 + "--" }
+                ?? (trimmed.hasPrefix("--") && trimmed.count > 4 && !trimmed.contains(" "))
+            if isBoundary {
                 flush()
             } else {
                 partLines.append(line)
@@ -139,6 +142,10 @@ enum MIME {
     /// 最后一道清洗：去掉 MIME 说明句、编码残留、长 URL，压缩空白。
     static func sanitizePreview(_ raw: String) -> String {
         var s = raw
+        // 防御：分部边界与分部头绝不进预览
+        s = s.replacingOccurrences(of: "(?m)^--[^\\s]+--?\\s*$", with: " ", options: .regularExpression)
+        s = s.replacingOccurrences(of: "(?im)^(Content-Type|Content-Transfer-Encoding|Content-Disposition|MIME-Version):[^\\n]*", with: " ", options: .regularExpression)
+        s = s.replacingOccurrences(of: "\\[([^\\]]+)\\]\\(https?://[^)]+\\)", with: "$1", options: .regularExpression)
         s = s.replacingOccurrences(of: "This is a multi-part message in MIME format[^.]*\\.?", with: " ", options: [.regularExpression, .caseInsensitive])
         // quoted-printable 残留
         if s.contains("=") {
@@ -360,5 +367,16 @@ enum MIME {
             if let date = f.date(from: raw.trimmingCharacters(in: .whitespaces)) { return date }
         }
         return .distantPast
+    }
+
+    /// GitHub / Steam 类邮件结构样本：multipart 分部头不进预览，HTML-only 也能出摘要
+    static func previewSelfTest() -> [String] {
+        let github = cleanPreview(
+            rawText: "--part_123\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Transfer-Encoding: 7bit\r\n\r\n有人推送了新提交，请查看变更。\r\n--part_123\r\nContent-Type: text/html; charset=utf-8\r\n\r\n<p>html 版</p>\r\n--part_123--",
+            contentType: "multipart/alternative; boundary=\"part_123\"")
+        let steam = cleanPreview(
+            rawText: "--b1\r\nContent-Type: text/html; charset=utf-8\r\nContent-Transfer-Encoding: base64\r\n\r\nPHA+5oKo55qEIFN0ZWFtIOW4kOaIt+acieadpeiHquaWsOiuvuWkh+eahOiuv+mXru+8jOWmgumdnuacrOS6uuaTjeS9nOivt+S/ruaUueWvhueggeOAgjwvcD4=\r\n--b1--",
+            contentType: "multipart/alternative; boundary=\"b1\"")
+        return [github, steam]
     }
 }

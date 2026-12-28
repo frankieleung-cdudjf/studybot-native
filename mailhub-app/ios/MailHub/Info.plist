@@ -15,9 +15,9 @@
 	<key>CFBundleName</key>
 	<string>MailX</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.4.0</string>
+	<string>1.4.1</string>
 	<key>CFBundleVersion</key>
-	<string>8</string>
+	<string>9</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
@@ -33,6 +33,7 @@
 	<key>BGTaskSchedulerPermittedIdentifiers</key>
 	<array>
 		<string>com.tifen.mailhub.refresh</string>
+		<string>com.tifen.mailhub.processing</string>
 	</array>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>选择一张图片作为邮箱账号头像，只保存在本机</string>

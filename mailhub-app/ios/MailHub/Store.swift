@@ -94,14 +94,16 @@ final class MailStore: ObservableObject {
         }
         messages = [
             msg(qq, 1, "Steam Team", "noreply@steampowered.com", "Steam 上有新的登录操作",
-                "您的 Steam 帐户有来自新设备的访问，如非本人操作请尽快修改密码。", 0.2, star: true),
+                MIME.previewSelfTest()[1], 0.2, star: true),
             msg(qq, 2, "Dropbox", "no-reply@dropbox.com", "服务条款及隐私政策更新",
                 "我们更新了服务条款，请查阅主要变更内容。", 1.5, att: true),
             msg(ne, 3, "网易邮箱", "notice@163.com", "账号安全提醒",
                 "您的邮箱在新设备登录，请确认是否本人操作。", 3),
             msg(ic, 4, "Apple", "no_reply@email.apple.com", "您的收据",
                 "感谢您的购买，收据详情如下。", 26, read: true),
-            msg(qq, 5, "QQ邮箱", "mail@qq.com", "微信里的重要资料，转发即可永久保存",
+            msg(qq, 5, "GitHub", "notifications@github.com", "[repo] 新的提交通知",
+                MIME.previewSelfTest()[0], 5),
+            msg(qq, 6, "QQ邮箱", "mail@qq.com", "微信里的重要资料，转发即可永久保存",
                 "把重要文件转发到邮箱，随时随地查看。", 50, read: true)
         ]
         foldersByAccount = Dictionary(uniqueKeysWithValues: accounts.map {
@@ -152,26 +154,32 @@ final class MailStore: ObservableObject {
         return list.sorted { $0.date > $1.date }
     }
 
-    func refreshAll() async {
+    func refreshAll(light: Bool = false) async {
         guard !isRefreshing else { return }
         isRefreshing = true
         defer { isRefreshing = false }
-        for account in accounts {
-            await refresh(account: account, silent: true)
+        // 多账号并行查信：网络等待互不阻塞，后台短窗口内全部查完
+        await withTaskGroup(of: Void.self) { group in
+            for account in accounts {
+                group.addTask { @MainActor in
+                    await self.refresh(account: account, silent: true, light: light)
+                }
+            }
         }
         lastRefresh = Date()
         persist()
     }
 
-    func refresh(account: MailAccount, silent: Bool = false) async {
+    func refresh(account: MailAccount, silent: Bool = false, light: Bool = false) async {
         guard let credential = credential(for: account) else { return }
         let client = IMAPClient()
         do {
             try await client.login(account: account, credential: credential)
-            let folders = try await client.listFolders()
-            foldersByAccount[account.id] = folders
+            if !light {
+                foldersByAccount[account.id] = try await client.listFolders()
+            }
             let folder = (selectedAccountID == account.id) ? selectedFolder : "INBOX"
-            let fetched = try await client.fetchHeaders(account: account, folder: folder)
+            let fetched = try await client.fetchHeaders(account: account, folder: folder, limit: light ? 20 : 50)
             let unseen = try await client.unseenCount(folder: "INBOX")
             await client.logout()
             let oldIDs = Set(messages.filter { $0.accountID == account.id && $0.folder == folder }.map { $0.uid })
@@ -196,7 +204,10 @@ final class MailStore: ObservableObject {
                 accounts[idx].lastSyncAt = Date()
                 accounts[idx].lastSyncOK = true
             }
-            if account.notifyEnabled, !newOnes.isEmpty, !oldIDs.isEmpty || lastRefresh != nil {
+            // 有历史基线才通知（首次同步不刷屏）；后台新实例 lastRefresh 为 nil，
+            // 以账号上次同步时间/缓存为准，避免后台查到新邮件却不弹
+            let hadBaseline = !oldIDs.isEmpty || account.lastSyncAt != nil
+            if account.notifyEnabled, !newOnes.isEmpty, hadBaseline {
                 notify(account: account, messages: newOnes)
             }
             updateBadge()
@@ -214,7 +225,10 @@ final class MailStore: ObservableObject {
     private func notify(account: MailAccount, messages: [MailMessage]) {
         let content = UNMutableNotificationContent()
         content.title = "\(account.provider.name) · \(account.label)"
-        if messages.count == 1, let first = messages.first {
+        let showPreview = UserDefaults.standard.object(forKey: "notifyPreview") as? Bool ?? true
+        if !showPreview {
+            content.body = "收到新邮件"
+        } else if messages.count == 1, let first = messages.first {
             content.body = "\(first.from)：\(first.subject)"
         } else {
             content.body = "收到 \(messages.count) 封新邮件"

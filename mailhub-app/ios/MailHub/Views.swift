@@ -519,10 +519,10 @@ struct ContentView: View {
                 unlocked = true
             }
             if ProcessInfo.processInfo.arguments.contains("-MailXDemo") { return }
-            await store.refreshAll()
+            await store.refreshAll(light: true)
             while !Task.isCancelled {
-                try? await Task.sleep(nanoseconds: 5 * 60 * 1_000_000_000)
-                await store.refreshAll()
+                try? await Task.sleep(nanoseconds: 45 * 1_000_000_000)
+                await store.refreshAll(light: true)
             }
         }
         .sheet(isPresented: $showCompose) {
@@ -701,7 +701,6 @@ struct SelectableMessageList: View {
             else { earlier.append(m) }
         }
         var result: [(String, [MailMessage])] = []
-        if headerText != nil { result.append(("", [])) }
         result += [("今天", today), ("昨天", yesterday), ("更早", earlier)].filter { !$0.1.isEmpty }
         return result
     }
@@ -742,6 +741,8 @@ struct SelectableMessageList: View {
                 Text(headerText)
                     .font(.caption).foregroundStyle(.secondary)
                     .listRowBackground(Color.clear)
+                    .listRowInsets(EdgeInsets(top: 2, leading: 16, bottom: 0, trailing: 16))
+                    .listRowSeparator(.hidden)
             }
             ForEach(groups, id: \.0) { title, items in
                 Section(title) {
@@ -925,14 +926,14 @@ struct InboxView: View {
                     switcherButton
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    HStack(spacing: 14) {
-                        if store.isRefreshing { ProgressView() }
-                        Button {
-                            Task { await store.refreshAll() }
-                        } label: {
-                            Image(systemName: "arrow.clockwise")
-                        }
+                    Button {
+                        Task { await store.refreshAll() }
+                    } label: {
+                        Image(systemName: "arrow.clockwise")
+                            .font(.subheadline.weight(.semibold))
+                            .opacity(store.isRefreshing ? 0.35 : 1)
                     }
+                    .disabled(store.isRefreshing)
                 }
             }
             .sheet(isPresented: $showAddAccount) { AddAccountView() }
@@ -1013,7 +1014,7 @@ struct SenderAvatar: View {
         if senderName.contains("steam") { return ("", [.indigo, .black], "gamecontroller.fill") }
         if senderName.contains("openai") { return ("", [.teal, .green], "sparkles") }
         let table: [(String, String, [Color], String?)] = [
-            ("github", "G", [.black, .gray], "chevron.left.forwardslash.chevron.right"),
+            ("github", "G", [.black, .gray], nil),
             ("gitlab", "G", [.orange, .red], nil),
             ("qq.com", "Q", [.blue, .cyan], nil), ("tencent", "腾", [.blue, .indigo], nil),
             ("163.com", "网", [.red, .orange], nil), ("126.com", "网", [.red, .pink], nil),
@@ -1107,8 +1108,6 @@ struct MessageRow: View {
                     Spacer()
                     Text(relativeDate(message.date))
                         .font(.caption).foregroundStyle(.secondary)
-                    Image(systemName: "chevron.right")
-                        .font(.caption2).foregroundStyle(.tertiary)
                 }
                 Text(message.subject)
                     .font(message.isRead ? .subheadline : .subheadline.bold())
@@ -1765,6 +1764,7 @@ struct SettingsView: View {
     @State private var pickerItem: PhotosPickerItem?
     @State private var showPicker = false
     @State private var notificationStatus = "未开启"
+    @AppStorage("notifyPreview") private var notifyPreview = true
 
     var body: some View {
         NavigationStack {
@@ -1856,9 +1856,27 @@ struct SettingsView: View {
                                     .font(.caption).foregroundStyle(.tertiary)
                             }
                         }
+                        HStack {
+                            Label("后台刷新", systemImage: "arrow.triangle.2.circlepath")
+                            Spacer()
+                            Text(backgroundRefreshText).foregroundStyle(.secondary)
+                        }
+                        if ProcessInfo.processInfo.isLowPowerModeEnabled {
+                            Label("低电量模式会推迟新邮件提醒", systemImage: "battery.25percent")
+                                .foregroundStyle(.orange)
+                        }
+                        Toggle(isOn: $notifyPreview) {
+                            Label("通知显示发件人与主题", systemImage: "text.bubble")
+                        }
+                        ForEach(store.accounts) { account in
+                            Toggle(isOn: notifyBinding(account)) {
+                                Label(account.label, systemImage: "envelope")
+                                    .lineLimit(1)
+                            }
+                        }
                     }
                     Section {
-                        Text("MailX 1.4.0")
+                        Text("MailX 1.4.1")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                 }
@@ -1883,6 +1901,26 @@ struct SettingsView: View {
                 Task { await refreshNotificationStatus() }
             }
         }
+    }
+
+    private var backgroundRefreshText: String {
+        switch UIApplication.shared.backgroundRefreshStatus {
+        case .available: return "已开启"
+        case .denied: return "已关闭"
+        case .restricted: return "受限制"
+        @unknown default: return "未知"
+        }
+    }
+
+    private func notifyBinding(_ account: MailAccount) -> Binding<Bool> {
+        Binding(
+            get: { store.accounts.first(where: { $0.id == account.id })?.notifyEnabled ?? true },
+            set: { value in
+                if let idx = store.accounts.firstIndex(where: { $0.id == account.id }) {
+                    store.accounts[idx].notifyEnabled = value
+                    store.persist()
+                }
+            })
     }
 
     private func syncText(_ account: MailAccount) -> String {

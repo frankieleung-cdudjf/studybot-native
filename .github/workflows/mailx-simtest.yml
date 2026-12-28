@@ -49,6 +49,7 @@ jobs:
           xcrun simctl ui "$UDID" appearance dark || true
           shoot inbox-dark "-MailXDemo"
           shoot detail-dark "-MailXDemo -MailXDemoDetail"
+          shoot settings-dark "-MailXDemo -MailXDemoSettings"
           xcrun simctl ui "$UDID" content_size accessibility-extra-large || true
           shoot inbox-largefont "-MailXDemo"
           xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub && echo "PROCESS_RUNNING_OK" || echo "PROCESS_NOT_RUNNING"

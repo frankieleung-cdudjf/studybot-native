@@ -203,9 +203,19 @@ final class IMAPClient {
         return parseFetch(fetchResp, account: account, folder: folder)
     }
 
+    /// 提取 IMAP literal：标记后 {n}\r\n 的 n 字节原文，避免把正文分部头当邮件头解析
+    private func literal(after marker: String, in block: String) -> String? {
+        guard let markerRange = block.range(of: marker) else { return nil }
+        let tail = String(block[markerRange.upperBound...])
+        guard let brace = tail.range(of: "\\{(\\d+)\\}\\r\\n", options: .regularExpression),
+              let count = Int(tail[brace].filter { $0.isNumber }) else { return nil }
+        let bytes = Array(String(tail[brace.upperBound...]).utf8)
+        return String(bytes: Array(bytes.prefix(count)), encoding: .utf8)
+            ?? String(bytes: Array(bytes.prefix(count)), encoding: .isoLatin1)
+    }
+
     private func parseFetch(_ resp: String, account: MailAccount, folder: String) -> [MailMessage] {
         var messages: [MailMessage] = []
-        // 按 "* <seq> FETCH" 切块
         let pattern = "\\* (\\d+) FETCH \\(UID (\\d+) FLAGS \\(([^)]*)\\)"
         guard let regex = try? NSRegularExpression(pattern: pattern) else { return [] }
         let ns = resp as NSString
@@ -216,9 +226,11 @@ final class IMAPClient {
             let blockStart = m.range.location
             let blockEnd = index + 1 < matches.count ? matches[index + 1].range.location : ns.length
             let block = ns.substring(with: NSRange(location: blockStart, length: blockEnd - blockStart))
+            // 只解析 HEADER.FIELDS literal 内的邮件头，正文分部头绝不覆盖
             var headers: [String: String] = [:]
             var currentKey: String?
-            for line in block.components(separatedBy: "\r\n") {
+            let headerText = literal(after: "BODY[HEADER.FIELDS", in: block) ?? ""
+            for line in headerText.components(separatedBy: "\r\n") {
                 if line.hasPrefix(" ") || line.hasPrefix("\t"), let key = currentKey {
                     headers[key, default: ""] += " " + line.trimmingCharacters(in: .whitespaces)
                 } else if let colon = line.firstIndex(of: ":"),
@@ -228,14 +240,14 @@ final class IMAPClient {
                     currentKey = key
                 }
             }
-            let (fromName, fromEmail) = MIME.parseAddress(headers["from"] ?? "")
+            var (fromName, fromEmail) = MIME.parseAddress(headers["from"] ?? "")
+            if fromEmail.lowercased().hasSuffix("@github.com")
+                || fromEmail.lowercased().contains(".github.com") {
+                fromName = "GitHub"
+            }
             var preview = ""
-            if let textRange = block.range(of: "BODY[TEXT]") {
-                var tail = String(block[textRange.upperBound...])
-                if let lit = tail.range(of: "\\{\\d+\\}\\r\\n", options: .regularExpression) {
-                    tail = String(tail[lit.upperBound...])
-                }
-                preview = MIME.cleanPreview(rawText: tail,
+            if let bodyText = literal(after: "BODY[TEXT]", in: block) {
+                preview = MIME.cleanPreview(rawText: bodyText,
                                             contentType: headers["content-type"] ?? "",
                                             transferEncoding: headers["content-transfer-encoding"] ?? "")
             }
