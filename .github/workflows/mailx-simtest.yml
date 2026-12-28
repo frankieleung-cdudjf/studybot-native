@@ -34,10 +34,12 @@ jobs:
           APP=mailhub-app/ios/build-sim/Build/Products/Debug-iphonesimulator/MailHub.app
           xcrun simctl install "$UDID" "$APP"
           mkdir -p /tmp/shots
+          xcrun simctl privacy "$UDID" grant notifications com.tifen.mailhub || true
           shoot() {
             xcrun simctl terminate "$UDID" com.tifen.mailhub || true
+            sleep 2
             xcrun simctl launch "$UDID" com.tifen.mailhub $2
-            sleep 4
+            sleep 6
             xcrun simctl io "$UDID" screenshot "/tmp/shots/$1.png" || true
           }
           xcrun simctl ui "$UDID" appearance light || true
