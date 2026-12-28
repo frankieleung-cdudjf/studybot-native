@@ -15,9 +15,9 @@
 	<key>CFBundleName</key>
 	<string>MailX</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.3.0</string>
+	<string>1.4.0</string>
 	<key>CFBundleVersion</key>
-	<string>7</string>
+	<string>8</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
@@ -34,6 +34,8 @@
 	<array>
 		<string>com.tifen.mailhub.refresh</string>
 	</array>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>选择一张图片作为邮箱账号头像，只保存在本机</string>
 	<key>NSFaceIDUsageDescription</key>
 	<string>用于锁定 MailX，保护你的邮件隐私</string>
 	<key>UILaunchStoryboardName</key>

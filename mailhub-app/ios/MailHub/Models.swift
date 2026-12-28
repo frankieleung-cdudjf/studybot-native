@@ -72,7 +72,19 @@ struct MailAccount: Codable, Identifiable, Hashable {
     var notifyEnabled: Bool = true
     var signature: String = ""
     var unreadCount: Int = 0
+    var lastSyncAt: Date? = nil
+    var lastSyncOK: Bool = false
+    var hasCustomAvatar: Bool = false
     var label: String { displayName.isEmpty ? email : displayName }
+    var brandLetter: String {
+        switch provider {
+        case .qq: return "Q"
+        case .netease: return "网"
+        case .gmail: return "G"
+        case .icloud: return "苹"
+        case .custom: return String(email.prefix(1)).uppercased()
+        }
+    }
 }
 
 struct Attachment: Codable, Identifiable, Hashable {

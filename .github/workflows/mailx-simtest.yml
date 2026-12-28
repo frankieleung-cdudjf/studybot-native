@@ -33,23 +33,27 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           APP=mailhub-app/ios/build-sim/Build/Products/Debug-iphonesimulator/MailHub.app
           xcrun simctl install "$UDID" "$APP"
-          xcrun simctl launch --console-pty "$UDID" com.tifen.mailhub > /tmp/console.log 2>&1 &
-          LPID=$!
-          sleep 12
-          xcrun simctl io "$UDID" screenshot /tmp/sim-shot.png || true
+          mkdir -p /tmp/shots
+          shoot() {
+            xcrun simctl terminate "$UDID" com.tifen.mailhub || true
+            xcrun simctl launch "$UDID" com.tifen.mailhub $2
+            sleep 4
+            xcrun simctl io "$UDID" screenshot "/tmp/shots/$1.png" || true
+          }
+          xcrun simctl ui "$UDID" appearance light || true
+          shoot inbox-light "-MailXDemo"
+          shoot detail-light "-MailXDemo -MailXDemoDetail"
+          shoot settings-light "-MailXDemo -MailXDemoSettings"
+          xcrun simctl ui "$UDID" appearance dark || true
+          shoot inbox-dark "-MailXDemo"
+          shoot detail-dark "-MailXDemo -MailXDemoDetail"
+          xcrun simctl ui "$UDID" content_size accessibility-extra-large || true
+          shoot inbox-largefont "-MailXDemo"
           xcrun simctl spawn "$UDID" launchctl list | grep -i mailhub && echo "PROCESS_RUNNING_OK" || echo "PROCESS_NOT_RUNNING"
-          kill $LPID 2>/dev/null || true
-          echo "console done"
-          cat /tmp/console.log
-          echo "== crash reports in sim =="
-          find ~/Library/Developer/CoreSimulator/Devices/"$UDID" -name "*.ips" -mmin -15 2>/dev/null | head
-          for f in $(find ~/Library/Developer/CoreSimulator/Devices/"$UDID" -name "*MailHub*.ips" -mmin -15 2>/dev/null | head -2); do echo "== $f"; head -c 4000 "$f"; echo; done
-          ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head
-          find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head
-          for f in $(find ~/Library/Logs -name "*MailHub*" -mmin -10 2>/dev/null | head -3); do echo "== $f"; head -60 "$f"; done
+          ls -lh /tmp/shots
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sim-shot
-          path: /tmp/sim-shot.png
+          name: sim-shots
+          path: /tmp/shots
           if-no-files-found: ignore

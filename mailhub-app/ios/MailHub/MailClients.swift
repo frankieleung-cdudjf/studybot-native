@@ -181,7 +181,7 @@ final class IMAPClient {
         guard total > 0 else { return [] }
         let start = max(1, total - limit + 1)
         let resp = try await command(
-            "FETCH \(start):\(total) (UID FLAGS BODY.PEEK[HEADER.FIELDS (FROM TO SUBJECT DATE)] BODY.PEEK[TEXT]<0.600>)",
+            "FETCH \(start):\(total) (UID FLAGS INTERNALDATE BODYSTRUCTURE BODY.PEEK[HEADER.FIELDS (FROM TO SUBJECT DATE CONTENT-TYPE CONTENT-TRANSFER-ENCODING)] BODY.PEEK[TEXT]<0.6000>)",
             timeout: 60)
         return parseFetch(resp, account: account, folder: folder)
     }
@@ -189,7 +189,7 @@ final class IMAPClient {
     func search(account: MailAccount, folder: String, keyword: String, limit: Int = 50) async throws -> [MailMessage] {
         _ = try await select(folder: folder)
         let escaped = keyword.replacingOccurrences(of: "\"", with: "")
-        let resp = try await command("SEARCH OR SUBJECT \"\(escaped)\" FROM \"\(escaped)\"", timeout: 60)
+        let resp = try await command("SEARCH OR OR SUBJECT \"\(escaped)\" FROM \"\(escaped)\" BODY \"\(escaped)\"", timeout: 60)
         var seqs: [Int] = []
         for line in resp.components(separatedBy: "\r\n") where line.hasPrefix("* SEARCH") {
             seqs = line.dropFirst(8).split(separator: " ").compactMap { Int($0) }
@@ -198,7 +198,7 @@ final class IMAPClient {
         guard !picked.isEmpty else { return [] }
         let list = picked.map(String.init).joined(separator: ",")
         let fetchResp = try await command(
-            "FETCH \(list) (UID FLAGS BODY.PEEK[HEADER.FIELDS (FROM TO SUBJECT DATE)] BODY.PEEK[TEXT]<0.600>)",
+            "FETCH \(list) (UID FLAGS INTERNALDATE BODYSTRUCTURE BODY.PEEK[HEADER.FIELDS (FROM TO SUBJECT DATE CONTENT-TYPE CONTENT-TRANSFER-ENCODING)] BODY.PEEK[TEXT]<0.6000>)",
             timeout: 60)
         return parseFetch(fetchResp, account: account, folder: folder)
     }
@@ -222,7 +222,7 @@ final class IMAPClient {
                 if line.hasPrefix(" ") || line.hasPrefix("\t"), let key = currentKey {
                     headers[key, default: ""] += " " + line.trimmingCharacters(in: .whitespaces)
                 } else if let colon = line.firstIndex(of: ":"),
-                          ["from", "to", "subject", "date"].contains(String(line[..<colon]).lowercased()) {
+                          ["from", "to", "subject", "date", "content-type", "content-transfer-encoding"].contains(String(line[..<colon]).lowercased()) {
                     let key = String(line[..<colon]).lowercased()
                     headers[key] = String(line[line.index(after: colon)...]).trimmingCharacters(in: .whitespaces)
                     currentKey = key
@@ -231,7 +231,20 @@ final class IMAPClient {
             let (fromName, fromEmail) = MIME.parseAddress(headers["from"] ?? "")
             var preview = ""
             if let textRange = block.range(of: "BODY[TEXT]") {
-                preview = MIME.makePreview(fromRaw: String(block[textRange.upperBound...]))
+                var tail = String(block[textRange.upperBound...])
+                if let lit = tail.range(of: "\\{\\d+\\}\\r\\n", options: .regularExpression) {
+                    tail = String(tail[lit.upperBound...])
+                }
+                preview = MIME.cleanPreview(rawText: tail,
+                                            contentType: headers["content-type"] ?? "",
+                                            transferEncoding: headers["content-transfer-encoding"] ?? "")
+            }
+            var mailDate = MIME.parseDate(headers["date"] ?? "")
+            if mailDate == .distantPast, let r = block.range(of: "INTERNALDATE \"") {
+                let rest = String(block[r.upperBound...])
+                if let end = rest.firstIndex(of: "\"") {
+                    mailDate = MIME.parseInternalDate(String(rest[..<end]))
+                }
             }
             messages.append(MailMessage(
                 accountID: account.id,
@@ -241,11 +254,11 @@ final class IMAPClient {
                 fromEmail: fromEmail,
                 to: MIME.decodeHeader(headers["to"] ?? ""),
                 subject: MIME.decodeHeader(headers["subject"] ?? "(无主题)"),
-                date: MIME.parseDate(headers["date"] ?? ""),
+                date: mailDate,
                 preview: preview,
                 isRead: flags.contains("\\Seen"),
                 isStarred: flags.contains("\\Flagged"),
-                hasAttachment: block.lowercased().contains("attachment")
+                hasAttachment: block.lowercased().contains("\"attachment\"")
             ))
         }
         return messages.sorted { $0.date > $1.date }

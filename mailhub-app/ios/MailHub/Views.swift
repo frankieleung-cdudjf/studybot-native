@@ -1,6 +1,9 @@
 import SwiftUI
 import WebKit
 import UniformTypeIdentifiers
+import PhotosUI
+import QuickLook
+import UserNotifications
 import UserNotifications
 import UIKit
 
@@ -312,6 +315,7 @@ struct ContactsView: View {
 // MARK: - 账号头像（QQ同步真头像，非QQ彩色首字头像，不请求第三方）
 
 struct AccountAvatar: View {
+    @EnvironmentObject var store: MailStore
     let account: MailAccount
     var size: CGFloat = 40
     private var avatarURL: URL? {
@@ -326,9 +330,11 @@ struct AccountAvatar: View {
         ZStack {
             Circle().fill(LinearGradient(colors: [account.provider.color, account.provider.color.opacity(0.55)],
                                          startPoint: .topLeading, endPoint: .bottomTrailing))
-            Text(String(account.label.prefix(1)).uppercased())
+            Text(account.brandLetter)
                 .font(.system(size: size * 0.42, weight: .bold)).foregroundStyle(.white)
-            if let avatarURL {
+            if let custom = store.customAvatarImage(for: account) {
+                Image(uiImage: custom).resizable().scaledToFill()
+            } else if let avatarURL {
                 AsyncImage(url: avatarURL) { phase in
                     if let image = phase.image {
                         image.resizable().scaledToFill()
@@ -339,6 +345,7 @@ struct AccountAvatar: View {
         .frame(width: size, height: size)
         .clipShape(Circle())
         .overlay(Circle().stroke(.white.opacity(0.35), lineWidth: 0.8))
+        .id(store.avatarVersion)
     }
 }
 
@@ -451,7 +458,12 @@ struct ContentView: View {
     @EnvironmentObject var store: MailStore
     @AppStorage("appearance") private var appearanceRaw = AppearanceMode.system.rawValue
     @AppStorage("faceIDLock") private var faceIDLock = false
-    @State private var tab = 0
+    @State private var tab: Int = {
+        let args = ProcessInfo.processInfo.arguments
+        if args.contains("-MailXDemoSettings") { return 4 }
+        if args.contains("-MailXDemoMailbox") { return 0 }
+        return 1
+    }()
     @State private var unlocked = false
     @State private var showCompose = false
 
@@ -468,8 +480,11 @@ struct ContentView: View {
                     ComposeEntryView(showCompose: $showCompose).opacity(tab == 3 ? 1 : 0).allowsHitTesting(tab == 3)
                     SettingsView().opacity(tab == 4 ? 1 : 0).allowsHitTesting(tab == 4)
                 }
-                .padding(.bottom, 78)
-                .overlay(alignment: .bottom) { capsuleTabBar }
+                .padding(.bottom, store.detailOpen ? 0 : 78)
+                .overlay(alignment: .bottom) {
+                    if !store.detailOpen { capsuleTabBar }
+                }
+                .animation(.spring(response: 0.35, dampingFraction: 0.85), value: store.detailOpen)
             }
         }
         .overlay(alignment: .top) {
@@ -503,6 +518,7 @@ struct ContentView: View {
             } else {
                 unlocked = true
             }
+            if ProcessInfo.processInfo.arguments.contains("-MailXDemo") { return }
             await store.refreshAll()
             while !Task.isCancelled {
                 try? await Task.sleep(nanoseconds: 5 * 60 * 1_000_000_000)
@@ -644,8 +660,8 @@ struct TwoFingerSelectInstaller: UIViewRepresentable {
         }
         private func select(at point: CGPoint, table: UITableView) {
             guard let indexPath = table.indexPathForRow(at: point) else { return }
-            let row = indexPath.row - parent.headerRowCount
-            guard row >= 0 else { return }
+            let row = indexPath.section * 10000 + indexPath.row
+            guard indexPath.row >= 0 else { return }
             if dragRows.insert(row).inserted {
                 parent.onSelectRows(dragRows)
             }
@@ -664,6 +680,7 @@ struct SelectableMessageList: View {
     @State private var confirmDeleteSelected = false
     @State private var deletedIDs: Set<String> = []
     @State private var readOverrides: [String: Bool] = [:]
+    @State private var demoDetail: MailMessage?
 
     private var visible: [MailMessage] {
         messages.filter { !deletedIDs.contains($0.id) }.map { msg in
@@ -675,6 +692,49 @@ struct SelectableMessageList: View {
     private var selectedMessages: [MailMessage] {
         visible.filter { selection.contains($0.id) }
     }
+    private var groups: [(String, [MailMessage])] {
+        let cal = Calendar.current
+        var today: [MailMessage] = [], yesterday: [MailMessage] = [], earlier: [MailMessage] = []
+        for m in visible {
+            if cal.isDateInToday(m.date) { today.append(m) }
+            else if cal.isDateInYesterday(m.date) { yesterday.append(m) }
+            else { earlier.append(m) }
+        }
+        var result: [(String, [MailMessage])] = []
+        if headerText != nil { result.append(("", [])) }
+        result += [("今天", today), ("昨天", yesterday), ("更早", earlier)].filter { !$0.1.isEmpty }
+        return result
+    }
+    @ViewBuilder
+    private func contextMenu(_ message: MailMessage) -> some View {
+        Button {
+            toggleRead(message)
+        } label: {
+            Label(message.isRead ? "标为未读" : "标为已读",
+                  systemImage: message.isRead ? "envelope.badge" : "envelope.open")
+        }
+        Button {
+            Task { await store.toggleStar(message) }
+        } label: {
+            Label(message.isStarred ? "取消星标" : "星标", systemImage: "star")
+        }
+        if let account = store.accounts.first(where: { $0.id == message.accountID }) {
+            Menu {
+                ForEach(store.foldersByAccount[account.id] ?? [MailFolder(name: "INBOX")]) { folder in
+                    Button(folder.displayName) {
+                        Task { await store.move(message, to: folder.name) }
+                    }
+                }
+            } label: {
+                Label("移动到", systemImage: "folder")
+            }
+        }
+        Button(role: .destructive) {
+            deleteOne(message)
+        } label: {
+            Label("删除", systemImage: "trash")
+        }
+    }
 
     var body: some View {
         List(selection: $selection) {
@@ -683,13 +743,16 @@ struct SelectableMessageList: View {
                     .font(.caption).foregroundStyle(.secondary)
                     .listRowBackground(Color.clear)
             }
-            ForEach(visible) { message in
+            ForEach(groups, id: \.0) { title, items in
+                Section(title) {
+            ForEach(items) { message in
                 NavigationLink {
                     MessageDetailView(message: message, siblings: visible)
                 } label: {
                     MessageRow(message: message)
                 }
                 .listRowBackground(Color.clear)
+                .contextMenu { contextMenu(message) }
                 // 右滑：删除 + 已读/未读（已读邮件右滑为删除+未读）
                 .swipeActions(edge: .leading, allowsFullSwipe: false) {
                     Button(role: .destructive) { deleteOne(message) } label: {
@@ -713,6 +776,8 @@ struct SelectableMessageList: View {
                     .tint(.blue)
                 }
             }
+                }
+            }
         }
         .listStyle(.plain)
         .scrollContentBackground(.hidden)
@@ -725,8 +790,13 @@ struct SelectableMessageList: View {
                                          }
                                      },
                                      onSelectRows: { rows in
-                                         let ids = rows.compactMap { r in
-                                             visible.indices.contains(r) ? visible[r].id : nil
+                                         var ids: [String] = []
+                                         for code in rows {
+                                             let section = code / 10000
+                                             let row = code % 10000
+                                             guard groups.indices.contains(section),
+                                                   groups[section].1.indices.contains(row) else { continue }
+                                             ids.append(groups[section].1[row].id)
                                          }
                                          selection.formUnion(ids)
                                      })
@@ -751,6 +821,16 @@ struct SelectableMessageList: View {
                     }
                 }
             }
+        }
+        .task {
+            if ProcessInfo.processInfo.arguments.contains("-MailXDemoDetail"),
+               let first = visible.first {
+                store.detailOpen = true
+                demoDetail = first
+            }
+        }
+        .sheet(item: $demoDetail) { message in
+            NavigationStack { MessageDetailView(message: message, siblings: visible) }
         }
         .confirmationDialog("删除选中的 \(selectedMessages.count) 封邮件？",
                             isPresented: $confirmDeleteSelected, titleVisibility: .visible) {
@@ -821,7 +901,9 @@ struct InboxView: View {
     private var currentTitle: String {
         if let id = store.selectedAccountID,
            let account = store.accounts.first(where: { $0.id == id }) {
-            return account.label
+            return store.selectedFolder.uppercased() == "INBOX"
+                ? "\(account.provider.name)收件箱"
+                : MailFolder(name: store.selectedFolder).displayName
         }
         return "统一收件箱"
     }
@@ -849,9 +931,6 @@ struct InboxView: View {
                             Task { await store.refreshAll() }
                         } label: {
                             Image(systemName: "arrow.clockwise")
-                        }
-                        Button { showAddAccount = true } label: {
-                            Image(systemName: "plus.circle.fill")
                         }
                     }
                 }
@@ -929,6 +1008,10 @@ struct SenderAvatar: View {
     }
     private var brand: (letter: String, colors: [Color], icon: String?)? {
         let d = domain
+        let senderName = message.from.lowercased()
+        if senderName.contains("dropbox") { return ("", [.blue, .cyan], "shippingbox.fill") }
+        if senderName.contains("steam") { return ("", [.indigo, .black], "gamecontroller.fill") }
+        if senderName.contains("openai") { return ("", [.teal, .green], "sparkles") }
         let table: [(String, String, [Color], String?)] = [
             ("github", "G", [.black, .gray], "chevron.left.forwardslash.chevron.right"),
             ("gitlab", "G", [.orange, .red], nil),
@@ -999,7 +1082,7 @@ struct SenderAvatar: View {
 func cleanPreview(_ message: MailMessage) -> String {
     var text = MIME.makePreview(fromRaw: message.preview)
     if text.isEmpty { text = MIME.makePreview(fromRaw: message.bodyText) }
-    return text.isEmpty ? "点击查看这封邮件的内容" : text
+    return text.isEmpty ? "（无预览）" : text
 }
 
 struct MessageRow: View {
@@ -1024,6 +1107,8 @@ struct MessageRow: View {
                     Spacer()
                     Text(relativeDate(message.date))
                         .font(.caption).foregroundStyle(.secondary)
+                    Image(systemName: "chevron.right")
+                        .font(.caption2).foregroundStyle(.tertiary)
                 }
                 Text(message.subject)
                     .font(message.isRead ? .subheadline : .subheadline.bold())
@@ -1048,6 +1133,7 @@ struct MessageRow: View {
     }
 
     private func relativeDate(_ date: Date) -> String {
+        if date == .distantPast { return "" }
         let cal = Calendar.current
         if cal.isDateInToday(date) { return date.formatted(date: .omitted, time: .shortened) }
         if cal.isDateInYesterday(date) { return "昨天" }
@@ -1117,6 +1203,7 @@ struct MessageDetailView: View {
     @State private var loading = true
     @State private var showTranslation = false
     @State private var shareItem: ShareItem?
+    @State private var previewItem: ShareItem?
     @State private var showShareText = false
     @State private var showReply = false
     @State private var showForward = false
@@ -1148,6 +1235,17 @@ struct MessageDetailView: View {
                     }
                     Text("收件人：\(message.to)").font(.caption).foregroundStyle(.secondary)
                     Divider().opacity(0.35)
+                    if !loading, let summary = humanSummary {
+                        GlassCard {
+                            VStack(alignment: .leading, spacing: 6) {
+                                Label("摘要", systemImage: "text.quote")
+                                    .font(.subheadline.bold()).foregroundStyle(.cyan)
+                                Text(summary).font(.subheadline)
+                            }
+                            .padding()
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                    }
                     if loading {
                         HStack { Spacer(); ProgressView("正在读取正文…"); Spacer() }
                             .padding(.vertical, 40)
@@ -1178,7 +1276,9 @@ struct MessageDetailView: View {
                                     Text(att.sizeText).font(.caption).foregroundStyle(.secondary)
                                 }
                                 Spacer()
-                                Button("下载/分享") { shareItem = ShareItem(data: att.data, filename: att.filename) }
+                                Button("预览") { previewItem = ShareItem(data: att.data, filename: att.filename) }
+                                    .buttonStyle(.bordered)
+                                Button("保存") { shareItem = ShareItem(data: att.data, filename: att.filename) }
                                     .buttonStyle(.bordered)
                             }
                             .padding(.vertical, 4)
@@ -1215,14 +1315,17 @@ struct MessageDetailView: View {
             }
             .buttonStyle(.plain)
             .padding(.trailing, 18)
-            .padding(.bottom, 96)
+            .padding(.bottom, 74)
         }
         .overlay(alignment: .bottom) { actionBar }
+        .onAppear { store.detailOpen = true }
+        .onDisappear { store.detailOpen = false }
         .task {
             message = await store.loadBody(message)
             loading = false
         }
         .sheet(item: $shareItem) { item in ShareSheet(items: [item.fileURL]) }
+        .sheet(item: $previewItem) { item in QuickLookView(url: item.fileURL) }
         .sheet(isPresented: $showShareText) {
             ShareSheet(items: ["\(message.subject)\n\n\(message.bodyText.isEmpty ? MIME.stripHTML(message.bodyHTML) : message.bodyText)"])
         }
@@ -1271,8 +1374,19 @@ struct MessageDetailView: View {
         .background(.ultraThinMaterial, in: Capsule())
         .overlay(Capsule().stroke(Color.white.opacity(0.35), lineWidth: 0.8))
         .shadow(color: .black.opacity(0.18), radius: 18, y: 8)
-        .padding(.horizontal, 18)
-        .padding(.bottom, 14)
+        .padding(.horizontal, 14)
+        .padding(.bottom, 6)
+    }
+
+    private var humanSummary: String? {
+        let source = message.bodyText.isEmpty ? MIME.stripHTML(message.bodyHTML) : message.bodyText
+        let cleaned = MIME.sanitizePreview(source)
+        guard cleaned.count > 40 else { return nil }
+        let sentences = cleaned.components(separatedBy: CharacterSet(charactersIn: "。！？.!?"))
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { $0.count > 6 }
+        let picked = sentences.prefix(2).joined(separator: "。")
+        return picked.isEmpty ? nil : picked + "。"
     }
 
     private func barLabel(_ icon: String, _ title: String) -> some View {
@@ -1321,6 +1435,24 @@ struct ShareSheet: UIViewControllerRepresentable {
         UIActivityViewController(activityItems: items, applicationActivities: nil)
     }
     func updateUIViewController(_ vc: UIActivityViewController, context: Context) {}
+}
+
+struct QuickLookView: UIViewControllerRepresentable {
+    let url: URL
+    func makeUIViewController(context: Context) -> QLPreviewController {
+        let controller = QLPreviewController()
+        controller.dataSource = context.coordinator
+        return controller
+    }
+    func updateUIViewController(_ vc: QLPreviewController, context: Context) {}
+    func makeCoordinator() -> Coordinator { Coordinator(url: url) }
+    final class Coordinator: NSObject, QLPreviewControllerDataSource {
+        let url: URL
+        init(url: URL) { self.url = url }
+        func numberOfPreviewItems(in controller: QLPreviewController) -> Int { 1 }
+        func previewController(_ controller: QLPreviewController,
+                               previewItemAt index: Int) -> QLPreviewItem { url as NSURL }
+    }
 }
 
 // MARK: - 搜索
@@ -1629,6 +1761,10 @@ struct SettingsView: View {
     @AppStorage("appearance") private var appearanceRaw = AppearanceMode.system.rawValue
     @AppStorage("faceIDLock") private var faceIDLock = false
     @State private var showAddAccount = false
+    @State private var avatarTarget: MailAccount?
+    @State private var pickerItem: PhotosPickerItem?
+    @State private var showPicker = false
+    @State private var notificationStatus = "未开启"
 
     var body: some View {
         NavigationStack {
@@ -1637,11 +1773,35 @@ struct SettingsView: View {
                 List {
                     Section("邮箱账号") {
                         ForEach(store.accounts) { account in
-                            HStack {
-                                AccountAvatar(account: account, size: 38)
-                                VStack(alignment: .leading) {
+                            HStack(spacing: 12) {
+                                Menu {
+                                    Button {
+                                        avatarTarget = account
+                                        showPicker = true
+                                    } label: {
+                                        Label("从相册选择头像", systemImage: "photo")
+                                    }
+                                    if account.hasCustomAvatar {
+                                        Button(role: .destructive) {
+                                            store.removeCustomAvatar(for: account)
+                                        } label: {
+                                            Label("恢复默认头像", systemImage: "arrow.counterclockwise")
+                                        }
+                                    }
+                                } label: {
+                                    ZStack(alignment: .bottomTrailing) {
+                                        AccountAvatar(account: account, size: 46)
+                                        Image(systemName: "camera.circle.fill")
+                                            .font(.system(size: 16))
+                                            .foregroundStyle(.white, Color.accentColor)
+                                            .offset(x: 3, y: 3)
+                                    }
+                                }
+                                VStack(alignment: .leading, spacing: 2) {
                                     Text("\(account.provider.name) · \(account.label)")
-                                    Text(account.email).font(.caption).foregroundStyle(.secondary)
+                                        .lineLimit(1)
+                                    Text(syncText(account))
+                                        .font(.caption).foregroundStyle(.secondary)
                                 }
                                 Spacer()
                                 if account.unreadCount > 0 {
@@ -1686,20 +1846,19 @@ struct SettingsView: View {
                         }
                     }
                     Section("新邮件通知") {
-                        Button { Task { await store.requestNotificationPermission() } } label: {
-                            Label("申请/检查通知权限", systemImage: "bell.badge.fill")
-                        }
-                        Button {
-                            if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
-                        } label: {
-                            Label("去系统设置开启通知与角标", systemImage: "gearshape.fill")
-                        }
-                        Button { store.sendTestNotification() } label: {
-                            Label("发一条测试通知", systemImage: "paperplane.fill")
+                        Button { handleNotificationTap() } label: {
+                            HStack {
+                                Label("通知", systemImage: "bell.badge.fill")
+                                    .foregroundStyle(.primary)
+                                Spacer()
+                                Text(notificationStatus).foregroundStyle(.secondary)
+                                Image(systemName: "chevron.right")
+                                    .font(.caption).foregroundStyle(.tertiary)
+                            }
                         }
                     }
                     Section {
-                        Text("MailX 1.1.0 · 最低 iOS 16")
+                        Text("MailX 1.4.0")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                 }
@@ -1707,6 +1866,53 @@ struct SettingsView: View {
             }
             .navigationTitle("我的")
             .sheet(isPresented: $showAddAccount) { AddAccountView() }
+            .photosPicker(isPresented: $showPicker, selection: $pickerItem, matching: .images)
+            .onChange(of: pickerItem) { item in
+                guard let item, let target = avatarTarget else { return }
+                Task {
+                    if let data = try? await item.loadTransferable(type: Data.self),
+                       let image = UIImage(data: data) {
+                        store.setCustomAvatar(image, for: target)
+                    }
+                    pickerItem = nil
+                }
+            }
+            .task { await refreshNotificationStatus() }
+            .onReceive(NotificationCenter.default.publisher(
+                for: UIApplication.didBecomeActiveNotification)) { _ in
+                Task { await refreshNotificationStatus() }
+            }
+        }
+    }
+
+    private func syncText(_ account: MailAccount) -> String {
+        guard let date = account.lastSyncAt else { return account.email }
+        let time = date.formatted(date: .omitted, time: .shortened)
+        return account.lastSyncOK ? "上次同步 \(time)" : "同步失败 · \(time)"
+    }
+
+    private func refreshNotificationStatus() async {
+        let settings = await UNUserNotificationCenter.current().notificationSettings()
+        switch settings.authorizationStatus {
+        case .authorized, .provisional, .ephemeral:
+            notificationStatus = settings.badgeSetting == .enabled ? "已开启" : "已开启（无角标）"
+        case .denied:
+            notificationStatus = "已关闭"
+        default:
+            notificationStatus = "未开启"
+        }
+    }
+
+    private func handleNotificationTap() {
+        Task {
+            let center = UNUserNotificationCenter.current()
+            let settings = await center.notificationSettings()
+            if settings.authorizationStatus == .notDetermined {
+                _ = try? await center.requestAuthorization(options: [.alert, .badge, .sound])
+                await refreshNotificationStatus()
+            } else if let url = URL(string: UIApplication.openSettingsURLString) {
+                await UIApplication.shared.open(url)
+            }
         }
     }
 }
@@ -1719,6 +1925,7 @@ struct PrivacyView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     privacyRow("key.fill", "凭据只存钥匙串", "")
                     privacyRow("lock.doc.fill", "邮件只存本机加密", "")
+                    privacyRow("photo.fill", "自定义头像只存本机", "从相册选的头像只存 App 沙盒，不上传。")
                     privacyRow("network.slash", "零第三方、零统计", "")
                     privacyRow("character.bubble.fill", "翻译不上传正文", "")
                     privacyRow("bell.badge.fill", "通知在本机生成", "")

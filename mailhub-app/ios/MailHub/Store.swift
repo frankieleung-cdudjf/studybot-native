@@ -48,12 +48,66 @@ final class MailStore: ObservableObject {
             UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: nil))
     }
 
+    @Published var avatarVersion = 0
+    @Published var detailOpen = false
+
     init() {
+        if ProcessInfo.processInfo.arguments.contains("-MailXDemo") {
+            seedDemo()
+            return
+        }
         if let state = EncryptedCache.load(PersistedState.self) {
             accounts = state.accounts
-            messages = state.messages
+            // 旧缓存预览/主题再清洗一遍，乱码不进列表
+            messages = state.messages.map { msg in
+                var m = msg
+                m.preview = MIME.sanitizePreview(m.preview)
+                m.subject = MIME.cleanHeaderText(m.subject)
+                return m
+            }
             drafts = state.drafts
         }
+    }
+
+    private func seedDemo() {
+        let qq = MailAccount(provider: .qq, email: "demo@qq.com", imapHost: "imap.qq.com",
+                             smtpHost: "smtp.qq.com", unreadCount: 2,
+                             lastSyncAt: Date(), lastSyncOK: true)
+        let ne = MailAccount(provider: .netease, email: "demo@163.com", imapHost: "imap.163.com",
+                             smtpHost: "smtp.163.com", unreadCount: 1,
+                             lastSyncAt: Date().addingTimeInterval(-3600), lastSyncOK: true)
+        let ic = MailAccount(provider: .icloud, email: "demo@icloud.com", imapHost: "imap.mail.me.com",
+                             smtpHost: "smtp.mail.me.com", unreadCount: 0,
+                             lastSyncAt: Date().addingTimeInterval(-7200), lastSyncOK: true)
+        accounts = [qq, ne, ic]
+        let now = Date()
+        func msg(_ acc: MailAccount, _ uid: Int, _ from: String, _ email: String,
+                 _ subject: String, _ preview: String, _ hoursAgo: Double,
+                 read: Bool = false, star: Bool = false, att: Bool = false) -> MailMessage {
+            var m = MailMessage(accountID: acc.id, folder: "INBOX", uid: uid, from: from,
+                                fromEmail: email, to: acc.email, subject: subject,
+                                date: now.addingTimeInterval(-hoursAgo * 3600), preview: preview,
+                                isRead: read, isStarred: star, hasAttachment: att)
+            m.bodyText = preview + "\n\n这是演示正文，用于界面核对。邮件详情无框铺满，底部只有一条操作栏。"
+            m.bodyLoaded = true
+            return m
+        }
+        messages = [
+            msg(qq, 1, "Steam Team", "noreply@steampowered.com", "Steam 上有新的登录操作",
+                "您的 Steam 帐户有来自新设备的访问，如非本人操作请尽快修改密码。", 0.2, star: true),
+            msg(qq, 2, "Dropbox", "no-reply@dropbox.com", "服务条款及隐私政策更新",
+                "我们更新了服务条款，请查阅主要变更内容。", 1.5, att: true),
+            msg(ne, 3, "网易邮箱", "notice@163.com", "账号安全提醒",
+                "您的邮箱在新设备登录，请确认是否本人操作。", 3),
+            msg(ic, 4, "Apple", "no_reply@email.apple.com", "您的收据",
+                "感谢您的购买，收据详情如下。", 26, read: true),
+            msg(qq, 5, "QQ邮箱", "mail@qq.com", "微信里的重要资料，转发即可永久保存",
+                "把重要文件转发到邮箱，随时随地查看。", 50, read: true)
+        ]
+        foldersByAccount = Dictionary(uniqueKeysWithValues: accounts.map {
+            ($0.id, [MailFolder(name: "INBOX"), MailFolder(name: "Sent"), MailFolder(name: "Trash")])
+        })
+        lastRefresh = now
     }
 
     func persist() {
@@ -72,6 +126,7 @@ final class MailStore: ObservableObject {
         try await client.login(account: account, credential: credential)
         await client.logout()
         KeychainStore.save(credential, account: account.id.uuidString)
+        accounts.removeAll { $0.email.lowercased() == account.email.lowercased() && $0.provider == account.provider }
         accounts.append(account)
         persist()
         await refresh(account: account)
@@ -138,6 +193,8 @@ final class MailStore: ObservableObject {
             })
             if let idx = accounts.firstIndex(where: { $0.id == account.id }) {
                 accounts[idx].unreadCount = unseen
+                accounts[idx].lastSyncAt = Date()
+                accounts[idx].lastSyncOK = true
             }
             if account.notifyEnabled, !newOnes.isEmpty, !oldIDs.isEmpty || lastRefresh != nil {
                 notify(account: account, messages: newOnes)
@@ -146,6 +203,10 @@ final class MailStore: ObservableObject {
             persist()
         } catch {
             await client.logout()
+            if let idx = accounts.firstIndex(where: { $0.id == account.id }) {
+                accounts[idx].lastSyncAt = Date()
+                accounts[idx].lastSyncOK = false
+            }
             if !silent { errorMessage = "\(account.label)：\(error.localizedDescription)" }
         }
     }
@@ -345,6 +406,8 @@ final class MailStore: ObservableObject {
             $0.subject.localizedCaseInsensitiveContains(trimmed)
                 || $0.from.localizedCaseInsensitiveContains(trimmed)
                 || $0.preview.localizedCaseInsensitiveContains(trimmed)
+                || $0.bodyText.localizedCaseInsensitiveContains(trimmed)
+                || $0.fromEmail.localizedCaseInsensitiveContains(trimmed)
         }
         // 服务器搜索补全
         for account in accounts {
@@ -370,6 +433,60 @@ final class MailStore: ObservableObject {
         let client = SMTPClient()
         try await client.send(account: account, credential: credential, to: to, cc: cc,
                               subject: subject, body: body, attachments: attachments)
+    }
+
+    func move(_ message: MailMessage, to destination: String) async {
+        guard let account = accounts.first(where: { $0.id == message.accountID }),
+              let credential = credential(for: account) else { return }
+        messages.removeAll { $0.id == message.id }
+        persist()
+        let client = IMAPClient()
+        try? await client.login(account: account, credential: credential)
+        try? await client.move(folder: message.folder, uid: message.uid, to: destination)
+        await client.logout()
+    }
+
+    // MARK: 自定义头像（只存本机沙盒，不上传）
+
+    private func avatarURL(for accountID: UUID) -> URL {
+        let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("avatars", isDirectory: true)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir.appendingPathComponent("\(accountID.uuidString).jpg")
+    }
+
+    func setCustomAvatar(_ image: UIImage, for account: MailAccount) {
+        let side = min(image.size.width, image.size.height)
+        let crop = CGRect(x: (image.size.width - side) / 2, y: (image.size.height - side) / 2,
+                          width: side, height: side)
+        var final = image
+        if let cg = image.cgImage?.cropping(to: crop) {
+            final = UIImage(cgImage: cg, scale: image.scale, orientation: image.imageOrientation)
+        }
+        let target = CGSize(width: 512, height: 512)
+        let renderer = UIGraphicsImageRenderer(size: target)
+        let resized = renderer.image { _ in final.draw(in: CGRect(origin: .zero, size: target)) }
+        guard let data = resized.jpegData(compressionQuality: 0.85) else { return }
+        try? data.write(to: avatarURL(for: account.id), options: [.atomic, .completeFileProtection])
+        if let idx = accounts.firstIndex(where: { $0.id == account.id }) {
+            accounts[idx].hasCustomAvatar = true
+        }
+        avatarVersion += 1
+        persist()
+    }
+
+    func removeCustomAvatar(for account: MailAccount) {
+        try? FileManager.default.removeItem(at: avatarURL(for: account.id))
+        if let idx = accounts.firstIndex(where: { $0.id == account.id }) {
+            accounts[idx].hasCustomAvatar = false
+        }
+        avatarVersion += 1
+        persist()
+    }
+
+    func customAvatarImage(for account: MailAccount) -> UIImage? {
+        guard account.hasCustomAvatar else { return nil }
+        return UIImage(contentsOfFile: avatarURL(for: account.id).path)
     }
 
     func saveDraft(_ draft: Draft) {

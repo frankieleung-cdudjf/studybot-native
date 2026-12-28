@@ -22,8 +22,140 @@ enum MIME {
                 result = (result as NSString).replacingCharacters(in: m.range, with: text)
             }
         }
-        return result.trimmingCharacters(in: .whitespacesAndNewlines)
+        return cleanHeaderText(result)
     }
+
+    /// 清理编码软换行造成的空格：CJK 字符之间的空格去掉，多空格合并。
+    static func cleanHeaderText(_ raw: String) -> String {
+        var s = raw.replacingOccurrences(of: "\r", with: " ").replacingOccurrences(of: "\n", with: " ")
+        s = s.replacingOccurrences(of: "([\\u4e00-\\u9fff])\\s+([\\u4e00-\\u9fff])", with: "$1$2", options: .regularExpression)
+        s = s.replacingOccurrences(of: "\\s{2,}", with: " ", options: .regularExpression)
+        return s.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    /// IMAP modified UTF-7 文件夹名解码。
+    static func decodeModifiedUTF7(_ raw: String) -> String {
+        var result = ""
+        var rest = Substring(raw)
+        while let amp = rest.firstIndex(of: "&") {
+            result += rest[..<amp]
+            let after = rest[rest.index(after: amp)...]
+            if after.hasPrefix("-") {
+                result += "&"
+                rest = after.dropFirst()
+                continue
+            }
+            guard let dash = after.firstIndex(of: "-") else {
+                result += "&" + after
+                rest = ""
+                break
+            }
+            var b64 = String(after[..<dash]).replacingOccurrences(of: ",", with: "/")
+            while b64.count % 4 != 0 { b64 += "=" }
+            if let data = Data(base64Encoded: b64),
+               let text = String(data: data, encoding: .utf16BigEndian) {
+                result += text
+            } else {
+                result += "&" + String(after[...dash])
+            }
+            rest = after[after.index(after: dash)...]
+        }
+        result += rest
+        return result
+    }
+
+    /// 从 BODY[TEXT] 原始片段提取干净纯文本摘要：剥 multipart 边界/分部头，
+    /// 解 base64 / quoted-printable，去 HTML 与 MIME 说明句，绝不返回编码原文。
+    static func cleanPreview(rawText: String, contentType: String = "", transferEncoding: String = "") -> String {
+        var text = rawText
+        let lowerCT = contentType.lowercased()
+        if lowerCT.hasPrefix("multipart/") || text.contains("This is a multi-part message") {
+            text = extractTextPart(fromMultipart: text)
+        } else if transferEncoding.lowercased().contains("base64") {
+            let cleaned = text.filter { !$0.isWhitespace }
+            if let data = Data(base64Encoded: cleaned),
+               let decoded = string(from: data, charset: charset(from: contentType)) {
+                text = decoded
+            } else { text = "" }
+        } else if transferEncoding.lowercased().contains("quoted-printable") {
+            text = string(from: decodeQuotedPrintable(text), charset: charset(from: contentType)) ?? ""
+        }
+        if lowerCT.contains("text/html") || text.contains("<html") || text.contains("<body") {
+            text = stripHTML(text)
+        }
+        return sanitizePreview(text)
+    }
+
+    private static func charset(from contentType: String) -> String {
+        param(contentType, "charset") ?? "utf-8"
+    }
+
+    private static func extractTextPart(fromMultipart raw: String) -> String {
+        // 按 boundary 切分，逐段解析分部头，优先 text/plain，其次 text/html
+        var plain = ""
+        var html = ""
+        let lines = raw.components(separatedBy: "\n")
+        var partLines: [String] = []
+        func flush() {
+            guard !partLines.isEmpty else { return }
+            let part = partLines.joined(separator: "\n")
+            partLines = []
+            let (headers, body) = splitHeaders(part)
+            let ct = (headers["content-type"] ?? "").lowercased()
+            let transfer = (headers["content-transfer-encoding"] ?? "").lowercased()
+            if ct.hasPrefix("multipart/") {
+                let nested = extractTextPart(fromMultipart: body)
+                if plain.isEmpty { plain = nested }
+                return
+            }
+            guard ct.hasPrefix("text/") || ct.isEmpty else { return }
+            var decoded = body
+            if transfer.contains("base64") {
+                let cleaned = body.filter { !$0.isWhitespace }
+                guard let data = Data(base64Encoded: cleaned),
+                      let s = string(from: data, charset: charset(from: ct)) else { return }
+                decoded = s
+            } else if transfer.contains("quoted-printable") {
+                decoded = string(from: decodeQuotedPrintable(body), charset: charset(from: ct)) ?? ""
+            }
+            if ct.contains("text/html") {
+                if html.isEmpty { html = stripHTML(decoded) }
+            } else if plain.isEmpty {
+                plain = decoded
+            }
+        }
+        for line in lines {
+            let trimmed = line.trimmingCharacters(in: .whitespaces)
+            if trimmed.hasPrefix("--") && trimmed.count > 2 && !trimmed.contains(" ") {
+                flush()
+            } else {
+                partLines.append(line)
+            }
+        }
+        flush()
+        return plain.isEmpty ? html : plain
+    }
+
+    /// 最后一道清洗：去掉 MIME 说明句、编码残留、长 URL，压缩空白。
+    static func sanitizePreview(_ raw: String) -> String {
+        var s = raw
+        s = s.replacingOccurrences(of: "This is a multi-part message in MIME format[^.]*\\.?", with: " ", options: [.regularExpression, .caseInsensitive])
+        // quoted-printable 残留
+        if s.contains("=") {
+            let decoded = string(from: decodeQuotedPrintable(s), charset: "utf-8") ?? s
+            if !decoded.contains("\u{fffd}") { s = decoded }
+        }
+        // 纯 base64 长串整段去掉
+        s = s.replacingOccurrences(of: "[A-Za-z0-9+/]{40,}={0,2}", with: " ", options: .regularExpression)
+        s = s.replacingOccurrences(of: "https?://\\S+", with: " ", options: .regularExpression)
+        s = s.replacingOccurrences(of: "[\\r\\n\\t]+", with: " ", options: .regularExpression)
+        s = s.replacingOccurrences(of: "\\s{2,}", with: " ", options: .regularExpression)
+        s = cleanHeaderText(s)
+        if s.count < 2 { return "" }
+        return String(s.prefix(120))
+    }
+
+
 
     static func string(from data: Data, charset: String) -> String? {
         let cs = charset.lowercased()
@@ -183,37 +315,16 @@ enum MIME {
     /// 把 BODY[TEXT] 原始片段清洗成真人话摘要：去 literal 标记/MIME 头/边界/base64/QP/HTML/链接
     static func makePreview(fromRaw raw: String) -> String {
         var text = raw
-        if let r = text.range(of: "\\{\\d+\\}\\r\\n", options: .regularExpression) {
+        if let r = text.range(of: "\{\d+\}\r\n", options: .regularExpression) {
             text = String(text[r.upperBound...])
         }
-        text = text.replacingOccurrences(of: "BODY\\[[^\\]]*\\](<\\d+>)?", with: " ", options: .regularExpression)
-        // 去掉 MIME 头与边界行
-        var lines: [String] = []
-        for line in text.components(separatedBy: .newlines) {
-            let t = line.trimmingCharacters(in: .whitespaces)
-            let low = t.lowercased()
-            if t.hasPrefix("--") || low.hasPrefix("content-type:") || low.hasPrefix("content-transfer-encoding:")
-                || low.hasPrefix("content-disposition:") || low.hasPrefix("mime-version:")
-                || low.hasPrefix("charset=") || t == ")" { continue }
-            lines.append(line)
-        }
-        text = lines.joined(separator: "\n")
-        // 整段 base64 则解码
-        let compact = text.filter { !$0.isWhitespace }
-        if compact.count > 40, compact.allSatisfy({ $0.isLetter || $0.isNumber || "+/=".contains($0) }),
-           let data = Data(base64Encoded: compact),
-           let decoded = string(from: data, charset: "utf-8") ?? string(from: data, charset: "gb18030") {
-            text = decoded
-        } else if text.contains("=") {
-            if let decoded = string(from: decodeQuotedPrintable(text), charset: "utf-8") { text = decoded }
-        }
-        text = stripHTML(text)
-        text = decodeHeader(text)
-        text = text.replacingOccurrences(of: "https?://\\S+", with: " ", options: .regularExpression)
-        text = text.replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
-        text = text.trimmingCharacters(in: CharacterSet(charactersIn: " \t\r\n0123456789{}<>[]()|"))
-        if text.count < 4 { return "" }
-        return String(text.prefix(90))
+        let isMultipart = text.contains("This is a multi-part message")
+            || text.contains("Content-Type: multipart")
+            || text.range(of: "
+--[A-Za-z0-9_=-]{8,}", options: .regularExpression) != nil
+        return cleanPreview(rawText: text,
+                            contentType: isMultipart ? "multipart/mixed" : "",
+                            transferEncoding: "")
     }
 
     static func parseAddress(_ raw: String) -> (name: String, email: String) {
@@ -239,6 +350,16 @@ enum MIME {
             f.dateFormat = format
             if let date = f.date(from: cleaned.trimmingCharacters(in: .whitespaces)) { return date }
         }
-        return Date()
+        return .distantPast
+    }
+
+    static func parseInternalDate(_ raw: String) -> Date {
+        for format in ["d-MMM-yyyy HH:mm:ss Z", "dd-MMM-yyyy HH:mm:ss Z"] {
+            let f = DateFormatter()
+            f.locale = Locale(identifier: "en_US_POSIX")
+            f.dateFormat = format
+            if let date = f.date(from: raw.trimmingCharacters(in: .whitespaces)) { return date }
+        }
+        return .distantPast
     }
 }
