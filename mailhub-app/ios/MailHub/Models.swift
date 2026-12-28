@@ -117,6 +117,7 @@ struct MailMessage: Codable, Identifiable, Hashable {
     var hasAttachment: Bool = false
     var attachments: [Attachment] = []
     var bodyLoaded: Bool = false
+    var verificationCode: String? = nil
 }
 
 struct MailFolder: Identifiable, Hashable {

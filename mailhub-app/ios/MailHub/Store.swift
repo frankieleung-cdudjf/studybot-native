@@ -90,6 +90,7 @@ final class MailStore: ObservableObject {
                                 isRead: read, isStarred: star, hasAttachment: att)
             m.bodyText = preview + "\n\n这是演示正文，用于界面核对。邮件详情无框铺满，底部只有一条操作栏。"
             m.bodyLoaded = true
+            m.verificationCode = MIME.verificationCode(subject: subject, body: preview)
             return m
         }
         messages = [
@@ -103,6 +104,8 @@ final class MailStore: ObservableObject {
                 "感谢您的购买，收据详情如下。", 26, read: true),
             msg(qq, 5, "GitHub", "notifications@github.com", "[repo] 新的提交通知",
                 MIME.previewSelfTest()[0], 5),
+            msg(ne, 7, "网易邮箱", "notice@163.com", "登录验证码",
+                "您的验证码是 482913，5 分钟内有效，请勿泄露。", 0.05),
             msg(qq, 6, "QQ邮箱", "mail@qq.com", "微信里的重要资料，转发即可永久保存",
                 "把重要文件转发到邮箱，随时随地查看。", 50, read: true)
         ]
@@ -229,7 +232,19 @@ final class MailStore: ObservableObject {
         if !showPreview {
             content.body = "收到新邮件"
         } else if messages.count == 1, let first = messages.first {
-            content.body = "\(first.from)：\(first.subject)"
+            if let code = first.verificationCode {
+                content.title = "验证码 \(code)"
+                content.body = "\(first.from) · \(first.subject)"
+            } else {
+                let summary = MIME.sanitizePreview(first.preview)
+                content.body = summary.isEmpty
+                    ? "\(first.from)：\(first.subject)"
+                    : "\(first.from)：\(first.subject)\n\(summary)"
+            }
+        } else if let coded = messages.first(where: { $0.verificationCode != nil }),
+                  let code = coded.verificationCode {
+            content.title = "验证码 \(code)"
+            content.body = "\(coded.from) · 另有 \(messages.count - 1) 封新邮件"
         } else {
             content.body = "收到 \(messages.count) 封新邮件"
         }

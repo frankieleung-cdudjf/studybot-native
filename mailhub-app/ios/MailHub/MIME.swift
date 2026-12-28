@@ -369,6 +369,29 @@ enum MIME {
         return .distantPast
     }
 
+    /// 本地识别验证码：中英文语境 + 4-8 位数字/字母码，优先关键词附近的码
+    static func verificationCode(subject: String, body: String) -> String? {
+        let text = subject + "\n" + body
+        let keywords = "验证码|校验码|动态码|确认码|安全码|一次性密码|verification code|security code|one-time|OTP|passcode"
+        let patterns = [
+            "(?:\(keywords))[^0-9A-Za-z]{0,12}([0-9]{4,8})",
+            "([0-9]{4,8})[^0-9A-Za-z]{0,12}(?:\(keywords))",
+            "(?:\(keywords))[^0-9A-Za-z]{0,12}([A-Za-z0-9]{4,8})",
+            "(?i)code[:：\\s]+([0-9]{4,8})",
+        ]
+        for pattern in patterns {
+            guard let regex = try? NSRegularExpression(pattern: pattern, options: [.caseInsensitive]),
+                  let m = regex.firstMatch(in: text, range: NSRange(text.startIndex..., in: text)),
+                  let r = Range(m.range(at: 1), in: text) else { continue }
+            let code = String(text[r])
+            // 排除年份/日期类误报
+            if code.count == 4, let year = Int(code), (2000...2099).contains(year),
+               !text.localizedCaseInsensitiveContains("验证码") { continue }
+            return code
+        }
+        return nil
+    }
+
     /// GitHub / Steam 类邮件结构样本：multipart 分部头不进预览，HTML-only 也能出摘要
     static func previewSelfTest() -> [String] {
         let github = cleanPreview(

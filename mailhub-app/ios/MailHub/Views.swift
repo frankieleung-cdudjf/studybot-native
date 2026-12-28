@@ -1123,6 +1123,18 @@ struct MessageRow: View {
                     if message.hasAttachment {
                         Image(systemName: "paperclip").font(.caption2).foregroundStyle(.secondary)
                     }
+                    if let code = message.verificationCode {
+                        Button {
+                            UIPasteboard.general.string = code
+                        } label: {
+                            Label(code, systemImage: "doc.on.doc")
+                                .font(.caption.bold())
+                                .padding(.horizontal, 7).padding(.vertical, 2)
+                                .background(Color.orange.opacity(0.18), in: Capsule())
+                                .foregroundStyle(.orange)
+                        }
+                        .buttonStyle(.plain)
+                    }
                     Text(cleanPreview(message))
                         .font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
@@ -1233,6 +1245,21 @@ struct MessageDetailView: View {
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     Text("收件人：\(message.to)").font(.caption).foregroundStyle(.secondary)
+                    if let code = message.verificationCode {
+                        Button { UIPasteboard.general.string = code } label: {
+                            HStack {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("验证码").font(.caption).foregroundStyle(.secondary)
+                                    Text(code).font(.title2.bold().monospaced()).foregroundStyle(.orange)
+                                }
+                                Spacer()
+                                Label("复制", systemImage: "doc.on.doc").font(.subheadline.bold())
+                            }
+                            .padding()
+                            .background(Color.orange.opacity(0.14), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                        }
+                        .buttonStyle(.plain)
+                    }
                     Divider().opacity(0.35)
                     if !loading, let summary = humanSummary {
                         GlassCard {

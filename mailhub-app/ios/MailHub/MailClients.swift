@@ -258,20 +258,25 @@ final class IMAPClient {
                     mailDate = MIME.parseInternalDate(String(rest[..<end]))
                 }
             }
-            messages.append(MailMessage(
+            let subject = MIME.decodeHeader(headers["subject"] ?? "(无主题)")
+            var message = MailMessage(
                 accountID: account.id,
                 folder: folder,
                 uid: uid,
                 from: fromName,
                 fromEmail: fromEmail,
                 to: MIME.decodeHeader(headers["to"] ?? ""),
-                subject: MIME.decodeHeader(headers["subject"] ?? "(无主题)"),
+                subject: subject,
                 date: mailDate,
                 preview: preview,
                 isRead: flags.contains("\\Seen"),
                 isStarred: flags.contains("\\Flagged"),
                 hasAttachment: block.lowercased().contains("\"attachment\"")
-            ))
+            )
+            message.verificationCode = MIME.verificationCode(
+                subject: subject,
+                body: preview + " " + (literal(after: "BODY[TEXT]", in: block) ?? ""))
+            messages.append(message)
         }
         return messages.sorted { $0.date > $1.date }
     }
