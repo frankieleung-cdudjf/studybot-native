@@ -5,6 +5,7 @@ on:
     branches: [mailhub]
     paths:
       - "mailhub-app/macos/**"
+      - "mailhub-app/Package.swift"
       - "mailhub-app/ios/MailHub/Models.swift"
       - "mailhub-app/ios/MailHub/MIME.swift"
       - "mailhub-app/ios/MailHub/MailClients.swift"
@@ -39,7 +40,7 @@ jobs:
 
       - name: Build universal binary
         run: |
-          cd mailhub-app/macos
+          cd mailhub-app
           swift build -c release --arch arm64 --arch x86_64
           BIN=$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)/MailXMac
           echo "BIN=$BIN"
@@ -48,7 +49,7 @@ jobs:
 
       - name: Package app bundle
         run: |
-          cd mailhub-app/macos
+          cd mailhub-app
           BIN=$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)/MailXMac
           rm -rf MailX.app MailX-macOS.dmg MailX-macOS.zip
           mkdir -p MailX.app/Contents/MacOS MailX.app/Contents/Resources
@@ -56,7 +57,7 @@ jobs:
           # 图标：复用 iOS 液态玻璃信封 1024 图生成 icns
           ICONSET=AppIcon.iconset
           rm -rf "$ICONSET"; mkdir -p "$ICONSET"
-          SRC=../ios/MailHub/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+          SRC=ios/MailHub/Assets.xcassets/AppIcon.appiconset/icon-1024.png
           for s in 16 32 128 256 512; do
             sips -z $s $s "$SRC" --out "$ICONSET/icon_${s}x${s}.png" >/dev/null
             d=$((s*2))
@@ -91,7 +92,7 @@ jobs:
       - name: Smoke launch and screenshots
         continue-on-error: true
         run: |
-          cd mailhub-app/macos
+          cd mailhub-app
           mkdir -p shots
           open -a "$PWD/MailX.app" --args -MailXDemo
           sleep 8
@@ -105,7 +106,7 @@ jobs:
 
       - name: Package DMG and ZIP
         run: |
-          cd mailhub-app/macos
+          cd mailhub-app
           ditto -c -k --keepParent MailX.app MailX-macOS.zip
           rm -rf dmgroot && mkdir dmgroot
           cp -R MailX.app dmgroot/
@@ -121,7 +122,7 @@ jobs:
         with:
           name: MailX-macOS
           path: |
-            mailhub-app/macos/MailX-macOS.dmg
-            mailhub-app/macos/MailX-macOS.zip
-            mailhub-app/macos/shots/*.png
+            mailhub-app/MailX-macOS.dmg
+            mailhub-app/MailX-macOS.zip
+            mailhub-app/shots/*.png
           if-no-files-found: error

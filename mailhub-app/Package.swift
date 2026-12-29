@@ -6,7 +6,7 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "MailXMac",
-            path: "..",
+            path: ".",
             sources: [
                 "ios/MailHub/Models.swift",
                 "ios/MailHub/MIME.swift",
