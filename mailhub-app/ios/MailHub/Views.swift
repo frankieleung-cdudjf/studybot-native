@@ -1903,7 +1903,7 @@ struct SettingsView: View {
                         }
                     }
                     Section {
-                        Text("MailX 1.4.1")
+                        Text("MailX 1.4.2")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                 }

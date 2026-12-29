@@ -57,7 +57,11 @@ enum KeychainStore {
     }
 }
 
-/// 本机加密缓存：AES-GCM，密钥在 Keychain，文件带 complete file protection。
+/// 本机加密缓存：AES-GCM，密钥在 Keychain。
+/// 文件保护必须用 untilFirstUserAuthentication，不能用 complete：
+/// complete 在锁屏时完全不可读，后台查信读不到账号与基线，永远不会弹通知。
+/// untilFirstUserAuthentication 与 Keychain 的 AfterFirstUnlock 对齐，
+/// 首次解锁后锁屏仍可读，重启未解锁前不可读；内容本身仍是 AES-GCM 密文。
 enum EncryptedCache {
     private static var fileURL: URL {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -69,7 +73,7 @@ enum EncryptedCache {
         guard let plain = try? JSONEncoder().encode(value),
               let sealed = try? AES.GCM.seal(plain, using: KeychainStore.cacheKey()),
               let combined = sealed.combined else { return }
-        try? combined.write(to: fileURL, options: [.atomic, .completeFileProtection])
+        try? combined.write(to: fileURL, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
     }
 
     static func load<T: Decodable>(_ type: T.Type) -> T? {

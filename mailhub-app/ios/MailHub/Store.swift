@@ -66,6 +66,10 @@ final class MailStore: ObservableObject {
                 return m
             }
             drafts = state.drafts
+            // 迁移：旧缓存是 complete 文件保护，锁屏后台不可读。
+            // 能读到说明已解锁，立即以 untilFirstUserAuthentication 重写；
+            // 读不到（锁屏旧缓存）时绝不 persist，避免空状态覆盖真缓存。
+            persist()
         }
     }
 
