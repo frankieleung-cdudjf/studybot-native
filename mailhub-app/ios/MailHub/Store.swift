@@ -1,7 +1,11 @@
 import Foundation
 import SwiftUI
 import UserNotifications
+#if os(macOS)
+import AppKit
+#else
 import UIKit
+#endif
 
 struct PersistedState: Codable {
     var accounts: [MailAccount] = []
@@ -35,7 +39,11 @@ final class MailStore: ObservableObject {
 
     func updateBadge() {
         let count = totalUnread
+        #if os(macOS)
+        NSApp.dockTile.badgeLabel = count > 0 ? "\(count)" : nil
+        #else
         Task { try? await UNUserNotificationCenter.current().setBadgeCount(count) }
+        #endif
     }
 
     func sendTestNotification() {
@@ -254,7 +262,11 @@ final class MailStore: ObservableObject {
         }
         content.sound = .default
         content.badge = NSNumber(value: totalUnread)
+        #if os(macOS)
+        if NSApp.isActive {
+        #else
         if UIApplication.shared.applicationState == .active {
+        #endif
             newMailBanner = NewMailBanner(title: content.title, body: content.body)
             let bannerID = newMailBanner?.id
             Task {
@@ -488,6 +500,29 @@ final class MailStore: ObservableObject {
         return dir.appendingPathComponent("\(accountID.uuidString).jpg")
     }
 
+    #if os(macOS)
+    func setCustomAvatarData(_ data: Data, for account: MailAccount) {
+        guard let image = NSImage(data: data) else { return }
+        let side = min(image.size.width, image.size.height)
+        let crop = NSRect(x: (image.size.width - side) / 2, y: (image.size.height - side) / 2, width: side, height: side)
+        let target = NSSize(width: 512, height: 512)
+        let resized = NSImage(size: target)
+        resized.lockFocus()
+        image.draw(in: NSRect(origin: .zero, size: target), from: crop, operation: .copy, fraction: 1)
+        resized.unlockFocus()
+        guard let tiff = resized.tiffRepresentation,
+              let rep = NSBitmapImageRep(data: tiff),
+              let jpeg = rep.representation(using: .jpeg, properties: [.compressionFactor: 0.85]) else { return }
+        try? jpeg.write(to: avatarURL(for: account.id), options: [.atomic])
+        if let idx = accounts.firstIndex(where: { $0.id == account.id }) { accounts[idx].hasCustomAvatar = true }
+        avatarVersion += 1
+        persist()
+    }
+    func customAvatarImage(for account: MailAccount) -> NSImage? {
+        guard account.hasCustomAvatar else { return nil }
+        return NSImage(contentsOf: avatarURL(for: account.id))
+    }
+    #else
     func setCustomAvatar(_ image: UIImage, for account: MailAccount) {
         let side = min(image.size.width, image.size.height)
         let crop = CGRect(x: (image.size.width - side) / 2, y: (image.size.height - side) / 2,
@@ -507,6 +542,11 @@ final class MailStore: ObservableObject {
         avatarVersion += 1
         persist()
     }
+    func customAvatarImage(for account: MailAccount) -> UIImage? {
+        guard account.hasCustomAvatar else { return nil }
+        return UIImage(contentsOfFile: avatarURL(for: account.id).path)
+    }
+    #endif
 
     func removeCustomAvatar(for account: MailAccount) {
         try? FileManager.default.removeItem(at: avatarURL(for: account.id))
@@ -517,9 +557,22 @@ final class MailStore: ObservableObject {
         persist()
     }
 
-    func customAvatarImage(for account: MailAccount) -> UIImage? {
-        guard account.hasCustomAvatar else { return nil }
-        return UIImage(contentsOfFile: avatarURL(for: account.id).path)
+    /// IMAP IDLE 长连接：服务器有新邮件立即刷新；不支持 IDLE 的服务器回退到外层轮询。
+    func idleLoop() async {
+        while !Task.isCancelled {
+            let snapshot = accounts
+            if snapshot.isEmpty { try? await Task.sleep(nanoseconds: 30_000_000_000); continue }
+            await withTaskGroup(of: Void.self) { group in
+                for account in snapshot {
+                    group.addTask { @MainActor in
+                        guard let credential = self.credential(for: account) else { return }
+                        let client = IMAPClient()
+                        let changed = await client.idleOnce(account: account, credential: credential, seconds: 240)
+                        if changed { await self.refresh(account: account, silent: true, light: true) }
+                    }
+                }
+            }
+        }
     }
 
     func saveDraft(_ draft: Draft) {

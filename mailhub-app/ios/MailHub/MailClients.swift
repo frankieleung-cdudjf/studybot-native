@@ -115,6 +115,32 @@ final class IMAPClient {
         _ = try? await conn.readUntil(timeout: 5) { $0.contains("\(idTag) ") }
     }
 
+    /// IDLE 等待新邮件：返回 true 表示服务器报告变化。超时/不支持返回 false，由轮询兜底。
+    func idleOnce(account: MailAccount, credential: String, seconds: TimeInterval) async -> Bool {
+        do {
+            try await login(account: account, credential: credential)
+            _ = try await select(folder: "INBOX")
+            let tag = nextTag()
+            try await conn.send("\(tag) IDLE\r\n")
+            let greeting = try await conn.readUntil(timeout: 10) { $0.contains("+ idling") || $0.contains("\(tag) BAD") || $0.contains("\(tag) NO") }
+            guard greeting.contains("+") else { await logout(); return false }
+            var changed = false
+            do {
+                let resp = try await conn.readUntil(timeout: seconds) {
+                    $0.contains("EXISTS") || $0.contains("RECENT") || $0.contains("EXPUNGE")
+                }
+                changed = resp.contains("EXISTS") || resp.contains("RECENT") || resp.contains("EXPUNGE")
+            } catch { changed = false }
+            try? await conn.send("DONE\r\n")
+            _ = try? await conn.readUntil(timeout: 5) { $0.contains("\(tag) OK") }
+            await logout()
+            return changed
+        } catch {
+            conn.close()
+            return false
+        }
+    }
+
     func logout() async {
         let tag = nextTag()
         try? await conn.send("\(tag) LOGOUT\r\n")

@@ -1,0 +1,127 @@
+name: MailX macOS Build
+
+on:
+  push:
+    branches: [mailhub]
+    paths:
+      - "mailhub-app/macos/**"
+      - "mailhub-app/ios/MailHub/Models.swift"
+      - "mailhub-app/ios/MailHub/MIME.swift"
+      - "mailhub-app/ios/MailHub/MailClients.swift"
+      - "mailhub-app/ios/MailHub/Security.swift"
+      - "mailhub-app/ios/MailHub/LocalTranslate.swift"
+      - "mailhub-app/ios/MailHub/Store.swift"
+      - ".github/workflows/mailx-macos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-mailx-macos:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          for v in 16.4 16.3 16.2 16.1 16.0; do
+            if [ -d "/Applications/Xcode_${v}.app" ]; then
+              sudo xcode-select -s "/Applications/Xcode_${v}.app"
+              break
+            fi
+          done
+          xcodebuild -version
+          swift --version
+          uname -m
+
+      - name: Build universal binary
+        run: |
+          cd mailhub-app/macos
+          swift build -c release --arch arm64 --arch x86_64
+          BIN=$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)/MailXMac
+          echo "BIN=$BIN"
+          file "$BIN"
+          lipo -info "$BIN"
+
+      - name: Package app bundle
+        run: |
+          cd mailhub-app/macos
+          BIN=$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)/MailXMac
+          rm -rf MailX.app MailX-macOS.dmg MailX-macOS.zip
+          mkdir -p MailX.app/Contents/MacOS MailX.app/Contents/Resources
+          cp "$BIN" MailX.app/Contents/MacOS/MailX
+          # 图标：复用 iOS 液态玻璃信封 1024 图生成 icns
+          ICONSET=AppIcon.iconset
+          rm -rf "$ICONSET"; mkdir -p "$ICONSET"
+          SRC=../ios/MailHub/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+          for s in 16 32 128 256 512; do
+            sips -z $s $s "$SRC" --out "$ICONSET/icon_${s}x${s}.png" >/dev/null
+            d=$((s*2))
+            sips -z $d $d "$SRC" --out "$ICONSET/icon_${s}x${s}@2x.png" >/dev/null
+          done
+          iconutil -c icns "$ICONSET" -o MailX.app/Contents/Resources/AppIcon.icns
+          cat > MailX.app/Contents/Info.plist <<'PLIST'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>CFBundleIdentifier</key><string>com.tifen.mailhub</string>
+            <key>CFBundleExecutable</key><string>MailX</string>
+            <key>CFBundleName</key><string>MailX</string>
+            <key>CFBundleDisplayName</key><string>MailX</string>
+            <key>CFBundlePackageType</key><string>APPL</string>
+            <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+            <key>CFBundleShortVersionString</key><string>1.4.2</string>
+            <key>CFBundleVersion</key><string>10</string>
+            <key>CFBundleIconFile</key><string>AppIcon</string>
+            <key>LSMinimumSystemVersion</key><string>14.0</string>
+            <key>NSHighResolutionCapable</key><true/>
+            <key>NSPhotoLibraryUsageDescription</key><string>选择一张图片作为邮箱账号头像，只保存在本机</string>
+          </dict>
+          </plist>
+          PLIST
+          codesign --force --deep --sign - MailX.app
+          codesign --verify --deep --strict MailX.app && echo "adhoc sign ok"
+          /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" MailX.app/Contents/Info.plist
+          file MailX.app/Contents/MacOS/MailX
+
+      - name: Smoke launch and screenshots
+        continue-on-error: true
+        run: |
+          cd mailhub-app/macos
+          mkdir -p shots
+          open -a "$PWD/MailX.app" --args -MailXDemo
+          sleep 8
+          screencapture -x shots/mailx-mac-light.png || true
+          defaults write NSGlobalDomain AppleInterfaceStyle Dark || true
+          sleep 3
+          screencapture -x shots/mailx-mac-dark.png || true
+          defaults delete NSGlobalDomain AppleInterfaceStyle || true
+          osascript -e 'tell application "MailX" to quit' || true
+          ls -lh shots || true
+
+      - name: Package DMG and ZIP
+        run: |
+          cd mailhub-app/macos
+          ditto -c -k --keepParent MailX.app MailX-macOS.zip
+          rm -rf dmgroot && mkdir dmgroot
+          cp -R MailX.app dmgroot/
+          ln -s /Applications dmgroot/Applications
+          hdiutil create -volname MailX -srcfolder dmgroot -ov -format UDZO MailX-macOS.dmg
+          ls -lh MailX-macOS.dmg MailX-macOS.zip
+          shasum -a 256 MailX-macOS.dmg MailX-macOS.zip
+          # 隐私审计：包内明文主机
+          strings MailX.app/Contents/MacOS/MailX | grep -Eo '[a-z0-9.-]+\.(com|cn|net|org)' | sort -u | head -40 || true
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: MailX-macOS
+          path: |
+            mailhub-app/macos/MailX-macOS.dmg
+            mailhub-app/macos/MailX-macOS.zip
+            mailhub-app/macos/shots/*.png
+          if-no-files-found: error

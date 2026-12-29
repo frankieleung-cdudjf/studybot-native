@@ -73,7 +73,11 @@ enum EncryptedCache {
         guard let plain = try? JSONEncoder().encode(value),
               let sealed = try? AES.GCM.seal(plain, using: KeychainStore.cacheKey()),
               let combined = sealed.combined else { return }
+        #if os(macOS)
+        try? combined.write(to: fileURL, options: [.atomic])
+        #else
         try? combined.write(to: fileURL, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
+        #endif
     }
 
     static func load<T: Decodable>(_ type: T.Type) -> T? {
