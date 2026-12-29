@@ -97,10 +97,13 @@ jobs:
           open -a "$PWD/MailX.app" --args -MailXDemo
           sleep 8
           screencapture -x shots/mailx-mac-light.png || true
-          defaults write NSGlobalDomain AppleInterfaceStyle Dark || true
-          sleep 3
+          osascript -e 'tell application "MailX" to quit' || true
+          sleep 2
+          defaults write com.tifen.mailhub appearanceMode dark || true
+          open -a "$PWD/MailX.app" --args -MailXDemo
+          sleep 8
           screencapture -x shots/mailx-mac-dark.png || true
-          defaults delete NSGlobalDomain AppleInterfaceStyle || true
+          defaults delete com.tifen.mailhub appearanceMode || true
           osascript -e 'tell application "MailX" to quit' || true
           ls -lh shots || true
 
