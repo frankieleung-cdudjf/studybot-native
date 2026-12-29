@@ -1,6 +1,7 @@
 import SwiftUI
 import WebKit
 import UniformTypeIdentifiers
+import UserNotifications
 
 struct MacHTMLView: NSViewRepresentable {
     let html: String
