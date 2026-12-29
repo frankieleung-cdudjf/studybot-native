@@ -263,10 +263,11 @@ final class MailStore: ObservableObject {
         content.sound = .default
         content.badge = NSNumber(value: totalUnread)
         #if os(macOS)
-        if NSApp.isActive {
+        let appActive = NSApp.isActive
         #else
-        if UIApplication.shared.applicationState == .active {
+        let appActive = UIApplication.shared.applicationState == .active
         #endif
+        if appActive {
             newMailBanner = NewMailBanner(title: content.title, body: content.body)
             let bannerID = newMailBanner?.id
             Task {
